@@ -157,7 +157,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -276,7 +278,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s4",
@@ -1693,6 +1697,44 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "Ecoppia E4 robots at Bhadla Park in Rajasthan, India, from the company's YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/APC.Ketura.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:APC.Ketura.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Arava Power Company",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2012",
+      "width": 1024,
+      "height": 736,
+      "caption": "The solar field at Kibbutz Ketura, 2012."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Googleplex%20Solar%20panels.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Googleplex_Solar_panels.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Avinash Kaushik",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2009-06-28",
+      "width": 2592,
+      "height": 1944,
+      "caption": "Cleaning the solar panels over the car ports at the Googleplex, California, 2009."
     }
   ],
   "check": {

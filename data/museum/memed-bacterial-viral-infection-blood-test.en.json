@@ -454,7 +454,10 @@
     ]
    ],
    "media": [
-    "m4"
+    "m4",
+    "m7",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -2159,6 +2162,63 @@
     "s3"
    ],
    "spoken": "en"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protein%20TNFSF10%20PDB%201d0g.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Protein_TNFSF10_PDB_1d0g.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emw",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-12-15",
+   "width": 876,
+   "height": 884,
+   "caption": "Structure of the TNFSF10 protein (TRAIL), rendered from Protein Data Bank entry 1d0g."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1lj7.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1lj7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deposition authors: Ramadan, M.A., Shrive, A.K., Holden, D., Myles, D.A., Volanakis, J.E., DeLucas, L.J., Greenhough, T.J.; visualization author: User:Astrojan",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2016",
+   "width": 1000,
+   "height": 797,
+   "caption": "Structure of human C-reactive protein, a ring of five identical units."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C-reactive%20protein.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C-reactive_protein.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "User Jfdwolff on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 371,
+   "height": 398,
+   "caption": "C-reactive protein drawn from Protein Data Bank entry 1GNH."
   }
  ],
  "check": {

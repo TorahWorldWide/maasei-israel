@@ -314,7 +314,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m2"
       ]
     },
     {
@@ -612,7 +613,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s8",
@@ -662,7 +665,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3"
       ]
     }
   ],
@@ -1643,6 +1647,63 @@
         "s8"
       ],
       "spoken": null
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homebiogas2.0.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Homebiogas2.0.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "BiogasME",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-06-27",
+      "width": 570,
+      "height": 378,
+      "caption": "The HomeBiogas 2.0 system, European version."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schematic%20of%20the%20Biogas%20Reactor.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schematic_of_the_Biogas_Reactor.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Tilley, E., Ulrich, L., Lüthi, C., Reymond, Ph., Zurbrügg, C.",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-01-01",
+      "width": 730,
+      "height": 423,
+      "caption": "Schematic of a biogas reactor: inlet, digestion chamber, gas pipe and outlet."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ci%C3%AAncia%20%26%20Tecnologia%20no%20Dia%20a%20Dia%20%2849490352287%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ci%C3%AAncia_%26_Tecnologia_no_Dia_a_Dia_(49490352287).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ministério da Ciência, Tecnologia e Inovações from Brasília - DF, Brasil",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2020-02-04",
+      "width": 1649,
+      "height": 1116,
+      "caption": "A talk with Brazil's science minister Marcos Pontes, with a Home Biogas speaker among the guests, 2020."
     }
   ],
   "check": {

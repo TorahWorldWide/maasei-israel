@@ -152,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -344,7 +346,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7",
+    "m8"
+   ],
    "disagreements": [
     "d3"
    ]
@@ -403,7 +408,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m6",
+    "m9",
+    "m13"
+   ],
    "disagreements": [
     "d1"
    ]
@@ -533,7 +542,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -619,7 +633,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3"
    ]
   },
   {
@@ -1625,6 +1640,202 @@
    "spoken": null,
    "licence": "YouTube, embedded only (standard YouTube licence)",
    "caption": "The Nobel lecture \"Optical Tweezers and their Application to Biological Systems\", from the channel of the Royal Swedish Academy of Sciences."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Ashkin%20EM1B5678%20%2844417135450%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arthur_Ashkin_EM1B5678_(44417135450).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bengt Nyman from Vaxholm, Sweden",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-12-08",
+   "width": 3618,
+   "height": 4824,
+   "caption": "Arthur Ashkin, one of the 2018 Nobel laureates in physics."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Generic%20Optical%20Tweezer%20Diagram.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Generic_Optical_Tweezer_Diagram.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 869,
+   "height": 830,
+   "caption": "Diagram of an optical tweezers setup: laser, lenses, microscope and camera."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silica%20Nanosphere%20in%20Optical%20Tweezer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Silica_Nanosphere_in_Optical_Tweezer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bjschellenberg",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-28",
+   "width": 2033,
+   "height": 1525,
+   "caption": "A silica nanoparticle 103 nm across, held in an optical tweezer."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical%20Trap%20As%20a%20Spring.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optical_Trap_As_a_Spring.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 1204,
+   "height": 723,
+   "caption": "An optical trap acts like a spring pulling the particle to the beam's center."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical%20tweezers%20rays5.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optical_tweezers_rays5.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gershonavi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 373,
+   "height": 358,
+   "caption": "Diagram of the forces a laser beam exerts on a small sphere."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical%20tweezers%20rays4.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optical_tweezers_rays4.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gershonavi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 555,
+   "height": 528,
+   "caption": "Trapping a tiny particle between two opposed laser beams."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical%20tweezers%20rays1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optical_tweezers_rays1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gershonavi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 332,
+   "height": 335,
+   "caption": "A particle held in a laser beam focused by a strong lens."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Table%20GWMorley.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Table_GWMorley.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gavin Morley",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-28",
+   "width": 5184,
+   "height": 3456,
+   "caption": "Optical table with a vacuum chamber where a focused laser levitates a nanodiamond, 2016."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Optical%20cell%20rotator.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Optical_cell_rotator.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Katzeimsack72",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 953,
+   "height": 679,
+   "caption": "Optical cell rotator: a laser trap that holds and turns living cells."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Femtomolar%20Optical%20Tweezers%20%285881942888%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Femtomolar_Optical_Tweezers_(5881942888).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Institute of Standards and Technology",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2008-11-12",
+   "width": 2007,
+   "height": 1659,
+   "caption": "A biosensor in which optical tweezers pull an antigen-coated sphere."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bell%20Labs%20Holmdel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bell_Labs_Holmdel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval2.png : *derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval.jpg : Lee Beaumont",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-10-16",
+   "width": 3008,
+   "height": 2000,
+   "caption": "Aerial view of the Bell Labs complex in Holmdel."
   }
  ],
  "check": {

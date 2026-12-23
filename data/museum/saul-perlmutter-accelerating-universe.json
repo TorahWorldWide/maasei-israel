@@ -240,7 +240,15 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m10",
+        "m11",
+        "m12",
+        "m13",
+        "m14",
+        "m15"
+      ]
     },
     {
       "id": "s4",
@@ -352,7 +360,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s6",
@@ -711,7 +721,11 @@
       ],
       "media": [
         "m1",
-        "m5"
+        "m5",
+        "m6",
+        "m7",
+        "m16",
+        "m17"
       ]
     }
   ],
@@ -1726,6 +1740,230 @@
       "spoken": null,
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
       "caption": "סרטון בשם \"מה פירוש הדבר שהיקום מתפשט? סול פרלמוטר על האנרגיה האפלה\", בערוץ פרס פריצת הדרך."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saul%20Perlmutter%20375e309%20by%20Christopher%20Michel%208202024%2001.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Saul_Perlmutter_375e309_by_Christopher_Michel_8202024_01.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Christopher Michel",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-08-20",
+      "width": 2846,
+      "height": 3984,
+      "caption": "סול פרלמוטר במעבדת ברקלי, 2024"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saul%20Perlmutter%20in%202024%20at%20Berkeley%20Lab%2002.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Saul_Perlmutter_in_2024_at_Berkeley_Lab_02.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Christopher Michel",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-08-20",
+      "width": 8454,
+      "height": 6039,
+      "caption": "סול פרלמוטר במעבדת ברקלי, 2024"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Progenitor%20of%20a%20Type%20Ia%20Supernova%20%282004-34-1620%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Progenitor_of_a_Type_Ia_Supernova_(2004-34-1620).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA, ESA and A. Feild (STScI)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2004",
+      "width": 2419,
+      "height": 2482,
+      "caption": "איור: כיצד נוצרת סופרנובה מסוג Ia ממערכת כוכבים כפולה"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SN1994D.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:SN1994D.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1999-05-25",
+      "width": 652,
+      "height": 652,
+      "caption": "הסופרנובה 1994D, הנקודה הבהירה משמאל למטה, בגלקסיה NGC 4526"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SN2018gv.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:SN2018gv.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "ESA/Hubble & NASA, M. Kornmesser, M. Zamani, A. Riess and the SH0ES team",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2018-01-15",
+      "width": 842,
+      "height": 318,
+      "caption": "עקומת האור של הסופרנובה מסוג Ia שכינויה SN 2018gv"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SN%202006X%2C%20before%20and%20after%20the%20Type%20Ia%20Supernova%20explosion%20%28artist%27s%20impression%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:SN_2006X,_before_and_after_the_Type_Ia_Supernova_explosion_(artist%27s_impression).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ESO",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2007-07-12",
+      "width": 5429,
+      "height": 3126,
+      "caption": "הדמיית אמן של המערכת שקדמה לסופרנובה SN 2006X, לפני הפיצוץ ואחריו"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Type%20Ia%20supernova%20simulation%20-%20Argonne%20National%20Laboratory%20highres.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Type_Ia_supernova_simulation_-_Argonne_National_Laboratory_highres.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Argonne National Laboratory / U.S. Department of Energy",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2013-02-14",
+      "width": 870,
+      "height": 2562,
+      "caption": "ארבעה שלבים בהדמיה ממוחשבת של פיצוץ סופרנובה מסוג Ia"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G299-Remnants-SuperNova-Type1a-20150218.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:G299-Remnants-SuperNova-Type1a-20150218.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA/CXC/U.Texas",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2014-08-26",
+      "width": 946,
+      "height": 946,
+      "caption": "G299, שארית של סופרנובה מסוג Ia, בצילום רנטגן של צ'נדרה"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kepler%27s%20Supernova%20Remnant.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kepler%27s_Supernova_Remnant.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "AMAL BIJU",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-04-28",
+      "width": 750,
+      "height": 750,
+      "caption": "שארית הסופרנובה של קפלר משנת 1604, סופרנובה מסוג Ia בשביל החלב"
+    },
+    {
+      "id": "m15",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Supernova%20remnant%20N103B.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Supernova_remnant_N103B.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ESA/Hubble, NASA",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2017-03-30",
+      "width": 3587,
+      "height": 3491,
+      "caption": "שארית הסופרנובה N103B מסוג Ia בענן מגלן הגדול, בצילום האבל"
+    },
+    {
+      "id": "m16",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dark%20Energy.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dark_Energy.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ann Feild (STScI)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "date": "2001-04-02",
+      "width": 608,
+      "height": 385,
+      "caption": "איור של ההתפשטות המואצת של היקום"
+    },
+    {
+      "id": "m17",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lambda-Cold%20Dark%20Matter%2C%20Accelerated%20Expansion%20of%20the%20Universe%2C%20Big%20Bang-Inflation.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lambda-Cold_Dark_Matter,_Accelerated_Expansion_of_the_Universe,_Big_Bang-Inflation.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "User:Coldcreation",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010",
+      "width": 1362,
+      "height": 767,
+      "caption": "איור ציר הזמן של היקום עם התפשטות מואצת"
     }
   ],
   "check": {

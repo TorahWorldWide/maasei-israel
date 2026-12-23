@@ -201,7 +201,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m5",
+        "m7"
+      ]
     },
     {
       "id": "s3",
@@ -489,7 +493,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m6"
       ]
     },
     {
@@ -1775,6 +1780,81 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "לורן גיא, מייסד אסטרה (ASTERRA) ומנהל הטכנולוגיה שלה, מדבר על השימוש של החברה במכ\"ם לוויין (SAR) נגד אובדן אנרגיה, מתוך ערוץ היוטיוב של המועצה העולמית לתעשיית הגיאו-מרחב (World Geospatial Industry Council).",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaking%20water%20main%20-%20Pardown%20-%20geograph.org.uk%20-%207892983.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Leaking_water_main_-_Pardown_-_geograph.org.uk_-_7892983.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mr Ignavy",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2024-09-01",
+      "width": 4032,
+      "height": 3024,
+      "caption": "מים זורמים על הכביש מצינור מים ראשי דולף בפרדאון, 2024"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaking%20Water%20Main%20in%20Western%20Road%2C%20Tring%20-%20geograph.org.uk%20-%204720805.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Leaking_Water_Main_in_Western_Road,_Tring_-_geograph.org.uk_-_4720805.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Chris Reynolds",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2015-10-29",
+      "width": 3648,
+      "height": 2736,
+      "caption": "צינור מים ראשי דולף ברחוב וסטרן רואד בטרינג, 2015"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sailor%20Checks%20On%20Water%20Leak%20%287202820%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sailor_Checks_On_Water_Leak_(7202820).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "U.S. Navy photo by Petty Officer 2nd Class Josh Cote",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "2022",
+      "width": 3827,
+      "height": 2734,
+      "caption": "איש צוות מוריד משאבה לבור כדי לבדוק דליפה בצינור מים ראשי בסיגונלה, 2022"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Road%20repairs%20after%20water%20main%20leak%20-%20geograph.org.uk%20-%206291548.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Road_repairs_after_water_main_leak_-_geograph.org.uk_-_6291548.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Chris Morgan",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2019-10-02",
+      "width": 1620,
+      "height": 813,
+      "caption": "תיקון כביש אחרי דליפה מצינור מים ראשי, 2019"
     }
   ],
   "check": {

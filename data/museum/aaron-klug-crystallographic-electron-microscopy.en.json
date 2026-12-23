@@ -420,7 +420,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -489,7 +492,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -565,7 +571,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -677,7 +686,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m5",
+    "m6"
    ]
   },
   {
@@ -1934,6 +1946,173 @@
     "s9"
    ],
    "spoken": "en"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prijsuitreikingen%2C%20biochemie%2C%20portretten%2C%20Bestanddeelnr%20930-2390.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prijsuitreikingen,_biochemie,_portretten,_Bestanddeelnr_930-2390.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979-04-28",
+   "width": 2443,
+   "height": 3680,
+   "caption": "Aaron Klug at the ceremony for the Heineken prize in biochemistry, 28 April 1979."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prijsuitreikingen%2C%20prinsen%2C%20biochemie%2C%20Claus%2C%20prins%2C%20Bestanddeelnr%20930-2388.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prijsuitreikingen,_prinsen,_biochemie,_Claus,_prins,_Bestanddeelnr_930-2388.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979-04-28",
+   "width": 3680,
+   "height": 2443,
+   "caption": "Prince Claus presents the Heineken prize to Aaron Klug, 28 April 1979."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prins%20Claus%2C%20dr%20A%20Klug%20en%20vrouw%2C%20Bestanddeelnr%20930-2389.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prins_Claus,_dr_A_Klug_en_vrouw,_Bestanddeelnr_930-2389.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979-04-28",
+   "width": 3680,
+   "height": 2443,
+   "caption": "Prince Claus, Aaron Klug and his wife, 28 April 1979."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Letter%20from%20A.%20J.%20Caraffi%20to%20Aaron%20Klug%2C%20May%2023%2C%201958%20-%20DPLA%20-%20ee5ccbe2af5149b384ab300aa7ae88da.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Letter_from_A._J._Caraffi_to_Aaron_Klug,_May_23,_1958_-_DPLA_-_ee5ccbe2af5149b384ab300aa7ae88da.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Caraffi, A. J., 1952–1979",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1958",
+   "width": 4230,
+   "height": 5012,
+   "caption": "A letter from the clerk of Birkbeck College to Dr Klug, 23 May 1958."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosalind%20Franklin%20%28retouched%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MRC Laboratory of Molecular Biology",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1955",
+   "width": 488,
+   "height": 592,
+   "caption": "Rosalind Franklin with a microscope, 1955."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TMV%20structure%20full.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TMV_structure_full.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Splettstoesser ( www.scistyle.com )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-21",
+   "width": 2638,
+   "height": 1417,
+   "caption": "Schematic model of tobacco mosaic virus: the RNA helix and its protein coat."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TobaccoMosaicVirus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 900,
+   "height": 1158,
+   "caption": "Tobacco mosaic virus particles in a transmission electron microscope, magnified 160,000 times."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TMV%20virus%20under%20magnification.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TMV_virus_under_magnification.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Chb assumed (based on copyright claims).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2006",
+   "width": 675,
+   "height": 675,
+   "caption": "Purified tobacco mosaic virus particles under magnification."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobacco%20mosaic%20virus%20symptoms%20tobacco.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tobacco_mosaic_virus_symptoms_tobacco.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "R.J. Reynolds Tobacco Company Slide Set",
+   "licence": "CC BY 3.0 us",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+   "date": "2002-03-10",
+   "width": 3072,
+   "height": 2048,
+   "caption": "A tobacco leaf with symptoms of tobacco mosaic virus."
   }
  ],
  "check": {

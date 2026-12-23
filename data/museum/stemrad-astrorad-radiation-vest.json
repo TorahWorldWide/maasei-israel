@@ -475,7 +475,9 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m4",
+        "m5"
       ]
     },
     {
@@ -567,7 +569,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3"
       ]
     },
     {
@@ -624,7 +627,11 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m7",
+        "m8",
+        "m9",
+        "m10"
       ]
     },
     {
@@ -675,7 +682,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m11",
+        "m12"
+      ]
     }
   ],
   "disagreements": [
@@ -1708,6 +1719,189 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סקירת המחקר של אפוד AstroRad, מתוך ערוץ היוטיוב של המעבדה הלאומית בתחנת החלל הבינלאומית (ISS National Lab).",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HelgaZohar%20Orion%20MARE.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HelgaZohar_Orion_MARE.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "2s0ckz",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022",
+      "width": 5184,
+      "height": 3888,
+      "caption": "בובות המדידה הלגה וזוהר בתוך חללית אוריון, וזוהר לובש אפוד אסטרורד, לפני שיגור ארטמיס 1"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AstroRad%20NASA.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AstroRad_NASA.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "2020",
+      "width": 5568,
+      "height": 3712,
+      "caption": "אפוד אסטרורד על תחנת החלל הבינלאומית, בצילום של צוות נאס\"א, ינואר 2020"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Watkins%20AstroRad%20ISS.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Watkins_AstroRad_ISS.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "2s0ckz",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-07-17",
+      "width": 1255,
+      "height": 703,
+      "caption": "האסטרונאוטית ג'סיקה ווטקינס בוחנת את אפוד אסטרורד בתחנת החלל"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZelenskyyKelly360Gamma.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZelenskyyKelly360Gamma.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "2s0ckz",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-11-29",
+      "width": 1600,
+      "height": 1068,
+      "caption": "האסטרונאוט סקוט קלי מציג חגורת 360 גאמא לנשיא זלנסקי, כחלק מתרומת סטמרד לאוקראינה, 2022"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemis%201%20SLS%20Rollout%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artemis_1_SLS_Rollout_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Joel Kowsky",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2022",
+      "width": 2339,
+      "height": 3026,
+      "caption": "טיל ה־SLS עם חללית אוריון יוצא לראשונה אל כן השיגור, מרץ 2022"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemis%20I%20Launch%20%28NHQ202211160017%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160017).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Joel Kowsky",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2022",
+      "width": 4770,
+      "height": 4772,
+      "caption": "שיגור ארטמיס 1 ממרכז החלל קנדי, 16 בנובמבר 2022"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orion%20and%20Earth%20%28art001e000095%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orion_and_Earth_(art001e000095).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA/JSC",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2022",
+      "width": 4000,
+      "height": 3000,
+      "caption": "חללית אוריון וכדור הארץ ביום הראשון של משימת ארטמיס 1"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemis%201%20at%20maximum%20distance%20from%20Earth.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artemis_1_at_maximum_distance_from_Earth.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2022",
+      "width": 4000,
+      "height": 3000,
+      "caption": "אוריון במרחקה הגדול ביותר מכדור הארץ, עם הירח וכדור הארץ ברקע, נובמבר 2022"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orion%20descending%20down%20to%20the%20Pacific%20Ocean.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orion_descending_down_to_the_Pacific_Ocean.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Josh Valcarcel",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2022",
+      "width": 3000,
+      "height": 2000,
+      "caption": "חללית אוריון יורדת במצנחים אל האוקיינוס השקט, 11 בדצמבר 2022"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orion%20off%20the%20coast%20of%20Baja%20California.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orion_off_the_coast_of_Baja_California.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA/James M. Blair",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2022-12-11",
+      "width": 5568,
+      "height": 3712,
+      "caption": "חללית אוריון במים מול חופי באחה קליפורניה אחרי הנחיתה, 11 בדצמבר 2022"
     }
   ],
   "check": {

@@ -411,7 +411,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s7",
@@ -1545,6 +1547,25 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A \"Medical Minute\" segment on the TytoCare medical exam kit, from the YouTube channel of the US health system Prisma Health.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doctor%20attending%20by%20teleconsultation.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Doctor_attending_by_teleconsultation.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ceibos",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-07-17",
+      "width": 4128,
+      "height": 2322,
+      "caption": "A doctor attending a patient by video teleconsultation, 2020."
     }
   ],
   "check": {

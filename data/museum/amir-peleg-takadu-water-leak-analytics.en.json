@@ -284,7 +284,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s4",
@@ -350,7 +352,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3",
+        "m6"
+      ]
     },
     {
       "id": "s5",
@@ -486,7 +492,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s7",
@@ -685,7 +693,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s9",
@@ -1652,6 +1662,120 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A video titled \"TaKaDu\", from the YouTube channel of the company TaKaDu.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burst%20water%20main%20%28geograph%202646387%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Burst_water_main_(geograph_2646387).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Richard Webb",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2011-06-29",
+      "width": 640,
+      "height": 480,
+      "caption": "Water spouting from a burst water main, 2011."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burst%20Water%20Main%20-%20geograph.org.uk%20-%20966983.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Burst_Water_Main_-_geograph.org.uk_-_966983.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Richard Croft",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-09-17",
+      "width": 640,
+      "height": 427,
+      "caption": "Standing water in dry weather, later that day diagnosed as a burst water main, 2008."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burst%20Water%20Main%20in%20Melbourne%20July%202019.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Burst_Water_Main_in_Melbourne_July_2019.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Nickw25",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-07-11",
+      "width": 4032,
+      "height": 3024,
+      "caption": "A burst water main floods a corner in Melbourne, July 2019."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hornsey%2C%20burst%20water%20main%20repairs%20-%20geograph.org.uk%20-%206800281.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hornsey,_burst_water_main_repairs_-_geograph.org.uk_-_6800281.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jim Osley",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2021-04-07",
+      "width": 1600,
+      "height": 1200,
+      "caption": "Repairs to a burst water main in Hornsey, 2021."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burst%20water%20main%20-%20geograph.org.uk%20-%207389872.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Burst_water_main_-_geograph.org.uk_-_7389872.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Richard Sutcliffe",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2023-01-25",
+      "width": 1600,
+      "height": 1200,
+      "caption": "Work at the site of a burst water main, 2023."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WaterMainSaddleTap.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WaterMainSaddleTap.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ben Franske",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2007-08-28",
+      "width": 3456,
+      "height": 2304,
+      "caption": "A saddle tap connecting a home's service pipe to a live water main."
     }
   ],
   "check": {

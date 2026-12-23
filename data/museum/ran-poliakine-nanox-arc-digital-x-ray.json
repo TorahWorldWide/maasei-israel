@@ -168,7 +168,9 @@
       "disagreements": [
         "d2"
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s2",
@@ -268,7 +270,10 @@
         "d4"
       ],
       "media": [
-        "m3"
+        "m3",
+        "m4",
+        "m5",
+        "m6"
       ]
     },
     {
@@ -1942,6 +1947,81 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון בשם \"אפקט ה-ARC: לראות יותר בפחות\", מתוך ערוץ היוטיוב של החברה, ננו-אקס אימג'ינג (Nanox).",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rotating%20anode%20x-ray%20tube%20%28labeled%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rotating_anode_x-ray_tube_(labeled).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Daniel W. Rickey",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2006-11-23",
+      "width": 800,
+      "height": 451,
+      "caption": "שפופרת רנטגן עם אנודה מסתובבת, ועליה סימון הקתודה והאנודה"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dental%20x-ray%20tube.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dental_x-ray_tube.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kyle Senior",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-29",
+      "width": 3908,
+      "height": 2602,
+      "caption": "שפופרת רנטגן עם אנודה קבועה שהוצאה ממכשיר רנטגן דנטלי, 2022"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xraytubeinhousing%20commons.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Xraytubeinhousing_commons.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "wikipedia:User:ChumpusRex",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2006-02-23",
+      "width": 800,
+      "height": 546,
+      "caption": "תרשים פשוט של שפופרת רנטגן עם אנודה מסתובבת ובית השפופרת"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fedpixel.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fedpixel.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ich",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "2006-03-21",
+      "width": 345,
+      "height": 408,
+      "caption": "תקריב בשחור לבן של פיקסל במסך פליטת שדה, 2006"
     }
   ],
   "check": {

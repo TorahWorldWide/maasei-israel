@@ -55,7 +55,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -206,7 +208,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s3",
@@ -260,7 +264,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s4",
@@ -377,7 +383,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s6",
@@ -467,7 +476,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m6"
+      ]
     },
     {
       "id": "s7",
@@ -674,7 +686,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     }
   ],
   "disagreements": [
@@ -1623,7 +1637,134 @@
       "date": "2016-07-08"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clyde%20Cowan%20and%20Frederick%20Reines.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Clyde_Cowan_and_Frederick_Reines.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Savannah River Site",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "2010-11-24",
+      "width": 880,
+      "height": 900,
+      "caption": "קלייד קואן ופרדריק ריינס, שהגיעו מלוס אלמוס לאתר נהר סוואנה לניסוי הנייטרינו, 1956"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Group%20portrait%20of%20the%20Project%20Poltergeist.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Group_portrait_of_the_Project_Poltergeist.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Los Alamos National Laboratory",
+      "licence": "Attribution",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1953",
+      "width": 700,
+      "height": 470,
+      "caption": "צוות פרויקט פולטרגייסט, ריינס מחזיק את השלט וקואן בקצה הימני, בסביבות 1953"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poltergeist%20Team%201953.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Poltergeist_Team_1953.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Los Alamos National Laboratory",
+      "licence": "Attribution",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1953",
+      "width": 3000,
+      "height": 2447,
+      "caption": "פרדריק ריינס מימין וקלייד קואן משמאל עם חברי פרויקט פולטרגייסט, 1953"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Reines%2C%20early%201950s.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_Reines,_early_1950s.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Los Alamos National Laboratory",
+      "licence": "Attribution",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "width": 942,
+      "height": 1198,
+      "caption": "פרדריק ריינס בתחילת שנות החמישים"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reines-frederick.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Reines-frederick.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Los Alamos National Laboratory",
+      "licence": "Attribution",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "width": 3266,
+      "height": 4384,
+      "caption": "תג לוס אלמוס של פרדריק ריינס, שנות הארבעים"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Savannah%20River%20Site%20sign.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Savannah_River_Site_sign.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bill Golladay",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-06-02",
+      "width": 2272,
+      "height": 1704,
+      "caption": "שלט סמוך לכניסה לאתר נהר סוואנה, 2016"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UC%20Irvine%20Reines%20Hall.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:UC_Irvine_Reines_Hall.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Allyunion at English Wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2004",
+      "width": 1984,
+      "height": 1488,
+      "caption": "בניין פרדריק ריינס באוניברסיטת קליפורניה באירווין"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

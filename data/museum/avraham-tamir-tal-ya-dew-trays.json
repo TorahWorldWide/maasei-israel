@@ -152,7 +152,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s2",
@@ -236,7 +238,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3"
       ]
     },
     {
@@ -1463,6 +1466,44 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון בשם \"Tal-ya Mitra\", מתוך ערוץ היוטיוב Tal-Ya mitra של החברה.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%92%D7%9F%20%D7%99%D7%90%D7%A9%D7%99%D7%94.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%92%D7%9F_%D7%99%D7%90%D7%A9%D7%99%D7%94.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Edenls",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-06-03",
+      "width": 4032,
+      "height": 3024,
+      "caption": "שלט הכניסה למושב גן יאשיה, 2018"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dew%20Formed%20on%20the%20Surface%20of%20Strawberry%20Leafs.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dew_Formed_on_the_Surface_of_Strawberry_Leafs.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Rbreidbrown",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-04-24",
+      "width": 4032,
+      "height": 3024,
+      "caption": "טל שנוצר על עלי תות שדה"
     }
   ],
   "check": {

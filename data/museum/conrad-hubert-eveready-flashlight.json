@@ -63,7 +63,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -179,7 +181,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -351,7 +355,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -406,7 +412,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -456,7 +464,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -534,7 +544,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -1745,7 +1757,100 @@
    "kind": "company"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conrad%20Herbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Conrad_Herbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1891",
+   "width": 316,
+   "height": 453,
+   "caption": "קונרד הוברט, מייסד אוורדי, בסביבות 1891"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patent%20617%2C592.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Patent_617,592.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Patent Office - inventor David Misell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1898",
+   "width": 602,
+   "height": 652,
+   "caption": "פטנט אמריקאי 617,592 של דייוויד מיסל על התקן חשמלי, 1899"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1899%20Eveready%20flashlight.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1899_Eveready_flashlight.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://en.wikipedia.org/wiki/Image:1899_Eveready_flashlight.jpg y http://www.flashlightmuseum.com/flashlight_view.cfm?item_number=EV00655",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "width": 550,
+   "height": 484,
+   "caption": "פנס אוורדי משנת 1899"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ever-Ready%20flashlight%20ad%20%281899%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ever-Ready_flashlight_ad_(1899).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1899-01-29",
+   "width": 868,
+   "height": 1428,
+   "caption": "מודעת פרסומת לפנס החשמלי אוור רדי, ינואר 1899"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20battery%20%28Eveready%20-742%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_battery_(Eveready_-742).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Original uploader was RTC at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 355,
+   "height": 472,
+   "caption": "סוללת אוורדי מספר 742, מסומנת לשימוש לפני פברואר 1943"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

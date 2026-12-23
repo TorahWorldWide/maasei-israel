@@ -59,7 +59,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -189,7 +191,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -261,7 +266,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5",
+        "m6"
+      ]
     },
     {
       "id": "s3",
@@ -572,7 +580,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s8",
@@ -702,7 +712,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s10",
@@ -738,7 +750,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m8"
+      ]
     }
   ],
   "disagreements": [
@@ -1601,7 +1616,155 @@
       "date": "2018-05-15"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea%20Pearl%20at%20NIPS%202013%20%2811781981594%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Judea_Pearl_at_NIPS_2013_(11781981594).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Better Than Bacon",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2013-12-06",
+      "width": 2673,
+      "height": 1911,
+      "caption": "Judea Pearl at the 2013 Conference on Neural Information Processing Systems."
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judea%20and%20Ruth%20Pearl%20lighting%20a%20menorah%20at%20the%20White%20House.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Judea_and_Ruth_Pearl_lighting_a_menorah_at_the_White_House.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "White House photo by Joyce N. Boghosian",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "date": "2007-12-10",
+      "width": 515,
+      "height": 363,
+      "caption": "Judea and Ruth Pearl light a menorah at the White House, 2007."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%20%D7%91%D7%A8%D7%A7%20-%20%D7%9E%D7%A8%D7%90%D7%94%20%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94%20%D7%A2%D7%9D%20%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%91%D7%95%D7%93.-JNF043493.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99_%D7%91%D7%A8%D7%A7_-_%D7%9E%D7%A8%D7%90%D7%94_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%A2%D7%9D_%D7%A9%D7%A2%D7%A8_%D7%94%D7%9B%D7%91%D7%95%D7%93.-JNF043493.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "יוסף שוייג",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1925",
+      "width": 568,
+      "height": 413,
+      "caption": "The Bnei Brak colony with its gate of honour, 1925."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20settlement%20for%20Haredi%20Jews%20in%20Bnei%20Brak.%201928%20%28id.15610996%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_settlement_for_Haredi_Jews_in_Bnei_Brak._1928_(id.15610996).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1928",
+      "width": 1580,
+      "height": 940,
+      "caption": "A settlement for Haredi Jews in Bnei Brak, 1928."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%20%D7%91%D7%A8%D7%A7%20-%20%D7%9E%D7%A8%D7%90%D7%94.-JNF045698.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99_%D7%91%D7%A8%D7%A7_-_%D7%9E%D7%A8%D7%90%D7%94.-JNF045698.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "אברהם מלבסקי",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1928",
+      "width": 600,
+      "height": 434,
+      "caption": "A view of Bnei Brak, 1928."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%20%D7%91%D7%A8%D7%A7%20-%20%D7%91%D7%99%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8.-JNF044403.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99_%D7%91%D7%A8%D7%A7_-_%D7%91%D7%99%D7%AA_%D7%94%D7%A1%D7%A4%D7%A8.-JNF044403.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "יוסף שוייג",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1931",
+      "width": 600,
+      "height": 436,
+      "caption": "The school in Bnei Brak, 1931."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bnei%20Brak%20IMG%205944.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bnei_Brak_IMG_5944.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "deror_avi",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010-12-03",
+      "width": 3648,
+      "height": 2736,
+      "caption": "Rabbi Akiva Street in Bnei Brak, 2010."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bnei%20Brak%20IMG%205918.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bnei_Brak_IMG_5918.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "deror_avi",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010-12-03",
+      "width": 3648,
+      "height": 2736,
+      "caption": "The Ponevezh Yeshiva in Bnei Brak, 2010."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

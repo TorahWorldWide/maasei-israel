@@ -237,7 +237,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -297,7 +300,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -341,7 +348,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -593,7 +602,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   },
   {
@@ -667,7 +677,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3"
    ]
   }
  ],
@@ -1639,6 +1650,158 @@
    "spoken": null,
    "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
    "caption": "ריאיון עם פרופ' מישל רבל, חבר האקדמיה, בערוץ האקדמיה הלאומית הישראלית למדעים."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Michael%20Revel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Professor_Michael_Revel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Weizmann Imstitute",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1200,
+   "height": 1094,
+   "caption": "פרופסור מישל רבל במעבדה, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protein%20IFNB1%20PDB%201au1.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Protein_IFNB1_PDB_1au1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emw",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-12-15",
+   "width": 798,
+   "height": 572,
+   "caption": "מבנה החלבון אינטרפרון בטא האנושי, הדמיה ממחשב"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Human-interferon-beta-pdb-1AU1.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Human-interferon-beta-pdb-1AU1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jslipscomb",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-03-04",
+   "width": 1000,
+   "height": 1000,
+   "caption": "מבנה הגביש של אינטרפרון בטא אנושי, הדמיה ממחשב"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crystallized%20rebiff%2C%20interferon%201beta.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crystallized_rebiff,_interferon_1beta.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "sun",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-04-19",
+   "width": 1600,
+   "height": 1200,
+   "caption": "רביף מגובש, אינטרפרון בטא, 2009"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1au1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1au1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deposition authors: Karpusas, M., Nolte, M., Lipscomb, W.; visualization author: User:Astrojan",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2016",
+   "width": 1000,
+   "height": 797,
+   "caption": "מולקולה אחת של אינטרפרון בטא אנושי, הדמיה ממחשב"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1AU1%20Human%20Interferon-Beta03.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1AU1_Human_Interferon-Beta03.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nevit Dilmen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2002",
+   "width": 2400,
+   "height": 1673,
+   "caption": "אינטרפרון בטא אנושי בהדמיה של אטומים מלאים"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weizmann%20Institute%20of%20Science%20in%20Rehovot%2C%20January%202025%2029.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Weizmann_Institute_of_Science_in_Rehovot,_January_2025_29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chenspec",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-24",
+   "width": 4000,
+   "height": 2248,
+   "caption": "הכניסה למכון ויצמן למדע ברחובות, 2025"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weizmann%20Institute%20of%20Science%20Aerial%20View.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Weizmann_Institute_of_Science_Aerial_View.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amos Meron",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-12-29",
+   "width": 4000,
+   "height": 5102,
+   "caption": "מכון ויצמן למדע ממבט אווירי, 2012"
   }
  ],
  "check": {

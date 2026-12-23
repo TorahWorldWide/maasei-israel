@@ -155,7 +155,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m10"
+      ]
     },
     {
       "id": "s2",
@@ -275,7 +278,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m5",
+        "m6",
+        "m8"
+      ]
     },
     {
       "id": "s4",
@@ -394,7 +402,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9",
+        "m11"
+      ]
     },
     {
       "id": "s6",
@@ -462,7 +473,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s7",
@@ -1763,6 +1776,176 @@
       "spoken": null,
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
       "caption": "הרצאה של עודד שוסיוב בכנס טדאקס גייטוויי בשם \"חומרים לעתיד: עידן הצמחים\", בערוץ הרצאות טדאקס."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patch%20of%20Tobacco%20%28Nicotiana%20tabacum%20%29%20in%20a%20field%20in%20Intercourse%2C%20Pennsylvania..jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Patch_of_Tobacco_(Nicotiana_tabacum_)_in_a_field_in_Intercourse,_Pennsylvania..jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Photo by and (c)2006 Derek Ramsey ( Ram-Man )",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2006-07-13",
+      "width": 1840,
+      "height": 2953,
+      "caption": "חלקת צמחי טבק בשדה באינטרקורס שבפנסילבניה, 2006"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr%20040501-0030%20Nicotiana%20tabacum.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Starr_040501-0030_Nicotiana_tabacum.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Forest & Kim Starr",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2004-05-01",
+      "width": 1224,
+      "height": 1632,
+      "caption": "עלים של צמח טבק"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabak%20P9290021.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tabak_P9290021.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jom / Joachim Müllerchen",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2006-09-29",
+      "width": 1712,
+      "height": 2288,
+      "caption": "פרחים של צמח טבק"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicotiana%20tabacum%20-%20K%C3%B6hler%E2%80%93s%20Medizinal-Pflanzen-098.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nicotiana_tabacum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-098.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "1897",
+      "width": 427,
+      "height": 596,
+      "caption": "איור בוטני של צמח הטבק מספר צמחי מרפא משנת 1897"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collagen%20--%20Smart-Servier%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Collagen_--_Smart-Servier_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Laboratoires Servier",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2019",
+      "width": 7450,
+      "height": 4608,
+      "caption": "איור: מבנה הקולגן, מהסליל המשולש ועד הסיב"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collagen%20biosynthesis%20%28en%29.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Collagen_biosynthesis_(en).png",
+      "source_name": "Wikimedia Commons",
+      "credit": "User Solitchka on fr.wikipedia . Translated by GKFX talk .",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2005",
+      "width": 701,
+      "height": 459,
+      "caption": "תרשים: היווצרות סיב קולגן משרשראות חלבון"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collagen%20%28triple%20helix%20protein%20with%20schematic%20ribbons%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Collagen_(triple_helix_protein_with_schematic_ribbons).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eric Hahn",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-07-05",
+      "width": 862,
+      "height": 1576,
+      "caption": "מודל של מולקולות קולגן בעלות סליל משולש"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collagen%20fibrils%20in%20rabbit%20skin.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Collagen_fibrils_in_rabbit_skin.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Vincesherman",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-04-29",
+      "width": 2048,
+      "height": 2048,
+      "caption": "סיבי קולגן בעור ארנב, בצילום מיקרוסקופ אלקטרונים"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology%20of%20collagen%20of%20skin%20-%20low%20magnification.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Histology_of_collagen_of_skin_-_low_magnification.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mikael Häggström , M.D. Author info - Reusing images - Conflicts of interest: None Mikael Häggström , M.D. Consent note : Consent from the patient or patient's ",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2026-11-15",
+      "width": 3024,
+      "height": 4032,
+      "caption": "חתך מיקרוסקופי של עור הצוואר, שרובו התחתון עשיר בקולגן"
     }
   ],
   "check": {

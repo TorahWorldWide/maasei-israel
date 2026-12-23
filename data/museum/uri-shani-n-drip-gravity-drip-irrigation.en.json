@@ -234,7 +234,11 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m4",
+        "m5",
+        "m6",
+        "m7"
       ]
     },
     {
@@ -365,7 +369,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m8"
       ]
     },
     {
@@ -1699,6 +1704,100 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "Rep. Juan Ciscomani visits an N-Drip field outside Pima, Arizona, from the YouTube channel of the local newspaper the Gila Herald.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Banana%20Drip%20Irrigation%20At%20Chinawal.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Banana_Drip_Irrigation_At_Chinawal.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ABHIJEET",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-10-21",
+      "width": 1536,
+      "height": 2048,
+      "caption": "Drip irrigation in a banana farm at Chinawal village, India."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Button%20dripper.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Button_dripper.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Borisshin",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1899-11-30",
+      "width": 2048,
+      "height": 1536,
+      "caption": "Rows of seedlings watered with button drippers."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIRAM%20PLANTA.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:UNIRAM_PLANTA.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Borisshin",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2011-03-19",
+      "width": 1600,
+      "height": 1200,
+      "caption": "Drip irrigation with UniRam drippers in a greenhouse."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drip%20Irrigation%20T-tape.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Drip_Irrigation_T-tape.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "David Trainer",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-11-13",
+      "width": 3264,
+      "height": 2448,
+      "caption": "Drip irrigation T-tape in the soil."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dripirrigation.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dripirrigation.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jisl at English Wikipedia",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "2006",
+      "width": 1000,
+      "height": 493,
+      "caption": "Diagram of a drip irrigation system and its parts, including a pump and filters."
     }
   ],
   "check": {

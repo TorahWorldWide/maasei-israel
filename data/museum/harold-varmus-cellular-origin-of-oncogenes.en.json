@@ -287,7 +287,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s4",
@@ -343,7 +345,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8"
+      ]
     },
     {
       "id": "s5",
@@ -610,7 +614,9 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m6",
+        "m7"
       ]
     },
     {
@@ -732,7 +738,8 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m4"
       ]
     }
   ],
@@ -1653,6 +1660,97 @@
         "s9"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Harold%20Varmus%20Director%20of%20the%20National%20Institutes%20of%20Health%20from%201993%20until%201999%20%2814172851687%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dr._Harold_Varmus_Director_of_the_National_Institutes_of_Health_from_1993_until_1999_(14172851687).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NIH History Office from Bethesda",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "2000-01-01",
+      "width": 2684,
+      "height": 2704,
+      "caption": "Harold Varmus, with the NIH Clinical Center (Building 10) in the background"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nci-vol-8172-300%20j%20michael%20bishop.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nci-vol-8172-300_j_michael_bishop.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "width": 1834,
+      "height": 2680,
+      "caption": "Historical portrait of J. Michael Bishop of the University of California, San Francisco"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Cancer%20Institute%20director%20Harold%20E.%20Varmus%20%283%29%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:National_Cancer_Institute_director_Harold_E._Varmus_(3)_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Matthew Septimus (photographer)",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2009",
+      "width": 1757,
+      "height": 2236,
+      "caption": "Harold E. Varmus, director of the US National Cancer Institute"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold%20E.%20Varmus%2001.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Harold_E._Varmus_01.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Pundit",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2025-09-20",
+      "width": 707,
+      "height": 943,
+      "caption": "Harold E. Varmus in Poland, 2025"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HD.17.092%20%2812661810755%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HD.17.092_(12661810755).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ENERGY.GOV",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "1966",
+      "width": 2502,
+      "height": 3200,
+      "caption": "A tube labelled Rous sarcoma in an apparatus for concentrating virus particles, about 1966"
     }
   ],
   "check": {

@@ -55,7 +55,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מי שלח",
@@ -158,7 +160,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3",
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s2",
@@ -503,7 +510,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m6"
+      ]
     },
     {
       "id": "s7",
@@ -571,7 +581,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m8",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s8",
@@ -1576,7 +1591,192 @@
       "date": "2026-08-20"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985%20Mexico%20Earthquake%20-%20Collapsed%20General%20Hospital.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1985_Mexico_Earthquake_-_Collapsed_General_Hospital.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "United States Geological Survey",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1985",
+      "width": 3502,
+      "height": 2392,
+      "caption": "בית החולים הכללי שקרס במקסיקו סיטי ברעידת האדמה, ספטמבר 1985"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985%20Mexico%20Earthquake%20-%20Ministry%20of%20Telecommunications%20and%20Transportation%20building.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1985_Mexico_Earthquake_-_Ministry_of_Telecommunications_and_Transportation_building.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "United States Geological Survey",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "1985",
+      "width": 1400,
+      "height": 943,
+      "caption": "קומות שקרסו וציוד הנדסי בבניין משרד התקשורת והתחבורה במקסיקו סיטי, 1985"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985%20Mexico%20Earthquake%20-%20Nuevo%20Leon%20building%202.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1985_Mexico_Earthquake_-_Nuevo_Leon_building_2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "United States Geological Survey",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1985-09-19",
+      "width": 3598,
+      "height": 2368,
+      "caption": "בניין נואבו לאון בן חמש עשרה הקומות, שחלקו קרס ברעידת האדמה, 19 בספטמבר 1985"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985%20Mexico%20Earthquake%20-%20Pina%20Suarez%20Apartment%20Complex.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1985_Mexico_Earthquake_-_Pina_Suarez_Apartment_Complex.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "United States Geological Survey",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1985",
+      "width": 1392,
+      "height": 928,
+      "caption": "מתחם הדירות פינו סוארס במקסיקו סיטי אחרי רעידת האדמה, 1985"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MexCity85quake.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:MexCity85quake.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1985-09-19",
+      "width": 3614,
+      "height": 2400,
+      "caption": "בניין בן שמונה קומות שנשבר לשניים ברעידת האדמה במקסיקו סיטי, 19 בספטמבר 1985"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paloma%20Cordero%20Nancy%20Reagan%20Mexico%20City%201985%20earthquake.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paloma_Cordero_Nancy_Reagan_Mexico_City_1985_earthquake.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mary Anne Fackelman",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "1985",
+      "width": 750,
+      "height": 500,
+      "caption": "פלומה קורדרו, השגריר ג'ון גאווין וננסי רייגן בוחנים את ההרס במקסיקו סיטי, 1985"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CONALEP%20CENTRO.%20FRENTE%20AL%20CINEMEX%20PALACIO%20CHINO.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CONALEP_CENTRO._FRENTE_AL_CINEMEX_PALACIO_CHINO.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Roberto Esquivel Sánchez",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1985",
+      "width": 1403,
+      "height": 1025,
+      "caption": "הריסות ברעידת האדמה במקסיקו סיטי, צולם באוקטובר 1985"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sismo%201985%20Ciudad%20de%20M%C3%A9xico%2021.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sismo_1985_Ciudad_de_M%C3%A9xico_21.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Roberto Esquivel Sánchez",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1985",
+      "width": 995,
+      "height": 1440,
+      "caption": "בניין שקרס ברעידת האדמה במקסיקו סיטי, אוקטובר 1985"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sismo%201985%20Ciudad%20de%20M%C3%A9xico%2035.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sismo_1985_Ciudad_de_M%C3%A9xico_35.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Roberto Esquivel Sánchez",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1985",
+      "width": 1392,
+      "height": 1020,
+      "caption": "רחוב מלא הריסות אחרי רעידת האדמה במקסיקו סיטי, אוקטובר 1985"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sismo%201985%20Ciudad%20de%20M%C3%A9xico%2029.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sismo_1985_Ciudad_de_M%C3%A9xico_29.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Roberto Esquivel Sánchez",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1985",
+      "width": 1008,
+      "height": 1440,
+      "caption": "שרידי בניין ברחוב במקסיקו סיטי אחרי רעידת האדמה, אוקטובר 1985"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

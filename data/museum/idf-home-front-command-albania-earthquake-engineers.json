@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מי",
@@ -168,7 +170,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m7"
+      ]
     },
     {
       "id": "s2",
@@ -235,7 +240,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s3",
@@ -299,7 +306,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s4",
@@ -354,7 +364,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6"
+      ]
     },
     {
       "id": "s5",
@@ -451,7 +463,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8"
+      ]
     },
     {
       "id": "s6",
@@ -621,7 +635,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s9",
@@ -686,7 +702,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     }
   ],
   "disagreements": [
@@ -1693,7 +1711,179 @@
       "date": "2020-01-23"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDF%20Aid%20Mission%20to%20Albania%2C%20December%202019.%20IV.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Albania,_December_2019._IV.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "IDF Spokesperson's Unit photographer",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2019-12-12",
+      "width": 1600,
+      "height": 1066,
+      "caption": "משלחת פיקוד העורף לרעידת האדמה באלבניה, דצמבר 2019"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilir%20Meta%20visit%20to%20Homefront%20Command%20of%20Israel.%20i.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ilir_Meta_visit_to_Homefront_Command_of_Israel._i.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "IDF Spokesperson's Unit photographer",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2020",
+      "width": 1600,
+      "height": 1068,
+      "caption": "נשיא אלבניה איליר מטה מבקר בפיקוד העורף, ינואר 2020"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terremoto%20in%20Albania%20%2849137246301%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terremoto_in_Albania_(49137246301).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dipartimento Protezione Civile from Italia",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2019-11-27",
+      "width": 1000,
+      "height": 667,
+      "caption": "מבט מהאוויר על בניינים שקרסו ברעידה בדורס, 27 בנובמבר 2019"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terremoto%20Albania%20%2849157136581%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terremoto_Albania_(49157136581).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dipartimento Protezione Civile from Italia",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2019-12-01",
+      "width": 1000,
+      "height": 667,
+      "caption": "צוות בודק נזקים בבניין בדורס, 1 בדצמבר 2019"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terremoto%20in%20Albania%20%2849131882797%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terremoto_in_Albania_(49131882797).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dipartimento Protezione Civile from Italia",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2019-11-27",
+      "width": 1000,
+      "height": 667,
+      "caption": "צוותי חיפוש והצלה בעבודה בדורס, 27 בנובמבר 2019"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2019%20earthquake%20damage%20of%20the%20Durres%20castle%20walls%20.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2019_earthquake_damage_of_the_Durres_castle_walls_.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Leeturtle",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020",
+      "width": 4000,
+      "height": 3000,
+      "caption": "נזק מרעידת 2019 לחומות המצודה בדורס"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aftershock%20locations%20Albania%202019.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aftershock_locations_Albania_2019.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mikenorton",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-12-02",
+      "width": 1498,
+      "height": 2032,
+      "caption": "מפת מוקד רעידת 2019 באלבניה ורעידות המשנה ב־20 הימים הראשונים"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terremoto%20in%20Albania%20%2849131201773%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Terremoto_in_Albania_(49131201773).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dipartimento Protezione Civile from Italia",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2019-11-27",
+      "width": 1000,
+      "height": 667,
+      "caption": "אזור קליטה עם אוהלים במגרש הספורט של דורס, 27 בנובמבר 2019"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thumana%20new%20buildings%203.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Thumana_new_buildings_3.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Albinfo",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-06-04",
+      "width": 6000,
+      "height": 4000,
+      "caption": "בניינים חדשים שנבנו בתומנה אחרי רעידת 2019, צילום מ־2022"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

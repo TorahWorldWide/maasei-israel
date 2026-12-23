@@ -263,7 +263,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s4",
@@ -329,7 +331,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s5",
@@ -417,7 +421,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6"
+      ]
     },
     {
       "id": "s6",
@@ -493,7 +499,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s7",
@@ -583,7 +591,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5",
+        "m7",
+        "m8"
+      ]
     },
     {
       "id": "s8",
@@ -707,7 +719,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m2"
       ]
     }
   ],
@@ -1674,6 +1687,156 @@
         "s9"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Richard%20Axel%20ForMemRS.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Professor_Richard_Axel_ForMemRS.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Royal Society uploader",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-07-11",
+      "width": 432,
+      "height": 648,
+      "caption": "Professor Richard Axel, elected Foreign Member of the Royal Society in 2014."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Linda%20Buck%20ForMemRS.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Linda_Buck_ForMemRS.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Royal Society uploader",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-07-10",
+      "width": 3724,
+      "height": 5586,
+      "caption": "Dr Linda Buck, who developed a method with Richard Axel to identify odorant receptors."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Axel.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Axel.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NIH",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2008",
+      "width": 383,
+      "height": 477,
+      "caption": "Richard Axel, around 2008."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olfactory%20Sensory%20Neurons%20innervating%20Olfactory%20Glomeruli.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Olfactory_Sensory_Neurons_innervating_Olfactory_Glomeruli.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Noodle brain",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-02-26",
+      "width": 2758,
+      "height": 1872,
+      "caption": "Diagram: smell neurons with the same odorant receptor converge on one glomerulus in the olfactory bulb."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OR51E2.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:OR51E2.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Michael7604",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-08-05",
+      "width": 727,
+      "height": 1008,
+      "caption": "Ribbon structure of the olfactory receptor OR51E2 with a bound propionic acid molecule."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Docking%20Theory%20of%20Olfaction.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Docking_Theory_of_Olfaction.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "KushioRibeiro",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-12-07",
+      "width": 899,
+      "height": 444,
+      "caption": "Diagram: one odorant molecule interacts weakly with several different olfactory receptors."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olfactory%20Receptor%20Mechanism.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Olfactory_Receptor_Mechanism.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eniyarobinson3",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2025-12-03",
+      "width": 960,
+      "height": 540,
+      "caption": "Diagram of the mechanism of olfactory receptor signal transduction."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray772.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray772.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Henry Vandyke Carter",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "1858",
+      "width": 400,
+      "height": 328,
+      "caption": "Old plan of the olfactory neurons from an anatomy book, before 1858."
     }
   ],
   "check": {

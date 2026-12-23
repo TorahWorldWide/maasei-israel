@@ -159,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -286,7 +288,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4"
    ]
   },
   {
@@ -619,7 +623,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1628,6 +1635,99 @@
     "s3"
    ],
    "spoken": null
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988%20Spitak%20earthquake%20-%20Collapse%20of%20Floors%2C%20Leninakan%2C%20Armenia.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1988_Spitak_earthquake_-_Collapse_of_Floors,_Leninakan,_Armenia.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.J. Langer. U.S. Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2012-08-26",
+   "width": 1000,
+   "height": 667,
+   "caption": "קומות שקרסו בלנינקן, ארמניה, אחרי רעידת האדמה בספיטאק בדצמבר 1988"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988%20Spitak%20earthquake%20-%20Partial%20Collapse%20of%20Masonry%20Building%2C%20Spitak%2C%20Armenia.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1988_Spitak_earthquake_-_Partial_Collapse_of_Masonry_Building,_Spitak,_Armenia.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.J. Langer. U.S. Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2012-12-05",
+   "width": 1000,
+   "height": 667,
+   "caption": "בניין אבן שקרס בחלקו בעיר ספיטאק, ארמניה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RIAN%20archive%208968%20Rescue%20squad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_8968_Rescue_squad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Makarov / Александр Макаров",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1988",
+   "width": 716,
+   "height": 1024,
+   "caption": "מחלץ צרפתי וכלב מחפשים אנשים מתחת להריסות, 11 בדצמבר 1988"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Independence%20Square%2C%20Gyumri.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Independence_Square,_Gyumri.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rita Willaert from Belgium",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-09-08",
+   "width": 3236,
+   "height": 2157,
+   "caption": "כיכר העצמאות במרכז גיומרי, 2008"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyumri-panoramica.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gyumri-panoramica.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AndyHM",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-17",
+   "width": 1080,
+   "height": 641,
+   "caption": "מבט פנורמי על העיר גיומרי"
   }
  ],
  "check": {

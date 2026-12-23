@@ -211,7 +211,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m8"
+      ]
     },
     {
       "id": "s3",
@@ -260,7 +263,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m12"
+      ]
     },
     {
       "id": "s4",
@@ -340,7 +345,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m13"
+      ]
     },
     {
       "id": "s5",
@@ -409,7 +416,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m11"
       ]
     },
     {
@@ -757,7 +765,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s10",
@@ -1819,6 +1831,158 @@
         "s7"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alvin%20E.%20Roth%203%202012.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alvin_E._Roth_3_2012.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-12-07",
+      "width": 3744,
+      "height": 3744,
+      "caption": "Alvin E. Roth, winner of the 2012 Nobel Prize in Economics."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tayur-Roth-WH-16.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Tayur-Roth-WH-16.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ApolloBonaDea",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-06-13",
+      "width": 640,
+      "height": 480,
+      "caption": "Tayur with Alvin E. Roth at the 2016 White House Summit on Organ Donation."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Roth%2C%20Sydney%20Ideas%20lecture%202012b.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Al_Roth,_Sydney_Ideas_lecture_2012b.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Newtown grafitti",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-07-10",
+      "width": 1200,
+      "height": 900,
+      "caption": "Al Roth lecturing at the University of Sydney in 2012, with Colm Harmon at left."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alvin%20E.%20Roth%202%202012.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Alvin_E._Roth_2_2012.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-12-07",
+      "width": 3241,
+      "height": 3241,
+      "caption": "Alvin E. Roth, 2012 Nobel laureate in economics, at a table with his name plate, December 2012."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%20winners%202012.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_winners_2012.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-12-07",
+      "width": 3118,
+      "height": 1559,
+      "caption": "The 2012 Nobel laureates during the ceremony, among them Alvin E. Roth."
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Roth%2C%20Sydney%20Ideas%20lecture%202012.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Al_Roth,_Sydney_Ideas_lecture_2012.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Newtown grafitti",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-07-10",
+      "width": 900,
+      "height": 1200,
+      "caption": "Al Roth at a Sydney Ideas lecture, 2012."
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidney%20Transplant.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kidney_Transplant.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-11-10",
+      "width": 1200,
+      "height": 1200,
+      "caption": "Illustration of a kidney transplant, with the new kidney beside the damaged ones."
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kidney%20for%20transplant%20from%20live%20donor.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kidney_for_transplant_from_live_donor.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Rmarlin",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-18",
+      "width": 2560,
+      "height": 1920,
+      "caption": "A kidney removed from a living donor for transplant, 18 June 2019."
     }
   ],
   "check": {

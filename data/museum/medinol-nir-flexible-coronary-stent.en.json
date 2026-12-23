@@ -146,7 +146,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s2",
@@ -377,7 +379,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s5",
@@ -421,7 +427,10 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m4",
+        "m5",
+        "m6"
       ]
     },
     {
@@ -2004,6 +2013,138 @@
         "s9"
       ],
       "spoken": null
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PTCA%20stent%20NIH.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:PTCA_stent_NIH.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "en:National Institutes of Health",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "2006",
+      "width": 390,
+      "height": 592,
+      "caption": "Diagram of coronary angioplasty and stent placement."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200034%20Angioplasty%20Stent%2001.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0034_Angioplasty_Stent_01.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2014-05-28",
+      "width": 1024,
+      "height": 768,
+      "caption": "Illustration of a stent inside a coronary artery."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3D%20Medical%20Animation%20Percutaneous%20coronary%20intervention.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Percutaneous_coronary_intervention.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "https://www.scientificanimations.com/wiki-images",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-06-24",
+      "width": 1920,
+      "height": 1080,
+      "caption": "3D medical animation still of a percutaneous coronary intervention."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cobalt%20Chromium%20Coronary%20Stent.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cobalt_Chromium_Coronary_Stent.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "ETTon",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-03-10",
+      "width": 1500,
+      "height": 1500,
+      "caption": "Illustration of a coronary stent inserted and expanded in an artery."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coronary%20stenting%20conducted%20on%20a%20patient.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coronary_stenting_conducted_on_a_patient.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "WakeMed Heart & Vascular",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2021-12-07",
+      "width": 1202,
+      "height": 718,
+      "caption": "Coronary stenting being performed on a patient."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ha1.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ha1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bleiglass",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2006-07-31",
+      "width": 573,
+      "height": 402,
+      "caption": "Coronary angiogram showing the left main coronary artery and its branches."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FInal%20result%20after%20angioplasty%20and%20stent%20placement.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FInal_result_after_angioplasty_and_stent_placement.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "6129bm",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-07-29",
+      "width": 512,
+      "height": 512,
+      "caption": "Angiogram after angioplasty and stent placement, showing restored coronary flow."
     }
   ],
   "check": {

@@ -248,7 +248,8 @@
         ]
       ],
       "media": [
-        "m4"
+        "m4",
+        "m6"
       ]
     },
     {
@@ -311,7 +312,8 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m5"
       ]
     },
     {
@@ -1740,6 +1742,43 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון בשם \"השימוש האפשרי באומידוביסל בהשתלת תאי גזע\", מתוך ערוץ היוטיוב של כתב העת הווידאו להמטולוגיה VJHemOnc.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicotinamide-from-xtal-2011-Mercury-3D-sf.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nicotinamide-from-xtal-2011-Mercury-3D-sf.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ben Mills",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2012-04-04",
+      "width": 2000,
+      "height": 1645,
+      "caption": "מודל של מולקולת הניקוטינאמיד, כפי שהיא נמצאת בגביש"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detached%20Umbilical%20Cord.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Detached_Umbilical_Cord.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Greg G",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2011-12-17",
+      "width": 3099,
+      "height": 2066,
+      "caption": "חבל טבור מנותק, מקור דם הטבור ותאי הגזע שבו"
     }
   ],
   "check": {

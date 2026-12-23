@@ -243,7 +243,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -286,7 +291,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7"
    ]
   },
   {
@@ -336,7 +342,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ]
   },
   {
@@ -482,7 +489,8 @@
    ],
    "media": [
     "m1",
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -1816,6 +1824,136 @@
     "s8"
    ],
    "spoken": null
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RMSt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RMSt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kupal123",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2018-12-19",
+   "width": 460,
+   "height": 614,
+   "caption": "Ralph Steinman, professor of medicine at Rockefeller University."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendritic%20cell%20revealed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dendritic_cell_revealed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Institutes of Health (NIH)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2010-08-11",
+   "width": 3000,
+   "height": 2250,
+   "caption": "Artistic rendering of the surface of a human dendritic cell."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendritic%20cell.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dendritic_cell.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Judith Behnsen, Priyanka Narang, Mike Hasenberg, Frank Gunzer, Ursula Bilitewski, Nina Klippel, Manfred Rohde, Matthias Brock, Axel A. Brakhage, Matthias Gunzer",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007-02-02",
+   "width": 580,
+   "height": 483,
+   "caption": "A dendritic cell dragging a fungal spore, a still from a research video."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dendritic%20cells.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dendritic_cells.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Haymanj",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1818,
+   "height": 1228,
+   "caption": "Skin section with many dendritic (Langerhans) cells in the epidermis."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Rockefeller%20University%2C%20York%20Avenue%20NYC.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Rockefeller_University,_York_Avenue_NYC.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-12-28",
+   "width": 3400,
+   "height": 2267,
+   "caption": "The gates of The Rockefeller University on York Avenue, New York City."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Founder%27s%20Hall%20-%20Rockefeller%20University%20%2851923307414%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_-_Rockefeller_University_(51923307414).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ajay_suresh",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022",
+   "width": 4424,
+   "height": 3318,
+   "caption": "Founder's Hall at Rockefeller University, 2022."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockefeller%20University%20Campus%20aerial%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rockefeller_University_Campus_aerial_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rafael Viñoly Architects",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2021-12-16",
+   "width": 2000,
+   "height": 1000,
+   "caption": "Aerial view of the Rockefeller University campus."
   }
  ],
  "check": {

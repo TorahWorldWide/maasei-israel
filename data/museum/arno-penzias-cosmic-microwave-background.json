@@ -389,7 +389,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m13"
+      ]
     },
     {
       "id": "s6",
@@ -456,7 +459,10 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m3",
+        "m6",
+        "m7"
       ]
     },
     {
@@ -561,7 +567,12 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m8",
+        "m9",
+        "m10",
+        "m11",
+        "m12"
       ]
     },
     {
@@ -619,7 +630,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s10",
@@ -703,7 +716,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m14"
+      ]
     }
   ],
   "disagreements": [
@@ -1686,6 +1701,229 @@
       "spoken": null,
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
       "caption": "סרטון בשם \"גילוי קרינת הרקע הקוסמית עם רוברט וילסון\" של המרכז לאסטרופיזיקה של הרווארד וסמיתסוניאן, בערוץ אוניברסיטת הרווארד."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bell%20Labs%20Horn%20Antenna%20Crawford%20Hill%20NJ.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bell_Labs_Horn_Antenna_Crawford_Hill_NJ.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fabioj",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007",
+      "width": 1600,
+      "height": 1200,
+      "caption": "אנטנת הצופר בהולמדל, ניו ג'רזי, שבה גילו פנזיאס ווילסון את קרינת הרקע"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Horn%20Antenna-in%20Holmdel%2C%20New%20Jersey%20-%20restoration1.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey_-_restoration1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA, restored by Bammesk",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1962",
+      "width": 2793,
+      "height": 2197,
+      "caption": "אנטנת הצופר של מעבדות בל בהולמדל, ניו ג'רזי, 1962"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/32.%20Tagung%201982%20Physiker%3B%20Beim%20Studentenabend%20Arno%20A.%20Penzias%20-%20W134Nr.119142%20-%20Willy%20Pragher%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:32._Tagung_1982_Physiker;_Beim_Studentenabend_Arno_A._Penzias_-_W134Nr.119142_-_Willy_Pragher_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 3.0 de",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "date": "1982",
+      "width": 257,
+      "height": 388,
+      "caption": "ארנו פנזיאס בערב סטודנטים בכנס פיזיקאים, 1982"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20W.%20Wilson.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Robert_W._Wilson.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Samtxts",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-12-15",
+      "width": 1152,
+      "height": 2048,
+      "caption": "רוברט וודרו וילסון במעבדות AT&T בניו ג'רזי, 2023"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holmdel%20Horn%20Antenna%20Full%20View.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Holmdel_Horn_Antenna_Full_View.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Erik Dunham",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012",
+      "width": 3000,
+      "height": 4000,
+      "caption": "אנטנת הצופר בהולמדל, שבה התגלתה קרינת הרקע הקוסמית, 2012"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/202029-New-History%20v3%203200.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:202029-New-History_v3_3200.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2024-10-10",
+      "width": 3194,
+      "height": 3090,
+      "caption": "תצפיות בקרינת הרקע לאורך השנים, מפנזיאס ווילסון ועד לוויין פלאנק"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic%20Microwave%20Background%20%28CMB%29.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ESA and the Planck Collaboration",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2023",
+      "width": 2649,
+      "height": 1325,
+      "caption": "מפת קרינת הרקע הקוסמית של לוויין פלאנק"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WMAP%202012.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:WMAP_2012.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA / WMAP Science Team",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2012-12-21",
+      "width": 4096,
+      "height": 2048,
+      "caption": "מפת השמיים במיקרוגל מתשע שנות נתונים של לוויין WMAP"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cobe-cosmic-background-radiation.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cobe-cosmic-background-radiation.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "The COBE datasets were developed by the NASA Goddard Space Flight Center under the guidance of the COBE Science Working Group .",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "1990",
+      "width": 1152,
+      "height": 1728,
+      "caption": "מפות טמפרטורה של קרינת הרקע כפי שמדד לוויין COBE"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosmic%20History%20020622%20b.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cosmic_History_020622_b.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NASA / WMAP Science Team",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2010",
+      "width": 1623,
+      "height": 1217,
+      "caption": "תרשים של תולדות היקום, ובו האור שנפלט 380 אלף שנה אחרי המפץ הגדול"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crawford%20Horn%20Antenna%20Memorial.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Crawford_Horn_Antenna_Memorial.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fabioj",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007",
+      "width": 640,
+      "height": 480,
+      "caption": "לוח לזכר ארתור קרופורד, שבהנהגתו נבנתה אנטנת הצופר"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Save%20Crawford%20Hill%20and%20the%20Horn%20Antenna%20sign%20on%20Holmdel%20Road.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Save_Crawford_Hill_and_the_Horn_Antenna_sign_on_Holmdel_Road.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jonathan Schilling",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-06-03",
+      "width": 4032,
+      "height": 3024,
+      "caption": "שלט ליד הולמדל הקורא לשמור על גבעת קרופורד ועל אנטנת הצופר, 2023"
     }
   ],
   "check": {

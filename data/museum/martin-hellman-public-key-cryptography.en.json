@@ -270,7 +270,9 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m7",
+        "m8"
       ]
     },
     {
@@ -335,7 +337,10 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m5",
+        "m6",
+        "m10"
       ]
     },
     {
@@ -462,7 +467,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s7",
@@ -709,7 +716,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     }
   ],
   "disagreements": [
@@ -1670,6 +1679,138 @@
         "s9"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cryptographers-2008.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cryptographers-2008.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dan Spisak",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-04-08",
+      "width": 2592,
+      "height": 1944,
+      "caption": "Cryptographers panel at RSA 2008, including Whitfield Diffie and Martin Hellman."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diffie-Hellman%20Key%20Exchange.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Diffie-Hellman_Key_Exchange.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dav-FL-IN-AZ-id",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-10-12",
+      "width": 500,
+      "height": 665,
+      "caption": "Illustration of the Diffie Hellman key exchange using mixed paint colours."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diffie-Hellman-Schl%C3%BCsselaustausch.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Diffie-Hellman-Schl%C3%BCsselaustausch.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "de:Benutzer:Stern",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "2006-07-07",
+      "width": 1000,
+      "height": 600,
+      "caption": "Diagram of the Diffie Hellman key exchange between two parties."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whit%20Diffie%20at%20CFP%202007.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Whit_Diffie_at_CFP_2007.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Simon Law from Montréal, QC, Canada",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2007-05-01",
+      "width": 1793,
+      "height": 1974,
+      "caption": "Whitfield Diffie at the 2007 Computers, Freedom, and Privacy conference."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitfield%20Diffie%20Royal%20Society.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Whitfield_Diffie_Royal_Society.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Duncan.Hull",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-07-14",
+      "width": 648,
+      "height": 972,
+      "caption": "Whitfield Diffie, one of the pioneers of public-key cryptography."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20Merkle.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ralph_Merkle.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "david.orban",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2007-09-08",
+      "width": 450,
+      "height": 430,
+      "caption": "Ralph Merkle at the Singularity Summit, 2007."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mathematics%20%28cryptography%29%20on%20a%20blackboard.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "David Malone",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2017-02-27",
+      "width": 3264,
+      "height": 2448,
+      "caption": "A blackboard with the mathematics of the Diffie Hellman key exchange in chalk."
     }
   ],
   "check": {

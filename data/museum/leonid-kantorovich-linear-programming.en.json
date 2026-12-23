@@ -244,7 +244,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -312,7 +313,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -362,7 +365,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -521,7 +526,10 @@
    "disagreements": [
     "d3"
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -662,7 +670,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -698,7 +707,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1617,6 +1632,209 @@
    "spoken": null,
    "licence": "YouTube, embedded only (standard YouTube licence)",
    "caption": "A Russian video titled \"Nobel Nearby. Leonid Kantorovich: the theory of optimal allocation of resources\", on the official channel of the Plekhanov Russian University of Economics."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kantorovich%20%28Petrov-Vodkin%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kantorovich_(Petrov-Vodkin).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kuzma Petrov-Vodkin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938",
+   "width": 400,
+   "height": 550,
+   "caption": "Portrait of Leonid Kantorovich by Kuzma Petrov-Vodkin, 1938."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonid%20Kantorovich%201975.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_1975.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Андрей Богданов (Andrei-bogdanoff yandex.ru)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1975",
+   "width": 520,
+   "height": 670,
+   "caption": "Nobel laureate Leonid Kantorovich, 1975."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonid%20Kantorovich%201976.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_1976.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Андрей Богданов (Andrei-bogdanoff yandex.ru)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1976",
+   "width": 745,
+   "height": 630,
+   "caption": "Leonid Kantorovich outdoors, 1976."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linear%20programming%20example%20graph.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Linear_programming_example_graph.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:User:Jacj",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2005",
+   "width": 406,
+   "height": 371,
+   "caption": "Diagram: linear constraints on two variables produce a feasible region."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linear%20programming%20polytope.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Linear_programming_polytope.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sdo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2007-03-04",
+   "width": 699,
+   "height": 692,
+   "caption": "Diagram of a linear programming polytope."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20B.%20Dantzig%20at%20National%20Medal%20of%20Science%20Awards%20Ceremony%2C%201976%202.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_B._Dantzig_at_National_Medal_of_Science_Awards_Ceremony,_1976_2.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "White House Photographic Office (WHPO) - Fitz-Patrick",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1976-10-18",
+   "width": 1276,
+   "height": 1837,
+   "caption": "Gerald Ford presents George B. Dantzig with the National Medal of Science, 1976."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20B%20Dantzig%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_B_Dantzig_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 440,
+   "height": 527,
+   "caption": "George B. Dantzig, around 1936."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979%20Nobelpreistr%C3%A4gertagung%20Physik%3B%20Gruppen%20in%20der%20Sporthalle-%20Leonid%20V.%20Kantorovich%2C%20Frau%20Kantorovich%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20113917.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik;_Gruppen_in_der_Sporthalle-_Leonid_V._Kantorovich,_Frau_Kantorovich_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113917.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1979",
+   "width": 1097,
+   "height": 723,
+   "caption": "Leonid Kantorovich and his wife at a Nobel laureates meeting, 1979."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979%20Nobelpreistr%C3%A4gertagung%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck%20%2826.6.79%29-%20Leonid%20V.%20Kantorovich%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20113936c.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck_(26.6.79)-_Leonid_V._Kantorovich_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113936c.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1979",
+   "width": 723,
+   "height": 1100,
+   "caption": "Leonid Kantorovich at a Bavarian breakfast during a Nobel laureates meeting, 1979."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979%20Nobelpreistr%C3%A4gertagung%20Physik%3B%20Verabschiedung%20der%20Preistr%C3%A4ger-%20Leonid%20V.%20Kantorovich%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20113970a.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik;_Verabschiedung_der_Preistr%C3%A4ger-_Leonid_V._Kantorovich_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113970a.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1979",
+   "width": 725,
+   "height": 1100,
+   "caption": "Leonid Kantorovich at the farewell of laureates at a Nobel laureates meeting, 1979."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonid%20Kantorovich%20Novod%2010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_Novod_10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stasa16",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1450,
+   "height": 1338,
+   "caption": "Leonid Kantorovich's monument at Novodevichy Cemetery."
   }
  ],
  "check": {

@@ -55,7 +55,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -269,7 +271,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -350,7 +354,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s5",
@@ -412,7 +419,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m8"
+      ]
     },
     {
       "id": "s6",
@@ -503,7 +513,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s7",
@@ -574,7 +586,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6"
+      ]
     },
     {
       "id": "s8",
@@ -699,7 +713,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1569,7 +1585,159 @@
       "date": "2012-01-12"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/37.%20Tagung%201987%20Mediziner%20Daniel%20Nathans%20l%C3%A4chelnd%20-%20W134Nr.125411c%20-%20Willy%20Pragher%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:37._Tagung_1987_Mediziner_Daniel_Nathans_l%C3%A4chelnd_-_W134Nr.125411c_-_Willy_Pragher_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 3.0 de",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "date": "1987",
+      "width": 498,
+      "height": 658,
+      "caption": "Daniel Nathans at a medical conference, 1987."
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamilton%20Smith%2C%202.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hamilton_Smith,_2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jane Gitschier",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2012",
+      "width": 1299,
+      "height": 1732,
+      "caption": "Hamilton Smith at his desk, 2012."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sv40%28virus%29.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sv40(virus).png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Julija Hmeljak and Andrej Cör",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2009",
+      "width": 514,
+      "height": 348,
+      "caption": "Polyomavirus SV40 seen in a transmission electron micrograph."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Symian%20virus.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Symian_virus.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Phoebus87 at English Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007",
+      "width": 996,
+      "height": 687,
+      "caption": "Structure of Simian virus 40, drawn from crystallographic data (PDB 1SVA)."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HD.17.022%20%2811949587665%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HD.17.022_(11949587665).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ENERGY.GOV",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "2014-01-14",
+      "width": 3200,
+      "height": 2523,
+      "caption": "T antigen protein rings on the DNA of the tumor virus SV40, at its origin of replication."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/XBio%20illustration%20%E2%80%93%20Restriction%20Enzyme.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Restriction_Enzyme.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "explorebiology",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-06-27",
+      "width": 1800,
+      "height": 1200,
+      "caption": "Illustration of a restriction enzyme cutting DNA at a specific sequence."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GelDoc%20DNA%20gel%20electrophoresis%20photograph%20stained%20with%20ethidium%20bromide%2003.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:GelDoc_DNA_gel_electrophoresis_photograph_stained_with_ethidium_bromide_03.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Sgroey",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2004-01-01",
+      "width": 737,
+      "height": 1045,
+      "caption": "DNA bands separated by gel electrophoresis and stained with ethidium bromide."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agarose%20gel%20electrophoresis%20in%20UV%20light.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Agarose_gel_electrophoresis_in_UV_light.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "YTEDG72.k",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2021-11-29",
+      "width": 3024,
+      "height": 4032,
+      "caption": "An agarose gel of DNA under ultraviolet light, 2021."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

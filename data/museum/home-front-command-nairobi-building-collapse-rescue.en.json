@@ -63,7 +63,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Building collapse",
@@ -224,7 +226,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s3",
@@ -1738,7 +1742,27 @@
       "kind": "news"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20view%20of%20Nairobi%20from%20the%20Kenyatta%20International%20Conference%20Centre.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_view_of_Nairobi_from_the_Kenyatta_International_Conference_Centre.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bobokine",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2008",
+      "width": 2304,
+      "height": 1728,
+      "caption": "A view of Nairobi from the Kenyatta International Conference Centre, 2008."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

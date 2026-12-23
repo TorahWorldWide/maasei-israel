@@ -187,7 +187,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6"
+      ]
     },
     {
       "id": "s2",
@@ -296,7 +298,8 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m5"
       ]
     },
     {
@@ -456,7 +459,8 @@
       ],
       "media": [
         "m1",
-        "m3"
+        "m3",
+        "m7"
       ]
     },
     {
@@ -690,7 +694,8 @@
         ]
       ],
       "media": [
-        "m3"
+        "m3",
+        "m8"
       ]
     },
     {
@@ -1679,6 +1684,80 @@
         "s8"
       ],
       "spoken": null
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeffrey%20Friedman%20Royal%20Society.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeffrey_Friedman_Royal_Society.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Duncan.Hull",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-07-13",
+      "width": 576,
+      "height": 864,
+      "caption": "ג'פרי פרידמן, גנטיקאי מולקולרי באוניברסיטת רוקפלר, 2018"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fatmouse.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fatmouse.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The original uploader was Bigplankton at English Wikipedia . Later versions were uploaded by Sunholm at en.wikipedia .",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "width": 640,
+      "height": 435,
+      "caption": "שני עכברים, ולעכבר שמשמאל יש הרבה יותר שומן"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leptin.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Leptin.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Vossman",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007-07-06",
+      "width": 928,
+      "height": 726,
+      "caption": "המבנה המרחבי של ההורמון לפטין"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Classic%20leptin%E2%80%93melanocortin%20model.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Classic_leptin%E2%80%93melanocortin_model.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Olivier Lavoie, Natalie Jane Michael, Alexandre Caron",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023",
+      "width": 2128,
+      "height": 3029,
+      "caption": "תרשים: לפטין מתאי השומן מגיע במחזור הדם אל תאי העצב במוח"
     }
   ],
   "check": {

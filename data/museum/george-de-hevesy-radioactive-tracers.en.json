@@ -183,7 +183,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s2",
@@ -269,7 +271,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m4"
       ]
     },
     {
@@ -520,7 +523,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s6",
@@ -718,7 +723,8 @@
       ],
       "media": [
         "m2",
-        "m3"
+        "m3",
+        "m6"
       ]
     }
   ],
@@ -1745,6 +1751,79 @@
         "s8"
       ],
       "spoken": "da"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20de%20Hevesy.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:George_de_Hevesy.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1913",
+      "width": 816,
+      "height": 1113,
+      "caption": "George de Hevesy, around 1913."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georg%20und%20Pia%20von%20Hevesy%20Stolpersteine.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Georg_und_Pia_von_Hevesy_Stolpersteine.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mario-WL",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-07-19",
+      "width": 2812,
+      "height": 1582,
+      "caption": "Stolpersteine for Georg and Pia von Hevesy at Rosastrasse 21 in Freiburg."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HD.6D.758%20%2813471503475%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HD.6D.758_(13471503475).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ENERGY.GOV",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "1949",
+      "width": 2589,
+      "height": 3200,
+      "caption": "Illustration of radioactive carbon used as a tracer in a growing plant, around 1949."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hevesy%20Gy%C3%B6rgy%20s%C3%ADrja.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hevesy_Gy%C3%B6rgy_s%C3%ADrja.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dr Varga József",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 600,
+      "height": 800,
+      "caption": "The grave of George de Hevesy in Kerepesi Cemetery, Budapest."
     }
   ],
   "check": {

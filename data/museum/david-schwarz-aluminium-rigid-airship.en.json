@@ -350,7 +350,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -531,7 +533,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m4",
+    "m5",
+    "m8"
    ]
   },
   {
@@ -603,7 +608,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -659,7 +666,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1699,6 +1708,116 @@
    "spoken": null,
    "licence": "YouTube, embedded only (standard YouTube licence)",
    "caption": "A segment titled \"David Schwarz is born\" from the programme \"TV kalendar\" of Croatian public television (HRT)."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steerable%20airship.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steerable_airship.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hrvatska enciklopedija",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-16",
+   "width": 960,
+   "height": 497,
+   "caption": "The metal-framed steerable airship designed by David Schwarz, floating above a crowd"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarz%20balloon%20after%20the%20accident%2C%20Airship%20past%20n%20present%20InternetArchive.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schwarz_balloon_after_the_accident,_Airship_past_n_present_InternetArchive.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1897-11-03",
+   "width": 1059,
+   "height": 543,
+   "caption": "Schwarz's aluminium airship after its crash, 3 November 1897"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Az%20els%C5%91%20szil%C3%A1rd%20burkolat%C3%BA%20l%C3%A9ghaj%C3%B3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Az_els%C5%91_szil%C3%A1rd_burkolat%C3%BA_l%C3%A9ghaj%C3%B3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1894",
+   "width": 459,
+   "height": 265,
+   "caption": "David Schwarz's cylindrical airship with its conical nose"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20gondola%20r%C3%B6gz%C3%ADt%C3%A9se.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_gondola_r%C3%B6gz%C3%ADt%C3%A9se.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1897",
+   "width": 300,
+   "height": 257,
+   "caption": "Fastening the gondola to David Schwarz's airship"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirigeable%20alu%20de%20Schwarz%2C%20Lecornu%20Gallica%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dirigeable_alu_de_Schwarz,_Lecornu_Gallica_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Louis LECORNU.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1903",
+   "width": 1357,
+   "height": 891,
+   "caption": "Drawing of Schwarz's aluminium airship, from a 1903 book by Joseph Lecornu"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20of%20Hungary%20-%201948%20-%20Colnect%20191910%20-%20Graf%20Zeppelin%20-%20David%20Schwarz%20dirigible%20airship.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Hungary_-_1948_-_Colnect_191910_-_Graf_Zeppelin_-_David_Schwarz_dirigible_airship.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Post of Hungary",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "date": "1948",
+   "width": 456,
+   "height": 329,
+   "caption": "A 1948 Hungarian airmail stamp showing David Schwarz, Zeppelin and airships"
   }
  ],
  "check": {

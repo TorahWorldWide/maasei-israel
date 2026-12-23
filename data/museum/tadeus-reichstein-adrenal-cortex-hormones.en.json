@@ -60,7 +60,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -169,7 +171,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -344,7 +349,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -378,7 +386,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -420,7 +430,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -470,7 +482,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -1112,7 +1126,120 @@
    "date": "2007"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thadeus%20Reichstein%20ETH-Bib%20Portr%2010137.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thadeus_Reichstein_ETH-Bib_Portr_10137.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ETH Zürich",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2479,
+   "height": 3476,
+   "caption": "Portrait of Tadeus Reichstein"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basel%202012-10-02%20Mattes%20%2882%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basel_2012-10-02_Mattes_(82).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Mattes",
+   "licence": "CC BY 2.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+   "date": "2012",
+   "width": 3000,
+   "height": 2500,
+   "caption": "Memorial plaque to Tadeus Reichstein on the house at Totengässlein 8, Basel"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tablica%20tadeusza%20Reichsteina%20we%20W%C5%82oc%C5%82awku.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tablica_tadeusza_Reichsteina_we_W%C5%82oc%C5%82awku.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kustoszka",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-03-21",
+   "width": 837,
+   "height": 911,
+   "caption": "Memorial plaque to Tadeus Reichstein in Wloclawek"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cortisone%203D%20ball.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cortisone_3D_ball.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jynto ( talk )",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-06-26",
+   "width": 2000,
+   "height": 1493,
+   "caption": "Ball-and-stick model of the cortisone molecule"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cortisone%20structure.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cortisone_structure.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edgar181",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2007-10-18",
+   "width": 1165,
+   "height": 914,
+   "caption": "The chemical structure of cortisone"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip%20Showalter%20Hench.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Philip_Showalter_Hench.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1950",
+   "width": 280,
+   "height": 396,
+   "caption": "Philip Showalter Hench"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

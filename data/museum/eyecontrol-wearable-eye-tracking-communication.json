@@ -277,7 +277,9 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m2",
+        "m6"
       ]
     },
     {
@@ -387,7 +389,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s6",
@@ -1603,6 +1609,100 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון של משרד החוץ על מכשיר איי-קונטרול כטכנולוגיה ישראלית משנת חיים, מתוך ערוץ היוטיוב הרשמי של מדינת ישראל (יולי 2017).",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Using%20a%20head%20mounted%20laser%20to%20point%20to%20a%20communication%20board.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Using_a_head_mounted_laser_to_point_to_a_communication_board.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fezcat",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2009-03-31",
+      "width": 609,
+      "height": 480,
+      "caption": "חולה טרשת אמיוטרופית צידית מצביע בלייזר על לוח תקשורת, ואשתו מקריאה"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eyetracker1.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eyetracker1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Joabro17 at English Wikipedia",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "2007",
+      "width": 300,
+      "height": 292,
+      "caption": "עוקב עיניים עם מצלמה המותקן על הראש"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Visible%20light%20eye-tracking%20algorithm.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Visible_light_eye-tracking_algorithm.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Z22 . Derivative work of the above file created by Björn Markmann.",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2015-03-09",
+      "width": 606,
+      "height": 399,
+      "caption": "אלגוריתם למעקב עיניים: מרכז הקשתית, ההחזר והכיוון שמחושב מהם"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EYE-SYNC%20eye-tracking%20analyzer.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:EYE-SYNC_eye-tracking_analyzer.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Z22",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-02-16",
+      "width": 3264,
+      "height": 2448,
+      "caption": "מכשיר למעקב עיניים עם נורית ומצלמה לכל עין, 2015"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ALS%20Affected%20neurons%20and%20muscles.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ALS_Affected_neurons_and_muscles.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "PaulWicks",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-04-14",
+      "width": 4520,
+      "height": 4011,
+      "caption": "תרשים של העצבים והשרירים שטרשת אמיוטרופית צידית פוגעת בהם"
     }
   ],
   "check": {

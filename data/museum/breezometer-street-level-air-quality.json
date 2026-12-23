@@ -307,7 +307,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s4",
@@ -1649,6 +1652,44 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון של בריזומטר על השאלה עד כמה מדויק מדד איכות האוויר של החברה, מתוך ערוץ היוטיוב של החברה עצמה.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20City%20-%20Churchill%20Square%20-%20Air%20pollution%20measuring%20station.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Churchill_Square_-_Air_pollution_measuring_station.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Cayambe",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-15",
+      "width": 7169,
+      "height": 4632,
+      "caption": "תחנה אוטומטית לניטור זיהום אוויר בכיכר צ'רצ'יל בעיר לוקסמבורג, 2018"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh%20air%20quality%20measurement%20station%20dsc06786.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Edinburgh_air_quality_measurement_station_dsc06786.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "David Monniaux",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2005",
+      "width": 2592,
+      "height": 1944,
+      "caption": "תחנה למדידת איכות האוויר באדינבורו, סקוטלנד, 2005"
     }
   ],
   "check": {

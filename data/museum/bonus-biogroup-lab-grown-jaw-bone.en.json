@@ -221,7 +221,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m5",
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s3",
@@ -1543,6 +1548,81 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A video titled \"BONUS BIOGROUP LTD\", from the company's own YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200072%20Autograft.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0072_Autograft.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2013-12-03",
+      "width": 768,
+      "height": 1024,
+      "caption": "Medical illustration of an autograft, bone taken from the patient's own body."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Extraction%20socket%20with%20bone%20graft%20and%20barrier%20membrane.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Extraction_socket_with_bone_graft_and_barrier_membrane.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ian Furst",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-06-09",
+      "width": 4272,
+      "height": 2848,
+      "caption": "A tooth extraction socket packed with bone graft and a secured membrane."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anterior%20iliac%20crest%20graft%20location.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Anterior_iliac_crest_graft_location.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Plastische Anatomie des menschlichen Körpers für Künstler und freunde der kunst von Dr. Julius Kollmann o. ö. professor der anatomie zu Basel, Mit menreren hund",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1910",
+      "width": 1410,
+      "height": 1657,
+      "caption": "A 1910 illustration marking where bone graft is harvested from the front of the hip crest."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200096%20BoneGraft.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0096_BoneGraft.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2013-11-25",
+      "width": 768,
+      "height": 1024,
+      "caption": "Medical illustration of a bone graft."
     }
   ],
   "check": {

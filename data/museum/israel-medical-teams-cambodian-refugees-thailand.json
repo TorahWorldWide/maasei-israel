@@ -50,7 +50,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "יוזם המגבית",
@@ -145,7 +147,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -194,7 +199,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s3",
@@ -370,7 +377,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s6",
@@ -458,7 +467,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s8",
@@ -508,7 +519,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s9",
@@ -559,7 +573,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m9"
+      ]
     }
   ],
   "disagreements": [
@@ -1333,7 +1350,177 @@
       "date": "2015-02-18"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abie%20Nathan1961.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Abie_Nathan1961.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Hans Pinn",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1961",
+      "width": 2024,
+      "height": 2393,
+      "caption": "אייבי נתן, פעיל השלום הישראלי, 1961"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wim%20Kools%20KID%202.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Wim_Kools_KID_2.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Patrick.Kools",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "1979-12-01",
+      "width": 833,
+      "height": 1125,
+      "caption": "המנתח וים קולס מחדיר עירוי לתינוק במחנה חאו אי דאנג, דצמבר 1979"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khao%20I%20Dang%20gate.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Khao_I_Dang_gate.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Cameron Macauley / Cmacauley at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1984",
+      "width": 2932,
+      "height": 1981,
+      "caption": "הכניסה למחנה הפליטים חאו אי דאנג בגבול תאילנד, מאי 1984"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Houses%20in%20Nong%20Samet.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Houses_in_Nong_Samet.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Cmacauley ( talk ) 17:35, 15 March 2010 (UTC)",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1984",
+      "width": 1468,
+      "height": 936,
+      "caption": "בתים במחנה הפליטים נונג סאמט, מאי 1984"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abie%20Nathan%20donated%20several%20TV%20sets%20to%20the%20canteens%20run%20by%20the%20IDF%20Welfare%20organizaion%2C%20the%20Aguda%20Lemaan%20HaHayal%20%28FL62778919%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Abie_Nathan_donated_several_TV_sets_to_the_canteens_run_by_the_IDF_Welfare_organizaion,_the_Aguda_Lemaan_HaHayal_(FL62778919).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "IPPA photographer",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1979",
+      "width": 3344,
+      "height": 2023,
+      "caption": "אייבי נתן תורם מכשירי טלוויזיה למועדוני האגודה למען החייל, 1979"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abie%20Nathan%20op%20zijn%20schip%20naast%20de%20tekst%20Peace%20Ship%20Fund%2C%20Bestanddeelnr%20922-6413.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Abie_Nathan_op_zijn_schip_naast_de_tekst_Peace_Ship_Fund,_Bestanddeelnr_922-6413.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Anefo",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "1969-07-18",
+      "width": 3682,
+      "height": 2434,
+      "caption": "אייבי נתן על ספינתו ליד הכיתוב Peace Ship Fund באמסטרדם, 1969"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Israelische%20vredespiloot%20Abie%20Nathan%20schildert%20zijn%20Nederland%20gekochte%20schip%20%2C%20Bestanddeelnr%20922-5311.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:De_Israelische_vredespiloot_Abie_Nathan_schildert_zijn_Nederland_gekochte_schip_,_Bestanddeelnr_922-5311.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bert Verhoeff for Anefo",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "1969-06-16",
+      "width": 3703,
+      "height": 2455,
+      "caption": "אייבי נתן צובע בלבן את הספינה שקנה בהולנד, אמסטרדם 1969"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/4X-AIA%20Abie%20Nathan%27s%20peace%20plane%201965.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:4X-AIA_Abie_Nathan%27s_peace_plane_1965.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Moshe Pridan",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "date": "1965-10-01",
+      "width": 2892,
+      "height": 2175,
+      "caption": "מטוס השלום של אייבי נתן במערכת הבחירות לכנסת השישית, 1965"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%92%D7%94%20%D7%A1%D7%A4%D7%99%D7%A0%D7%AA%20%D7%94%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A2%D7%9D%20%D7%A7%D7%95.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%92%D7%94_%D7%A1%D7%A4%D7%99%D7%A0%D7%AA_%D7%94%D7%A9%D7%9C%D7%95%D7%9D_%D7%A2%D7%9D_%D7%A7%D7%95.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "דודו אמיתי",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-06-02",
+      "width": 3452,
+      "height": 3541,
+      "caption": "ההגה של אניית השלום, שממנה שידר אייבי נתן את קול השלום"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

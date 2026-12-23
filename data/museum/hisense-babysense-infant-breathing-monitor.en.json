@@ -316,7 +316,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s4",
@@ -1241,6 +1244,41 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "\"The New Babysense 7 - Baby Breathing Monitor\", a product video presenting the Babysense 7 model, from the Babysense brand's YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Back%20to%20sleep%20plot.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Back_to_sleep_plot.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "This graph was obtained from here , the National Institute of Child Health and Human Development website. It is a product of a United States agency, the Departm",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "width": 1500,
+      "height": 1125,
+      "caption": "Chart of SIDS rates and back sleeping, 1988 to 2006."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Safe%20Infant%20Sleep%20Tip%20Firm%20Flat%20Surface%20%2844707786394%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Safe_Infant_Sleep_Tip_Firm_Flat_Surface_(44707786394).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "NIH Image Gallery from Bethesda, Maryland, USA",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2018-10-19",
+      "width": 1260,
+      "height": 630,
+      "caption": "Safe infant sleep tip: a firm, flat mattress in a safety-approved crib."
     }
   ],
   "check": {

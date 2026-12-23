@@ -54,7 +54,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m2"
+  ],
   "glance": [
     {
       "label": "מטה",
@@ -159,7 +161,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s2",
@@ -221,7 +225,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s3",
@@ -1720,7 +1726,46 @@
       "date": "2026-04-16"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20stent%20retriever%20thrombectomy%20plaque.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:First_stent_retriever_thrombectomy_plaque.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "HelixUnwinding",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2026-08-13",
+      "width": 1522,
+      "height": 1134,
+      "caption": "לוח זיכרון בשטוטגרט לפתיחת כלי דם במוח בעזרת סטנט רטריבר לראשונה, 2008"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StartupVillage-Yokneam%2003.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:StartupVillage-Yokneam_03.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unclefeet",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-02-21",
+      "width": 2627,
+      "height": 1771,
+      "caption": "פארק ההייטק ביקנעם עילית, 2014"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

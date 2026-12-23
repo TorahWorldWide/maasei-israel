@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -150,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -195,7 +199,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -238,7 +245,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -351,7 +362,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -680,7 +695,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1603,7 +1620,173 @@
    "date": "1900-02-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.%20Eichengr%C3%BCn%20ca1900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A._Eichengr%C3%BCn_ca1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1071,
+   "height": 1153,
+   "caption": "ארתור אייכנגרין, בערך 1900"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspirin-Fl%C3%A4schchen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bayer AG",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-12",
+   "width": 1535,
+   "height": 2126,
+   "caption": "בקבוקון אספירין של באייר משנת 1899, מארכיון החברה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aspirin-B-3D-balls.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aspirin-B-3D-balls.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ben Mills",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2008-05-15",
+   "width": 1100,
+   "height": 1057,
+   "caption": "מודל כדורים ומקלות של מולקולת האספירין"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acetylsalicylic%20acid.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oxetane lacx",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-02-21",
+   "width": 1521,
+   "height": 1384,
+   "caption": "דגימה של חומצה אצטילסליצילית טהורה, הלא היא אספירין"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acetylation%20of%20salicylic%20acid%2C%20mechanism.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acetylation_of_salicylic_acid,_mechanism.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Duldren",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2012-11-21",
+   "width": 3056,
+   "height": 832,
+   "caption": "תרשים: היווצרות אספירין מחומצה סליצילית ואנהידריד אצטי"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Hoffman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Hoffman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.library.ucla.edu/libraries/biomed/his/painexhibit/hoffmann.htm web-archiv",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 596,
+   "height": 760,
+   "caption": "פליקס הופמן, כימאי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayer%20Aspirin%20advert%20Life%20Magazine%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bayer_Aspirin_advert_Life_Magazine_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bayer AG, published by TIME INCORPORATED",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1927-11-03",
+   "width": 612,
+   "height": 1332,
+   "caption": "מודעה לאספירין של באייר במגזין לייף, 1927"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Package%20of%20Aspirin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Package_of_Aspirin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nikolay Komarov",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-09-30",
+   "width": 3308,
+   "height": 2400,
+   "caption": "אריזה ישנה של 20 טבליות אספירין"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Farbenfabrik%20vorm.%20Friedr.%20Bayer%20%26%20Comp%201908.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Farbenfabrik_vorm._Friedr._Bayer_%26_Comp_1908.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1908-05-01",
+   "width": 4304,
+   "height": 2918,
+   "caption": "מניה של חברת באייר שהונפקה באלברפלד ב־1 במאי 1908"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

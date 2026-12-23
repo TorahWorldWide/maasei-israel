@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -172,7 +174,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -259,7 +265,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -318,7 +326,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -634,7 +644,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1745,7 +1757,121 @@
    "date": "2001-02-02"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chhatedi%20of%20Bhuj.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chhatedi_of_Bhuj.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rahul Zota",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-06-17",
+   "width": 1200,
+   "height": 753,
+   "caption": "הצ'האטדי בבהוג', בית קברות היסטורי של שליטי העיר שנפגע ברעידת 2001"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gujarat%20Earthquake%20Relief%20by%20RSS%20Volunteers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gujarat_Earthquake_Relief_by_RSS_Volunteers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel N",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2001-01-26",
+   "width": 399,
+   "height": 252,
+   "caption": "מתנדבי ארגון אר אס אס בעבודות סיוע אחרי רעידת האדמה בגוג'ראט, 2001"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Bhuj%20Temple.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Bhuj_Temple.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AroundTheGlobe",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2001",
+   "width": 498,
+   "height": 247,
+   "caption": "מקדש הסוואמינאראיאן הישן בבהוג', שנהרס בחלקו ברעידת 2001"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20Air%20Force%20personnel%20unload%20relief%20supplies%20destined%20for%20earthquake%20victims%20in%20India%20from%20a%20C-5A%20Galaxy%20at%20Andersen%20Air%20Force%20Base%2C%20Guam.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_personnel_unload_relief_supplies_destined_for_earthquake_victims_in_India_from_a_C-5A_Galaxy_at_Andersen_Air_Force_Base,_Guam.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Air Force photo by Staff Sgt. Stan Parker",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2002",
+   "width": 1050,
+   "height": 750,
+   "caption": "אנשי חיל האוויר האמריקני פורקים ציוד סיוע לנפגעי הרעידה בהודו, פברואר 2001"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hinduja%20Hospital%27s%20Medical%20Relief%20Camp%20at%20Bhuj%20after%20the%202001%20Gujarat%20Earthquakes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hinduja_Hospital%27s_Medical_Relief_Camp_at_Bhuj_after_the_2001_Gujarat_Earthquakes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vm1207",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2001",
+   "width": 1374,
+   "height": 878,
+   "caption": "מחנה הסיוע הרפואי של בית החולים הינדוג'ה בבהוג' אחרי רעידות 2001"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smritivan%202001%20Gujarat%20earthquake%20memorial%20garden%20in%20Bhuj%2C%20Gujarat%2C%20India.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smritivan_2001_Gujarat_earthquake_memorial_garden_in_Bhuj,_Gujarat,_India.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nizil Shah",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-06",
+   "width": 4096,
+   "height": 2304,
+   "caption": "סמריטיבן, גן הזיכרון לנפגעי רעידת האדמה של 2001, בבהוג'"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

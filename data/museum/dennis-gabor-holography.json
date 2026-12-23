@@ -266,7 +266,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -372,7 +375,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -427,7 +432,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -554,7 +562,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -630,7 +641,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m10"
    ]
   },
   {
@@ -694,7 +708,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1659,6 +1680,289 @@
     "s9"
    ],
    "spoken": null
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Gabor%201971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dennis_Gabor_1971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Associated Press",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1971",
+   "width": 891,
+   "height": 1091,
+   "caption": "דניס גאבור, זוכה פרס נובל לפיזיקה, בתצלום עיתונות משנת 1971"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Gabor%201971b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dennis_Gabor_1971b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keystone",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1971",
+   "width": 700,
+   "height": 933,
+   "caption": "פרופסור דניס גאבור, זוכה פרס נובל לפיזיקה לשנת 1971"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rugby-Bilton%20Road%20-%20geograph.org.uk%20-%20496504.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rugby-Bilton_Road_-_geograph.org.uk_-_496504.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Rob",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-07-15",
+   "width": 640,
+   "height": 480,
+   "caption": "גילשו לודג' בראגבי, שבו גר גאבור בשנים 1936 עד 1948"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DENNIS%20GABOR%201900-1979%20Physicist%20and%20Inventor%20of%20Holography%20lived%20here.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DENNIS_GABOR_1900-1979_Physicist_and_Inventor_of_Holography_lived_here.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-11-03",
+   "width": 1500,
+   "height": 2000,
+   "caption": "לוח כחול בלונדון: דניס גאבור, פיזיקאי וממציא ההולוגרפיה, גר כאן"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holomouse2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Holomouse2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holo-Mouse.jpg : Georg-Johann Lay derivative work: Epzcaw ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2011-09-12",
+   "width": 494,
+   "height": 728,
+   "caption": "הולוגרמה אחת שצולמה משתי זוויות שונות"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Structure%20of%20a%20holographic%20recording.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Structure_of_a_holographic_recording.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Epzcaw",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-09",
+   "width": 1800,
+   "height": 3280,
+   "caption": "מבנה של הקלטה הולוגרפית, כפי שנראה במיקרוסקופ בהגדלה גבוהה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AA%20former%20BTH%20east%20gate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AA_former_BTH_east_gate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony Appleyard ( talk )",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-06-14",
+   "width": 2048,
+   "height": 1536,
+   "caption": "המקום ברחוב מיל רוד בראגבי שבו עמד השער המזרחי של חברת BTH"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Gabor%2C%20Graphisoft%20Park%20U4%2C%202016%20Aquincum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dennis_Gabor,_Graphisoft_Park_U4,_2016_Aquincum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 1704,
+   "height": 2272,
+   "caption": "דיוקן של דניס גאבור על קיר בניין בפארק גרפיסופט בבודפשט"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabor%20Hall%20%5E%20Linstead%20Hall%20-%20Imperial%20College%20London%20-%20geograph.org.uk%20-%207829232.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabor_Hall_%5E_Linstead_Hall_-_Imperial_College_London_-_geograph.org.uk_-_7829232.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mr Ignavy",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2024-01-13",
+   "width": 3024,
+   "height": 3717,
+   "caption": "אולם גאבור ואולם לינסטד באימפריאל קולג' בלונדון, 2024"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis%20Gabor%20by%20J%C3%B3zsef%20Kampfl%2C%202019%20Kelenf%C3%B6ld.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dennis_Gabor_by_J%C3%B3zsef_Kampfl,_2019_Kelenf%C3%B6ld.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2019",
+   "width": 1704,
+   "height": 2272,
+   "caption": "פסל העתק של דניס גאבור בגן מכללת דניס גאבור בבודפשט"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A1bor%20D%C3%A9nes%20F%C5%91iskola%20%C3%A9szaki%20%C3%A9p%C3%BClet%2C%202019%20Kelenf%C3%B6ld.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%A1bor_D%C3%A9nes_F%C5%91iskola_%C3%A9szaki_%C3%A9p%C3%BClet,_2019_Kelenf%C3%B6ld.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2019",
+   "width": 2272,
+   "height": 1704,
+   "caption": "הבניין הצפוני של מכללת דניס גאבור בבודפשט, 2019"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Visa%20Dove%20Hologram%20Rainbow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Visa_Dove_Hologram_Rainbow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dominic Alves",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-02-26",
+   "width": 2976,
+   "height": 1964,
+   "caption": "הולוגרמת קשת בצורת יונה על כרטיס אשראי"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/500%20euro%20banknote%20type%202002%20hologram%20500.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:500_euro_banknote_type_2002_hologram_500.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Copyleft",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-08-19",
+   "width": 4640,
+   "height": 3472,
+   "caption": "הולוגרמה על שטר של 500 אירו"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Marc%22%20art%20hologram%20by%20Yves%20GENTET.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Marc%22_art_hologram_by_Yves_GENTET.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holopro",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-15",
+   "width": 491,
+   "height": 654,
+   "caption": "דיוקן של ילד שצולם במצלמה הולוגרפית ניידת"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/III-BIBI%20BEI%20BOB.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:III-BIBI_BEI_BOB.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Dieter Jung",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1987",
+   "width": 1280,
+   "height": 960,
+   "caption": "יצירת אמנות הולוגרפית על זכוכית משנת 1987"
   }
  ],
  "check": {

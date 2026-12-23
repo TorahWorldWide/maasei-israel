@@ -188,7 +188,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s3",
@@ -261,7 +263,9 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m3",
+        "m4"
       ]
     },
     {
@@ -1320,6 +1324,61 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A segment on MobileODT from i24's Innovation Stories series, as posted on the company's YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colposcope.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Colposcope.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "S. Kellam",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "width": 2408,
+      "height": 3296,
+      "caption": "A colposcope, an instrument for a magnified examination of the cervix, 2007."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colposcopy.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Colposcopy.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-09-26",
+      "width": 1600,
+      "height": 1200,
+      "caption": "Illustration demonstrating a colposcopy."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Women%20registering%20for%20Free%20Breast%20%26%20Cervical%20cancer%20Screening%20at%20Project%20PINK%20BLUE%20event%20in%20Kuje%2C%20Abuja.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_Women_registering_for_Free_Breast_%26_Cervical_cancer_Screening_at_Project_PINK_BLUE_event_in_Kuje,_Abuja.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Project Pink Blue",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-09-30",
+      "width": 6016,
+      "height": 4016,
+      "caption": "A woman registers for a free breast and cervical cancer screening, 2016."
     }
   ],
   "check": {

@@ -169,7 +169,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7",
+        "m8",
+        "m9"
+      ]
     },
     {
       "id": "s2",
@@ -311,7 +316,11 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3",
+        "m4",
+        "m5",
+        "m12"
       ]
     },
     {
@@ -696,7 +705,8 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m11"
       ]
     }
   ],
@@ -1525,6 +1535,175 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "הצגת המוצר וקבלת פרס ברנרד בלום בכנס ABIM 2021, מתוך ערוץ היוטיוב של BioBee Israel.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phytoseiulus%20persimilis.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Phytoseiulus_persimilis.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Attelabus",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-08-07",
+      "width": 1944,
+      "height": 1944,
+      "caption": "הקרדית הטורפת פיטוסאיולוס פרסימיליס על גרגר ורמיקוליט"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC05872%20British%20Spiders%2C%20Phytoseiulus%20persimilis.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:DSC05872_British_Spiders,_Phytoseiulus_persimilis.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mick Talbot",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2008-10-30",
+      "width": 608,
+      "height": 436,
+      "caption": "הקרדית הטורפת פיטוסאיולוס פרסימיליס בתקריב"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proprioseiopsis%20mexicanus%203.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Proprioseiopsis_mexicanus_3.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dr. Monica Farfan",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2021-04-12",
+      "width": 712,
+      "height": 570,
+      "caption": "קרדית טורפת ממשפחת הפיטוסאידים"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%93%D7%94%20%D7%90%D7%9C%D7%99%D7%94%D7%95%20-%20%D7%9E%D7%A8%D7%90%D7%94-JNF034792.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%93%D7%94_%D7%90%D7%9C%D7%99%D7%94%D7%95_-_%D7%9E%D7%A8%D7%90%D7%94-JNF034792.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "רודי ויסנשטיין",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1947",
+      "width": 600,
+      "height": 391,
+      "caption": "מראה של קיבוץ שדה אליהו, נובמבר 1947"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%93%D7%94%20%D7%90%D7%9C%D7%99%D7%94%D7%95%20-%20%D7%9E%D7%A8%D7%90%D7%94%20%D7%9B%D7%9C%D7%9C%D7%99.-JNF045183.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%93%D7%94_%D7%90%D7%9C%D7%99%D7%94%D7%95_-_%D7%9E%D7%A8%D7%90%D7%94_%D7%9B%D7%9C%D7%9C%D7%99.-JNF045183.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "אברהם מלבסקי",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1946",
+      "width": 581,
+      "height": 416,
+      "caption": "מראה כללי של שדה אליהו, פברואר 1946"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sde%20Eliyahu%20%282%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sde_Eliyahu_(2).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Hanay",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-04-05",
+      "width": 2560,
+      "height": 1920,
+      "caption": "חדר האוכל של קיבוץ שדה אליהו בעמק בית שאן, 2014"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sde-Eliyahu-111.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sde-Eliyahu-111.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bukvoed",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-07-03",
+      "width": 5235,
+      "height": 3238,
+      "caption": "קיבוץ שדה אליהו, 2026"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Encarsia%20formosa%2C%20an%20endoparasitic%20wasp%2C%20is%20used%20for%20whitefly%20control.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Encarsia_formosa,_an_endoparasitic_wasp,_is_used_for_whitefly_control.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dekayem",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-07-12",
+      "width": 3264,
+      "height": 2448,
+      "caption": "כרטיסים עם צרעות טפיליות נגד כנימת עש הטבק, לתלייה ישירה על הצמחים"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20bugs%20are%20a%20beneficial%20insect%20commonly%20sold%20for%20biological%20control%20of%20aphids..jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lady_bugs_are_a_beneficial_insect_commonly_sold_for_biological_control_of_aphids..jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dekayem",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-07-13",
+      "width": 1632,
+      "height": 1224,
+      "caption": "קופסה של פרות משה רבנו חיות, שנמכרות להדברה ביולוגית של כנימות"
     }
   ],
   "check": {

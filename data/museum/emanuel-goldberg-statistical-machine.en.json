@@ -148,7 +148,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -1604,6 +1606,25 @@
    "credit": "Emanuel Goldberg (inventor), United States Patent Office patent",
    "licence": "Public domain (US patent published in 1931)",
    "caption": "Drawing sheet of Goldberg's US patent 1,838,389, \"Statistical machine\", issued 29 December 1931"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1908-emanuel-goldberg-farbenphotographie-und-farbendruck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1908-emanuel-goldberg-farbenphotographie-und-farbendruck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joachim-Maria Arndt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-06-28",
+   "width": 1406,
+   "height": 1960,
+   "caption": "Cover of \"Farbenphotographie und Farbendruck\" by Dr. E. Goldberg, Leipzig, 1908."
   }
  ],
  "check": {

@@ -55,7 +55,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -191,7 +193,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m14"
+      ]
     },
     {
       "id": "s2",
@@ -234,7 +238,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s3",
@@ -283,7 +289,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7",
+        "m8"
+      ]
     },
     {
       "id": "s4",
@@ -350,7 +360,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m15",
+        "m16",
+        "m17"
+      ]
     },
     {
       "id": "s5",
@@ -408,7 +423,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s6",
@@ -513,7 +532,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m11",
+        "m12",
+        "m13"
+      ]
     },
     {
       "id": "s8",
@@ -578,7 +601,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m5"
+      ]
     },
     {
       "id": "s9",
@@ -1374,7 +1400,320 @@
       "date": "2022-01-27"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1921%20Albert%20Abraham%20Michelson.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1921_Albert_Abraham_Michelson.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Auguste Léon",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "1921-06-11",
+      "width": 1188,
+      "height": 1585,
+      "caption": "אלברט מייקלסון בצילום צבע מוקדם בבולון שבצרפת, 1921"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20morley%20experiment%201887.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_morley_experiment_1887.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Case Western Reserve University",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1887",
+      "width": 742,
+      "height": 432,
+      "caption": "מערך ניסוי מייקלסון ומורלי משנת 1887, במקום שהוא היום אוניברסיטת קייס וסטרן ריזרב"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson1881c.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson1881c.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "w:Albert Abraham Michelson",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "1881",
+      "width": 2439,
+      "height": 1172,
+      "caption": "איור של האינטרפרומטר של מייקלסון משנת 1881"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Abraham%20Michelson%201918.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Abraham_Michelson_1918.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Harris & Ewing",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1918",
+      "width": 1029,
+      "height": 1509,
+      "caption": "אלברט מייקלסון במדי חיל הים, 1918"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Abraham%20Michelson2.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Abraham_Michelson2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The original uploader was Bunzil at English Wikipedia .",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "date": "2006",
+      "width": 916,
+      "height": 1286,
+      "caption": "זוכה פרס נובל אלברט מייקלסון"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20-%20Experimental%20Determination%20of%20the%20Speed%20of%20Light%2C%20p%201.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_-_Experimental_Determination_of_the_Speed_of_Light,_p_1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Original uploader was Brian0918 at en.wikipedia",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2006",
+      "width": 1755,
+      "height": 2560,
+      "caption": "העמוד הראשון בטיוטה בכתב ידו של מייקלסון על מהירות האור, מימי שירותו בחיל הים"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20-%20Experimental%20Determination%20of%20the%20Speed%20of%20Light%2C%20conclusion.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_-_Experimental_Determination_of_the_Speed_of_Light,_conclusion.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The original uploader was Brian0918 at English Wikipedia .",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2006",
+      "width": 800,
+      "height": 372,
+      "caption": "עמוד הסיכום בטיוטה בכתב ידו של מייקלסון על מהירות האור"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michaelson%20experiment%20annapolis.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michaelson_experiment_annapolis.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Staecker",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2007-08-22",
+      "width": 2048,
+      "height": 1536,
+      "caption": "אתר ניסויי מהירות האור של מייקלסון באקדמיה הימית של ארצות הברית"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/On%20the%20Relative%20Motion%20of%20the%20Earth%20and%20the%20Luminiferous%20Ether%20-%20Fig%204.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:On_the_Relative_Motion_of_the_Earth_and_the_Luminiferous_Ether_-_Fig_4.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Albert Abraham Michelson (1852 – 1931) with Edward Morley (1838 - 1923)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1887",
+      "width": 2160,
+      "height": 2684,
+      "caption": "איור 4 מתוך מאמרם של מייקלסון ומורלי משנת 1887"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morley%2C%20Edward%201885%20-%20DPLA%20-%2014e3c8f7e1c1b3728376637d7c07405e.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Morley,_Edward_1885_-_DPLA_-_14e3c8f7e1c1b3728376637d7c07405e.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "File URL IIIF manifest Catalog record",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1885",
+      "width": 3016,
+      "height": 4000,
+      "caption": "אדוארד מורלי, מדען ופרופסור באוניברסיטת וסטרן ריזרב, בסביבות 1885"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hooker%20interferometer.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hooker_interferometer.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "George Ellery Hale",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "1922",
+      "width": 416,
+      "height": 306,
+      "caption": "אינטרפרומטר מייקלסון באורך עשרים רגל למדידת קוטר כוכבים, על טלסקופ הוקר, 1922"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20stellar%20interferometer%20oblique.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_stellar_interferometer_oblique.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eric Polk",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-04-22",
+      "width": 3997,
+      "height": 2178,
+      "caption": "האינטרפרומטר הכוכבי של מייקלסון המוצג במצפה הר וילסון בקליפורניה"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20stellar%20interferometer%20detail.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_stellar_interferometer_detail.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eric Polk",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-04-22",
+      "width": 3419,
+      "height": 2669,
+      "caption": "פרט מהאינטרפרומטר הכוכבי של מייקלסון במצפה הר וילסון"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strzelno%20tablica%20pamiatkowa%20Albert%20A%20Michelson%202017%2003%2027%20054.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Strzelno_tablica_pamiatkowa_Albert_A_Michelson_2017_03_27_054.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Pko",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-03-27",
+      "width": 2117,
+      "height": 2962,
+      "caption": "לוח זיכרון לאלברט מייקלסון בעיר הולדתו שטשלנו שבפולין"
+    },
+    {
+      "id": "m15",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20interferometer.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_interferometer.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Warren Leywon",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-04-21",
+      "width": 3104,
+      "height": 4192,
+      "caption": "אינטרפרומטר מייקלסון פשוט במעבדה, הקו הצהוב מסמן את מסלול האור"
+    },
+    {
+      "id": "m16",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelson%20Interferometer%20scheme.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michelson_Interferometer_scheme.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Polytec GmbH",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-05-20",
+      "width": 1274,
+      "height": 927,
+      "caption": "תרשים של אינטרפרומטר מייקלסון"
+    },
+    {
+      "id": "m17",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fringe%20formed%20by%20the%20Michelson%20interferometer.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Fringe_formed_by_the_Michelson_interferometer.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Warren Leywon",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-04-21",
+      "width": 3104,
+      "height": 4192,
+      "caption": "פסי התאבכות שיוצר אינטרפרומטר מייקלסון באור נתרן"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -199,7 +199,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s3",
@@ -276,7 +278,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m7"
       ]
     },
     {
@@ -611,7 +614,8 @@
         ]
       ],
       "media": [
-        "m3"
+        "m3",
+        "m6"
       ]
     },
     {
@@ -696,7 +700,8 @@
         ]
       ],
       "media": [
-        "m4"
+        "m4",
+        "m8"
       ],
       "disagreements": [
         "d3"
@@ -1577,6 +1582,80 @@
         "s10"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Milgrom%20Headshot.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Milgrom_Headshot.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eva Meyersson Milgrom",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "2013",
+      "width": 358,
+      "height": 478,
+      "caption": "פול מילגרום, 2013"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC%20600-MHz-Bandplan.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FCC_600-MHz-Bandplan.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Federal Communications Commission",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "date": "2014-06-02",
+      "width": 800,
+      "height": 250,
+      "caption": "תוכנית התדרים של הרשות האמריקאית לתקשורת לפס 600 מגה הרץ, 2014"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC%20HQ.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The original uploader was Ser Amantio di Nicolao at English Wikipedia .",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2009",
+      "width": 3264,
+      "height": 2448,
+      "caption": "מטה הרשות הפדרלית לתקשורת בוושינגטון, 2009"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%202022%20Group%20-%2052637857287.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_2022_Group_-_52637857287.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2022-12-09",
+      "width": 3468,
+      "height": 2271,
+      "caption": "זוכי פרס נובל אמריקאים, ובהם פול מילגרום, בשגרירות ארה\"ב בשוודיה, 2022"
     }
   ],
   "check": {

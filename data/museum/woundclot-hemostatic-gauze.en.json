@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Company",
@@ -477,7 +479,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s6",
@@ -1531,7 +1535,26 @@
       "date": "unknown"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Defenders%20participate%20in%20TCCC%20Combat%20Lifesaver%20training%20%289464952%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Defenders_participate_in_TCCC_Combat_Lifesaver_training_(9464952).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "U.S. Air Force photo by Tech. Sgt. Kristen Pittman",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "2025",
+      "width": 6048,
+      "height": 4024,
+      "caption": "Combat lifesaver training: a soldier simulates packing a wound with hemostatic gauze, 2025."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

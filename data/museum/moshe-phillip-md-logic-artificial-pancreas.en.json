@@ -59,7 +59,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "When and where",
@@ -171,7 +173,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s2",
@@ -247,7 +254,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m8",
+        "m9"
+      ]
     },
     {
       "id": "s3",
@@ -305,7 +316,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s4",
@@ -624,7 +638,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s8",
@@ -1677,7 +1693,197 @@
       "date": "2024-04-18"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artificial%20pancreas.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artificial_pancreas.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Museumjack",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2024-07-19",
+      "width": 4032,
+      "height": 3024,
+      "caption": "A hybrid closed loop insulin system, an 'artificial pancreas', shown at the Thackray Museum."
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schneider%20hospital1.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schneider_hospital1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Юкатан",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-03-25",
+      "width": 3264,
+      "height": 2448,
+      "caption": "Schneider Children's Medical Center of Israel, 2011."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schneider%20hospital2.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schneider_hospital2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Юкатан",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-03-25",
+      "width": 3264,
+      "height": 2448,
+      "caption": "The Schneider Children's Medical Center building, 2011."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schneider%20hospital3.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schneider_hospital3.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Юкатан",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-03-25",
+      "width": 3264,
+      "height": 2448,
+      "caption": "Inside Schneider Children's Medical Center, 2011."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schneider%20new%20building2.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Schneider_new_building2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "90Desertboy",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020",
+      "width": 1600,
+      "height": 1200,
+      "caption": "The new building at Schneider, 2020."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TourismEventsAreaMaaleHahamishaNov082021.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TourismEventsAreaMaaleHahamishaNov082021.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-11-08",
+      "width": 4026,
+      "height": 2181,
+      "caption": "The tourism and events complex at Kibbutz Ma'ale HaHamisha, 2021."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MaaleHahamishaNov082021.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:MaaleHahamishaNov082021.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-11-08",
+      "width": 4819,
+      "height": 1779,
+      "caption": "Ma'ale HaHamisha, November 2021."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artificial%20Pancreas.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Artificial_Pancreas.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mbbradford ( talk ) ( Uploads )",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "2006-12-01",
+      "width": 6001,
+      "height": 3376,
+      "caption": "Diagram of an artificial pancreas: glucose sensing, control and an insulin pump in a loop."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diabetic%20Type%201%20adult%20man%20with%20insulin%20pump%20and%20CGM%20sensor.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Diabetic_Type_1_adult_man_with_insulin_pump_and_CGM_sensor.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Medtd1",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-10-01",
+      "width": 2209,
+      "height": 3316,
+      "caption": "A man with type 1 diabetes wearing an insulin pump and a continuous glucose sensor on his arm."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medtronic%20MiniMed%20780G%20insulinpump.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Medtronic_MiniMed_780G_insulinpump.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "MailariX",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-04-10",
+      "width": 6000,
+      "height": 4000,
+      "caption": "A Medtronic MiniMed 780G insulin pump beside its mobile app, 2021."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

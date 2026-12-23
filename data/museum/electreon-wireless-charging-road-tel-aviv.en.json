@@ -275,7 +275,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3"
       ]
     },
     {
@@ -414,7 +415,9 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m3",
+        "m5"
       ]
     },
     {
@@ -579,7 +582,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s8",
@@ -1731,6 +1736,64 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "Electreon deploys 700 metres of electric road in one night, from the Tel Aviv-Yafo project, in a video from the company's YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electreon%20installation%20Tel%20Aviv%202020.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Electreon_installation_Tel_Aviv_2020.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Near Future (futuroprossimo.it)",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3",
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-09-28",
+      "width": 454,
+      "height": 619,
+      "caption": "Electreon infrastructure being installed near Tel Aviv University, 2020."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%AA%D7%A6%D7%95%D7%92%D7%AA%20%D7%94%D7%AA%D7%9B%D7%9C%D7%99%D7%AA%20%22AI%20ON%20TRACK%22%20%D7%91%D7%9E%D7%A8%D7%9B%D7%96%20%D7%94%D7%A0%D7%99%D7%A1%D7%95%D7%99%D7%99%D7%9D%20%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%9C%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94%20%D7%97%D7%9B%D7%9E%D7%94%20%D7%A9%D7%9C%20%D7%A0%D7%AA%D7%99%D7%91%D7%99%20%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F%20%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93%2C%20%D7%90%D7%A4%D7%A8%D7%99%D7%9C%202024%2002.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%AA%D7%A6%D7%95%D7%92%D7%AA_%D7%94%D7%AA%D7%9B%D7%9C%D7%99%D7%AA_%22AI_ON_TRACK%22_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%A0%D7%99%D7%A1%D7%95%D7%99%D7%99%D7%9D_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%9C%D7%AA%D7%97%D7%91%D7%95%D7%A8%D7%94_%D7%97%D7%9B%D7%9E%D7%94_%D7%A9%D7%9C_%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93,_%D7%90%D7%A4%D7%A8%D7%99%D7%9C_2024_02.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "מקף־עברי",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-04-09",
+      "width": 6240,
+      "height": 4160,
+      "caption": "An Electreon stand at the AI ON TRACK showcase of Ayalon Highways in Ashdod, 2024."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramat%20Aviv.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ramat_Aviv.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "אור פ",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-05-02",
+      "width": 4000,
+      "height": 3000,
+      "caption": "Aerial view of the Ramat Aviv A neighbourhood in Tel Aviv, 2017."
     }
   ],
   "check": {

@@ -51,7 +51,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -161,7 +163,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -371,7 +377,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5",
+        "m6"
+      ]
     },
     {
       "id": "s6",
@@ -465,7 +474,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s8",
@@ -672,7 +683,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1589,7 +1602,134 @@
       "date": "2000-07"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Kuznets%201971b.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Simon_Kuznets_1971b.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown (Associated Press)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "1971",
+      "width": 409,
+      "height": 545,
+      "caption": "Harvard's Dr. Simon Kuznets, Nobel Prize winner in economics, 1971."
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinsk%2C%20Pina.%20%D0%9F%D1%96%D0%BD%D1%81%D0%BA%2C%20%D0%9F%D1%96%D0%BD%D0%B0%20%281882%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pinsk,_Pina._%D0%9F%D1%96%D0%BD%D1%81%D0%BA,_%D0%9F%D1%96%D0%BD%D0%B0_(1882).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author `",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1882",
+      "width": 2020,
+      "height": 1003,
+      "caption": "Pinsk on the Pina River, 1882."
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinsk%2C%20Stary%20Rynak%2C%20Katedra-Jezuicki.%20%D0%9F%D1%96%D0%BD%D1%81%D0%BA%2C%20%D0%A1%D1%82%D0%B0%D1%80%D1%8B%20%D0%A0%D1%8B%D0%BD%D0%B0%D0%BA%2C%20%D0%9A%D0%B0%D1%82%D1%8D%D0%B4%D1%80%D0%B0-%D0%95%D0%B7%D1%83%D1%96%D1%86%D0%BA%D1%96%20%281930-39%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pinsk,_Stary_Rynak,_Katedra-Jezuicki._%D0%9F%D1%96%D0%BD%D1%81%D0%BA,_%D0%A1%D1%82%D0%B0%D1%80%D1%8B_%D0%A0%D1%8B%D0%BD%D0%B0%D0%BA,_%D0%9A%D0%B0%D1%82%D1%8D%D0%B4%D1%80%D0%B0-%D0%95%D0%B7%D1%83%D1%96%D1%86%D0%BA%D1%96_(1930-39).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1930",
+      "width": 3105,
+      "height": 1955,
+      "caption": "The market square of Pinsk and the Jesuit college, 1930s."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinsk%2C%20Rynak.%20%D0%9F%D1%96%D0%BD%D1%81%D0%BA%2C%20%D0%A0%D1%8B%D0%BD%D0%B0%D0%BA%20%281944%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pinsk,_Rynak._%D0%9F%D1%96%D0%BD%D1%81%D0%BA,_%D0%A0%D1%8B%D0%BD%D0%B0%D0%BA_(1944).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1944",
+      "width": 1600,
+      "height": 994,
+      "caption": "The market square in Pinsk, 1944."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Depression%2C%20Breadlines-long%20line%20of%20people%20waiting%20to%20be%20fed%2C%20New%20York%20City%2C%20in%20the%20absence%20of%20substantial%20government...%20-%20NARA%20-%20196506.tif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Depression,_Breadlines-long_line_of_people_waiting_to_be_fed,_New_York_City,_in_the_absence_of_substantial_government..._-_NARA_-_196506.tif",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author or not provided",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1932",
+      "width": 2000,
+      "height": 1608,
+      "caption": "A long breadline in New York City during the Depression, around 1932."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Depression%2C%20Breadlines-long%20line%20of%20people%20waiting%20to%20be%20fed%2C%20New%20York%20City%20-%20NARA%20-%20196499.tif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Depression,_Breadlines-long_line_of_people_waiting_to_be_fed,_New_York_City_-_NARA_-_196499.tif",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author or not provided",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "1932",
+      "width": 1611,
+      "height": 2000,
+      "caption": "People wait in a breadline in New York City during the Depression, around February 1932."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20GDP%20Income%20Basis.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:U.S._GDP_Income_Basis.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "U.S. Bureau of Economic Analysis",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2015-10-06",
+      "width": 1246,
+      "height": 634,
+      "caption": "A US gross domestic product table, computed on the income basis."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

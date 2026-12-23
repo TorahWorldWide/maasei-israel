@@ -182,7 +182,12 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4",
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s3",
@@ -240,7 +245,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m5"
       ]
     },
     {
@@ -1417,6 +1423,100 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "An animated video by BrainsWay on Deep TMS, from the company's YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transcranial%20magnetic%20stimulation.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Transcranial_magnetic_stimulation.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Eric Wassermann, M.D.",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "2009-08-11",
+      "width": 360,
+      "height": 324,
+      "caption": "Illustration of transcranial magnetic stimulation: a coil near the head induces current in the brain."
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Double%20cone%20coil.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Double_cone_coil.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Baburov",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-03-28",
+      "width": 3032,
+      "height": 2848,
+      "caption": "A figure eight coil for transcranial magnetic stimulation, 2014."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TMS%20focal%20field.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:TMS_focal_field.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "MistyH ( talk )",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2008",
+      "width": 388,
+      "height": 344,
+      "caption": "Diagram of a figure eight coil and the focal pattern of its magnetic field."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuro-ms.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Neuro-ms.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Baburov",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-04-24",
+      "width": 1280,
+      "height": 915,
+      "caption": "A transcranial magnetic stimulation setup, 2015."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brain%20TMS.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brain_TMS.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Adindva1",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-05-29",
+      "width": 4096,
+      "height": 2304,
+      "caption": "A transcranial magnetic stimulation laboratory, photographed on a documentary film set, 2017."
     }
   ],
   "check": {

@@ -323,7 +323,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -389,7 +391,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -465,7 +471,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -557,7 +565,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m10"
    ]
   },
   {
@@ -1669,6 +1678,138 @@
    "illustrates": [
     "s4"
    ]
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumber%20%283758409143%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cucumber_(3758409143).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tony Hisgett from Birmingham, UK",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-07-26",
+   "width": 1626,
+   "height": 1760,
+   "caption": "A cucumber flower in a greenhouse, with a small fruit at its base, 2009."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumber%20plant%20in%20Dr.%20Mahmoud%20Salem%27s%20farm%20greenhouse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cucumber_plant_in_Dr._Mahmoud_Salem%27s_farm_greenhouse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amnsalem",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-04-14",
+   "width": 4000,
+   "height": 3000,
+   "caption": "A cucumber flower and a young fruit on a greenhouse plant, 2025."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumis%20sativus%200002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus_0002.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Zell",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-29",
+   "width": 1323,
+   "height": 1762,
+   "caption": "A yellow cucumber flower on the plant, 2009."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/-2019-07-29%20Cucumber%20flowers%2C%20Trimingham.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:-2019-07-29_Cucumber_flowers,_Trimingham.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is lic",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019",
+   "width": 3864,
+   "height": 5152,
+   "caption": "A cucumber plant in flower in a greenhouse in Trimingham, England, 2019."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumber%20seeds.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cucumber_seeds.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fumikas Sagisavas",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-08-02",
+   "width": 3000,
+   "height": 3000,
+   "caption": "Cucumber seeds."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ARS%20cucumber.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephen Ausmus, USDA ARS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2007",
+   "width": 1881,
+   "height": 2700,
+   "caption": "Cucumbers on plants with many side branches, US Agricultural Research Service, 2007."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cucumber%20plants%20with%20drip%20lines%20in%20a%20greenhouse%2C%20Jordan%20Valley%2C%20Jordan%2C%202018.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cucumber_plants_with_drip_lines_in_a_greenhouse,_Jordan_Valley,_Jordan,_2018.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MENA Water Review",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Rows of cucumber plants with drip lines in a greenhouse, Jordan Valley, Jordan, 2018."
   }
  ],
  "check": {

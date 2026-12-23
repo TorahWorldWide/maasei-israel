@@ -337,7 +337,9 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m7",
+        "m11"
       ]
     },
     {
@@ -475,7 +477,10 @@
       ],
       "media": [
         "m1",
-        "m3"
+        "m3",
+        "m8",
+        "m12",
+        "m17"
       ]
     },
     {
@@ -667,7 +672,12 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m5",
+        "m6",
+        "m9",
+        "m10",
+        "m15"
       ]
     },
     {
@@ -738,7 +748,10 @@
         ]
       ],
       "media": [
-        "m4"
+        "m4",
+        "m13",
+        "m14",
+        "m16"
       ]
     }
   ],
@@ -1719,6 +1732,253 @@
         "s10"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%20D81%204338%20%2825006437278%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash_D81_4338_(25006437278).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 2368,
+      "height": 2960,
+      "caption": "Michael Rosbash, Nobel laureate in medicine 2017, in December 2017."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%20D81%204369%20%2837991224895%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_D81_4369_(37991224895).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 7329,
+      "height": 4891,
+      "caption": "The 2017 Nobel laureates in medicine: Michael W. Young, Michael Rosbash and Jeffrey C. Hall."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeffrey%20C.%20Hall%20EM1B8737%20%2838162359274%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeffrey_C._Hall_EM1B8737_(38162359274).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 3029,
+      "height": 3029,
+      "caption": "Jeffrey C. Hall, Nobel laureate in medicine 2017, in December 2017."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drosophila%20melanogaster%20-%20side%20%28aka%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "André Karwath aka Aka",
+      "licence": "CC BY-SA 2.5",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "date": "2005",
+      "width": 546,
+      "height": 424,
+      "caption": "A male fruit fly, Drosophila melanogaster."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%20D81%204352%20%2825006033328%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash_D81_4352_(25006033328).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 3294,
+      "height": 4117,
+      "caption": "Michael Rosbash speaking in December 2017, as a Nobel laureate in medicine."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Prize%20D81%204411%20%2838162391874%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_Prize_D81_4411_(38162391874).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 3884,
+      "height": 3884,
+      "caption": "Michael W. Young and Michael Rosbash, Nobel laureates in medicine 2017."
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeffrey%20C.%20Hall%20D81%204312%20%2825006072818%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jeffrey_C._Hall_D81_4312_(25006072818).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 2873,
+      "height": 3591,
+      "caption": "Jeffrey C. Hall speaking in December 2017, as a Nobel laureate in medicine."
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drosophila%20melanogaster%20Proboscis.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Sanjay Acharya",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-11-03",
+      "width": 6000,
+      "height": 4000,
+      "caption": "A fruit fly (Drosophila melanogaster) feeding on a banana."
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%2C%202017%20Nobel%20Laureate%20in%20Medicine%20%28cropped%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash,_2017_Nobel_Laureate_in_Medicine_(cropped).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "John Sears",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-12-09",
+      "width": 2136,
+      "height": 2849,
+      "caption": "Michael Rosbash during the 2024 Nobel Prize week in Stockholm."
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%2C%202017%20Nobel%20Laureate%20in%20Medicine%202.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash,_2017_Nobel_Laureate_in_Medicine_2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "John Sears",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-12-09",
+      "width": 5304,
+      "height": 7952,
+      "caption": "Michael Rosbash at the Nobel Week Dialogue on The Future of Health, Stockholm, 2024."
+    },
+    {
+      "id": "m15",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%20D81%204420%20%2827100958869%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash_D81_4420_(27100958869).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2017-12-06",
+      "width": 2784,
+      "height": 3480,
+      "caption": "Michael Rosbash smiling, December 2017."
+    },
+    {
+      "id": "m16",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Rosbash%2C%202017%20Nobel%20Laureate%20in%20Medicine%204.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Rosbash,_2017_Nobel_Laureate_in_Medicine_4.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "John Sears",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-12-09",
+      "width": 5304,
+      "height": 7952,
+      "caption": "Michael Rosbash on stage at the Nobel Week Dialogue in Stockholm, 2024."
+    },
+    {
+      "id": "m17",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drosophila%20melanogaster%2053362116.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Alexis",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2019-10-05",
+      "width": 1794,
+      "height": 1346,
+      "caption": "A common fruit fly, Drosophila melanogaster."
     }
   ],
   "check": {

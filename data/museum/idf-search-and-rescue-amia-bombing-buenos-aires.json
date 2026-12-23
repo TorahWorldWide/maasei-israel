@@ -57,7 +57,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "הפיגוע",
@@ -181,7 +183,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -443,7 +449,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s6",
@@ -509,7 +517,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s7",
@@ -558,7 +568,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s8",
@@ -600,7 +612,13 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7",
+        "m8",
+        "m9",
+        "m10"
+      ]
     }
   ],
   "disagreements": [
@@ -1429,7 +1447,198 @@
       "date": "2024-07-18"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDF%20Aid%20Mission%20to%20Argentina%2C%20July%201994.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Argentina,_July_1994.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "IDF Spokesperson's Unit",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s5",
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "1994",
+      "width": 400,
+      "height": 268,
+      "caption": "משלחת הסיוע של צה\"ל בבואנוס איירס אחרי הפיגוע בבניין אמי\"א, יולי 1994"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atentado%20a%20la%20AMIA.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Atentado_a_la_AMIA.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "www.argentina.gob.ar",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1994-07-18",
+      "width": 589,
+      "height": 1080,
+      "caption": "הריסות בניין אמי\"א אחרי הפיגוע, 18 ביולי 1994"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AMIA%20antiguo%20edificio.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AMIA_antiguo_edificio.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fortin146",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 578,
+      "height": 854,
+      "caption": "בניין אמי\"א הישן, שנחנך ב־1945 ונהרס בפיגוע ב־18 ביולי 1994"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PasteurSubte2.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:PasteurSubte2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Buenos Aires Ciudad",
+      "licence": "CC BY 2.5 ar",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5/ar/deed.en",
+      "date": "2015-06-18",
+      "width": 700,
+      "height": 467,
+      "caption": "אנדרטה לפיגוע באמי\"א בתחנת הרכבת התחתית פסטר בבואנוס איירס"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atentados%20Argentina%206000107%20muertos.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Atentados_Argentina_6000107_muertos.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "No machine-readable author provided. Pablo-flores assumed (based on copyright claims).",
+      "licence": "CC BY-SA 2.5",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "date": "2006",
+      "width": 1728,
+      "height": 2304,
+      "caption": "כרזה ברוסריו לזכר הרוגי הפיגועים בשגרירות ישראל ובאמי\"א: 22 ועוד 85"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2014%20Marcha%20conmemorando%20el%20Atentado%20a%20la%20AMIA%2001.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2014_Marcha_conmemorando_el_Atentado_a_la_AMIA_01.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jaluj",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-07-18",
+      "width": 4000,
+      "height": 3000,
+      "caption": "אלפים בעצרת לזכר הפיגוע באמי\"א, 18 ביולי 2014"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20Marcha%20conmemorando%20el%20Atentado%20a%20la%20AMIA%2002.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:2015_Marcha_conmemorando_el_Atentado_a_la_AMIA_02.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jaluj",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-07-18",
+      "width": 4000,
+      "height": 3000,
+      "caption": "עצרת לזכר הפיגוע באמי\"א מול קיר השמות, 18 ביולי 2015"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartel%20AMIA%20lhn.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cartel_AMIA_lhn.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Matias Profeta",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2015-07-18",
+      "width": 2048,
+      "height": 1926,
+      "caption": "שלט מול בניין אמי\"א לזכר קורבנות הפיגוע, 2015"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AMIA%20Actual.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AMIA_Actual.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Nbelohlavek",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-09-16",
+      "width": 1024,
+      "height": 680,
+      "caption": "בניין אמי\"א בבואנוס איירס, 2012"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9B%D7%99%D7%9B%D7%A8%20%D7%90.%D7%9E.%D7%99.%D7%90%20%E2%80%93%20%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%94%20%D7%9C%D7%94%D7%A0%D7%A6%D7%97%D7%AA%20%D7%A7%D7%95%D7%A8%D7%91%D7%A0%D7%95%D7%AA%20%D7%94%D7%A4%D7%99%D7%92%D7%95%D7%A2%20%D7%91%D7%91%D7%A0%D7%99%D7%99%D7%9F%20%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%91%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94%2C%20%D7%A1%D7%A4%D7%98%D7%9E%D7%91%D7%A8%202024%2002.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%99%D7%9B%D7%A8_%D7%90.%D7%9E.%D7%99.%D7%90_%E2%80%93_%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%94_%D7%9C%D7%94%D7%A0%D7%A6%D7%97%D7%AA_%D7%A7%D7%95%D7%A8%D7%91%D7%A0%D7%95%D7%AA_%D7%94%D7%A4%D7%99%D7%92%D7%95%D7%A2_%D7%91%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%94%D7%A7%D7%94%D7%99%D7%9C%D7%94_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA_%D7%91%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94,_%D7%A1%D7%A4%D7%98%D7%9E%D7%91%D7%A8_2024_02.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "מקף־עברי",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2024-09-21",
+      "width": 6240,
+      "height": 4160,
+      "caption": "כיכר אמי\"א, אנדרטה לזכר קורבנות הפיגוע, ספטמבר 2024"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -247,7 +247,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -436,7 +439,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -589,7 +593,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -2056,6 +2062,82 @@
     "s4"
    ],
    "spoken": null
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus%20of%20patient%20with%20retinitis%20pigmentosa%2C%20mid%20stage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fundus_of_patient_with_retinitis_pigmentosa,_mid_stage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Hamel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006",
+   "width": 871,
+   "height": 747,
+   "caption": "Fundus of a patient with mid-stage retinitis pigmentosa."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retinal%20implant%20eyeimplant%20small.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Retinal_implant_eyeimplant_small.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mbuerki",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-29",
+   "width": 3543,
+   "height": 1732,
+   "caption": "Schematic of retinal implants placed under the retina and on top of it."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram%20of%20the%20eye%20and%20placement%20of%20the%20retinal%20implants.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_eye_and_placement_of_the_retinal_implants.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Palanker",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-31",
+   "width": 1500,
+   "height": 1084,
+   "caption": "Diagram of the eye, the retinal layers and where retinal implants are placed."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beilinson%20Hospital%20februar%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_februar_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nizzan Cohen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-02-18",
+   "width": 4624,
+   "height": 2080,
+   "caption": "Beilinson Hospital, February 2024."
   }
  ],
  "check": {

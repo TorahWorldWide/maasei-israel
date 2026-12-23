@@ -173,7 +173,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s2",
@@ -238,7 +240,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m2"
       ]
     },
     {
@@ -283,7 +286,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s4",
@@ -476,7 +482,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5"
+      ]
     },
     {
       "id": "s7",
@@ -625,7 +633,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6"
+      ]
     },
     {
       "id": "s9",
@@ -744,7 +754,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     }
   ],
   "disagreements": [
@@ -1714,6 +1726,116 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון בשם \"37. Michael Sela\", על פרופ' מיכאל סלע, מתוך ערוץ היוטיוב Casina Pio IV.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sela%20Michael.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sela_Michael.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s1",
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2010-10-06",
+      "width": 350,
+      "height": 450,
+      "caption": "מיכאל סלע"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1NQL.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1NQL.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Boghog",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "width": 1440,
+      "height": 1080,
+      "caption": "מבנה הקולטן לגורם גדילה אפידרמלי, קשור לגורם הגדילה עצמו"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EGF%20Receptor.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:EGF_Receptor.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "No machine-readable author provided. Ramallite~commonswiki assumed (based on copyright claims).",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2006",
+      "width": 720,
+      "height": 540,
+      "caption": "תרשים של הקולטן לגורם גדילה אפידרמלי וחלקיו בקרום התא"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cetuximab.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cetuximab.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Oguenther at German Wikipedia",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "2011-06-12",
+      "width": 1020,
+      "height": 623,
+      "caption": "מבנה הגביש של קטע מהנוגדן צטוקסימאב, הוא ארביטוקס"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EGFR-targeting%20therapies%20inhibiting%20EGFR%20activation%20and%20signal%20transduction.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:EGFR-targeting_therapies_inhibiting_EGFR_activation_and_signal_transduction.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Hintzen G, Dulat HJ and Rajkovic E",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2022-09-14",
+      "width": 1151,
+      "height": 1910,
+      "caption": "תרשים: טיפולים המכוונים לקולטן חוסמים את הפעלתו ואת העברת האות"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Necitumumab%20EGFR%206B3S.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Necitumumab_EGFR_6B3S.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fvasconcellos ( talk · contribs )",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "2020-11-05",
+      "width": 2048,
+      "height": 2048,
+      "caption": "מודל של קטע מהנוגדן נסיטומומאב קשור לחלק החיצוני של הקולטן"
     }
   ],
   "check": {

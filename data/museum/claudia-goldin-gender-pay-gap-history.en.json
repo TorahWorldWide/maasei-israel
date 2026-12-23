@@ -128,7 +128,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -415,7 +417,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s7",
@@ -517,7 +521,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s8",
@@ -654,7 +660,11 @@
       "media": [
         "m1",
         "m2",
-        "m3"
+        "m3",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
       ]
     },
     {
@@ -1526,6 +1536,137 @@
         "s9"
       ],
       "spoken": null
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claudia%20Goldin%20Headshot.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Claudia_Goldin_Headshot.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Editing1088",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-03-25",
+      "width": 4390,
+      "height": 4066,
+      "caption": "Claudia Goldin in front of a bookshelf, 2019."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Embassy%20Sweden%202023%20Nobel%20Reception%20%2853390303318%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_(53390303318).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2023-12-09",
+      "width": 2048,
+      "height": 1415,
+      "caption": "Claudia Goldin speaks at the US embassy in Sweden reception for Nobel laureates, 2023."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Embassy%20Sweden%202023%20Nobel%20Reception%20%2853390553295%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_(53390553295).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2023-12-09",
+      "width": 2048,
+      "height": 1365,
+      "caption": "Claudia Goldin at the reception for US Nobel laureates in Sweden, December 2023."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Embassy%20Sweden%202023%20Nobel%20Reception%20%2853397721779%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_(53397721779).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2023-12-14",
+      "width": 2501,
+      "height": 1594,
+      "caption": "The 2023 US Nobel laureates, Claudia Goldin among them, with the US ambassador to Sweden."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Embassy%20Sweden%202023%20Nobel%20Reception%20%2853390303363%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_(53390303363).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2023-12-09",
+      "width": 2048,
+      "height": 1365,
+      "caption": "Claudia Goldin talks with guests at the US embassy in Sweden, December 2023."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20womens%20earnings%20as%20a%20percentage%20of%20mens%201979-2005.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:US_womens_earnings_as_a_percentage_of_mens_1979-2005.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "U.S. Bureau of Labor Statistics, Division of Information and Marketing Services",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "2006-10-03",
+      "width": 401,
+      "height": 238,
+      "caption": "US women's weekly earnings as a percent of men's by age, 1979 to 2005."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosie%20the%20Riveter%20%28Vultee%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rosie_the_Riveter_(Vultee).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Alfred T. Palmer",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "date": "1943",
+      "width": 8073,
+      "height": 6449,
+      "caption": "A woman operates a hand drill on a dive bomber at a plant in Nashville, Tennessee, 1943."
     }
   ],
   "check": {

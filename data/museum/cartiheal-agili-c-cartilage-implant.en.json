@@ -145,7 +145,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s2",
@@ -253,7 +256,9 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m6",
+        "m7"
       ]
     },
     {
@@ -1394,6 +1399,81 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A demonstration of the surgical technique for the CARTIHEAL Implant, from the YouTube channel of Smith+Nephew.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology%20of%20articular%20cartilage%20zones.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Histology_of_articular_cartilage_zones.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Catherine A. Bautista, Hee Jun Park, Courtney M. Mazur, Roy K. Aaron, Bahar Bilgen",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2016-07-01",
+      "width": 800,
+      "height": 1707,
+      "caption": "Micrograph of articular cartilage showing its superficial, middle and deep zones."
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray300.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray300.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Henry Vandyke Carter",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1858",
+      "width": 367,
+      "height": 267,
+      "caption": "Drawing of a synovial joint, with the articular cartilage labelled."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AragoniteFromCrystalMaker.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AragoniteFromCrystalMaker.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "I think I'm a banana tree",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-12-15",
+      "width": 549,
+      "height": 411,
+      "caption": "Crystal structure of aragonite, with its calcium, carbon and oxygen atoms."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aragonite%20CaCO3%2C%20Tazouta%2C%20Morocco%20%2850656622957%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aragonite_CaCO3,_Tazouta,_Morocco_(50656622957).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jan Helebrant",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2020-11-17",
+      "width": 4000,
+      "height": 3000,
+      "caption": "Crystals of the mineral aragonite (calcium carbonate) from Tazouta, Morocco."
     }
   ],
   "check": {

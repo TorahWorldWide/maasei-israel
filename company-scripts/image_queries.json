@@ -1,75 +1,631 @@
 {
-"david-schwarz-aluminium-rigid-airship": {"wiki": ["David Schwarz (aviation inventor)", "Carl Berg (industrialist)", "Tempelhof Field"], "commons": ["David Schwarz airship", "Schwarz Luftschiff 1897", "David Schwarz Keszthely", "Carl Berg Lüdenscheid"]},
-"emanuel-goldberg-statistical-machine": {"wiki": ["Emanuel Goldberg", "Contax", "Zeiss Ikon"], "commons": ["Emanuel Goldberg", "Kinamo camera", "Zeiss Ikon Dresden Ernemann"]},
-"nano-retina-nr600-artificial-retina": {"wiki": ["Visual prosthesis", "Retinal implant", "Retinitis pigmentosa"], "commons": ["retinal implant", "retinal prosthesis", "Beilinson Hospital"]},
-"memed-bacterial-viral-infection-blood-test": {"wiki": ["TRAIL", "CXCL10", "C-reactive protein"], "commons": ["MeMed", "blood test laboratory", "Ramat Gan"]},
-"michel-revel-recombinant-interferon-beta": {"wiki": ["Michel Revel", "Interferon beta-1a", "Weizmann Institute of Science"], "commons": ["Michel Revel", "Rebif", "interferon beta structure", "Weizmann Institute"]},
-"medinol-nir-flexible-coronary-stent": {"wiki": ["Coronary stent", "Percutaneous coronary intervention", "Kobi Richter"], "commons": ["coronary stent", "Kobi Richter", "stent angioplasty"]},
-"mazor-robotics-spine-surgery-guidance": {"wiki": ["Mazor Robotics", "Robot-assisted surgery", "Pedicle screw"], "commons": ["Mazor Robotics", "spine surgery robot", "Technion"]},
-"bernard-moerdler-ukraine-siren-alerts": {"wiki": ["Air Alert (app)", "Red Color", "Air raid siren"], "commons": ["air raid siren Ukraine 2022", "bomb shelter Kyiv metro 2022", "Ukraine air raid alert"]},
-"esra-galun-hybrid-cucumber-seeds": {"wiki": ["Esra Galun", "Cucumber", "Hybrid seed"], "commons": ["Esra Galun", "cucumber flower female", "cucumber plant greenhouse"]},
-"idf-home-front-command-accra-melcom-collapse": {"wiki": ["Home Front Command", "Accra", "Achimota"], "commons": ["Home Front Command search and rescue", "Accra Ghana", "IDF search and rescue dog"]},
-"idf-field-hospital-gujarat-earthquake-2001": {"wiki": ["2001 Gujarat earthquake", "Bhuj", "Kutch district"], "commons": ["2001 Gujarat earthquake", "Bhuj earthquake 2001", "IDF field hospital"]},
-"idf-rescue-team-armenia-earthquake-1988": {"wiki": ["1988 Armenian earthquake", "Gyumri", "Spitak"], "commons": ["1988 Spitak earthquake", "Leninakan 1988", "Gyumri earthquake ruins"]},
-"arthur-ashkin-optical-tweezers": {"wiki": ["Arthur Ashkin", "Optical tweezers", "Bell Labs"], "commons": ["Arthur Ashkin", "optical tweezers", "optical trap laser"]},
-"felix-bloch-nuclear-induction": {"wiki": ["Felix Bloch", "Nuclear magnetic resonance", "William Webster Hansen", "Martin Everett Packard"], "commons": ["Felix Bloch", "NMR spectrometer", "Felix Bloch Stanford"]},
-"dennis-gabor-holography": {"wiki": ["Dennis Gabor", "Holography", "British Thomson-Houston"], "commons": ["Dennis Gabor", "hologram", "holography laser"]},
-"martin-chalfie-green-fluorescent-protein": {"wiki": ["Martin Chalfie", "Green fluorescent protein", "Aequorea victoria", "Caenorhabditis elegans"], "commons": ["Martin Chalfie", "green fluorescent protein", "Aequorea victoria jellyfish", "GFP C. elegans"]},
-"arthur-eichengrun-aspirin-bayer": {"wiki": ["Arthur Eichengrün", "Aspirin", "Felix Hoffmann", "Bayer"], "commons": ["Arthur Eichengrün", "Aspirin Bayer 1899", "Bayer Elberfeld", "Theresienstadt"]},
-"conrad-hubert-eveready-flashlight": {"wiki": ["Conrad Hubert", "Flashlight", "Eveready Battery Company", "David Misell"], "commons": ["Conrad Hubert", "Ever Ready flashlight", "Eveready flashlight 1899 patent", "antique flashlight"]},
-"tadeus-reichstein-adrenal-cortex-hormones": {"wiki": ["Tadeus Reichstein", "Cortisone", "Edward Calvin Kendall", "Philip Showalter Hench"], "commons": ["Tadeus Reichstein", "cortisone", "Reichstein Basel"]},
-"alvin-roth-kidney-exchange": {"wiki": ["Alvin E. Roth", "Kidney paired donation", "Kidney transplantation"], "commons": ["Alvin Roth", "kidney transplant", "Alvin E. Roth Nobel"]},
-"leonid-kantorovich-linear-programming": {"wiki": ["Leonid Kantorovich", "Linear programming", "Tjalling Koopmans", "George Dantzig"], "commons": ["Leonid Kantorovich", "linear programming feasible region", "Kantorovich"]},
-"george-de-hevesy-radioactive-tracers": {"wiki": ["George de Hevesy", "Radioactive tracer", "Hafnium", "Friedrich Adolf Paneth"], "commons": ["George de Hevesy", "Hevesy György", "hafnium", "radioactive tracer"]},
-"max-perutz-haemoglobin-structure": {"wiki": ["Max Perutz", "Hemoglobin", "Laboratory of Molecular Biology", "John Kendrew"], "commons": ["Max Perutz", "hemoglobin structure", "haemoglobin model Perutz"]},
-"aaron-klug-crystallographic-electron-microscopy": {"wiki": ["Aaron Klug", "Tobacco mosaic virus", "Rosalind Franklin", "Cryogenic electron microscopy"], "commons": ["Aaron Klug", "tobacco mosaic virus", "electron microscope virus"]},
-"daniel-nathans-restriction-enzymes-dna-mapping": {"wiki": ["Daniel Nathans", "Restriction enzyme", "SV40", "Hamilton O. Smith"], "commons": ["Daniel Nathans", "restriction enzyme", "SV40", "gel electrophoresis DNA"]},
-"harold-varmus-cellular-origin-of-oncogenes": {"wiki": ["Harold E. Varmus", "J. Michael Bishop", "Rous sarcoma virus", "Src (gene)"], "commons": ["Harold Varmus", "J. Michael Bishop", "Rous sarcoma virus"]},
-"ralph-steinman-dendritic-cells": {"wiki": ["Ralph M. Steinman", "Dendritic cell", "Rockefeller University"], "commons": ["Ralph Steinman", "dendritic cell", "Rockefeller University"]},
-"richard-axel-odorant-receptor-genes": {"wiki": ["Richard Axel", "Linda B. Buck", "Olfactory receptor"], "commons": ["Richard Axel", "Linda Buck", "olfactory receptor"]},
-"arno-penzias-cosmic-microwave-background": {"wiki": ["Arno Allan Penzias", "Robert Woodrow Wilson", "Holmdel Horn Antenna", "Cosmic microwave background"], "commons": ["Arno Penzias", "Holmdel Horn Antenna", "Penzias Wilson antenna", "cosmic microwave background"]},
-"albert-michelson-speed-of-light-interferometer": {"wiki": ["Albert A. Michelson", "Michelson–Morley experiment", "Michelson interferometer", "Edward W. Morley"], "commons": ["Albert Michelson", "Michelson interferometer", "Michelson Morley experiment"]},
-"claudia-goldin-gender-pay-gap-history": {"wiki": ["Claudia Goldin", "Gender pay gap"], "commons": ["Claudia Goldin", "women workers history United States", "Claudia Goldin Nobel"]},
-"paul-milgrom-spectrum-auctions": {"wiki": ["Paul Milgrom", "Robert B. Wilson", "Spectrum auction", "Federal Communications Commission"], "commons": ["Paul Milgrom", "Robert Wilson economist", "Federal Communications Commission"]},
-"saul-perlmutter-accelerating-universe": {"wiki": ["Saul Perlmutter", "Supernova Cosmology Project", "Type Ia supernova", "Accelerating expansion of the universe"], "commons": ["Saul Perlmutter", "Type Ia supernova", "Lawrence Berkeley National Laboratory"]},
-"michael-rosbash-circadian-clock": {"wiki": ["Michael Rosbash", "Jeffrey C. Hall", "Period (gene)", "Circadian clock"], "commons": ["Michael Rosbash", "Jeffrey Hall", "Drosophila melanogaster", "circadian clock"]},
-"judea-pearl-bayesian-networks": {"wiki": ["Judea Pearl", "Bayesian network", "Bnei Brak"], "commons": ["Judea Pearl", "Bayesian network", "Judea Pearl UCLA"]},
-"martin-hellman-public-key-cryptography": {"wiki": ["Martin Hellman", "Whitfield Diffie", "Ralph Merkle", "Diffie–Hellman key exchange"], "commons": ["Martin Hellman", "Whitfield Diffie", "Ralph Merkle", "Diffie-Hellman"]},
-"frederick-reines-neutrino-detection": {"wiki": ["Frederick Reines", "Clyde Cowan", "Cowan–Reines neutrino experiment", "Savannah River Site"], "commons": ["Frederick Reines", "Clyde Cowan", "Cowan Reines neutrino experiment", "Savannah River reactor"]},
-"simon-kuznets-national-income-estimates": {"wiki": ["Simon Kuznets", "Gross domestic product", "Pinsk"], "commons": ["Simon Kuznets", "Kuznets", "Great Depression breadline"]},
-"jeffrey-friedman-discovery-of-leptin": {"wiki": ["Jeffrey M. Friedman", "Leptin", "Douglas L. Coleman", "Ob/ob mouse"], "commons": ["Jeffrey Friedman Rockefeller", "leptin", "ob/ob mouse", "obese mouse"]},
-"avigdor-scherz-yoram-salomon-tookad-prostate-cancer": {"wiki": ["Padeliporfin", "Photodynamic therapy", "Weizmann Institute of Science"], "commons": ["Avigdor Scherz", "photodynamic therapy", "Weizmann Institute campus"]},
-"oded-shoseyov-collplant-plant-grown-human-collagen": {"wiki": ["Oded Shoseyov", "Collagen", "Nicotiana tabacum"], "commons": ["Oded Shoseyov", "tobacco plant Nicotiana tabacum", "collagen triple helix"]},
-"sesame-enable-head-controlled-smartphone": {"wiki": ["Sesame Enable", "Giora Livne", "Assistive technology"], "commons": ["Sesame Enable", "Giora Livne", "assistive technology smartphone"]},
-"homebiogas-household-biogas-digester": {"wiki": ["HomeBiogas", "Biogas", "Anaerobic digestion"], "commons": ["HomeBiogas", "household biogas digester", "biogas cooking stove"]},
-"beery-levitz-mobileodt-smartphone-colposcope": {"wiki": ["MobileODT", "Colposcopy", "Cervical cancer screening"], "commons": ["MobileODT", "colposcope", "cervical cancer screening"]},
-"tytocare-home-remote-medical-exam": {"wiki": ["TytoCare", "Telehealth"], "commons": ["TytoCare", "telemedicine device", "telehealth examination"]},
-"stemrad-astrorad-radiation-vest": {"wiki": ["StemRad", "Artemis I", "Orion (spacecraft)"], "commons": ["AstroRad vest", "Matroshka AstroRad Radiation Experiment", "Helga Zohar mannequin Orion", "Artemis I Orion"]},
-"biobee-biological-pest-control": {"wiki": ["BioBee", "Biological pest control", "Phytoseiulus persimilis", "Sde Eliyahu"], "commons": ["BioBee", "Phytoseiulus persimilis", "predatory mite", "Sde Eliyahu"]},
-"abraham-zangen-deep-tms-h-coil": {"wiki": ["Deep transcranial magnetic stimulation", "Transcranial magnetic stimulation", "BrainsWay"], "commons": ["deep TMS", "transcranial magnetic stimulation", "BrainsWay"]},
-"lauren-guy-utilis-satellite-leak-detection": {"wiki": ["Utilis", "Synthetic-aperture radar", "ALOS-2"], "commons": ["Utilis leak detection", "ALOS-2 satellite", "water main leak"]},
-"tikkun-olam-makers-open-source-assistive-makeathons": {"wiki": ["Tikkun Olam Makers", "Makeathon", "Reut Institute"], "commons": ["Tikkun Olam Makers", "TOM makeathon", "assistive device prototype"]},
-"uri-shani-n-drip-gravity-drip-irrigation": {"wiki": ["Uri Shani", "N-Drip", "Drip irrigation", "Sugarcane"], "commons": ["N-Drip", "Uri Shani", "drip irrigation", "sugarcane field Eswatini"]},
-"bonus-biogroup-lab-grown-jaw-bone": {"wiki": ["Bonus BioGroup", "Bone graft", "Tissue engineering"], "commons": ["Bonus BioGroup", "bone graft", "tissue engineering bone"]},
-"electreon-wireless-charging-road-tel-aviv": {"wiki": ["Electreon", "Inductive charging", "Ramat Aviv"], "commons": ["Electreon", "wireless charging road", "electric bus Tel Aviv"]},
-"ecoppia-waterless-solar-panel-cleaning-robots": {"wiki": ["Ecoppia", "Ketura Sun", "Solar panel"], "commons": ["Ecoppia", "Ketura Sun", "solar panel cleaning robot", "Arava solar field"]},
-"avraham-tamir-tal-ya-dew-trays": {"wiki": ["Tal-Ya Water Technologies", "Dew", "Gan Yoshiya"], "commons": ["Tal-Ya tray", "dew on plants", "Gan Yoshiya"]},
-"eyecontrol-wearable-eye-tracking-communication": {"wiki": ["EyeControl", "Eye tracking", "Amyotrophic lateral sclerosis"], "commons": ["EyeControl", "eye tracking device", "ALS communication device"]},
-"icecure-prosense-breast-cancer-cryoablation": {"wiki": ["IceCure Medical", "Cryoablation", "Cryosurgery"], "commons": ["IceCure", "cryoablation", "cryoablation probe"]},
-"cartiheal-agili-c-cartilage-implant": {"wiki": ["CartiHeal", "Articular cartilage", "Aragonite"], "commons": ["CartiHeal", "Agili-C", "coral aragonite", "knee cartilage"]},
-"breezometer-street-level-air-quality": {"wiki": ["BreezoMeter", "Air quality index"], "commons": ["BreezoMeter", "air pollution city", "air quality index map"]},
-"hisense-babysense-infant-breathing-monitor": {"wiki": ["Baby monitor", "Sudden infant death syndrome", "Modi'in-Maccabim-Re'ut"], "commons": ["Babysense", "baby breathing monitor", "infant crib mattress"]},
-"gamida-cell-omisirge-cord-blood-therapy": {"wiki": ["Gamida Cell", "Omidubicel", "Cord blood", "Nicotinamide"], "commons": ["Gamida Cell", "umbilical cord blood", "cord blood bank", "Hadassah Medical Center"]},
-"moshe-phillip-md-logic-artificial-pancreas": {"wiki": ["Moshe Phillip", "Artificial pancreas", "Schneider Children's Medical Center of Israel", "Ma'ale HaHamisha"], "commons": ["Moshe Phillip", "artificial pancreas", "insulin pump", "Schneider Children's Medical Center"]},
-"amir-peleg-takadu-water-leak-analytics": {"wiki": ["TaKaDu", "Water distribution system", "Yehud"], "commons": ["TaKaDu", "water main burst", "water distribution pipe"]},
-"sela-hurwitz-aboud-pirak-egfr-antibodies-erbitux": {"wiki": ["Michael Sela", "Cetuximab", "Epidermal growth factor receptor"], "commons": ["Michael Sela", "cetuximab", "EGFR structure", "Erbitux"]},
-"woundclot-hemostatic-gauze": {"wiki": ["WoundClot", "Hemostatic agent", "Gauze"], "commons": ["WoundClot", "hemostatic gauze", "hemostatic dressing"]},
-"ran-poliakine-nanox-arc-digital-x-ray": {"wiki": ["Nanox", "Ran Poliakine", "Field-emission display", "X-ray tube"], "commons": ["Nanox ARC", "Ran Poliakine", "field emission display", "X-ray machine"]},
-"rapid-medical-tigertriever-adjustable-stent-retriever": {"wiki": ["Rapid Medical", "Thrombectomy", "Stent retriever"], "commons": ["Tigertriever", "stent retriever", "mechanical thrombectomy", "Yokneam"]},
-"idf-rescue-team-mexico-city-earthquake-1985": {"wiki": ["1985 Mexico City earthquake", "Home Front Command"], "commons": ["1985 Mexico City earthquake", "terremoto 1985 Ciudad de México", "sismo 1985"]},
-"idf-search-and-rescue-amia-bombing-buenos-aires": {"wiki": ["AMIA bombing", "Asociación Mutual Israelita Argentina"], "commons": ["AMIA bombing", "atentado AMIA 1994", "AMIA Pasteur 633", "AMIA memorial"]},
-"home-front-command-nairobi-building-collapse-rescue": {"wiki": ["Home Front Command", "Nairobi"], "commons": ["Home Front Command rescue", "Nairobi 2006", "Israeli rescue team Kenya"]},
-"idf-medical-delegation-equatorial-guinea-2021": {"wiki": ["2021 Bata explosions", "Bata, Equatorial Guinea"], "commons": ["Bata explosions 2021", "Bata Equatorial Guinea", "IDF medical delegation"]},
-"idf-home-front-command-albania-earthquake-engineers": {"wiki": ["2019 Albania earthquake", "Durrës"], "commons": ["2019 Albania earthquake", "Durrës earthquake 2019", "tërmeti Durrës"]},
-"israel-medical-teams-cambodian-refugees-thailand": {"wiki": ["Abie Nathan", "Cambodian humanitarian crisis", "Khao-I-Dang"], "commons": ["Abie Nathan", "Khao-I-Dang refugee camp", "Cambodian refugees 1979", "Thai Cambodian border refugee camp"]}
+ "memed-bacterial-viral-infection-blood-test": {
+  "commons": [
+   "MeMed BV",
+   "MeMed Key",
+   "Eran Eden",
+   "blood test laboratory",
+   "Ramat Gan",
+   "bacteria and viruses size comparison",
+   "blood sample tubes"
+  ],
+  "categories": [
+   "Category:MeMed",
+   "Category:C-reactive protein"
+  ],
+  "wiki": [
+   "Procalcitonin"
+  ],
+  "exclude": [
+   "File:036 Milky Way during Perseids seen from Oeschinensee with water reflections Photo by Giles Laurent.jpg",
+   "File:14-20-22-fort-mont-bart.jpg",
+   "File:1lj7.jpg",
+   "File:2009-07-24 0016 DSB ME 1512 med Bn-vagnar i Köpenhamn.jpg",
+   "File:Apis mellifera flying.jpg",
+   "File:Avocado with cross section edit.jpg",
+   "File:C-reactive protein.png",
+   "File:Cat playing with a lizard.jpg",
+   "File:Cigarette smuggling with a book.JPG",
+   "File:Coral Tree Monsoon Mallalli Falls Hassan Jun24 A7CR 01575.jpg",
+   "File:Kotor and Boka kotorska - view from city wall.jpg",
+   "File:Lysets tøven.jpg",
+   "File:Memed Abashidze monument.jpg",
+   "File:Memed Abashidze statue in Madatovi.jpg",
+   "File:Monument of Memed Abashidze, Batumi (50658141391).jpg",
+   "File:Morro Jable (Fuerteventura, Spain), Strand -- 2025 -- 2487.jpg",
+   "File:PBB GE CRP 205753 at fs.png",
+   "File:PBB GE CRP 37020 at fs.png",
+   "File:PBB GE CXCL10 204533 at fs.png",
+   "File:PBB GE TNFSF10 202687 s at fs.png",
+   "File:PBB GE TNFSF10 202688 at fs.png",
+   "File:PBB GE TNFSF10 214329 x at fs.png",
+   "File:PDB 1b09 EBI.jpg",
+   "File:PDB 1d0g EBI.jpg",
+   "File:PDB 1d2q EBI.jpg",
+   "File:PDB 1d4v EBI.jpg",
+   "File:PDB 1dg6 EBI.jpg",
+   "File:PDB 1du3 EBI.jpg",
+   "File:PDB 1gnh EBI.jpg",
+   "File:PDB 1lj7 EBI.jpg",
+   "File:PDB 1lv9 EBI.jpg",
+   "File:PDB 1o7y EBI.jpg",
+   "File:PDB 1o7z EBI.jpg",
+   "File:PDB 1o80 EBI.jpg",
+   "File:Protein TNFSF10 PDB 1d0g.png",
+   "File:Rally in support of Ukraine in Columbus, Ohio, United States, 26 February 2022 (51906586684) - edited.jpg"
+  ]
+ },
+ "idf-rescue-team-armenia-earthquake-1988": {
+  "commons": [
+   "1988 Spitak earthquake",
+   "Leninakan 1988",
+   "Gyumri earthquake ruins",
+   "Spitak earthquake rescue",
+   "Armenian earthquake 1988 aid"
+  ],
+  "categories": [
+   "Category:1988 Armenian earthquake",
+   "Category:Spitak earthquake"
+  ],
+  "wikis": [
+   [
+    "he",
+    "רעידת האדמה בארמניה (1988)"
+   ]
+  ],
+  "exclude": [
+   "File:- 2024 8 Памятник «Героям Карса».gif",
+   "File:13-Urartu-9-6mta.gif",
+   "File:1988 Spitak earthquake - Collapse of Floors, Leninakan, Armenia.tif",
+   "File:1988 Spitak earthquake - Partial Collapse of Masonry Building, Spitak, Armenia.tif",
+   "File:2014 Prowincja Szirak, Giumri, Urząd Miasta (08).jpg",
+   "File:2024 08 Мать-Армения, Гюмри.jpg",
+   "File:Abovyan Avenue, former Alexandrovsky Street in the Kumayri Historic District, Gyumri, 08.07.2017.jpg",
+   "File:Abovyan street Gyumri.jpg",
+   "File:Alexandropol 1901.jpg",
+   "File:Amenaprkich.jpg",
+   "File:Barevery factori in Gyumri 02.JPG",
+   "File:Beniamin 11.JPG",
+   "File:Bullseye1.png",
+   "File:Church in Kazachi post 06.JPG",
+   "File:City Hall-1.jpg",
+   "File:Dzitoghtsyan House Museum 22-05-2019.jpg",
+   "File:Gorku Aygi 018.jpg",
+   "File:Grigor Lusavorich Gyumri 03.JPG",
+   "File:Gyumri 8 July 2017 (2).jpg",
+   "File:Gyumri Technology Center.jpg",
+   "File:Gyumri and its vicinity.png",
+   "File:Gyumri football academy in 2014.jpg",
+   "File:Gyumri fort.jpg",
+   "File:Gyumri, Progress University.jpg",
+   "File:Gyumri-panoramica.jpg",
+   "File:Holy Saviour's Church 21-06-2019.jpg",
+   "File:Horse-drawn carriage, Gorki Street, Gyumri, 08.07.2017.jpg",
+   "File:Independence Square, Gyumri.jpg",
+   "File:Map of Caucasus 1801.jpg",
+   "File:Marmashen...1.jpg",
+   "File:Monument Coat of Gyumri.jpg",
+   "File:Museum of Hovhannes Shiraz 27-08-2019.jpg",
+   "File:Old Gyumri 03.PNG",
+   "File:Plplan jam 2015 jul pic 20.JPG",
+   "File:Poloz Mukuch Beerhouse 01.jpg",
+   "File:President Ronald Reagan and Vice-President Bush Meet with Soviet General Secretary Gorbachev on Governor'S Island New York - DPLA - ec96a179e978db24469aeadddc141cac.jpg",
+   "File:RIAN archive 8968 Rescue squad.jpg",
+   "File:Relief Map of Armenia.png",
+   "File:Rustaveli street, Gyumri 01.jpg",
+   "File:Surb Amenaprkitch.jpeg"
+  ]
+ },
+ "conrad-hubert-eveready-flashlight": {
+  "commons": [
+   "Conrad Hubert",
+   "Ever Ready flashlight",
+   "Eveready flashlight 1899 patent",
+   "American Electrical Novelty and Manufacturing Company",
+   "Eveready flashlight advertisement",
+   "Misell flashlight patent",
+   "early electric hand torch"
+  ],
+  "categories": [
+   "Category:Eveready",
+   "Category:Flashlights"
+  ],
+  "wiki": [
+   "Conrad Hubert (inventor)"
+  ],
+  "exclude": [
+   "File:1899 Eveready flashlight.jpg",
+   "File:3x AA to D battery converter, MY DAY vintage flashlight, Sofirn SP36 flashlight.jpg",
+   "File:A battery (Eveready -742).jpg",
+   "File:Antique flashlight advertised.png",
+   "File:Auroralighter.JPG",
+   "File:Conrad Herbert.jpg",
+   "File:Diving-torch.jpg",
+   "File:Ever-Ready flashlight ad (1899).jpg",
+   "File:Eveready flashlight advertisement, Nature Magazine, September 1928.jpg",
+   "File:Eveready flashlight batteries advertisement, Nature Magazine, March 1928.jpg",
+   "File:Eveready number 460 battery.jpg",
+   "File:Flashlight clear.JPG",
+   "File:Flashlights (38408477).jpg",
+   "File:Goose neck torch.jpg",
+   "File:Halogenlight.JPG",
+   "File:IPhone XR Flashlight.jpg",
+   "File:Keychain LED flashlight.jpg",
+   "File:LED Flashlights.jpg",
+   "File:LED-headlamp.jpg",
+   "File:Lightbulbs for flashlight.JPG",
+   "File:Non-sparking flashlight.JPG",
+   "File:Patent 617,592.png",
+   "File:Pyrargyrite-65639.jpg",
+   "File:Pyrargyrite-rh1-09a.jpg",
+   "File:Pyrargyrite-rh1-09b.jpg",
+   "File:Pyrargyrite-rh1-09c.jpg",
+   "File:Pyrargyrite-rh1-09d.jpg",
+   "File:Rechargeable LED Flashlight.JPG",
+   "File:Reflectors.jpg",
+   "File:Sr90 qmini.jpg"
+  ]
+ },
+ "harold-varmus-cellular-origin-of-oncogenes": {
+  "commons": [
+   "Harold Varmus",
+   "Varmus Bishop Nobel 1989",
+   "Harold E. Varmus NIH director",
+   "Peyton Rous"
+  ],
+  "categories": [
+   "Category:Harold Varmus",
+   "Category:J. Michael Bishop",
+   "Category:Rous sarcoma virus"
+  ],
+  "wiki": [
+   "Src (gene)",
+   "Oncogene",
+   "Proto-oncogene"
+  ],
+  "exclude": [
+   "File:Archives of physical medicine and rehabilitation (1920) (14754015611).jpg",
+   "File:Bishop Arthur J. Moore memorial.JPG",
+   "File:Bishop Fitzgerald 2009 at 140th Anniversary of Immaculate Conception EDITED.jpg",
+   "File:Bishop Michael Joseph O'Farrell.jpg",
+   "File:Bishop's Cleeve Church - St Michael's and All Angels - geograph.org.uk - 11987.jpg",
+   "File:BishopThom.jpg",
+   "File:Colwich, Staffordshire - St Michael and All Angels Church - Bishop Anson.jpg",
+   "File:Dr. Harold Varmus Director of the National Institutes of Health from 1993 until 1999 (14172851687).jpg",
+   "File:HD.17.092 (11966114515).jpg",
+   "File:HD.17.092 (12661810755).jpg",
+   "File:Harold E. Varmus 01.jpg",
+   "File:KEYES, M.J. BISHOP LCCN2016861361.jpg",
+   "File:KEYES, M.J. BISHOP LCCN2016861361.tif",
+   "File:McMorrisBishop.jpg",
+   "File:Michael Chinaka, Allen Doane and Seantor Daniel Akaka.JPG",
+   "File:Michael John Hoban.jpg",
+   "File:National Cancer Institute director Harold E. Varmus (3) (cropped).jpg",
+   "File:Nci-vol-8172-300 j michael bishop.jpg",
+   "File:PDB 1bai EBI.jpg",
+   "File:PDB 2rsp EBI.jpg",
+   "File:RF01417.png",
+   "File:RSV secondary structure.jpg",
+   "File:Rgt. Rev. Michael Domenec, Bishop of Pittsburg, Pa LCCN2003653261.jpg",
+   "File:Rgt. Rev. Michael Domenec, Bishop of Pittsburg, Pa LCCN2003653261.tif",
+   "File:Rt. Rev. Michael J. Gallagher, D.D.jpg"
+  ]
+ },
+ "abraham-zangen-deep-tms-h-coil": {
+  "commons": [
+   "BrainsWay",
+   "H-coil TMS",
+   "TMS coil",
+   "Abraham Zangen",
+   "Ben-Gurion University of the Negev"
+  ],
+  "categories": [
+   "Category:Transcranial magnetic stimulation"
+  ],
+  "wiki": [
+   "Brainsway"
+  ],
+  "wikis": [
+   [
+    "he",
+    "גירוי מגנטי טרנס-גולגולתי"
+   ]
+  ],
+  "exclude": [
+   "File:3d printed TMS guide.jpg",
+   "File:Brain TMS.jpg",
+   "File:Brain stimulation methods to reduce the seizure symptoms.jpg",
+   "File:Burst stimulus.png",
+   "File:Double cone coil.jpg",
+   "File:Monophasic stimulus.png",
+   "File:Neuro-ms.png",
+   "File:Paired stimulus.png",
+   "File:Repetitive transcranial magnetic stimulation (rTMS) is a technique for noninvasive stimulation of the adult brain.jpg",
+   "File:TMS 8 - magnetic focal flux.png",
+   "File:TMS Butterfly Coil magnetic field.png",
+   "File:TMS butterfly coils - drop down.png",
+   "File:TMS flux.png",
+   "File:TMS focal field.png",
+   "File:TMS two coils--figure eight--butterfly coils.png",
+   "File:TMS-focus.png",
+   "File:TMSpublications.png",
+   "File:Tony Barker photo.jpg",
+   "File:Transcranial magnetic stimulation.jpg"
+  ]
+ },
+ "uri-shani-n-drip-gravity-drip-irrigation": {
+  "commons": [
+   "Uri Shani",
+   "N-Drip irrigation",
+   "gravity drip irrigation",
+   "furrow irrigation",
+   "sugarcane Eswatini",
+   "Migdal HaEmek"
+  ],
+  "categories": [
+   "Category:Drip irrigation"
+  ],
+  "wikis": [
+   [
+    "he",
+    "אורי שני"
+   ]
+  ],
+  "exclude": [
+   "File:A video of Sugarcane juice extraction.ogv",
+   "File:Bagasse in Hainan - 02.jpg",
+   "File:Banana Drip Irrigation At Chinawal.jpg",
+   "File:Button dripper.JPG",
+   "File:Cane cutters, Jamaica, 1891.jpg",
+   "File:Cane syrup evaporator 1330.jpg",
+   "File:Cane-truck-1.JPG",
+   "File:Cut sugarcane.jpg",
+   "File:Dianthus caryophyllus Colori Joy (p) 2005-12-04.JPG",
+   "File:Drip Irrigation T-tape.jpg",
+   "File:Drip emitter.jpg",
+   "File:Dripirrigation.gif",
+   "File:Dripirrigation.png",
+   "File:Irrigation dripper.jpg",
+   "File:Map showing centers of origin of Saccharum officinarum in New Guinea, S. sinensis in China, and S. barberi in India.png",
+   "File:Old-fashioned Indian Sugar=cane Press.jpg",
+   "File:Panorama canaviais interior Sao Paulo 2006 06.jpg",
+   "File:Planting Sugar Cane in Puerto Rico.jpg",
+   "File:Sa brownsugar.jpg",
+   "File:Saccharum officinarum - Köhler–s Medizinal-Pflanzen-125.jpg",
+   "File:Sao Paulo ethanol pump 04 2008 74 zoom.jpg",
+   "File:Spread sugarcane.JPG",
+   "File:Starr-160324-0644-Saccharum officinarum-sugar mill smoke stacks last harvest season-Puunene-Maui (26861749342).jpg",
+   "File:Subsurface drip emission on loamy soil.ogv",
+   "File:Sugar 2xmacro.jpg",
+   "File:Sugar Cane (Saccharum officinarum) 1.jpg",
+   "File:Sugarcane Flowers in Java.jpg",
+   "File:Sugarcane bagasse.jpg",
+   "File:Sugarcane canopy.jpg",
+   "File:Sugarcane drink.JPG",
+   "File:Sugarcane field in Salem.jpg",
+   "File:Sugarcane fields.jpg",
+   "File:Sugarcane flowering.JPG",
+   "File:Sugarcane plantation in Mauritius (reduced colour saturation).jpg",
+   "File:Sugarcanejuice.jpg",
+   "File:The Mill Yard - Ten Views in the Island of Antigua (1823), plate V - BL.jpg",
+   "File:Tropenmuseum Royal Tropical Institute Objectnumber 3581-33h Ingekleurde litho voorstellende de oo (crop).jpg",
+   "File:UNIRAM PLANTA.jpg",
+   "File:US Navy 100219-N-9643W-340 Haitian children carry sugarcane across a field as Sailors from Amphibious Construction Battalion (ACB) 2 clear land for a construction site.jpg",
+   "File:UsinaSantaElisa.jpg"
+  ]
+ },
+ "eyecontrol-wearable-eye-tracking-communication": {
+  "commons": [
+   "eye tracking device",
+   "ALS communication device",
+   "eye-tracking glasses",
+   "eye gaze communication",
+   "augmentative and alternative communication"
+  ],
+  "categories": [
+   "Category:Eye tracking",
+   "Category:Augmentative and alternative communication"
+  ],
+  "exclude": [
+   "File:1923 Lou Gehrig.png",
+   "File:2025-08-20 – Economic sabotage charges eyed vs Bulacan contractor; PBBM orders probe on P55 M ghost flood control project (01).jpg",
+   "File:2025-08-20 – Economic sabotage charges eyed vs Bulacan contractor; PBBM orders probe on P55 M ghost flood control project (02).jpg",
+   "File:ALS Affected neurons and muscles.png",
+   "File:ALS Coronal.jpg",
+   "File:ALS Disease Pathology and Proposed Disease Mechanisms.jpg",
+   "File:ALS Ice Bucket Challenge.ogv",
+   "File:ALS cross.jpg",
+   "File:ALS subtypes UMN LMN distribution.png",
+   "File:BIPAP.JPG",
+   "File:Bird's Eye View of Canton, Ohio (14067784246).jpg",
+   "File:Control of saccadic eye movement.jpg",
+   "File:Control sluices on the river Colne - Halstead - geograph.org.uk - 260923.jpg",
+   "File:Controlling the London Eye - geograph.org.uk - 4141833.jpg",
+   "File:Drive mechanism for the London Eye - geograph.org.uk - 1110250.jpg",
+   "File:Dülmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, Site Security Control Center -- 2024 -- 0049.jpg",
+   "File:Dülmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, Site Security Control Center -- 2025 -- 0167.jpg",
+   "File:EYE-SYNC eye-tracking analyzer.JPG",
+   "File:Exploring-Eye-Movements-in-Patients-with-Glaucoma-When-Viewing-a-Driving-Scene-pone.0009710.s001.ogv",
+   "File:Eye tracking thru glass.JPG",
+   "File:Eyetracker1.jpg",
+   "File:Flood control projects controversy 2026-05-22 in Purok 2 Piel Baliwag.jpg",
+   "File:Flow of the control of attention.jpg",
+   "File:IAF Aerial Regional Control Unit 506 from bird's-eye view.jpg",
+   "File:Illustration of the motor neuron tract descending from primary motor cortex, via spinal cord, to skeletal muscle.jpg",
+   "File:Jean-Martin Charcot.jpg",
+   "File:NGC 6543- The Cat's Eye Nebula Redux (Also known as the Cat's Eye, this planetary nebula is located about 3,000 light years from Earth.) (2941486988).jpg",
+   "File:Per Villand.jpg",
+   "File:Percutaneous endoscopic gastrostomy-tube.jpg",
+   "File:Prevalence of ALS in the United States by age group, 2012-2015.jpg",
+   "File:Reading Fixations Saccades.jpg",
+   "File:The Cat's Eye Nebula (9464528703).jpg",
+   "File:Tobii EyeAsteroids eye control arcade game.png",
+   "File:Typical cnn.png",
+   "File:Using a head mounted laser to point to a communication board.jpg",
+   "File:Visible light eye-tracking algorithm.jpg",
+   "File:Yarbus The Visitor.jpg",
+   "File:Yarbus eye tracker.jpg"
+  ]
+ },
+ "david-schwarz-aluminium-rigid-airship": {
+  "commons": [
+   "Schwarz Luftschiff 1897",
+   "David Schwarz Keszthely",
+   "Carl Berg Lüdenscheid",
+   "Schwarz airship Tempelhof",
+   "Schwarz Luftschiff",
+   "Luftschiff Schwarz 1897 Tempelhof",
+   "Tempelhofer Feld 1890s"
+  ],
+  "categories": [
+   "Category:David Schwarz",
+   "Category:Schwarz airship",
+   "Category:Carl Berg"
+  ],
+  "wikis": [
+   [
+    "de",
+    "David Schwarz (Luftschiffkonstrukteur)"
+   ],
+   [
+    "de",
+    "Carl Berg (Industrieller)"
+   ],
+   [
+    "de",
+    "Tempelhofer Feld"
+   ],
+   [
+    "hu",
+    "Schwarz Dávid"
+   ]
+  ],
+  "exclude": [
+   "File:A gondola rögzítése.jpg",
+   "File:Az első szilárd burkolatú léghajó.jpg",
+   "File:Budapest, Transport Museum 2015, 260.jpg",
+   "File:Dirigeable alu de Schwarz, Lecornu Gallica 01.jpg",
+   "File:Schwarz balloon after the accident, Airship past n present InternetArchive.jpg",
+   "File:SchwarzAirship.jpg",
+   "File:Stamp of Hungary - 1948 - Colnect 1013166 - Graf Zeppelin - David Schwarz dirigible airship.jpeg",
+   "File:Stamp of Hungary - 1948 - Colnect 191910 - Graf Zeppelin - David Schwarz dirigible airship.jpeg",
+   "File:Steerable airship.jpg"
+  ]
+ },
+ "idf-field-hospital-gujarat-earthquake-2001": {
+  "commons": [
+   "2001 Gujarat earthquake",
+   "Bhuj earthquake 2001",
+   "IDF field hospital",
+   "Bhuj 2001",
+   "Kutch earthquake",
+   "Gujarat earthquake relief"
+  ],
+  "categories": [
+   "Category:2001 Gujarat earthquake"
+  ],
+  "wikis": [
+   [
+    "he",
+    "רעידת האדמה בגוג'ראט"
+   ]
+  ],
+  "exclude": [
+   "File:19132 Kutch Express at Bhuj railway station.jpg",
+   "File:A state highway through the Rann of Kutch.jpg",
+   "File:Adani Mundra Port Kutch Gujarat.jpg",
+   "File:Administrative map of Gujarat.png",
+   "File:Aina Mahal.jpg",
+   "File:Ajrak.jpg",
+   "File:Antique Kutch Embroidery.jpg",
+   "File:Ashapura Mata Tempe, Matano Madh, Kachchh.jpg",
+   "File:Bhuj railway station - Main Building.jpg",
+   "File:Bhuj skyline from Bhujia Fort on Bhujia Hill Bhuj Kutch Gujarat.jpg",
+   "File:Bullseye1.png",
+   "File:Chhatedi of Bhuj.jpg",
+   "File:Damaged Ainamahal Bhuj Kutch Gujarat.jpg",
+   "File:Darbargadh Fort.jpg",
+   "File:Dungar of bhuj.jpg",
+   "File:Fairground near Bhuj - panoramio.jpg",
+   "File:GEC-Bhuj..jpg",
+   "File:Gujarat Earthquake Relief by RSS Volunteers.jpg",
+   "File:Hamirsar Lake Bhuj 2013-08-01 00-20.jpg",
+   "File:Hamirsar.JPG",
+   "File:Hinduja Hospital's Medical Relief Camp at Bhuj after the 2001 Gujarat Earthquakes.jpg",
+   "File:Jadeja Chief.JPG",
+   "File:Jet Airways aircraft at Bhuj Airport.jpg",
+   "File:Krantiguru Shyamji Krishna Varma Kutch University Main Gate Bhuj.jpg",
+   "File:Kutch Museum Bhuj Kutch Gujarat India.jpg",
+   "File:Mahadev Gate.jpg",
+   "File:Map Gujarat state and districts.png",
+   "File:Old Bhuj Temple.jpg",
+   "File:Prag Mahal Palace Bhuj.jpg",
+   "File:Pragmahal Bhuj Kutch Gujarat.jpg",
+   "File:Ramkund Bhuj Kutch Gujarat.jpg",
+   "File:Rogan Painting.jpg",
+   "File:Sharad Baugh Palace Bhuj Kutch Gujarat.jpg",
+   "File:Shri Swaminarayan Mandir, Bhuj, Gujarat.jpg",
+   "File:Sindhi shoes.jpg",
+   "File:Smritivan 2001 Gujarat earthquake memorial garden in Bhuj, Gujarat, India.jpg",
+   "File:Tapakeshwari Devi Temple near Bhuj Kutch Gujarat Indua.jpg",
+   "File:The Earth seen from Apollo 17 with transparent background.png",
+   "File:U.S. Air Force personnel unload relief supplies destined for earthquake victims in India from a C-5A Galaxy at Andersen Air Force Base, Guam.JPG",
+   "File:Vandemataram Memorial.jpg"
+  ]
+ },
+ "tadeus-reichstein-adrenal-cortex-hormones": {
+  "commons": [
+   "Tadeus Reichstein",
+   "Reichstein Basel",
+   "Reichstein Nobel 1950",
+   "Reichstein vitamin C",
+   "Kendall Hench Reichstein"
+  ],
+  "categories": [
+   "Category:Tadeus Reichstein",
+   "Category:Cortisone"
+  ],
+  "wikis": [
+   [
+    "de",
+    "Tadeus Reichstein"
+   ],
+   [
+    "pl",
+    "Tadeusz Reichstein"
+   ]
+  ],
+  "exclude": [
+   "File:Basel 2012-10-02 Mattes (82).JPG",
+   "File:Cortisol-cortisone en.png",
+   "File:Cortisone - 2.png",
+   "File:Cortisone 3D ball.png",
+   "File:Cortisone 3D skeletal.png",
+   "File:Cortisone Diels-Alder Woodward.png",
+   "File:Cortisone Reductase Deficiency effects on HPA and body.png",
+   "File:Cortisone acetate 3D.png",
+   "File:Cortisone structure.png",
+   "File:Cortisone-3D-balls.png",
+   "File:Cortisone-3D-skeletal-sticks.png",
+   "File:Cortisone-3D-sticks.png",
+   "File:Cortisone-3d.png",
+   "File:Cortisone.png",
+   "File:Issoria lathonia.jpg",
+   "File:Philip Showalter Hench.jpg",
+   "File:Tablica tadeusza Reichsteina we Włocławku.jpg",
+   "File:Thadeus Reichstein ETH-Bib Portr 10137.jpg",
+   "File:Woodward cortisone.png"
+  ]
+ },
+ "amir-peleg-takadu-water-leak-analytics": {
+  "commons": [
+   "TaKaDu",
+   "water distribution pipe",
+   "water leak street",
+   "burst water main",
+   "water utility control room",
+   "water network leak detection"
+  ],
+  "categories": [
+   "Category:Water leaks"
+  ],
+  "wikis": [
+   [
+    "he",
+    "תקדו"
+   ]
+  ],
+  "exclude": [
+   "File:Burst Water Main - geograph.org.uk - 1141357.jpg",
+   "File:Burst Water Main - geograph.org.uk - 49981.jpg",
+   "File:Burst Water Main - geograph.org.uk - 966983.jpg",
+   "File:Burst Water Main in Melbourne July 2019.jpg",
+   "File:Burst water main (geograph 2646387).jpg",
+   "File:Burst water main - Collier Street - geograph.org.uk - 1696834.jpg",
+   "File:Burst water main - geograph.org.uk - 6679915.jpg",
+   "File:Burst water main - geograph.org.uk - 7251825.jpg",
+   "File:Burst water main - geograph.org.uk - 7389872.jpg",
+   "File:Burst water main near Dorton - geograph.org.uk - 4245404.jpg",
+   "File:Burst water main, Wilderness Road, Earley - geograph.org.uk - 1851422.jpg",
+   "File:Burst water main^ - geograph.org.uk - 4452996.jpg",
+   "File:Covered Reservoir in Bullaburra NSW Australia.jpg",
+   "File:Drinking water.jpg",
+   "File:Fayetteville water tower.jpg",
+   "File:Fire hydrant flushing rusty water.jpg",
+   "File:Fort Canning Service Reservoir.JPG",
+   "File:Hornsey, burst water main repairs - geograph.org.uk - 6800281.jpg",
+   "File:Neillsville Standpipe.jpg",
+   "File:New Street Reservoir, Woodland Park, New Jersey.jpg",
+   "File:Oxbow Water Tower.jpg",
+   "File:PWD Great Lakes water main installation (14058449987).jpg",
+   "File:Temporary Bypass Piping - feed hydrant.jpg",
+   "File:Temporary Bypass Piping - service connection.jpg",
+   "File:Temporary Bypass Piping - temporary fire hydrant.jpg",
+   "File:Water main burst (1574642).jpg",
+   "File:Water main burst (1574643).jpg",
+   "File:WaterMainSaddleTap.jpg",
+   "File:WisconsinRapidsWisconsinWaterTower.jpg"
+  ]
+ },
+ "sela-hurwitz-aboud-pirak-egfr-antibodies-erbitux": {
+  "commons": [
+   "Michael Sela",
+   "Michael Sela Weizmann",
+   "Sela Michael",
+   "cetuximab structure",
+   "EGFR antibody"
+  ],
+  "categories": [
+   "Category:Michael Sela",
+   "Category:Cetuximab"
+  ],
+  "wikis": [
+   [
+    "he",
+    "מיכאל סלע"
+   ]
+  ],
+  "exclude": [
+   "File:1NQL.png",
+   "File:Active versus inactive structures of the EGFR kinase domain and common EGFR somatic mutations.png",
+   "File:Cetuximab-Sarotalocan.gif",
+   "File:Cetuximab.png",
+   "File:EGF Receptor.jpg",
+   "File:EGFR-targeting therapies inhibiting EGFR activation and signal transduction.jpg",
+   "File:Epidermal Growth Factor Receptor (EGFR) with Spitz protein.png",
+   "File:Issoria lathonia.jpg",
+   "File:Necitumumab EGFR 6B3S.png",
+   "File:PDB 1ivo EBI.jpg",
+   "File:PDB 1m14 EBI.jpg",
+   "File:PDB 1m17 EBI.jpg",
+   "File:PDB 1mox EBI.jpg",
+   "File:PDB 1nql EBI.jpg",
+   "File:PDB 1xkk EBI.jpg",
+   "File:PDB 1yy9 EBI.jpg",
+   "File:PDB 1z9i EBI.png",
+   "File:PDB 2gs2 EBI.jpg",
+   "File:PDB 2gs6 EBI.jpg",
+   "File:PDB 2gs7 EBI.png",
+   "File:PDB 2itn EBI.png",
+   "File:PDB 2ito EBI.png",
+   "File:PDB 2itp EBI.png",
+   "File:PDB 2itq EBI.png",
+   "File:PDB 2itt EBI.png",
+   "File:PDB 2itu EBI.png",
+   "File:PDB 2itv EBI.png",
+   "File:PDB 2itw EBI.jpg",
+   "File:PDB 2itx EBI.jpg",
+   "File:PDB 2ity EBI.jpg",
+   "File:PDB 2itz EBI.png",
+   "File:PDB 2j5e EBI.png",
+   "File:PDB 2j5f EBI.jpg",
+   "File:PDB 2j6m EBI.jpg",
+   "File:Sela Michael.jpg",
+   "File:Structural model of ligand dependent activation of EGFR.png",
+   "File:TUNEL staining of HNSCC tumor spheroids.png",
+   "File:The EGFR structure.png",
+   "File:The gene structure of epidermal growth factor receptor (EGFR) and the genetic targets for curcumin and epidermal growth factor receptor-tyrosine kinase (EGFR-TKIs).png",
+   "File:XBio illustration – Epidermal Growth Factor Receptor.png"
+  ]
+ }
 }

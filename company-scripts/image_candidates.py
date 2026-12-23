@@ -39,8 +39,8 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUERIES = os.path.join(ROOT, "company-scripts", "image_queries.json")
-OUT = os.path.join(ROOT, "image-candidates", "2026-12-18")
-BRANCH = "image-candidates-2026-12-18"
+OUT = os.path.join(ROOT, "image-candidates", "2026-12-23-round2")
+BRANCH = "image-candidates-round2-2026-12-23"
 
 UA = "MaaseiIsraelImageCandidates/1.0 (research script; python-urllib)"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -50,6 +50,7 @@ MAX_PER_PAGE = 40      # candidates kept per page
 THUMB_WIDTH = 500      # preview width (a standard Wikimedia thumbnail step)
 MIN_SIDE = 300         # skip pictures smaller than this on the long side
 SEARCH_LIMIT = 15      # results per Commons search
+SEARCH_PAUSE = 2.0     # extra pause before each search (the search was often busy in round 1)
 PAUSE = 0.25           # seconds between API calls, to be polite
 DL_PAUSE = 1.0         # seconds between picture downloads (Wikimedia limits fast downloads)
 
@@ -76,7 +77,7 @@ def log(msg):
     print(msg, flush=True)
 
 
-def get_json(url, params, tries=4):
+def get_json(url, params, tries=6):
     params = dict(params, format="json", formatversion="2", maxlag="5")
     full = url + "?" + urllib.parse.urlencode(params)
     last = None
@@ -87,9 +88,9 @@ def get_json(url, params, tries=4):
                 data = json.loads(r.read().decode("utf-8"))
             if "error" in data:
                 code = data["error"].get("code", "")
-                if code == "maxlag":
-                    time.sleep(5 * (i + 1))
-                    last = "maxlag"
+                if code in ("maxlag", "cirrussearch-too-busy-error", "ratelimited"):
+                    time.sleep(8 * (i + 1))  # the search is busy: wait and try again
+                    last = code
                     continue
                 raise RuntimeError("API error: " + code)
             time.sleep(PAUSE)
@@ -97,6 +98,8 @@ def get_json(url, params, tries=4):
         except (urllib.error.URLError, TimeoutError, ConnectionError, RuntimeError,
                 json.JSONDecodeError) as e:
             last = str(e)
+            if isinstance(e, urllib.error.HTTPError) and e.code == 429:
+                time.sleep(20 * (i + 1))
             if isinstance(e, urllib.error.HTTPError) and e.code == 404:
                 break
             time.sleep(3 * (i + 1))
@@ -158,7 +161,17 @@ def article_files(lang, title):
     return [im["title"] for im in pages[0].get("images", [])]
 
 
+def commons_category(cat):
+    """Files in a Commons category (round 2)."""
+    data = get_json(COMMONS_API, {
+        "action": "query", "list": "categorymembers", "cmtitle": cat,
+        "cmtype": "file", "cmlimit": "50",
+    })
+    return [m["title"] for m in data.get("query", {}).get("categorymembers", [])]
+
+
 def commons_search(query):
+    time.sleep(SEARCH_PAUSE)
     data = get_json(COMMONS_API, {
         "action": "query", "list": "search", "srnamespace": "6",
         "srsearch": query + " filetype:bitmap", "srlimit": str(SEARCH_LIMIT),
@@ -224,7 +237,8 @@ def do_page(slug, spec):
     folder = os.path.join(OUT, slug)
     os.makedirs(folder, exist_ok=True)
     found = []  # (title, where)
-    seen = set()
+    # round 2: files already found for this page in round 1 are left out
+    seen = set(spec.get("exclude", []))
 
     def add(titles, where):
         for t in titles:
@@ -242,6 +256,16 @@ def do_page(slug, spec):
             add(article_files("he", title), "he.wikipedia: " + title)
         except Exception as e:  # noqa: BLE001
             failures.append((slug, "article he:" + title, str(e)))
+    for lang, title in spec.get("wikis", []):
+        try:
+            add(article_files(lang, title), lang + ".wikipedia: " + title)
+        except Exception as e:  # noqa: BLE001
+            failures.append((slug, "article " + lang + ":" + title, str(e)))
+    for cat in spec.get("categories", []):
+        try:
+            add(commons_category(cat), "commons category: " + cat)
+        except Exception as e:  # noqa: BLE001
+            failures.append((slug, "category " + cat, str(e)))
     for q in spec.get("commons", []):
         try:
             add(commons_search(q), "commons search: " + q)

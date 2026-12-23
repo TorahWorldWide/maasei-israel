@@ -413,7 +413,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -545,7 +546,8 @@
     ]
    ],
    "media": [
-    "m5"
+    "m5",
+    "m7"
    ]
   },
   {
@@ -1849,6 +1851,43 @@
    "width": 355,
    "height": 472,
    "caption": "An Eveready No. 742 portable battery, marked for use before February 1943."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1905%20tubular%20flashlight%20ad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1905_tubular_flashlight_ad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1905-04-19",
+   "width": 468,
+   "height": 193,
+   "caption": "1905 advertisement by the American Electrical Novelty & Manufacturing Company for a tubular flashlight"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enamel%20advert%2C%20Eveready%2C%20extra%20long%20life%20battery.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Enamel_advert,_Eveready,_extra_long_life_battery.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alf van Beem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-11-24",
+   "width": 1770,
+   "height": 2362,
+   "caption": "Enamel advertising sign for Eveready batteries and flashlights, with text in Bengali"
   }
  ],
  "check": {

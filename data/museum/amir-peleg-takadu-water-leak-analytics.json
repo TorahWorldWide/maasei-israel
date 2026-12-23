@@ -355,7 +355,9 @@
       "media": [
         "m2",
         "m3",
-        "m6"
+        "m6",
+        "m8",
+        "m9"
       ]
     },
     {
@@ -493,7 +495,8 @@
         ]
       ],
       "media": [
-        "m5"
+        "m5",
+        "m10"
       ]
     },
     {
@@ -1776,6 +1779,63 @@
       "width": 3456,
       "height": 2304,
       "caption": "חיבור צינור שירות לצינור מים ראשי מתחת לכביש"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20photo%20of%20a%20water%20leak%20on%20Camberwell%20Place%202022-10-08%2010.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:A_photo_of_a_water_leak_on_Camberwell_Place_2022-10-08_10.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Thomas Booker (CoderThomasB)",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-10-08",
+      "width": 4608,
+      "height": 3456,
+      "caption": "דליפת מים שמציפה כביש ברחוב קמברוול פלייס, 8 באוקטובר 2022"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burst%20water%20main%20-%20Collier%20Street%20-%20geograph.org.uk%20-%201696845.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Burst_water_main_-_Collier_Street_-_geograph.org.uk_-_1696845.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Stephen McKay",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-02-03",
+      "width": 1280,
+      "height": 958,
+      "caption": "צינור מים ראשי שהתפוצץ ברחוב קולייר, 2010"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20water%20leak%20at%20Camberwell%20Place%20is%20fixed%202022-10-10%201.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_water_leak_at_Camberwell_Place_is_fixed_2022-10-10_1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Thomas Booker (CoderThomasB)",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2022-10-10",
+      "width": 4608,
+      "height": 3456,
+      "caption": "הכביש ברחוב קמברוול פלייס אחרי תיקון הדליפה, 10 באוקטובר 2022"
     }
   ],
   "check": {

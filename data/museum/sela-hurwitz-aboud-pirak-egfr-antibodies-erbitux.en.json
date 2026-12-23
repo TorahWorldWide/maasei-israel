@@ -174,7 +174,9 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m8",
+        "m11"
       ]
     },
     {
@@ -288,7 +290,8 @@
       ],
       "media": [
         "m3",
-        "m4"
+        "m4",
+        "m10"
       ]
     },
     {
@@ -483,7 +486,8 @@
         ]
       ],
       "media": [
-        "m5"
+        "m5",
+        "m9"
       ]
     },
     {
@@ -1836,6 +1840,81 @@
       "width": 2048,
       "height": 2048,
       "caption": "Model of the antibody necitumumab's binding fragment bound to the outer part of EGFR"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Michael%20Sela%2C%201973.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Prof._Michael_Sela,_1973.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fritz Cohen",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s1"
+      ],
+      "date": "1973-01-01",
+      "width": 2048,
+      "height": 3072,
+      "caption": "Professor Michael Sela, dean of the biology faculty at the Weizmann Institute, Rehovot, 1973"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1yy9.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1yy9.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Itayba at Hebrew Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2006",
+      "width": 633,
+      "height": 259,
+      "caption": "The EGFR molecule (purple) bound by an arm of the antibody cetuximab (Erbitux), model 1YY9"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HeLa%20cell%20endocytic%20pathway%20labeled%20for%20EGFR%20and%20transferrin.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HeLa_cell_endocytic_pathway_labeled_for_EGFR_and_transferrin.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Matthew R G Russell",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2005-09-01",
+      "width": 3259,
+      "height": 3510,
+      "caption": "Epidermal growth factor receptors labelled inside HeLa cells"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Sela%20Auditorium.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Sela_Auditorium.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "קוונטום דוץ",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2022-05-29",
+      "width": 4032,
+      "height": 3024,
+      "caption": "The Michael Sela Auditorium, May 2022, a few days after his death"
     }
   ],
   "check": {

@@ -160,7 +160,11 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
    ]
   },
   {
@@ -290,7 +294,11 @@
    "media": [
     "m1",
     "m2",
-    "m4"
+    "m4",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -625,7 +633,9 @@
    ],
    "media": [
     "m5",
-    "m6"
+    "m6",
+    "m15",
+    "m16"
    ]
   }
  ],
@@ -1728,6 +1738,192 @@
    "width": 1080,
    "height": 641,
    "caption": "מבט פנורמי על העיר גיומרי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyumri%20church%20aerial%201988.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gyumri_church_aerial_1988.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. gov agencies",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1988-12-20",
+   "width": 1000,
+   "height": 667,
+   "caption": "נזק לכנסיית המושיע הקדוש בגיומרי, אז לנינקן, במבט מהאוויר, 20 בדצמבר 1988"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyumri%20ruins%201988.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gyumri_ruins_1988.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. gov agencies",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1988",
+   "width": 1000,
+   "height": 606,
+   "caption": "הריסות בגיומרי (לנינקן) שבארמניה הסובייטית, 1988"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyumri%20church%201988.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gyumri_church_1988.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. gov agencies",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1988",
+   "width": 1000,
+   "height": 673,
+   "caption": "כנסיית המושיע הקדוש בגיומרי ואוהלים לידה, דצמבר 1988"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armenia10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armenia10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LoMit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988",
+   "width": 1416,
+   "height": 959,
+   "caption": "פעולת חילוץ בהריסות אחרי רעידת האדמה בארמניה, דצמבר 1988"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins%20in%20Spitak%20after%20the%201988%20earthquake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruins_in_Spitak_after_the_1988_earthquake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LoMit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988",
+   "width": 3076,
+   "height": 1918,
+   "caption": "הריסות בעיר ספיטאק אחרי רעידת האדמה של 1988"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armenia1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armenia1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LoMit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988",
+   "width": 1398,
+   "height": 955,
+   "caption": "נוף העיר ספיטאק אחרי רעידת האדמה, 1988"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armenia11.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armenia11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LoMit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988",
+   "width": 1500,
+   "height": 961,
+   "caption": "בניין שנהרס ברעידת האדמה בארמניה, 1988"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988%20Spitak%20earthquake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1988_Spitak_earthquake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2012-08-19",
+   "width": 864,
+   "height": 792,
+   "caption": "מפת עוצמת הטלטול של רעידת האדמה בספיטאק, דצמבר 1988, של הסקר הגאולוגי האמריקני"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruin%20of%20Building%20Destroyed%20in%201988%20Spitak%20Earthquake%20-%20Gyumri%20-%20Armenia%20-%2002%20%2819112633668%29%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_02_(19112633668)_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-06-30",
+   "width": 3640,
+   "height": 2577,
+   "caption": "שרידי בניין שנהרס ברעידת האדמה של 1988, גיומרי, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khachkar%20in%20Etchmiadzin%2C%201988%20Spitak%27s%20earthquake.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Khachkar_in_Etchmiadzin,_1988_Spitak%27s_earthquake.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MSyuzan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-08-08",
+   "width": 2448,
+   "height": 3264,
+   "caption": "אבן צלב באצ'מיאדזין לזכר קורבנות רעידת האדמה בספיטאק ב־1988"
   }
  ],
  "check": {

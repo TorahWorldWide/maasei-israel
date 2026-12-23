@@ -177,7 +177,8 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m8"
    ]
   },
   {
@@ -418,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -1870,6 +1873,42 @@
    "width": 4096,
    "height": 2304,
    "caption": "Smritivan, the memorial garden for victims of the 2001 Gujarat earthquake, in Bhuj."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDF%20Aid%20Mission%20to%20India%2C%20January%202001%20%2811047258185%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_India,_January_2001_(11047258185).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2001",
+   "width": 897,
+   "height": 712,
+   "caption": "IDF aid mission to India, January 2001: surgeons operating inside a tent"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2001%20Gujarat%20earthquake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2001_Gujarat_earthquake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USGS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 606,
+   "height": 463,
+   "caption": "Map of aftershocks of the 2001 Gujarat earthquake; the yellow star marks the epicentre"
   }
  ],
  "check": {

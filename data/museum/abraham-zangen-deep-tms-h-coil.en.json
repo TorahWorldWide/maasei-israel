@@ -152,7 +152,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8"
+      ]
     },
     {
       "id": "s2",
@@ -186,7 +188,8 @@
         "m3",
         "m4",
         "m6",
-        "m7"
+        "m7",
+        "m9"
       ]
     },
     {
@@ -1517,6 +1520,44 @@
       "width": 4096,
       "height": 2304,
       "caption": "A transcranial magnetic stimulation laboratory, photographed on a documentary film set, 2017."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Zangen%20Profile%20Picture.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Zangen_Profile_Picture.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Abraham Zangen",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013-11-25",
+      "width": 905,
+      "height": 990,
+      "caption": "Abraham Zangen, 2013"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Figure%20FMM-LU.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Figure_FMM-LU.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "SergeyMakaroff",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-12-26",
+      "width": 4773,
+      "height": 2423,
+      "caption": "Model of the electric field a TMS coil induces in a human head, 2023"
     }
   ],
   "check": {

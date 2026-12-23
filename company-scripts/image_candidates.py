@@ -51,6 +51,7 @@ THUMB_WIDTH = 500      # preview width (a standard Wikimedia thumbnail step)
 MIN_SIDE = 300         # skip pictures smaller than this on the long side
 SEARCH_LIMIT = 15      # results per Commons search
 PAUSE = 0.25           # seconds between API calls, to be polite
+DL_PAUSE = 1.0         # seconds between picture downloads (Wikimedia limits fast downloads)
 
 SKIP_WORDS = re.compile(
     r"(flag[ _]of|coat[ _]of[ _]arms|logo|icon|symbol|wiki|commons-|"
@@ -102,7 +103,8 @@ def get_json(url, params, tries=4):
     raise RuntimeError(last or "unknown error")
 
 
-def download(url, path, tries=4):
+def download(url, path, tries=3):
+    global DL_PAUSE
     last = None
     for i in range(tries):
         try:
@@ -115,12 +117,17 @@ def download(url, path, tries=4):
             with open(tmp, "wb") as f:
                 f.write(data)
             os.replace(tmp, path)
-            time.sleep(PAUSE)
+            time.sleep(DL_PAUSE)
             return
         except urllib.error.HTTPError as e:
             last = "HTTP %d" % e.code
             if e.code == 429:
-                time.sleep(15 * (i + 1))
+                try:
+                    wait = int(e.headers.get("Retry-After", "20"))
+                except Exception:  # noqa: BLE001
+                    wait = 20
+                time.sleep(min(max(wait, 10), 60))
+                DL_PAUSE = min(DL_PAUSE * 2, 8.0)  # slow down for the rest of the run
             elif e.code in (403, 404):
                 break
             else:
@@ -199,6 +206,18 @@ def safe_name(n, title, mime):
         ext = ".png"  # thumbnails of these come back as png
     base = re.sub(r"[^A-Za-z0-9]+", "-", title.split(":", 1)[-1].rsplit(".", 1)[0])
     return "%02d-%s%s" % (n, base[:60].strip("-").lower() or "image", ext)
+
+
+def done_count(slug):
+    """Pages finished in an earlier run are skipped (page-level resume)."""
+    meta = os.path.join(OUT, slug, "candidates.json")
+    if not os.path.exists(meta):
+        return None
+    try:
+        recs = json.load(open(meta, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    return sum(1 for r in recs if r.get("downloaded"))
 
 
 def do_page(slug, spec):
@@ -341,6 +360,11 @@ def main():
     for i, slug in enumerate(slugs, 1):
         if slug not in specs:
             failures.append((slug, "page", "not in image_queries.json"))
+            continue
+        prev = done_count(slug)
+        if prev is not None:
+            counts[slug] = prev
+            log("[%d/%d] %s: %d images (done in an earlier run)" % (i, len(slugs), slug, prev))
             continue
         try:
             counts[slug] = do_page(slug, specs[slug])

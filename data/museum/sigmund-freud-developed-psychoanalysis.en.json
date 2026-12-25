@@ -1,0 +1,1787 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "sigmund-freud-developed-psychoanalysis",
+ "deed": "הרופא זיגמונד פרויד פיתח את הפסיכואנליזה, שיטת טיפול שבה המטופל אומר כל מה שעולה בדעתו.",
+ "canonical_type": "idea-that-changed",
+ "year": "1896",
+ "title": "Sigmund Freud, the Jewish doctor who developed psychoanalysis, a treatment where patients talk",
+ "trailer": [
+  {
+   "text": "Sigmund Freud, a Jewish doctor in Vienna, developed psychoanalysis, a treatment in which the patient says anything that comes to mind.",
+   "claims": [
+    "c1",
+    "c12",
+    "c42",
+    "c83"
+   ]
+  },
+  {
+   "text": "The name \"talking cure\" came from another doctor's patient, a thirsty young woman who for several weeks could not drink.",
+   "claims": [
+    "c27",
+    "c31",
+    "c19"
+   ]
+  },
+  {
+   "text": "In March 1938, after German troops entered Austria, the Gestapo arrested his daughter Anna and questioned her for hours.",
+   "claims": [
+    "c61",
+    "c62",
+    "c63",
+    "c65",
+    "c64"
+   ]
+  },
+  {
+   "text": "Anna's arrest made leaving urgent, and on 4 June 1938 Freud left Vienna.",
+   "claims": [
+    "c-fix-8",
+    "c64",
+    "c67"
+   ]
+  },
+  {
+   "text": "His patients' couch came with him to London, but four of his sisters could not get exit visas and remained in Vienna.",
+   "claims": [
+    "c47",
+    "c68",
+    "c69",
+    "c-fix-9"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "Born",
+   "value": "6 May 1856, Freiberg, now in the Czech Republic",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "label": "The act",
+   "value": "Developed psychoanalysis, a treatment in which the patient says anything that comes to mind",
+   "claims": [
+    "c42",
+    "c83"
+   ]
+  },
+  {
+   "label": "The word \"psychoanalysis\"",
+   "value": "In use by him by 1896",
+   "claims": [
+    "c44",
+    "c83"
+   ]
+  },
+  {
+   "label": "Partner in the 1895 book",
+   "value": "Josef Breuer, Studies on Hysteria",
+   "claims": [
+    "c34"
+   ]
+  },
+  {
+   "label": "Left Vienna",
+   "value": "4 June 1938, for London",
+   "claims": [
+    "c67"
+   ]
+  },
+  {
+   "label": "Died",
+   "value": "23 September 1939, aged 83",
+   "claims": [
+    "c72",
+    "c73"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "A Family Bible with an Inscription",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Sigmund Freud was born on 6 May 1856 to Jewish parents, Amalia and Jakob.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His name at birth was Sigismund Schlomo, and his birthplace was the small town of Freiberg, now in the Czech Republic.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "According to the Jewish Virtual Library, his father was a Jewish wool merchant of modest means.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "When he was three, the family moved to Vienna.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "When Freud was already an adult, his father dedicated a copy of the family Bible to him.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "The inscription was in Hebrew and called the book a \"keepsake and a token of love.\"",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "According to the Library of Congress, Freud lived a secular life and continued to identify himself as a Jew.",
+      "claims": [
+       "c7"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "From Research to Patients",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Freud studied medicine at the University of Vienna, and in 1881 he qualified as a Doctor of Medicine.",
+      "claims": [
+       "c8",
+       "c9",
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "He chose early to concentrate on research in neurology.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "Financial considerations led him to become a clinician.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "He gained experience at the General Hospital in Vienna and then opened a practice at his residence, most famously at Berggasse 19.",
+      "claims": [
+       "c12",
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Freud travelled to Paris to study with Jean-Martin Charcot at the Salpêtrière Hospital.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "When he returned to Vienna he used hypnosis, massage and pressure on the head.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "With hypnotic suggestion, the doctor commanded patients to stop having symptoms.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "The Glass Pushed Away",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "His colleague, the physician Josef Breuer, told Freud about one of his patients, and the story impressed him.",
+      "claims": [
+       "c17",
+       "c18"
+      ]
+     },
+     {
+      "text": "The patient became known as \"Anna O.\", and her real name was Bertha Pappenheim.",
+      "claims": [
+       "c19",
+       "c20",
+       "c21"
+      ]
+     },
+     {
+      "text": "She was born in Vienna in 1859 to Jewish parents.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "Breuer treated her, and Freud himself never did.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Freud told her case in a lecture in America in 1909.",
+      "claims": [
+       "c23",
+       "c24",
+       "c25",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "By his account, she fell ill while caring for her father, whom she tenderly loved.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "For several weeks she could not drink, in spite of tormenting thirst.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "She would take a glass of water in her hand, and as soon as it touched her lips she would push it away.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "One day, in hypnosis, she talked about her English governess, whom she disliked.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "She told how the governess's little dog, which she abhorred, had drunk out of a glass.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "She gave the treatment the name \"talking cure,\" and jokingly called it \"chimney sweeping.\"",
+      "claims": [
+       "c31"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "What Became of Anna O.",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Freud described Anna O.'s talking cure as a \"great therapeutic success.\"",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "According to the Library of Congress, the treatment was not nearly as successful as Breuer and Freud claimed.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "Mikkel Borch-Jacobsen wrote that Breuer ended the treatment in June 1882, and not because Pappenheim had recovered.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "In 1904 Pappenheim founded the League of Jewish Women.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1895 Freud and Breuer published Studies on Hysteria together.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "In 1909 Freud said that if it is a merit to have created psychoanalysis, the merit is not his.",
+      "claims": [
+       "c35",
+       "c24",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "He explained that Breuer made the first use of the method, when Freud was still a student facing his last examinations.",
+      "claims": [
+       "c18",
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "The Rule: Say Everything",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Freud discovered that, in spite of all his efforts, he could not hypnotize all of his patients.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "He came to dislike hypnosis, which he saw as a fanciful and, so to speak, mystical aid, and resolved to give it up.",
+      "claims": [
+       "c37",
+       "c38"
+      ]
+     },
+     {
+      "text": "For a time he would lay his hand on the patient's forehead and say that the memory emerging at that moment would be the right one.",
+      "claims": [
+       "c39"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Only later did he ask patients to say whatever crossed their minds, and this he called \"free association.\"",
+      "claims": [
+       "c40",
+       "c41"
+      ]
+     },
+     {
+      "text": "The rule was that the patient must say anything that comes into his mind and lay aside criticism.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "For Freud, interpretation was necessary to give meaning to thoughts that seemed random.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "By 1896 he had abandoned hypnosis and started using the word \"psychoanalysis.\"",
+      "claims": [
+       "c44"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "Madame Benvenisti's Couch",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Freud's couch was a present from a patient, a Madame Benvenisti, around 1890.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "Freud added a richly detailed Qashqa'i carpet on top of the rather plain couch.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "Nearly all of his patients lay on it for decades.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The patient Sergei Pankejeff, known as the \"Wolf Man,\" remembered that there was always a feeling of sacred peace and quiet in the rooms.",
+      "claims": [
+       "c48"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Dreams, Wednesdays and Dora",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Interpretation of Dreams was published in 1899, and the date printed on it was 1900.",
+      "claims": [
+       "c49",
+       "c-fix-5",
+       "c-fix-6"
+      ]
+     },
+     {
+      "text": "Its key idea is that the dream is the expression of a disguised wish.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "A group called the Wednesday Psychological Society met every week in Freud's apartment.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "By 1906 it had sixteen members, including Carl Jung and Otto Rank.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "A teenager known as \"Dora,\" who had been resisting the advances of a family friend, rejected Freud and his ideas and left the treatment.",
+      "claims": [
+       "c53",
+       "c54"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "Five Lectures Without a Page",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In December 1908 Freud was invited to lecture at Clark University in the United States.",
+      "claims": [
+       "c-fix-1",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "Until then psychoanalysis was known mainly in continental Europe, and even there it was a fringe movement.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "The speaker's honorarium was raised from $400 to $750, and Freud was offered an honorary degree if he came.",
+      "claims": [
+       "c55"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In September 1909 he gave five lectures there on five consecutive days, from the 7th to the 11th.",
+      "claims": [
+       "c24",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "He spoke in German and without a written text.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "He planned each lecture on a walk with Sandor Ferenczi.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "He told the audience that appearing as a lecturer before students of the New World was a new and somewhat embarrassing experience for him.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "According to the Jewish Virtual Library, the International Psychoanalytical Association was founded in 1910.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "The Gestapo at Berggasse 19",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In May 1933 the Nazis burned Freud's books in Berlin.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "He is quoted as saying: \"What progress we are making. In the Middle Ages they would have burned me.\"",
+      "claims": [
+       "c60"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "On 15 March 1938, three days after German troops entered Austria, an SA platoon searched Berggasse 19.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "Two days later Princess Marie Bonaparte came from Paris and offered organizational, diplomatic and financial support.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "On 22 March the Gestapo raided Freud's rooms.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "His daughter Anna was arrested and taken to Gestapo headquarters, in the former Hotel Metropol.",
+      "claims": [
+       "c63",
+       "c64"
+      ]
+     },
+     {
+      "text": "She returned only in the evening, after hours of questioning.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "According to the Jewish Museum Berlin, Freud changed his mind about leaving only after she was arrested.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "According to the Library of Congress blog, he had agreed to leave a few days earlier, and the arrest added urgency to the decision.",
+      "claims": [
+       "c-fix-7",
+       "c-fix-8"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Freud left Vienna on 4 June 1938 and arrived in London two days later.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "The couch came to London too.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Four of Freud's sisters could not get exit visas and remained in Vienna.",
+      "claims": [
+       "c69",
+       "c-fix-9"
+      ]
+     },
+     {
+      "text": "In 1942 the sisters were transported to the Theresienstadt ghetto, where Adolfine soon died.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "In the fall Rosa, Marie and Pauline were transported from there to the Treblinka extermination camp.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "Freud died on 23 September 1939, aged 83, not knowing their eventual fate.",
+      "claims": [
+       "c72",
+       "c73"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Prizes, Criticism and a 2023 Review",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "According to the Jewish Virtual Library, Freud received the Goethe Prize for Literature in 1930.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "According to the same source, in 1935 he was elected an honorary member of the British Royal Society of Medicine.",
+      "claims": [
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The critic Frederick Crews wrote in 1988 that Freud was a pseudo-scientist from the hour he published The Interpretation of Dreams.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "TIME wrote in 1992 that even some orthodox Freudians concede that his emphasis on sexuality as the root cause of all neuroses was too narrow.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "In the same article the psychiatrist Thomas Gutheil said that Freud moved the doctor from giving orders to a more receptive role.",
+      "claims": [
+       "c78"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 2023 a review of eleven meta-analyses on psychodynamic therapy was published.",
+      "claims": [
+       "c79",
+       "c80"
+      ]
+     },
+     {
+      "text": "The researchers concluded that this therapy is evidence-based for depressive, anxiety, personality and somatic symptom disorders.",
+      "claims": [
+       "c80"
+      ]
+     },
+     {
+      "text": "They also noted limitations in specific research areas, such as risk of bias and imprecision, and wrote that these are comparable to those of other evidence-based psychotherapies.",
+      "claims": [
+       "c81"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The Sigmund Freud Museum in Vienna opened in 1971, when Anna Freud made her first visit to the city, 33 years after her exile.",
+      "claims": [
+       "c82"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "Who invented the talking treatment?",
+   "versions": [
+    {
+     "says": "The Jewish Virtual Library writes of psychoanalysis as Freud's new clinical method.",
+     "claims": [
+      "c83"
+     ]
+    },
+    {
+     "says": "An opinion piece by Pavi Sandhu on a Scientific American guest blog says that Breuer invented the talking cure.",
+     "claims": [
+      "c84"
+     ]
+    },
+    {
+     "says": "Freud himself said that if creating psychoanalysis is a merit, it is not his.",
+     "claims": [
+      "c35"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "Did Anna O.'s treatment succeed?",
+   "versions": [
+    {
+     "says": "Freud described it as a \"great therapeutic success.\"",
+     "claims": [
+      "c21"
+     ]
+    },
+    {
+     "says": "The Library of Congress writes that the treatment was not nearly as successful as Breuer and Freud claimed.",
+     "claims": [
+      "c32"
+     ]
+    },
+    {
+     "says": "Mikkel Borch-Jacobsen wrote that the treatment ended in June 1882, and not because the patient had recovered.",
+     "claims": [
+      "c20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "Which book opened psychoanalysis?",
+   "versions": [
+    {
+     "says": "The British Psychoanalytical Society calls Studies on Hysteria (1895), by Freud and Breuer, the first psychoanalytic work.",
+     "claims": [
+      "c34"
+     ]
+    },
+    {
+     "says": "The Library of Congress writes that The Interpretation of Dreams marks the beginning of psychoanalysis.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The conclusion of the 2023 review speaks of psychodynamic therapy, not of Freud's original method.",
+   "claims": [
+    "c80"
+   ]
+  },
+  {
+   "text": "Freud was offered an honorary degree by Clark University, and in the sources we checked we did not find whether it was conferred.",
+   "claims": [
+    "c55"
+   ]
+  },
+  {
+   "text": "The Goethe Prize and the Royal Society of Medicine membership rest on one source here, and were not checked with the bodies that gave them.",
+   "claims": [
+    "c74",
+    "c75"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פרויד נולד ב-6 במאי 1856 להורים יהודים, עמליה ויעקב.",
+   "source": "src1",
+   "quote": "born on 6th May 1856 to Jewish parents, Amalia and Jakob Freud",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "הוא נולד בשם זיגיסמונד שלמה בעיירה פרייברג, היום בצ'כיה.",
+   "source": "src2",
+   "quote": "Sigismund Schlomo Freud was born on May 6, 1856, in the small town of Freiberg, now part of the Czech Republic.",
+   "locator": "family section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו היה סוחר צמר יהודי שאמצעיו צנועים.",
+   "source": "src3",
+   "quote": "Freud’s father, a Jewish wool merchant of modest means, moved the family to Leipzig",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "המשפחה עברה לווינה כשהיה בן שלוש.",
+   "source": "src1",
+   "quote": "When Sigmund was three, the Freuds moved to Vienna.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "אביו הקדיש לו כשהיה בוגר עותק של התנ\"ך המשפחתי.",
+   "source": "src2",
+   "quote": "Jacob Freud, Sigmund's father, dedicated a copy of the family Bible to his adult son",
+   "locator": "family Bible",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "ההקדשה בעברית קראה לתנ\"ך מזכרת ואות אהבה.",
+   "source": "src2",
+   "quote": "with a Hebrew inscription calling it a \"keepsake and a token of love.\"",
+   "locator": "family Bible",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "פרויד חי חיים חילוניים והמשיך להזדהות כיהודי.",
+   "source": "src2",
+   "quote": "Freud would live a secular life while continuing to identify himself as a Jew.",
+   "locator": "family section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "הוא למד רפואה באוניברסיטת וינה.",
+   "source": "src1",
+   "quote": "Freud became very interested in medical and scientific research, and went on to study medicine at the University of Vienna.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הוא הוסמך לדוקטור לרפואה ב-1881.",
+   "source": "src3",
+   "quote": "and qualified as Doctor of Medicine in 1881.",
+   "locator": "training",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא בחר מוקדם להתרכז במחקר בנוירולוגיה.",
+   "source": "src2",
+   "quote": "Freud chose early to concentrate on research in neurology",
+   "locator": "training",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "שיקולי כסף הביאו אותו להיות רופא מטפל.",
+   "source": "src2",
+   "quote": "Financial considerations led Freud to become a clinician.",
+   "locator": "early practice",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הוא צבר ניסיון בבית החולים הכללי של וינה לפני שפתח מרפאה.",
+   "source": "src2",
+   "quote": "He gained experience at the General Hospital in Vienna before establishing his own practice",
+   "locator": "early practice",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הוא פתח מרפאה בביתו, והכתובת הידועה ביותר היא ברגגאסה 19.",
+   "source": "src2",
+   "quote": "establishing his own practice at his residence, most famously at Berggasse 19.",
+   "locator": "early practice",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הוא נסע לפריז ללמוד אצל שארקו בבית החולים סלפטרייר.",
+   "source": "src1",
+   "quote": "travelled to Paris to study at the Salpêtrière Hospital with Jean-Martin Charcot",
+   "locator": "Paris",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "כשחזר לווינה השתמש בהיפנוזה, בעיסוי ובלחץ על הראש.",
+   "source": "src4",
+   "quote": "When Freud returned to Vienna, he began using hypnosis, massage, and pressure on the head",
+   "locator": "therapy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "בסוגסטיה היפנוטית ציווה הרופא על המטופלים להפסיק לסבול מהתסמינים.",
+   "source": "src4",
+   "quote": "With hypnotic suggestion, a doctor commanded patients to stop having symptoms.",
+   "locator": "therapy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "פרויד התרשם ממה ששמע מעמיתו יוזף ברויר על אחת ממטופלותיו.",
+   "source": "src4",
+   "quote": "Freud was impressed by what he heard from his colleague Josef Breuer about one of his patients",
+   "locator": "Anna O.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "פרויד סיפר שהיה סטודנט לפני בחינותיו האחרונות כשרופא אחר בווינה התחיל בשיטה.",
+   "source": "src5",
+   "quote": "I was a student, busy with the passing of my last examinations, when another physician of Vienna",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "ברויר טיפל באנה או, ופרויד עצמו מעולם לא טיפל בה.",
+   "source": "src6",
+   "quote": "was actually never treated by Freud himself but by his friend and mentor Josef Breuer.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "ברויר הפסיק את הטיפול ביוני 1882, ולא משום שפפנהיים החלימה.",
+   "source": "src6",
+   "quote": "So when Breuer terminated the treatment in June 1882, it was not because Bertha Pappenheim had recovered",
+   "locator": "treatment",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "פרויד תיאר את הריפוי בדיבור של אנה או כהצלחה טיפולית גדולה.",
+   "source": "src6",
+   "quote": "Freud as well would always describe \"Anna O.\"'s talking cure as a \"great therapeutic success\" (1923).",
+   "locator": "aftermath",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "ברטה פפנהיים נולדה בווינה ב-27 בפברואר 1859 להורים יהודים.",
+   "source": "src6",
+   "quote": "She was born February 27, 1859 in Vienna to Jewish parents.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "השיטה יושמה לראשונה במקרה של נערה אחת בשנים 1880 עד 1882.",
+   "source": "src5",
+   "quote": "made the first application of, this method to the case of an hysterical girl (1880-82).",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "פרויד נתן חמש הרצאות בחמישה ימים רצופים, מ-7 עד 11 בספטמבר.",
+   "source": "src7",
+   "quote": "delivered five lectures on five consecutive days from Tuesday, September 7 through Saturday the 11th.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "פרויד אמר שההופעה לפני סטודנטים של העולם החדש חדשה ומעט מביכה בשבילו.",
+   "source": "src5",
+   "quote": "It is a new and somewhat embarrassing experience for me to appear as lecturer before students of the New World.",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "המחלה הופיעה כשהמטופלת טיפלה באביה, שאהבה מאוד.",
+   "source": "src5",
+   "quote": "The illness first appeared while the patient was caring for her father, whom she tenderly loved,",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "במשך כמה שבועות לא יכלה לשתות, למרות צמא מייסר.",
+   "source": "src5",
+   "quote": "at one time for several weeks a loss of the power to drink, in spite of tormenting thirst.",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "היא הייתה לוקחת כוס מים ודוחפת אותה כשנגעה בשפתיה.",
+   "source": "src5",
+   "quote": "She would take a glass of water in her hand, but as soon as it touched her lips she would push it away",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "בהיפנוזה דיברה על האומנת האנגלייה שלה, שלא חיבבה.",
+   "source": "src5",
+   "quote": "she was talking one day in hypnosis about her English governess, whom she disliked,",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "היא סיפרה שהכלב הקטן של האומנת שתה מתוך כוס.",
+   "source": "src5",
+   "quote": "how that lady's little dog, that she abhorred, had drunk out of a glass.",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "המטופלת קראה לטיפול ריפוי בדיבור, ובצחוק ניקוי ארובות.",
+   "source": "src5",
+   "quote": "gave this new kind of treatment the name \"talking cure,\" or jokingly designated it as \"chimney sweeping.\"",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "הטיפול של ברויר הצליח הרבה פחות ממה שהוא ופרויד טענו.",
+   "source": "src4",
+   "quote": "Although Breuer's treatment was not nearly as successful as he and Freud claimed",
+   "locator": "Anna O.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ב-1904 ייסדה פפנהיים את ליגת הנשים היהודיות.",
+   "source": "src6",
+   "quote": "In 1904 she founded the League of Jewish Women",
+   "locator": "later life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "פרויד וברויר פרסמו ב-1895 את מחקרים בהיסטריה, שהמקור מכנה העבודה הפסיכואנליטית הראשונה.",
+   "source": "src1",
+   "quote": "Freud published Studies on Hysteria (1895) with Breuer, the first ever ‘psychoanalytic’ work.",
+   "locator": "method",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "פרויד אמר שאם יש זכות ביצירת הפסיכואנליזה, היא איננה זכותו.",
+   "source": "src5",
+   "quote": "Granted that it is a merit to have created psychoanalysis, it is not my merit.",
+   "locator": "first lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "פרויד גילה שאינו מצליח להפנט את כל מטופליו.",
+   "source": "src8",
+   "quote": "when I discovered that, in spite of all my efforts, I could not hypnotize by any means all of my patients",
+   "locator": "second lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "הוא התחיל לסלוד מההיפנוזה, אמצעי דמיוני וכמעט מיסטי בעיניו.",
+   "source": "src8",
+   "quote": "Now hypnosis, as a fanciful, and so to speak, mystical, aid, I soon came to dislike",
+   "locator": "second lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "הוא החליט לוותר על ההיפנוזה.",
+   "source": "src8",
+   "quote": "I resolved to give up hypnotism and to make the cathartic method independent of it.",
+   "locator": "second lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "הוא אמר שהזיכרון שיעלה כשיניח יד על המצח הוא הנכון.",
+   "source": "src8",
+   "quote": "the memory which would emerge at the moment that I laid my hand on the patient's forehead would be the right one",
+   "locator": "second lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "רק אחר כך ביקש מהמטופלים לומר כל מה שעובר בראשם.",
+   "source": "src4",
+   "quote": "Only later did he ask them to say whatever crossed their minds.",
+   "locator": "therapy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "לשיטה הזאת קרא אסוציאציה חופשית.",
+   "source": "src4",
+   "quote": "This he called \"free association,\" what the patient \"Anna O.\" had already described as the \"talking cure.\"",
+   "locator": "therapy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "המטופל חייב לומר כל מה שעולה בדעתו ולהניח בצד ביקורת.",
+   "source": "src9",
+   "quote": "He must say anything that comes into his mind, fully laying aside such critical choice",
+   "locator": "third lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "לפי פרויד נדרש פירוש כדי לתת משמעות לאסוציאציות החופשיות.",
+   "source": "src4",
+   "quote": "For Freud, interpretation was necessary to give meaning to the apparently random thoughts of free association.",
+   "locator": "therapy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "עד 1896 נטש פרויד את ההיפנוזה והתחיל להשתמש במונח פסיכואנליזה.",
+   "source": "src1",
+   "quote": "By 1896, Freud had abandoned hypnosis and started using the term ‘psychoanalysis’",
+   "locator": "method",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הספה הייתה מתנה ממטופלת, גברת בנבניסטי, בסביבות 1890.",
+   "source": "src10",
+   "quote": "Freud’s couch was a present from a patient, a Madame Benvenisti, around 1890.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "פרויד הוסיף שטיח קשקאי מעל ספה פשוטה למדי.",
+   "source": "src10",
+   "quote": "The richly detailed Qashqa’i carpet on top, which Freud himself added, hides a rather plain body,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "כמעט כל מטופליו של פרויד שכבו על הספה במשך עשרות שנים.",
+   "source": "src11",
+   "quote": "Nearly all of Freud's patients for decades lay on that carpet, on that couch",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "סרגיי פנקייב זכר תחושה קבועה של שלווה ושקט מקודשים.",
+   "source": "src10",
+   "quote": "There was always a feeling of sacred peace and quiet here.",
+   "locator": "Wolf Man quotation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "פירוש החלום יצא ב-1899 ועליו הודפסה השנה 1900.",
+   "source": "src3",
+   "quote": "was published in 1899, bearing 1900 as printing date,",
+   "locator": "books",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הרעיון המרכזי של הספר הוא שחלום מבטא משאלה מוסווית.",
+   "source": "src12",
+   "quote": "Its key idea on which so much else is built: the dream is the expression of a disguised wish.",
+   "locator": "A Dream is a Wish",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "החברה הפסיכולוגית של יום רביעי נפגשה בכל שבוע בדירתו של פרויד.",
+   "source": "src1",
+   "quote": "formed the Wednesday Psychological Society, which met every week in Freud’s apartment",
+   "locator": "movement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "עד 1906 היו בקבוצה 16 חברים, ובהם יונג וראנק.",
+   "source": "src1",
+   "quote": "By 1906 the group had grown to a membership of sixteen, including Carl Jung and Otto Rank",
+   "locator": "movement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "דורה דחתה את פרויד ואת רעיונותיו ועזבה את הטיפול.",
+   "source": "src4",
+   "quote": "Dora rejected Freud and his ideas and left the treatment.",
+   "locator": "Dora",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הנערה התנגדה לחיזוריו של ידיד המשפחה.",
+   "source": "src4",
+   "quote": "The teenager had been resisting the advances of a family friend",
+   "locator": "Dora",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "שכר ההרצאות עלה מ-400 ל-750 דולר, ולפרויד הוצע תואר כבוד אם יבוא.",
+   "source": "src7",
+   "quote": "the speaker's honorarium increased from $400 to $750, and Freud was offered an honorary degree if he came.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "הפסיכואנליזה הייתה מוכרת בעיקר ביבשת אירופה, וגם שם הייתה תנועת שוליים.",
+   "source": "src7",
+   "quote": "its reputation was primarily confined to continental Europe; even there, it was distinctly a fringe movement.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ההרצאות היו בגרמנית, בלי טקסט כתוב, וכל אחת תוכננה בטיול עם פרנצי.",
+   "source": "src7",
+   "quote": "Given in German and following no written text, each was extemporaneously planned on a walk with Ferenczi.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "האגודה הפסיכואנליטית הבינלאומית נוסדה ב-1910.",
+   "source": "src3",
+   "quote": "a worldwide organization called the International Psychoanalytical Association (IPA) was founded in 1910.",
+   "locator": "movement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "במאי 1933 שרפו הנאצים את ספרי פרויד בברלין.",
+   "source": "src13",
+   "quote": "In May, Nazis burned Freud's books in Berlin.",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "פרויד מצוטט באומרו שבימי הביניים היו שורפים אותו.",
+   "source": "src1",
+   "quote": "What progress we are making. In the Middle Ages they would have burned me.",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "ב-15 במרץ 1938 ערכה מחלקת אס-אה חיפוש בברגגאסה 19.",
+   "source": "src14",
+   "quote": "On March 15, 1938, three days after the German troops had entered Austria, an SA platoon searches Berggasse 19.",
+   "locator": "gallery text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-22 במרץ פשט הגסטפו על חדריו של פרויד.",
+   "source": "src14",
+   "quote": "On March 22, the Gestapo raids Freud’s rooms.",
+   "locator": "gallery text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "אנה פרויד נעצרה ונלקחה למטה הגסטפו במלון מטרופול לשעבר.",
+   "source": "src14",
+   "quote": "Anna Freud is arrested and taken to the Gestapo headquarters at the former Hotel Metropol at Morzinplatz",
+   "locator": "gallery text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "פרויד לא שינה את דעתו עד שבתו אנה נעצרה בידי הגסטפו.",
+   "source": "src15",
+   "quote": "He did not change his mind until his daughter Anna was arrested by the Gestapo.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "היא חזרה רק בערב, אחרי שעות של חקירה.",
+   "source": "src14",
+   "quote": "she only returns in the evening after hours of questioning.",
+   "locator": "gallery text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "יומיים אחרי החיפוש ב-15 במרץ באה מארי בונפרט מפריז והציעה תמיכה ארגונית, דיפלומטית וכספית.",
+   "source": "src14",
+   "quote": "Two days later, Princess Marie Bonaparte arrives from Paris in order to offer organizational, diplomatic, and financial support to the Freud family.",
+   "locator": "gallery text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "פרויד עזב את וינה ב-4 ביוני 1938 והגיע ללונדון כעבור יומיים.",
+   "source": "src16",
+   "quote": "Freud left Vienna on June 4, 1938, and arrived in London two days later.",
+   "locator": "exhibition text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הספה הגיעה עם פרויד מווינה ללונדון.",
+   "source": "src10",
+   "quote": "When Freud came to London from Vienna in 1938, the couch came too.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "ארבע מאחיותיו של פרויד לא היו איתו בלונדון.",
+   "source": "src13",
+   "quote": "Among those not present were four of Freud's sisters, Adolfine Freud, Pauline Freud Winternitz,",
+   "locator": "departure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "ב-1942 הועברו האחיות לטרזיינשטט, ואדולפינה מתה שם זמן קצר אחר כך.",
+   "source": "src13",
+   "quote": "In 1942, they were transported to the Theresienstadt ghetto, where Adolfine soon died.",
+   "locator": "sisters",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "בסתיו הועברו רוזה, מארי ופאולינה מטרזיינשטט לטרבלינקה.",
+   "source": "src13",
+   "quote": "In the fall, Rosa, Marie, and Pauline were transported from Theresienstadt to the Treblinka extermination camp,",
+   "locator": "sisters",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "פרויד מת בגיל 83 בלי לדעת מה עלה בגורל אחיותיו.",
+   "source": "src13",
+   "quote": "Freud died three weeks later, at the age of 83, not knowing the eventual fate of his sisters.",
+   "locator": "ending",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "פרויד מת ב-23 בספטמבר 1939.",
+   "source": "src16",
+   "quote": "He died on September 23, 1939.",
+   "locator": "exhibition text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "פרויד קיבל את פרס גתה לספרות ב-1930.",
+   "source": "src3",
+   "quote": "Freud was honored with the Goethe Prize for Literature (1930)",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "פרויד נבחר לחבר כבוד בחברה המלכותית לרפואה ב-1935.",
+   "source": "src3",
+   "quote": "was elected Honorary Member of the British Royal Society of Medicine (1935).",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "קרוז כתב שפרויד היה פסידו-מדען משעה שפרסם את פירוש החלום.",
+   "source": "src12",
+   "quote": "Freud was already a pseudo-scientist from the hour he published The Interpretation of Dreams.",
+   "locator": "quotation by Frederick Crews, 1988",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "גם כמה פרוידיאנים אורתודוקסים מודים שהדגש על מיניות היה צר מדי.",
+   "source": "src17",
+   "quote": "Even some orthodox Freudians concede that his emphasis on sexuality as the root cause of all neuroses was too narrow.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "גוטהייל אמר שפרויד העביר את הרופא מנותן פקודות לתפקיד קשוב יותר.",
+   "source": "src17",
+   "quote": "He changed the position of the doctor from that of an authoritarian giving orders to a more receptive role.",
+   "locator": "quotation of Thomas Gutheil",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "הסקירה כללה אחת עשרה מטא-אנליזות.",
+   "source": "src18",
+   "quote": "In total, eleven meta-analyses were included.",
+   "locator": "results",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "הסקירה הסיקה שטיפול פסיכודינמי מבוסס ראיות לכמה סוגי הפרעות.",
+   "source": "src18",
+   "quote": "PDT represents an evidence‐based psychotherapy for depressive, anxiety, personality and somatic symptom disorders.",
+   "locator": "conclusion",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "הסקירה ציינה מגבלות כמו סיכון להטיה וחוסר דיוק, הדומות לאלה של פסיכותרפיות אחרות מבוססות ראיות.",
+   "source": "src18",
+   "quote": "Some limitations in specific research areas exist, such as risk of bias and imprecision, which are, however, comparable to those of other evidence‐based psychotherapies.",
+   "locator": "limitations",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "מוזיאון פרויד נפתח ב-1971, כשאנה פרויד ביקרה בווינה לראשונה מאז גלותה.",
+   "source": "src19",
+   "quote": "The Sigmund Freud Museum opened in 1971, when Anna Freud made her first visit to Vienna, 33 years after her exile.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "עד 1896 השתמש במילה פסיכואנליזה לציון השיטה הקלינית החדשה שלו.",
+   "source": "src3",
+   "quote": "By 1896, he was using the term “psychoanalysis” to refer to his new clinical method and the theories on which it was based.",
+   "locator": "method",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "מאמר דעה בבלוג אורחים של סיינטיפיק אמריקן מייחס לברויר את המצאת הריפוי בדיבור.",
+   "source": "src20",
+   "quote": "invented the talking cure, the treatment approach central to all forms of psychotherapy.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "ספריית הקונגרס כותבת שפירוש החלום מסמן את תחילת הפסיכואנליזה.",
+   "source": "src12",
+   "quote": "The Interpretation of Dreams marks the beginning of psychoanalysis.",
+   "locator": "A Dream is a Wish",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "בדצמבר 1908 קיבל פרויד הזמנה להרצות באוניברסיטת קלארק.",
+   "source": "src7",
+   "quote": "In December of 1908, the Viennese physician Sigmund Freud (1856-1939) received an intriguing invitation",
+   "locator": "introduction, opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "ב-1909 הרצה פרויד על פסיכואנליזה באוניברסיטת קלארק.",
+   "source": "src-fix-1",
+   "quote": "Lectured on psychoanalysis at Clark University, Worcester, Mass.",
+   "locator": "biographical chronology, 1909",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ב-1909 נסע פרויד לארצות הברית.",
+   "source": "src1",
+   "quote": "In 1909 they travelled, along with Hungarian analyst Sándor Ferenczi, to the USA",
+   "locator": "1909",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "פרויד הוסמך לדוקטור לרפואה באוניברסיטת וינה ב-1881.",
+   "source": "src-fix-1",
+   "quote": "M.D., University of Vienna, Vienna, Austria",
+   "locator": "biographical chronology, 1881",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "פירוש החלום יצא לאור ב-1899.",
+   "source": "src1",
+   "quote": "In 1899 Freud published The Interpretation of Dreams.",
+   "locator": "1899",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "על מהדורת 1900 של פירוש החלום רשומה השנה 1900.",
+   "source": "src12",
+   "quote": "Leipzig and Vienna: 1900.",
+   "locator": "caption of the 1900 edition",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "פרויד הסכים לעזוב את אוסטריה כמה ימים לפני מעצרה של אנה.",
+   "source": "src13",
+   "quote": "Freud had finally agreed to leave Austria a few days before.",
+   "locator": "March 1938",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "מעצרה של אנה הוסיף דחיפות להחלטה לעזוב, שפרויד קיבל ימים ספורים קודם לכן.",
+   "source": "src13",
+   "quote": "her arrest added urgency to a decision Freud made only days before",
+   "locator": "March 1938",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-9",
+   "text": "ארבע האחיות לא הצליחו להשיג אשרות יציאה ונשארו בווינה.",
+   "source": "src13",
+   "quote": "Unable to secure exit visas, they remained in Vienna, with as much financial assistance as the Freuds could arrange.",
+   "locator": "sisters",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "British Psychoanalytical Society, Sigmund Freud page",
+   "url": "https://psychoanalysis.org.uk/freud",
+   "kind": "academic",
+   "date": "2015"
+  },
+  {
+   "id": "src2",
+   "label": "Library of Congress, Freud exhibition, Formative Years",
+   "url": "https://www.loc.gov/exhibits/freud/freud01.html",
+   "kind": "museum"
+  },
+  {
+   "id": "src3",
+   "label": "Jewish Virtual Library, Sigmund Freud",
+   "url": "https://www.jewishvirtuallibrary.org/sigmund-freud",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "Library of Congress, Freud exhibition, Therapy",
+   "url": "https://www.loc.gov/exhibits/freud/freud02.html",
+   "kind": "museum"
+  },
+  {
+   "id": "src5",
+   "label": "Sigmund Freud, First Lecture, on the York University site",
+   "url": "https://psychclassics.yorku.ca/Freud/Origin/origin1.htm",
+   "kind": "academic",
+   "date": "1910"
+  },
+  {
+   "id": "src6",
+   "label": "Psychology Today blog, Mikkel Borch-Jacobsen on Bertha Pappenheim",
+   "url": "https://psychologytoday.com/gb/blog/freuds-patients/201201/bertha-pappenheim-1859-1936",
+   "kind": "news",
+   "date": "2012-01-29"
+  },
+  {
+   "id": "src7",
+   "label": "Raymond E. Fancher, introduction to Freud's lectures, on the York University site",
+   "url": "https://psychclassics.yorku.ca/Freud/Origin/intro.htm",
+   "kind": "academic",
+   "date": "1998"
+  },
+  {
+   "id": "src8",
+   "label": "Sigmund Freud, Second Lecture, on the York University site",
+   "url": "https://psychclassics.yorku.ca/Freud/Origin/origin2.htm",
+   "kind": "academic",
+   "date": "1910"
+  },
+  {
+   "id": "src9",
+   "label": "Sigmund Freud, Third Lecture, on the York University site",
+   "url": "https://psychclassics.yorku.ca/Freud/Origin/origin3.htm",
+   "kind": "academic",
+   "date": "1910"
+  },
+  {
+   "id": "src10",
+   "label": "Freud Museum London, Freud's psychoanalytic couch",
+   "url": "https://www.freud.org.uk/about-us/the-house/sigmund-freuds-famous-psychoanalytic-couch/",
+   "kind": "museum",
+   "date": "2024-01-11"
+  },
+  {
+   "id": "src11",
+   "label": "Linda Hall Library, Freud and the psychoanalytic couch",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/sigmund-freud/",
+   "kind": "academic",
+   "date": "2026-05-06"
+  },
+  {
+   "id": "src12",
+   "label": "Library of Congress, Freud exhibition, Theory",
+   "url": "https://www.loc.gov/exhibits/freud/freud02a.html",
+   "kind": "museum"
+  },
+  {
+   "id": "src13",
+   "label": "Library of Congress blog, Freud's Last Days in Vienna",
+   "url": "https://blogs.loc.gov/loc/2019/09/freuds-last-days-in-vienna-as-nazis-approached/",
+   "kind": "archive",
+   "date": "2019-09-23"
+  },
+  {
+   "id": "src14",
+   "label": "Sigmund Freud Museum Vienna, Raids in Berggasse",
+   "url": "https://www.freud-museum.at/en/subsites-gallery",
+   "kind": "museum"
+  },
+  {
+   "id": "src15",
+   "label": "Jewish Museum Berlin, Freud: emigration",
+   "url": "https://www.jmberlin.de/freud/emigration_e.html",
+   "kind": "museum",
+   "date": "2006"
+  },
+  {
+   "id": "src16",
+   "label": "Library of Congress, Freud exhibition, From the Individual to Society",
+   "url": "https://www.loc.gov/exhibits/freud/freud03a.html",
+   "kind": "museum"
+  },
+  {
+   "id": "src17",
+   "label": "TIME, Is Freud Finished?",
+   "url": "https://time.com/archive/6720627/is-freud-finished",
+   "kind": "news",
+   "date": "1992-07-06"
+  },
+  {
+   "id": "src18",
+   "label": "World Psychiatry, review of psychodynamic psychotherapy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+   "kind": "academic",
+   "date": "2023-05-09"
+  },
+  {
+   "id": "src19",
+   "label": "Institute for Human Sciences, Vienna, Remembering Freud in Vienna",
+   "url": "https://iwm.at/publication/iwmpost-article/remembering-freud-in-vienna-from-exile-to-pop-icon",
+   "kind": "academic"
+  },
+  {
+   "id": "src20",
+   "label": "Scientific American guest blog, opinion article by Pavi Sandhu on Josef Breuer",
+   "url": "https://www.scientificamerican.com/blog/mind-guest-blog/step-aside-freud-josef-breuer-is-the-true-father-of-modern-psychotherapy/",
+   "kind": "news",
+   "date": "2015"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Library of Congress, finding aid to the Sigmund Freud Papers",
+   "url": "https://tile.loc.gov/storage-services/service/mss/eadxmlmss/eadpdfmss/2004/ms004017.pdf",
+   "kind": "archive"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1C5jEGlWtlY",
+   "youtube_id": "1C5jEGlWtlY",
+   "source_page": "https://www.youtube.com/watch?v=1C5jEGlWtlY",
+   "source_name": "Freud Museum London",
+   "credit": "Freud Museum London",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A tour of the Freud Museum London, Freud's final home, from the museum's own channel.",
+   "illustrates": [
+    "s6",
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 94,
+   "w1_fixed": 7
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 7,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "sigmund-freud-developed-psychoanalysis",
+  "lead_id": "L0516",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "born on 6th May 1856 to Jewish parents, Amalia and Jakob Freud",
+   "url": "https://psychoanalysis.org.uk/freud"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

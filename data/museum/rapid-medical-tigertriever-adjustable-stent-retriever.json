@@ -301,7 +301,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s4",
@@ -1764,6 +1766,24 @@
       "width": 2627,
       "height": 1771,
       "caption": "פארק ההייטק ביקנעם עילית, 2014"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stroke%20ischemic.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Stroke_ischemic.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "National Heart Lung and Blood Insitute (NIH)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "2013-11-12",
+      "width": 475,
+      "height": 381,
+      "caption": "איור של שבץ איסכמי: קריש דם שהגיע מעורק הצוואר חוסם עורק במוח"
     }
   ],
   "check": {

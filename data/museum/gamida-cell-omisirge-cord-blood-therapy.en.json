@@ -160,7 +160,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7",
+        "m8"
+      ]
     },
     {
       "id": "s2",
@@ -313,7 +316,9 @@
       ],
       "media": [
         "m2",
-        "m5"
+        "m5",
+        "m9",
+        "m10"
       ]
     },
     {
@@ -1779,6 +1784,82 @@
       "width": 3099,
       "height": 2066,
       "caption": "A detached umbilical cord, the source of cord blood and its stem cells."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadassah%20Ein%20Kerem%20Medical%20Center%20-%20panoramio.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hadassah_Ein_Kerem_Medical_Center_-_panoramio.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Yuri Raysper",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2015",
+      "width": 4361,
+      "height": 2907,
+      "caption": "Hadassah Ein Kerem Medical Center in Jerusalem, 2015"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadassah%20Medical%20Center%20by%20David%20Shankbone.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hadassah_Medical_Center_by_David_Shankbone.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "David Shankbone",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007",
+      "width": 3264,
+      "height": 2448,
+      "caption": "Hadassah Medical Center in Ein Kerem, Jerusalem, December 2007"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicotinamide%20capsules.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nicotinamide_capsules.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mauro Cateb",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023-02-18",
+      "width": 3125,
+      "height": 2323,
+      "caption": "Nicotinamide capsules, 500 mg each"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicotinamide%203D%20ball.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nicotinamide_3D_ball.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Jynto ( talk )",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2011-07-03",
+      "width": 2000,
+      "height": 1326,
+      "caption": "Ball-and-stick model of nicotinamide, the amide form of vitamin B3"
     }
   ],
   "check": {

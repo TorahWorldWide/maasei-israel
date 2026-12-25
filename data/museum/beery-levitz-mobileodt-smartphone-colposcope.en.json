@@ -461,7 +461,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s7",
@@ -1379,6 +1382,44 @@
       "width": 6016,
       "height": 4016,
       "caption": "A woman registers for a free breast and cervical cancer screening, 2016."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VIAPosCIN1.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:VIAPosCIN1.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "Haeok Lee1,2*, Mary Sue Makin3, Jasintha T Mtengezo4,5 and Address Malata6",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2015-09-11",
+      "width": 512,
+      "height": 384,
+      "caption": "Visual inspection with acetic acid: a positive cervix, photographed by cervicography"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VIANeg.gif?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:VIANeg.gif",
+      "source_name": "Wikimedia Commons",
+      "credit": "Haeok Lee1,2*, Mary Sue Makin3, Jasintha T Mtengezo4,5 and Address Malata6",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s6"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2015-09-11",
+      "width": 499,
+      "height": 375,
+      "caption": "Visual inspection with acetic acid: a negative cervix, photographed by cervicography"
     }
   ],
   "check": {

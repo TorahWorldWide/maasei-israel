@@ -318,7 +318,8 @@
       ],
       "media": [
         "m4",
-        "m5"
+        "m5",
+        "m6"
       ]
     },
     {
@@ -1279,6 +1280,25 @@
       "width": 1260,
       "height": 630,
       "caption": "Safe infant sleep tip: a firm, flat mattress in a safety-approved crib."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleep%20Apnea%20Monitor%20%28Infant%29.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sleep_Apnea_Monitor_(Infant).png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-07-31",
+      "width": 1500,
+      "height": 1500,
+      "caption": "Illustration of an infant sleep apnea monitor with a belt around the baby"
     }
   ],
   "check": {

@@ -315,7 +315,9 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m5",
+        "m6"
       ]
     },
     {
@@ -1704,6 +1706,44 @@
       "width": 1649,
       "height": 1116,
       "caption": "שיחה עם שר המדע של ברזיל מרקוס פונטס, ובין המשתתפים נציג הומביוגז, 2020"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bag%20digester%20-%202%20%284644386374%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bag_digester_-_2_(4644386374).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "SuSanA Secretariat",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-05-27",
+      "width": 2048,
+      "height": 1536,
+      "caption": "משפחת חקלאים ליד נירובי בקניה עם מערכת ביוגז ביתית חדשה מסוג שקית, 2010"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plastic%20tube%20digester.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Plastic_tube_digester.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "BiogasME",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-06-29",
+      "width": 1600,
+      "height": 900,
+      "caption": "איור של מעכל ביוגז בצינור פלסטיק: פתח לזבל, מעכל, יציאת גז ויציאת תרכיז"
     }
   ],
   "check": {

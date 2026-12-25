@@ -1,0 +1,1589 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "tullio-levi-civita-absolute-differential-calculus",
+ "deed": "טוליו לוי-צ'יוויטה פיתח עם מורו גרגוריו ריצ'י-קורבסטרו את החשבון הדיפרנציאלי המוחלט שהמציא ריצ'י, הכלי שבעזרתו כתב איינשטיין את משוואות הכבידה.",
+ "canonical_type": "scientific-discovery",
+ "year": "1900",
+ "title": "הוא שם את האצבע על הנקודה החלשה בהוכחה של איינשטיין",
+ "trailer": [
+  {
+   "text": "אלברט איינשטיין האמין שההוכחה שלו נכונה.",
+   "claims": [
+    "c37"
+   ]
+  },
+  {
+   "text": "בתוך שבועות הוא הודה שטוליו לוי-צ'יוויטה, מתמטיקאי מפדובה, שם את האצבע על הנקודה החלשה ביותר בה.",
+   "claims": [
+    "c37",
+    "c42",
+    "c36"
+   ]
+  },
+  {
+   "text": "איינשטיין כתב לו שמעולם לא הייתה לו התכתבות מעניינת כל כך.",
+   "claims": [
+    "c41"
+   ]
+  },
+  {
+   "text": "את משוואות הכבידה שלו כתב איינשטיין בעזרת חשבון שהמציא ריצ'י, מורו של לוי-צ'יוויטה, ושהתלמיד עזר לו לפתח.",
+   "claims": [
+    "c31",
+    "c12",
+    "c11",
+    "c18"
+   ]
+  },
+  {
+   "text": "ב-1938 איבד לוי-צ'יוויטה את הקתדרה ברומא בגלל מוצאו היהודי.",
+   "claims": [
+    "c67",
+    "c71",
+    "c69",
+    "c70"
+   ]
+  },
+  {
+   "text": "הוא עזר לאחרים למצוא משרות מעבר לים, אבל כשהציעו מקלט לו עצמו, הלב לא אפשר לו לנסוע.",
+   "claims": [
+    "c73",
+    "c74"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "29 במרץ 1873, פדובה",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "החיבור עם ריצ'י",
+   "value": "77 עמודים, \"מתמטישה אנאלן\"",
+   "claims": [
+    "c24",
+    "c25"
+   ]
+  },
+  {
+   "label": "ההתכתבות עם איינשטיין",
+   "value": "בערך 11 מכתבים מכל צד",
+   "claims": [
+    "c44"
+   ]
+  },
+  {
+   "label": "הקבלה במרחבים עקומים",
+   "value": "1917",
+   "claims": [
+    "c47"
+   ]
+  },
+  {
+   "label": "מדליית סילבסטר",
+   "value": "1922",
+   "claims": [
+    "c63"
+   ]
+  },
+  {
+   "label": "פיטורים בחוקי הגזע",
+   "value": "1938",
+   "claims": [
+    "c67",
+    "c68"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הבן של ראש העיר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "טוליו לוי-צ'יוויטה נולד בפדובה ב-29 במרץ 1873.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "הוא נולד למשפחה יהודית.",
+      "claims": [
+       "c2",
+       "c1"
+      ]
+     },
+     {
+      "text": "אביו, ג'אקומו לוי-צ'יוויטה, היה עורך דין, ומשנת 1908 סנטור.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "האב כיהן שנים רבות גם כראש עיריית פדובה.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "המשפחה הייתה אמידה ונודעה במסורת ליברלית חזקה.",
+      "claims": [
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "האב רצה מאוד שבנו ילך בעקבותיו ויהיה עורך דין.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "עם זאת, הוא מעולם לא התנגד לו.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "דיוקן האב היה תלוי תמיד בחדר העבודה של הבן, לצד דיוקנו של גריבלדי.",
+      "claims": [
+       "c8"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לוי-צ'יוויטה למד בבית ספר תיכון בפדובה, ושם התגלו יכולותיו הבולטות.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "ב-1890 הוא נרשם לפקולטה למתמטיקה באוניברסיטת פדובה.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "השיטה של המורה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בין מוריו היו ג'וזפה ורונזה וגרגוריו ריצ'י-קורבסטרו.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "ריצ'י הוא שהמציא את החשבון הדיפרנציאלי המוחלט.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "הוא שכלל אותו במשך עשר שנות מחקר.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "השיטה נועדה לבטא חוקים גאומטריים ופיזיקליים במרחבים אוקלידיים ולא אוקלידיים.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בשנות ה-80 של המאה ה-19 פרסם ריצ'י מאמר מפורסם שבו פיתח את חשבון הטנזורים.",
+      "claims": [
+       "c15",
+       "c16"
+      ]
+     },
+     {
+      "text": "ב-1893 הוא חשף את היישומים הראשונים של השיטה, ונתן לה לראשונה את שמה.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בפיתוח החשבון נעזר ריצ'י בכמה תלמידים מוכשרים, ובראשם לוי-צ'יוויטה.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "ריצ'י עצמו יישם את שיטות החשבון רק בגאומטריה דיפרנציאלית.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "אחת מעבודותיו המוקדמות של לוי-צ'יוויטה נקראה \"על הטרנספורמציות של משוואות הדינמיקה\".",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "הבקשה של קליין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "המתמטיקאי פליקס קליין דחק בריצ'י להציג את שיטותיו בחיבור מלא, כדי שיהיו נגישות יותר.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "ריצ'י עשה זאת רק כעבור חמש שנים נוספות.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "לפי ארכיון תולדות המתמטיקה של אוניברסיטת סנט אנדרוס, קליין ביקש את המאמר כשפגש את לוי-צ'יוויטה בפדובה ב-1899.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ריצ'י ולוי-צ'יוויטה כתבו יחד חיבור בן 77 עמודים.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "לפי \"מילון הביוגרפיות המדעיות\", הוא פורסם ב-1900 בכתב העת \"מתמטישה אנאלן\".",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "החיבור נכתב בצרפתית, והמחבר הבכיר התפרסם בזכותו בשם הקצר ריצ'י.",
+      "claims": [
+       "c26"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "החיבור לא עורר התלהבות מיוחדת.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "המתמטיקאי הודג' כתב בהספד מ-1943 שהחיבור המשותף הציג את תורת הטנזורים בעיקרה בצורה שבה השתמשו איינשטיין ואחרים 15 שנה מאוחר יותר.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "הכלי של איינשטיין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "במאמר משותף של אלברט איינשטיין ומרסל גרוסמן מ-1913 כבר נעשה שימוש בחשבון הטנזורים של ריצ'י ולוי-צ'יוויטה.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "על תקופת העבודה הזאת כתב איינשטיין שמעולם בחייו לא עמל קשה כל כך.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בעזרת החשבון הדיפרנציאלי המוחלט הצליח איינשטיין לכתוב את משוואות הכבידה שלו.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "יותר מפעם אחת הוא חלק כבוד ליעילות הכלי ולריצ'י.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "על תורת היחסות הכללית כתב איינשטיין שהיא ניצחון אמיתי של שיטות החשבון הדיפרנציאלי הכללי שייסדו גאוס, רימן, כריסטופל, ריצ'י ולוי-צ'יוויטה.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "מכתבים מפדובה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1915 שלח לוי-צ'יוויטה מפדובה מכתב לאיינשטיין.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "לפי החוקרת גלינה ויינשטיין, ההתכתבות התחילה קרוב לוודאי בתחילת מרץ, והמכתב הראשון אבד.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "לוי-צ'יוויטה התנגד לרכיב בעייתי מרכזי בתורה של איינשטיין מ-1914, הוכחה שהופיעה בה.",
+      "claims": [
+       "c36",
+       "c37",
+       "c38"
+      ]
+     },
+     {
+      "text": "ב-5 במרץ השיב איינשטיין שאחרי שיקול יסודי הוא מאמין שההוכחה שלו נכונה.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במכתב הבא ביקש איינשטיין שבפעם הבאה יכתוב לו לוי-צ'יוויטה באיטלקית.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "ב-2 באפריל הודה איינשטיין שההוכחה שלו נכשלת בדיוק במקרה המיוחד שבו טיפל לוי-צ'יוויטה.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "בנספח למכתב הוא הוסיף שמעולם לא הייתה לו התכתבות מעניינת כל כך.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "ב-20 באפריל הוא כתב שלוי-צ'יוויטה שם את האצבע על הנקודה החלשה ביותר בהוכחה.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "במכתב מ-5 במאי הוא הגדיר את ההוכחה כבלתי שלמה.",
+      "claims": [
+       "c43"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "החוקר תיבו דאמור מונה בערך 11 מכתבים מכל צד.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "ממכתביו של לוי-צ'יוויטה שרד רק אחד, מ-28 במרץ 1915.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "לפי ויינשטיין, את הפגם המרכזי בפיתוח של איינשטיין מ-1914 מצא דווקא המתמטיקאי דויד הילברט.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "בנובמבר 1915 חזר איינשטיין למשוואות שדה קווריאנטיות כלליות.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "הסוס של המתמטיקה האמיתית",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1917 הציג לוי-צ'יוויטה את מושג ההקבלה במרחבים עקומים.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "המושג נותן חוק פשוט להעברת וקטור במקביל לעצמו לאורך עקומה.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "לפי פרנקו קרדין מאוניברסיטת פדובה, לוי-צ'יוויטה קיווה שהעבודה תועיל לתורה הגדולה של איינשטיין.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-2 באוגוסט 1917 כתב לו איינשטיין מלוצרן.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "הוא כתב שהוא מתפעל מהאלגנטיות של שיטת החישוב שלו.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "\"ודאי נחמד לרכוב בשדות האלה על סוס המתמטיקה האמיתית\", הוסיף, בזמן שאנשים כמוהו נאלצים להתקדם ברגל ובעמל.",
+      "claims": [
+       "c51"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הודג' כתב שמדובר בהתקדמות בעלת חשיבות יסודית בחשבון הדיפרנציאלי המוחלט.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "החשבון הדיפרנציאלי המוחלט ספג טכניקות נוספות והיה לחשבון הטנזורים.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "המורה ברומא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי \"מילון הביוגרפיות המדעיות\", לוי-צ'יוויטה לימד מכניקה רציונלית באוניברסיטת פדובה מ-1897 עד 1918.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "ב-1918 הוא מונה לקתדרה לאנליזה גבוהה ברומא.",
+      "claims": [
+       "c55"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הודג' תיאר אותו כאדם נמוך קומה, שראייה לקויה הגבילה אותו כל חייו.",
+      "claims": [
+       "c56",
+       "c57"
+      ]
+     },
+     {
+      "text": "ב-1920 כתב לוי-צ'יוויטה במכתב לפיזיקאי זומרפלד שמאז ומתמיד היה אינטרנציונליסט משוכנע, ולא רק במדע.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1925 יצא לאור באיטלקית ספר הרצאותיו על החשבון הדיפרנציאלי המוחלט, בעריכת ד\"ר אנריקו פרסיקו.",
+      "claims": [
+       "c59",
+       "c60"
+      ]
+     },
+     {
+      "text": "שנתיים אחר כך הופיע תרגום לאנגלית.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "במהדורה האנגלית נוספו שני פרקים שנועדו להציג עקרונות יסוד של תורת היחסות הכללית.",
+      "claims": [
+       "c62"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "החברה המלכותית העניקה לו את מדליית סילבסטר ב-1922, וב-1930 בחרה בו כחבר זר.",
+      "claims": [
+       "c63"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-9 בנובמבר 1931 הוא ניסח, אך לא שלח, מכתב לרקטור של אוניברסיטת רומא ובו שאל אם יוכל להניח ששבועת הנאמנות החדשה אינה מונעת ממנו במפורש להתנגד ברוחו.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "ב-30 בנובמבר 1931 הוא חתם על שבועת הנאמנות הפשיסטית.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "ספטמבר 1938",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-5 בספטמבר 1938 נחקקו באיטליה חוקי הגזע.",
+      "claims": [
+       "c66",
+       "c67"
+      ]
+     },
+     {
+      "text": "הם הוציאו כל מי שהיה מרקע יהודי מאוניברסיטאות, מבתי ספר, מאקדמיות וממוסדות אחרים.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "לוי-צ'יוויטה פוטר ממשרת הפרופסור שלו.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "אוניברסיטת רומא השעתה אותו מתפקידו כפרופסור מן המניין.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "נשללה ממנו גם החברות בכל האקדמיות האיטלקיות.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "קרדין כותב שהסיבה הייתה מוצאו היהודי.",
+      "claims": [
+       "c71"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "החדר שלא יצא ממנו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בשנותיו האחרונות הוא עזר לעמיתים ולתלמידים שנפגעו מאנטישמיות.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "בזכותו מצאו רבים מהם משרות בדרום אמריקה או בארצות הברית.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "גם לו עצמו הציעו מקלט מחלקים רבים של העולם.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "מחלת לב קשה מנעה ממנו לנסוע, והוא לא יכול היה להיענות לאף הצעה.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "בשנת חייו האחרונה הוא היה מרותק לחדרו.",
+      "claims": [
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בסוף 1941 הוא לקה בשבץ.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "הוא מת ברומא בדצמבר 1941, בן 68.",
+      "claims": [
+       "c76",
+       "c77",
+       "c1"
+      ]
+     },
+     {
+      "text": "קרדין כותב שהלך לעולמו באדישותה של אומה שיכורה מדיקטטורה, בצל המלחמה.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "החברות המלכותיות של לונדון ואדינבורו התאבלו עליו.",
+      "claims": [
+       "c79"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "על שמו נקרא סמל לוי-צ'יוויטה בחשבון הטנזורים.",
+      "claims": [
+       "c80"
+      ]
+     },
+     {
+      "text": "גם מכתש על הירח נקרא לוי-צ'יוויטה.",
+      "claims": [
+       "c81"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי ביקש קליין את החיבור המשותף?",
+   "versions": [
+    {
+     "says": "לפי ארכיון תולדות המתמטיקה של סנט אנדרוס, ב-1899, כשפגש את לוי-צ'יוויטה בפדובה.",
+     "claims": [
+      "c23"
+     ]
+    },
+    {
+     "says": "לפי ההספד של החברה המלכותית של אדינבורו מ-1943, ההזמנה לריצ'י וללוי-צ'יוויטה הייתה ב-1901.",
+     "claims": [
+      "c82"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "מתי פרסם ריצ'י את המאמר שבו פיתח את חשבון הטנזורים?",
+   "versions": [
+    {
+     "says": "הודג' כותב שב-1887.",
+     "claims": [
+      "c15"
+     ]
+    },
+    {
+     "says": "ארכיון תולדות המתמטיקה של סנט אנדרוס כותב שב-1886.",
+     "claims": [
+      "c16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "איך הסתיים הוויכוח על ההוכחה מ-1914?",
+   "versions": [
+    {
+     "says": "קרדין כותב שהדו-קרב נמשך כמה שבועות, ובמכתב האחרון הודה איינשטיין אסיר התודה בטעותו.",
+     "claims": [
+      "c83"
+     ]
+    },
+    {
+     "says": "ויינשטיין מביאה מכתב שבו איינשטיין הודה רק שההוכחה אינה שלמה במידה מסוימת, וכותבת שאת הפגם המרכזי מצא הילברט.",
+     "claims": [
+      "c43",
+      "c38"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "באיזה יום הוא מת?",
+   "versions": [
+    {
+     "says": "הודג' כותב שמת ב-29 בדצמבר 1941.",
+     "claims": [
+      "c76"
+     ]
+    },
+    {
+     "says": "\"מילון הביוגרפיות המדעיות\" מציין את 20 בדצמבר 1941.",
+     "claims": [
+      "c77"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "כל מכתביו של לוי-צ'יוויטה לאיינשטיין מאותה התכתבות אבדו, מלבד אחד.",
+   "claims": [
+    "c45"
+   ]
+  },
+  {
+   "text": "במקורות שבדקנו על ההתכתבות לא מצאנו אם השניים נפגשו פנים אל פנים.",
+   "claims": [
+    "c44",
+    "c35"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "אוניברסיטת ציריך: מתמטיקאי איטלקי ממוצא יהודי, נולד בפדובה ב-29 במרץ 1873.",
+   "source": "src1",
+   "quote": "Tullio Levi-Civita was an Italian mathematician of Jewish origin, born on 29 March 1873 in Padua.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "טוליו לוי-צ'יוויטה נולד למשפחה יהודית.",
+   "source": "src2",
+   "quote": "born into a Jewish family",
+   "locator": "biography opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו של לוי-צ'יוויטה, ג'אקומו, היה עורך דין, ומשנת 1908 סנטור.",
+   "source": "src3",
+   "quote": "The son of Giacomo Levi–Civita, a lawyer who from 1908 was a senator",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו של לוי-צ'יוויטה היה שנים רבות ראש עיריית פדובה.",
+   "source": "src4",
+   "quote": "was for many years mayor of Padua, and a Senator of the Kingdom of Italy.",
+   "locator": "opening, on the father",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "המשפחה הייתה אמידה ונודעה במסורת ליברלית חזקה.",
+   "source": "src4",
+   "quote": "His family was a wealthy one, well known for its strong Liberal traditions.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "האב רצה מאוד שבנו ילך בעקבותיו ויהיה עורך דין.",
+   "source": "src4",
+   "quote": "Giaccomo Levi-Civita was anxious that his son should follow in his footsteps as a barrister,",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "אביו של לוי-צ'יוויטה מעולם לא התנגד לו.",
+   "source": "src4",
+   "quote": "his father never opposed him",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "דיוקן האב היה תלוי תמיד בחדר העבודה של הבן, לצד דיוקנו של גריבלדי.",
+   "source": "src4",
+   "quote": "the father's portrait always hung, beside that of Garibaldi, in his study.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "לוי-צ'יוויטה למד בבית ספר תיכון בפדובה, ושם התגלו יכולותיו הבולטות.",
+   "source": "src2",
+   "quote": "attended secondary school in Padua where he showed his outstanding abilities",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "ב-1890 נרשם לוי-צ'יוויטה ללימודי מתמטיקה באוניברסיטת פדובה.",
+   "source": "src3",
+   "quote": "In 1890 he enrolled in the Faculty of Mathematics of the University of Padua.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "ורונזה וריצ'י-קורבסטרו היו בין מוריו של לוי-צ'יוויטה.",
+   "source": "src3",
+   "quote": "Giuseppe Veronese and Gregorio Ricci Curbastro were among his teachers.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ריצ'י הוא שהמציא את החשבון הדיפרנציאלי המוחלט.",
+   "source": "src5",
+   "quote": "Ricci is best known for the invention of absolute differential calculus",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ריצ'י שכלל את החשבון הדיפרנציאלי המוחלט במשך עשר שנות מחקר.",
+   "source": "src5",
+   "quote": "which he elaborated over ten years of research",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "החשבון הדיפרנציאלי המוחלט נועד לבטא חוקים גאומטריים ופיזיקליים במרחבים אוקלידיים ולא אוקלידיים.",
+   "source": "src3",
+   "quote": "a particular algorithm designed to express geometric and physical laws in Euclidean and non–Euclidean spaces",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "הודג' מתארך ל-1887 את המאמר של ריצ'י על חשבון הטנזורים.",
+   "source": "src4",
+   "quote": "In 1887 Ricci published his famous paper in which he developed the calculus of tensors,",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "ארכיון סנט אנדרוס מתארך ל-1886 את המאמר של ריצ'י על חשבון הטנזורים.",
+   "source": "src2",
+   "quote": "In 1886 he published a famous paper in which he developed the calculus of tensors",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "ב-1893 חשף ריצ'י את היישומים הראשונים של החשבון ונתן לו לראשונה את שמו.",
+   "source": "src5",
+   "quote": "In 1893 Ricci revealed the first applications of his algorithm ... to which he gave its specific name for the first time.",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "בפיתוח החשבון נעזר ריצ'י בכמה תלמידים מוכשרים, ובראשם לוי-צ'יוויטה.",
+   "source": "src4",
+   "quote": "he was engaged in working out his 'absolute differential calculus', aided by a number of able pupils, foremost among them being Levi-Civita.",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "ריצ'י עצמו יישם את שיטות החשבון רק בגאומטריה דיפרנציאלית.",
+   "source": "src3",
+   "quote": "the methods of absolute differential calculus that Ricci Curbastro had applied only to differential geometry",
+   "locator": "on early work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "אחת מעבודותיו המוקדמות של לוי-צ'יוויטה נקראה \"על הטרנספורמציות של משוואות הדינמיקה\".",
+   "source": "src3",
+   "quote": "Sulle trasformazioni delle equazioni dinamiche",
+   "locator": "on early work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "המתמטיקאי פליקס קליין דחק בריצ'י להציג את שיטותיו בחיבור מלא, כדי שיהיו נגישות יותר.",
+   "source": "src5",
+   "quote": "Klein urged him to make his methods more widely available in a complete exposition",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "ריצ'י פרסם את החיבור המלא רק כעבור חמש שנים נוספות.",
+   "source": "src5",
+   "quote": "Ricci did not do so until five more years had passed.",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "לפי ארכיון תולדות המתמטיקה של אוניברסיטת סנט אנדרוס, קליין ביקש את המאמר כשפגש את לוי-צ'יוויטה בפדובה ב-1899.",
+   "source": "src2",
+   "quote": "The paper was requested by Klein when he met Levi-Civita in Padua in 1899",
+   "locator": "on the 1900 paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ריצ'י ולוי-צ'יוויטה כתבו יחד חיבור בן 77 עמודים.",
+   "source": "src5",
+   "quote": "In collaboration with Levi-Civita, he published a seventy-seven-page memoir entitled",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "החיבור עם ריצ'י פורסם ב-1900 ב\"מתמטישה אנאלן\".",
+   "source": "src3",
+   "quote": "written with Ricci Curbastro and published in 1900 in Mathematische Annalen",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "החיבור נכתב בצרפתית, והמחבר הבכיר התפרסם בזכותו בשם הקצר ריצ'י.",
+   "source": "src5",
+   "quote": "This memoir, written in French, made its senior author famous under the simple name of Ricci",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "החיבור לא עורר התלהבות מיוחדת.",
+   "source": "src5",
+   "quote": "the memoir in the Annalen did not evoke a particularly enthusiastic response.",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "המתמטיקאי הודג' כתב בהספד מ-1943 שהחיבור המשותף הציג את תורת הטנזורים בעיקרה בצורה שבה השתמשו איינשטיין ואחרים 15 שנה מאוחר יותר.",
+   "source": "src4",
+   "quote": "which presented the theory of tensors essentially in the form used by Einstein and others fifteen years later.",
+   "locator": "on the joint memoir",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "במאמר משותף של אלברט איינשטיין ומרסל גרוסמן מ-1913 כבר נעשה שימוש בחשבון הטנזורים של ריצ'י ולוי-צ'יוויטה.",
+   "source": "src6",
+   "quote": "the tensor calculus of Ricci and Levi-Civita is employed to make further advances.",
+   "locator": "on the 1913 paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "איינשטיין כתב בתקופת העבודה עם גרוסמן שמעולם לא עמל קשה כל כך.",
+   "source": "src6",
+   "quote": "in all my life I have not laboured nearly so hard.",
+   "locator": "on the work with Grossmann",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "בעזרת החשבון הדיפרנציאלי המוחלט הצליח איינשטיין לכתוב את משוואות הכבידה שלו.",
+   "source": "src5",
+   "quote": "it was by means of absolute differential calculus that Einstein was able to write his gravitational equations",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "איינשטיין חלק כבוד יותר מפעם אחת ליעילות החשבון ולריצ'י.",
+   "source": "src5",
+   "quote": "on more than one occasion he paid tribute to the efficacy of this tool and to Ricci.",
+   "locator": "Ricci article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "על תורת היחסות הכללית כתב איינשטיין שהיא ניצחון אמיתי של שיטות החשבון הדיפרנציאלי הכללי שייסדו גאוס, רימן, כריסטופל, ריצ'י ולוי-צ'יוויטה.",
+   "source": "src7",
+   "quote": "bedeutet einen wahren Triumph der durch Gauss, Riemann, Christoffel, Ricci, Levi Civiter [sic] begrüdeten Methoden des allgemeinen Differentialkalkulus",
+   "locator": "on relativity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "ב-1915 שלח לוי-צ'יוויטה מפדובה מכתב לאיינשטיין.",
+   "source": "src8",
+   "quote": "In the spring of 1915, Tullio Levi-Civita, at that time in Padua, sent a letter to Albert",
+   "locator": "paragraph 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "לפי החוקרת גלינה ויינשטיין, ההתכתבות התחילה קרוב לוודאי בתחילת מרץ, והמכתב הראשון אבד.",
+   "source": "src9",
+   "quote": "The correspondence between Einstein and Levi-Civita very likely started at the beginning of March ... with a letter from Levi-Civita, which was lost.",
+   "locator": "start of the paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "לוי-צ'יוויטה התנגד לרכיב בעייתי מרכזי בתורה של איינשטיין מ-1914.",
+   "source": "src9",
+   "quote": "Tullio Levi-Civita from Padua, one of the founders of tensor calculus, objected to a major problematic element",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "ב-5 במרץ 1915 כתב איינשטיין שאחרי שיקול יסודי הוא מאמין שההוכחה שלו נכונה.",
+   "source": "src9",
+   "quote": "Yet after thorough considerations, I believe to uphold my proof right",
+   "locator": "letter of 5 March 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "ויינשטיין כותבת שהילברט מצא את הפגם המרכזי בפיתוח של איינשטיין מ-1914.",
+   "source": "src9",
+   "quote": "David Hilbert found the central flaw in Einstein's 1914 derivation.",
+   "locator": "later developments",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "איינשטיין ביקש מלוי-צ'יוויטה לכתוב לו בפעם הבאה באיטלקית.",
+   "source": "src10",
+   "quote": "I would be very glad if you would write to me next time in Italian.",
+   "locator": "Einstein's second letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ב-2 באפריל 1915 הודה איינשטיין שההוכחה שלו נכשלת במקרה המיוחד שבו טיפל לוי-צ'יוויטה.",
+   "source": "src9",
+   "quote": "My proof fails in precisely that special case you have treated",
+   "locator": "letter of 2 April 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "איינשטיין כתב ללוי-צ'יוויטה שמעולם לא הייתה לו התכתבות מעניינת כל כך.",
+   "source": "src10",
+   "quote": "I never had a correspondence as interesting as this before.",
+   "locator": "PS to letter of 2 April 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "ב-20 באפריל 1915 כתב איינשטיין שלוי-צ'יוויטה שם את האצבע על הנקודה החלשה ביותר בהוכחה.",
+   "source": "src9",
+   "quote": "but I acknowledge you that you have put your finger on the weakest point of the proof",
+   "locator": "letter of 20 April 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "איינשטיין כתב במאי 1915 שההוכחה שלו אינה שלמה.",
+   "source": "src9",
+   "quote": "My proof is incomplete to the extent that it is not proven that the",
+   "locator": "letter of 5 May 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "החוקר תיבו דאמור מונה בערך 11 מכתבים מכל צד.",
+   "source": "src10",
+   "quote": "an exchange of ~ 2x11 letters between E and LC",
+   "locator": "slides on 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "ממכתביו של לוי-צ'יוויטה שרד רק אחד, מ-28 במרץ 1915.",
+   "source": "src9",
+   "quote": "Unfortunately, all of Levi-Civita's letters but one single letter were lost ... but only the one from March 28, 1915 was saved",
+   "locator": "on the letters",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "בנובמבר 1915 חזר איינשטיין למשוואות שדה קווריאנטיות כלליות.",
+   "source": "src9",
+   "quote": "in November 1915 he arrived back at generally covariant field equations",
+   "locator": "conclusion",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "ב-1917 הציג לוי-צ'יוויטה את מושג ההקבלה במרחבים עקומים.",
+   "source": "src3",
+   "quote": "His own original research culminated in 1917 in the introduction of the concept of parallelism in curved spaces",
+   "locator": "on parallelism",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "מושג ההקבלה נותן חוק פשוט להעברת וקטור במקביל לעצמו לאורך עקומה.",
+   "source": "src3",
+   "quote": "it furnishes a simple law for transporting a vector parallel to itself along a curve",
+   "locator": "on parallelism",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "לפי פרנקו קרדין מאוניברסיטת פדובה, לוי-צ'יוויטה קיווה שהעבודה תועיל לתורה הגדולה של איינשטיין.",
+   "source": "src8",
+   "quote": "hoping to be “useful” to the great theory of Einstein",
+   "locator": "paragraph 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "במכתב מלוצרן מ-2 באוגוסט 1917 כתב איינשטיין שהוא מתפעל מהאלגנטיות של שיטת החישוב של לוי-צ'יוויטה.",
+   "source": "src10",
+   "quote": "I admire the elegance of your method of calculation.",
+   "locator": "letter of 2 August 1917",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "איינשטיין כתב ללוי-צ'יוויטה שוודאי נחמד לרכוב על סוס המתמטיקה האמיתית.",
+   "source": "src10",
+   "quote": "It must be nice to ride through these fields upon the horse of true mathematics, ... while the like of us have to make our way laboriously on foot.",
+   "locator": "letter of 2 August 1917",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "הודג' כתב שהעבודה מ-1917 היא התקדמות בעלת חשיבות יסודית בחשבון הדיפרנציאלי המוחלט.",
+   "source": "src4",
+   "quote": "In 1917 Levi-Civita made an advance in the absolute differential calculus of fundamental importance,",
+   "locator": "on parallel displacement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "החשבון הדיפרנציאלי המוחלט ספג טכניקות נוספות והיה לחשבון הטנזורים.",
+   "source": "src3",
+   "quote": "absolute differential calculus, having absorbed other techniques, became tensor calculus",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "לפי \"מילון הביוגרפיות המדעיות\", לוי-צ'יוויטה לימד מכניקה רציונלית באוניברסיטת פדובה מ-1897 עד 1918.",
+   "source": "src3",
+   "quote": "From 1897 to 1918 Levi–Civita taught rational mechanics at the University of Padua.",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "ב-1918 הוא מונה לקתדרה לאנליזה גבוהה ברומא.",
+   "source": "src2",
+   "quote": "In 1918 he was appointed to the Chair of Higher Analysis at Rome",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "הודג' מתאר את לוי-צ'יוויטה כאדם נמוך קומה.",
+   "source": "src4",
+   "quote": "Levi-Civita was a man of small stature",
+   "locator": "personality",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ראייה לקויה הגבילה אותו כל חייו.",
+   "source": "src4",
+   "quote": "handicapped throughout his life by defective eyesight",
+   "locator": "personality",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "ב-1920 כתב לוי-צ'יוויטה במכתב לפיזיקאי זומרפלד שמאז ומתמיד היה אינטרנציונליסט משוכנע, ולא רק במדע.",
+   "source": "src2",
+   "quote": "I have always been, and not only in science, a convinced internationalist",
+   "locator": "letter to Sommerfeld, 1920",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "ב-1925 פרסם לוי-צ'יוויטה את הרצאותיו על החשבון הדיפרנציאלי המוחלט.",
+   "source": "src11",
+   "quote": "In 1925 Levi-Civita published Lezioni di calcolo differenziale assoluto",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ההרצאות באיטלקית נערכו בידי ד\"ר אנריקו פרסיקו.",
+   "source": "src11",
+   "quote": "Compiled by Dr Enrico Persico (Rome, Stock, 1925)",
+   "locator": "title page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "שנתיים אחרי ספר ההרצאות האיטלקי הופיע תרגום לאנגלית.",
+   "source": "src11",
+   "quote": "two years later an English translation appeared entitled The Absolute Differential Calculus (Calculus of Tensors).",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "במהדורה האנגלית נוספו שני פרקים שנועדו להציג עקרונות יסוד של תורת היחסות הכללית.",
+   "source": "src11",
+   "quote": "Two new chapters have been added, which are intended to exhibit ... fundamental principles of Einstein's General Theory of Relativity",
+   "locator": "author's preface, Rome, October 1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "החברה המלכותית העניקה לו את מדליית סילבסטר ב-1922, וב-1930 בחרה בו כחבר זר.",
+   "source": "src2",
+   "quote": "The Royal Society conferred the Sylvester medal on Levi-Civita in 1922, while in 1930 he was elected a foreign member.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "טיוטת המכתב לרקטור בעניין השבועה, 9 בנובמבר 1931",
+   "source": "src12",
+   "quote": "drafted (but did not send) a letter to the rector at Rome, Pietro de Francisci ... if he could assume that the new oath did not explicitly preclude him from dissenting spiritually",
+   "locator": "p. 218",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "החתימה על שבועת הנאמנות הפשיסטית, 30 בנובמבר 1931",
+   "source": "src12",
+   "quote": "Tullio Levi-Civita signed on November 30, 1931",
+   "locator": "p. 218",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "ב-5 בספטמבר 1938 נחקקו חוקי הגזע, שהוציאו אנשים מרקע יהודי מאוניברסיטאות, מבתי ספר ומאקדמיות.",
+   "source": "src2",
+   "quote": "On 5 September 1938 the Racial Laws were passed which excluded all those of Jewish background from universities, schools, academies and other institutions.",
+   "locator": "on 1938",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "ב-1938, בעקבות חוקי הגזע, לוי-צ'יוויטה גורש מהאוניברסיטה ומכל האקדמיות האיטלקיות.",
+   "source": "src8",
+   "quote": "in 1938, as a result of the “racial laws,” Tullio was expelled from the university and from all the Italian academies",
+   "locator": "paragraph 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "לוי-צ'יוויטה פוטר ממשרת הפרופסור שלו.",
+   "source": "src2",
+   "quote": "Levi-Civita was dismissed from his professorship",
+   "locator": "on 1938",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "אוניברסיטת רומא השעתה אותו מתפקידו כפרופסור מן המניין.",
+   "source": "src13",
+   "quote": "Sospensione di Tullio Levi Civita dall'Università di Roma, in qualità di ordinario",
+   "locator": "caption, image 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "נשללו מלוי-צ'יוויטה הקתדרה והחברות בכל האקדמיות האיטלקיות.",
+   "source": "src7",
+   "quote": "deprived of his Chair and of his membership of all Italian Academies",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "קרדין כותב שלוי-צ'יוויטה היה ממוצא יהודי.",
+   "source": "src8",
+   "quote": "since he was of Jewish origin",
+   "locator": "paragraph 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "בשנותיו האחרונות עזר לוי-צ'יוויטה לעמיתים ולתלמידים שנפגעו מאנטישמיות.",
+   "source": "src2",
+   "quote": "helped colleagues and students who were victims of anti-Semitism;",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "בזכות לוי-צ'יוויטה מצאו רבים מהנפגעים משרות בדרום אמריקה או בארצות הברית.",
+   "source": "src2",
+   "quote": "thanks to him, many of them found positions in South America or in the USA.",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "הציעו לו מקלט מחלקים רבים של העולם, אך מחלת לב קשה מנעה ממנו לנסוע.",
+   "source": "src4",
+   "quote": "He received offers of asylum from many parts of the world, but severe heart trouble which had appeared rendered him unable to travel to accept any of these.",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "בשנת חייו האחרונה הוא היה מרותק לחדרו.",
+   "source": "src7",
+   "quote": "for the last year of his life he was confined to his room",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "הודג' כותב שלקה בשבץ בסוף 1941 ומת ב-29 בדצמבר.",
+   "source": "src4",
+   "quote": "At the end of 1941 he had a stroke, and he died on December 29.",
+   "locator": "death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "מילון הביוגרפיות המדעיות מציין שמת ברומא ב-20 בדצמבר 1941.",
+   "source": "src3",
+   "quote": "d. Rome, Italy, 20 December 1941",
+   "locator": "opening line",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "קרדין כותב שהלך לעולמו באדישותה של אומה שיכורה מדיקטטורה, בצל המלחמה.",
+   "source": "src8",
+   "quote": "He passed away in 1941, in the indifference of a nation intoxicated by dictatorship and overshadowed by war.",
+   "locator": "paragraph 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "החברות המלכותיות של לונדון ואדינבורו התאבלו עליו.",
+   "source": "src8",
+   "quote": "In contrast, esteemed institutions like the Royal Societies of London and Edinburgh mourned his loss",
+   "locator": "paragraph 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "על שמו נקרא סמל לוי-צ'יוויטה בחשבון הטנזורים.",
+   "source": "src12",
+   "quote": "the Levi-Civita symbol in tensor calculus",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "גם מכתש על הירח נקרא לוי-צ'יוויטה.",
+   "source": "src2",
+   "quote": "Crater Levi-Civita",
+   "locator": "honours list",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לפי ההספד של החברה המלכותית של אדינבורו מ-1943, ההזמנה לריצ'י וללוי-צ'יוויטה הייתה ב-1901.",
+   "source": "src7",
+   "quote": "Already in 1901 Felix Klein invited Ricci and Levi-Civita to give a general account of their work,",
+   "locator": "on the calculus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "קרדין כותב שהדו-קרב נמשך כמה שבועות, ובמכתב האחרון הודה איינשטיין אסיר התודה בטעותו.",
+   "source": "src8",
+   "quote": "The duel lasted several weeks, until, in the last letter, a grateful Einstein acknowledged his mistake.",
+   "locator": "paragraph 1",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "אוניברסיטת ציריך, ביתן המדע: טוליו לוי-צ'יוויטה",
+   "url": "https://www.sciencepavilion.uzh.ch/en/escape-room/scientists/tullio-levi-civita.html",
+   "kind": "museum"
+  },
+  {
+   "id": "src2",
+   "label": "אוניברסיטת סנט אנדרוס, ארכיון תולדות המתמטיקה: טוליו לוי-צ'יוויטה",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Levi-Civita/",
+   "kind": "academic"
+  },
+  {
+   "id": "src3",
+   "label": "מילון הביוגרפיות המדעיות, מריו ליוצי: לוי-צ'יוויטה, טוליו",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Levi-Civita.pdf",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "כתב העת של החברה המתמטית של לונדון, הודג', 1943: הספד לטוליו לוי-צ'יוויטה",
+   "url": "https://mathshistory.st-andrews.ac.uk/LMS/levi_civita_lms_obit.pdf",
+   "kind": "academic",
+   "date": "1943"
+  },
+  {
+   "id": "src5",
+   "label": "מילון הביוגרפיות המדעיות: ריצ'י-קורבסטרו, גרגוריו",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ricci-Curbastro.pdf",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src6",
+   "label": "אוניברסיטת סנט אנדרוס, ארכיון תולדות המתמטיקה: תורת היחסות הכללית",
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/General_relativity/",
+   "kind": "academic"
+  },
+  {
+   "id": "src7",
+   "label": "שנתון החברה המלכותית של אדינבורו, 1943: הספד לטוליו לוי-צ'יוויטה",
+   "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Levi-Civita_RSE_Obituary/",
+   "kind": "academic",
+   "date": "1943"
+  },
+  {
+   "id": "src8",
+   "label": "הוצאת EMS, פרנקו קרדין מאוניברסיטת פדובה: הקדמה לספר על לוי-צ'יוויטה",
+   "url": "https://ems.press/content/book-chapter-files/51302",
+   "kind": "academic"
+  },
+  {
+   "id": "src9",
+   "label": "מאמר במאגר arXiv, גלינה ויינשטיין, 2012: ההתכתבות בין איינשטיין ללוי-צ'יוויטה",
+   "url": "https://arxiv.org/pdf/1202.4305",
+   "kind": "academic",
+   "date": "2012-01-31"
+  },
+  {
+   "id": "src10",
+   "label": "אוניברסיטת פדובה, מצגת כנס של תיבו דאמור, 2018: לוי-צ'יוויטה והשפעתו על תורת היחסות הכללית",
+   "url": "https://events.math.unipd.it/Levi-Civita2018/sites/default/files/Damour_Slides.pdf",
+   "kind": "academic",
+   "date": "2018-02"
+  },
+  {
+   "id": "src11",
+   "label": "אוניברסיטת סנט אנדרוס, ארכיון תולדות המתמטיקה: קטעים מהקדמת הספר של לוי-צ'יוויטה",
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Levi-Civita_Calculus/",
+   "kind": "archive",
+   "date": "1926"
+  },
+  {
+   "id": "src12",
+   "label": "כתב העת Medicina nei Secoli, ג'ודית גודסטין, 2018: לחתום או לא לחתום",
+   "url": "https://rosa.uniroma1.it/rosa01/medicina_nei_secoli/article/download/1290/1184/2399",
+   "kind": "academic",
+   "date": "2018"
+  },
+  {
+   "id": "src13",
+   "label": "אוניברסיטת פדובה, מאגר המחקר, ג'וליה סימונה: סטודנטים ומרצים יהודים שגורשו מהאוניברסיטה (גרסה קודמת פורסמה ב-2014)",
+   "url": "https://www.research.unipd.it/retrieve/704533c2-52df-44b2-be4d-cb8126cb38e1/9788869380532_cap.pdf",
+   "kind": "academic"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 83,
+   "w1_fixed": 3
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 3,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "tullio-levi-civita-absolute-differential-calculus",
+  "lead_id": "L0166",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "born into a Jewish family",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Levi-Civita/"
+  }
+ }
+}

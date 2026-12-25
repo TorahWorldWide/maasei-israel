@@ -1,0 +1,1729 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "lev-landau-explains-superfluid-helium",
+ "deed": "לב לנדאו פיתח ב-1941 את יסודות התאוריה של נוזליות-העל בהליום נוזלי, וזכה בפרס נובל לפיזיקה לשנת 1962",
+ "canonical_type": "scientific-discovery",
+ "year": "1941",
+ "title": "לב לנדאו הסביר נוזל בלי חיכוך וקיבל את הנובל במיטת בית חולים",
+ "trailer": [
+  {
+   "text": "במיטת בית חולים במוסקבה קיבל לב לנדאו את פרס נובל, ואמר לשליח שהוא מצטער שפציעותיו מאלצות אותו לקבל אותו בישיבה.",
+   "claims": [
+    "c75",
+    "c77"
+   ]
+  },
+  {
+   "text": "שנים קודם לכן ישב שנה בכלא, והיה ברור שלא יוכל לחיות שם עוד חצי שנה.",
+   "claims": [
+    "c31",
+    "c23"
+   ]
+  },
+  {
+   "text": "הפיזיקאי פיוטר קפיצה כתב שאינו מסוגל להאמין שלנדאו הוא פושע נגד המדינה.",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "text": "הליום נוזלי במצבו הקר זורם בקלות דרך סדקים שעוצרים כמעט לגמרי כל נוזל אחר.",
+   "claims": [
+    "c14",
+    "c13"
+   ]
+  },
+  {
+   "text": "ב-1941 ניסח לנדאו את יסודות התאוריה שלו על הנוזל הזה, ובה בחן את תנועת הנוזל כולו ולא את האטומים הבודדים.",
+   "claims": [
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "text": "לנדאו, כמו הפיזיקאי לסלו טיסה לפניו, חזה שבנוזל הזה החום ינוע כגל.",
+   "claims": [
+    "c50",
+    "c51",
+    "c-fix-1",
+    "c-fix-2"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "באקו, 22 בינואר 1908",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "הוריו",
+   "value": "לובוב ודוד, שניהם יהודים",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "label": "התאוריה",
+   "value": "יסודות נוזליות-העל של הליום 2, 1941",
+   "claims": [
+    "c33"
+   ]
+  },
+  {
+   "label": "החזרה מהכלא",
+   "value": "28 באפריל 1939",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "label": "פרס נובל",
+   "value": "פיזיקה, 1962",
+   "claims": [
+    "c72"
+   ]
+  },
+  {
+   "label": "נפטר",
+   "value": "1 באפריל 1968",
+   "claims": [
+    "c80"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "ילד מבאקו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לב לנדאו נולד בבאקו ב-22 בינואר 1908, בן למהנדס ולרופאה.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "שני הוריו, לובוב ודוד, היו יהודים.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "אמו נולדה למשפחה יהודית ענייה מאוד, כך כותבת אחייניתו של לנדאו, אלה רינדינה.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "אביו היה מהנדס נפט ידוע.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "האב לימד את לב מתמטיקה מגיל צעיר.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "לנדאו לא זכר תקופה שבה לא שלט בנגזרות ובאינטגרלים.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "בספטמבר 1916 נפתח בבאקו בית ספר תיכון יהודי, ושם התחיל לב בן השמונה ללמוד.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "הוא הצטיין במדעים ובמתמטיקה, ובעברית וביידיש היה רק בינוני.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "בגיל ארבע עשרה בלבד נכנס לאוניברסיטת באקו.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "הנוזל שעובר בסדקים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1937 עבר לנדאו מחרקוב למוסקבה, אל המכון לבעיות פיזיקליות של פיוטר קפיצה.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "ב-8 בינואר 1938 הופיעו בכתב העת נייצ'ר, זה לצד זה, שני מאמרים על נוזליות-על, אחד של קפיצה ואחד של אלן ומיסנר.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "הפיזיקאי סבסטיאן באליבר, שבדק את שאלת הבכורה, הסיק ששתי העבודות נעשו באופן בלתי תלוי.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הליום נוזלי שמקררים בעוד כשתי מעלות עובר למצב חדש.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "במצב הזה הוא זורם בקלות דרך נימים וסדקים דקים מאוד, שעוצרים כמעט לגמרי כל נוזל אחר.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "כשהוא קר מספיק הוא מסוגל גם לטפס אל תוך כוס מעבדה או החוצה ממנה.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "קפיצה דיווח שהצמיגות של הליום 2, המצב הקר, קטנה לפחות פי 1,500 מזו של הליום 1 בלחץ רגיל.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "באותו מאמר הוא השתמש לראשונה במילה \"נוזל-על\".",
+      "claims": [
+       "c17"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "הכרוז והכלא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בסוף שנות השלושים נעצר לנדאו.",
+      "claims": [
+       "c18",
+       "c19"
+      ]
+     },
+     {
+      "text": "לפי הביוגרפיה של אוניברסיטת סנט אנדרוז זה קרה ב-28 באפריל 1938, והוא נלקח לכלא לוביאנקה.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "באליבר כותב שהמעצר היה במרץ 1938, בידי הנ.ק.ו.ד., שנקרא לימים ק.ג.ב.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לנדאו הואשם שהוא אחד ממחבריו של כרוז נגד המשטר הסובייטי.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "לפי אחייניתו, הוא לא כתב את הכרוז, אלא קרא אותו והוסיף הערות.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "בכלא הכריחו אותו לעמוד שבע שעות ביום במשך חודשיים.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "\"ביליתי שנה בכלא\", סיפר לנדאו, והוסיף שהיה ברור שלא יוכל לחיות אפילו עוד חצי שנה.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "המכתבים של קפיצה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-6 באפריל 1939 שלח קפיצה מכתב למולוטוב.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "הוא כתב שבברית המועצות לנדאו הוא השולט מכולם בתחום התאורטי הנחוץ לו, ושלמרבה הצער הוא נתון במעצר כבר שנה שלמה.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "\"איני מסוגל להאמין שהוא פושע נגד המדינה\", כתב קפיצה.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "הוא הזהיר שבריאותו של לנדאו רופפת, ושתהיה זו בושה גדולה לעם הסובייטי אם יניחו לו לאבד את חייו לשווא.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי הביוגרפיה של סנט אנדרוז, קפיצה הודיע שיפסיק את עבודתו המדעית אם לנדאו לא ישוחרר.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "אותה ביוגרפיה מספרת שגם נילס בוהר כתב לסטלין ודרש לשחרר את לנדאו.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "לפי ספריית לינדה הול, קפיצה טען שרק לנדאו יוכל להסביר את נוזליות-העל.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-26 באפריל 1939 כתב קפיצה מכתב לבריה.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "יומיים אחר כך, ב-28 באפריל, חזר לנדאו למכון.",
+      "claims": [
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כשסר מאוחר יותר חינו של קפיצה, לנדאו היה אחד מקומץ אנשים בלבד שביקרו אותו, פעם בחודש, כך כותבת רינדינה.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "כל הנוזל בבת אחת",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1941 ניסח לנדאו את יסודות התאוריה של נוזליות-העל בהליום 2.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "לנדאו בחן את מצבי התנועה הקוונטיים של הנוזל כולו, במקום את מצביהם של האטומים הבודדים.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "את המצבים המעוררים של הנוזל הוא תיאר כתנועה של חלקיקים מדומים, שנקראים קוואזי-חלקיקים.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "באליבר רואה בעירורים האלה, אופני תנועה משותפים וקוונטיים, את החידוש הגדול של המאמר.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "התאוריה נקראת תורת הפונונים והרוטונים, ופונונים הם מנות של קול.",
+      "claims": [
+       "c37",
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במודל שני הנוזלים יש להליום הקר מרכיב נוזל-על, שצמיגותו אפס ואינו נושא אנטרופיה.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "לפי לנדאו, המרכיב הזה אינו יכול להאט בתנועתו על ידי עירור של אופני תנועה משותפים.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "לתנועה כזאת יש מהירות קריטית, והתאוריה חזתה שהיא כ-60 מטר בשנייה בלחץ נמוך.",
+      "claims": [
+       "c41",
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "מי עוד החזיק בחלק מהתשובה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "את מודל שני הנוזלים הציג לראשונה לסלו טיסה.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "ההשערה של לסלו טיסה נעשתה בסופו של דבר הבסיס להבנת ההתנהגות של הליום 2.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "לנדאו כתב במכתב שהוא שמח להוקיר את לסלו טיסה על רעיון שהציג כבר ב-1938.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "עם זאת הוסיף שלדעתו התאוריה הכמותית של טיסה כולה שגויה לגמרי.",
+      "claims": [
+       "c-fix-4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פריץ לונדון כתב שקשה שלא לדמיין קשר בין ההליום לבין עיבוי בוז-איינשטיין.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "לנדאו מעולם לא ציטט את לונדון.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "באליבר כותב שנוזליות-העל קשורה בוודאות לסטטיסטיקת בוז, בניגוד לדברי לנדאו.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "גם המהירות הקריטית שלנדאו חזה גדולה בהרבה מזו שנמדדה בניסויים.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "לדעת באליבר, פריץ לונדון ולסלו טיסה מצאו חלק מהאמת, ולנדאו מצא חלק משלים שלה.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "גל של חום",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "התאוריה של לנדאו חזתה שבהליום הזה החום יתקדם כ\"קול שני\", ולא יתפשט בפעפוע כמו בנוזלים קלאסיים.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "קול שני הוא שינויי טמפרטורה שמתקדמים בנוזל כגל.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "עוד לפני לנדאו חזה לסלו טיסה שהחום יתקדם בהליום 2 כ\"גלי טמפרטורה\", ולנדאו הוא שנתן להם אחר כך את השם \"קול שני\".",
+      "claims": [
+       "c-fix-1",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "יבגני ליפשיץ הראה בניתוח שלו שחימום מחזורי הוא דרך יעילה בהרבה ליצור אותו.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "ב-1944, בזמן המלחמה, הצליח ואסילי פשקוב לראשונה ליצור קול שני ולגלות אותו.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "זמן קצר אחרי המלחמה ערך פשקוב ניסויים שנועדו להכריע בין התחזיות של לנדאו ושל לסלו טיסה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "עד מהרה הראו הניסויים שלנדאו צדק.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "מחקרים מאוחרים יותר, על פיזור נייטרונים בהליום נוזלי, אישרו גם הם תוצאות של לנדאו, באופן ישיר.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "ב-2006 כתב באליבר שהתאוריה של לנדאו היא הצלחה יוצאת דופן, ושהיא עדיין בשימוש.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "עשרה כרכים ומבחן אחד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מי שביקש להצטרף לאסכולה של לנדאו היה חייב לעבור מבחן בשם \"המינימום התאורטי\".",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "יחד עם ליפשיץ יצר לנדאו את \"קורס בפיזיקה תאורטית\", בעשרה כרכים.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "ליפשיץ המשיך לעבוד עליו אחרי מות לנדאו, והקורס הושלם רק ב-1979.",
+      "claims": [
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "לנדאו פיתח תאוריה חדשה גם לאיזוטופ הקל של ההליום, שתקפה רק מתחת לעשירית המעלה מעל האפס המוחלט.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "לנוזל הזה חזה גל מסוג חדש, וקרא לו \"קול אפס\".",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1946 נבחר לאקדמיה למדעים של ברית המועצות, וב-1960 נעשה עמית של החברה המלכותית.",
+      "claims": [
+       "c62",
+       "c63"
+      ]
+     },
+     {
+      "text": "בפרס המדינה הסובייטי זכה שלוש פעמים, ב-1946, ב-1949 וב-1953.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "לפי אתר פרס נובל, ב-1961 קיבל את מדליית מקס פלאנק ואת פרס פריץ לונדון.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הכביש לדובנה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-7 בינואר 1962 היה לנדאו מעורב בתאונת דרכים בכביש ממוסקבה לדובנה.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "הכביש היה חלק, והמכונית שלו פגעה במשאית שבאה ממול.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "בבית החולים במוסקבה הוא היה חסר הכרה שישה שבועות.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ד\"ר פנפילד, שכבר פרש לגמלאות, המריא אליו במטוס סילון והצטרף ליד מיטתו לצוות רופאים צרפתים, צ'כים ורוסים.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "אחרי פנייה לסר ג'ון קוקרופט הוטסו למוסקבה תרופות בריטיות.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "הטיימס כתב שהרופאים הרוסים רשמו כמה פעמים מוות קליני, ושבכל פעם הוחזר לנדאו לחיים.",
+      "claims": [
+       "c71"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "הפרס בבית החולים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פרס נובל לפיזיקה לשנת 1962 ניתן ללנדאו \"על התאוריות החלוציות שלו לחומר מעובה, ובמיוחד להליום נוזלי\".",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "סוכנות הידיעות היהודית תיארה אותו אז כבכיר המדענים היהודים בברית המועצות, ללא ספק.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בנאום הטקס נאמר שלנדאו אינו נוכח, ושבאותו יום מוסר לו שגריר שוודיה את הפרס במוסקבה.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "הוא קיבל אותו במיטתו בבית החולים.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "השליח אמר שזו הפעם הראשונה שהפרס נמסר מחוץ לסטוקהולם בימי שלום.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "לנדאו אמר לו שהוא מצטער שפציעותיו מאלצות אותו לקבל את הפרס בישיבה.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחרי התאונה לא יכול היה לנדאו לעסוק עוד בעבודה יצירתית.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "שש שנים אחרי התאונה הוא מת, בעקבות ניתוח גדול לפתיחת חסימה במעיים.",
+      "claims": [
+       "c79"
+      ]
+     },
+     {
+      "text": "זה היה ב-1 באפריל 1968, ולב לנדאו היה בן 60.",
+      "claims": [
+       "c80",
+       "c1"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי נעצר לנדאו?",
+   "versions": [
+    {
+     "says": "ב-28 באפריל 1938, לפי אוניברסיטת סנט אנדרוז ולפי אחייניתו.",
+     "claims": [
+      "c18",
+      "c81"
+     ]
+    },
+    {
+     "says": "במרץ 1938, לפי באליבר.",
+     "claims": [
+      "c19"
+     ]
+    },
+    {
+     "says": "לפי אנציקלופדיה יודאיקה הוא היה כלוא מ-1937 עד 1939.",
+     "claims": [
+      "c82"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "במה הואשם?",
+   "versions": [
+    {
+     "says": "שהיה אחד ממחבריו של כרוז נגד המשטר הסובייטי, לפי באליבר.",
+     "claims": [
+      "c20"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה יודאיקה כותבת שנכלא לכאורה כמרגל גרמני.",
+     "claims": [
+      "c82"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "למי כתב קפיצה כדי לשחרר את לנדאו?",
+   "versions": [
+    {
+     "says": "למולוטוב ב-6 באפריל 1939 ולבריה ב-26 באפריל, לפי באליבר.",
+     "claims": [
+      "c24",
+      "c31"
+     ]
+    },
+    {
+     "says": "לסטלין, לפי אוניברסיטת סנט אנדרוז ולפי ספריית לינדה הול.",
+     "claims": [
+      "c29",
+      "c30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "כמה פעמים נרשם אצלו מוות קליני?",
+   "versions": [
+    {
+     "says": "כמה פעמים, לפי הטיימס.",
+     "claims": [
+      "c71"
+     ]
+    },
+    {
+     "says": "ארבע פעמים, לפי דיווח שציטטה סוכנות הידיעות היהודית ב-1964.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "מתי קיבל את מדליית מקס פלאנק ואת פרס פריץ לונדון?",
+   "versions": [
+    {
+     "says": "את שניהם ב-1961, לפי אתר פרס נובל.",
+     "claims": [
+      "c65"
+     ]
+    },
+    {
+     "says": "את שניהם ב-1960, לפי האנציקלופדיה הרוסית הגדולה.",
+     "claims": [
+      "c84",
+      "c-fix-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "מתי מת לנדאו?",
+   "versions": [
+    {
+     "says": "ב-1 באפריל 1968, לפי אתר פרס נובל.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "ב-3 באפריל 1968, לפי המילון השלם לביוגרפיות מדעיות.",
+     "claims": [
+      "c-fix-5"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "במקורות שנבדקו לא נמצא איזה שימוש מעשי נעשה היום בתאוריה. באליבר כתב ב-2006 רק שהיא עדיין בשימוש.",
+   "claims": [
+    "c57"
+   ]
+  },
+  {
+   "text": "במקורות שנבדקו לא נמצא כמה מועמדים עברו את \"המינימום התאורטי\" של לנדאו.",
+   "claims": [
+    "c58"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "לנדאו נולד בבאקו ב-22 בינואר 1908, בן למהנדס ולרופאה.",
+   "source": "src1",
+   "quote": "Lev Davidovic Landau was born in Baku on January 22, 1908, as the son of an engineer and a physician.",
+   "locator": "paragraph 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "שני הוריו של לנדאו, לובוב ודוד, היו יהודים.",
+   "source": "src2",
+   "quote": "Both Lyubov and David were Jewish and they fell in love",
+   "locator": "parents",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אמו של לנדאו נולדה למשפחה יהודית ענייה מאוד, לפי אחייניתו.",
+   "source": "src3",
+   "quote": "Born into a very poor Jewish family, she became her own person through her hard work and talent.",
+   "locator": "on grandmother Lyuba, Lyubov Harkavi-Landau",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו של לנדאו היה מהנדס נפט ידוע.",
+   "source": "src4",
+   "quote": "Landau's father was a well-known petroleum engineer who had worked",
+   "locator": "Dictionary of Scientific Biography entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "אביו לימד אותו מתמטיקה מגיל צעיר.",
+   "source": "src2",
+   "quote": "He taught his son Lev mathematics from a young age.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "לנדאו לא זכר תקופה שבה לא שלט בנגזרות ובאינטגרלים.",
+   "source": "src2",
+   "quote": "he could not remember a time when he was not proficient at differentiation and integration.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "לנדאו בן השמונה התחיל ללמוד בתיכון יהודי שנפתח בבאקו בספטמבר 1916.",
+   "source": "src2",
+   "quote": "A Jewish high school opened in Baku in September 1916 ... the eight year old Lev began his schooling there.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "הוא הצטיין במדעים ובמתמטיקה והיה בינוני בעברית וביידיש.",
+   "source": "src2",
+   "quote": "Lev was brilliant in science and mathematics but only mediocre in Hebrew and Yiddish.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הוא נכנס לאוניברסיטת באקו בגיל ארבע עשרה.",
+   "source": "src2",
+   "quote": "Landau was still only fourteen years old when he entered Baku University",
+   "locator": "university",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "לנדאו עבר ב-1937 מחרקוב למוסקבה, למכון של קפיצה.",
+   "source": "src5",
+   "quote": "Landau moved from Kharkov to Moscow in 1937 to join Pyotr Kapitsa's Institute for Physical Problems.",
+   "locator": "on Landau",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "שני מאמרים על נוזליות-על הופיעו זה לצד זה בנייצ'ר ב-8 בינואר 1938.",
+   "source": "src6",
+   "quote": "which appeared side by side in Nature on January 8, 1938",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "באליבר מסיק ששתי העבודות היו בלתי תלויות זו בזו.",
+   "source": "src6",
+   "quote": "My conclusion on the priority issue is that there is no priority in either way, the two works are independent.",
+   "locator": "on priority",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הליום נוזלי שקורר בעוד כשתי מעלות עבר למצב חדש.",
+   "source": "src7",
+   "quote": "this fluid when further cooled about two degrees was transformed to a new state",
+   "locator": "on liquid helium",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הליום נוזלי קר זורם בקלות דרך נימים וסדקים שעוצרים כמעט לגמרי נוזלים אחרים.",
+   "source": "src7",
+   "quote": "it can easily flow through very fine capillaries and slits ... which almost completely prevent the flow of all other liquids.",
+   "locator": "on liquid helium",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "הליום נוזלי קר מספיק מטפס אל תוך כוס מעבדה או החוצה ממנה.",
+   "source": "src8",
+   "quote": "the ability of liquid helium (when sufficiently cooled) to climb into or out of a beaker",
+   "locator": "on low temperatures",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הצמיגות של הליום 2 קטנה לפחות פי 1,500 מזו של הליום 1 בלחץ רגיל.",
+   "source": "src6",
+   "quote": "the viscosity of helium II is at least 1500 times smaller than that of helium I at normal pressure.",
+   "locator": "on Kapitza's article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "קפיצה השתמש לראשונה במילה \"נוזל-על\" במאמרו.",
+   "source": "src6",
+   "quote": "This is a famous sentence where Kapitza introduces the word \"superfluid\" for the first time.",
+   "locator": "on Kapitza's article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "לנדאו נעצר ב-28 באפריל 1938 ונלקח לכלא לוביאנקה.",
+   "source": "src2",
+   "quote": "On 28 April 1938, Landau was arrested and taken to Lubyanka prison.",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "באליבר מתארך את המעצר למרץ 1938.",
+   "source": "src6",
+   "quote": "However, in March 1938, Landau was arrested by the NKVD (later called KGB).",
+   "locator": "on Landau's arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "לנדאו הואשם שהוא אחד ממחברי כרוז נגד המשטר הסובייטי.",
+   "source": "src6",
+   "quote": "He had been accused of being one of the authors of a leaflet criticizing the Soviet regime.",
+   "locator": "on Landau's arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "לפי אחייניתו, לנדאו לא כתב את הכרוז אלא קרא אותו והוסיף הערות.",
+   "source": "src3",
+   "quote": "In effect, then, he did not write the leaflet but just read it and added his comments.",
+   "locator": "on the leaflet",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "בכלא הכריחו אותו לעמוד שבע שעות ביום במשך חודשיים.",
+   "source": "src2",
+   "quote": "After two months of being forced to stand for seven hours a day",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "לנדאו אמר שאחרי שנה בכלא היה ברור שלא יוכל לחיות עוד חצי שנה.",
+   "source": "src2",
+   "quote": "I spent a year in prison and it was clear that I would be unable to live for even another half year.",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "קפיצה שלח מכתב למולוטוב ב-6 באפריל 1939.",
+   "source": "src6",
+   "quote": "sent a letter to Molotov on April 6, 1939",
+   "locator": "on Kapitza's letters",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "קפיצה כתב שלנדאו שולט מכולם בתחום התאורטי הנחוץ לו ושהוא במעצר שנה שלמה.",
+   "source": "src6",
+   "quote": "In the Soviet Union it is Landau who has the most perfect command of the theoretical field I need ... but unfortunately he has been in custody for a whole year.",
+   "locator": "Kapitza's letter to Molotov",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "קפיצה כתב שאינו מסוגל להאמין שלנדאו הוא פושע נגד המדינה.",
+   "source": "src6",
+   "quote": "I am unable to believe that he is a state criminal.",
+   "locator": "Kapitza's letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "קפיצה הזהיר שלנדאו חולה ושתהיה זו בושה אם ימות לשווא.",
+   "source": "src6",
+   "quote": "Landau is in poor health and it will be a great shame for the Soviet people if he is allowed to perish for nothing.",
+   "locator": "Kapitza's letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "קפיצה הודיע שיפסיק את עבודתו המדעית אם לנדאו לא ישוחרר.",
+   "source": "src2",
+   "quote": "with the leading physicist Peter Kapitza claiming he would stop his scientific work unless Landau was released.",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "לפי סנט אנדרוז, קפיצה ונילס בוהר כתבו לסטלין ודרשו לשחרר את לנדאו.",
+   "source": "src2",
+   "quote": "Kapitsa and Niels Bohr both wrote letters to Stalin insisting that Landau must be released.",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "לפי ספריית לינדה הול, קפיצה טען במכתב לסטלין שרק לנדאו יוכל להסביר את נוזליות-העל.",
+   "source": "src9",
+   "quote": "who wrote a letter to Stalin and pleaded that he had discovered a new effect called superfluidity ... and only Landau could explain it.",
+   "locator": "on the arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "קפיצה כתב לבריה ב-26 באפריל 1939 ולנדאו חזר למכון ב-28 באפריל.",
+   "source": "src6",
+   "quote": "Kapitza wrote a letter to Beria on April 26, and Landau returned to the Institute on April 28, 1939.",
+   "locator": "on Kapitza's letters",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "לנדאו היה אחד מקומץ אנשים שביקרו את קפיצה פעם בחודש כשהיה בחוסר חסד.",
+   "source": "src3",
+   "quote": "Dau was one of only a handful who defiantly, once a month, visited the disgraced scientist.",
+   "locator": "on Kapitsa",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ב-1941 ניסח לנדאו את יסודות התאוריה של נוזליות-העל בהליום 2.",
+   "source": "src4",
+   "quote": "In 1941 he elaborated the basic features of the theory of the super fluidity of helium II.",
+   "locator": "Dictionary of Scientific Biography entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "לנדאו בחן את מצבי התנועה הקוונטיים של הנוזל כולו ולא של אטומים בודדים.",
+   "source": "src7",
+   "quote": "he considered the quantized states of motion of the whole liquid instead of the states of the single atoms",
+   "locator": "on Landau's theory",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "הוא תיאר את המצבים המעוררים כתנועה של קוואזי-חלקיקים.",
+   "source": "src7",
+   "quote": "He described the excited states of the liquid by the motion of certain fictive particles called quasiparticles.",
+   "locator": "on Landau's theory",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "באליבר רואה בעירורים היסודיים את החידוש הגדול במאמר של לנדאו.",
+   "source": "src10",
+   "quote": "The major breakthrough in this article is the introduction of elementary excitations as quantized collective modes",
+   "locator": "on Landau 1941",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "לנדאו הציג את תורת הפונונים והרוטונים במכון של קפיצה.",
+   "source": "src5",
+   "quote": "It was there that Landau put forward his brilliant phonon-roton theory of helium II.",
+   "locator": "on Landau",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "פונונים הם מנות של קול.",
+   "source": "src10",
+   "quote": "phonons, i.e. sound quanta",
+   "locator": "on excitations",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "למרכיב נוזל-העל אין צמיגות והוא אינו נושא אנטרופיה.",
+   "source": "src10",
+   "quote": "a superfluid component which carries no entropy and has zero viscosity",
+   "locator": "on the two-fluid model",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "לפי לנדאו מרכיב נוזל-העל הנע אינו יכול להאט על ידי עירור אופני תנועה משותפים.",
+   "source": "src10",
+   "quote": "the superfluid component in motion at a velocity v could not slow down by exciting collective modes",
+   "locator": "on critical velocity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "המהירות הקריטית שנחזתה היא כ-60 מטר בשנייה בלחץ נמוך.",
+   "source": "src10",
+   "quote": "critical velocity was predicted to be about 60 m/s at low pressure.",
+   "locator": "on critical velocity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "טיסה הציג לראשונה את מודל שני הנוזלים.",
+   "source": "src6",
+   "quote": "introduced for the first time what is now known as the “two fluid model”",
+   "locator": "on Tisza",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "השערת שני הנוזלים של טיסה נעשתה הבסיס להבנת הליום 2.",
+   "source": "src5",
+   "quote": "Tisza's two-fluid hypothesis eventually became the basis for understanding the behavior of helium II.",
+   "locator": "on Tisza",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "לנדאו הוקיר במכתב את טיסה על רעיון שהציג כבר ב-1938.",
+   "source": "src5",
+   "quote": "I am glad to use this occasion to pay tribute to L. Tisza for introducing, as early as 1938,",
+   "locator": "Landau's letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "לונדון כתב שקשה שלא לדמיין קשר לעיבוי בוז-איינשטיין.",
+   "source": "src6",
+   "quote": "it seems difficult not to imagine a connexion with the condensation of the Bose-Einstein statistics",
+   "locator": "on London",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "לנדאו לא ציטט את פריץ לונדון אף פעם.",
+   "source": "src6",
+   "quote": "Landau never cited Fritz London.",
+   "locator": "on London",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "נוזליות-העל קשורה לסטטיסטיקת בוז, בניגוד לדברי לנדאו.",
+   "source": "src6",
+   "quote": "In summary, the superfluidity is certainly linked to the Bose statistics, contrary to Landau's statement.",
+   "locator": "conclusion",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "המהירות הקריטית שחזה לנדאו גדולה בהרבה מזו שנמדדה בניסויים.",
+   "source": "src6",
+   "quote": "the value he predicts for Vc is much larger than observed in experiments",
+   "locator": "on critical velocity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "לדעת באליבר, לונדון וטיסה מצאו חלק מהאמת ולנדאו חלק משלים.",
+   "source": "src6",
+   "quote": "In my opinion, London and Tisza had found part of the truth and Landau had found a complementary part of the truth.",
+   "locator": "conclusion",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לנדאו חזה שהחום יתקדם כ\"קול שני\" ולא בפעפוע.",
+   "source": "src6",
+   "quote": "he predicts that heat should propagate as “second sound” instead of diffusing as in classical fluids.",
+   "locator": "on Landau 1941",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "קול שני הוא שינויי טמפרטורה שמתקדמים בנוזל כגל.",
+   "source": "src5",
+   "quote": "Second sound consists of temperature fluctuations in the liquid that propagate as a wave.",
+   "locator": "on second sound",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ליפשיץ הראה שחימום מחזורי הוא דרך יעילה בהרבה ליצור קול שני.",
+   "source": "src5",
+   "quote": "an analysis by [Evgeny] Lifshitz showed that a much more effective method would be by periodic heating.",
+   "locator": "on second sound",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "פשקוב הצליח לראשונה ליצור ולגלות קול שני ב-1944.",
+   "source": "src5",
+   "quote": "The first successful attempt to generate and detect second sound was in 1944—during the war—by Vasilii Peshkov.",
+   "locator": "on Peshkov",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "אחרי המלחמה בדק פשקוב בניסויים את תחזיות לנדאו מול תחזיות טיסה.",
+   "source": "src6",
+   "quote": "Shortly after the war, Peshkov did experiments to discriminate between the predictions by Landau and by Tisza.",
+   "locator": "on Peshkov",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "ניסויי פשקוב הראו שלנדאו צדק.",
+   "source": "src6",
+   "quote": "Peshkov's experiments soon showed that Landau was right.",
+   "locator": "on Peshkov",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "מחקרי פיזור נייטרונים אוששו מאוחר יותר ישירות תוצאות של לנדאו.",
+   "source": "src7",
+   "quote": "were later directly confirmed by investigations on the scattering of neutrons in liquid helium",
+   "locator": "on neutron scattering",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ב-2006 כתב באליבר שהתאוריה היא הצלחה יוצאת דופן ועדיין בשימוש.",
+   "source": "src6",
+   "quote": "Landau's theory is a remarkable success, and it is still in use nowadays.",
+   "locator": "on Landau's theory",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "מועמד לאסכולה של לנדאו היה חייב לעבור את המינימום התאורטי.",
+   "source": "src2",
+   "quote": "a candidate had to pass Landau's 'theoretical minimum'.",
+   "locator": "Kharkov",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "לנדאו וליפשיץ חברו ליצירת קורס בפיזיקה תאורטית בעשרה כרכים.",
+   "source": "src2",
+   "quote": "Landau teamed up with him to create the ten volume 'Course of Theoretical Physics'.",
+   "locator": "Course",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "התאוריה לאיזוטופ הקל תקפה רק מתחת לעשירית המעלה מעל האפס המוחלט.",
+   "source": "src7",
+   "quote": "The new theory is valid only at very low temperatures, less than one tenth of a degree above absolute zero.",
+   "locator": "on helium-3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "לנדאו חזה סוג חדש של גל וקרא לו קול אפס.",
+   "source": "src7",
+   "quote": "Landau has also predicted a new kind of wave propagation for this liquid and has called it zero sound.",
+   "locator": "on helium-3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-1946 נבחר לאקדמיה למדעים של ברית המועצות.",
+   "source": "src1",
+   "quote": "In 1946 he was elected to the membership of the Academy of Sciences of the U.S.S.R.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הוא נעשה עמית של החברה המלכותית ב-1960.",
+   "source": "src2",
+   "quote": "Fellow of the Royal Society 1960",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "הוא קיבל את פרס המדינה שלוש פעמים, ב-1946, ב-1949 וב-1953.",
+   "source": "src2",
+   "quote": "received the State Prize three times (1946, 1949, 1953)",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "לפי אתר נובל, ב-1961 קיבל את מדליית מקס פלאנק ואת פרס פריץ לונדון.",
+   "source": "src1",
+   "quote": "In 1961, he received the Max Planck Medal and the Fritz London Prize.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "לנדאו היה בתאונת דרכים ב-7 בינואר 1962 בכביש ממוסקבה לדובנה.",
+   "source": "src2",
+   "quote": "On 7 January 1962, Landau was involved in a car accident on the road from Moscow to Dubna.",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "הכביש היה חלק והמכונית פגעה במשאית שבאה ממול.",
+   "source": "src2",
+   "quote": "The road was slippery and his car hit a truck coming in the opposite direction.",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הוא היה חסר הכרה שישה שבועות בבית חולים במוסקבה.",
+   "source": "src2",
+   "quote": "He was taken to hospital in Moscow where he was unconscious for six weeks.",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "ד\"ר פנפילד הגמלאי טס והצטרף לצוות הרופאים ליד מיטתו של לנדאו.",
+   "source": "src11",
+   "quote": "Though now retired, Dr. Penfield took off by jet, ... at Landau’s bedside joined a team of French, Czech and Russian doctors.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "תרופות בריטיות הוטסו למוסקבה אחרי פנייה לסר ג'ון קוקרופט.",
+   "source": "src8",
+   "quote": "after an appeal to Sir John Cockcroft, British drugs were flown to the Russian capital.",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "הטיימס כתב שנרשם אצלו מוות קליני כמה פעמים ושבכל פעם הוחזר לחיים.",
+   "source": "src8",
+   "quote": "Russian doctors had recorded clinical death several times, but that each time Landau had been revived.",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "נימוק פרס נובל לשנת 1962.",
+   "source": "src12",
+   "quote": "for his pioneering theories for condensed matter, especially liquid helium",
+   "locator": "prize motivation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "סוכנות הידיעות היהודית תיארה אותו ב-1962 כבכיר המדענים היהודים בברית המועצות.",
+   "source": "src13",
+   "quote": "undoubtedly the topmost Jewish scientist, in the Soviet Union",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "בנאום הטקס נאמר ששגריר שוודיה מוסר ללנדאו את הפרס במוסקבה באותו יום.",
+   "source": "src7",
+   "quote": "He is therefore not here to receive his Nobel Prize ... which is instead handed to him today by the Ambassador of Sweden in Moscow.",
+   "locator": "closing",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "לנדאו קיבל את הפרס במיטתו בבית החולים במוסקבה.",
+   "source": "src14",
+   "quote": "was given his 1962 Nobel Prize for Physics in his hospital bed in Moscow.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "השליח אמר שזו המסירה הראשונה מחוץ לסטוקהולם בימי שלום.",
+   "source": "src14",
+   "quote": "The envoy said that the presentation was the first during peacetime outside of Stockholm.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "לנדאו הצטער שפציעותיו מאלצות אותו לקבל את הפרס בישיבה.",
+   "source": "src14",
+   "quote": "told the envoy he regretted his injuries compelled him to accept the award sitting down.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "אחרי התאונה לא יכול היה עוד לעסוק בעבודה יצירתית.",
+   "source": "src2",
+   "quote": "he could never again perform creative work",
+   "locator": "accident",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "הוא מת שש שנים אחרי התאונה, בעקבות ניתוח גדול במעיים.",
+   "source": "src2",
+   "quote": "he died six years after his accident following a major operation to free an intestinal blockage.",
+   "locator": "death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "לנדאו מת ב-1 באפריל 1968.",
+   "source": "src1",
+   "quote": "Lev Landau died on April 1, 1968.",
+   "locator": "last line",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "שלושה פיזיקאים נעצרו יחד ב-28 באפריל 1938.",
+   "source": "src3",
+   "quote": "the simultaneous arrest, on 28 April 1938, of the three physicists.",
+   "locator": "on the arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "אנציקלופדיה יודאיקה כותבת שנכלא מ-1937 עד 1939, לכאורה כמרגל גרמני.",
+   "source": "src4",
+   "quote": "he was imprisoned during Stalin's purge, from 1937 to 1939, allegedly as a German spy.",
+   "locator": "Encyclopaedia Judaica entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "דיווח מ-1964 אמר שהוכרז מת קלינית ארבע פעמים.",
+   "source": "src15",
+   "quote": "The report said he had been pronounced “clinically dead” four times before his recovery.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "האנציקלופדיה הרוסית הגדולה מתארכת את פרס פריץ לונדון ל-1960.",
+   "source": "src16",
+   "quote": "Лауреат премии Фрица Лондона (1960).",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לסלו טיסה חזה שהחום בהליום 2 יתקדם כ\"גלי טמפרטורה\".",
+   "source": "src6",
+   "quote": "Tisza predicted that, in helium II, heat should propagate as “temperature waves”, another revolutionary idea.",
+   "locator": "on Tisza",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לנדאו נתן אחר כך לגלי הטמפרטורה של טיסה את השם \"קול שני\".",
+   "source": "src6",
+   "quote": "His temperature waves were later renamed “second sound” by Landau",
+   "locator": "on Tisza",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ליפשיץ המשיך לעבוד על הקורס אחרי מות לנדאו, והוא הושלם רק ב-1979.",
+   "source": "src2",
+   "quote": "Lifshitz continued to work on the book after Landau's death and it was not completed until 1979.",
+   "locator": "Course",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לנדאו כתב שלדעתו התאוריה הכמותית של טיסה כולה שגויה לגמרי.",
+   "source": "src5",
+   "quote": "However, his entire quantitative theory ... is, in my opinion, entirely incorrect.",
+   "locator": "Landau's letter, footnote",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "המילון השלם לביוגרפיות מדעיות מתארך את מותו של לנדאו ל-3 באפריל 1968.",
+   "source": "src4",
+   "quote": "d. Moscow, U.S.S.R, 3 April 1968",
+   "locator": "Dictionary of Scientific Biography entry, header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "האנציקלופדיה הרוסית הגדולה מתארכת את מדליית מקס פלאנק ל-1960.",
+   "source": "src16",
+   "quote": "медалью имени Макса Планка (1960)",
+   "locator": "honours",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "פרס נובל: לב לנדאו, ביוגרפיה",
+   "url": "https://www.nobelprize.org/nobel_prizes/physics/laureates/1962/landau-bio.html",
+   "kind": "official"
+  },
+  {
+   "id": "src2",
+   "label": "ארכיון תולדות המתמטיקה, אוניברסיטת סנט אנדרוז: ביוגרפיה של לב לנדאו",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Landau_Lev/",
+   "kind": "academic",
+   "date": "2014-01"
+  },
+  {
+   "id": "src3",
+   "label": "פיזיקס טודיי: קווים משפחתיים בדיוקנו של לב לנדאו, מאת אחייניתו אלה רינדינה",
+   "url": "https://physicstoday.aip.org/features/family-lines-sketched-in-the-portrait-of-lev-landau",
+   "kind": "academic",
+   "date": "2004-02-01"
+  },
+  {
+   "id": "src4",
+   "label": "אנציקלופדיה דוט קום: לנדאו, לב דוידוביץ'",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/lev-davidovich-landau",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src5",
+   "label": "פיזיקס טודיי: תורת שני הנוזלים והקול השני בהליום נוזלי, מאת ראסל דונלי",
+   "url": "https://physicstoday.aip.org/features/the-two-fluid-theory-and-second-sound-in-liquid-helium",
+   "kind": "academic",
+   "date": "2009-10-01"
+  },
+  {
+   "id": "src6",
+   "label": "ארכיון המאמרים arXiv: ס. באליבר, גילוי נוזליות-העל",
+   "url": "https://arxiv.org/pdf/physics/0611119",
+   "kind": "academic",
+   "date": "2006-11-13"
+  },
+  {
+   "id": "src7",
+   "label": "פרס נובל: נאום טקס הענקת הפרס בפיזיקה, 1962",
+   "url": "https://nobelprize.org/prizes/physics/1962/ceremony-speech",
+   "kind": "official",
+   "date": "1962"
+  },
+  {
+   "id": "src8",
+   "label": "הטיימס, הספד ללב לנדאו, באתר אוניברסיטת סנט אנדרוז",
+   "url": "https://mathshistory.st-andrews.ac.uk/TimesObituaries/Landau_Lev/",
+   "kind": "news",
+   "date": "1968-04"
+  },
+  {
+   "id": "src9",
+   "label": "ספריית לינדה הול: מדען היום, לב לנדאו",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/lev-landau",
+   "kind": "museum",
+   "date": "2020-01-22"
+  },
+  {
+   "id": "src10",
+   "label": "ארכיון המאמרים arXiv: ס. באליבר, מבט לאחור על הליום נוזל-על",
+   "url": "https://arxiv.org/pdf/cond-mat/0303561",
+   "kind": "academic",
+   "date": "2003"
+  },
+  {
+   "id": "src11",
+   "label": "טיים: שליחות של רחמים במוסקבה",
+   "url": "https://time.com/archive/6873048/the-hemisphere-moscow-mercy-mission/",
+   "kind": "news",
+   "date": "1962-03-09"
+  },
+  {
+   "id": "src12",
+   "label": "פרס נובל: פרס נובל לפיזיקה 1962",
+   "url": "https://www.nobelprize.org/prizes/physics/1962",
+   "kind": "official",
+   "date": "1962"
+  },
+  {
+   "id": "src13",
+   "label": "סוכנות הידיעות היהודית: לב לנדאו, בכיר המדענים היהודים הסובייטים, זכה בפרס נובל",
+   "url": "https://www.jta.org/archive/lev-landau-topmost-soviet-jewish-scientist-wins-nobel-prize",
+   "kind": "news",
+   "date": "1962-11-02"
+  },
+  {
+   "id": "src14",
+   "label": "סוכנות הידיעות היהודית: מדען יהודי סובייטי קיבל פרס נובל במיטת בית חולים",
+   "url": "https://www.jta.org/archive/soviet-jewish-scientist-presented-with-nobel-prize-in-hospital-bed",
+   "kind": "news",
+   "date": "1962-12-12"
+  },
+  {
+   "id": "src15",
+   "label": "סוכנות הידיעות היהודית: ד\"ר לנדאו החלים ועזב את בית החולים במוסקבה",
+   "url": "https://www.jta.org/archive/dr-landa-u-soviet-jewish-scientist-recovers-leaves-moscow-hospital",
+   "kind": "news",
+   "date": "1964-02-04"
+  },
+  {
+   "id": "src16",
+   "label": "האנציקלופדיה הרוסית הגדולה: לנדאו לב דוידוביץ'",
+   "url": "https://bigenc.ru/c/landau-lev-davidovich-f5e512",
+   "kind": "encyclopedia"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 90,
+   "w1_fixed": 5
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 5,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "lev-landau-explains-superfluid-helium",
+  "lead_id": "L0138",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Both Lyubov and David were Jewish and they fell in love",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Landau_Lev/"
+  }
+ }
+}

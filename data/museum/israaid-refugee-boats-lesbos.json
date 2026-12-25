@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "הארגון",
@@ -159,7 +161,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -421,7 +427,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -605,7 +613,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -699,7 +709,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1587,7 +1599,122 @@
    "date": "2016-06-23"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151030%20Syrians%20and%20Iraq%20refugees%20arrive%20at%20Skala%20Sykamias%20Lesvos%20Greece%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20151030_Syrians_and_Iraq_refugees_arrive_at_Skala_Sykamias_Lesvos_Greece_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ggia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-30",
+   "width": 5000,
+   "height": 3337,
+   "caption": "פליטים מסוריה ומעיראק מגיעים בסירה לסקאלה סיקמיאס שבלסבוס, אוקטובר 2015"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151029%20Inflatable%20boat%20with%20Syrian%20Refugees%20Skala%20Sykamias%20Lesvos%20Greece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20151029_Inflatable_boat_with_Syrian_Refugees_Skala_Sykamias_Lesvos_Greece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ggia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-29",
+   "width": 5000,
+   "height": 3338,
+   "caption": "סירה מתנפחת עם פליטים מסוריה הגיעה בשלום לסקאלה סיקמיאס, לסבוס, 2015"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nordk%C3%BCste%20von%20Lesbos.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nordk%C3%BCste_von_Lesbos.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rosa-Maria Rinkl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-18",
+   "width": 2048,
+   "height": 1536,
+   "caption": "החוף הצפוני של לסבוס מלא חגורות הצלה וסירות פליטים, ספטמבר 2015"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151029%205boats%20with%20refugees%20arriving%20to%20Skala%20Sykamias%20Lesvos%20Greece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20151029_5boats_with_refugees_arriving_to_Skala_Sykamias_Lesvos_Greece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ggia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-29",
+   "width": 5349,
+   "height": 1529,
+   "caption": "סירות עם פליטים מתקרבות לחופי סקאלה סיקמיאס שבלסבוס, אוקטובר 2015"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151213%20greek%20red%20cross%20helping%20an%20afghan%20refugee%20Mytilene%20Lesvos%20Greece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20151213_greek_red_cross_helping_an_afghan_refugee_Mytilene_Lesvos_Greece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ggia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-13",
+   "width": 3000,
+   "height": 2002,
+   "caption": "איש הצלב האדום היווני עוזר לפליט מאפגניסטן שהגיע מטורקיה, לסבוס, 2015"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesbos%20refugeecamp%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesbos_refugeecamp_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "L-BBE",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015",
+   "width": 5456,
+   "height": 3632,
+   "caption": "מחנה פליטים באי לסבוס, יולי 2015"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

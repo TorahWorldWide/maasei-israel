@@ -315,7 +315,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -634,7 +636,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m5",
+    "m6",
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -701,7 +710,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1590,6 +1602,173 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Moshe%20Wallach%20at%20Shaare%20Zedek%20Hospital.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Moshe_Wallach_at_Shaare_Zedek_Hospital.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1954",
+   "width": 322,
+   "height": 322,
+   "caption": "ד״ר משה וולך, מייסד בית החולים, בטקס סיום של מחזור אחיות בשערי צדק, בערך 1954"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%A9%D7%94%20%D7%95%D7%95%D7%9C%D7%9A%20%D7%99%D7%95%D7%A6%D7%90%20%D7%9E%D7%90%D7%A8%D7%9E%D7%95%D7%A0%D7%95%20%D7%A9%D7%9C%20%D7%94%D7%A0%D7%A6%D7%99%D7%91%20%D7%94%D7%A2%D7%9C%D7%99%D7%95%D7%9F%2C%20%D7%9C%D7%90%D7%97%D7%A8%20%D7%A9%D7%A7%D7%99%D7%91%D7%9C%20%D7%90%D7%AA%20%D7%90%D7%95%D7%AA%20%D7%94%D7%9B%D7%91%D7%95%D7%93%20%D7%A9%D7%9C%20%D7%94%D7%A7%D7%99%D7%A1%D7%A8%D7%95%D7%AA%20%D7%94%D7%91%D7%A8%D7%99%D7%98%D7%99%D7%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%94_%D7%95%D7%95%D7%9C%D7%9A_%D7%99%D7%95%D7%A6%D7%90_%D7%9E%D7%90%D7%A8%D7%9E%D7%95%D7%A0%D7%95_%D7%A9%D7%9C_%D7%94%D7%A0%D7%A6%D7%99%D7%91_%D7%94%D7%A2%D7%9C%D7%99%D7%95%D7%9F,_%D7%9C%D7%90%D7%97%D7%A8_%D7%A9%D7%A7%D7%99%D7%91%D7%9C_%D7%90%D7%AA_%D7%90%D7%95%D7%AA_%D7%94%D7%9B%D7%91%D7%95%D7%93_%D7%A9%D7%9C_%D7%94%D7%A7%D7%99%D7%A1%D7%A8%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%99%D7%98%D7%99%D7%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was עפולה at Hebrew Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2007",
+   "width": 1113,
+   "height": 1398,
+   "caption": "משה וולך (משמאל) יוצא מארמון הנציב העליון אחרי שקיבל אות כבוד בריטי, 1944"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ShaareZedek.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ShaareZedek.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1901",
+   "width": 2250,
+   "height": 1594,
+   "caption": "בניית בית החולים שערי צדק ברחוב יפו בירושלים, בערך 1901"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%99%D7%AA%20%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D%20%D7%A9%D7%A2%D7%A8%D7%99%20%D7%A6%D7%93%D7%A7.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%91%D7%99%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D_%D7%A9%D7%A2%D7%A8%D7%99_%D7%A6%D7%93%D7%A7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "שירי1989",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-12",
+   "width": 5184,
+   "height": 3456,
+   "caption": "בניין בית החולים שערי צדק הישן בירושלים, אתר מורשת, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%D7%99%D7%9F%20%D7%A9%D7%A2%D7%A8%D7%99%20%D7%A6%D7%93%D7%A7%20%D7%94%D7%99%D7%A9%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%A9%D7%A2%D7%A8%D7%99_%D7%A6%D7%93%D7%A7_%D7%94%D7%99%D7%A9%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Itzuvit",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-18",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בניין שערי צדק הישן במבט מן הכביש, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20letter%20from%20Chaim%20Berlin%20to%20Moshe%20Wallach.%201909.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_letter_from_Chaim_Berlin_to_Moshe_Wallach._1909.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chaim Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1909",
+   "width": 1220,
+   "height": 771,
+   "caption": "מכתב מחיים ברלין אל משה וולך, 1909"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Shaare%20Zedek%20Hospital%20and%20Cemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Shaare_Zedek_Hospital_and_Cemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-11-22",
+   "width": 3648,
+   "height": 2736,
+   "caption": "בית הקברות שערי צדק בשדה של בית החולים הישן, ובניינו ברקע, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Moshe%20Wallach%20grave.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._Moshe_Wallach_grave.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-11-22",
+   "width": 2736,
+   "height": 3648,
+   "caption": "קברו של ד״ר משה וולך בבית הקברות שערי צדק בירושלים"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaare%20Zedek%20Medical%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shaare_Zedek_Medical_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nizzan Cohen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-06-14",
+   "width": 4208,
+   "height": 3120,
+   "caption": "המרכז הרפואי שערי צדק, 2024"
   }
  ],
  "check": {

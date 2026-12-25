@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -167,7 +169,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -309,7 +316,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -357,7 +368,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -413,7 +429,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -455,7 +473,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -1615,7 +1635,254 @@
    "date": "2020-09-07"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%28FB808729829170744%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(FB808729829170744).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 970,
+   "height": 650,
+   "caption": "משלחת צה״ל עובדת בהריסות לאחר רעידת האדמה באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047262564%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047262564).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2556,
+   "height": 1845,
+   "caption": "מחלצים של משלחת צה״ל בין ההריסות באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047319393%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047319393).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2556,
+   "height": 1841,
+   "caption": "חיפוש בערמת הריסות גדולה באתונה עם משלחת צה״ל, ספטמבר 1999"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047227016%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047227016).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2556,
+   "height": 1835,
+   "caption": "צוות של משלחת צה״ל בתוך ההריסות באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047320333%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047320333).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 1856,
+   "height": 2576,
+   "caption": "מחלצים עובדים בבור הריסות מתחת לעגורן באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047141525%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047141525).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2581,
+   "height": 1818,
+   "caption": "עבודת חילוץ עם כלים הנדסיים בהריסות באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047136215%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047136215).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 1847,
+   "height": 2600,
+   "caption": "מחלץ של משלחת צה״ל עובד עם כלי בין ההריסות באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047261504%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047261504).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 1211,
+   "height": 2607,
+   "caption": "מחלצים של משלחת צה״ל חופרים בהריסות באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047135315%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047135315).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 1187,
+   "height": 2580,
+   "caption": "בניין פגוע ברעידת האדמה באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047319913%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047319913).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2580,
+   "height": 1837,
+   "caption": "קצין ישראלי לוחץ יד למחלץ במדים אחרים באתונה, ספטמבר 1999"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake%20relief%20by%20IDF%20%2811047321843%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake_relief_by_IDF_(11047321843).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1999",
+   "width": 2574,
+   "height": 1859,
+   "caption": "מבט על אתונה מעל ההריסות, ספטמבר 1999"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20%CE%A3%CE%B5%CE%B9%CF%83%CE%BC%CF%8C%CF%82%20%CE%A0%CE%AC%CF%81%CE%BD%CE%B7%CE%B8%CE%B1%CF%82%20%CF%83%CF%84%CE%B1%20%CE%86%CE%BD%CF%89%20%CE%9B%CE%B9%CF%8C%CF%83%CE%B9%CE%B1.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_%CE%A3%CE%B5%CE%B9%CF%83%CE%BC%CF%8C%CF%82_%CE%A0%CE%AC%CF%81%CE%BD%CE%B7%CE%B8%CE%B1%CF%82_%CF%83%CF%84%CE%B1_%CE%86%CE%BD%CF%89_%CE%9B%CE%B9%CF%8C%CF%83%CE%B9%CE%B1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retrodb",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1999-09-24",
+   "width": 707,
+   "height": 490,
+   "caption": "נזק מרעידת האדמה של פרניתה באנו ליוסיה, 1999"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999%20Athens%20earthquake1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1999_Athens_earthquake1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "usgs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1999",
+   "width": 379,
+   "height": 461,
+   "caption": "מפת המיקום של רעידת האדמה באתונה ב־1999, של הסקר הגאולוגי האמריקני"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

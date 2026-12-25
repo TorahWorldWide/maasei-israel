@@ -281,7 +281,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +426,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -480,7 +484,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -668,7 +677,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -1627,6 +1640,172 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20G.%20Solomon%20%281917%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hannah_G._Solomon_(1917).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Modern View",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1917-11-07",
+   "width": 3461,
+   "height": 6353,
+   "caption": "דיוקן של חנה סולומון בעיתון \"המודרן ויו\", נובמבר 1917"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20G.%20Solomon%20%281904%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hannah_G._Solomon_(1904).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dixon Evening Telegraph",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1904-07-19",
+   "width": 5741,
+   "height": 9101,
+   "caption": "רישום דיוקן של חנה סולומון בעיתון של דיקסון, יולי 1904"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny%20Brin%20and%20Jane%20Addams%20at%20National%20Council%20of%20Jewish%20Women%27s%20convention%2C%20Chicago%20%284419473298%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fanny_Brin_and_Jane_Addams_at_National_Council_of_Jewish_Women%27s_convention,_Chicago_(4419473298)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Historical Society of the Upper Midwest",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1934-01-01",
+   "width": 720,
+   "height": 552,
+   "caption": "פאני ברין, ג'יין אדמס, חנה סולומון וגברת גרשון לוי בכינוס המועצה, 1934"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20Greenebaum%20Solomon%20with%20daughter%20and%20granddaughter%2C%201918.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hannah_Greenebaum_Solomon_with_daughter_and_granddaughter,_1918.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Library of Congress: Hannah G. Solomon Papers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1918",
+   "width": 405,
+   "height": 640,
+   "caption": "חנה סולומון עם בתה הלן לוי ונכדתה פרנסס, קולורדו ספרינגס, 1918"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20First%20Woman%20Rabbi%20%281897%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_First_Woman_Rabbi_(1897).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Burlington Free Press",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1897-03-16",
+   "width": 4753,
+   "height": 7907,
+   "caption": "כתבה על חנה סולומון כ\"אישה הראשונה שכיהנה כרב\", מרץ 1897"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boys%20playing%20billiards%20at%20Camp%20Sophie%20Worth%20%284418698229%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boys_playing_billiards_at_Camp_Sophie_Worth_(4418698229).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Historical Society of the Upper Midwest",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1939-01-01",
+   "width": 1030,
+   "height": 781,
+   "caption": "ילדים משחקים במחנה סופי וירת' של סניף המועצה בסנט פול, 1939"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A0%D7%A9%D7%95%D7%AA%20NCJW%20%D7%91%D7%90%D7%98%D7%9C%D7%A0%D7%98%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A0%D7%A9%D7%95%D7%AA_NCJW_%D7%91%D7%90%D7%98%D7%9C%D7%A0%D7%98%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910",
+   "width": 1317,
+   "height": 847,
+   "caption": "נשות הנהלת סניף אטלנטה של המועצה הלאומית לנשים יהודיות, 1910 עד 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%20Study%20Group%2C%20Minneapolis%20Chapter%20of%20the%20National%20Council%20of%20Jewish%20Women%20%284418727593%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friday_Study_Group,_Minneapolis_Chapter_of_the_National_Council_of_Jewish_Women_(4418727593).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Historical Society of the Upper Midwest",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1930",
+   "width": 1024,
+   "height": 788,
+   "caption": "קבוצת לימוד של סניף מיניאפוליס של המועצה, בערך 1930"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Antonio%20Section%2C%20National%20Council%20of%20Jewish%20Women%2C%20Texas%20Historical%20Marker%20%2850110559641%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Antonio_Section,_National_Council_of_Jewish_Women,_Texas_Historical_Marker_(50110559641).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicolas Henderson from Coppell, Texas",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-11-16",
+   "width": 3456,
+   "height": 5184,
+   "caption": "שלט היסטורי לסניף סן אנטוניו של המועצה הלאומית לנשים יהודיות, טקסס"
   }
  ],
  "check": {

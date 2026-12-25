@@ -63,7 +63,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "המשלחת",
@@ -163,7 +165,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -239,7 +243,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -301,7 +307,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -375,7 +383,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -734,7 +746,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1604,7 +1620,170 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Jewish%20prisoner%20of%20the%20Damascus%20Affair.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Jewish_prisoner_of_the_Damascus_Affair.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1851",
+   "width": 1000,
+   "height": 1310,
+   "caption": "ציור של מוריץ דניאל אופנהיים, 1851: אסיר יהודי בעלילת דמשק מכין את הגנתו"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommasoetamarah.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tommasoetamarah.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel Chiha",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2012-10-13",
+   "width": 278,
+   "height": 341,
+   "caption": "ציור של האב תומאס ומשרתו איברהים עמארה, שנעלמו בדמשק ב־5 בפברואר 1840"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhodes%20and%20Damascus%20affairs%2C%20The%20Times%2C%20Saturday%2C%20Apr%2018%2C%201840.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rhodes_and_Damascus_affairs,_The_Times,_Saturday,_Apr_18,_1840.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Times of London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2013-08-25",
+   "width": 437,
+   "height": 1878,
+   "caption": "דיווח על פרשות רודוס ודמשק בעיתון הטיימס הלונדוני, 18 באפריל 1840"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%B3zef%20Ozi%C4%99b%C5%82owski%20-%20Portrait%20of%20Sir%20Moses%20Montefiore%20%281846%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Ozi%C4%99b%C5%82owski_-_Portrait_of_Sir_Moses_Montefiore_(1846).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Józef Oziębłowski / Marceli Januszewicz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1846",
+   "width": 898,
+   "height": 1190,
+   "caption": "דיוקן ליתוגרפי של סר משה מונטיפיורי, שנוצר בביקורו בווילנה ב־1846"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Montefiore%201818.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_Montefiore_1818.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Dighton",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1818",
+   "width": 325,
+   "height": 500,
+   "caption": "משה מונטיפיורי, רישום מיוני 1818"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Moses%20Montefiore%20%281784%E2%80%931885%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Moses_Montefiore_(1784%E2%80%931885).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solomon Alexander Hart",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1868",
+   "width": 756,
+   "height": 944,
+   "caption": "דיוקן שמן של סר משה מונטיפיורי, בערך 1868 עד 1869"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Moses%20Montefiore.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Moses_Montefiore.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elliot & Fry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1870",
+   "width": 327,
+   "height": 500,
+   "caption": "תצלום של משה מונטיפיורי מסטודיו אליוט ופריי, שנות ה־70 של המאה ה־19"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Montefiore%201881.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_Montefiore_1881.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Weigall",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1881",
+   "width": 663,
+   "height": 800,
+   "caption": "דיוקן של משה מונטיפיורי מאת הנרי וייגול, 1881"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/East%20Cliff%20Lodge%2C%20Ramsgate.%2019th%20century%20print.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:East_Cliff_Lodge,_Ramsgate._19th_century_print.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1880",
+   "width": 1540,
+   "height": 1103,
+   "caption": "איסט קליף לודג' ברמסגייט, ביתו של משה מונטיפיורי שנים רבות, הדפס מבערך 1880"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

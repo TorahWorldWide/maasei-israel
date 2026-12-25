@@ -163,7 +163,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -384,7 +388,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -575,7 +581,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -1674,6 +1682,100 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collapse%20of%20New%20Headquarters%20of%20the%20State%20Audit%20Office%20%28Thailand%29%2020250405.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collapse_of_New_Headquarters_of_the_State_Audit_Office_(Thailand)_20250405.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-04-05",
+   "width": 6283,
+   "height": 4189,
+   "caption": "Ruins of the new State Audit Office headquarters in Bangkok, April 5, 2025"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Military%20and%20first%20responders%20work%20near%20the%20collapsed%20State%20Audit%20Office%20building%20in%20Bangkok%20after%207.7%20earthquake%2C%20March%2028%2C%202025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Military_and_first_responders_work_near_the_collapsed_State_Audit_Office_building_in_Bangkok_after_7.7_earthquake,_March_28,_2025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Air Force Staff Sgt. Matthew Wisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2025-03-28",
+   "width": 2048,
+   "height": 1366,
+   "caption": "U.S. and Thai military and responders near the collapsed State Audit Office, Bangkok, 2025"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chatuchak%20Bangkok%20cityscape.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chatuchak_Bangkok_cityscape.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BeautifulMedia",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-03-09",
+   "width": 16512,
+   "height": 11008,
+   "caption": "Chatuchak skyline in Bangkok with the building later felled by the earthquake, March 2025"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/People%20evacuated%20out%20of%20a%20mall%20in%20Bangkok%20due%20to%20earthquake%2028-03-2025%20%28%20img%202%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:People_evacuated_out_of_a_mall_in_Bangkok_due_to_earthquake_28-03-2025_(_img_2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous/ Chainwit.",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-28",
+   "width": 2364,
+   "height": 1774,
+   "caption": "A crowd evacuated from a Bangkok shopping mall during the earthquake, March 28, 2025"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Chulalongkorn%20Memorial%20Hospital%27s%20wall%20debris%20from%2028.03.2025%20earthquake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:King_Chulalongkorn_Memorial_Hospital%27s_wall_debris_from_28.03.2025_earthquake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous/ Chainwit.",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-28",
+   "width": 843,
+   "height": 1124,
+   "caption": "Wall damage at King Chulalongkorn Memorial Hospital in Bangkok after the earthquake, 2025"
   }
  ],
  "check": {

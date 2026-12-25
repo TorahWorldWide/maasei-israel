@@ -382,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -741,7 +743,11 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
    ]
   }
  ],
@@ -1601,6 +1607,101 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moussa%20Abadi2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moussa_Abadi2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Les Enfants et Amis ABADI",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1954",
+   "width": 294,
+   "height": 408,
+   "caption": "מוסא אבדי, 1954"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Place%20Moussa%20Odette%20Abadi%20-%20Paris%20XII%20%28FR75%29%20-%202021-05-26%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Place_Moussa_Odette_Abadi_-_Paris_XII_(FR75)_-_2021-05-26_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-05-26",
+   "width": 3243,
+   "height": 2632,
+   "caption": "שלט כיכר מוסא ואודט אבדי ברובע ה־12 של פריז, 2021"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Moussa%20et%20Odette%20Abadi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Moussa_et_Odette_Abadi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lechat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020",
+   "width": 3456,
+   "height": 4608,
+   "caption": "קברם של מוסא ואודט אבדי, לבית רוזנשטוק, בבית הקברות מונפרנס בפריז"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Moussa%20Abadi%20et%20Odette%20Rosenstock%2C%20d%C3%A9tail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Moussa_Abadi_et_Odette_Rosenstock,_d%C3%A9tail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lechat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020",
+   "width": 4608,
+   "height": 3456,
+   "caption": "פרט מקברם של מוסא אבדי ואודט רוזנשטוק בבית הקברות מונפרנס"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Place%20Moussa-et-Odette-Abadi%205.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Place_Moussa-et-Odette-Abadi_5.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "LPLT",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-04-14",
+   "width": 2014,
+   "height": 1510,
+   "caption": "כיכר מוסא ואודט אבדי בפריז, 2011"
   }
  ],
  "check": {

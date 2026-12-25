@@ -1,0 +1,1641 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "ilya-prigogine-order-from-disorder",
+ "deed": "איליה פריגוז'ין ועמיתיו פיתחו את תאוריית המבנים המפזרים, שמסבירה איך סדר יכול להיווצר במערכות שרחוקות משיווי משקל.",
+ "canonical_type": "scientific-discovery",
+ "year": "1967",
+ "title": "Chemist Ilya Prigogine Explained How Order Can Arise from Disorder",
+ "trailer": [
+  {
+   "text": "The chemist Ilya Prigogine explained how order can arise from disorder, and received a Nobel Prize for this theory.",
+   "claims": [
+    "c64",
+    "c48",
+    "c44"
+   ]
+  },
+  {
+   "text": "He was born in Moscow. According to the Jewish Virtual Library, a 1980 article described him as a little Jewish boy from somewhere in the East.",
+   "claims": [
+    "c1",
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "text": "In 1946 a specialist told him he was surprised that Prigogine gave more attention to transitory phenomena than to equilibrium.",
+   "claims": [
+    "c24"
+   ]
+  },
+  {
+   "text": "He once talked with Alan Turing about how patterns form, and did not grasp the full implications of Turing's work.",
+   "claims": [
+    "c29",
+    "c30"
+   ]
+  },
+  {
+   "text": "After the Nobel, no restaurant in Brussels would let him pay, according to The Irish Times.",
+   "claims": [
+    "c70"
+   ]
+  },
+  {
+   "text": "The best-known example of his idea is perhaps a layer of liquid heated from below, and what happens in it when the heating stops.",
+   "claims": [
+    "c49",
+    "c51"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "Born",
+   "value": "Moscow, 25 January 1917",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "Studied",
+   "value": "Chemistry and physics, Free University of Brussels",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "label": "Presented the concept",
+   "value": "1967",
+   "claims": [
+    "c40"
+   ]
+  },
+  {
+   "label": "Prize",
+   "value": "Nobel Prize in Chemistry, 1977",
+   "claims": [
+    "c64"
+   ]
+  },
+  {
+   "label": "Partners in the work",
+   "value": "Paul Glansdorff, R. Lefever, G. Nicolis",
+   "claims": [
+    "c27",
+    "c35"
+   ]
+  },
+  {
+   "label": "Died",
+   "value": "Brussels, 28 May 2003",
+   "claims": [
+    "c80"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "A Boy from Moscow",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Ilya Prigogine was born in Moscow on 25 January 1917, a few months before the revolution.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His father, Roman, was a chemical engineer from the Moscow Polytechnic.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "According to The Irish Times, the father was a factory director, and the family fled to western Europe when the Bolsheviks began to target industrialists.",
+      "claims": [
+       "c3",
+       "c4"
+      ]
+     },
+     {
+      "text": "Prigogine himself wrote that the family had a difficult relationship with the new regime, and that it left Russia as early as 1921.",
+      "claims": [
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Until 1929 the family lived in Germany as migrants, and then it settled in Belgium.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "The Jewish Virtual Library cites a 1980 article in Quest, according to which the move from Berlin to Brussels was meant to escape the rising tide of Nazism.",
+      "claims": [
+       "c7"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the library, the article's author, Mary Lukas, described Prigogine as an oddity, a little Jewish boy from somewhere in the East.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "The library itself wrote of him that he rarely refers in public to being Jewish.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "It also cited the Consistoire Central Israelite de Belgique, which said that Prigogine remains fairly low-profile about his Jewishness.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "Piano or Chemistry",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Prigogine recalled that history and archaeology interested him more, and music too, especially the piano.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "He toyed with the idea of becoming a professional pianist.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "He hesitated a great deal before he chose chemistry and physics.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "He studied both at the Free University of Brussels.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "He earned his doctorate under Théophile De Donder.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "A Science of Equilibrium",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Classical thermodynamics is a science of equilibrium.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "It could deal for the most part with reversible processes, those that pass through states of equilibrium.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "Dissipative phenomena, such as friction, were considered a nuisance.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "But many of the most important and interesting processes in nature are irreversible.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The first to develop a method for the exact treatment of such problems was Lars Onsager, who received the 1968 Nobel Prize for it.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "His method was applicable only to systems close to equilibrium.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "A Remark in Brussels",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1945 Prigogine worked out the theorem of minimum entropy production.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "The theorem applies to stationary states that are not states of equilibrium.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "He wrote that he always attributed a constructive role to irreversible processes, in opposition to the standard approach.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Towards the end of 1946, at a scientific meeting in Brussels, one specialist told him that he was surprised at him.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "Prigogine, the specialist said, was giving more attention to irreversible phenomena, which are essentially transitory, than to the final result of their evolution, equilibrium.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "Prigogine wrote that, fortunately, some eminent scientists did not take this negative attitude.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "The Talk with Turing",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "These problems occupied Prigogine and his partners from 1947 to 1967.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "According to Prigogine, his colleague Paul Glansdorff played a major role in the work.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "Their collaboration gave birth to a general evolution criterion.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1952 Alan Turing, the British mathematician and computing pioneer, was the first to realize that two substances that react with each other and diffuse at different rates can create a pattern.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "Prigogine wrote that he had met Turing in Manchester about three years earlier.",
+      "claims": [
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "He admitted that he had once discussed the matter with him.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "He was absorbed in his own research then, and did not grasp the full implications of Turing's work.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "Turing's untimely death prevented further discussion.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "In 1966 Prigogine and his co-workers revived Turing's concept and showed that it was coherent both thermodynamically and kinetically.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "The pattern, they showed, could be sustained only in continuously fed reactors, at a finite distance from equilibrium.",
+      "claims": [
+       "c32",
+       "c33"
+      ]
+     },
+     {
+      "text": "Prigogine called Turing's work pioneering.",
+      "claims": [
+       "c34"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "With two of his co-workers, R. Lefever and G. Nicolis, Prigogine built a new kinetic model, which J. Tyson later called the Brusselator.",
+      "claims": [
+       "c35",
+       "c36"
+      ]
+     },
+     {
+      "text": "It is the first minimal model describing the onset of chemical oscillations in a way fully compatible with thermodynamics and the mass action law.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "Such oscillations had been thought to be inconsistent with what was commonly accepted.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "B. P. Belousov was observing oscillating reactions in his laboratory at almost the same time as Turing was dealing with patterns, but his work was not quickly appreciated.",
+      "claims": [
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "According to researchers at the Free University of Brussels, such behaviour emerged at the experimental level in the mid-1960s, with the self-oscillating Belousov-Zhabotinsky reaction.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "They wrote that this reaction vindicated Prigogine's ideas.",
+      "claims": [
+       "c39"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "Named in 1967",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1967, at an important scientific meeting, Prigogine explained the concept for the first time.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "The French term for a dissipative structure was used for the first time in his communication from a 1967 meeting in Versailles, published in 1969.",
+      "claims": [
+       "c41",
+       "c-fix-2"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "When a system moves away from equilibrium and reaches a certain threshold, it meets a fork in its path.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "It may behave chaotically, like a regular flow of liquid that becomes turbulent.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "And it might also reach a new, ordered state, which Prigogine called a dissipative structure.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "One vital condition is that the system be open, meaning that matter and energy are exchanged between it and its environment.",
+      "claims": [
+       "c45",
+       "c46"
+      ]
+     },
+     {
+      "text": "Such conditions arise in particular in living systems.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "According to the magazine Physics World, the formation of dissipative structures allows order to be created from disorder in non-equilibrium systems.",
+      "claims": [
+       "c48"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "A Liquid Heated from Below",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The best-known example is perhaps a layer of liquid heated from below.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "Regularly spaced hexagonal cells form in the liquid.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "When the heating stops, the structure disappears.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "These cells were first studied by H. Bénard in 1900.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "A crystal is an equilibrium structure and can exist as an isolated system, while a dissipative structure can exist only in symbiosis with its surroundings.",
+      "claims": [
+       "c53",
+       "c54"
+      ]
+     },
+     {
+      "text": "Close to equilibrium order tends to be destroyed, and far from it order can be maintained.",
+      "claims": [
+       "c55"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Prigogine explained this through two cities, one closed off from the outside world and one a busy commercial hub.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "The second city is able to grow and become more complex, thanks to its interaction with its surroundings.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "Between Brussels, Texas and Moscow",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1959 Prigogine was made director of the International Solvay Institutes for Physics and Chemistry in Brussels.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "From the mid-1950s, after Stalin's death, he visited Moscow regularly and stayed at the old family home.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "He invited many Russian scholars to work at the Solvay institute.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "In 1967 he also came to the University of Texas at Austin as a professor of physics and chemical engineering, and that year he founded the Center for Statistical Mechanics.",
+      "claims": [
+       "c61",
+       "c62"
+      ]
+     },
+     {
+      "text": "With his friend R. Herman he did research on the theory of car traffic.",
+      "claims": [
+       "c63"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "The Nobel of 1977",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The 1977 Nobel Prize in Chemistry was awarded to Prigogine for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "The press release is dated 11 October 1977.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "The speech at the ceremony said that Prigogine and his assistants chose to study systems that follow non-linear kinetic laws.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "He discovered, according to the speech, phenomena and structures of completely new and completely unexpected types.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "The speaker listed problems the theory makes it possible to study, among them city traffic, the stability of insect communities and the growth of cancer cells.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "He also mentioned the epithet Prigogine had earned, the poet of thermodynamics.",
+      "claims": [
+       "c69"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "No Bill at the Restaurant",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "After the prize, according to The Irish Times, no restaurant in Brussels would allow Prigogine to pay for a meal.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "His books for a general audience, among them the French book La Nouvelle Alliance, written with I. Stengers, were bestsellers around the world.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "In 1989 the King of Belgium, Baudouin I, made him a viscount.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "Only near the end of that year did P. De Kepper and his group obtain, in gel reactors, the first experimental evidence for Turing's patterns.",
+      "claims": [
+       "c73",
+       "c74"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Prigogine received the Rumford Medal from the Royal Society of London and 53 honorary degrees.",
+      "claims": [
+       "c75",
+       "c76"
+      ]
+     },
+     {
+      "text": "According to the University of Texas, he was an author on 20 books and nearly 1,000 research articles, as of 2003.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "Physics Today wrote that his contributions were sometimes controversial, but of outstanding intellectual merit.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "In the biography he wrote at the time of the Nobel award he noted that his favourite pastime was still piano playing.",
+      "claims": [
+       "c79",
+       "c-fix-5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Prigogine died in Brussels on 28 May 2003, after a long illness.",
+      "claims": [
+       "c80"
+      ]
+     },
+     {
+      "text": "The journal Nature wrote that he had created an important link between physics, chemistry and biology.",
+      "claims": [
+       "c81"
+      ]
+     },
+     {
+      "text": "As of 2018, dissipative structures had been observed in chemistry, biology, ecology, optics and physics.",
+      "claims": [
+       "c82"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "In what year did Prigogine receive his doctorate?",
+   "versions": [
+    {
+     "says": "According to Nature, in 1939.",
+     "claims": [
+      "c14"
+     ]
+    },
+    {
+     "says": "According to Prigogine himself and to Physics Today, in 1941.",
+     "claims": [
+      "c-fix-3",
+      "c83"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "The sources checked do not record what Prigogine answered the specialist at the 1946 meeting.",
+   "claims": [
+    "c24"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פריגוז'ין נולד במוסקבה ב-25 בינואר 1917.",
+   "source": "src1",
+   "quote": "I was born in Moscow, on the 25th of January, 1917 – a few months before the revolution.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "אביו רומן היה מהנדס כימיה.",
+   "source": "src1",
+   "quote": "My father, Roman Prigogine, who died in 1974, was a chemical engineer from the Moscow Polytechnic.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "האייריש טיימס כותב שהיה בנו של מנהל מפעל.",
+   "source": "src2",
+   "quote": "The son of a factory director, Prigogine was born in Moscow, in the year of the Russian revolution.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "המשפחה ברחה כשהבולשביקים התחילו לרדוף תעשיינים.",
+   "source": "src2",
+   "quote": "When the Bolsheviks began to target industrialists, the family fled to western Europe",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "המשפחה עזבה את רוסיה ב-1921 בגלל יחסים קשים עם השלטון החדש.",
+   "source": "src1",
+   "quote": "My family had a difficult relationship with the new regime, and so we left Russia as early as 1921.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "המשפחה חיה בגרמניה עד 1929 ואז השתקעה בבלגיה.",
+   "source": "src1",
+   "quote": "For some years (until 1929), we lived as migrants in Germany, before we stayed for good in Belgium.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "כתבה מ-1980 אומרת שהמעבר לבריסל נועד להימלט מהנאציזם.",
+   "source": "src3",
+   "quote": "But a 1980 article in Quest elucidates that the Prigogine family moved from Berlin to Brussels to ... escape the rising tide of Nazism.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "מרי לוקאס תיארה אותו כילד יהודי קטן מאי שם במזרח.",
+   "source": "src3",
+   "quote": "The article's author, Mary Lukas, also writes that Prigogine was ... an oddity, a little Jewish boy from somewhere in the East.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הקונסיסטואר היהודי של בלגיה אמר שפריגוז'ין שומר על פרופיל נמוך בנוגע ליהדותו.",
+   "source": "src3",
+   "quote": "Prigogine rarely publically refers to being Jewish, and, according to Belgium's Jewish Community, ... the Consistoire Central Israelite de Belgique, Prigogine remains ... fairly low-profile about his Jewishness.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא התעניין יותר בהיסטוריה, בארכאולוגיה ובמוזיקה.",
+   "source": "src1",
+   "quote": "my interest was more focused on history and archaeology, not to mention music, especially piano.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הוא השתעשע ברעיון להיות פסנתרן מקצועי.",
+   "source": "src4",
+   "quote": "Prigogine toyed with the idea of becoming a professional pianist",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הוא היסס לפני שבחר בכימיה ובפיזיקה.",
+   "source": "src1",
+   "quote": "Indeed, they led me to an almost opposite direction, towards chemistry and physics. ... I remember how much I hesitated before choosing this direction;",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הוא למד כימיה ופיזיקה באוניברסיטה החופשית של בריסל.",
+   "source": "src5",
+   "quote": "He studied chemistry and physics at the Université Libre de Bruxelles",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "נייצ'ר כותב שקיבל דוקטורט ב-1939 בהדרכת דה דונדר.",
+   "source": "src5",
+   "quote": "obtained his PhD in 1939 under the tutelage of Théophile De Donder",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "התרמודינמיקה הקלאסית היא מדע של שיווי משקל.",
+   "source": "src5",
+   "quote": "Classical thermodynamics is the science of equilibrium",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "התרמודינמיקה טיפלה בעיקר בתהליכים הפיכים.",
+   "source": "src6",
+   "quote": "For the most part it could only deal with reversible processes, ... processes occurring via states of equilibrium.",
+   "locator": "speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "תופעות כמו חיכוך נחשבו למטרד.",
+   "source": "src5",
+   "quote": "dissipative phenomena, such as friction, were considered a nuisance",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "רבים מהתהליכים החשובים בטבע הם בלתי הפיכים.",
+   "source": "src7",
+   "quote": "Many of the most important and interesting processes in Nature are irreversible.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "אונסאגר היה הראשון שפיתח שיטה מדויקת, וקיבל עליה את נובל 1968.",
+   "source": "src7",
+   "quote": "The first investigator who developed a method for the exact treatment of such problems ... Onsager who received the 1968 Nobel Prize for this contribution.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "השיטה התאימה רק למערכות קרובות לשיווי משקל.",
+   "source": "src7",
+   "quote": "make it applicable only to systems close to equilibrium.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ב-1945 ניסח פריגוז'ין את משפט ייצור האנטרופיה המזערי.",
+   "source": "src1",
+   "quote": "the elaboration, in 1945, of the theorem of minimum entropy production",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "המשפט חל על מצבים יציבים בזמן מחוץ לשיווי משקל.",
+   "source": "src1",
+   "quote": "the theorem of minimum entropy production, applicable to non-equilibrium stationary states.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "הוא ייחס לתהליכים בלתי הפיכים תפקיד בונה.",
+   "source": "src1",
+   "quote": "I always attributed to these processes a constructive role, in opposition to the standard approach",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "בכינוס בבריסל בסוף 1946 הופתע מומחה מהעניין שלו בתופעות חולפות.",
+   "source": "src1",
+   "quote": "towards the end of 1946, at the Brussels IUPAP meeting, ... I am surprised that you give more attention to irreversible phenomena, which are essentially transitory, ... than to the final result of their evolution, equilibrium.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "כמה מדענים בולטים לא נהגו ביחס השלילי הזה.",
+   "source": "src1",
+   "quote": "Fortunately, some eminent scientists derogated this negative attitude.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "הבעיות העסיקו את הקבוצה מ-1947 עד 1967.",
+   "source": "src1",
+   "quote": "Those problems had confronted us for more than twenty years, between 1947 and 1967, ... until we finally reached the notion of “dissipative structure”.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "פול גלנסדורף מילא תפקיד מרכזי בעבודה.",
+   "source": "src1",
+   "quote": "the original and enthusiastic mind of my colleague Paul Glansdorff played a major role.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "שיתוף הפעולה עם גלנסדורף הוליד קריטריון התפתחות כללי.",
+   "source": "src1",
+   "quote": "Our collaboration was to give birth to a general evolution criterion",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "טיורינג הבין ראשון, ב-1952, איך שני חומרים יוצרים דפוס.",
+   "source": "src8",
+   "quote": "The British mathematician and computing pioneer A. Turing, in 1952, was the first to realize ... that the chemical interaction of two substances with different diffusion rates can cause pattern",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "פריגוז'ין שוחח פעם עם טיורינג ולא תפס את מלוא המשמעות.",
+   "source": "src8",
+   "quote": "Although Prigogine admits to have once discussed the matter with Turing, he was too involved ... with his research on generalizing thermodynamics to grasp, at that time, the full implications of Turing’s work.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "מותו של טיורינג מנע המשך דיון.",
+   "source": "src8",
+   "quote": "Further discussion was prevented by Turing’s untimely death.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "ב-1966 החיו פריגוז'ין ועמיתיו את הרעיון של טיורינג.",
+   "source": "src8",
+   "quote": "With his coworkers, in 1966, he then revived Turing’s concept, showed that it was both thermodynamically ... and kinetically coherent",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "הדפוס מתקיים רק בכלי תגובה שמוזנים ברציפות.",
+   "source": "src8",
+   "quote": "it could only be sustained in continuously fed reactors at a finite ... distance from equilibrium",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "פריגוז'ין כינה את עבודת טיורינג חלוצית.",
+   "source": "src1",
+   "quote": "the pioneering work of the late A. Turing ... chemical instabilities in the field of biological morphogenesis.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "לפבר וניקוליס בנו איתו מודל קינטי חדש.",
+   "source": "src1",
+   "quote": "the important role played by two of them, R. Lefever and G. Nicolis. ... It was with them that we were in a position to build up a new kinetical model,",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "טייסון קרא למודל ברוסלטור.",
+   "source": "src1",
+   "quote": "the “Brusselator”, as J. Tyson would call it later",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "הברוסלטור הוא המודל המינימלי הראשון לתנודות כימיות שתואם לגמרי את התרמודינמיקה ואת חוק פעולת המסות.",
+   "source": "src9",
+   "quote": "the Brusselator is the first minimal model describing the onset of chemical oscillations in a way fully compatible with thermodynamics and the mass action law.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "תנודות כימיות נחשבו לסותרות את המקובל.",
+   "source": "src10",
+   "quote": "the chemical oscillations were thought to be inconsistent with the commonly accepted fact",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "תגובת בלוסוב וז'בוטינסקי אימתה את רעיונות פריגוז'ין.",
+   "source": "src8",
+   "quote": "Such behavior emerged at the experimental level in the mid sixties with the self-oscillating ... Belousov-Zhabotinsky reaction that vindicated Prigogine’s ideas.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ב-1967 הסביר פריגוז'ין את הרעיון לראשונה בכינוס מדעי.",
+   "source": "src9",
+   "quote": "It was indeed in 1967, on the occasion of an important scientific meeting, ... that for the first time he explained this concept.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "המונח מבנה מפזר הופיע לראשונה במאמר הזה.",
+   "source": "src1",
+   "quote": "It is in this communication that the term “structure dissipative” is used for the first time.",
+   "locator": "biographical, footnote",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "מעבר לסף מסוים מגיעה המערכת למזלג.",
+   "source": "src5",
+   "quote": "When the distance from equilibrium (measured by some appropriate parameter) reaches a certain threshold ... the trajectory of a system meets a fork, or bifurcation.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "המערכת עלולה להתנהג באופן כאוטי.",
+   "source": "src5",
+   "quote": "it may behave completely chaotically (as, for example, the regular flow of a liquid may become turbulent)",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "המערכת יכולה להגיע למצב מסודר חדש, מבנה מפזר.",
+   "source": "src5",
+   "quote": "the system might reach a new, ordered state — what Prigogine called a 'dissipative structure'.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "תנאי חיוני הוא מערכת פתוחה.",
+   "source": "src5",
+   "quote": "Two ingredients are vital if this is to occur: the 'open' character of the system",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "במערכות פתוחות יש חילוף של חומר ואנרגיה עם הסביבה.",
+   "source": "src11",
+   "quote": "He also developed the concept of dissipative structures to describe open systems, ... in which an exchange of matter and energy occurs between a system and its environment.",
+   "locator": "news release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "התנאים מתקיימים במיוחד במערכות חיות.",
+   "source": "src5",
+   "quote": "These conditions arise, in particular, in living systems.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "מבנים מפזרים מאפשרים לסדר להיווצר מאי-סדר.",
+   "source": "src12",
+   "quote": "the formation of dissipative structures allows order to be created from disorder in non-equilibrium systems",
+   "locator": "news",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "הדוגמה המוכרת היא שכבת נוזל שמחממים מלמטה.",
+   "source": "src7",
+   "quote": "The most well-known dissipative structure is perhaps the so-called Benárd instability. ... This is formed when a layer of liquid is heated from below.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "בנוזל נוצרים תאים משושים.",
+   "source": "src7",
+   "quote": "regularly spaced, hexagonal convection cells are formed in the layer of liquid.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "המבנה נעלם כשהחימום נפסק.",
+   "source": "src7",
+   "quote": "This structure is wholly dependent on the supply of heat and disappears when this ceases.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "בנאר חקר את התאים לראשונה ב-1900.",
+   "source": "src8",
+   "quote": "The first, and one of the most notorious example, first studied by H. Bénard in1900, is the ... extraordinary regular array of convection cells",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "גבישים יכולים להתקיים כמערכות מבודדות.",
+   "source": "src7",
+   "quote": "equilibrium structures, which can exist as isolated systems (for example crystals)",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "מבנים מפזרים מתקיימים רק בסימביוזה עם סביבתם.",
+   "source": "src7",
+   "quote": "dissipative structures, which can only exist in symbiosis with their surroundings.",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "רחוק משיווי משקל הסדר יכול להישמר.",
+   "source": "src7",
+   "quote": "close to equilibrium their order tends to be destroyed but far from equilibrium order can be maintained",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "פריגוז'ין הסביר את התאוריה באמצעות שתי ערים.",
+   "source": "src2",
+   "quote": "explained his theory in terms of the development of two cities ... one closed off from the outside world, the other a busy commercial hub",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "העיר הפתוחה גדלה ונעשית מורכבת יותר.",
+   "source": "src2",
+   "quote": "The second is able to grow and become more complex, thanks to its interaction with the surrounding environment.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "ב-1959 התמנה למנהל מכוני סולביי.",
+   "source": "src5",
+   "quote": "in 1959 he was made director of the International Solvay Institutes for Physics and Chemistry in Brussels.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "מאמצע שנות החמישים ביקר בקביעות במוסקבה.",
+   "source": "src2",
+   "quote": "From the mid-1950s, after Stalin's death, he visited Moscow regularly, staying at the old family home",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "הוא הזמין חוקרים רוסים רבים למכון סולביי.",
+   "source": "src2",
+   "quote": "invited many Russian scholars to work at the Solvay institute",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "ב-1967 הגיע לאוניברסיטת טקסס באוסטין.",
+   "source": "src11",
+   "quote": "He came to The University of Texas at Austin in 1967 as a professor of physics and chemical engineering.",
+   "locator": "news release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-1967 ייסד את המרכז למכניקה סטטיסטית.",
+   "source": "src13",
+   "quote": "In 1967, he founded the Center for Statistical Mechanics",
+   "locator": "page text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הוא חקר עם הרמן את תנועת המכוניות.",
+   "source": "src1",
+   "quote": "the research conducted with my friend R. Herman on the theory of car traffic",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "פרס נובל לכימיה 1977 ניתן לו על תאוריית המבנים המפזרים.",
+   "source": "src7",
+   "quote": "for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures",
+   "locator": "press release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "ההודעה לעיתונות היא מ-11 באוקטובר 1977.",
+   "source": "src7",
+   "quote": "11 October 1977",
+   "locator": "press release dateline",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "בנאום נאמר שהוא ועוזריו חקרו מערכות לא ליניאריות.",
+   "source": "src6",
+   "quote": "Prigogine and his assistants chose instead to study systems which follow non-linear kinetic laws",
+   "locator": "speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "בנאום נאמר שגילה תופעות ומבנים חדשים ובלתי צפויים.",
+   "source": "src6",
+   "quote": "he has discovered phenomena and structures of completely new and completely unexpected types,",
+   "locator": "speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הנאום מנה בעיות שהתאוריה עוזרת לחקור.",
+   "source": "src6",
+   "quote": "It makes it possible to study the most varied problems, such as city traffic problems, ... the stability of insect communities, the development of ordered biological structures ... the growth of cancer cells to mention but a few examples.",
+   "locator": "speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "בנאום הוזכר הכינוי המשורר של התרמודינמיקה.",
+   "source": "src6",
+   "quote": "His works are also distinguished by an elegance and a lucidity which have earned him the epithet ... “the poet of thermodynamics”.",
+   "locator": "speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "אף מסעדה בבריסל לא הניחה לו לשלם.",
+   "source": "src2",
+   "quote": "no restaurant in Brussels would allow him to pay for a meal",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "ספריו לקהל הרחב היו רבי מכר בעולם.",
+   "source": "src5",
+   "quote": "His books for a general audience, such as La Nouvelle Alliance (with I. Stengers), ... were bestsellers around the world",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "ב-1989 קיבל ממלך בלגיה תואר ויקונט.",
+   "source": "src2",
+   "quote": "In 1989, King Baudouin I of Belgium made him a viscount.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "הראיה הניסויית הראשונה הושגה בסוף 1989 בידי דה קפר וקבוצתו.",
+   "source": "src8",
+   "quote": "it was only near the end of 1989 that the first experimental evidence was obtained by P. De Kepper and his group",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "הניסוי נעשה בכלי תגובה עם ג'ל.",
+   "source": "src8",
+   "quote": "using the chlorite-iodide-malonic acid reactive system in so-called gel reactors.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "הוא קיבל את מדליית רמפורד.",
+   "source": "src13",
+   "quote": "Rumford Gold Medal, Royal Society of London",
+   "locator": "honours list",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "הוא קיבל 53 תוארי כבוד.",
+   "source": "src13",
+   "quote": "He received 53 honorary degrees.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "הוא היה בין מחברי 20 ספרים וכמעט 1,000 מאמרים.",
+   "source": "src11",
+   "quote": "he was an author on 20 books and nearly 1,000 research articles.",
+   "locator": "news release",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "תרומותיו היו לפעמים שנויות במחלוקת, אבל בעלות ערך רב.",
+   "source": "src4",
+   "quote": "Although sometimes controversial, his contributions were of outstanding intellectual merit",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "נגינה בפסנתר נשארה הבילוי האהוב עליו.",
+   "source": "src1",
+   "quote": "my favourite pastime is still piano playing",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "הוא מת בבריסל ב-28 במאי 2003.",
+   "source": "src5",
+   "quote": "Ilya Prigogine died on 28 May in Brussels, after a long illness.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "הוא יצר קשר חשוב בין פיזיקה, כימיה וביולוגיה.",
+   "source": "src5",
+   "quote": "Prigogine had thus created an important link between physics, chemistry and biology",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "מבנים מפזרים נצפו בתחומי מדע רבים.",
+   "source": "src9",
+   "quote": "Dissipative structures have been observed in all areas of nonlinear science in chemistry, biology, ... ecology, optics and physics.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "פיזיקס טודיי כותב שקיבל דוקטורט ב-1941.",
+   "source": "src4",
+   "quote": "He received a PhD in 1941 from the Free University of Brussels (ULB)",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "פריגוז'ין פגש את טיורינג במנצ'סטר כשלוש שנים לפני 1952.",
+   "source": "src1",
+   "quote": "I had met Turing in Manchester about three years before",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "ההרצאה מכינוס ורסאי ב-1967 פורסמה ב-1969.",
+   "source": "src1",
+   "quote": "Prigogine, I., Structure, Dissipation and Life. Theoretical Physics and Biology, Versailles, 1967. ... North-Holland Publ. Company, Amsterdam, 1969.",
+   "locator": "biographical, reference 17",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "פריגוז'ין עצמו כתב שקיבל את הדוקטורט הראשון שלו ב-1941.",
+   "source": "src1",
+   "quote": "And so, in 1941, I was conferred my first doctoral degree.",
+   "locator": "biographical",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "בלוסוב צפה בתגובות כימיות מתנודדות כמעט באותו זמן כמו טיורינג, ועבודתו לא זכתה להערכה מהירה.",
+   "source": "src10",
+   "quote": "Almost at the same time as Turing, B. P. Belousov was observing oscillating chemical reactions in his laboratory. ... Therefore, Belousov's work was not quickly appreciated.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "האוטוביוגרפיה נכתבה בזמן קבלת הפרס.",
+   "source": "src1",
+   "quote": "This autobiography/biography was written at the time of the award and first published in the book series Les Prix Nobel.",
+   "locator": "biographical, editorial note",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "The Nobel Prize, autobiography of Ilya Prigogine",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1977/prigogine/biographical/",
+   "kind": "official",
+   "date": "1977"
+  },
+  {
+   "id": "src2",
+   "label": "The Irish Times, obituary of Ilya Prigogine, 21 June 2003",
+   "url": "https://www.irishtimes.com/news/nobel-laureate-and-one-20th-century-s-most-influential-scientific-thinkers-1.363480",
+   "kind": "news",
+   "date": "2003-06-21"
+  },
+  {
+   "id": "src3",
+   "label": "Jewish Virtual Library, Ilya Prigogine",
+   "url": "https://jewishvirtuallibrary.org/biographies-wing/jewish-biographies-by-category/nobel-prize-laureates/ilya-prigogine",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "Physics Today, obituary of Ilya Prigogine by Stuart A. Rice",
+   "url": "https://physicstoday.aip.org/obituaries/ilya-prigogine",
+   "kind": "academic",
+   "date": "2004-04-01"
+  },
+  {
+   "id": "src5",
+   "label": "Nature, obituary of Ilya Prigogine by R. Balescu",
+   "url": "https://www.nature.com/articles/424030a",
+   "kind": "academic",
+   "date": "2003"
+  },
+  {
+   "id": "src6",
+   "label": "The Nobel Prize, award ceremony speech, Chemistry 1977",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1977/ceremony-speech/",
+   "kind": "official",
+   "date": "1977"
+  },
+  {
+   "id": "src7",
+   "label": "Royal Swedish Academy of Sciences, press release: The 1977 Nobel Prize in Chemistry",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1977/press-release/",
+   "kind": "press-release",
+   "date": "1977-10-11"
+  },
+  {
+   "id": "src8",
+   "label": "Free University of Brussels, Chemical Dissipative Structures",
+   "url": "https://nlpc.ulb.be/pdf/03.chimie_nouvelle.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src9",
+   "label": "Philosophical Transactions of the Royal Society A, Dissipative structures in matter out of equilibrium, 2018",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6000147",
+   "kind": "academic",
+   "date": "2018-06-11"
+  },
+  {
+   "id": "src10",
+   "label": "arXiv, Oscillation and Instability in Chemical Reactions",
+   "url": "https://arxiv.org/pdf/1510.00891",
+   "kind": "academic",
+   "date": "2015-10-01"
+  },
+  {
+   "id": "src11",
+   "label": "University of Texas at Austin, press release on the death of Prigogine",
+   "url": "https://news.utexas.edu/2003/05/28/nobel-prize-winning-physical-chemist-dies-in-brussels-at-age-86",
+   "kind": "press-release",
+   "date": "2003-05-28"
+  },
+  {
+   "id": "src12",
+   "label": "Physics World, Viscount Ilya Prigogine",
+   "url": "https://physicsworld.com/a/viscount-ilya-prigogine-1917-2003/",
+   "kind": "news"
+  },
+  {
+   "id": "src13",
+   "label": "University of Texas at Austin, Prigogine Center, The Passing of Dr. Ilya Prigogine",
+   "url": "https://order.ph.utexas.edu/Prigogine.htm",
+   "kind": "official",
+   "date": "2003-05-28"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MiunRTFuzWQ",
+   "youtube_id": "MiunRTFuzWQ",
+   "source_page": "https://www.youtube.com/watch?v=MiunRTFuzWQ",
+   "source_name": "ULB TV",
+   "credit": "ULB TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from the Free University of Brussels' own channel, ULB TV, marking 40 years since Ilya Prigogine received the Nobel Prize in Chemistry.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "fr",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TE2wG5C2Ix4",
+   "youtube_id": "TE2wG5C2Ix4",
+   "source_page": "https://www.youtube.com/watch?v=TE2wG5C2Ix4",
+   "source_name": "Archivio Nazionale Cinema Impresa",
+   "credit": "Archivio Nazionale Cinema Impresa",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An interview with Ilya Prigogine, winner of the 1977 Nobel Prize in Chemistry. The title credits it to Montedison, 1984. Posted by Italy's Archivio Nazionale Cinema Impresa.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "it",
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ptDQvsF7Qn0",
+   "youtube_id": "ptDQvsF7Qn0",
+   "source_page": "https://www.youtube.com/watch?v=ptDQvsF7Qn0",
+   "source_name": "Radio-Canada Archives",
+   "credit": "Radio-Canada Archives",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A 1983 interview with Ilya Prigogine on the need for a multidisciplinary approach, from the archives of the Canadian broadcaster Radio-Canada.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "fr",
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 88,
+   "w1_fixed": 8
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 8,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "ilya-prigogine-order-from-disorder",
+  "lead_id": "L0191",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Prigogine rarely publically refers to being Jewish, and, according to Belgium's Jewish Community, ... the Consistoire Central Israelite de Belgique, Prigogine remains ... fairly low-profile about his Jewishness. / The article's author, Mary Lukas, also writes that Prigogine was ... an oddity, a little Jewish boy from somewhere in the East.",
+   "url": "https://jewishvirtuallibrary.org/biographies-wing/jewish-biographies-by-category/nobel-prize-laureates/ilya-prigogine"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

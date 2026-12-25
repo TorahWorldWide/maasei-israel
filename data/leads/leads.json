@@ -3702,14 +3702,18 @@
    "deed_en": "Hermann Biow photographed the aftermath of the Great Fire of Hamburg, becoming one of the first news photographers.",
    "source": "https://hebrewhistory.info/factpapers/fp007_photo.htm",
    "found_in": "Hebrew History Federation",
-   "status": "in-research",
-   "reason": "הצלם הרמן ביאו והשרפה בהמבורג לא מופיעים; אין מעשה כזה באתר או ברשימה.",
+   "status": "ask-tomer",
+   "reason": "זהות יהודית מוזכרת במקור פתוח אחד בלבד (מאמר באתר hebrewhistory), ויש טענה לא מאומתת שהוטבל ב-1836. שני מקורות לבדיקה ידנית נמצאים ביומן הזהות.",
    "closest": "",
    "found": "2026-12-25",
    "history": [
     {
      "at": "2026-12-25T17:33:35Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:25:17Z",
+     "status": "ask-tomer"
     }
    ]
   },
@@ -3808,7 +3812,7 @@
    "deed_en": "Introduced the first diagnostic test for syphilis (1906)",
    "source": "https://www.jewishvirtuallibrary.org/medicine",
    "found_in": "Jewish Virtual Library",
-   "status": "in-research",
+   "status": "researched",
    "reason": "וסרמן מוזכר בלבד בדף של פאול ארליך, שעוסק בנסיוב נגד דיפתריה; אין דף או ליד על בדיקת העגבת.",
    "closest": "",
    "found": "2026-12-25",
@@ -3816,8 +3820,13 @@
     {
      "at": "2026-12-25T17:53:25Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:14:47Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "wassermann-neisser-bruck-syphilis-blood-test"
   },
   {
    "id": "L0186",
@@ -3840,7 +3849,7 @@
    "deed_en": "Founded otology as a medical specialty",
    "source": "https://www.jewishvirtuallibrary.org/medicine",
    "found_in": "Jewish Virtual Library",
-   "status": "in-research",
+   "status": "researched",
    "reason": "ההתאמות הן ליותם פוליצר מאיסראייד ולג׳וזף פוליצר; אין אזכור של אדם פוליצר.",
    "closest": "",
    "found": "2026-12-25",
@@ -3848,8 +3857,13 @@
     {
      "at": "2026-12-25T17:53:25Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:14:47Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "adam-politzer-first-academic-ear-clinic"
   },
   {
    "id": "L0188",
@@ -3872,7 +3886,7 @@
    "deed_en": "Founder of neuropathology",
    "source": "https://www.jewishvirtuallibrary.org/medicine",
    "found_in": "Jewish Virtual Library",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא אף אזכור של האיש או של המעשה באתר, בקטלוג הישן או ברשימת הלידים.",
    "closest": "",
    "found": "2026-12-25",
@@ -3880,8 +3894,13 @@
     {
      "at": "2026-12-25T18:09:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:20:30Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "moritz-romberg-first-systematic-neurology-textbook"
   },
   {
    "id": "L0190",
@@ -3904,7 +3923,7 @@
    "deed_en": "Formulated the theory of dissipative structures created by irreversible processes",
    "source": "https://jewishvirtuallibrary.org/chemistry",
    "found_in": "Jewish Virtual Library",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין שום אזכור של פריגוז'ין או של המבנים המתפזרים.",
    "closest": "",
    "found": "2026-12-25",
@@ -3912,8 +3931,13 @@
     {
      "at": "2026-12-25T18:09:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:20:30Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "ilya-prigogine-order-from-disorder"
   },
   {
    "id": "L0192",
@@ -3936,7 +3960,7 @@
    "deed_en": "George Lerner invented Mr. Potato Head, the build-a-face toy released in 1952.",
    "source": "https://www.museumofplay.org/blog/a-brief-jewish-history-of-the-toy-and-game-industry-the-united-states/",
    "found_in": "The Strong National Museum of Play",
-   "status": "in-research",
+   "status": "researched",
    "reason": "ההתאמות הן לאנשים אחרים בשם לרנר ולמילה ראש; אין אזכור של הצעצוע או של ממציאו.",
    "closest": "",
    "found": "2026-12-25",
@@ -3944,8 +3968,13 @@
     {
      "at": "2026-12-25T17:53:25Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:14:47Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "george-lerner-invented-mr-potato-head"
   },
   {
    "id": "L0194",
@@ -3968,7 +3997,7 @@
    "deed_en": "George Mantello publicized the Auschwitz atrocities in Switzerland in 1944, and the protest that followed helped stop the deportation trains from Hungary.",
    "source": "https://www.holocaustrescue.org/jewish-rescuers",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "דף ורבה ווצלר עוסק בבריחה ובכתיבת הדוח, ומזכיר בקצרה שמנטלו הפיץ אותו בשווייץ והוביל קמפיין עיתונאי; אדם אחר ומעשה אחר, אך יש חפיפה בסיפור.",
    "closest": "",
    "found": "2026-12-25",
@@ -3976,8 +4005,13 @@
     {
      "at": "2026-12-25T17:53:25Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:14:47Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "george-mantello-auschwitz-report-swiss-press"
   },
   {
    "id": "L0196",
@@ -4000,7 +4034,7 @@
    "deed_en": "Orientalist Joseph Halévy was sent by the Alliance Israélite Universelle in 1868 to study the conditions of the Beta Israel in Ethiopia.",
    "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/travelers-and-explorers",
    "found_in": "Encyclopaedia Judaica",
-   "status": "in-research",
+   "status": "researched",
    "reason": "יוסף הלוי ומסעו לא מופיעים; דף אליאנס עוסק בהקמת בתי הספר ודף מבצע שלמה בעלייה ב-1991, מעשים אחרים.",
    "closest": "",
    "found": "2026-12-25",
@@ -4008,8 +4042,13 @@
     {
      "at": "2026-12-25T18:09:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:20:31Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "joseph-halevy-beta-israel-mission"
   },
   {
    "id": "L0198",
@@ -4032,7 +4071,7 @@
    "deed_en": "Geologist Angelo Heilprin made geological expeditions to Florida (1886), Bermuda (1888) and Mexico (1890).",
    "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/travelers-and-explorers",
    "found_in": "Encyclopaedia Judaica",
-   "status": "in-research",
+   "status": "researched",
    "reason": "ההתאמות הן לאבנר הלפרין מארליסנס ולברנרד הלפרן; אין אזכור של הגאולוג.",
    "closest": "",
    "found": "2026-12-25",
@@ -4040,8 +4079,13 @@
     {
      "at": "2026-12-25T18:09:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:25:16Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "angelo-heilprin-florida-bermuda-mexico-expeditions"
   },
   {
    "id": "L0200",
@@ -4064,7 +4108,7 @@
    "deed_en": "Attorney Lazar Sidelsky gave the young Nelson Mandela his first job in his law firm.",
    "source": "https://aish.com/mandelas-complex-jewish-ties/",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "סידלסקי ומנדלה לא מוזכרים באתר, בקטלוג הישן או ברשימת הלידים.",
    "closest": "",
    "found": "2026-12-25",
@@ -4072,8 +4116,507 @@
     {
      "at": "2026-12-25T18:09:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-25T19:25:16Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "lazar-sidelsky-hired-young-nelson-mandela"
+  },
+  {
+   "id": "L0300",
+   "name_he": "הנרי מורגנטאו האב",
+   "name_en": "Henry Morgenthau Sr.",
+   "deed": "שגריר ארצות הברית באימפריה העות'מאנית, הנרי מורגנטאו, העביר לוושינגטון עדויות על טבח הארמנים וסייע לגייס סיוע לפליטים.",
+   "deed_en": "As US ambassador to the Ottoman Empire, Henry Morgenthau sent Washington eyewitness accounts of the Armenian massacres and helped mobilise aid for the refugees.",
+   "source": "https://encyclopedia.1914-1918-online.net/?p=1088535",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: a German cigar manufacturer of Ashkenazi Jewish descent [his father] | https://encyclopedia.1914-1918-online.net/?p=1088535",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0301",
+   "name_he": "יעקב רוזנפלד",
+   "name_en": "Jakob Rosenfeld",
+   "deed": "הרופא יעקב רוזנפלד ברח מווינה לסין ב־1939, ניתח שם פצועים, תכנן בית חולים שדה והכשיר צוותי רפואה.",
+   "deed_en": "The doctor Jakob Rosenfeld fled Vienna for China in 1939, operated on the wounded there, designed a field hospital and trained medical staff.",
+   "source": "https://jpost.com/history/article-865648",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: an Ashkenazi Jewish doctor from Vienna who became a hero in China | https://jpost.com/history/article-865648",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0302",
+   "name_he": "לינה מורגנשטרן",
+   "name_en": "Lina Morgenstern",
+   "deed": "לינה מורגנשטרן הקימה בברלין 17 מטבחים ציבוריים שהגישו ארוחות חמות ל־10,000 איש ביום.",
+   "deed_en": "Lina Morgenstern founded 17 public kitchens in Berlin that served hot meals to 10,000 people a day.",
+   "source": "https://www.lbilondon.ac.uk/research/engagement-democracy/lina-morgenstern-social-reformer-feminist-visionary",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: a woman from a Jewish family | https://www.lbilondon.ac.uk/research/engagement-democracy/lina-morgenstern-social-reformer-feminist-visionary",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0303",
+   "name_he": "אליס סלומון",
+   "name_en": "Alice Salomon",
+   "deed": "אליס סלומון ייסדה בברלין בית ספר לעבודה סוציאלית והפכה את התחום למקצוע לנשים בגרמניה.",
+   "deed_en": "Alice Salomon founded a school of social work in Berlin and made the field a profession for women in Germany.",
+   "source": "https://cdn.jwa.org/encyclopedia/article/salomon-alice",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Alice Salomon was born on April 19, 1872, into an assimilated Jewish family that had lived in Germany for generations | https://cdn.jwa.org/encyclopedia/article/salomon-alice",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0304",
+   "name_he": "פליקס אדלר",
+   "name_en": "Felix Adler",
+   "deed": "פליקס אדלר ואנשיו פתחו בניו יורק גן ילדים חינם, הראשון ממזרח למיסיסיפי, ותוכנית אחיות שטיפלו בעניים בבתיהם.",
+   "deed_en": "Felix Adler and his followers opened in New York the first free kindergarten east of the Mississippi and a district nursing program.",
+   "source": "https://ebsco.com/research-starters/history/felix-adler",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: his father, Rabbi Samuel Adler, accepted the country's most prestigious Jewish Reform pulpit | https://ebsco.com/research-starters/history/felix-adler",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0305",
+   "name_he": "קלרה למליך",
+   "name_en": "Clara Lemlich",
+   "deed": "קלרה למליך, תופרת צעירה, קראה ב־1909 לשביתה כללית בניו יורק, ואלפי פועלות יצאו לדרוש תנאי עבודה הוגנים.",
+   "deed_en": "Clara Lemlich, a young garment worker, called for a general strike in New York in 1909, and thousands of women walked out for fair working conditions.",
+   "source": "https://icsresources.org/wp-content/uploads/L5_Highlighting-Contributions-of-Jewish-Americans.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Clara Lemlich (labor organizer, ILGWU), listed in the lesson 'Highlighting Contributions of Jewish Americans' [listing, not a sentence] | https://icsresources.org/wp-content/uploads/L5_Highlighting-Contributions-of-Jewish-Americans.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0306",
+   "name_he": "הרב ישעיהו הבר",
+   "name_en": "Rabbi Yeshayahu Heber",
+   "deed": "הרב ישעיהו הבר ורעייתו רחל הקימו ב־2009 את עמותת מתנת חיים, שסייעה למאות אנשים לתרום כליה לחולים בחייהם.",
+   "deed_en": "Rabbi Yeshayahu Heber and his wife Rachel founded Matnat Chaim in 2009, which has helped hundreds of living donors give a kidney to patients.",
+   "source": "https://www.timesofisrael.com/covid-19-death-of-israeli-kidney-nonprofit-founder-spurs-record-number-of-donors/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: ultra-Orthodox group [said of Matnat Chaim; he is called Rabbi throughout] | https://www.timesofisrael.com/covid-19-death-of-israeli-kidney-nonprofit-founder-spurs-record-number-of-donors/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0307",
+   "name_he": "ולטר זיסקינד",
+   "name_en": "Walter Süskind",
+   "deed": "ולטר זיסקינד ומנהלת בית הילדים הנרייט פימנטל הבריחו באמסטרדם 600 עד 1,000 ילדים יהודים לפני שגורשו.",
+   "deed_en": "In Amsterdam, Walter Süskind and children's home director Henriëtte Pimentel smuggled 600 to 1,000 Jewish children out before they could be deported.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: he was appointed by the Jewish Council, which was established under orders of the Germans | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0308",
+   "name_he": "רובר גמזון",
+   "name_en": "Robert Gamzon",
+   "deed": "רובר גמזון ייסד את הצופים היהודים בצרפת, ובכיבוש הנאצי הסתירה התנועה יהודים והבריחה אותם לשווייץ.",
+   "deed_en": "Robert Gamzon founded the Jewish Scouts of France, which hid Jews and smuggled them to Switzerland during the Nazi occupation.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: was established in 1923 by Robert Gamzon [said of the Jewish Scouts, EIF] | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0309",
+   "name_he": "גיזי פליישמן",
+   "name_en": "Gisi Fleischmann",
+   "deed": "גיזי פליישמן הובילה בסלובקיה את קבוצת העבודה, שניסתה לשחד פקידים כדי לעצור את גירוש היהודים.",
+   "deed_en": "Gisi Fleischmann led the Working Group in Slovakia, which bribed officials in an effort to stop the deportation of Jews.",
+   "source": "https://wwv.yadvashem.org/yv/en/exhibitions/ready2print/pdf/jews-rescue-panels.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: [paraphrase, page text scrambled; find a verbatim line] founder and leader of WIZO in Slovakia, led the Working Group | https://wwv.yadvashem.org/yv/en/exhibitions/ready2print/pdf/jews-rescue-panels.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0310",
+   "name_he": "רפי בן־שלום ובית הזכוכית",
+   "name_en": "Rafi Benshalom and the Glass House youth underground",
+   "deed": "רפי בן־שלום הוביל את אגף החלוצים בבית הזכוכית בבודפשט, שממנו הפיצה מחתרת הנוער הציונית אישורי חסות ליהודים ב־1944.",
+   "deed_en": "Rafi Benshalom headed the pioneer section in Budapest's Glass House, from where the Zionist youth underground spread protective papers to Jews in 1944.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: the ZYRM was the only organization that initiated and carried out these dangerous missions to rescue others [Zionist Youth Resistance Movement] | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0311",
+   "name_he": "אוטו קומוי",
+   "name_en": "Ottó Komoly",
+   "deed": "אוטו קומוי עמד בבודפשט בראש המחלקה שהפעילה בתי ילדים בחסות הצלב האדום והגנה בהם על ילדים יהודים.",
+   "deed_en": "In Budapest, Ottó Komoly headed the department that ran children's homes under Red Cross protection and sheltered Jewish children there.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Department A, which was headed by Ottó Komoly [act only; Jewish line still to be found] | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0312",
+   "name_he": "יושקו אינדיג וילדי וילה אמה",
+   "name_en": "Josef Indig (Itai) and the Villa Emma children",
+   "deed": "המדריך יוסף אינדיג הוביל קבוצת ילדים יהודים פליטים דרך יוגוסלביה ואיטליה עד שהגיעו בשלום לשווייץ.",
+   "deed_en": "The youth leader Josef Indig led a group of Jewish refugee children through Yugoslavia and Italy until they reached safety in Switzerland.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: was called upon by Recha Freier to care for Jewish child refugees from Germany and Austria who were smuggled into Zagreb | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0313",
+   "name_he": "אנדרה סלומון",
+   "name_en": "Andrée Salomon",
+   "deed": "אנדרה סלומון ניהלה את העובדות הסוציאליות של ארגון אוזה בצרפת הכבושה, שהוציאו ילדים יהודים ממחנות והסתירו אותם.",
+   "deed_en": "Andrée Salomon supervised the OSE social workers in occupied France who moved Jewish children out of detention and hid them.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Andrée Salomon supervised the social workers [of the OSE, a Jewish aid organisation] | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0314",
+   "name_he": "ז'ורז' גארל",
+   "name_en": "Georges Garel",
+   "deed": "ז'ורז' גארל הקים בצרפת הכבושה את הרשת החשאית של ארגון אוזה, שהסתירה ילדים יהודים בזהות בדויה.",
+   "deed_en": "Georges Garel built the clandestine OSE network in occupied France that hid Jewish children under false identities.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: the OSE's clandestine arm, the \"Garel Network\", was created by Georges Garel and Dr. Joseph Weil | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0315",
+   "name_he": "איבון והרץ ג'וספה",
+   "name_en": "Yvonne and Hertz Jospa",
+   "deed": "איבון והרץ ג'וספה היו ממובילי הוועד להגנת היהודים בבלגיה, שהציל 3,000 עד 4,000 ילדים יהודים.",
+   "deed_en": "Yvonne and Hertz Jospa were among the leaders of Belgium's Committee for Jewish Defense, which rescued 3,000 to 4,000 Jewish children.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Ghert-Hertz Jospa, a 37-year-old Communist from Bessarabia [co-founder of the Committee for Jewish Defense; explicit line still to be found] | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0316",
+   "name_he": "הרב נתן קאסוטו",
+   "name_en": "Rabbi Nathan Cassuto",
+   "deed": "הרב נתן קאסוטו, רבה של פירנצה ורופא, מצא ליהודים פליטים מקומות מסתור בבתי איטלקים ב־1943.",
+   "deed_en": "Rabbi Nathan Cassuto, chief rabbi of Florence and a physician, found Jewish refugees hiding places in Italian homes in 1943.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: in 1943 he was appointed Chief Rabbi of the Jewish community of Florence | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0317",
+   "name_he": "הרב משה שמעון פסח",
+   "name_en": "Rabbi Moshe Pesach of Volos",
+   "deed": "הרב משה פסח ארגן את בריחת יהודי העיר וולוס ביוון בזמן הכיבוש הגרמני, לפני שהגירוש הגיע אליהם.",
+   "deed_en": "Rabbi Moshe Pesach organised the escape of the Jews of Volos, Greece, during the German occupation, before they could be deported.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: He initiated and spearheaded the rescue of the Jewish community in Volos during the German occupation | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0318",
+   "name_he": "שמואיל פבזנר",
+   "name_en": "Shmuil Pevzner",
+   "deed": "המדריך שמואיל פבזנר פינה 300 ילדים מפני הפלישה הגרמנית והציל את חייהם.",
+   "deed_en": "Shmuil Pevzner evacuated 300 children ahead of the German invasion and saved their lives.",
+   "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Shmuil Markowitz Pevzner (1912–1991), a Jewish communist and bachelor from Leningrad | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0319",
+   "name_he": "וילפריד ישראל",
+   "name_en": "Wilfrid Israel",
+   "deed": "איש העסקים הברלינאי וילפריד ישראל סייע בארגון הקינדרטרנספורט, שהעביר ילדים יהודים מגרמניה הנאצית לבריטניה.",
+   "deed_en": "The Berlin businessman Wilfrid Israel helped organise the Kindertransport, which brought Jewish children from Nazi Germany to Britain.",
+   "source": "https://wwv.yadvashem.org/yv/en/exhibitions/ready2print/pdf/jews-rescue-panels.pdf",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: In March 1943, he was sent as an emissary on behalf of the Jewish Agency | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0320",
+   "name_he": "יוסף גולדברגר",
+   "name_en": "Joseph Goldberger",
+   "deed": "הרופא האמריקאי יוסף גולדברגר הוכיח שמחלת הפלגרה, שהרגה אלפים בדרום ארצות הברית, נגרמת מתזונה לקויה ואינה מידבקת.",
+   "deed_en": "American physician Joseph Goldberger proved that pellagra, a deadly disease of the US South, came from a poor diet and was not contagious.",
+   "source": "https://encyclopedia.com/food/news-wires-white-papers-and-books/goldberger-joseph",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Joseph Goldberger was born to a Jewish family in Girald, Austria-Hungary. | https://encyclopedia.com/food/news-wires-white-papers-and-books/goldberger-joseph",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0321",
+   "name_he": "לינה שטרן",
+   "name_en": "Lina Stern",
+   "deed": "הביוכימאית לינה שטרן גילתה וחקרה את מחסום הדם-מוח, ששומר על המוח מפני חומרים מזיקים בדם, והייתה האישה הראשונה באקדמיה הסובייטית למדעים.",
+   "deed_en": "Biochemist Lina Stern discovered and studied the blood-brain barrier, and in 1939 became the first woman in the Soviet Academy of Sciences.",
+   "source": "https://www.sdjewishworld.com/2026/05/18/jewish-biography-lina-stern-soviet-trailblazer-in-biochemistry/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: ... into a wealthy Jewish family. | https://www.sdjewishworld.com/2026/05/18/jewish-biography-lina-stern-soviet-trailblazer-in-biochemistry/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0322",
+   "name_he": "בנואה מנדלברוט",
+   "name_en": "Benoit Mandelbrot",
+   "deed": "המתמטיקאי בנואה מנדלברוט פיתח את גאומטריית הפרקטלים, שמתארת צורות מחוספסות בטבע כמו חופים ועננים, וטבע ב-1975 את המילה פרקטל.",
+   "deed_en": "Mathematician Benoit Mandelbrot developed fractal geometry, a way to measure rough shapes in nature, and coined the word fractal in 1975.",
+   "source": "https://forward.com/culture/166094/benoit-mandelbrot-influenced-art-and-mathematics/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Born in Warsaw in 1924 to a Lithuanian Jewish family | https://forward.com/culture/166094/benoit-mandelbrot-influenced-art-and-mathematics/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0323",
+   "name_he": "לסלו בירו",
+   "name_en": "László Bíró",
+   "deed": "העיתונאי ההונגרי-ארגנטינאי לסלו בירו המציא את העט הכדורי המודרני, שכותב בלי להימרח ובלי לטבול בדיו.",
+   "deed_en": "Hungarian-Argentine journalist László Bíró invented the modern ballpoint pen.",
+   "source": "https://aish.com/10-big-jewish-inventions/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: A Jewish journalist named Laszlo Biro sought to change that experience. | https://www.israelhayom.com/2024/08/01/did-you-know-these-inventions-were-made-by-jews/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0324",
+   "name_he": "אוולין ברזין",
+   "name_en": "Evelyn Berezin",
+   "deed": "המהנדסת האמריקאית אוולין ברזין תכננה את מחשב עיבוד התמלילים הראשון, שחסך למזכירות הקלדה חוזרת של מסמכים שלמים.",
+   "deed_en": "American engineer Evelyn Berezin designed the first true word-processing computer.",
+   "source": "https://aish.com/10-big-jewish-inventions/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: born in New York in 1925 to Jewish immigrants from Russia. | https://aish.com/10-big-jewish-inventions/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0325",
+   "name_he": "פיליפ קאהן",
+   "name_en": "Philippe Kahn",
+   "deed": "היזם פיליפ קאהן יצר את טלפון המצלמה הראשון בעולם, שמצלם תמונה ושולח אותה מיד לאחרים.",
+   "deed_en": "Inventor Philippe Kahn created the world's first camera phone.",
+   "source": "https://aish.com/10-big-jewish-inventions/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: He was born in Paris in 1952 to Jewish immigrants of modest means. | https://aish.com/10-big-jewish-inventions/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0326",
+   "name_he": "מוריס ורוז מיכטום",
+   "name_en": "Morris and Rose Michtom",
+   "deed": "בעלי חנות הממתקים מברוקלין מוריס ורוז מיכטום תפרו את דובי הצעצוע האמריקאי הראשון שנקרא טדי, על שם הנשיא תאודור רוזוולט.",
+   "deed_en": "Brooklyn candy shop owners Morris and Rose Michtom made the stuffed toy bear that became the teddy bear.",
+   "source": "https://aish.com/10-big-jewish-inventions/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Did you know that the teddy bear owes its existence to a Jewish couple? | https://aish.com/10-big-jewish-inventions/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0327",
+   "name_he": "אדוארד ספיר",
+   "name_en": "Edward Sapir",
+   "deed": "הבלשן אדוארד ספיר הסביר כיצד השפה שאדם רוכש משפיעה על דרך החשיבה שלו.",
+   "deed_en": "Linguist Edward Sapir explained how the language people acquire affects the way they think.",
+   "source": "https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Born to Orthodox parents in Germany | https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0328",
+   "name_he": "אמיל דורקהיים",
+   "name_en": "Émile Durkheim",
+   "deed": "החוקר הצרפתי אמיל דורקהיים ייסד את הסוציולוגיה כמדע, ובספריו חקר את ההתאבדות, הדת והמוסדות החברתיים.",
+   "deed_en": "French scholar Émile Durkheim founded sociology as a science with studies of suicide, religion and social institutions.",
+   "source": "https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: four generations of rabbis in his family, chose to live a secular life | https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0329",
+   "name_he": "קלוד לוי-שטראוס",
+   "name_en": "Claude Lévi-Strauss",
+   "deed": "האנתרופולוג הצרפתי קלוד לוי-שטראוס פיתח את הסטרוקטורליזם, תאוריה על מבני חשיבה המשותפים לכל התרבויות האנושיות.",
+   "deed_en": "French anthropologist Claude Lévi-Strauss developed structuralism, a theory of mental structures shared by all human cultures.",
+   "source": "https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: came from a long line of French rabbis | https://www.myjewishlearning.com/article/judaism-and-anthropology/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0330",
+   "name_he": "אלקן נאומבורג",
+   "name_en": "Elkan Naumburg",
+   "deed": "הבנקאי אלקן נאומבורג יזם ב-1905 קונצרטים חינמיים של מוזיקה קלאסית לכל תושבי ניו יורק, ותרם את במת הקונצרטים בסנטרל פארק.",
+   "deed_en": "Banker Elkan Naumburg began free classical concerts for all New Yorkers in 1905 and gave Central Park its Naumburg Bandshell.",
+   "source": "https://www.jta.org/2024/12/26/ny/5-jewish-landmarks-at-the-new-york-botanical-gardens-holiday-train-show",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: was born to a Jewish family in Bavaria | https://www.jta.org/2024/12/26/ny/5-jewish-landmarks-at-the-new-york-botanical-gardens-holiday-train-show",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0331",
+   "name_he": "סולומון גוגנהיים",
+   "name_en": "Solomon R. Guggenheim",
+   "deed": "איש המכרות סולומון גוגנהיים הקים ב-1937 קרן לשימור אמנות מודרנית, וממנה צמח מוזיאון גוגנהיים בניו יורק.",
+   "deed_en": "Mining magnate Solomon Guggenheim set up a foundation for modern art in 1937, from which New York's Guggenheim Museum grew.",
+   "source": "https://www.jta.org/2024/12/26/ny/5-jewish-landmarks-at-the-new-york-botanical-gardens-holiday-train-show",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: The museum's founder, Solomon Guggenheim, was a wealthy Jewish mining magnate | https://www.jta.org/2024/12/26/ny/5-jewish-landmarks-at-the-new-york-botanical-gardens-holiday-train-show",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0332",
+   "name_he": "אלפרד שטיגליץ",
+   "name_en": "Alfred Stieglitz",
+   "deed": "הצלם אלפרד שטיגליץ הביא להכרה בצילום כאמנות לצד הציור והפיסול, באמצעות כתב העת והגלריה שהקים בניו יורק.",
+   "deed_en": "Photographer Alfred Stieglitz won photography acceptance as an art form through his journal Camera Work and his New York gallery 291.",
+   "source": "https://jewishvirtuallibrary.org/alfred-stieglitz",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: He was born on January 1, 1864, in Hoboken, New Jersey to prosperous German Jewish immigrants, the eldest of six children. | https://jewishvirtuallibrary.org/alfred-stieglitz",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0333",
+   "name_he": "אריך סלומון",
+   "name_en": "Erich Salomon",
+   "deed": "הצלם הגרמני אריך סלומון היה מחלוצי הצילום העיתונאי הספונטני, וצילם מדינאים ובתי משפט במצלמה זעירה בלי שידעו.",
+   "deed_en": "German photographer Erich Salomon originated candid news photography with the first miniature cameras.",
+   "source": "https://www.encyclopedia.com/medicine/divisions-diagnostics-and-procedures/medicine/photography",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: The list of distinguished Jewish photojournalists, beginning with Erich Salomon | https://www.encyclopedia.com/medicine/divisions-diagnostics-and-procedures/medicine/photography",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0334",
+   "name_he": "סולומון נוניס קרוואליו",
+   "name_en": "Solomon Nunes Carvalho",
+   "deed": "הצלם סולומון נוניס קרוואליו תיעד בצילום את מסע המחקר של ג'ון פרימונט במערב ארצות הברית בשנים 1853-1854.",
+   "deed_en": "Photographer Solomon Nunes Carvalho documented John Frémont's 1853-54 expedition across the American West.",
+   "source": "https://www.encyclopedia.com/medicine/divisions-diagnostics-and-procedures/medicine/photography",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: The first photographer known to be of Jewish birth was Solomon Nunes Carvalho | https://www.encyclopedia.com/medicine/divisions-diagnostics-and-procedures/medicine/photography",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0335",
+   "name_he": "ג'ורג' גרשווין",
+   "name_en": "George Gershwin",
+   "deed": "המלחין האמריקאי ג'ורג' גרשווין הביא את הג'ז לאולם הקונצרטים ביצירה רפסודיה בכחול משנת 1924.",
+   "deed_en": "American composer George Gershwin brought jazz into the concert hall with Rhapsody in Blue in 1924.",
+   "source": "https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: to Jewish immigrants from the Russian Empire. | https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0336",
+   "name_he": "אהרון קופלנד",
+   "name_en": "Aaron Copland",
+   "deed": "המלחין אהרון קופלנד כתב את הבלט אביב בהרי האפלצ'ים, מיצירות היסוד של המוזיקה האמריקאית, וזכה עליו בפרס פוליצר ב-1945.",
+   "deed_en": "Composer Aaron Copland wrote the ballet Appalachian Spring, which won the 1945 Pulitzer Prize.",
+   "source": "https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Aaron Copland was born in Brooklyn in 1900 to Lithuanian Jewish immigrants. | https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "closest": "",
+   "found": "2026-12-25"
+  },
+  {
+   "id": "L0337",
+   "name_he": "גוסטב מאהלר",
+   "name_en": "Gustav Mahler",
+   "deed": "המלחין והמנצח גוסטב מאהלר כתב סימפוניות שנעשו לנכסי צאן ברזל של המוזיקה הקלאסית.",
+   "deed_en": "Composer and conductor Gustav Mahler wrote symphonies that became pillars of classical music.",
+   "source": "https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Gustav Mahler was born in 1860 in Kaliště, Bohemia, now in the Czech Republic, into a German-speaking Jewish family. | https://hellomusictheory.com/learn/greatest-jewish-composers/",
+   "closest": "",
+   "found": "2026-12-25"
   }
  ]
 }

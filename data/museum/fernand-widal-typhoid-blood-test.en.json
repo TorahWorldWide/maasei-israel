@@ -144,6 +144,12 @@
       "claims": [
        "c8"
       ]
+     },
+     {
+      "text": "His father, Henry Victor Widal, and his uncle, the writer Auguste Widal, came from the Jewish community of Wintzenheim in Alsace, according to a history website of the Jews of Alsace and Lorraine.",
+      "claims": [
+       "c-fix-31"
+      ]
      }
     ],
     [
@@ -1655,6 +1661,14 @@
    "quote": "In July, 1896, at a meeting of the Société Medicale, Widal cited a short method of diagnosing typhoid fever",
    "locator": "history",
    "status": "confirmed"
+  },
+  {
+   "id": "c-fix-31",
+   "text": "אביו ודודו של וידאל באו מהקהילה היהודית של וינצנהיים שבאלזס.",
+   "source": "src-fix-31",
+   "quote": "originaires de la communauté de Wintzenheim ... tels l'universitaire et écrivain Auguste Widal, son frère Henry Victor Widal médecin inspecteur général ... Celui-ci était le père du Professeur de médecine Fernand WIDAL (né à Dellys, en Algérie)",
+   "locator": "Wintzenheim - Personnalités",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1775,6 +1789,12 @@
    "label": "Visuotinė lietuvių enciklopedija, the Lithuanian encyclopedia: Fernand Widal",
    "url": "https://www.vle.lt/straipsnis/fernand-widal",
    "kind": "encyclopedia"
+  },
+  {
+   "id": "src-fix-31",
+   "label": "Judaism of Alsace and Lorraine website: notable people of Wintzenheim, by Freddy Raphaël and Monique Ebstein, with an addition by Francis Weill",
+   "url": "http://www.judaisme-alsalor.fr/synagog/hautrhin/r-z/wintzenh/esquisse/figure.htm",
+   "kind": "other"
   }
  ],
  "media": [],
@@ -1783,7 +1803,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 88,
+   "confirmed": 89,
    "w1_fixed": 10
   },
   "w1": {

@@ -139,6 +139,12 @@
       "claims": [
        "c5"
       ]
+     },
+     {
+      "text": "The historian Renée Wagener, in her study of Luxembourg's Jews in the 19th century, gives his father, the glove manufacturer Isaïe Lippmann, as an example that illustrates the state of the Jewish community there.",
+      "claims": [
+       "c-fix-31"
+      ]
      }
     ]
    ],
@@ -1434,6 +1440,14 @@
    "quote": "the very long exposure necessary (about ten minutes)",
    "locator": "entry",
    "status": "confirmed"
+  },
+  {
+   "id": "c-fix-31",
+   "text": "אביו, איזאי ליפמן, מובא במחקר על יהודי לוקסמבורג כדוגמה לקהילה היהודית.",
+   "source": "src-fix-31",
+   "quote": "der alteingesessene Handschuhfabrikant Isaïe Lippmann ... Das Beispiel illustriert, dass die jüdische Gemeinschaft in Luxemburg noch in hohem Maße eine Immigrationsgemeinschaft war.",
+   "locator": "p. 12-13, footnote 30",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1554,6 +1568,12 @@
    "url": "https://www.jewishencyclopedia.com/articles/10014-lippmann-gabriel.html",
    "kind": "encyclopedia",
    "date": "1901-1906"
+  },
+  {
+   "id": "src-fix-31",
+   "label": "Renée Wagener, academic article on the political participation of Luxembourg's Jews in the 19th century (University of Luxembourg repository, in German)",
+   "url": "https://orbilu.uni.lu/bitstream/10993/4426/1/Wagener%20Verb%c3%bcrgerlichung.pdf",
+   "kind": "academic"
   }
  ],
  "media": [
@@ -1599,7 +1619,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 81,
+   "confirmed": 82,
    "w1_fixed": 3
   },
   "w1": {

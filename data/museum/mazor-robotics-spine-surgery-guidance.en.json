@@ -392,7 +392,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -1866,6 +1868,25 @@
     "s10"
    ],
    "spoken": null
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robotic%20Spinal%20Surgery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robotic_Spinal_Surgery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ap2296",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-10",
+   "width": 1093,
+   "height": 1473,
+   "caption": "Spinal surgery with the Renaissance robotic system, 2012."
   }
  ],
  "check": {

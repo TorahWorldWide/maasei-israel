@@ -659,7 +659,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1625,6 +1629,63 @@
    "width": 1406,
    "height": 1960,
    "caption": "Cover of \"Farbenphotographie und Farbendruck\" by Dr. E. Goldberg, Leipzig, 1908."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20250518.Dresden.Emanuel-Goldberg-Platz.-012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20250518.Dresden.Emanuel-Goldberg-Platz.-012.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bybbisch94",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-18",
+   "width": 6936,
+   "height": 9248,
+   "caption": "The street sign of Emanuel-Goldberg-Platz in Dresden, May 2025."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20250518.Dresden.Emanuel-Goldberg-Platz.-018.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20250518.Dresden.Emanuel-Goldberg-Platz.-018.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bybbisch94",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-18",
+   "width": 9248,
+   "height": 6936,
+   "caption": "People at the ceremony naming a Dresden junction after Emanuel Goldberg, 18 May 2025."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20250520.Emanuel-Goldberg-Platz.-012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20250520.Emanuel-Goldberg-Platz.-012.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bybbisch94",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-20",
+   "width": 9248,
+   "height": 5008,
+   "caption": "The Dresden junction that was named Emanuel-Goldberg-Platz, May 2025."
   }
  ],
  "check": {

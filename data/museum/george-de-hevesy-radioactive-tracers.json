@@ -184,7 +184,8 @@
         ]
       ],
       "media": [
-        "m7"
+        "m7",
+        "m11"
       ]
     },
     {
@@ -349,7 +350,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m9"
       ]
     },
     {
@@ -432,7 +434,9 @@
         ]
       ],
       "media": [
-        "m2"
+        "m2",
+        "m10",
+        "m18"
       ]
     },
     {
@@ -657,7 +661,15 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m12",
+        "m13",
+        "m14",
+        "m15",
+        "m16",
+        "m17"
+      ]
     },
     {
       "id": "s8",
@@ -1824,6 +1836,213 @@
       "width": 600,
       "height": 800,
       "caption": "קברו של גיאורג הבשי בבית הקברות קרפשי בבודפשט"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hevesy.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hevesy.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Nobel Foundation",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "date": "1943",
+      "width": 280,
+      "height": 396,
+      "caption": "גיאורג דה הבשי, 1943"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunsentagung%201932%20M%C3%BCnster.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bunsentagung_1932_M%C3%BCnster.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Friedrich Paneth",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "1932",
+      "width": 2382,
+      "height": 1685,
+      "caption": "הבשי עם צ'דוויק, מייטנר, רתרפורד, האן ואחרים בכנס על רדיואקטיביות במינסטר, 1932"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Jacobsen%20and%20Georg%20von%20Hevesy%20conversing.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Jacobsen_and_Georg_von_Hevesy_conversing.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Credit Line: Photograph by Emilio Segrè, courtesy AIP Emilio Segrè Visual Archives, Segrè Collection",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1937",
+      "width": 2804,
+      "height": 3150,
+      "caption": "יעקב יעקובסן וגיאורג הבשי בכנס בקופנהגן, 1937"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hevesy%20Gy%C3%B6rgy%20eml%C3%A9kt%C3%A1bl%C3%A1ja%20V%20ker%C3%BClet%20Akad%C3%A9mia%20utca%203.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hevesy_Gy%C3%B6rgy_eml%C3%A9kt%C3%A1bl%C3%A1ja_V_ker%C3%BClet_Akad%C3%A9mia_utca_3.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kispados at Hungarian Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2009",
+      "width": 2176,
+      "height": 2559,
+      "caption": "לוח זיכרון לגיאורג הבשי ברחוב אקדמיה 3 בבודפשט"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Relief1-5000.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Relief1-5000.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Olajakupjoensen",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2013-05-16",
+      "width": 5000,
+      "height": 2990,
+      "caption": "תבליט ארד במכון נילס בור: נילס בור, הבשי, אגה בור ובן מוטלסון"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck-%20Gerhard%20Domagk%2C%20Karl%20Georg%20v.%20Hevesy%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069606b.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck-_Gerhard_Domagk,_Karl_Georg_v._Hevesy_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069606b.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1962",
+      "width": 1092,
+      "height": 719,
+      "caption": "גרהרד דומאגק וקרל גאורג פון הבשי בכנס הפיזיקה השנים עשר, 1962"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemiker%3B%20Maik%C3%A4ferrede%20Karl%20Georg%20v.%20Hevesy%2C%20Arne%20Tiselius%20-%20W134Nr.052442d%20-%20Willy%20Pragher.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chemiker;_Maik%C3%A4ferrede_Karl_Georg_v._Hevesy,_Arne_Tiselius_-_W134Nr.052442d_-_Willy_Pragher.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 3.0 de",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "date": "1958",
+      "width": 1000,
+      "height": 644,
+      "caption": "קרל גאורג פון הבשי וארנה טיסליוס בכנס כימאים, 1958"
+    },
+    {
+      "id": "m15",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemiker-%20Artturi%20I.%20Virtanen%2C%20Gerhard%20Domagk%2C%20Fr%C3%A9d%C3%A9ric%20Joliot-Curie%2C%20Hermann%20Staudinger%2C%20Karl%20Georg%20v.%20Hevesy%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20052416.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chemiker-_Artturi_I._Virtanen,_Gerhard_Domagk,_Fr%C3%A9d%C3%A9ric_Joliot-Curie,_Hermann_Staudinger,_Karl_Georg_v._Hevesy_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._052416.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1958",
+      "width": 1108,
+      "height": 731,
+      "caption": "הבשי בשורה עם הכימאים וירטנן, דומאגק, ז'וליו קירי ושטאודינגר, 1958"
+    },
+    {
+      "id": "m16",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/15.%20Tagung%201965%20Physiker-%20Oberb%C3%BCrgermeister%20Steurer%2C%20A.%20Goppel%2C%20H.%20Lenz%2C%20Werner%20Heisenberg%2C%20Max%20Born%2C%20Karl%20Georg%20v.%20Hevesy%2C%20Rudolf%20L.%20M%C3%B6%C3%9Fbauer%2C%202.%20Rei%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20078929e.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:15._Tagung_1965_Physiker-_Oberb%C3%BCrgermeister_Steurer,_A._Goppel,_H._Lenz,_Werner_Heisenberg,_Max_Born,_Karl_Georg_v._Hevesy,_Rudolf_L._M%C3%B6%C3%9Fbauer,_2._Rei_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._078929e.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Willy Pragher",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1965",
+      "width": 1035,
+      "height": 718,
+      "caption": "הבשי בכנס פיזיקאים עם ורנר הייזנברג, מקס בורן ורודולף מסבאואר, 1965"
+    },
+    {
+      "id": "m17",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20de%20Hevesy%2C%20Eger.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:George_de_Hevesy,_Eger.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Rakás",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2014-09-12",
+      "width": 2048,
+      "height": 1536,
+      "caption": "לוח זיכרון לגיאורג הבשי בעיר אגר"
+    },
+    {
+      "id": "m18",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hafnium%20%28Element%20-%2072%29%201.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hafnium_(Element_-_72)_1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "James St. John",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2024-09-28",
+      "width": 3246,
+      "height": 2710,
+      "caption": "דגימה של הפניום, יסוד מספר 72"
     }
   ],
   "check": {

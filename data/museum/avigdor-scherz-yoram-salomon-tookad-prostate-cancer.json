@@ -150,7 +150,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m11"
+      ]
     },
     {
       "id": "s2",
@@ -260,7 +262,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8"
+      ]
     },
     {
       "id": "s4",
@@ -321,7 +325,14 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m10"
       ]
     },
     {
@@ -378,7 +389,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m9"
       ]
     },
     {
@@ -1677,6 +1689,193 @@
         "s5"
       ],
       "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Padeliporfin.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Padeliporfin.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "DMacks ( talk )",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "date": "2022-08-11",
+      "width": 1767,
+      "height": 1944,
+      "caption": "המבנה הכימי של פדליפורפין"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s001.ogv?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s001.ogv",
+      "source_name": "Wikimedia Commons",
+      "credit": "Madar-Balakirski N, Tempel-Brami C, Kalchenko V, Brenner O, Varon D, Scherz A, Salomon Y",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010",
+      "width": 720,
+      "height": 480,
+      "caption": "הדמיה של כלי הדם באונת אוזן של עכבר במהלך טיפול טוקד, 2010"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s002.ogv?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s002.ogv",
+      "source_name": "Wikimedia Commons",
+      "credit": "Madar-Balakirski N, Tempel-Brami C, Kalchenko V, Brenner O, Varon D, Scherz A, Salomon Y",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010",
+      "width": 352,
+      "height": 288,
+      "caption": "זרימת הדם בכלי הדם של גידול בעכבר במהלך טיפול טוקד"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s004.ogv?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s004.ogv",
+      "source_name": "Wikimedia Commons",
+      "credit": "Madar-Balakirski N, Tempel-Brami C, Kalchenko V, Brenner O, Varon D, Scherz A, Salomon Y",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010",
+      "width": 696,
+      "height": 512,
+      "caption": "שינויים במבנה כלי הדם של גידול בעכבר במהלך טיפול טוקד"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s005.ogv?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s005.ogv",
+      "source_name": "Wikimedia Commons",
+      "credit": "Madar-Balakirski N, Tempel-Brami C, Kalchenko V, Brenner O, Varon D, Scherz A, Salomon Y",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010",
+      "width": 696,
+      "height": 512,
+      "caption": "היווצרות קרישי דם בכלי הדם של גידול בעכבר במהלך טיפול טוקד"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s006.ogv?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Permanent-Occlusion-of-Feeding-Arteries-and-Draining-Veins-in-Solid-Mouse-Tumors-by-Vascular-pone.0010282.s006.ogv",
+      "source_name": "Wikimedia Commons",
+      "credit": "Madar-Balakirski N, Tempel-Brami C, Kalchenko V, Brenner O, Varon D, Scherz A, Salomon Y",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010",
+      "width": 344,
+      "height": 344,
+      "caption": "מפות צבע של שינויי הניגודיות בגידול במהלך טיפול טוקד"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacteriochlorophyll%20a.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bacteriochlorophyll_a.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Michael D. Turnbull",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-06-06",
+      "width": 816,
+      "height": 723,
+      "caption": "שרטוט המבנה הכימי של בקטריוכלורופיל"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photodynamic%20therapy.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Photodynamic_therapy.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "width": 900,
+      "height": 1350,
+      "caption": "ידי מנתחים וקרן אור העוברת בסיבים אופטיים לטיפול פוטודינמי"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Modified%20Jablonski%20diagram%20showing%20the%20mechanism%20of%20PDT.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Modified_Jablonski_diagram_showing_the_mechanism_of_PDT.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Rahulsoman",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s4"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-11-24",
+      "width": 1376,
+      "height": 561,
+      "caption": "תרשים של המנגנון הפועל בטיפול פוטודינמי"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gardens%20and%20Buildings%20at%20the%20Weizmann%20Institute%20of%20Science%20IMG%208811.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8811.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Deror_avi",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2016-04-14",
+      "width": 3456,
+      "height": 2304,
+      "caption": "גנים ובניינים במכון ויצמן למדע ברחובות, 2016"
     }
   ],
   "check": {

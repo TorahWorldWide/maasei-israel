@@ -374,7 +374,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s4",
@@ -1758,6 +1761,44 @@
       "width": 2128,
       "height": 3029,
       "caption": "תרשים: לפטין מתאי השומן מגיע במחזור הדם אל תאי העצב במוח"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockefeller%20University%20fence%20and%20sign%20along%20York%20Avenue%2C%20NYC.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rockefeller_University_fence_and_sign_along_York_Avenue,_NYC.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kenneth C. Zirkel",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2021-12-28",
+      "width": 3400,
+      "height": 2267,
+      "caption": "הגדר והשלט של אוניברסיטת רוקפלר בשדרת יורק, ומאחוריהם אולם קספרי"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockefeller%20University%20Campus%20aerial%202.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rockefeller_University_Campus_aerial_2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Rafael Viñoly Architects",
+      "licence": "CC BY-SA 2.5",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "date": "2021-12-16",
+      "width": 2000,
+      "height": 1000,
+      "caption": "מבט אווירי על קמפוס אוניברסיטת רוקפלר"
     }
   ],
   "check": {

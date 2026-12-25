@@ -7,7 +7,7 @@
  "title": "הפנטומימאי מרסל מרסו עזר להבריח ילדים יהודים מצרפת הכבושה בידי הנאצים לגבול שווייץ",
  "trailer": [
   {
-   "text": "מרסל מרסו, צעיר יהודי שאחר כך הופיע כפנטומימאי ביותר מ-80 מדינות, הצטרף ב-1943 לרשת שהבריחה ילדים יהודים מצרפת הכבושה בידי הנאצים לשווייץ.",
+   "text": "מרסל מרסו, צעיר יהודי שאחר כך הופיע כפנטומימאי ביותר מ-80 מדינות, הצטרף לרשת שהבריחה ילדים יהודים מצרפת הכבושה בידי הנאצים לשווייץ.",
    "claims": [
     "c1",
     "c38",
@@ -412,9 +412,10 @@
       ]
      },
      {
-      "text": "הבמאי פיליפ מורה סיפר שמרסו עשה פנטומימה כדי שהילדים יהיו בשקט בזמן הבריחה.",
+      "text": "הבמאי פיליפ מורה, בנו של אחד מחבריו של מרסו לרזיסטנס, סיפר שמרסו עשה פנטומימה כדי שהילדים יהיו בשקט בזמן הבריחה.",
       "claims": [
-       "c44"
+       "c44",
+       "c-op-2"
       ]
      },
      {
@@ -454,9 +455,10 @@
    "paragraphs": [
     [
      {
-      "text": "שארל מנגל, אביו של מרסל, התעלם מאזהרות על גירושים ועל מחנות מוות.",
+      "text": "לפי לוינגר, שארל מנגל, אביו של מרסל, התעלם מאזהרות על גירושים ועל מחנות מוות.",
       "claims": [
-       "c49"
+       "c49",
+       "c-op-3"
       ]
      },
      {
@@ -691,7 +693,7 @@
       ]
      },
      {
-      "text": "\"נאמר שהוא עשה כמה מעשי התנגדות לממשלת וישי ולנאצים\", אמר לוינגר.",
+      "text": "\"בואו נאמר שהוא עשה כמה מעשי התנגדות לממשלת וישי ולנאצים\", אמר לוינגר.",
       "claims": [
        "c78"
       ]
@@ -794,9 +796,10 @@
    ]
   },
   {
-   "text": "לא מצאנו תאריכים מדויקים למסעות. לפי JTA, מרסל הצטרף לרשת ההברחה ב-1943, והפינוי מבית היתומים ממערב לפריז הוחלט ב-1944.",
+   "text": "לא מצאנו תאריכים מדויקים למסעות. לפי JTA, מרסל הצטרף לרשת ההברחה ב-1943, לפי HistoryNet בן דודו גייס אותו ב-1944, והפינוי מבית היתומים ממערב לפריז הוחלט ב-1944.",
    "claims": [
     "c38",
+    "c-op-1",
     "c35"
    ]
   }
@@ -1481,6 +1484,30 @@
    "quote": "From the Yossi Alfi Archive, accessible through a collaboration between the Ministry of Jerusalem and Heritage,",
    "locator": "caption credit",
    "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "לפי HistoryNet, בן דודו ז'ורז' לוינגר גייס את מרסו ב-1944.",
+   "source": "src12",
+   "quote": "In 1944 Marceau was recruited by his cousin, Georges Loinger, to join Oeuvre de Secours aux Enfants",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-2",
+   "text": "פיליפ מורה הוא בנו של אחד מחבריו של מרסו לרזיסטנס.",
+   "source": "src13",
+   "quote": "Philippe Mora, the son of one of Marceau's Resistance comrades, told The Age",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-3",
+   "text": "לוינגר סיפר שהאב לא היה מוכן כשמשטרת וישי באה לעצור אותו.",
+   "source": "src7",
+   "quote": "and when the Vichy police came to arrest him he was unprepared, according to Loinger",
+   "locator": "body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1866,7 +1893,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 85,
+   "confirmed": 88,
    "w1_fixed": 6
   },
   "w1": {

@@ -187,9 +187,10 @@
       ]
      },
      {
-      "text": "Fischer, the head of the institute, did not allow women students into his lectures or his institute.",
+      "text": "Otto Hahn, who was interested in working with her, had been given a place in the institute headed by Emil Fischer, and Fischer did not allow women students into his lectures or his institute.",
       "claims": [
-       "c9",
+       "c-op-2",
+       "c-op-1",
        "c10"
       ]
      },
@@ -200,7 +201,7 @@
       ]
      },
      {
-      "text": "Her work with Otto Hahn was confined to a small room originally planned as a carpenter's workshop.",
+      "text": "Her work with Hahn was confined to a small room originally planned as a carpenter's workshop.",
       "claims": [
        "c11"
       ]
@@ -214,9 +215,10 @@
       ]
      },
      {
-      "text": "Fritz Strassmann, an analytical chemist from the institute, also joined the collaboration.",
+      "text": "Fritz Strassmann, an analytical chemist from the Kaiser Wilhelm Institute for Chemistry, where Hahn and Meitner were professors, also joined the collaboration.",
       "claims": [
-       "c13"
+       "c13",
+       "c-op-3"
       ]
      },
      {
@@ -409,9 +411,9 @@
     ],
     [
      {
-      "text": "The two first discussed Hahn's letter at breakfast, in Meitner's hotel.",
+      "text": "As Frisch recalled much later, the two first discussed Hahn's letter at breakfast, in Meitner's hotel.",
       "claims": [
-       "c38"
+       "c-op-4"
       ]
      },
      {
@@ -1130,14 +1132,6 @@
    "status": "confirmed"
   },
   {
-   "id": "c38",
-   "text": "השניים דנו לראשונה במכתבו של האן בארוחת הבוקר במלון שלה.",
-   "source": "src8",
-   "quote": "that he and Meitner had discussed Hahn's letter first at breakfast in Meitner's hotel",
-   "locator": "p. 49 ff.",
-   "status": "confirmed"
-  },
-  {
    "id": "c39",
    "text": "מייטנר דחתה את הרעיון שהאן טעה.",
    "source": "src9",
@@ -1568,6 +1562,38 @@
    "quote": "Lise Meitner finally fled Nazi Germany in July 1938",
    "locator": "body",
    "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "להאן ניתן מקום במכון שבראשו עמד אמיל פישר.",
+   "source": "src5",
+   "quote": "Hahn had been given a place in the institute directed by Emil Fischer",
+   "locator": "Berlin section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-2",
+   "text": "אוטו האן הביע עניין בשיתוף פעולה עם מייטנר.",
+   "source": "src5",
+   "quote": "Dr. Otto Hahn had indicated that he would be interested in collaborating with me",
+   "locator": "Berlin section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-3",
+   "text": "האן ומייטנר היו שניהם פרופסורים במכון הקיסר וילהלם לכימיה.",
+   "source": "src6",
+   "quote": "both were professors at the Kaiser Wilhelm Institute for Chemistry",
+   "locator": "careers section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-4",
+   "text": "פריש נזכר הרבה אחר כך שהשניים דנו לראשונה במכתבו של האן בארוחת הבוקר במלון של מייטנר.",
+   "source": "src8",
+   "quote": "Much later, Frisch recalled that he and Meitner had discussed Hahn's letter first at breakfast in Meitner's hotel",
+   "locator": "p. 49 ff.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1725,7 +1751,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 92,
+   "confirmed": 95,
    "w1_fixed": 6
   },
   "w1": {

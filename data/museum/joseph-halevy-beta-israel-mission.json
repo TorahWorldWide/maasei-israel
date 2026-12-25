@@ -536,9 +536,10 @@
       ]
      },
      {
-      "text": "נראה שבין שליש למחצית מביתא ישראל מתו בתקופה הזאת.",
+      "text": "לפי האנציקלופדיה יודאיקה, נראה שבין שליש למחצית מביתא ישראל מתו בתקופה הזאת, ובתוכנית הלימודים של אונו כתוב שעד שני שלישים מהקהילה מתו במגפות.",
       "claims": [
-       "c57"
+       "c57",
+       "c-op-1"
       ]
      }
     ]
@@ -552,9 +553,10 @@
    "paragraphs": [
     [
      {
-      "text": "ב-1870 היה הלוי בדרום ערב ואסף שם 686 כתובות.",
+      "text": "ב-1870 היה הלוי בדרום ערב, ולפי האנציקלופדיה היהודית חזר משם עם 686 כתובות.",
       "claims": [
-       "c58"
+       "c58",
+       "c-op-2"
       ]
      },
      {
@@ -645,7 +647,7 @@
       ]
      },
      {
-      "text": "פרפיט וטרוויזן סמי כותבים שהוא היה תלמידו האהוב בבית הספר לשפות המזרח בפריז.",
+      "text": "פרפיט וטרוויזן סמי כותבים שהוא היה תלמידו האהוב של הלוי.",
       "claims": [
        "c70"
       ]
@@ -1311,7 +1313,7 @@
   },
   {
    "id": "c70",
-   "text": "פייטלוביץ' היה תלמידו האהוב של הלוי בבית הספר לשפות המזרח בפריז.",
+   "text": "לפי פרפיט וטרוויזן סמי, פייטלוביץ' היה תלמידו האהוב של הלוי.",
    "source": "src10",
    "quote": "his favourite student at the School of Oriental Languages in Paris, Jacques Faitlovitch",
    "locator": "Introduction, p. xiii",
@@ -1379,6 +1381,22 @@
    "source": "src2",
    "quote": "visiting Ethiopia in 1868 (he found the Jewish Falashas)",
    "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "לפי תוכנית הלימודים של אונו, עד שני שלישים מקהילת ביתא ישראל מתו במגפות.",
+   "source": "src12",
+   "quote": "In fact, up to two-thirds of the Beta Israel community died in [various] plagues.",
+   "locator": "main text on the outcome",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-2",
+   "text": "לפי האנציקלופדיה היהודית, הלוי חזר מתימן עם 686 כתובות שבאיות.",
+   "source": "src1",
+   "quote": "Halévy returned with 686 of these, deciphering and interpreting them",
+   "locator": "first paragraph",
    "status": "confirmed"
   }
  ],
@@ -1477,7 +1495,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 78,
+   "confirmed": 80,
    "w1_fixed": 6
   },
   "w1": {

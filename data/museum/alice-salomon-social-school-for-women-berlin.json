@@ -434,12 +434,6 @@
       "claims": [
        "c44"
       ]
-     },
-     {
-      "text": "בזיכרונותיה היא כתבה: \"הייתי מ'גזע' יהודי; השתייכתי לכנסייה הפרוטסטנטית הלוחמת\".",
-      "claims": [
-       "c45"
-      ]
      }
     ],
     [
@@ -602,6 +596,13 @@
       "text": "הגסטפו לא נתן שום נימוק להחלטה.",
       "claims": [
        "c66"
+      ]
+     },
+     {
+      "text": "בזיכרונותיה היא כתבה שמעולם לא הייתה חברה במפלגה פוליטית, אבל ייצגה את כל מה שלא מצא חן בעיני הנאצים: \"הייתי מ'גזע' יהודי; השתייכתי לכנסייה הפרוטסטנטית הלוחמת\".",
+      "claims": [
+       "c-op-1",
+       "c45"
       ]
      }
     ]
@@ -1426,6 +1427,14 @@
    "quote": "When Alice Salomon re-entered the United States in October 1937 as a refugee",
    "locator": "introduction, p. 6",
    "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "סלומון כתבה שייצגה את כל מה שלא מצא חן בעיני הנאצים, אף שמעולם לא הייתה חברה במפלגה פוליטית.",
+   "source": "src10",
+   "quote": "Natürlich repräsentierte ich, obwohl ich nie einer politischen Partei angehört hatte, all das, was den Nazis missfiel.",
+   "locator": "quote from her memoir",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1585,7 +1594,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 83,
+   "confirmed": 84,
    "w1_fixed": 5
   },
   "w1": {

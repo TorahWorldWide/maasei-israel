@@ -7,7 +7,7 @@
  "title": "Mime Marcel Marceau Helped Smuggle Jewish Children From Nazi-Occupied France to the Swiss Border",
  "trailer": [
   {
-   "text": "Marcel Marceau, a young Jew who later performed as a mime in more than 80 countries, joined a ring in 1943 that smuggled Jewish children out of Nazi-occupied France and into Switzerland.",
+   "text": "Marcel Marceau, a young Jew who later performed as a mime in more than 80 countries, joined a ring that smuggled Jewish children out of Nazi-occupied France and into Switzerland.",
    "claims": [
     "c1",
     "c38",
@@ -410,9 +410,10 @@
       ]
      },
      {
-      "text": "Film maker Philippe Mora said that Marceau mimed to keep the children quiet as they were escaping.",
+      "text": "Film maker Philippe Mora, the son of one of Marceau's Resistance comrades, said that Marceau mimed to keep the children quiet as they were escaping.",
       "claims": [
-       "c44"
+       "c44",
+       "c-op-2"
       ]
      },
      {
@@ -452,9 +453,10 @@
    "paragraphs": [
     [
      {
-      "text": "Charles Mangel, Marcel's father, ignored warnings about deportations and death camps.",
+      "text": "According to Loinger, Charles Mangel, Marcel's father, ignored warnings about deportations and death camps.",
       "claims": [
-       "c49"
+       "c49",
+       "c-op-3"
       ]
      },
      {
@@ -776,9 +778,10 @@
    ]
   },
   {
-   "text": "We did not find exact dates for the journeys. According to JTA, Marcel joined the smuggling ring in 1943, and the evacuation of the orphanage west of Paris was decided on in 1944.",
+   "text": "We did not find exact dates for the journeys. According to JTA, Marcel joined the smuggling ring in 1943, according to HistoryNet his cousin recruited him in 1944, and the evacuation of the orphanage west of Paris was decided on in 1944.",
    "claims": [
     "c38",
+    "c-op-1",
     "c35"
    ]
   }
@@ -1463,6 +1466,30 @@
    "quote": "From the Yossi Alfi Archive, accessible through a collaboration between the Ministry of Jerusalem and Heritage,",
    "locator": "caption credit",
    "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "לפי HistoryNet, בן דודו ז'ורז' לוינגר גייס את מרסו ב-1944.",
+   "source": "src12",
+   "quote": "In 1944 Marceau was recruited by his cousin, Georges Loinger, to join Oeuvre de Secours aux Enfants",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-2",
+   "text": "פיליפ מורה הוא בנו של אחד מחבריו של מרסו לרזיסטנס.",
+   "source": "src13",
+   "quote": "Philippe Mora, the son of one of Marceau's Resistance comrades, told The Age",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-3",
+   "text": "לוינגר סיפר שהאב לא היה מוכן כשמשטרת וישי באה לעצור אותו.",
+   "source": "src7",
+   "quote": "and when the Vichy police came to arrest him he was unprepared, according to Loinger",
+   "locator": "body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1589,7 +1616,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 85,
+   "confirmed": 88,
    "w1_fixed": 6
   },
   "w1": {

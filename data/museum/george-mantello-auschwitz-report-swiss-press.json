@@ -100,10 +100,11 @@
   },
   {
    "label": "מאמרים בשווייץ",
-   "value": "לפחות 383 או 384, לפי המקור",
+   "value": "מ-383 לפחות ועד יותר מ-400, לפי המקור",
    "claims": [
     "c54",
-    "c55"
+    "c55",
+    "c-op-3"
    ]
   },
   {
@@ -539,7 +540,14 @@
       ]
      },
      {
-      "text": "שנדור סנש ופרנק ברון מונים לפחות 384 מאמרים על מחנה ההשמדה אושוויץ.",
+      "text": "שנדור סנש ופרנק ברון כותבים שמעטה הסודיות הוסר בשווייץ בזכות עבודתם של ירומיר קופצקי, נציג של הממשלה הצ׳כית הגולה, ושל מנטלו.",
+      "claims": [
+       "c-op-1",
+       "c-op-2"
+      ]
+     },
+     {
+      "text": "השניים מונים לפחות 384 מאמרים על מחנה ההשמדה אושוויץ.",
       "claims": [
        "c55"
       ]
@@ -743,9 +751,9 @@
       ]
      },
      {
-      "text": "ב-3 במאי 2010 הכיר יד ושם בקסטיאנוס, אחרי מותו.",
+      "text": "ב-3 במאי 2010 הכיר יד ושם בקסטיאנוס, אחרי מותו, כחסיד אומות העולם.",
       "claims": [
-       "c83"
+       "c-op-4"
       ]
      }
     ]
@@ -859,6 +867,12 @@
      "says": "סנש וברון כותבים: לפחות 384.",
      "claims": [
       "c55"
+     ]
+    },
+    {
+     "says": "מוזיאון השואה האמריקני: יותר מ-400 מאמרים שגינו את זוועות הגרמנים, בתחילת קיץ 1944.",
+     "claims": [
+      "c-op-3"
      ]
     }
    ]
@@ -1537,14 +1551,6 @@
    "status": "confirmed"
   },
   {
-   "id": "c83",
-   "text": "יד ושם הכיר בקסטיאנוס ב-3 במאי 2010 אחרי מותו.",
-   "source": "src12",
-   "quote": "He was recognized posthumously by Yad Vashem on May 3, 2010",
-   "locator": "body",
-   "status": "confirmed"
-  },
-  {
    "id": "c-fix-1",
    "text": "רודולף ורבה ואלפרד וצלר ברחו מאושוויץ.",
    "source": "src4",
@@ -1605,6 +1611,38 @@
    "text": "לפי אתר אש התורה, ארבעה תאולוגים שווייצרים בולטים חתמו על המכתב.",
    "source": "src4",
    "quote": "circulated a letter signed by four prominent Swiss theologians",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-1",
+   "text": "סנש וברון מייחסים את הסרת מעטה הסודיות בשווייץ לעבודתם של קופצקי ומנטלו.",
+   "source": "src10",
+   "quote": "Es war das Resultat von Kopeckys und Mantellos Arbeit, daß der Schleier der Geheimhaltung — in der Schweiz — gelüftet wurde.",
+   "locator": "p. 28",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-2",
+   "text": "ירומיר קופצקי היה נציג של הממשלה הצ׳כית הגולה.",
+   "source": "src10",
+   "quote": "an Dr. Jaromir Kopecky, einen Vertreter der tschechischen Exilregierung, weitergeleitet wurde",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-3",
+   "text": "לפי מוזיאון השואה האמריקני, בתחילת קיץ 1944 הופיעו בעיתונות השווייצרית יותר מ-400 מאמרים שגינו את זוועות הגרמנים.",
+   "source": "src1",
+   "quote": "During the early summer of 1944, more than 400 articles appeared in the Swiss press condemning German atrocities",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-op-4",
+   "text": "יד ושם הכיר בקסטיאנוס כחסיד אומות העולם ב-3 במאי 2010, אחרי מותו.",
+   "source": "src12",
+   "quote": "He was recognized posthumously by Yad Vashem on May 3, 2010 as deserving the appellation “Righteous Among the Nations.”",
    "locator": "body",
    "status": "confirmed"
   }
@@ -1736,7 +1774,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 91,
+   "confirmed": 94,
    "w1_fixed": 12
   },
   "w1": {

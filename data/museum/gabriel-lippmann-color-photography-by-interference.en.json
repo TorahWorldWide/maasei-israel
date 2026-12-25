@@ -4,10 +4,18 @@
  "deed": "גבריאל ליפמן פיתח שיטה לצילום בצבע המבוססת על התאבכות של אור, הציג אותה ב-1891 וזכה עליה בפרס נובל לפיזיקה ב-1908.",
  "canonical_type": "scientific-discovery",
  "year": "1891",
- "title": "The Wet Glass Plate That Regained Its Colours as It Dried",
+ "title": "Gabriel Lippmann, the physicist who photographed in colour without dyes and won the Nobel Prize",
  "trailer": [
   {
-   "text": "Gabriel Lippmann failed the examination that would have qualified him as a teacher.",
+   "text": "The physicist Gabriel Lippmann developed a method of photographing in colour by the interference of light, presented it in 1891, and won the 1908 Nobel Prize in Physics for it.",
+   "claims": [
+    "c19",
+    "c23",
+    "c48"
+   ]
+  },
+  {
+   "text": "He had failed the examination that would have qualified him as a teacher.",
    "claims": [
     "c7"
    ]
@@ -31,9 +39,8 @@
    ]
   },
   {
-   "text": "It won him the Nobel Prize, and it never came into widespread use.",
+   "text": "The method never came into widespread use.",
    "claims": [
-    "c48",
     "c62"
    ]
   },
@@ -44,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -367,7 +376,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -692,7 +703,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1543,7 +1556,44 @@
    "date": "1901-1906"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=m2kOTkELzqk",
+   "youtube_id": "m2kOTkELzqk",
+   "source_page": "https://www.youtube.com/watch?v=m2kOTkELzqk",
+   "source_name": "Musée suisse de l'appareil photographique",
+   "credit": "Musée suisse de l'appareil photographique",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the Swiss Camera Museum: Gabriel Lippmann, or the colour of light.",
+   "illustrates": [
+    "s4"
+   ],
+   "spoken": "fr",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HzL1SUiKaoM",
+   "youtube_id": "HzL1SUiKaoM",
+   "source_page": "https://www.youtube.com/watch?v=HzL1SUiKaoM",
+   "source_name": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "credit": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A talk by Martin Vetterli on the channel of the Institut des Hautes Etudes Scientifiques in France, on the art and science of Lippmann photography.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

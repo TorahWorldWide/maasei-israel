@@ -4,10 +4,18 @@
  "deed": "האדריכל לואיס קאהן תכנן את מעבדות ריצ'רדס למחקר רפואי בפילדלפיה, והרחיק בהן את האוויר לנשימה מהאוויר שנזרק.",
  "canonical_type": "cultural-creation",
  "year": "1957",
- "title": "The Architect Who Kept the Air to Breathe Away From the Air to Throw Away",
+ "title": "Louis Kahn, the Jewish architect who designed laboratories that carry fumes away from researchers",
  "trailer": [
   {
-   "text": "A curator at the Museum of Modern Art described it as probably the single most consequential building constructed in the United States since the war.",
+   "text": "The architect Louis Kahn designed the Richards Medical Laboratories for the University of Pennsylvania, with towers that replace fumes from the labs with breathable air.",
+   "claims": [
+    "c10",
+    "c18",
+    "c19"
+   ]
+  },
+  {
+   "text": "A curator at the Museum of Modern Art described the building as probably the single most consequential one constructed in the United States since the war.",
    "claims": [
     "c51"
    ]
@@ -19,10 +27,9 @@
    ]
   },
   {
-   "text": "The building was designed by Louis Kahn, once a poor Jewish immigrant boy.",
+   "text": "Kahn was once a poor Jewish immigrant boy.",
    "claims": [
-    "c5",
-    "c10"
+    "c5"
    ]
   },
   {
@@ -45,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Architect",
@@ -501,7 +510,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -685,7 +696,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1571,7 +1584,27 @@
    "date": "2025-11-05"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hT4LWO5oCJk",
+   "youtube_id": "hT4LWO5oCJk",
+   "source_page": "https://www.youtube.com/watch?v=hT4LWO5oCJk",
+   "source_name": "ncptt",
+   "credit": "ncptt",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the US National Center for Preservation Technology and Training (NCPTT) about upgrading Kahn's stainless steel windows in the Richards Building.",
+   "illustrates": [
+    "s6",
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

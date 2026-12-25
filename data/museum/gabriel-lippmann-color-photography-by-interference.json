@@ -4,10 +4,18 @@
  "deed": "גבריאל ליפמן פיתח שיטה לצילום בצבע המבוססת על התאבכות של אור, הציג אותה ב-1891 וזכה עליה בפרס נובל לפיזיקה ב-1908.",
  "canonical_type": "scientific-discovery",
  "year": "1891",
- "title": "לוח הזכוכית הרטוב שהחזיר את הצבעים כשהתייבש",
+ "title": "גבריאל ליפמן, הפיזיקאי שצילם בצבע בלי צבענים וזכה בפרס נובל",
  "trailer": [
   {
-   "text": "גבריאל ליפמן נכשל בבחינה שהייתה מסמיכה אותו להיות מורה.",
+   "text": "הפיזיקאי גבריאל ליפמן פיתח שיטה לצילום בצבע בעזרת התאבכות של אור, הציג אותה ב-1891 וזכה עליה בפרס נובל לפיזיקה לשנת 1908.",
+   "claims": [
+    "c19",
+    "c23",
+    "c48"
+   ]
+  },
+  {
+   "text": "הוא נכשל בבחינה שהייתה מסמיכה אותו להוראה.",
    "claims": [
     "c7"
    ]
@@ -31,9 +39,8 @@
    ]
   },
   {
-   "text": "היא זיכתה אותו בפרס נובל, ומעולם לא נכנסה לשימוש נרחב.",
+   "text": "השיטה מעולם לא נכנסה לשימוש נרחב.",
    "claims": [
-    "c48",
     "c62"
    ]
   },
@@ -44,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -367,7 +376,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -692,7 +703,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1543,7 +1556,44 @@
    "date": "1901-1906"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=m2kOTkELzqk",
+   "youtube_id": "m2kOTkELzqk",
+   "source_page": "https://www.youtube.com/watch?v=m2kOTkELzqk",
+   "source_name": "Musée suisse de l'appareil photographique",
+   "credit": "Musée suisse de l'appareil photographique",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של המוזאון השווייצרי למצלמות: גבריאל ליפמן, או צבעו של האור.",
+   "illustrates": [
+    "s4"
+   ],
+   "spoken": "fr",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HzL1SUiKaoM",
+   "youtube_id": "HzL1SUiKaoM",
+   "source_page": "https://www.youtube.com/watch?v=HzL1SUiKaoM",
+   "source_name": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "credit": "Institut des Hautes Etudes Scientifiques (IHES)",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של מרטין וטרלי בערוץ המכון ללימודים מדעיים מתקדמים בצרפת, על האמנות והמדע של הצילום בשיטת ליפמן.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

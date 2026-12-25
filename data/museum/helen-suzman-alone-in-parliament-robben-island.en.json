@@ -4,10 +4,19 @@
  "deed": "הלן סוזמן, חברת הפרלמנט של דרום אפריקה, נאבקה באפרטהייד מתוך הפרלמנט, ובפברואר 1967 ביקרה ברובן איילנד ופגשה שם את נלסון מנדלה ואת האסירים שאיתו.",
  "canonical_type": "historical-figure",
  "year": "1967",
- "title": "Helen Suzman, Alone in Parliament and With a Small Notebook on Robben Island",
+ "title": "Helen Suzman, the Jewish MP who fought apartheid and visited Mandela in prison",
  "trailer": [
   {
-   "text": "Helen Suzman answered threatening phone calls with a shrill whistle down the line, and kept the hate mail in a file labelled \"fan mail\".",
+   "text": "Helen Suzman, a Jewish member of South Africa's Parliament, fought racial segregation there, and in February 1967 visited Robben Island and met Nelson Mandela and his fellow prisoners.",
+   "claims": [
+    "c2",
+    "c11",
+    "c14",
+    "c40"
+   ]
+  },
+  {
+   "text": "She answered threatening phone calls with a shrill whistle down the line, and kept the hate mail in a file labelled \"fan mail\".",
    "claims": [
     "c36",
     "c37"
@@ -26,12 +35,6 @@
    ]
   },
   {
-   "text": "In February 1967 she came to Robben Island and met Nelson Mandela there.",
-   "claims": [
-    "c40"
-   ]
-  },
-  {
    "text": "One of the warders, a former prisoner wrote, had a swastika tattooed on his finger.",
    "claims": [
     "c48"
@@ -44,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -684,7 +689,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1606,7 +1613,26 @@
    "date": "2009-01-01"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2_vHOew7f0Y",
+   "youtube_id": "2_vHOew7f0Y",
+   "source_page": "https://www.youtube.com/watch?v=2_vHOew7f0Y",
+   "source_name": "World Jewish Congress",
+   "credit": "World Jewish Congress",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A World Jewish Congress video about Helen Suzman, a Jewish woman for human rights.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

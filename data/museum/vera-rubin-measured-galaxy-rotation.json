@@ -7,13 +7,14 @@
  "title": "ורה רובין, ארבעה גביעי גלידה וקו שלא ירד",
  "trailer": [
   {
-   "text": "\"כל עוד תתרחקי ממדע, את אמורה להסתדר\", כך זכרה ורה רובין את מה שנאמר לה בתיכון.",
+   "text": "\"תסתדרי כל עוד תתרחקי ממדע\", כך זכרה ורה רובין את דברי המורה לפיזיקה בתיכון.",
    "claims": [
-    "c12"
+    "c12",
+    "c-fix-3"
    ]
   },
   {
-   "text": "כשנשאה הרצאה של עשר דקות לפני אסטרונומים, אם מניקה, קמו גברים רבים שנשמעו כועסים והסבירו לה למה היא לא יכולה לעשות את זה.",
+   "text": "שלושה שבועות אחרי הלידה הראשונה שלה היא נשאה הרצאה של עשר דקות לפני אסטרונומים, וגברים רבים שנשמעו כועסים קמו והסבירו לה למה היא לא יכולה לעשות את זה.",
    "claims": [
     "c17",
     "c18",
@@ -121,13 +122,13 @@
       ]
      },
      {
-      "text": "אביה נולד בווילנה והגיע לארצות הברית כשהיה כבן שבע או שמונה.",
+      "text": "אביה נולד בווילנה, בשם פסח קובצ'פסקי.",
       "claims": [
        "c4"
       ]
      },
      {
-      "text": "\"השתייכנו לבית כנסת\", סיפרה רובין.",
+      "text": "בתחילה היא הלכה עם משפחתה לקהילת בני ישראל בוושינגטון.",
       "claims": [
        "c5"
       ]
@@ -135,7 +136,7 @@
     ],
     [
      {
-      "text": "בערך בגיל עשר היא התחילה לעקוב אחרי הכוכבים שנעים לאורך הלילה.",
+      "text": "לילה אחר לילה היא ישבה ליד החלון וצפתה בשמיים.",
       "claims": [
        "c6"
       ]
@@ -147,8 +148,9 @@
       ]
      },
      {
-      "text": "כשנפלו מטאורים היא שיננה את המסלול של כל אחד, כדי לצייר בבוקר מפה של כולם.",
+      "text": "היא שיננה היכן חלף כל מטאור, ובבוקר ציירה מפה של המסלולים.",
       "claims": [
+       "c6",
        "c8"
       ]
      }
@@ -162,15 +164,16 @@
       ]
      },
      {
-      "text": "הגוף שלו היה צינור קרטון כבד, מהסוג שבו נמכר לינוליאום.",
+      "text": "לשם כך היא השיגה בחינם צינור קרטון, מהסוג שבו נמכר לינוליאום.",
       "claims": [
        "c11"
       ]
      },
      {
-      "text": "בתיכון, כך זכרה, אמרו לה שכל עוד תתרחק ממדע היא אמורה להסתדר.",
+      "text": "מורה לפיזיקה בתיכון, כך זכרה, אמר לה שתסתדר כל עוד תתרחק ממדע.",
       "claims": [
-       "c12"
+       "c12",
+       "c-fix-3"
       ]
      }
     ]
@@ -210,7 +213,7 @@
     ],
     [
      {
-      "text": "רובין הניקה אז תינוק.",
+      "text": "ההרצאה הייתה שלושה שבועות אחרי הלידה הראשונה של רובין.",
       "claims": [
        "c17"
       ]
@@ -374,7 +377,7 @@
     ],
     [
      {
-      "text": "רובין בחרה לחקור את הסיבוב של גלקסיית אנדרומדה.",
+      "text": "הגלקסיה הראשונה שרובין חקרה לעומק הייתה אנדרומדה.",
       "claims": [
        "c38"
       ]
@@ -546,13 +549,13 @@
       ]
      },
      {
-      "text": "בתוך זמן קצר היו 20 עקומות, אחר כך 40, אחר כך 60, וכולן היו שטוחות.",
+      "text": "בהתחלה היו 20 עקומות, אחר כך 40, אחר כך 60, וכולן היו שטוחות.",
       "claims": [
        "c59"
       ]
      },
      {
-      "text": "\"ודאי שזו הייתה הפתעה\", אמרה רובין בריאיון ב-1989.",
+      "text": "כשרובין ראתה את זה לראשונה היא נדהמה, וכך גם כל האסטרונומים.",
       "claims": [
        "c60"
       ]
@@ -735,18 +738,18 @@
   },
   {
    "id": "d2",
-   "question": "האם טלסקופ הקרטון של ילדותה עבד?",
+   "question": "בת כמה הייתה כשבנתה את טלסקופ הקרטון?",
    "versions": [
     {
-     "says": "לפי הזיכרון הביוגרפי של האקדמיה הלאומית למדעים, היא השתמשה בו כדי לצפות בכוכבים.",
+     "says": "לפי מגזין דיסקבר, היא הייתה בת 14.",
      "claims": [
-      "c9"
+      "c10"
      ]
     },
     {
-     "says": "רובין עצמה אמרה שהוא היה כישלון גמור, אבל די כיפי.",
+     "says": "לפי עבודת מאסטר של אשלי יגר, היא עוד לא הייתה בת 12 כשהשיגה את צינור הקרטון.",
      "claims": [
-      "c83"
+      "c-fix-4"
      ]
     }
    ]
@@ -793,25 +796,25 @@
   },
   {
    "id": "c4",
-   "text": "אביה נולד בווילנה והגיע לארצות הברית כבן שבע או שמונה.",
-   "source": "src4",
-   "quote": "He had been born in Vilna and came to the United States as about a seven or eight year old.",
-   "locator": "interview text",
+   "text": "אביה נולד בווילנה בשם פסח קובצ'פסקי.",
+   "source": "src-fix-3",
+   "quote": "born Pesach Kobchefski in Vilnius, Lithuania,",
+   "locator": "family",
    "status": "confirmed"
   },
   {
    "id": "c5",
-   "text": "רובין סיפרה שמשפחתה השתייכה לבית כנסת.",
-   "source": "src4",
-   "quote": "We belonged to a synagogue.",
-   "locator": "interview text",
+   "text": "בתחילה הלכה עם משפחתה לקהילת בני ישראל בוושינגטון.",
+   "source": "src-fix-3",
+   "quote": "at first accompanying her family to B’nai Israel congregation in Washington, D.C.",
+   "locator": "Jewish life",
    "status": "confirmed"
   },
   {
    "id": "c6",
-   "text": "בערך בגיל עשר התחילה לעקוב אחרי תנועת הכוכבים בלילה.",
-   "source": "src5",
-   "quote": "At about age 10, I started watching the stars just move through the night.",
+   "text": "לילה אחר לילה ישבה ליד החלון, צפתה בשמיים ושיננה היכן חלף כל מטאור.",
+   "source": "src-fix-2",
+   "quote": "Night after night she would sit at her window watching the sky, memorizing where each meteor streaked across it",
    "locator": "childhood",
    "status": "confirmed"
   },
@@ -825,9 +828,9 @@
   },
   {
    "id": "c8",
-   "text": "היא שיננה מסלולי מטאורים כדי לצייר מהם מפה בבוקר.",
-   "source": "src5",
-   "quote": "I would memorize where each one went so that in the morning I could make a map of all their trails.",
+   "text": "בבוקר ציירה מפה של מסלולי המטאורים.",
+   "source": "src-fix-2",
+   "quote": "In the morning, she would draw a map tracing the meteors",
    "locator": "childhood",
    "status": "confirmed"
   },
@@ -849,18 +852,18 @@
   },
   {
    "id": "c11",
-   "text": "גוף הטלסקופ היה צינור קרטון כבד של לינוליאום.",
-   "source": "src4",
-   "quote": "a heavy cardboard tube that linoleum came in",
+   "text": "היא השיגה בחינם צינור קרטון שבו נמכר לינוליאום.",
+   "source": "src-fix-2",
+   "quote": "I picked up this free cardboard tube that linoleum came in",
    "locator": "telescope",
    "status": "confirmed"
   },
   {
    "id": "c12",
-   "text": "רובין זכרה שאמרו לה להתרחק ממדע.",
-   "source": "src5",
-   "quote": "As long as you stay away from science, you should do okay.",
-   "locator": "high school",
+   "text": "נאמר לה שתסתדר כל עוד תתרחק ממדע.",
+   "source": "src-fix-1",
+   "quote": "do all right so long as you stay away from science.",
+   "locator": "page 89",
    "status": "confirmed"
   },
   {
@@ -897,10 +900,10 @@
   },
   {
    "id": "c17",
-   "text": "היא הניקה תינוק באותה תקופה.",
-   "source": "src5",
-   "quote": "I was nursing a child.",
-   "locator": "1950 talk",
+   "text": "ההרצאה ב-1950 הייתה שלושה שבועות אחרי הלידה הראשונה שלה.",
+   "source": "src-fix-1",
+   "quote": "In 1950, three weeks after the birth of her first child, she announced her findings",
+   "locator": "page 90",
    "status": "confirmed"
   },
   {
@@ -1065,10 +1068,10 @@
   },
   {
    "id": "c38",
-   "text": "רובין בחרה לחקור את סיבוב אנדרומדה.",
-   "source": "src5",
-   "quote": "I chose to study the rotation of M31",
-   "locator": "choosing M31",
+   "text": "אנדרומדה הייתה הגלקסיה הראשונה שרובין חקרה לעומק.",
+   "source": "src-fix-1",
+   "quote": "The first galaxy Rubin studied in detail was nearby Andromeda.",
+   "locator": "page 90",
    "status": "confirmed"
   },
   {
@@ -1233,18 +1236,18 @@
   },
   {
    "id": "c59",
-   "text": "20, אחר כך 40 ואחר כך 60 עקומות היו כולן שטוחות.",
-   "source": "src5",
-   "quote": "Soon there were 20, then 40, then 60 rotation curves, and they were all flat.",
+   "text": "בהתחלה היו 20 עקומות סיבוב, אחר כך 40 ואחר כך 60, וכולן שטוחות.",
+   "source": "src-fix-2",
+   "quote": "First there were 20 rotation curves, then 40, and then 60. They were all flat.",
    "locator": "rotation curves",
    "status": "confirmed"
   },
   {
    "id": "c60",
-   "text": "רובין אמרה שהתוצאה הייתה הפתעה.",
-   "source": "src5",
-   "quote": "Of course it was a surprise, because if it hadn't been a surprise, we would not be sitting here talking about it.",
-   "locator": "dark matter",
+   "text": "רובין נדהמה כשראתה זאת לראשונה, וכך גם כל האסטרונומים.",
+   "source": "src-fix-2",
+   "quote": "When she first observed this behavior, Rubin was startled. All astronomers were.",
+   "locator": "rotation curves",
    "status": "confirmed"
   },
   {
@@ -1424,14 +1427,6 @@
    "status": "confirmed"
   },
   {
-   "id": "c83",
-   "text": "רובין אמרה שהטלסקופ היה כישלון גמור אבל די כיפי.",
-   "source": "src5",
-   "quote": "My father helped me build a telescope, which was really a total flop, but was sort of fun.",
-   "locator": "telescope",
-   "status": "confirmed"
-  },
-  {
    "id": "c-fix-1",
    "text": "המאמר מ-1978 על עקומות הסיבוב נכתב בידי רובין, פורד ותונארד.",
    "source": "src2",
@@ -1445,6 +1440,22 @@
    "source": "src2",
    "quote": "With W. K. Ford, Jr. and N. Thonnard. Rotational properties of 21 Sc galaxies",
    "locator": "selected bibliography, 1980",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "רובין זכרה שאמר לה זאת מורה לפיזיקה בתיכון.",
+   "source": "src-fix-1",
+   "quote": "Rubin remembers a high school physics teacher telling her",
+   "locator": "page 89",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי עבודת המאסטר של אשלי יגר, היא עוד לא הייתה בת 12 כשהשיגה את צינור הקרטון.",
+   "source": "src-fix-2",
+   "quote": "She was not yet twelve-years-old.",
+   "locator": "telescope",
    "status": "confirmed"
   }
  ],
@@ -1469,20 +1480,6 @@
    "url": "https://jwa.org/encyclopedia/article/rubin-vera-cooper",
    "kind": "encyclopedia",
    "date": "27 February 2009"
-  },
-  {
-   "id": "src4",
-   "label": "המכון האמריקאי לפיזיקה, ריאיון עם ורה רובין, 1995",
-   "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/5920-1",
-   "kind": "archive",
-   "date": "21 September 1995"
-  },
-  {
-   "id": "src5",
-   "label": "המכון האמריקאי לפיזיקה, ריאיון של אלן לייטמן עם ורה רובין, 1989",
-   "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/33963",
-   "kind": "archive",
-   "date": "3 April 1989"
   },
   {
    "id": "src6",
@@ -1572,6 +1569,27 @@
    "label": "האגודה האמריקאית לפיזיקה, אתרים היסטוריים, מכון קרנגי",
    "url": "https://www.aps.org/funding-recognition/historic-sites/carnegie-institution",
    "kind": "official"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "מגזין דיסקבר, כתבה מאת מרשה ברטוסיאק, 1990",
+   "url": "https://www.marciabartusiak.com/uploads/8/5/8/9/8589314/spins_the_stars.pdf",
+   "kind": "news",
+   "date": "October 1990"
+  },
+  {
+   "id": "src-fix-2",
+   "label": "המכון הטכנולוגי של מסצ'וסטס, עבודת מאסטר על ורה רובין מאת אשלי יגר, 2008",
+   "url": "https://cmsw.mit.edu/wp/wp-content/uploads/2008/05/190463221-Ashley-Yeager-Cosmos-incognito-Vera-Rubin-shines-light-on-dark-matter.pdf",
+   "kind": "academic",
+   "date": "May 2008"
+  },
+  {
+   "id": "src-fix-3",
+   "label": "העיתון היהודי פורוורד, כתבה מאת בנג'מין איברי, 2025",
+   "url": "https://forward.com/culture/756775/vera-rubin-observatory-chile-jewish-history-of-astronomer/",
+   "kind": "news",
+   "date": "21 July 2025"
   }
  ],
  "media": [
@@ -1635,7 +1653,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 85,
+   "confirmed": 86,
    "w1_fixed": 4
   },
   "w1": {

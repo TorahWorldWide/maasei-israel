@@ -246,7 +246,7 @@
       ]
      },
      {
-      "text": "According to the Jewish Virtual Library, she stayed in England for three years and lectured alongside Owen on the principles of human equality.",
+      "text": "According to the Jewish Virtual Library, she lectured in England alongside Owen on the principles of human equality.",
       "claims": [
        "c21"
       ]
@@ -728,10 +728,11 @@
       ]
      },
      {
-      "text": "On August 4, 2002, 110 years after her death, a dedication ceremony was held at Highgate Cemetery.",
+      "text": "On August 4, 2002, 110 years after her death, a ceremony was held at Highgate Cemetery to dedicate the restored marker at the Roses' grave.",
       "claims": [
        "c85",
-       "c81"
+       "c81",
+       "c-fix-5"
       ]
      }
     ]
@@ -974,7 +975,7 @@
   },
   {
    "id": "c21",
-   "text": "היא נשארה באנגליה שלוש שנים והרצתה לצד אוון.",
+   "text": "היא הרצתה באנגליה לצד אוון על עקרונות השוויון.",
    "source": "src6",
    "quote": "Ernestine stayed in England for three years, lecturing alongside Owen on the principles of human equality.",
    "locator": "body",
@@ -1539,6 +1540,14 @@
    "quote": "visited Washington, D.C., and its environs in the spring of 1854",
    "locator": "opening",
    "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "בטקס בהייגייט הוקדשה המצבה המשוקמת על קברם של ארנסטין וויליאם רוז.",
+   "source": "src-fix-1",
+   "quote": "to dedicate a restored marker at her grave and that of her husband, William Ella Rose.",
+   "locator": "body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1667,6 +1676,12 @@
    "label": "Brandeis University, Ernestine Rose Society, Ellen Carol DuBois: The Jewish Dimension of Ernestine Rose's Biography",
    "url": "https://www.brandeis.edu/wsrc/ernestine-rose-society/projects-events/berkshire-conference/dubois.html",
    "kind": "academic"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Brandeis University, Ernestine Rose Society: gravesite dedication and symposium",
+   "url": "https://www.brandeis.edu/wsrc/ernestine-rose-society/projects-events/gravesite-dedication-symposium/index.html",
+   "kind": "academic"
   }
  ],
  "media": [
@@ -1695,7 +1710,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 91,
+   "confirmed": 92,
    "w1_fixed": 6
   },
   "w1": {

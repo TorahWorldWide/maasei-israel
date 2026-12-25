@@ -419,7 +419,7 @@
       ]
      },
      {
-      "text": "He insisted that she enter the second from the last boat, but she still refused, saying she would not go without him.",
+      "text": "He insisted that she enter the second from the last boat being launched from their side of the ship, but she still refused, saying she would not go without him.",
       "claims": [
        "c-fix-3",
        "c42"
@@ -622,10 +622,12 @@
       ]
      },
      {
-      "text": "The stone there is inscribed with the verse: \"Many waters cannot quench love, neither can the floods drown it.\"",
+      "text": "He is interred there in a stone replica of a galley ship, and the wall on which the ship sits is inscribed with the verse: \"Many waters cannot quench love, neither can the floods drown it.\"",
       "claims": [
        "c65",
-       "c64"
+       "c64",
+       "c-fix-7",
+       "c-fix-8"
       ]
      }
     ]
@@ -1556,9 +1558,9 @@
   },
   {
    "id": "c-fix-3",
-   "text": "לפי באדנוק עמד איזידור על כך שאידה תעלה לסירה השנייה מן הסוף.",
+   "text": "לפי באדנוק עמד איזידור על כך שאידה תעלה לסירה השנייה מן הסוף שהורדה מהצד שבו עמדו.",
    "source": "src6",
-   "quote": "your Father insisted that your Mother enter the second from the last boat",
+   "quote": "your Father insisted that your Mother enter the second from the last boat that was being launched from the side they were on.",
    "locator": "Badenoch letter",
    "status": "confirmed"
   },
@@ -1584,6 +1586,22 @@
    "source": "src6",
    "quote": "after some of the furor about the accident had died down, Ellen Bird went to the apartment of Sara Straus, the Strauses oldest daughter, and offered to return the coat.",
    "locator": "fur coat section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "הכתובת נמצאת על הקיר שעליו ניצבת ספינת האבן.",
+   "source": "src6",
+   "quote": "There is an inscription on the wall upon which the galley ship sits.",
+   "locator": "burial section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "איזידור קבור בתוך דגם אבן של ספינת משוטים.",
+   "source": "src6",
+   "quote": "he is interred in a stone replica of a galley ship",
+   "locator": "burial section",
    "status": "confirmed"
   }
  ],
@@ -1711,7 +1729,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 91,
+   "confirmed": 93,
    "w1_fixed": 8
   },
   "w1": {

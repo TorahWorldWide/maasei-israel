@@ -501,12 +501,6 @@
       ]
      },
      {
-      "text": "בריאיון לרשת הטלוויזיה האמריקאית פי-בי-אס אמר אלכסנדר שלאסירים לא הייתה הוכחה שהסוהר נאצי.",
-      "claims": [
-       "c49"
-      ]
-     },
-     {
       "text": "סוזמן איימה על שר המשפטים שתפרסם את עניין הסוהר, סיפרה בתה.",
       "claims": [
        "c50"
@@ -519,7 +513,7 @@
       ]
      },
      {
-      "text": "אלכסנדר כתב שהביקור היה אחראי ישירות להעברת הסוהר, בסופו של דבר, לכלא בלוויל.",
+      "text": "אלכסנדר כתב שהביקור, והדיווח לסוזמן על התעללות הסוהר באסירים, היו אחראים ישירות להעברתו, בסופו של דבר, לכלא בלוויל.",
       "claims": [
        "c52"
       ]
@@ -533,7 +527,7 @@
       ]
      },
      {
-      "text": "סוזמן ציינה בהקדמה לדו\"ח של אלכסנדר על הכלא שהביקור ב-1967 נחשב למפנה לטובה ביחס לאסירים הפוליטיים.",
+      "text": "סוזמן ציינה בהקדמה לדו\"ח של אלכסנדר על הכלא שלפי דבריו, הביקור ב-1967 נחשב למפנה לטובה ביחס לאסירים הפוליטיים.",
       "claims": [
        "c54"
       ]
@@ -1210,14 +1204,6 @@
    "status": "confirmed"
   },
   {
-   "id": "c49",
-   "text": "אלכסנדר אמר שלא הייתה להם הוכחה שהסוהר נאצי.",
-   "source": "src16",
-   "quote": "And I said, 'No, but we can't. We have got no proof that this fellow is a Nazi.'",
-   "locator": "interview",
-   "status": "confirmed"
-  },
-  {
    "id": "c50",
    "text": "סוזמן איימה על שר המשפטים בפרסום על הסוהר.",
    "source": "src3",
@@ -1235,9 +1221,9 @@
   },
   {
    "id": "c52",
-   "text": "אלכסנדר כתב שהביקור הביא ישירות להעברת הסוהר לכלא בלוויל.",
+   "text": "אלכסנדר כתב שהביקור והדיווח לסוזמן על ההתעללות הביאו ישירות להעברת הסוהר לכלא בלוויל.",
    "source": "src12",
-   "quote": "directly responsible for the eventual transfer of this person to another prison (Bellville)",
+   "quote": "the visit itself and the reporting of this particularly contemptible form of persecution to her were directly responsible for the eventual transfer of this person to another prison (Bellville)",
    "locator": "Alexander's dossier, pp. 41-42",
    "status": "confirmed"
   },
@@ -1251,9 +1237,9 @@
   },
   {
    "id": "c54",
-   "text": "ביקורה ב-1967 נחשב למפנה ביחס לאסירים הפוליטיים.",
+   "text": "לפי אלכסנדר, כותבת סוזמן, ביקורה ב-1967 נחשב למפנה ביחס לאסירים הפוליטיים.",
    "source": "src12",
-   "quote": "my first visit in 1967 was considered to be the turning point in improved treatment of the political prisoners",
+   "quote": "He states that my first visit in 1967 was considered to be the turning point in improved treatment of the political prisoners",
    "locator": "Foreword, p. 5",
    "status": "confirmed"
   },
@@ -1638,7 +1624,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 79,
+   "confirmed": 78,
    "w1_fixed": 5
   },
   "w1": {

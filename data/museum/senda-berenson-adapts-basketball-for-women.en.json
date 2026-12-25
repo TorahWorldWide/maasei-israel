@@ -41,7 +41,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The game",
@@ -700,7 +702,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1738,7 +1742,26 @@
    "date": "1985-04-15"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sfXeZ501TAc",
+   "youtube_id": "sfXeZ501TAc",
+   "source_page": "https://www.youtube.com/watch?v=sfXeZ501TAc",
+   "source_name": "OfficialHoophall",
+   "credit": "OfficialHoophall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video from the official channel of the Basketball Hall of Fame: the speech at the enshrinement of Senda Berenson Abbott.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

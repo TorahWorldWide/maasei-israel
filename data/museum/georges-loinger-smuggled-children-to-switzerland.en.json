@@ -163,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -351,7 +353,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -453,7 +457,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -646,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +726,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1723,6 +1734,118 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Loinger%20par%20Claude%20Truong-Ngoc%20octobre%202014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges_Loinger_par_Claude_Truong-Ngoc_octobre_2014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo Claude TRUONG-NGOC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-24",
+   "width": 3194,
+   "height": 4791,
+   "caption": "Georges Loinger, photographed in October 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gare%20SNCF%2C%20Annemasse%2C%20France.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gare_SNCF,_Annemasse,_France.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yann Forget",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014",
+   "width": 3362,
+   "height": 1884,
+   "caption": "Main entrance of the railway station in Annemasse, France"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mairie%20Annemasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mairie_Annemasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludovic Péron",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-19",
+   "width": 6048,
+   "height": 4032,
+   "caption": "The town hall of Annemasse"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exodus%201947%20after%20British%20takeover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exodus_1947_after_British_takeover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Scherschel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947-03-22",
+   "width": 2813,
+   "height": 2101,
+   "caption": "The Exodus after the British takeover, with a banner reading HAGANAH Ship EXODUS 1947"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exodus%201947%20ship.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exodus_1947_ship.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "self-scanned from collection of uploader, JGHowes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 531,
+   "height": 357,
+   "caption": "The Exodus arriving at Haifa with 4,515 Jewish refugees, July 20, 1947"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20et%20Flore%20Loinger%20tombe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges_et_Flore_Loinger_tombe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ManoSolo13241324",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-12-17",
+   "width": 3072,
+   "height": 4080,
+   "caption": "The grave of Georges and Flore Loinger in Montparnasse Cemetery"
   }
  ],
  "check": {

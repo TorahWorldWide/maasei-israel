@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולדה",
@@ -235,7 +237,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -309,7 +314,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -403,7 +411,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -643,7 +653,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -725,7 +737,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1630,7 +1645,156 @@
    "date": "2026-02-08"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SchwesterSelma1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SchwesterSelma1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo Meyerowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1968",
+   "width": 650,
+   "height": 1106,
+   "caption": "האחות זלמה, 1968"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ShaareZedek.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ShaareZedek.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1901",
+   "width": 2250,
+   "height": 1594,
+   "caption": "בניית בית החולים שערי צדק ברחוב יפו בירושלים, בערך 1901"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%D7%99%D7%9F%20%D7%91%D7%99%D7%AA%20%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D%20%D7%A9%D7%A2%D7%A8%D7%99%20%D7%A6%D7%93%D7%A7.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%91%D7%99%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D_%D7%A9%D7%A2%D7%A8%D7%99_%D7%A6%D7%93%D7%A7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "שירי1989",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-12",
+   "width": 5184,
+   "height": 3456,
+   "caption": "בניין בית החולים שערי צדק הישן בירושלים, 2013"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%A2%D7%A8%D7%99%20%D7%A6%D7%93%D7%A7%20%D7%91%D7%91%D7%95%D7%A7%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%A2%D7%A8%D7%99_%D7%A6%D7%93%D7%A7_%D7%91%D7%91%D7%95%D7%A7%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "הסבתא",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-18",
+   "width": 3264,
+   "height": 2140,
+   "caption": "בניין שערי צדק הישן בבוקר, 2016"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Moshe%20Wallach%20at%20Shaare%20Zedek%20Hospital.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Moshe_Wallach_at_Shaare_Zedek_Hospital.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1954",
+   "width": 322,
+   "height": 322,
+   "caption": "ד\"ר משה וולך, מייסד בית החולים שערי צדק"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron%20Lung%20%28061%29%20%287184148409%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(061)_(7184148409).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The U.S. Food and Drug Administration",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2012-02-27",
+   "width": 7200,
+   "height": 5400,
+   "caption": "ריאת ברזל בחדר בבית חולים"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A8%D7%97%D7%95%D7%91%20%D7%94%D7%90%D7%97%D7%95%D7%AA%20%D7%96%D7%9C%D7%9E%D7%94%20%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%2C%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2C%202014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%97%D7%95%D7%91_%D7%94%D7%90%D7%97%D7%95%D7%AA_%D7%96%D7%9C%D7%9E%D7%94_,_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D,_%D7%99%D7%A9%D7%A8%D7%90%D7%9C,_2014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michalbergman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-01-28",
+   "width": 960,
+   "height": 720,
+   "caption": "שלט רחוב האחות זלמה בירושלים, 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ShwesterSelma.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ShwesterSelma.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gilabrand",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2018-04-05",
+   "width": 3120,
+   "height": 4160,
+   "caption": "קברה של האחות זלמה בהר המנוחות, בחלקת יקירי ירושלים"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

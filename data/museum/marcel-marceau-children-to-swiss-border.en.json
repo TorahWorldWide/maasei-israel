@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -537,7 +539,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -592,7 +596,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -647,7 +660,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m13",
+    "m14"
    ]
   },
   {
@@ -696,7 +712,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1582,6 +1600,265 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marceau%20Harcourt%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marceau_Harcourt_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Harcourt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1946",
+   "width": 476,
+   "height": 650,
+   "caption": "Marcel Marceau in a studio photo, 1946"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20-%201974.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_-_1974.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "press photo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1974",
+   "width": 800,
+   "height": 1078,
+   "caption": "Marcel Marceau in a publicity photo for an appearance in Seattle, 1974"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20-%201971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_-_1971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1971",
+   "width": 800,
+   "height": 1193,
+   "caption": "Marcel Marceau in a publicity photo, 1971"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20by%20Annemarie%20Heinrich%2C%201954.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_by_Annemarie_Heinrich,_1954.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Annemarie Heinrich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1954",
+   "width": 846,
+   "height": 1200,
+   "caption": "Portrait of Marcel Marceau by Annemarie Heinrich, 1954"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Geburtshaus%20Marcel%20Marceau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Geburtshaus_Marcel_Marceau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Katanga",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-11-22",
+   "width": 2999,
+   "height": 3675,
+   "caption": "The house where Marcel Marceau was born, Petite rue des Magasins, Strasbourg"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carters%20with%20Marcel%20Marceau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carters_with_Marcel_Marceau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "White House photo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977",
+   "width": 2481,
+   "height": 1725,
+   "caption": "President Jimmy Carter, Rosalynn and Amy Carter with Marcel Marceau, June 16, 1977"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%201968%20in%20Erkel%20Theathre.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_1968_in_Erkel_Theathre.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eifert János http://www.eifert.hu/blog/",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968",
+   "width": 760,
+   "height": 1061,
+   "caption": "Marcel Marceau at the Erkel Theatre in Hungary, 1968"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20%28mimespeler%29%20op%20Schiphol%2C%20een%20der%20expressies%20van%20Marcel%2C%20Bestanddeelnr%20917-2454.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_(mimespeler)_op_Schiphol,_een_der_expressies_van_Marcel,_Bestanddeelnr_917-2454.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack de Nijs for Anefo / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964-12-15",
+   "width": 2578,
+   "height": 2461,
+   "caption": "Marcel Marceau showing one of his expressions at Schiphol, December 15, 1964"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20op%20Centraal%20Station%20voor%20optreden%20in%20Nederland%2C%20Bestanddeelnr%20914-0794.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_op_Centraal_Station_voor_optreden_in_Nederland,_Bestanddeelnr_914-0794.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harry Pot for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1962-06-29",
+   "width": 2406,
+   "height": 3648,
+   "caption": "Marcel Marceau at Central Station before a performance in the Netherlands, June 29, 1962"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20Marcel%20Marceau%20te%20Amsterdam%2C%20Bestanddeelnr%20911-2514.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_Marcel_Marceau_te_Amsterdam,_Bestanddeelnr_911-2514.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wim van Rossem for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1960-05-12",
+   "width": 4343,
+   "height": 3304,
+   "caption": "Marcel Marceau arrives in Amsterdam, May 12, 1960"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20in%20Berlin%201995.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_in_Berlin_1995.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brücke-Osteuropa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1995",
+   "width": 2969,
+   "height": 2597,
+   "caption": "Marcel Marceau in Berlin, 1995"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20%2846604499204%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_(46604499204).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2000",
+   "width": 675,
+   "height": 1024,
+   "caption": "Marcel Marceau at the National Press Club in Washington, 2000"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20in%20Dresden%202004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_in_Dresden_2004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brücke-Osteuropa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2004-07-18",
+   "width": 814,
+   "height": 1039,
+   "caption": "Marcel Marceau in Dresden, July 18, 2004"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20tombe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_tombe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ManoSolo13241324",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-30",
+   "width": 3120,
+   "height": 4160,
+   "caption": "The tomb of Marcel Marceau in Père Lachaise Cemetery, Paris"
   }
  ],
  "check": {

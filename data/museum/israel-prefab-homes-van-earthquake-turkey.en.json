@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The earthquake",
@@ -178,7 +180,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -617,7 +625,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -1557,7 +1567,121 @@
    "date": "2011-11-22"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collapsed%20structures%20and%20debris%20in%20Van%2C%20Turkey.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collapsed_structures_and_debris_in_Van,_Turkey.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IHH Humanitarian Relief Foundation",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-10-28",
+   "width": 1000,
+   "height": 665,
+   "caption": "Collapsed structures and debris in Van almost a week after the earthquake, 2011"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKUT%202011%20Van-4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AKUT_2011_Van-4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AKUT Search and Rescue Association",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-25",
+   "width": 4000,
+   "height": 3000,
+   "caption": "AKUT search and rescue team at work after the Van earthquake, 2011"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20EQ%20intensity%20USGS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Van_EQ_intensity_USGS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USGS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011-10-23",
+   "width": 612,
+   "height": 719,
+   "caption": "USGS shake map of the Van earthquake in eastern Turkey, 23 October 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20earthquake%20damage%204560.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Van_earthquake_damage_4560.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dosseman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-09-14",
+   "width": 4928,
+   "height": 3280,
+   "caption": "A ruined mosque and rubble in Van, about a year after the 2011 earthquake"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20earthquake%20damage%204553.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Van_earthquake_damage_4553.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dosseman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-09-14",
+   "width": 4928,
+   "height": 3280,
+   "caption": "An empty lot in Van where a seven-storey building stood, about a year after the quake"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mersin%20port%20August%202006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mersin_port_August_2006.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Niels Johannes",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006",
+   "width": 2048,
+   "height": 1360,
+   "caption": "The port of Mersin, Turkey, in 2006"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

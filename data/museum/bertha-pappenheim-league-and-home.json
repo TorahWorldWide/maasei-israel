@@ -180,7 +180,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -230,7 +234,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -280,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -688,7 +696,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -732,7 +742,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1643,6 +1656,154 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pappenheim%201882.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pappenheim_1882.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1882",
+   "width": 546,
+   "height": 1028,
+   "caption": "ברטה פפנהיים בגיל 22, 1882"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glikl%20Pappenheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Glikl_Pappenheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leopold Pilichowski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1950",
+   "width": 481,
+   "height": 602,
+   "caption": "ברטה פפנהיים בתלבושת של גליקל, ציור של לאופולד פילכובסקי"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Outdoor%20group%20portrait%20of%20the%20women%20on%20the%20first%20board%20of%20the%20Weibliche%20Fuersorge%20%28Care%20for%20Women%20Society%29%3B%20Frankfurt%20am%20Main%20%283507968224%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Outdoor_group_portrait_of_the_women_on_the_first_board_of_the_Weibliche_Fuersorge_(Care_for_Women_Society);_Frankfurt_am_Main_(3507968224).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-05-05",
+   "width": 699,
+   "height": 494,
+   "caption": "הוועד הראשון של האגודה לדאגה לנשים, שייסדה פפנהיים בשנת 1902"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperschwelle%20vor%20dem%20Bertha-Pappenheim%20Haus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperschwelle_vor_dem_Bertha-Pappenheim_Haus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frankwolf59",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-03-04",
+   "width": 2048,
+   "height": 280,
+   "caption": "סף זיכרון מול בית פפנהיים בנוי איזנבורג לנשים ולילדים שגורשו ונרצחו"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pappenheim%20Lage%2085.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pappenheim_Lage_85.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bertha Pappenheim / Sara Rabinowitsch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2230,
+   "height": 3255,
+   "caption": "עמוד ממסמך היסטורי מאת ברטה פפנהיים ושרה רבינוביץ'"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20for%20Bertha%20Pappenheim%2C%20Liechtensteinstra%C3%9Fe%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_for_Bertha_Pappenheim,_Liechtensteinstra%C3%9Fe_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herzi Pinki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-19",
+   "width": 3532,
+   "height": 2848,
+   "caption": "לוח זיכרון לברטה פפנהיים על הבית בווינה שבו גרה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurt%2C%20J%C3%BCdischer%20Friedhof%20Rat%20Beil%20Stra%C3%9Fe%2C%20Grab%20Bertha%20Pappenheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_J%C3%BCdischer_Friedhof_Rat_Beil_Stra%C3%9Fe,_Grab_Bertha_Pappenheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karsten Ratzke",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-03-14",
+   "width": 4928,
+   "height": 3264,
+   "caption": "קברה של ברטה פפנהיים בבית העלמין היהודי ברחוב רט בייל בפרנקפורט"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bertha-Pappenheim-Platz%20in%20Frankfurt%20am%20Main-Innenstadt%202024-10-02%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bertha-Pappenheim-Platz_in_Frankfurt_am_Main-Innenstadt_2024-10-02_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leonhard Lenz",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-10-02",
+   "width": 8368,
+   "height": 5584,
+   "caption": "כיכר ברטה פפנהיים במרכז פרנקפורט, 2024"
   }
  ],
  "check": {

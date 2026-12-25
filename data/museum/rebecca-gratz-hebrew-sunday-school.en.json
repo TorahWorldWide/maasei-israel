@@ -158,7 +158,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -521,7 +524,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -647,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -706,7 +713,13 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
    ]
   }
  ],
@@ -1597,6 +1610,186 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Sully%20-%20Rebecca%20Gratz%20-%20L.2016.30%20-%20Princeton%20University%20Art%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thomas_Sully_-_Rebecca_Gratz_-_L.2016.30_-_Princeton_University_Art_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Sully",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1831",
+   "width": 2646,
+   "height": 3202,
+   "caption": "Rebecca Gratz, painted by Thomas Sully, 1831"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20Gratz%2C%20three-quarter%20length%20studio%20portrait%2C%20seated%2C%20facing%20front%29%20-%20photographed%20by%20Broadbent%20%26%20Co.%20814%20Chesnut%20St.%20Pha%20LCCN2004672478.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rebecca_Gratz,_three-quarter_length_studio_portrait,_seated,_facing_front)_-_photographed_by_Broadbent_%26_Co._814_Chesnut_St._Pha_LCCN2004672478.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1853",
+   "width": 5780,
+   "height": 7061,
+   "caption": "Rebecca Gratz in a seated studio portrait, 1853"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20Gratz%20Thomas%20Sully%20%28page%20198%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rebecca_Gratz_Thomas_Sully_(page_198_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive identifier: portraitsofjewsb1927lond",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 728,
+   "height": 873,
+   "caption": "Rebecca Gratz in another portrait by Thomas Sully"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebecca%20Gratz%20-%20Edward%20Greene%20Malbone%20%28page%20206%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rebecca_Gratz_-_Edward_Greene_Malbone_(page_206_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "b. 1878 Ruel P. (Ruel Pardee) Tolman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 428,
+   "height": 511,
+   "caption": "Rebecca Gratz in a miniature by Edward Greene Malbone"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Address%20by%20Reverend%20S.%20Morais%20on%20the%20life%20and%20character%20of%20Rebecca%20Gratz%2C%201869%20-%20DPLA%20-%20300c8fc089af65d7f526e5bf74edf773%20%28page%203%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Address_by_Reverend_S._Morais_on_the_life_and_character_of_Rebecca_Gratz,_1869_-_DPLA_-_300c8fc089af65d7f526e5bf74edf773_(page_3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hebrew Sunday School Society of Philadelphia (Pa.) Records",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1869",
+   "width": 1959,
+   "height": 3063,
+   "caption": "Address by Reverend S. Morais on the life and character of Rebecca Gratz, 1869"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Book%204th%20Minutes%20and%20Reports%20of%20Meetings%20held%20by%20the%20Board%20of%20Managers%20of%20the%20Hebrew%20Sunday%20School%20Society%20of%20Philadelphia%20Beginning%20June%2012th%201894%2C%22%201894-1899%20-%20DPLA%20-%201e6a9ca90218f0b31381ceb59cf02449%20%28page%20114%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Book_4th_Minutes_and_Reports_of_Meetings_held_by_the_Board_of_Managers_of_the_Hebrew_Sunday_School_Society_of_Philadelphia_Beginning_June_12th_1894,%22_1894-1899_-_DPLA_-_1e6a9ca90218f0b31381ceb59cf02449_(page_114).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hebrew Sunday School Society of Philadelphia (Pa.) Records",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1894",
+   "width": 3253,
+   "height": 4068,
+   "caption": "Minutes book of the Hebrew Sunday School Society board, 1894 to 1899"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20-%20Mikveh%20Israel%20Cemetery%20-%2011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2024_-_Mikveh_Israel_Cemetery_-_11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This picture has been taken by Oleg Yunakov . Contact e-mail: yunakov gmail.com . Image can be used in accordance with the terms of the СС-BY-SA license. Other ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-22",
+   "width": 4284,
+   "height": 5712,
+   "caption": "Historical marker at Mikveh Israel Cemetery, Philadelphia, naming the Gratz family"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JPG%20digitool%20128343%20Old%20graveyard.%20N.S.%20Spruce%20bet%208th%20%26%209th.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JPG_digitool_128343_Old_graveyard._N.S._Spruce_bet_8th_%26_9th.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wilson, G. Mark (George Mark), 1879-1925, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1923-01-01",
+   "width": 600,
+   "height": 506,
+   "caption": "The front gate of Mikveh Israel Cemetery in Philadelphia, 1923"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikveh%20Israel%20Cemetery%20831%20Spruce%20St%20Philadelphia%20PA%20%28DSC%203453%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mikveh_Israel_Cemetery_831_Spruce_St_Philadelphia_PA_(DSC_3453).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nick-philly",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-11-15",
+   "width": 3000,
+   "height": 2000,
+   "caption": "Mikveh Israel Cemetery seen through its gate, Philadelphia"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Cogniet%20-%20Rebecca%20and%20Brian%20de%20Bois-Guilbert%20WLC%20WLC%20P279.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leon_Cogniet_-_Rebecca_and_Brian_de_Bois-Guilbert_WLC_WLC_P279.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Cogniet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1828",
+   "width": 840,
+   "height": 647,
+   "caption": "Rebecca and Brian de Bois-Guilbert, painting by Léon Cogniet, 1828"
   }
  ],
  "check": {

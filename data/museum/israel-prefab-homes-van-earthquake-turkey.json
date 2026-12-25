@@ -1,0 +1,1590 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "israel-prefab-homes-van-earthquake-turkey",
+ "deed": "אחרי רעידת האדמה במחוז ואן ב-2011 שלחה מערכת הביטחון של ישראל לטורקיה, לבקשתה, בתים טרומיים, מעילים ושמיכות, במטוס ובספינה.",
+ "canonical_type": "rescue-operation",
+ "year": "2011",
+ "title": "ישראל שלחה בתים טרומיים לנפגעי רעידת האדמה בוואן שבטורקיה ב-2011",
+ "trailer": [
+  {
+   "text": "אחרי רעידת האדמה במחוז ואן שבטורקיה, באוקטובר 2011, שלח משרד הביטחון של ישראל לנפגעים בתים טרומיים, מעילים ושמיכות, במטוס ובספינה.",
+   "claims": [
+    "c1",
+    "c4",
+    "c38",
+    "c43",
+    "c63",
+    "c67"
+   ]
+  },
+  {
+   "text": "טורקיה ביקשה מישראל את המבנים בזמן מחלוקת מדינית בין שתי המדינות.",
+   "claims": [
+    "c25",
+    "c13"
+   ]
+  },
+  {
+   "text": "פועל בניין בוואן סיפר שאין להם אוהלים ושכולם חיים בחוץ.",
+   "claims": [
+    "c24"
+   ]
+  },
+  {
+   "text": "במשרד הביטחון הכינו את הסיוע והוציאו אותו לדרך בתוך כיממה.",
+   "claims": [
+    "c35"
+   ]
+  },
+  {
+   "text": "לפי ויינט, משלחת ישראלית לא הייתה בטיסות, מלבד צוות המטוס עצמו.",
+   "claims": [
+    "c49"
+   ]
+  },
+  {
+   "text": "בנובמבר נפרקו מהספינה בתים ניידים שהספיקו למגורים של 1,000 בני אדם, לפי הג'רוזלם פוסט.",
+   "claims": [
+    "c67",
+    "c68"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "רעידת האדמה",
+   "value": "23 באוקטובר 2011, מחוז ואן בטורקיה",
+   "claims": [
+    "c1",
+    "c4"
+   ]
+  },
+  {
+   "label": "מי שלח",
+   "value": "משרד הביטחון של ישראל",
+   "claims": [
+    "c35",
+    "c38"
+   ]
+  },
+  {
+   "label": "מה ביקשה טורקיה",
+   "value": "מבנים יבילים",
+   "claims": [
+    "c25"
+   ]
+  },
+  {
+   "label": "במטוס הראשון",
+   "value": "בתים ניידים, 2,000 מעילים, 2,000 שמיכות ו-100 מזרנים מתנפחים",
+   "claims": [
+    "c43",
+    "c40"
+   ]
+  },
+  {
+   "label": "הספינה",
+   "value": "פרקה סיוע בנמל מרסין ב-18 בנובמבר 2011",
+   "claims": [
+    "c67"
+   ]
+  },
+  {
+   "label": "לפי שגרירות ישראל",
+   "value": "יותר מ-50 בתים טרומיים ועשרות מכולות, נכון לנובמבר 2011",
+   "claims": [
+    "c70"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "23 באוקטובר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-23 באוקטובר 2011 פגעה בטורקיה רעידת אדמה קשה.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "הג'רוזלם פוסט דיווח על עוצמה של 7.2.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "לפי הדיווחים הראשוניים היא הורגשה באזורים נרחבים, וככל הנראה הרגה עשרות בני אדם.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "ערוץ 7 כתב על מחוז ואן ההרוס.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הרמטכ\"ל בני גנץ הנחה את צה\"ל להיערך לאפשרות של שליחת משלחת הצלה וחילוץ.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "אם הדרג המדיני יאשר, נמסר אז, פיקוד העורף יהיה ערוך מיד להוצאת הצוותים.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "שגרירות ישראל באנקרה כבר פנתה בעניין לרשויות בטורקיה.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "השר להגנת העורף, מתן וילנאי, פנה גם הוא לטורקים והציע את עזרת ישראל.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "וילנאי שוחח עם אלוף פיקוד העורף, אייל אייזנברג, על היערכות צה\"ל ליציאת משלחת סיוע.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "שר החוץ אביגדור ליברמן הורה להציע לטורקים סיוע מיידי.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחרי שהטורקים קיבלו את ההצעה הורה שר הביטחון, אהוד ברק, למערכת הביטחון הישראלית לשלוח לטורקיה משלחת סיוע מיוחדת.",
+      "claims": [
+       "c11",
+       "c12"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "מחלוקת בין שתי מדינות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ההצעה הגיעה בזמן מחלוקת מדינית בין ישראל לטורקיה.",
+      "claims": [
+       "c13",
+       "c14"
+      ]
+     },
+     {
+      "text": "תשעה טורקים נהרגו לפני כן על סיפון ספינת פעילים שניסתה לפרוץ את הסגר הישראלי על עזה.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "ליברמן אמר שישראל מפרידה לחלוטין בין הסיוע ההומניטרי לבין המחלוקת.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בדצמבר 2010 שלחה ממשלת טורקיה כבאים לעזור לישראל לבלום שריפה קטלנית ביער הכרמל.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "ברעידת האדמה באיזמיט ב-1999 חילץ צוות של צה\"ל 12 ניצולים.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "באותה שנה טיפלו בבית חולים שדה של צה\"ל בטורקיה ב-1,200 פצועים.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחרי הרעש ב-2011 שוחח ראש הממשלה בנימין נתניהו עם עמיתו הטורקי והביע את תנחומיו.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "הנשיא שמעון פרס שוחח עם נשיא טורקיה, עבדוללה גול, והביע גם הוא תנחומים.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "אין לנו אוהלים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי ויינט, טורקיה דחתה תחילה כל סיוע זר, גם עזרה מישראל.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "סגן ראש ממשלת טורקיה, בולנט ארינץ', הכחיש שאנקרה סירבה להצעת סיוע מישראל.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ביום שלישי, 25 באוקטובר, ביקשה טורקיה מישראל סיוע לנפגעי הרעש.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "באותו יום עלה מניין ההרוגים הרשמי ל-432.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "פועל בניין בוואן סיפר שאין להם אוהלים ושכולם חיים בחוץ.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "משרד החוץ הטורקי הגיש למשרד החוץ בירושלים בקשה רשמית למבנים יבילים.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ישראל לא הייתה היחידה שהתבקשה לעזור.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     },
+     {
+      "text": "לפי גלובס, אנקרה פנתה לישראל ולעוד 30 מדינות.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "הדיילי סבאח דיווח שטורקיה ביקשה בתים טרומיים ואוהלים מיותר מ-30 מדינות.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "צוות לאיתור בתים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אהוד ברק הקים צוות בראשות ראש אגף המבצעים במשרד הביטחון.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "מטרת הצוות הייתה לאתר מבנים יבילים רבים ולהטיס אותם לטורקיה עוד באותו לילה.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "לפי אותו דיווח, מטוס תובלה אזרחי ראשון היה אמור לצאת עם המבנים למחרת.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "משרד החוץ הודיע שהסיוע יתמקד במבנים זמניים שדרושים לשיקום אנשים שחולצו.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "התוכנית שפרסם המשרד כללה גם מבנים חיוניים לבית חולים שדה.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במשרד הביטחון בחרו במבנים קשיחים, שמתאימים למגורים לזמן ממושך.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "היו בהם תשתיות מים וחשמל.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "הבתים הורכבו עוד בישראל, כדי שאפשר יהיה להשתמש בהם מיד אחרי הפריקה.",
+      "claims": [
+       "c34"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "כיממה עד ההמראה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "במשרד הביטחון הכינו את הסיוע והוציאו אותו לטורקיה בתוך כיממה.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "את הבתים ואת שאר הציוד נועד להעביר לאנקרה מטוס בואינג 747 של אל על.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "הג'מבו היה המטוס הגדול ביותר שאפשר היה להשיג בזמן כל כך קצר, אמר גורם שצוטט בויינט.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "לפי ערוץ 7, משרד הביטחון חכר את המטוס, והוא היה עמוס באספקה.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "תצלום שפרסם משרד החוץ מראה בית טרומי מועמס על מטוס בנמל התעופה בן גוריון, לפני היציאה לטורקיה.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "הדיווחים חלוקים כמה בתים היו במטוס הראשון, והמספרים נעים בין חמישה לשבעה.",
+      "claims": [
+       "c40",
+       "c4",
+       "c41"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הלילות באזור האסון היו קרים מאוד.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "בגלל הקור צוידו במטוס גם שמיכות ומעילים, הסביר גורם ישראלי.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "במשלוח היו 2,000 מעילי פליז, 2,000 שמיכות פליז ו-100 מזרנים מתנפחים.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "גורם ישראלי אמר לויינט שהאירוע הזה הוא מעבר לפוליטיקה, מפני שיש שם בני אדם שזקוקים לעזרה.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "רק צוות המטוס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הטורקים לא ביקשו סיוע בכוח אדם, נכון ל-25 באוקטובר.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "לפי ויינט, טורקיה אמרה שאינה מעוניינת לקבל מישראל אנשי רפואה או אנשי חיפוש והצלה.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "לפי גלובס, היא התעניינה בעיקר בבתים ובמבנים ניידים.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "גלובס כתב שסיוע רחב היקף של פיקוד העורף, שישראל מציעה בדרך כלל במצבים דומים בעולם, לא נשלח בשלב הזה.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "משלחת ישראלית לא הייתה בטיסות, מלבד צוות המטוס עצמו, דיווח ויינט ב-28 באוקטובר.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באתר צה\"ל מתוארת הפעולה אחרת.",
+      "claims": [
+       "c50",
+       "c49"
+      ]
+     },
+     {
+      "text": "לפי האתר, צה\"ל התמקד בטיפול באנשים שחולצו או פונו.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "האתר מזכיר מבנים זמניים ששימשו מרכזי שיקום ובתי חולים שדה.",
+      "claims": [
+       "c51"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "מאנקרה במשאיות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הסיוע הישראלי הגיע לאנקרה ב-27 באוקטובר, לפי העיתון הטורקי דוניה.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "בתצלום מנמל התעופה של אנקרה נראה בית טרומי נפרק ממטוס מטען ישראלי.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "משם היה הסיוע אמור להמשיך לוואן במשאיות גרר.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "הבתים נועדו להישאר בטורקיה ולא לחזור לישראל.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "דובר משרד החוץ הטורקי, סלצ'וק אונאל, הודה במסיבת עיתונאים לישראל ולמדינות נוספות ששלחו סיוע.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "טורקיה הבהירה שהציפיות הבסיסיות שלה בעניין היחסים בין המדינות נשארו כשהיו.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "גורם ישראלי אמר שכאשר מדינה נמצאת במצוקה נכון לעזור לה ולשים דברים בצד לרגע.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "ספינה בדרך",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-28 באוקטובר דיווח ויינט שמשרד הביטחון ממשיך במבצע הסיוע לאלפי ניצולים.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "מניין ההרוגים עמד אז על 570, ומניין הפצועים על 2,555.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "תוכננו לפחות שתי טיסות מטען נוספות, עם לפחות שבעה בתים ניידים וסיוע נוסף שביקשה טורקיה.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במקביל התארגנו בישראל להשיט כמה מאות מכולות בספינה.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "האינטרנשיונל ביזנס טיימס דיווח שמכינים את הספינה כדי לספק מאות מבנים נוספים, אם יידרש.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "את הספינה ארגן משרד הביטחון, והיא נשאה בתים ניידים.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "הסיוע נשלח לבקשת הממשלה באנקרה.",
+      "claims": [
+       "c64"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "שלג באזור הרעש",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פחות משלושה שבועות אחרי הרעש הראשון פגעה מדרום לעיר ואן רעידת אדמה שנייה, בעוצמה 5.7.",
+      "claims": [
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "עם ירידת הטמפרטורות בחורף נעשה חוסר הבית לבעיה חמורה באזור הרעש.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "בנובמבר התחיל לרדת שם שלג כבד.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "ב-18 בנובמבר נפרק הסיוע מהספינה בנמל מרסין שבדרום טורקיה.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "הבתים הניידים שהביאה הספיקו למגורים של 1,000 בני אדם, לפי הג'רוזלם פוסט.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "שגרירות ישראל מסרה שהיא מוכנה להעביר סיוע נוסף.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "השגרירות מנתה בנובמבר 2011 יותר מ-50 בתים טרומיים ועשרות מכולות.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "האם צה\"ל טיפל בנפגעים בטורקיה ב-2011?",
+   "versions": [
+    {
+     "says": "אתר צה\"ל כותב שצה\"ל התמקד בטיפול באנשים שחולצו או פונו, ומזכיר מבנים זמניים ששימשו מרכזי שיקום ובתי חולים שדה.",
+     "claims": [
+      "c50",
+      "c51"
+     ]
+    },
+    {
+     "says": "ויינט דיווח באוקטובר 2011 שטורקיה לא רצתה אנשי רפואה או חילוץ מישראל, ושבטיסות לא הייתה משלחת מלבד צוות המטוס.",
+     "claims": [
+      "c46",
+      "c49"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "כמה בתים היו במטוס הראשון?",
+   "versions": [
+    {
+     "says": "ויינט מנה חמישה מבנים ניידים.",
+     "claims": [
+      "c40"
+     ]
+    },
+    {
+     "says": "ערוץ 7 כתב על שבעה בתים טרומיים.",
+     "claims": [
+      "c4"
+     ]
+    },
+    {
+     "says": "האינטרנשיונל ביזנס טיימס כתב שישה או שבעה.",
+     "claims": [
+      "c41"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "איזה מטוס העביר את הבתים?",
+   "versions": [
+    {
+     "says": "משרד החוץ כתב שמטוסים של חיל האוויר הישראלי מתכוננים להעביר את המבנים.",
+     "claims": [
+      "c71"
+     ]
+    },
+    {
+     "says": "ויינט דיווח על מטוס תובלה אזרחי, ולאחר מכן על בואינג 747 של אל על.",
+     "claims": [
+      "c30",
+      "c36"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "לאן הגיע המשלוח הראשון ב-27 באוקטובר?",
+   "versions": [
+    {
+     "says": "ויינט כתב שהמשלוח הגיע לוואן ביום חמישי.",
+     "claims": [
+      "c72"
+     ]
+    },
+    {
+     "says": "דוניה כתב שהסיוע הגיע באותו יום לאנקרה, ומשם היה אמור לעבור לוואן במשאיות גרר.",
+     "claims": [
+      "c52"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "האם טורקיה דחתה תחילה את העזרה מישראל?",
+   "versions": [
+    {
+     "says": "לפי ויינט, טורקיה דחתה כל סיוע זר, גם מישראל.",
+     "claims": [
+      "c20"
+     ]
+    },
+    {
+     "says": "סגן ראש ממשלת טורקיה, בולנט ארינץ', הכחיש שאנקרה סירבה להצעה מישראל.",
+     "claims": [
+      "c21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "כמה בני אדם נהרגו?",
+   "versions": [
+    {
+     "says": "ויינט דיווח ב-28 באוקטובר על 570 הרוגים.",
+     "claims": [
+      "c59"
+     ]
+    },
+    {
+     "says": "אתר צה\"ל כותב שנהרגו יותר מ-570 בני אדם ושאלפי מבנים נהרסו.",
+     "claims": [
+      "c73"
+     ]
+    },
+    {
+     "says": "הג'רוזלם פוסט כתב 600.",
+     "claims": [
+      "c2"
+     ]
+    },
+    {
+     "says": "ערוץ 7 כתב בימים הראשונים על עד 1,000 הרוגים.",
+     "claims": [
+      "c74"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "question": "האם יצאה לטורקיה משלחת ישראלית?",
+   "versions": [
+    {
+     "says": "משרד החוץ כתב ששר הביטחון הורה לשלוח לטורקיה משלחת סיוע מיוחדת.",
+     "claims": [
+      "c11"
+     ]
+    },
+    {
+     "says": "ויינט כתב ב-26 באוקטובר שחברי המשלחת צפויים להקים למחרת מחנה קרוואנים לניצולים.",
+     "claims": [
+      "c-fix-1"
+     ]
+    },
+    {
+     "says": "ב-28 באוקטובר דיווח ויינט שבטיסות אין משלחת ישראלית, מלבד צוות המטוס עצמו.",
+     "claims": [
+      "c49"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "במקורות שנבדקו לא נמצא מי גר בבתים שנשלחו וכמה זמן.",
+   "claims": [
+    "c54",
+    "c68"
+   ]
+  },
+  {
+   "text": "לא נמצא אישור שהמבנים לבית חולים שדה, שהיו בתוכנית של משרד החוץ, אכן הגיעו לטורקיה.",
+   "claims": [
+    "c32"
+   ]
+  },
+  {
+   "text": "לא נמצא כמה עלה הסיוע שהוציא משרד הביטחון.",
+   "claims": [
+    "c35"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "רעידת אדמה קשה פגעה בטורקיה ב-23 באוקטובר 2011.",
+   "source": "src1",
+   "quote": "a severe earthquake struck Turkey",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "הג'רוזלם פוסט כתב על עוצמה של 7.2 ועל 600 הרוגים.",
+   "source": "src2",
+   "quote": "The area was hit with a 7.2 magnitude quake in late October which killed 600 people",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "הדיווחים הראשוניים דיברו על עשרות הרוגים ככל הנראה.",
+   "source": "src3",
+   "quote": "לפי הדיווחים הראשוניים, הרעש הורגש באזורים נרחבים וככל הנראה גרם למותם של עשרות בני אדם.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "ערוץ 7 דיווח על שבעה בתים טרומיים למחוז ואן ההרוס.",
+   "source": "src4",
+   "quote": "bring seven prefabricated homes to the devastated province of Van",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "הרמטכ\"ל בני גנץ הנחה את צה\"ל להיערך לאפשרות של משלחת הצלה וחילוץ.",
+   "source": "src3",
+   "quote": "הרמטכ\"ל רב-אלוף בני גנץ הנחה את צה\"ל להיערך לאפשרות של הוצאת משלחת הצלה וחילוץ.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "פיקוד העורף היה אמור להיות ערוך מיד להוצאת צוותים, אם הדרג המדיני יאשר.",
+   "source": "src3",
+   "quote": "אם יתקבל אישור של הדרג המדיני, פיקוד העורף יהיה ערוך באופן מידי להוצאת הצוותים.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "שגרירות ישראל באנקרה פנתה לרשויות בטורקיה.",
+   "source": "src3",
+   "quote": "שגרירות ישראל באנקרה כבר פנתה בנושא לרשויות בטורקיה.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "השר מתן וילנאי הציע לטורקים את עזרת ישראל.",
+   "source": "src3",
+   "quote": "גם השר להגנת העורף, מתן וילנאי, פנה אל הטורקים והציע את עזרת ישראל.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "וילנאי שוחח עם אלוף פיקוד העורף על היערכות צה\"ל למשלחת סיוע.",
+   "source": "src3",
+   "quote": "השר שוחח גם עם אלוף פיקוד העורף, אייל אייזנברג, על היערכות צה\"ל ליציאת משלחת סיוע לאזור.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "אביגדור ליברמן הורה להציע לטורקים סיוע מיידי.",
+   "source": "src5",
+   "quote": "הורה ליברמן להציע לטורקים סיוע מיידי.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "אהוד ברק הורה למערכת הביטחון הישראלית לשלוח לטורקיה משלחת סיוע מיוחדת.",
+   "source": "src6",
+   "quote": "Defense Minister, Ehud Barak, ordered the Israeli defense system to send a special aid delegation to Turkey",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ההוראה ניתנה ב-25 באוקטובר, אחרי שהטורקים קיבלו את ההצעה.",
+   "source": "src6",
+   "quote": "on Tuesday (October 25) after the offer was accepted by the Turkish authorities.",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ליברמן אמר שישראל מפרידה לחלוטין בין הסיוע למחלוקת.",
+   "source": "src7",
+   "quote": "We are separating the two things absolutely.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "תשעה טורקים נהרגו על ספינת פעילים שניסתה לפרוץ את הסגר על עזה.",
+   "source": "src7",
+   "quote": "the killing of nine Turks aboard an activist ship that tried to breach its Gaza blockade.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "בדצמבר 2010 שלחה טורקיה כבאים לעזור לישראל בשריפה קטלנית ביער הכרמל.",
+   "source": "src7",
+   "quote": "Turkey's Islamist-rooted government dispatched firefighters to help Israel contain a deadly blaze in its northern Carmel forest in December.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "צוות של צה\"ל חילץ 12 ניצולים ב-1999.",
+   "source": "src1",
+   "quote": "They rescued 12 survivors",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "בית חולים שדה של צה\"ל טיפל ב-1,200 פצועים ב-1999.",
+   "source": "src1",
+   "quote": "organized a field hospital where they treated 1,200 wounded people",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "בנימין נתניהו הביע תנחומים בשיחה עם עמיתו הטורקי.",
+   "source": "src6",
+   "quote": "Prime Minister Benyamin Netanyahu spoke with his Turkish counterpart expressing his condolences",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "שמעון פרס הביע תנחומים בשיחה עם נשיא טורקיה, עבדוללה גול.",
+   "source": "src6",
+   "quote": "Israeli President, Shimon Peres, spoke with Abdullah Gul, his Turkish counterpart, expressing his condolences",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "לפי ויינט, טורקיה דחתה תחילה כל סיוע זר, גם מישראל.",
+   "source": "src5",
+   "quote": "דחתה טורקיה כל סיוע זר, לרבות עזרה מישראל.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "בולנט ארינץ' הכחיש שאנקרה סירבה להצעת סיוע מישראל.",
+   "source": "src8",
+   "quote": "Turkey's Deputy Prime Minister Bülent Arınç denied on Monday that Ankara had declined an offer of aid from Israel.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "טורקיה ביקשה מישראל סיוע לנפגעי הרעש ביום שלישי.",
+   "source": "src5",
+   "quote": "טורקיה ביקשה היום (ג') סיוע מישראל לנפגעי הרעש בצפון מזרח המדינה",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "מניין ההרוגים הרשמי עלה ל-432 ב-25 באוקטובר.",
+   "source": "src5",
+   "quote": "היום עלה ל-432 מניין ההרוגים הרשמי ברעידת האדמה.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "פועל בניין בוואן סיפר שאין להם אוהלים ושכולם חיים בחוץ.",
+   "source": "src5",
+   "quote": "אין לנו אוהלים, כולם חיים בחוץ",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "משרד החוץ הטורקי הגיש בקשה רשמית למבנים יבילים.",
+   "source": "src5",
+   "quote": "הגיש משרד החוץ הטורקי למשרד החוץ בירושלים בקשה רשמית להעברת מבנים יבילים",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "אנקרה ביקשה עזרה מישראל ומעוד 30 מדינות.",
+   "source": "src9",
+   "quote": "Ankara has requested help from Israel and 30 other countries to repair damage",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "טורקיה ביקשה בתים טרומיים ואוהלים מיותר מ-30 מדינות.",
+   "source": "src8",
+   "quote": "Turkey had requested prefabricated housing and tents from more than 30 countries.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ברק הקים צוות בראשות ראש אגף המבצעים במשרד הביטחון.",
+   "source": "src5",
+   "quote": "שר הביטחון אהוד ברק הקים צוות בראשות ראש אגף המבצעים במשרד",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "מטרת הצוות הייתה לאתר מבנים יבילים ולהטיס אותם לטורקיה עוד באותו לילה.",
+   "source": "src5",
+   "quote": "שמטרתו לאתר מבנים יבילים רבים על מנת להטיס אותם עוד הלילה לטורקיה.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "מטוס תובלה אזרחי ראשון היה אמור לצאת עם המבנים למחרת.",
+   "source": "src5",
+   "quote": "ישלח מחר מטוס תובלה אזרחי ראשון לטורקיה, שעליו המבנים.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "הסיוע תוכנן להתמקד במבנים זמניים לשיקום אנשים שחולצו.",
+   "source": "src6",
+   "quote": "The assistance will focus on temporary buildings necessary for the rehabilitation of people rescued",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "התוכנית כללה גם מבנים חיוניים לבית חולים שדה.",
+   "source": "src6",
+   "quote": "as well as essential field hospital structures.",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "נבחרו מבנים קשיחים למגורים ממושכים, עם תשתיות מים וחשמל.",
+   "source": "src10",
+   "quote": "גם הפעם בחרו במשרד הביטחון מבנים קשיחים המתאימים למגורים לזמן ממושך וכוללים תשתיות מים וחשמל.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "הבתים הורכבו בישראל כדי שאפשר יהיה להשתמש בהם מיד אחרי הפריקה.",
+   "source": "src11",
+   "quote": "the mobile homes have already been assembled in Israel so that they can be utilized immediately upon unloading.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "משרד הביטחון הכין את הסיוע והוציא אותו בתוך כיממה.",
+   "source": "src10",
+   "quote": "הכנת משלחת הסיוע והוצאתה לטורקיה תוך כיממה, התאפשרו במשרד הביטחון",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "בואינג 747 של אל על נועד להעביר את הבתים והציוד לאנקרה.",
+   "source": "src10",
+   "quote": "מטוס בואינג 747 של חברת אל-על יעביר את הקרווילות ואת שאר הציוד לאנקרה",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "הג'מבו היה המטוס הגדול ביותר שאפשר היה להשיג בזמן הקצר.",
+   "source": "src10",
+   "quote": "הג'מבו הוא המטוס הגדול ביותר שניתן היה להשיג בזמן כל כך קצר.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "משרד הביטחון שלח מטוס בואינג 747 חכור עמוס באספקה.",
+   "source": "src4",
+   "quote": "A chartered Boeing 747 packed with supplies is being sent by Israel's Defense Ministry",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "תצלום מראה בית טרומי מועמס על מטוס בנמל התעופה בן גוריון.",
+   "source": "src6",
+   "quote": "A prefabricated home is loaded onto a plane at Ben Gurion International airport near Tel Aviv before it departs for Turkey",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ויינט מנה חמישה מבנים ניידים במשלוח הראשון.",
+   "source": "src10",
+   "quote": "חמישה מבנים ניידים",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "מטוס עם שישה או שבעה בתים טרומיים היה אמור לצאת ביום רביעי בערב.",
+   "source": "src7",
+   "quote": "a plane carrying six or seven prefabricated homes was scheduled to depart on Wednesday evening",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "בגלל הקור בלילות צוידו גם שמיכות ומעילים.",
+   "source": "src10",
+   "quote": "במטוס יש מבנים למגורים, וכיוון שבאתר האסון קר מאוד בשעות הלילה ציידנו אותו בשמיכות ובמעילים.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "במשלוח היו 2,000 מעילי פליז, 2,000 שמיכות פליז ו-100 מזרנים מתנפחים.",
+   "source": "src10",
+   "quote": "2,000 מעילי פליז, 2,000 שמיכות פליז ו-100 מזרנים מתנפחים.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "גורם ישראלי אמר שהאירוע הוא מעבר לפוליטיקה, כי יש שם בני אדם שזקוקים לעזרה.",
+   "source": "src10",
+   "quote": "כל האירוע הזה הוא מעבר לפוליטיקה, מפני שיש שם בני אדם הזקוקים לעזרה.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "נכון ל-25 באוקטובר לא ביקשו הטורקים סיוע בכוח אדם.",
+   "source": "src5",
+   "quote": "נכון לעכשיו, לא ביקשו הטורקים סיוע בכוח אדם.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "טורקיה אמרה שאינה מעוניינת באנשי רפואה או חיפוש והצלה מישראל.",
+   "source": "src11",
+   "quote": "Turkey has said that it is not interested in receiving any medical or search and rescue manpower from Israel",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "טורקיה התעניינה בעיקר בבתים ובמבנים ניידים.",
+   "source": "src9",
+   "quote": "Turkey is mainly interested in receiving portable homes and buildings",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "סיוע רחב היקף של פיקוד העורף לא נשלח בשלב הזה.",
+   "source": "src9",
+   "quote": "For now, large-scale aid organized by the Home Front Command that Israel usually offers in similar situations worldwide is not being sent",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "בטיסות לא הייתה משלחת ישראלית מלבד צוות המטוס.",
+   "source": "src11",
+   "quote": "the flights do not include an Israeli delegation other than the flight crew itself.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לפי אתר צה\"ל, הצבא התמקד בטיפול באנשים שחולצו או פונו.",
+   "source": "src1",
+   "quote": "The IDF focused on treating those who were rescued or evacuated",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "אתר צה\"ל מזכיר מבנים זמניים ששימשו מרכזי שיקום ובתי חולים שדה.",
+   "source": "src1",
+   "quote": "temporary buildings that were used as rehabilitation centers and field hospitals.",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "הסיוע הגיע לאנקרה והיה אמור לעבור לוואן במשאיות גרר.",
+   "source": "src12",
+   "quote": "arrived in Ankara yesterday to be delivered to Van on trailer trucks",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "תצלום מראה בית טרומי נפרק ממטוס מטען ישראלי באנקרה.",
+   "source": "src6",
+   "quote": "A prefabricated home sent by Israel is loaded off an Israeli cargo plane at Ankara airport",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הבתים נועדו להישאר בטורקיה ולא לחזור לישראל.",
+   "source": "src11",
+   "quote": "These structures will be remaining in Turkey and will not be returned to Israel.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "דובר משרד החוץ הטורקי, סלצ'וק אונאל, הודה לישראל ולמדינות נוספות ששלחו סיוע.",
+   "source": "src12",
+   "quote": "Speaking at a press conference, Foreign Ministry Spokesman Selcuk Unal thanked Israel along with other countries which have sent aid materials to Turkey.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "טורקיה הבהירה שציפיותיה הבסיסיות בעניין היחסים לא השתנו.",
+   "source": "src12",
+   "quote": "our basic expectations with regard to our bilateral relations remain the same.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "גורם ישראלי אמר שנכון לעזור למדינה במצוקה ולשים דברים בצד.",
+   "source": "src7",
+   "quote": "When a country is in distress and has humanitarian problems, it is right to help and put things aside for a minute",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "משרד הביטחון המשיך במבצע הסיוע לאלפי ניצולים.",
+   "source": "src11",
+   "quote": "The Defense Ministry is continuing in its operation to provide humanitarian aid to thousands of survivors",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "ב-28 באוקטובר דווח על 570 הרוגים ו-2,555 פצועים.",
+   "source": "src11",
+   "quote": "The earthquake death toll has risen to 570, with 2,555 people injured",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "תוכננו לפחות שתי טיסות מטען נוספות עם לפחות שבעה בתים ניידים.",
+   "source": "src11",
+   "quote": "At least two more cargo flights carrying at least 7 mobile homes and additional aid requested by Turkey",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "בישראל התארגנו להשיט כמה מאות מכולות בספינה.",
+   "source": "src10",
+   "quote": "ביום שישי לפנות בוקר ייצא מטוס נוסף, ואנחנו מתארגנים גם להשיט כמה מאות מכולות באמצעות ספינה",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "הוכנה גם ספינה כדי לספק מאות מבנים נוספים, אם יידרש.",
+   "source": "src7",
+   "quote": "A ship was also being prepared to supply hundreds more of the structures, if required",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "משרד הביטחון ארגן את הספינה, שנשאה בתים ניידים.",
+   "source": "src2",
+   "quote": "The ship, organized by the Defense Ministry, was carrying mobile homes",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "הסיוע נשלח לבקשת הממשלה באנקרה.",
+   "source": "src2",
+   "quote": "The aid was sent per the request of the government in Ankara",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "חוסר הבית נעשה לבעיה חמורה באזור הרעש עם ירידת הטמפרטורות.",
+   "source": "src2",
+   "quote": "Homelessness became a serious issue in the quake zone as winter temperatures dropped",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "שלג כבד התחיל לרדת באזור הרעש.",
+   "source": "src13",
+   "quote": "as winter temperatures dropped and heavy snows began to fall last week.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "הסיוע נפרק בנמל מרסין ב-18 בנובמבר.",
+   "source": "src14",
+   "quote": "unloaded humanitarian aid Nov. 18 at the Mersin port in southern Turkey.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הבתים הניידים הספיקו למגורים של 1,000 בני אדם.",
+   "source": "src2",
+   "quote": "the mobile homes were sufficient to house 1,000 people.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "השגרירות מסרה שישראל מוכנה להעביר סיוע נוסף.",
+   "source": "src14",
+   "quote": "Israel stands ready to convey more assistance,",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "השגרירות מנתה יותר מ-50 בתים טרומיים ועשרות מכולות.",
+   "source": "src14",
+   "quote": "more than 50 prefabricated houses and dozens of containers",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "משרד החוץ כתב שמטוסי חיל האוויר מתכוננים להעביר את המבנים.",
+   "source": "src6",
+   "quote": "Israeli Air Force aircraft are currently preparing to transfer these buildings.",
+   "locator": "body or photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "לפי ויינט, המשלוח הגיע לוואן ביום חמישי.",
+   "source": "src11",
+   "quote": "The shipment reached Van on Thursday.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "לפי אתר צה\"ל נהרגו יותר מ-570 בני אדם ואלפי מבנים נהרסו.",
+   "source": "src1",
+   "quote": "More than 570 people were killed and thousands of structures were destroyed.",
+   "locator": "timeline entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "ערוץ 7 כתב על עד 1,000 הרוגים.",
+   "source": "src4",
+   "quote": "killing up to 1,000 people earlier this week",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ויינט כתב ב-26 באוקטובר שחברי המשלחת צפויים להקים למחרת מחנה קרוואנים.",
+   "source": "src10",
+   "quote": "מחר צפויים חברי המשלחת להקים את מחנה הקרוואנים לטובת הניצולים הטורקים שאיבדו את בתיהם.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "פחות משלושה שבועות אחרי הרעש הראשון פגעה מדרום לעיר ואן רעידת אדמה שנייה, בעוצמה 5.7.",
+   "source": "src2",
+   "quote": "Less than three weeks later, a second 5.7 erathquake struck 16km south of the city of Van, immediately killing five",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "צה\"ל, הסיוע ההומניטרי של צה\"ל לאורך השנים",
+   "url": "https://www.idf.il/en/mini-sites/humanitarian-missions/the-idf-s-humanitarian-aid-through-the-years/",
+   "kind": "official"
+  },
+  {
+   "id": "src2",
+   "label": "ג'רוזלם פוסט, ספינה ישראלית פורקת סיוע לנפגעי הרעש בטורקיה (באנגלית)",
+   "url": "https://m.jpost.com/international/israel-ship-unloads-aid-for-turkey-quake-victims",
+   "kind": "news"
+  },
+  {
+   "id": "src3",
+   "label": "וואלה חדשות, הרעש בטורקיה: ישראל נערכת להוצאת משלחת חילוץ",
+   "url": "https://www.walla.co.il/news/israel/1870434",
+   "kind": "news",
+   "date": "2011-10-23"
+  },
+  {
+   "id": "src4",
+   "label": "ערוץ 7, ידיעה מספר 149094 (באנגלית)",
+   "url": "https://www.israelnationalnews.com/news/149094",
+   "kind": "news"
+  },
+  {
+   "id": "src5",
+   "label": "ויינט, דיפלומטיית אסונות: טורקיה ביקשה סיוע מישראל",
+   "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-4139160,00.html",
+   "kind": "news",
+   "date": "2011-10-25"
+  },
+  {
+   "id": "src6",
+   "label": "משרד החוץ של ישראל, סיוע ישראלי לטורקיה, אוקטובר 2011",
+   "url": "https://embassies.gov.il/MFA/PressRoom/Pages/Israel-aid-Turkey-Oct2011.aspx",
+   "kind": "official",
+   "date": "October 2011"
+  },
+  {
+   "id": "src7",
+   "label": "אינטרנשיונל ביזנס טיימס, ישראל ממעיטה במשקל הסיוע לטורקיה כמרפא ליחסים (באנגלית)",
+   "url": "https://ibtimes.com/israel-downplays-turkey-quake-aid-salve-ties-483695",
+   "kind": "news",
+   "date": "2011-10-26"
+  },
+  {
+   "id": "src8",
+   "label": "דיילי סבאח, ישראל תשלח לטורקיה סיוע לנפגעי הרעש (באנגלית)",
+   "url": "https://dailysabah.com/world/2011/10/26/israel-to-send-quake-aid-to-turkey/amp",
+   "kind": "news",
+   "date": "2011-10-26"
+  },
+  {
+   "id": "src9",
+   "label": "גלובס, ישראל מטיסה סיוע לטורקיה (באנגלית)",
+   "url": "https://en.globes.co.il/en/article-1000692364",
+   "kind": "news",
+   "date": "2011-10-26"
+  },
+  {
+   "id": "src10",
+   "label": "ויינט, לא רק קרווילות: שמיכות ומעילים בדרך לטורקיה",
+   "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-4139710,00.html",
+   "kind": "news",
+   "date": "2011-10-26"
+  },
+  {
+   "id": "src11",
+   "label": "ויינט, הסיוע לטורקיה נמשך: שתי טיסות מטען לוואן (באנגלית)",
+   "url": "https://www.ynet.co.il/articles/mobile/0,7340,L-4140605,00.html",
+   "kind": "news",
+   "date": "2011-10-28"
+  },
+  {
+   "id": "src12",
+   "label": "דוניה, בתים טרומיים מישראל נמסרו לטורקיה (באנגלית)",
+   "url": "https://www.dunya.com/gundem/prefabricated-houses-from-israel-delivered-to-turkey-haberi-157582",
+   "kind": "news",
+   "date": "2011-10-28"
+  },
+  {
+   "id": "src13",
+   "label": "פורט טו פורט, ישראל שולחת בתים ניידים לנפגעי הרעש בטורקיה (באנגלית)",
+   "url": "https://en.port2port.co.il/article/Sea-Transport/Israel-sends-mobile-homes-to-Turkish-quake-victims",
+   "kind": "news",
+   "date": "2011-11-21"
+  },
+  {
+   "id": "src14",
+   "label": "דוניה, ישראל שולחת דיור ל-1,000 נפגעים (באנגלית)",
+   "url": "https://www.dunya.com/gundem/israel-sends-housing-for-1000-victims-haberi-159366",
+   "kind": "news",
+   "date": "2011-11-22"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 76,
+   "w1_fixed": 7
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 7,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "israel-prefab-homes-van-earthquake-turkey",
+  "lead_id": "L0129",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Defense Minister, Ehud Barak, ordered the Israeli defense system to send a special aid delegation to Turkey",
+   "url": "https://embassies.gov.il/MFA/PressRoom/Pages/Israel-aid-Turkey-Oct2011.aspx"
+  }
+ }
+}

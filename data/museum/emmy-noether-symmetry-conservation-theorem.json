@@ -1,0 +1,1682 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "emmy-noether-symmetry-conservation-theorem",
+ "deed": "אמי נתר הוכיחה ב-1918 משפט הקושר בין סימטריות לחוקי שימור בפיזיקה.",
+ "canonical_type": "scientific-discovery",
+ "year": "1918",
+ "title": "המתמטיקאית אמי נתר הוכיחה קשר כללי בין סימטריה לחוקי שימור בפיזיקה",
+ "trailer": [
+  {
+   "text": "ב-1918 הציגה המתמטיקאית אמי נתר משפט שלפיו לכל סימטריה מסוג מסוים יש חוק שימור, כלומר גודל שחייב להישאר קבוע, כמו אנרגיה.",
+   "claims": [
+    "c20",
+    "c40",
+    "c50"
+   ]
+  },
+  {
+   "text": "אחד מחוקי השימור מאפשר למחליקים על הקרח להאיץ את הסיבוב.",
+   "claims": [
+    "c54"
+   ]
+  },
+  {
+   "text": "את השאלה שבה עסקה מסר לה פרופסור דויד הילברט, וכך הוא גם כתב לאלברט איינשטיין.",
+   "claims": [
+    "c23",
+    "c24",
+    "c34"
+   ]
+  },
+  {
+   "text": "באוניברסיטת גטינגן פורסמו הקורסים שלה בשמו של הילברט.",
+   "claims": [
+    "c33"
+   ]
+  },
+  {
+   "text": "משכורת היא לא קיבלה עד 1923.",
+   "claims": [
+    "c61"
+   ]
+  },
+  {
+   "text": "ב-1933 הביאו הנאצים לפיטוריה משום שהייתה יהודייה, וכשנאסר עליה להשתמש באולמות ההרצאה היא אספה את התלמידים בביתה.",
+   "claims": [
+    "c64",
+    "c66"
+   ]
+  },
+  {
+   "text": "רק שני עשורים אחרי מותה התחילו פיזיקאים לנצל את מלוא כוחו של המשפט השני שלה.",
+   "claims": [
+    "c78"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "נולדה",
+   "value": "23 במרץ 1882, ארלנגן, בוואריה, למשפחה יהודית",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "המשפט",
+   "value": "לכל סימטריה מהסוג שהוא עוסק בו יש חוק שימור, וגם להפך",
+   "claims": [
+    "c50"
+   ]
+  },
+  {
+   "label": "הציגה את התוצאות",
+   "value": "23 ביולי 1918, החברה המתמטית של גטינגן",
+   "claims": [
+    "c40"
+   ]
+  },
+  {
+   "label": "עבדה ללא שכר בארלנגן",
+   "value": "1908 עד 1915",
+   "claims": [
+    "c16"
+   ]
+  },
+  {
+   "label": "פרס",
+   "value": "פרס אקרמן-טויבנר, 1932, במשותף עם אמיל ארטין",
+   "claims": [
+    "c62",
+    "c63"
+   ]
+  },
+  {
+   "label": "נפטרה",
+   "value": "14 באפריל 1935, בת 53",
+   "claims": [
+    "c71",
+    "c72"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הילדה שפתרה חידות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אמי נתר נולדה ב-23 במרץ 1882 למשפחה יהודית מהמעמד הבינוני בארלנגן, עיירה קטנה בבוואריה.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "שני הוריה היו ממוצא יהודי.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "אביה, מקס נתר, היה פרופסור למתמטיקה בארלנגן ומומחה לגאומטריה אלגברית.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "אמה, אידה אמליה קאופמן, באה ממשפחה אמידה מקלן.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אמי גדלה עם שלושה אחים, והכישרון שלה למתמטיקה לא בלט לעין.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "עם זאת היא נודעה כמי שפותרת חידות שילדים אחרים נתקעו בהן.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "ברשות המרצים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "היא הוסמכה ללמד אנגלית וצרפתית בבתי ספר לבנות בבוואריה.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "בשנים 1900 עד 1902 קיבלה רשות לשבת בקורסים של אוניברסיטת ארלנגן.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "כל פרופסור היה צריך לתת אישור לקורס שלו.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "רק שתי נשים ישבו כך בקורסים בארלנגן, והיא הייתה אחת מהן.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "1904 הייתה השנה הראשונה שבה התקבלו נשים כסטודנטיות באוניברסיטת ארלנגן.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "ב-24 באוקטובר 1904 נרשמה נתר ללימודים, ומאז למדה שם רק מתמטיקה.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "את הדוקטורט עשתה אצל פאול גורדן, בתחום שנקרא תורת האינווריאנטים.",
+      "claims": [
+       "c13",
+       "c14"
+      ]
+     },
+     {
+      "text": "רוב המקורות מתארכים את התואר ל-1907, ומקור אחד מתארך אותו ל-2 ביולי 1908.",
+      "claims": [
+       "c13",
+       "c-fix-3",
+       "c-fix-4",
+       "c15"
+      ]
+     },
+     {
+      "text": "משנת 1908 עד 1915 עבדה במכון המתמטי של ארלנגן ללא שכר.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "השאלה של הילברט",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1915 הזמינו אותה דויד הילברט ופליקס קליין לגטינגן.",
+      "claims": [
+       "c17",
+       "c18"
+      ]
+     },
+     {
+      "text": "הם קיוו שהמומחיות שלה בתורת האינווריאנטים תעזור להם.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "הרעיון למשפט שלה צמח מוויכוח בין הילברט, קליין ואלברט איינשטיין.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "חוק שימור קובע שגודל מסוים, למשל האנרגיה, חייב להישאר קבוע.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "בתורות השדה הקלאסיות האנרגיה נשמרת באופן מקומי, ובתורת היחסות הכללית היא לא נשמרת כך.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "הילברט קרא לזה \"כישלון משפט האנרגיה\".",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "במקום לחקור את השאלה בעצמו הוא הטיל את המשימה על נתר.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במאי 1916 כתב הילברט לאיינשטיין שחוק האנרגיה שלו קשור כנראה לזה של איינשטיין, ושאת השאלה כבר מסר לעלמה נתר.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "איינשטיין השיב באותה שנה שיספיק אם הילברט יבקש מהעלמה נתר להבהיר לו את העניין.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "נתר גילתה שלמשפט האנרגיה של הילברט ולנוסחה של איינשטיין לשימור האנרגיה יש תכונה צורנית משותפת, שקשורה קשר הדוק למשוואות השדה של הכבידה.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "קליין כתב שהעלמה נתר מייעצת לו ללא הרף בעבודתו, ושרק בזכותה הבין את השאלות האלה.",
+      "claims": [
+       "c27",
+       "c28"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "ימי שני, מארבע עד שש",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מקור אחד כותב שאוניברסיטת גטינגן סירבה למנות את נתר למרצה, ומקור אחר כותב שההנהלה פשוט לא טיפלה בבקשה.",
+      "claims": [
+       "c29",
+       "c30"
+      ]
+     },
+     {
+      "text": "הילברט טען שמינו של מועמד אינו נימוק נגד קבלתו כמרצה.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "לפי המסופר הוא גם התבדח: \"אחרי הכול, אנחנו אוניברסיטה ולא בית מרחץ\".",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הילברט אפשר לנתר להרצות בכך שפרסם את הקורסים שלה בשמו.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "ברשימת הקורסים של חורף 1916-17 הופיע סמינר בפיזיקה מתמטית: \"פרופסור הילברט, בסיוע דוקטור א' נתר, ימי שני מ-4 עד 6, ללא שכר לימוד\".",
+      "claims": [
+       "c34"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "איינשטיין כתב להילברט שקיבל מהעלמה נתר מאמר מעניין מאוד על צורות אינווריאנטיות.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "לוותיקי גטינגן, כתב לו, לא היה מזיק ללמוד ממנה דבר או שניים.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "ב-1918, כשקיבל עבודה חדשה שלה, כתב לקליין שהוא שוב רואה עוול גדול בכך שהיא לא יכולה להרצות באופן רשמי.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "יולי 1918",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-15 בפברואר 1918 שלחה נתר לקליין גלויה, ובה כבר שרטטה את המשפט השני שלה, אבל רק במקרה פרטי.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "במכתב אליו מ-12 במרץ נתנה ניסוח ראשוני של מסקנה מהותית ממה שעתיד היה להיות המשפט הזה.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "ב-23 ביולי הציגה את התוצאות בפני החברה המתמטית של גטינגן.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-26 ביולי הוצגה העבודה גם באקדמיה המלכותית למדעים בגטינגן, ושם הציג אותה פליקס קליין.",
+      "claims": [
+       "c41",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "במאמר של נינה ביירס משוער שהסיבה היא שנתר לא הייתה חברה בגוף הזה.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "המאמר תוהה אם בכלל נכחה שם כשעבודתה נקראה.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הגרסה הסופית של כתב היד הוכנה רק בסוף ספטמבר.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "את התוצאות העיקריות אפשר לנסח בשני משפטים מתמטיים.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "המאמר מתייחס גם לטענה של הילברט על כישלונם של חוקי שימור של ממש.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "מה אומר המשפט",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "סימטריה היא שינוי שאפשר לעשות בלי לשנות את המראה של הדבר או את הפעולה שלו.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "כדור, למשל, סימטרי לגמרי: מסובבים אותו לכל כיוון, והוא נראה אותו דבר.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "חוק שימור עוסק בגודל שחייב להישאר קבוע, והמשפט של נתר מחבר בין השניים.",
+      "claims": [
+       "c20",
+       "c50"
+      ]
+     },
+     {
+      "text": "לכל סימטריה מהסוג שהמשפט עוסק בו יש חוק שימור שקשור אליה, וגם להפך.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "שימור האנרגיה, למשל, נובע מסימטריה להזזה בזמן.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "השינוי כאן הוא מעבר מזמן אחד לזמן אחר, והפיזיקה פועלת אותו דבר.",
+      "claims": [
+       "c48",
+       "c51"
+      ]
+     },
+     {
+      "text": "שימור התנע נובע מסימטריה להזזה במרחב, כלומר ממעבר ממקום למקום.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "יש גם סימטריה לסיבוב: הפיזיקה נשארת זהה כשאנחנו מסתובבים במרחב.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "לסימטריה הזאת קשור שימור התנע הזוויתי.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "זו התכונה שמאפשרת למחליקים על הקרח להאיץ את הסיבוב שלהם.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m2"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "מה ידעו לפניה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "דוגמאות לקשרים כאלה היו ידועות במקרים מיוחדים עוד לפני העבודה של נתר.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "איש מהמחברים הקודמים לא גילה את העיקרון הכללי שבמשפט הראשון שלה ובמשפט ההפוך לו.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "המשפט השני שלה והמשפט ההפוך לו היו חדשים לגמרי.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "הניתוח שלה הבהיר את הבעיה של קליין והילברט בעניין שימור האנרגיה בתורת היחסות הכללית.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "מרצה, ואחר כך משכורת",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1919 הגישה נתר לאוניברסיטת גטינגן את המאמר על המשפטים כחיבור ההסמכה שלה.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "רק באותה שנה ניתן האישור, והיא קיבלה מעמד של מרצה, פריוואט-דוצנט.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "משכורת לא קיבלה עד 1923.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1932 זכתה נתר, במשותף עם אמיל ארטין, בפרס אקרמן-טויבנר לקידום הידע המתמטי.",
+      "claims": [
+       "c62",
+       "c63"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "התלמידים באים הביתה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1933 גרמו הנאצים לפיטוריה של נתר מאוניברסיטת גטינגן, משום שהייתה יהודייה.",
+      "claims": [
+       "c64",
+       "c65"
+      ]
+     },
+     {
+      "text": "בהלוויה שלה סיפר הרמן וייל שכאשר נאסר עליה להשתמש באולמות ההרצאה של המכון, היא אספה את תלמידיה בביתה.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "בנאום זיכרון אמר וייל שהאומץ והכנות שלה, וחוסר הדאגה שלה לגורלה, היו נחמה מוסרית בתוך השנאה והייאוש שמסביב.",
+      "claims": [
+       "c67"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באוקטובר 1933 הפליגה לארצות הברית באונייה ברמן.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "קרן רוקפלר עזרה לממן לה משרה במכללת ברין מאר.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "בפברואר 1934 התחילה להרצות פעם בשבוע במכון למחקר מתקדם בפרינסטון.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-14 באפריל 1935 מתה נתר מסיבוכים אחרי ניתוח, בת 53.",
+      "claims": [
+       "c71",
+       "c72"
+      ]
+     },
+     {
+      "text": "אפרה פוזר מתחת לאכסדרה של הספרייה הישנה בברין מאר.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "במכתב לניו יורק טיימס מ-1 במאי 1935 כתב איינשטיין שלדעת המתמטיקאים החיים המוסמכים ביותר, נתר הייתה הגאון המתמטי היוצר המשמעותי ביותר מאז שהחלה השכלה גבוהה לנשים.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "באותו מכתב כתב: \"מתמטיקה טהורה היא, בדרכה, השירה של הרעיונות הלוגיים\".",
+      "claims": [
+       "c75"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "שני עשורים אחר כך",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "במשך שנים רבות כמעט לא זכו שני המשפטים להכרה.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "ורנר הייזנברג אמר שהמאמר לא חדר לתורת הקוונטים, ולכן הוא עצמו לא הבין את חשיבותו.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "שני עשורים עברו ממותה של נתר עד שפיזיקאים התחילו לנצל את מלוא כוחו של המשפט השני.",
+      "claims": [
+       "c78"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במשפט השני טמונים הזרעים של תורות הכיול.",
+      "claims": [
+       "c79"
+      ]
+     },
+     {
+      "text": "סימטריה אחת כזאת נמצאת באלקטרומגנטיות, וממנה נובע שימור המטען החשמלי.",
+      "claims": [
+       "c80"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הפיזיקאי פזה גירסי אמר שהניסוח המתמטי של נתר תרם רבות להסרת המסתורין מהפיזיקה.",
+      "claims": [
+       "c81"
+      ]
+     },
+     {
+      "text": "הפיזיקאי פרנק וילצ'ק אמר שהמשפט היה כוכב מנחה לפיזיקה של המאות ה-20 וה-21.",
+      "claims": [
+       "c82"
+      ]
+     },
+     {
+      "text": "המשפט נעשה חלק בלתי נפרד מהמודל הסטנדרטי של פיזיקת החלקיקים.",
+      "claims": [
+       "c83"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי קיבלה נתר את הדוקטורט?",
+   "versions": [
+    {
+     "says": "הביוגרפיה של אוניברסיטת סנט אנדרוז, ארכיון הנשים היהודיות וסיינס ניוז: ב-1907.",
+     "claims": [
+      "c13",
+      "c-fix-3",
+      "c-fix-4"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה לביוגרפיה עולמית: ב-2 ביולי 1908, בהצטיינות יתרה.",
+     "claims": [
+      "c15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "באיזה תאריך הציג קליין את העבודה באקדמיה המלכותית למדעים?",
+   "versions": [
+    {
+     "says": "כריס קוויג ואיווט קוסמן-שוורצבך: ב-26 ביולי 1918. כך כתב גם קליין עצמו, בהערה שמובאת בנספח למאמר של נינה ביירס.",
+     "claims": [
+      "c41",
+      "c-fix-1",
+      "c-fix-2"
+     ]
+    },
+    {
+     "says": "בגוף המאמר של נינה ביירס כתוב 16 ביולי 1918.",
+     "claims": [
+      "c42"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "האם אוניברסיטת גטינגן סירבה רשמית למנות אותה למרצה?",
+   "versions": [
+    {
+     "says": "לפי ערך באתר אנציקלופדיה דוט קום, האוניברסיטה סירבה למנות אותה.",
+     "claims": [
+      "c29"
+     ]
+    },
+    {
+     "says": "לפי כריס קוויג לא היה סירוב רשמי, וההנהלה פשוט לא פעלה בעניין.",
+     "claims": [
+      "c30"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "לא מצאנו אם נתר נכחה כשהמאמר שלה נקרא. גם נינה ביירס תוהה על כך.",
+   "claims": [
+    "c44"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "היא נולדה ב-23 במרץ 1882 למשפחה יהודית מהמעמד הבינוני בארלנגן.",
+   "source": "src1",
+   "quote": "Emmy Amalie Noether was born on 23rd March 1882 to a middle class Jewish family in the small Bavarian town of Erlangen.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "שני הוריה של אמי נתר היו ממוצא יהודי.",
+   "source": "src2",
+   "quote": "Both Emmy's parents were of Jewish origin and the reader may be surprised at this since Noether is not a Jewish name.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביה מקס נתר היה פרופסור למתמטיקה בארלנגן.",
+   "source": "src3",
+   "quote": "Her father, Max Noether, was a professor of mathematics at Erlangen, an expert on algebraic geometry.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אמה אידה אמליה קאופמן באה ממשפחה אמידה מקלן.",
+   "source": "src2",
+   "quote": "Her mother was Ida Amalia Kaufmann (1852-1915), from a wealthy Cologne family.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "היא גדלה עם שלושה אחים, וכישרונה למתמטיקה לא היה גלוי.",
+   "source": "src4",
+   "quote": "Growing up with three brothers in Erlangen, Germany, young Emmy's mathematical talent was not obvious.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "היא נודעה כפותרת חידות שילדים אחרים נתקעו בהן.",
+   "source": "src4",
+   "quote": "However, she was known to solve puzzles that stumped other children.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "היא הוסמכה ללמד אנגלית וצרפתית בבתי ספר לבנות בבוואריה.",
+   "source": "src2",
+   "quote": "became a certificated teacher of English and French in Bavarian girls schools",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "היא קיבלה רשות לשבת בקורסים בארלנגן ב-1900 עד 1902.",
+   "source": "src2",
+   "quote": "Noether obtained permission to sit in on courses at the University of Erlangen during 1900 to 1902.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "כל פרופסור היה צריך לאשר את הקורס שלו.",
+   "source": "src2",
+   "quote": "each professor had to give permission for his course",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "היא הייתה אחת משתי נשים בלבד שישבו בקורסים בארלנגן.",
+   "source": "src2",
+   "quote": "She was one of only two female students sitting in on courses at Erlangen",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "היא נרשמה כסטודנטית בארלנגן ב-1904, השנה הראשונה שבה התקבלו נשים.",
+   "source": "src5",
+   "quote": "Emmy Noether was registered as a student in the University of Erlangen in 1904, the first year women were admitted.",
+   "locator": "Building Blocks of Matter entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ב-24 באוקטובר 1904 נרשמה ולמדה רק מתמטיקה.",
+   "source": "src2",
+   "quote": "On 24 October 1904 Noether matriculated at Erlangen where she now studied only mathematics.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "היא קיבלה דוקטורט ב-1907 אחרי עבודה אצל פאול גורדן.",
+   "source": "src2",
+   "quote": "In 1907 she was granted a doctorate after working under Paul Gordan.",
+   "locator": "doctorate",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "עבודת הדוקטור שלה עסקה בתורת האינווריאנטים.",
+   "source": "src3",
+   "quote": "with a dissertation on invariant theory",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "מקור אחר מתארך את הדוקטורט ל-2 ביולי 1908, בהצטיינות יתרה.",
+   "source": "src5",
+   "quote": "receiving her Ph.D., summa cum laude, on July 2, 1908.",
+   "locator": "Encyclopedia of World Biography entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "היא עבדה ללא שכר במכון המתמטי של ארלנגן מ-1908 עד 1915.",
+   "source": "src5",
+   "quote": "Noether worked without pay at the Mathematical Institute of Erlangen from 1908 until 1915",
+   "locator": "Encyclopedia of World Biography entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הילברט וקליין הזמינו אותה לגטינגן ב-1915.",
+   "source": "src2",
+   "quote": "In 1915 Hilbert and Klein invited Noether to return to Göttingen.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "הם קיוו שמומחיותה בתורת האינווריאנטים תעזור להם.",
+   "source": "src6",
+   "quote": "invited Noether to Göttingen in the hope that her expertise in invariant theory would help them",
+   "locator": "on 1915",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "הרעיון צמח מוויכוח בין הילברט, קליין ואיינשטיין.",
+   "source": "src7",
+   "quote": "The idea arose out of a debate between David Hilbert, Felix Klein, and Albert Einstein",
+   "locator": "on the theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "חוק שימור קובע שגודל מסוים חייב להישאר קבוע.",
+   "source": "src8",
+   "quote": "A conservation law — conservation of energy, for example — states that a particular quantity must remain constant.",
+   "locator": "on the theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "בתורת היחסות הכללית האנרגיה אינה נשמרת מקומית כמו בתורות שדה קלאסיות.",
+   "source": "src9",
+   "quote": "In the general theory, energy is not conserved locally as it is in classical field theories.",
+   "locator": "on the energy problem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "הילברט כתב על כישלון משפט האנרגיה.",
+   "source": "src9",
+   "quote": "the failure of the energy theorem",
+   "locator": "on Hilbert",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "הילברט הטיל את המשימה על נתר במקום לחקור בעצמו.",
+   "source": "src10",
+   "quote": "Rather than pursue this question himself, Hilbert chose to charge Emmy Noether with the task",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "הילברט כתב לאיינשטיין שכבר מסר את השאלה לעלמה נתר.",
+   "source": "src10",
+   "quote": "My energy law is probably related to yours; I have already assigned this question to Miss Noether.",
+   "locator": "section 5, Hilbert to Einstein, May 1916",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "איינשטיין השיב שיספיק אם העלמה נתר תבהיר לו את העניין.",
+   "source": "src6",
+   "quote": "Of course it would be sufficient if you asked Miss Noether to clarify this for me.",
+   "locator": "Einstein, 1916",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "נתר גילתה תכונה צורנית משותפת למשפט של הילברט ולנוסחה של איינשטיין.",
+   "source": "src10",
+   "quote": "she discovered that Hilbert's energy theorem as well as Einstein's formula for energy conservation ... shared a formal property closely connected with the field equations for gravitation",
+   "locator": "section 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "קליין כתב שנתר מייעצת לו ללא הרף.",
+   "source": "src10",
+   "quote": "that Miss Noether advises me continually regarding my work",
+   "locator": "section 3, Klein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "קליין כתב שרק בזכותה הבין את השאלות האלה.",
+   "source": "src10",
+   "quote": "it is only thanks to her that I have understood these questions",
+   "locator": "section 3, Klein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "אוניברסיטת גטינגן סירבה למנות אותה למרצה.",
+   "source": "src5",
+   "quote": "She was refused appointment as lecturer (Privatdocent) by the University of Göttingen",
+   "locator": "Building Blocks of Matter entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "לפי מקור אחר לא היה סירוב רשמי, וההנהלה לא פעלה.",
+   "source": "src11",
+   "quote": "The Habilitation was not formally refused by the university; the administration simply never took action.",
+   "locator": "on the Habilitation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "הילברט טען שמין המועמד אינו נימוק נגד קבלתו.",
+   "source": "src9",
+   "quote": "I do not see that the sex of a candidate is an argument against her admission as Privatdocent.",
+   "locator": "Hilbert",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "לפי המסופר אמר הילברט שהאוניברסיטה אינה בית מרחץ.",
+   "source": "src4",
+   "quote": "\"After all, we are a university and not a bathing establishment,\" Hilbert reportedly quipped.",
+   "locator": "Hilbert",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "הילברט פרסם את הקורסים של נתר בשמו כדי שתוכל להרצות.",
+   "source": "src2",
+   "quote": "During this time Hilbert had allowed Noether to lecture by advertising her courses under his own name.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "רישום הסמינר: פרופסור הילברט בסיוע ד\"ר א' נתר, ימי שני מ-4 עד 6.",
+   "source": "src2",
+   "quote": "Mathematical Physics Seminar: Professor Hilbert, with the assistance of Dr E Noether, Mondays from 4-6, no tuition.",
+   "locator": "Göttingen, 1916-17",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "איינשטיין קיבל מנתר מאמר מעניין מאוד על צורות אינווריאנטיות.",
+   "source": "src9",
+   "quote": "Yesterday I received from Miss Noether a very interesting paper on invariant forms.",
+   "locator": "Einstein to Hilbert",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "איינשטיין כתב שלוותיקי גטינגן לא היה מזיק ללמוד ממנה.",
+   "source": "src9",
+   "quote": "It would not have done the old guard at Göttingen any harm had they picked up a thing or two from her.",
+   "locator": "Einstein to Hilbert",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "איינשטיין ראה עוול גדול בכך שנתר אינה יכולה להרצות רשמית.",
+   "source": "src1",
+   "quote": "On receiving the new work from Fräulein Noether, I again find it a great injustice that she cannot lecture officially",
+   "locator": "Einstein to Klein, 1918",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "בגלויה לקליין מ-15 בפברואר שרטטה את המשפט השני, אבל רק במקרה פרטי.",
+   "source": "src6",
+   "quote": "In her postcard to Klein of 15 February, she already sketched her second theorem, but only in a particular case.",
+   "locator": "on 1918",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "במכתב לקליין מ-12 במרץ נתנה ניסוח ראשוני של מסקנה מהותית ממה שעתיד היה להיות המשפט השני שלה.",
+   "source": "src6",
+   "quote": "It is in her letter to Klein of 12 March that Noether gave a preliminary formulation of an essential consequence of what would be her second theorem.",
+   "locator": "on 1918",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ב-23 ביולי הציגה את תוצאותיה בפני החברה המתמטית של גטינגן.",
+   "source": "src6",
+   "quote": "On 23 July, she presented her results to the Mathematische Gesellschaft zu Göttingen",
+   "locator": "on 1918",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "ב-26 ביולי 1918 הציג קליין את העבודה באקדמיה המלכותית למדעים בגטינגן.",
+   "source": "src11",
+   "quote": "On the twenty-sixth of July in 1918, Felix Klein gave a presentation to the Royal Academy of Sciences in Göttingen",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "מקור אחר מתארך את ההצגה בידי קליין ל-16 ביולי 1918.",
+   "source": "src9",
+   "quote": "It was presented to the July 16, 1918 meeting of the Königliche Gesellschaft der Wissenschaften zu Göttingen by Felix Klein",
+   "locator": "on the 1918 paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "קליין הציג את המאמר כנראה משום שנתר לא הייתה חברה בגוף הזה.",
+   "source": "src9",
+   "quote": "It was presented by Felix Klein presumably because Noether was not a member of this Royal Society.",
+   "locator": "on the 1918 paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "לא ברור אם נתר נכחה כשהמאמר נקרא.",
+   "source": "src9",
+   "quote": "One wonders if she was even present when the paper was read.",
+   "locator": "on the 1918 paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הגרסה הסופית של כתב היד הוכנה רק בסוף ספטמבר.",
+   "source": "src6",
+   "quote": "The definitive version of the manuscript was prepared only at the end of September.",
+   "locator": "footnote of the 1918 article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "את תוצאותיה העיקריות אפשר לנסח בשני משפטים.",
+   "source": "src11",
+   "quote": "Her principal results can be stated in two theorems",
+   "locator": "on the theorems",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "המאמר מתייחס לטענת הילברט על כישלון חוקי שימור של ממש.",
+   "source": "src12",
+   "quote": "Hilbert enunciates his assertion to the effect that the failure of proper laws of conservation of",
+   "locator": "closing section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "סימטריה מתארת שינוי שאינו משנה את מראה הדבר או את פעולתו.",
+   "source": "src4",
+   "quote": "Symmetries describe changes that can be made without altering how an object looks or acts.",
+   "locator": "on symmetry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "כדור נראה זהה בכל סיבוב.",
+   "source": "src4",
+   "quote": "A sphere is perfectly symmetric: Rotate it any direction and it appears the same.",
+   "locator": "on symmetry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לכל סימטריה כזאת יש חוק שימור, וגם להפך.",
+   "source": "src4",
+   "quote": "Noether's theorem proclaims that every such symmetry has an associated conservation law, and vice versa",
+   "locator": "on the theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "שימור האנרגיה נובע מסימטריה להזזה בזמן.",
+   "source": "src4",
+   "quote": "Energy conservation, according to Noether, comes from translation symmetry in time.",
+   "locator": "examples",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "שימור התנע נובע מסימטריה להזזה במרחב.",
+   "source": "src4",
+   "quote": "Similarly, momentum conservation is due to translation symmetry in space.",
+   "locator": "examples",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "בסימטריה לסיבוב הפיזיקה נשארת זהה כשמסתובבים במרחב.",
+   "source": "src4",
+   "quote": "rotational symmetry, the idea that physics stays the same as we spin around in space.",
+   "locator": "examples",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "שימור התנע הזוויתי מאפשר למחליקים על הקרח להאיץ את סיבובם.",
+   "source": "src4",
+   "quote": "conservation of angular momentum, the property that allows ice skaters to speed up their spins",
+   "locator": "examples",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "דוגמאות לקשרים כאלה היו ידועות במקרים מיוחדים לפני נתר.",
+   "source": "src11",
+   "quote": "Interestingly, examples of relationships such as these were actually known in special cases before Noether's work.",
+   "locator": "on earlier work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "איש מהמחברים הקודמים לא גילה את העיקרון הכללי.",
+   "source": "src6",
+   "quote": "none of them had discovered the general principle contained in her Theorem I and its converse",
+   "locator": "on earlier authors",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "המשפט השני והמשפט ההפוך לו היו חדשים לגמרי.",
+   "source": "src6",
+   "quote": "Her Theorem II and its converse were completely new.",
+   "locator": "on the theorems",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הניתוח של נתר הבהיר את בעיית שימור האנרגיה ביחסות הכללית.",
+   "source": "src11",
+   "quote": "Noether's analysis clarified Klein and Hilbert's issue about energy conservation in General Relativity",
+   "locator": "on relativity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "ב-1919 הגישה את המאמר כחיבור ההסמכה שלה בגטינגן.",
+   "source": "src9",
+   "quote": "In 1919, Noether chose I.V. for her Habilitation thesis and presented it to the University of Göttingen.",
+   "locator": "on 1919",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "רק ב-1919 ניתן האישור והיא קיבלה מעמד של מרצה.",
+   "source": "src2",
+   "quote": "it was not until 1919 that permission was granted and she was given the position of Privatdozent.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "היא לא קיבלה משכורת עד 1923.",
+   "source": "src4",
+   "quote": "She didn’t receive a salary until 1923.",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-1932 היא קיבלה, במשותף עם אמיל ארטין, את פרס אקרמן-טויבנר לקידום הידע המתמטי.",
+   "source": "src2",
+   "quote": "In 1932 she also received, jointly with Emil Artin, the Alfred Ackermann-Teubner Memorial Prize for the Advancement of Mathematical Knowledge.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "היא זכתה בפרס אקרמן-טויבנר במשותף.",
+   "source": "src5",
+   "quote": "she was named cowinner of the Alfred Ackermann-Teubner Memorial Prize for the Advancement of Mathematical Knowledge.",
+   "locator": "Encyclopedia of World Biography entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "הנאצים גרמו לפיטוריה מגטינגן משום שהייתה יהודייה.",
+   "source": "src2",
+   "quote": "the Nazis caused her dismissal from the University of Göttingen because she was Jewish.",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "ב-5 במאי 1933 קיבלה נתר את ההודעה.",
+   "source": "src13",
+   "quote": "On May 5, 1933 Emmy Noether obtained the message that she was put",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "כשנאסר עליה להשתמש באולמות, אספה את תלמידיה בביתה.",
+   "source": "src13",
+   "quote": "When you were not allowed to use the institute's lecture halls you gathered your students in your own home.",
+   "locator": "Weyl's funeral speech, 1935",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "וייל תיאר את אומץ ליבה וכנותה כנחמה מוסרית.",
+   "source": "src14",
+   "quote": "Emmy Noether, her courage, her frankness, her unconcern about her own fate, her conciliatory spirit, ... were in the midst of all the hatred and meanness, despair and sorrow surrounding us, a moral solace.",
+   "locator": "Weyl's memorial address, 1935",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "באוקטובר 1933 הפליגה לארצות הברית באונייה ברמן.",
+   "source": "src2",
+   "quote": "in October 1933 sailed to the United States on the ship Bremen",
+   "locator": "exile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "קרן רוקפלר עזרה לממן לה משרה בברין מאר.",
+   "source": "src3",
+   "quote": "The Rockefeller Foundation helped to fund a position for her in the United States at Bryn Mawr College",
+   "locator": "exile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "בפברואר 1934 החלה להרצות מדי שבוע במכון למחקר מתקדם בפרינסטון.",
+   "source": "src2",
+   "quote": "In February 1934 she began giving weekly lectures at the Institute for Advanced Study, Princeton.",
+   "locator": "exile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "היא מתה ב-14 באפריל 1935 מסיבוכים אחרי ניתוח.",
+   "source": "src3",
+   "quote": "Emmy Noether died on April 14, 1935, from complications following surgery.",
+   "locator": "death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "היא מתה בגיל 53.",
+   "source": "src14",
+   "quote": "I knew that she had died unexpectedly at age 53 of complications from surgery",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "אפרה פוזר מתחת לאכסדרה של הספרייה הישנה בברין מאר.",
+   "source": "src15",
+   "quote": "Emmy Noether was cremated and her ashes were strewn under the cloister of the Old Library at Bryn Mawr.",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "איינשטיין כתב שלדעת המתמטיקאים החיים המוסמכים ביותר היא הייתה הגאון המתמטי היוצר המשמעותי ביותר מאז תחילת ההשכלה הגבוהה לנשים.",
+   "source": "src16",
+   "quote": "In the judgment of the most competent living mathematicians, Fraeulein Noether was the most significant creative mathematical genius thus far produced since higher education of women began.",
+   "locator": "letter dated Princeton, May 1, 1935",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "איינשטיין כתב שמתמטיקה טהורה היא השירה של הרעיונות הלוגיים.",
+   "source": "src16",
+   "quote": "Pure mathematics is, in its way, the poetry of logical ideas.",
+   "locator": "letter dated May 1, 1935",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "במשך שנים רבות כמעט לא הייתה הכרה בשני המשפטים.",
+   "source": "src6",
+   "quote": "For many years, there was practically no recognition of either of these theorems.",
+   "locator": "on reception",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "הייזנברג אמר שלא הבין את חשיבות המאמר.",
+   "source": "src11",
+   "quote": "[I]t did not penetrate into quantum theory, so I didn't realize the importance to that paper.",
+   "locator": "quoting Heisenberg",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "שני עשורים עברו ממותה עד שפיזיקאים ניצלו את מלוא כוחו של המשפט השני.",
+   "source": "src11",
+   "quote": "Two decades would pass after Emmy Noether's death before physicists began to exploit the full power of Theorem II.",
+   "locator": "on reception",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "המשפט השני מכיל את הזרעים של תורות הכיול.",
+   "source": "src11",
+   "quote": "For its part, Theorem II contains the seeds of gauge theories",
+   "locator": "on Theorem II",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "סימטריה באלקטרומגנטיות מביאה לשימור המטען החשמלי.",
+   "source": "src4",
+   "quote": "One such symmetry is found in electromagnetism and results in the conservation of electric charge.",
+   "locator": "gauge symmetry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "גירסי אמר שהניסוח שלה תרם רבות להסרת המסתורין מהפיזיקה.",
+   "source": "src9",
+   "quote": "Noether's simple and profound mathematical formulation did much to demystify physics.",
+   "locator": "quoting Feza Gürsey",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "וילצ'ק כינה את המשפט כוכב מנחה לפיזיקה.",
+   "source": "src4",
+   "quote": "That theorem has been a guiding star to 20th and 21st century physics",
+   "locator": "quoting Frank Wilczek",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "המשפט נעשה חלק בלתי נפרד מהמודל הסטנדרטי.",
+   "source": "src17",
+   "quote": "became integral to the so-called “standard model” of particle physics",
+   "locator": "on the theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ב-26 ביולי 1918 הציג קליין את המאמר של נתר.",
+   "source": "src6",
+   "quote": "On 26 July, it was presented by Klein at the meeting of the more important",
+   "locator": "on 1918",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "קליין עצמו כתב שהציג את המשפטים העיקריים של נתר בישיבה ב-26 ביולי.",
+   "source": "src9",
+   "quote": "I presented the main theorems of Frl. Noether at the July 26 meeting",
+   "locator": "Appendix B, Klein's annotation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "היא קיבלה דוקטורט במתמטיקה מארלנגן ב-1907.",
+   "source": "src3",
+   "quote": "She received her Ph.D. in mathematics from Erlangen in 1907",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "היא קיבלה דוקטורט ב-1907.",
+   "source": "src4",
+   "quote": "She enrolled and earned her Ph.D. in 1907.",
+   "locator": "education",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "מגזין פלוס, דניאל סטרטץ': אמי נתר, כנגד כל הסיכויים",
+   "url": "https://plus.maths.org/against-odds",
+   "kind": "news",
+   "date": "2000-09-01"
+  },
+  {
+   "id": "src2",
+   "label": "אוניברסיטת סנט אנדרוז, ארכיון מקטיוטור: אמי עמליה נתר",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+   "kind": "encyclopedia",
+   "date": "2014-11"
+  },
+  {
+   "id": "src3",
+   "label": "ארכיון הנשים היהודיות, סונדרס מקליין: אמי נתר",
+   "url": "https://jwa.org/encyclopedia/article/noether-emmy",
+   "kind": "encyclopedia",
+   "date": "2009-02-27"
+  },
+  {
+   "id": "src4",
+   "label": "סיינס ניוז, אמילי קונובר: אמי נתר שינתה את פני הפיזיקה",
+   "url": "https://www.sciencenews.org/article/emmy-noether-theorem-legacy-physics-math",
+   "kind": "news",
+   "date": "2018-06-12"
+  },
+  {
+   "id": "src5",
+   "label": "אנציקלופדיה דוט קום: אמי נתר",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/mathematics-biographies/emmy-noether",
+   "kind": "encyclopedia",
+   "date": "2018"
+  },
+  {
+   "id": "src6",
+   "label": "ארקייב, איווט קוסמן-שוורצבך: משפטי נתר בהקשרם",
+   "url": "https://ar5iv.labs.arxiv.org/html/2004.09254",
+   "kind": "academic",
+   "date": "2020"
+  },
+  {
+   "id": "src7",
+   "label": "המכון למחקר מתקדם: גן העדן של אמי נתר",
+   "url": "https://www.ias.edu/ideas/2017/emmy-noether%E2%80%99s-paradise",
+   "kind": "official",
+   "date": "2017-04-19"
+  },
+  {
+   "id": "src8",
+   "label": "סרן, ידיעון: אמי נתר, המתמטיקאית ששינתה את פני הפיזיקה",
+   "url": "https://ep-news.web.cern.ch/?p=5810",
+   "kind": "news",
+   "date": "2018-06-23"
+  },
+  {
+   "id": "src9",
+   "label": "ארקייב, נינה ביירס: התגלית של נתר על הקשר בין סימטריות לחוקי שימור",
+   "url": "https://ar5iv.labs.arxiv.org/html/physics/9807044",
+   "kind": "academic",
+   "date": "1998-07-16"
+  },
+  {
+   "id": "src10",
+   "label": "ארקייב: אמי נתר על שימור האנרגיה בתורת היחסות הכללית",
+   "url": "https://arxiv.org/pdf/1912.03269",
+   "kind": "academic",
+   "date": "2019"
+  },
+  {
+   "id": "src11",
+   "label": "ארקייב, כריס קוויג: מאה שנה למשפט נתר",
+   "url": "https://arxiv.org/pdf/1902.01989",
+   "kind": "academic",
+   "date": "2019-07-09"
+  },
+  {
+   "id": "src12",
+   "label": "ארקייב, אמי נתר: בעיות וריאציה אינווריאנטיות, המאמר מ-1918 בתרגום לאנגלית",
+   "url": "https://arxiv.org/pdf/physics/0503066",
+   "kind": "academic",
+   "date": "1918, translation 1971"
+  },
+  {
+   "id": "src13",
+   "label": "אוניברסיטת היידלברג, פטר רוקט: אמי נתר והרמן וייל",
+   "url": "https://www.mathi.uni-heidelberg.de/~roquette/weyl+noether.pdf",
+   "kind": "academic",
+   "date": "2008-01-28"
+  },
+  {
+   "id": "src14",
+   "label": "סיינטיפיק אמריקן, בלוג: ההספד של הרמן וייל על אמי נתר",
+   "url": "https://www.scientificamerican.com/blog/roots-of-unity/hermann-weyls-poignant-eulogy-for-emmy-noether/",
+   "kind": "news"
+  },
+  {
+   "id": "src15",
+   "label": "ספריית לינדה הול: מדענית היום, אמי נתר",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/emmy-noether/",
+   "kind": "museum",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "src16",
+   "label": "מכללת אגנס סקוט: מכתב איינשטיין לניו יורק טיימס על אמי נתר",
+   "url": "https://mathwomen.agnesscott.org/women/EinsteinNYTLetter.pdf",
+   "kind": "archive",
+   "date": "1935-05-01"
+  },
+  {
+   "id": "src17",
+   "label": "המכון למחקר מתקדם: לזכרה של אמי נתר",
+   "url": "https://ias.edu/node/271866",
+   "kind": "official",
+   "date": "2023-06-14"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tNNyAyMRsgE",
+   "youtube_id": "tNNyAyMRsgE",
+   "source_page": "https://www.youtube.com/watch?v=tNNyAyMRsgE",
+   "source_name": "Perimeter Institute for Theoretical Physics",
+   "credit": "Perimeter Institute for Theoretical Physics",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה פומבית על חייה, עבודתה והשפעתה של אמי נתר, בערוץ של מכון פרימטר לפיזיקה תאורטית.",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w7Q5mQA_74o",
+   "youtube_id": "w7Q5mQA_74o",
+   "source_page": "https://www.youtube.com/watch?v=w7Q5mQA_74o",
+   "source_name": "World Science Festival",
+   "credit": "World Science Festival",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק 25 בסדרה \"המשוואה היומית שלך\" של פסטיבל המדע העולמי, על משפט נתר: סימטריה ושימור.",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 87,
+   "w1_fixed": 6
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 6,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "emmy-noether-symmetry-conservation-theorem",
+  "lead_id": "L0133",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Both Emmy's parents were of Jewish origin and the reader may be surprised at this since Noether is not a Jewish name.",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+  }
+ }
+}

@@ -4,10 +4,20 @@
  "deed": "ורה רובין מדדה עם קנט פורד את סיבוב גלקסיית אנדרומדה, ויחד עם שותפיה סיפקה מהראיות הישירות הראשונות לקיומו של חומר אפל.",
  "canonical_type": "scientific-discovery",
  "year": "1970",
- "title": "Vera Rubin, Four Ice Cream Cones and a Line That Did Not Fall",
+ "title": "Vera Rubin and Kent Ford Measured Galaxies' Rotation and Provided Evidence for Dark Matter",
  "trailer": [
   {
-   "text": "\"You'll do all right so long as you stay away from science\" is what Vera Rubin remembered a high school physics teacher telling her.",
+   "text": "The astronomer Vera Rubin and the physicist Kent Ford measured how galaxies rotate, and with their collaborators they provided some of the first direct evidence for the existence of dark matter.",
+   "claims": [
+    "c35",
+    "c52",
+    "c58",
+    "c63",
+    "c71"
+   ]
+  },
+  {
+   "text": "\"You'll do all right so long as you stay away from science\" is what Rubin remembered a high school physics teacher telling her.",
    "claims": [
     "c12",
     "c-fix-3"
@@ -22,14 +32,14 @@
    ]
   },
   {
-   "text": "Years later she and Kent Ford measured the rotation of the Andromeda galaxy, and while the photographic plates developed she ate ice cream cones.",
+   "text": "Years later, while the photographic plates of the Andromeda galaxy developed, she ate ice cream cones.",
    "claims": [
-    "c45",
-    "c52"
+    "c38",
+    "c45"
    ]
   },
   {
-   "text": "Four cones in she could draw the line, and the line did not fall as expected.",
+   "text": "Four cones in she could draw the rotation curve, and it turned out that the stars far from the centre did not move more slowly, as had been expected.",
    "claims": [
     "c46",
     "c48",

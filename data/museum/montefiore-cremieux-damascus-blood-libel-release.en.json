@@ -4,25 +4,34 @@
  "deed": "ב-1840 נסעו משה מונטיפיורי ואדולף כרמיה לאלכסנדריה, עם לואי לווה ושלמה מונק, ופעלו לשחרור יהודי דמשק שנכלאו בעלילת דם, ותשעת האסירים שנותרו בחיים שוחררו.",
  "canonical_type": "rescue-operation",
  "year": "1840",
- "title": "One Word in the Release Order: Montefiore and Crémieux Against the Damascus Blood Libel",
+ "title": "Moses Montefiore and Adolphe Crémieux Helped Free Damascus Jews Jailed in a Blood Libel",
  "trailer": [
   {
-   "text": "The release order had been written, but one word in it was not acceptable to the men who had asked for it.",
+   "text": "In 1840 Jews in Damascus were jailed in a blood libel, a false accusation that they had murdered a friar.",
    "claims": [
-    "c47",
-    "c48"
-   ]
-  },
-  {
-   "text": "Jews in Damascus were accused of murdering a friar, and a confession was extorted by torture from a Jewish barber.",
-   "claims": [
+    "c1",
+    "c4",
+    "c5",
     "c41",
-    "c10"
+    "c51"
    ]
   },
   {
-   "text": "Children aged 3 to 10 were taken from their parents and shut in a room.",
+   "text": "Two Jews, Moses Montefiore of England and Adolphe Crémieux of France, travelled with a delegation to the ruler of Egypt, who also held Syria, to obtain their release.",
    "claims": [
+    "c6",
+    "c27",
+    "c33",
+    "c38",
+    "c39",
+    "c40",
+    "c41"
+   ]
+  },
+  {
+   "text": "A confession had already been extorted by torture from a Jewish barber, and children aged 3 to 10 had been taken from their parents and shut in a room.",
+   "claims": [
+    "c10",
     "c18"
    ]
   },
@@ -33,19 +42,24 @@
    ]
   },
   {
-   "text": "A Jewish stockbroker from England and a Jewish lawyer from France were sent to Alexandria.",
+   "text": "The release order was issued in August, but Louis Loewe, Montefiore's secretary, found the word \"pardon\" in it.",
    "claims": [
-    "c27",
-    "c33",
-    "c39"
+    "c38",
+    "c46",
+    "c47",
+    "c-fix-3"
    ]
   },
   {
-   "text": "The word in the order was found by Louis Loewe, Montefiore's secretary.",
+   "text": "The delegates would not accept it, and it was replaced with \"an honorable liberation\".",
    "claims": [
-    "c47",
-    "c48",
-    "c38"
+    "c48"
+   ]
+  },
+  {
+   "text": "The nine prisoners were freed, seven of them crippled for life.",
+   "claims": [
+    "c56"
    ]
   }
  ],

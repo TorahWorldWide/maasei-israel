@@ -1,0 +1,1623 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "norbert-wiener-named-cybernetics",
+ "deed": "נורברט וינר נתן עם עמיתיו לתורת הבקרה והתקשורת את השם קיברנטיקה, והציג אותה בספר שנדפס ב-1948.",
+ "canonical_type": "idea-that-changed",
+ "year": "1948",
+ "title": "המתמטיקאי נורברט וינר ועמיתיו נתנו שם לתורת הבקרה והתקשורת בבעלי חיים ובמכונות: קיברנטיקה",
+ "trailer": [
+  {
+   "text": "המתמטיקאי נורברט וינר הציג בספר מ-1948 תורה חדשה של בקרה, משוב ותקשורת ביצורים חיים ובמכונות.",
+   "claims": [
+    "c-fix-1",
+    "c52",
+    "c54"
+   ]
+  },
+  {
+   "text": "לתחום הזה נתנו הוא ועמיתיו שם שנגזר מן המילה היוונית להגאי: קיברנטיקה.",
+   "claims": [
+    "c45",
+    "c46"
+   ]
+  },
+  {
+   "text": "כילד נאסר עליו לקרוא ולכתוב במשך חצי שנה, ובגיל 14 סיים את לימודיו במכללת טאפטס.",
+   "claims": [
+    "c5",
+    "c7",
+    "c9"
+   ]
+  },
+  {
+   "text": "במלחמת העולם השנייה עבד וינר על כיוון תותחים נגד מטוסים, והמערכת שפיתח עם ג'וליאן ביגלו לא ראתה קרב.",
+   "claims": [
+    "c31",
+    "c34",
+    "c36"
+   ]
+  },
+  {
+   "text": "השניים שאלו את ד\"ר רוזנבלות על חולים שמתקשים בפעולה רצונית, והוא ענה להם מיד.",
+   "claims": [
+    "c41",
+    "c42"
+   ]
+  },
+  {
+   "text": "וכשפנה אליו חוקר מתאגיד מטוסים גדול, סירב וינר למסור לו מידע על עבודתו בעבר.",
+   "claims": [
+    "c63",
+    "c64"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "26 בנובמבר 1894",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "label": "הרעיון",
+   "value": "תורה של בקרה, משוב ותקשורת ביצורים חיים ובמערכות אלקטרומכניות",
+   "claims": [
+    "c52"
+   ]
+  },
+  {
+   "label": "מקור השם",
+   "value": "המילה היוונית להגאי",
+   "claims": [
+    "c46"
+   ]
+  },
+  {
+   "label": "שותפים",
+   "value": "ג'וליאן ביגלו וארתורו רוזנבלות",
+   "claims": [
+    "c35",
+    "c44"
+   ]
+  },
+  {
+   "label": "הכרה",
+   "value": "המדליה הלאומית למדע, בטקס בבית הלבן ב-1964",
+   "claims": [
+    "c76",
+    "c78"
+   ]
+  },
+  {
+   "label": "נפטר",
+   "value": "18 במרץ 1964, סטוקהולם",
+   "claims": [
+    "c79"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הילד שלמד משמיעה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "נורברט וינר, מתמטיקאי ופילוסוף אמריקאי, נולד ב-26 בנובמבר 1894.",
+      "claims": [
+       "c1",
+       "c2",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "לפי ספריית לינדה הול, הוא נולד בעיר קולומביה שבמדינת מיזורי.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "אביו לא היה מרוצה מבתי הספר הרגילים, ולימד אותו בעצמו עד התיכון.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "הוא הוציא את הבן מבית הספר, וכעבור שנתיים נכנס נורברט לתיכון.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בעיית עיניים אילצה את הילד להפסיק לקרוא ולכתוב לחצי שנה.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "האב ליאו הורה לו ללמוד משמיעה.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1906, בגיל 11, הוא סיים את התיכון באייר.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "באותו גיל נרשם למכללת טאפטס, והמגזין טיים תיאר ילד קטן ושמנמן במשקפיים עבים, שהכיסאות בכיתה היו גדולים עליו.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "ב-1909, בגיל 14, הוא סיים שם את לימודיו.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "הסוד שהתגלה בגיל 16",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אביו של וינר, ליאו וינר, היה יהודי מרוסיה, כך לפי ארכיון תולדות המתמטיקה של אוניברסיטת סנט אנדרוז.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "גם פרימן דייסון כתב על וינר שהוא עצמו היה יהודי.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "בגיל 16 נודע לווינר שהוא יהודי, והדבר זעזע אותו.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "האחריות לשמירת יהדותו בסוד, כתב, הייתה בעיקר של אמו.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "ב-1953 כתב טיים שהוא גדל בלי שום תחושה של מסורת יהודית.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "באותה שנה ציין טור בעיתון היהודי של דטרויט שווינר מתגאה במוצא מן הרמב\"ם.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "ארבעים וחמש שנים באותה מחלקה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בגיל 18 קיבל וינר תואר דוקטור מהרווארד.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "בשדה הניסויים אברדין הוא הוצב בתפקיד \"מחשב\", כלומר אדם שעושה חישובים.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1919 הוא התחיל לעבוד במכון הטכנולוגי של מסצ'וסטס.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "במשך 45 שנה הוא היה חבר פורה במחלקה למתמטיקה של המכון.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "ספר הזיכרון של האקדמיה הלאומית למדעים מתאר את תורת התנועה הבראונית שלו כעבודתו המקורית והמשפיעה ביותר.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1933 הוא זכה בפרס בושר על תרומותיו, יחד עם מרסטון מורס.",
+      "claims": [
+       "c21",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "באותה שנה הוא נבחר לאקדמיה הלאומית למדעים, וכעבור כעשור התפטר ממנה.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "ארוחות הערב בוונדרבילט הול",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בהקדמה לספרו \"קיברנטיקה\" תיאר וינר סדרה חודשית של מפגשי דיון על השיטה המדעית, שהנחה ד\"ר ארתורו רוזנבלות.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "המשתתפים התאספו לארוחת ערב סביב שולחן עגול בוונדרבילט הול.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "רובם היו מדענים צעירים מבית הספר לרפואה של הרווארד.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הדובר עמד שם מול ביקורת חריפה, ווינר כתב שהיא הייתה זיכוך מושלם לרעיונות אפויים למחצה.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "מי שלא עמד בה, הוסיף, לא חזר.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "לירות אל מטוס מהיר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בקיץ 1940 הפנה וינר חלק גדול מתשומת ליבו למכונות חישוב.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "הוא המליץ שהמכונה תתבסס על שפופרות אלקטרוניות ולא על גלגלי שיניים או ממסרים מכניים.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "לחיבור ולכפל הוא העדיף את בסיס שתיים על פני בסיס עשר.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במלחמת העולם השנייה עבד וינר על תכנון ציוד לבקרת אש של תותחים נגד מטוסים.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "מהירות המטוסים, כתב, הפכה את כל השיטות הקלאסיות לכיוון האש למיושנות.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "היה חשוב מאוד לא לירות את הקליע אל המטרה עצמה.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הביצוע ההנדסי פותח בשיתוף עם ג'וליאן ביגלו.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "וינר כתב שהוא וביגלו היו שותפים.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "לפי דייסון, מערכת אחרת, של בל, נכנסה לשימוש מבצעי, והמערכת של וינר וביגלו לא ראתה קרב.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "העיפרון והרעד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "וינר כתב שגורם חשוב ביותר בפעולה רצונית הוא מה שמהנדסי בקרה מכנים משוב.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "במשוב, הפער בין התנועה הרצויה לתנועה שבוצעה בפועל משמש קלט חדש.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "כדי להסביר זאת הוא ביקש מן הקורא לדמיין שהוא מרים עיפרון.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "משוב לקוי עלול להכניס מערכת לתנודות פרועות עד שהיא קורסת לגמרי.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "וינר וביגלו הפנו שאלה לד\"ר רוזנבלות.",
+      "claims": [
+       "c41",
+       "c42"
+      ]
+     },
+     {
+      "text": "הם שאלו אם מוכר מצב חולני דומה אצל חולה שמנסה לבצע פעולה רצונית.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "רוזנבלות ענה מיד שמצב כזה מוכר היטב, ושמו רעד תכליתי.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "שלושתם חשבו שנקודת המבט החדשה ראויה למאמר.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "משיתוף הפעולה עם רוזנבלות יצא המאמר \"התנהגות, תכלית וטלאולוגיה\".",
+      "claims": [
+       "c44"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "שם מן ההגה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "וינר ועמיתיו החליטו לקרוא בשם אחד לכל תחום תורת הבקרה והתקשורת, במכונה ובבעל החיים.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "את השם קיברנטיקה הם גזרו מן המילה היוונית להגאי.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "מנועי ההיגוי של ספינה, הסביר וינר, הם מן הצורות המוקדמות והמפותחות ביותר של מנגנוני משוב.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "המונח, כתב, אינו מוקדם מקיץ 1947.",
+      "claims": [
+       "c48"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "וינר הוזמן לכנס מתמטי בננסי.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "פריימן, מהוצאת הרמן, ביקש ממנו לכתוב את הספר.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "המהדורה הראשונה יצאה בפריז, באנגלית.",
+      "claims": [
+       "c51"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "חמש הדפסות ושגיאות דפוס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הספר \"קיברנטיקה\" הציג תורה חדשה של בקרה, משוב ותקשורת במערכות ביולוגיות ואלקטרומכניות.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "לפי האתר היסטוריה של המידע, זה היה הספר הראשון בהוצאה רגילה שדן בחישוב אלקטרוני ספרתי.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "ב-1948 נדפסה המהדורה האמריקאית הראשונה לפחות חמש פעמים.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "ביקורות בכתבי עת נפוצים עזרו למכירות, ובהן ביקורת בטיים ב-27 בדצמבר 1948.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "לפי דייסון, שניים מספריו של וינר היו לרבי מכר.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בהערה שבסוף הספר שאל וינר אם אפשר לבנות מכונה שמשחקת שחמט.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "הוא העריך שהיא עשויה לשחק טוב כמו הרוב המכריע של בני האדם.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "הוא כתב גם על תותבות לגפיים אבודות או משותקות.",
+      "claims": [
+       "c59"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "האנס פרוידנטל מתח ביקורת על שגיאות דפוס ועל טענות מתמטיות שגויות, לצד רעיונות נהדרים אך לא קשורים.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "שגיאות הדפוס נשארו בהדפסות האמריקאיות עד המהדורה השנייה ב-1961.",
+      "claims": [
+       "c61",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "לפי ספריית לינדה הול, לולאת המשוב הייתה ליסוד של תורת הבקרה המודרנית, והשפיעה על התפתחות האוטומציה, הרובוטיקה, ומאוחר יותר הבינה המלאכותית.",
+      "claims": [
+       "c62"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "מדען מתמרד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "חוקר בתאגיד מטוסים גדול פנה אל וינר, ווינר סירב למסור לו מידע על עבודתו בעבר.",
+      "claims": [
+       "c63",
+       "c64"
+      ]
+     },
+     {
+      "text": "מסירת מידע מדעי, כתב, אינה בהכרח מעשה תמים, ותוצאותיה עלולות להיות חמורות ביותר.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "הוא הודיע שאינו מתכוון לפרסם בעתיד עבודה שעלולה לגרום נזק בידי אנשי צבא חסרי אחריות.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "המכתב פורסם באטלנטיק מנת'לי בינואר 1947 בכותרת \"מדען מתמרד\".",
+      "claims": [
+       "c67"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באותו חודש הוא ביטל הרצאה בסימפוזיון במכון הטכנולוגי של מסצ'וסטס, והביטול היה לחדשות ארציות.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "לפי סיינס פריידיי, בסיפור של קורט וונגוט נשמע הטון של וינר מפי פרופסור שמסרב לשתף פעולה עם מכונת המלחמה.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "קטינה מייקל כתבה בכתב עת של ארגון מהנדסי החשמל והאלקטרוניקה שהעמדה הזאת קטעה, במובנים רבים, את הקריירה שלו.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "וינר הזהיר את ראש איגוד עובדי הרכב האמריקאי מאבטלה רחבה בתעשייה בעקבות האוטומציה.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "בתוכניות הייתה גם מועצה משותפת קבועה של מדענים ואנשי איגודים מקצועיים, והיא לא יצאה אל הפועל.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "בספר מ-1950 הוא הזהיר מסיכוני האוטומציה ומאובדן אפשרי של האוטונומיה האנושית.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "צהריים בבית הלבן",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "וינר היסס אם לקבל את המדליה הלאומית למדע.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "הטקס נערך ב-13 בינואר 1964, ב-12 בצהריים, בחדר הקבינט שבבית הלבן.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "תצלום מאותה שנה מתעד את וינר ואחרים מקבלים את המדליה.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "בנימוקים נכתב שתרומותיו נעו בתוך המתמטיקה הטהורה והשימושית וחדרו בנועזות למדעי ההנדסה והביולוגיה.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כחודשיים אחרי הטקס, ב-18 במרץ 1964, נפטר וינר בעת סיור בסטוקהולם.",
+      "claims": [
+       "c78",
+       "c79"
+      ]
+     },
+     {
+      "text": "הוא היה בן 69.",
+      "claims": [
+       "c1",
+       "c79"
+      ]
+     },
+     {
+      "text": "ההתמוטטות האחרונה שלו אירעה במעבדת דיבור.",
+      "claims": [
+       "c80"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "היכן נולד וינר?",
+   "versions": [
+    {
+     "says": "לפי ספריית לינדה הול, בקולומביה שבמיזורי.",
+     "claims": [
+      "c1"
+     ]
+    },
+    {
+     "says": "לפי אגודת המחשבים של ארגון מהנדסי החשמל והאלקטרוניקה, בקולומבוס שבמיסיסיפי.",
+     "claims": [
+      "c2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "מאין באה משפחתו?",
+   "versions": [
+    {
+     "says": "לפי ארכיון סנט אנדרוז, אביו היה יהודי מרוסיה.",
+     "claims": [
+      "c10"
+     ]
+    },
+    {
+     "says": "לפי המגזין \"המהנדס\", הוריו היו מהגרים יהודים מפולין ומגרמניה.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "כמה עותקים של \"קיברנטיקה\" נמכרו? במקורות שקראנו נמצא רק מספר ההדפסות של המהדורה האמריקאית הראשונה ב-1948.",
+   "claims": [
+    "c54"
+   ]
+  },
+  {
+   "text": "באיזה תאריך מדויק יצאה המהדורה הראשונה בפריז? לא מצאנו זאת במקורות שקראנו.",
+   "claims": [
+    "c51"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "וינר נולד ב-26 בנובמבר 1894 בקולומביה שבמיזורי.",
+   "source": "src1",
+   "quote": "He was born on Nov. 26, 1894, in Columbia, Missouri.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "אגודת המחשבים כותבת שווינר נולד בקולומבוס שבמיסיסיפי, באותו תאריך.",
+   "source": "src2",
+   "quote": "Norbert Wiener was born in Columbus, Mississippi, on November 26, 1894.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו לימד אותו בעצמו עד התיכון.",
+   "source": "src3",
+   "quote": "Papa was dissatisfied with ordinary schools and instructed Norbert personally until the boy went to high school.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו הוציא אותו מבית הספר עד שנכנס לתיכון כעבור שנתיים.",
+   "source": "src4",
+   "quote": "he was removed from the school by his father until he entered high school, two years later.",
+   "locator": "p. 392",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "בעיית עיניים הביאה לאיסור קריאה וכתיבה של חצי שנה.",
+   "source": "src5",
+   "quote": "eye trouble for Norbert necessitated a half-year ban on reading or writing",
+   "locator": "excerpt",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "האב ליאו הורה לו ללמוד משמיעה.",
+   "source": "src5",
+   "quote": "Leo’s orders were to learn by ear.",
+   "locator": "excerpt",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "בגיל 11 נרשם וינר למכללת טאפטס, ילד קטן במשקפיים עבים שכיסאות הכיתה היו גדולים עליו.",
+   "source": "src3",
+   "quote": "at eleven he was enrolled at Tufts College, a dumpy little boy with thick glasses who found the classroom seats disconcertingly large.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "וינר סיים את התיכון באייר ב-1906 בגיל 11.",
+   "source": "src6",
+   "quote": "He graduated in 1906 from Ayer at the age of eleven",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "וינר סיים את לימודיו בטאפטס ב-1909 בגיל 14.",
+   "source": "src6",
+   "quote": "In 1909 Wiener graduated from Tufts at age fourteen",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "אביו של וינר, ליאו וינר, היה יהודי מרוסיה.",
+   "source": "src6",
+   "quote": "Norbert Wiener's father was Leo Wiener who was a Russian Jew.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "פרימן דייסון כתב שווינר היה יהודי.",
+   "source": "src7",
+   "quote": "Wiener, who was himself Jewish",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "בגיל 16 נודע לווינר שהוא יהודי, והדבר זעזע אותו.",
+   "source": "src8",
+   "quote": "experienced a shock, at the age of 16, upon learning that he was Jewish",
+   "locator": "page 2, column Purely Commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "וינר כתב שהאחריות לשמירת יהדותו בסוד הייתה בעיקר של אמו.",
+   "source": "src8",
+   "quote": "The responsibility for keeping the fact of my Jewishness secret was largely my mother's.",
+   "locator": "page 2, column Purely Commentary, quoting Ex-Prodigy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "וינר גדל בלי תחושה של מסורת יהודית, לפי טיים.",
+   "source": "src3",
+   "quote": "Norbert had been brought up without any sense of Jewish tradition",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "וינר התגאה במוצא מן הרמב\"ם.",
+   "source": "src8",
+   "quote": "But he does boast about descent from Maimonides",
+   "locator": "page 2, column Purely Commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "וינר קיבל דוקטורט מהרווארד בגיל 18.",
+   "source": "src6",
+   "quote": "He received his Ph.D. from Harvard at the age of 18",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "וינר הוצב כ\"מחשב\" בשדה הניסויים אברדין.",
+   "source": "src2",
+   "quote": "assigned to duty as a \"computer\" at Aberdeen Proving Ground",
+   "locator": "chronology",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "וינר התחיל לעבוד במכון הטכנולוגי של מסצ'וסטס ב-1919.",
+   "source": "src2",
+   "quote": "He began his career at MIT in 1919.",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "וינר היה חבר פורה במחלקה במשך 45 שנה.",
+   "source": "src9",
+   "quote": "during the next 45 years Wiener remained a productive member of this Department",
+   "locator": "MIT",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "תורת התנועה הבראונית מתוארת כעבודתו המקורית והמשפיעה ביותר.",
+   "source": "src4",
+   "quote": "Wiener's most original and influential work was his theory of Brownian motion,",
+   "locator": "p. 409",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "וינר זכה בפרס בושר ב-1933.",
+   "source": "src6",
+   "quote": "his contributions on this topic won him the Bôcher Prize in 1933.",
+   "locator": "prizes",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "וינר נבחר לאקדמיה הלאומית למדעים ב-1933 והתפטר כעבור כעשור.",
+   "source": "src4",
+   "quote": "He was elected to the National Academy of Sciences in 1933, but resigned a decade",
+   "locator": "p. 419",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "ד\"ר רוזנבלות הנחה סדרה חודשית של מפגשי דיון על השיטה המדעית.",
+   "source": "src10",
+   "quote": "In those days, Dr. Rosenblueth, who was the colleague and collaborator of the late Dr. Walter B. Cannon, conducted a monthly series of discussion meetings on scientific method.",
+   "locator": "Introduction, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "המשתתפים התאספו לארוחת ערב סביב שולחן עגול בוונדרבילט הול.",
+   "source": "src10",
+   "quote": "we would gather for dinner about a round table in Vanderbilt Hall",
+   "locator": "Introduction, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "רוב המשתתפים היו מדענים צעירים מבית הספר לרפואה של הרווארד.",
+   "source": "src10",
+   "quote": "The participants were mostly young scientists at the Harvard Medical School",
+   "locator": "Introduction, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "וינר תיאר את הביקורת במפגשים כזיכוך מושלם לרעיונות אפויים למחצה.",
+   "source": "src10",
+   "quote": "run the gauntlet of an acute criticism, good-natured but unsparing ... It was a perfect catharsis for half-baked ideas",
+   "locator": "Introduction, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "מי שלא עמד בביקורת לא חזר.",
+   "source": "src10",
+   "quote": "Those who could not stand the gaff did not return",
+   "locator": "Introduction, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "בקיץ 1940 הפנה וינר חלק גדול מתשומת ליבו למכונות חישוב.",
+   "source": "src10",
+   "quote": "In the summer of 1940, I turned a large part of my attention to the",
+   "locator": "Introduction, p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "וינר המליץ על שפופרות אלקטרוניות במקום גלגלי שיניים או ממסרים מכניים.",
+   "source": "src10",
+   "quote": "should depend on electronic tubes rather than on gears or mechanical relays",
+   "locator": "Introduction, p. 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "וינר המליץ על בסיס שתיים לחיבור ולכפל במקום בסיס עשר.",
+   "source": "src10",
+   "quote": "the scale of two for addition and multiplication, rather than the scale of ten",
+   "locator": "Introduction, p. 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "במלחמת העולם השנייה עבד וינר על ציוד לבקרת אש של תותחים נגד מטוסים.",
+   "source": "src11",
+   "quote": "During World War II Norbert Wiener worked on the design of fire control apparatus for anti-aircraft guns.",
+   "locator": "war work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "מהירות המטוס הפכה את השיטות הקלאסיות לכיוון האש למיושנות.",
+   "source": "src10",
+   "quote": "the speed of the airplane had rendered obsolete all classical methods of the direction of fire",
+   "locator": "Introduction, p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "היה חשוב מאוד לא לירות את הקליע אל המטרה עצמה.",
+   "source": "src10",
+   "quote": "it is exceedingly important to shoot the missile, not at the target",
+   "locator": "Introduction, p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "הביצוע ההנדסי פותח בשיתוף עם ג'וליאן ביגלו.",
+   "source": "src4",
+   "quote": "The engineering implementation was developed in collaboration with Julian Bigelow.",
+   "locator": "p. 405",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "וינר כתב שהוא וביגלו היו שותפים.",
+   "source": "src10",
+   "quote": "Mr. Julian H. Bigelow and myself were partners",
+   "locator": "Introduction, p. 6",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "מערכת בל נכנסה לשימוש, ומערכת וינר וביגלו לא ראתה קרב.",
+   "source": "src7",
+   "quote": "The Bell system became operational and the Wiener-Bigelow system never saw combat.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "משוב הוא גורם חשוב ביותר בפעולה רצונית, לפי וינר.",
+   "source": "src10",
+   "quote": "an extremely important factor in voluntary activity is what the control engineers term feedback",
+   "locator": "Introduction, p. 6",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "במשוב, הפער בין התבנית לתנועה שבוצעה משמש קלט חדש.",
+   "source": "src10",
+   "quote": "the difference between this pattern and the actually performed motion is used as a new input",
+   "locator": "Introduction, p. 6",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "וינר הדגים את הרעיון בהרמת עיפרון.",
+   "source": "src10",
+   "quote": "Now, suppose that I pick up a lead pencil.",
+   "locator": "Introduction, p. 7",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "מערכת עם משוב לקוי נכנסת לתנודות פרועות וקורסת.",
+   "source": "src10",
+   "quote": "goes into a wild oscillation or hunting, and breaks down completely",
+   "locator": "Introduction, p. 7",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "וינר וביגלו שאלו על מצב חולני אצל חולה שמנסה לבצע פעולה רצונית.",
+   "source": "src10",
+   "quote": "Is there any pathological condition in which the patient, in trying to perform some voluntary act",
+   "locator": "Introduction, p. 8",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "רוזנבלות ענה מיד שהמצב מוכר היטב ונקרא רעד תכליתי.",
+   "source": "src10",
+   "quote": "Dr. Rosenblueth immediately answered us that there is such a well-known condition ... that it is called purpose tremor",
+   "locator": "Introduction, p. 8",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "השלושה חשבו שנקודת המבט החדשה ראויה למאמר.",
+   "source": "src10",
+   "quote": "The three of us felt that this new point of view merited a paper",
+   "locator": "Introduction, p. 8",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "משיתוף הפעולה עם רוזנבלות יצא המאמר \"התנהגות, תכלית וטלאולוגיה\".",
+   "source": "src11",
+   "quote": "From this collaboration resulted the famous manifesto, \"Behavior, Purpose and Teleology\"",
+   "locator": "Rosenblueth collaboration",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "וינר ועמיתיו החליטו לתת שם אחד לכל תחום תורת הבקרה והתקשורת, במכונה ובבעל החיים.",
+   "source": "src10",
+   "quote": "We have decided to call the entire field of control and communication theory, whether in the machine or in the animal, by the name Cybernetics",
+   "locator": "Introduction, p. 11",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "השם נגזר מן המילה היוונית להגאי.",
+   "source": "src12",
+   "quote": "which we form from the Greek [word for] steersman",
+   "locator": "quoting Wiener's introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "מנועי ההיגוי של ספינה הם מן הצורות המוקדמות והמפותחות של מנגנוני משוב.",
+   "source": "src12",
+   "quote": "the steering engines of a ship are indeed one of the earliest and best developed forms of feed-back mechanisms.",
+   "locator": "quoting Wiener's introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "המונח קיברנטיקה אינו מוקדם מקיץ 1947.",
+   "source": "src10",
+   "quote": "Although the term cybernetics does not date further back than the summer of 1947",
+   "locator": "Introduction, p. 12",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "וינר הוזמן לכנס מתמטי בננסי.",
+   "source": "src10",
+   "quote": "I received an invitation to participate in a mathematical conference in Nancy",
+   "locator": "Introduction, p. 23",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "פריימן מהוצאת הרמן ביקש מווינר את הספר.",
+   "source": "src10",
+   "quote": "M. Freymann, of the firm of Hermann et Cie ... he requested of me the present book",
+   "locator": "Introduction, p. 24",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "המהדורה הראשונה יצאה באנגלית בפריז בהוצאת הרמן.",
+   "source": "src13",
+   "quote": "Strangely the first edition of the book was published in English in Paris at the press of Hermann et Cie.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "הספר הציג תורה חדשה של בקרה, משוב ותקשורת.",
+   "source": "src12",
+   "quote": "described a new theory of control, feedback and communication in biological and electromechanical systems.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "הספר היה הראשון בהוצאה רגילה שדן בחישוב אלקטרוני ספרתי.",
+   "source": "src13",
+   "quote": "Cybernetics was also the first conventionally published book to discuss electronic digital computing.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "המהדורה האמריקאית הראשונה נדפסה לפחות חמש פעמים ב-1948.",
+   "source": "src13",
+   "quote": "the first American edition went through at least 5 printings during 1948",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "ביקורות, ובהן ביקורת בטיים ב-27 בדצמבר 1948, עזרו למכירות הספר.",
+   "source": "src13",
+   "quote": "Sales of Wiener's book were helped by reviews in wide circulation journals ... the review in TIME Magazine on December 27, 1948",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "שניים מספריו של וינר היו לרבי מכר.",
+   "source": "src7",
+   "quote": "He published two books that became best sellers",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "וינר שאל אם אפשר לבנות מכונה שמשחקת שחמט.",
+   "source": "src12",
+   "quote": "the question whether it is possible to construct a chess-playing machine",
+   "locator": "quoting the closing note",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "וינר העריך שהמכונה עשויה לשחק טוב כמו הרוב המכריע של בני האדם.",
+   "source": "src12",
+   "quote": "it might very well be as good a player as the vast majority of the human race.",
+   "locator": "quoting the closing note",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "וינר כתב על תותבות לגפיים אבודות או משותקות.",
+   "source": "src10",
+   "quote": "One of these is the matter of prostheses for lost or paralyzed limbs",
+   "locator": "Introduction, p. 25",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "פרוידנטל ביקר את שגיאות הדפוס והטענות השגויות בספר.",
+   "source": "src6",
+   "quote": "a collection of misprints, wrong mathematical statements, mistaken formulas, splendid but unrelated ideas",
+   "locator": "quoting Hans Freudenthal",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "שגיאות הדפוס נשארו עד המהדורה השנייה ב-1961.",
+   "source": "src13",
+   "quote": "which remained uncorrected through the various printings of the American edition ... until a second edition was finally published by John Wiley and MIT Press in 1961.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "לולאת המשוב הייתה ליסוד של תורת הבקרה המודרנית והשפיעה על אוטומציה, רובוטיקה ומאוחר יותר בינה מלאכותית.",
+   "source": "src1",
+   "quote": "The feedback loop became the foundation for modern control theory, ... influencing the development of automation, robotics, and later, artificial intelligence.",
+   "locator": "legacy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הפונה אל וינר היה חוקר בתאגיד מטוסים גדול.",
+   "source": "src14",
+   "quote": "a research scientist of a great aircraft corporation",
+   "locator": "letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "וינר סירב למסור מידע על עבודתו בעבר.",
+   "source": "src14",
+   "quote": "I can only protest pro forma in refusing to give you any information concerning my past work.",
+   "locator": "letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "וינר כתב שמסירת מידע מדעי אינה בהכרח מעשה תמים.",
+   "source": "src14",
+   "quote": "to provide scientific information is not a necessarily innocent act, and may entail the gravest consequences.",
+   "locator": "letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "וינר לא התכוון לפרסם עבודה שעלולה להזיק בידי אנשי צבא חסרי אחריות.",
+   "source": "src14",
+   "quote": "I do not expect to publish any future work of mine which may do damage in the hands of irresponsible militarists.",
+   "locator": "letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "המכתב \"מדען מתמרד\" פורסם באטלנטיק מנת'לי בינואר 1947.",
+   "source": "src15",
+   "quote": "in a January 1947 letter to the Atlantic Monthly ... A Scientist Rebels",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "בינואר 1947 ביטל וינר הרצאה בסימפוזיון, והדבר היה לחדשות ארציות.",
+   "source": "src16",
+   "quote": "In January 1947, Wiener had made national news by canceling a talk at an MIT symposium",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "דמות בסיפור של וונגוט מדברת בטון של וינר ומסרבת לשרת את מכונת המלחמה.",
+   "source": "src16",
+   "quote": "The tone is Norbert Wiener’s, but the politics are even more overt. ... The professor is a good person, an idealist with the power to enforce his principles. He sets an example for scientists much as Norbert Wiener did: he refuses to cooperate with the war machine.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "קטינה מייקל כתבה שהעמדה קטעה במובנים רבים את הקריירה של וינר.",
+   "source": "src15",
+   "quote": "In many ways, Wiener’s career was short-circuited by this stance.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "וינר הזהיר את ראש איגוד עובדי הרכב מאבטלה רחבה בעקבות האוטומציה.",
+   "source": "src15",
+   "quote": "the head of the American Auto Workers Union ... large scale industrial unemployment ... in the face of automation",
+   "locator": "article body, letter of 1949",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "תוכננה מועצה משותפת קבועה של מדענים ואנשי איגודים, והיא לא יצאה אל הפועל.",
+   "source": "src17",
+   "quote": "forming a permanent joint council with scientists and trade-unionists ... This doesn't work, for different reasons, but that was in the plans.",
+   "locator": "p. 764",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "וינר הזהיר מסיכוני האוטומציה ומאובדן האוטונומיה האנושית.",
+   "source": "src1",
+   "quote": "warned of the risks associated with automation and the potential loss of human autonomy",
+   "locator": "1950 book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "וינר היסס אם לקבל את המדליה הלאומית למדע.",
+   "source": "src4",
+   "quote": "Wiener also thought twice about accepting the National Medal of Science,",
+   "locator": "p. 421",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "הטקס נערך בחדר הקבינט בבית הלבן ב-12 בצהריים.",
+   "source": "src18",
+   "quote": "The ceremony was held in the Cabinet Room at the White House at 12 noon.",
+   "locator": "editor's note; page dated January 13, 1964",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "וינר ואחרים קיבלו את המדליה הלאומית למדע ב-1964.",
+   "source": "src19",
+   "quote": "Norbert Wiener and others receive the National Medal of Science, 1964",
+   "locator": "item title",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "נימוקי המדליה מציינים תרומות במתמטיקה, בהנדסה ובביולוגיה.",
+   "source": "src20",
+   "quote": "For his marvellously versatile contributions, profoundly original, ranging within pure and applied mathematics, ... and penetrating boldly into the engineering and biological sciences.",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "וינר קיבל את המדליה בבית הלבן חודשיים לפני מותו.",
+   "source": "src9",
+   "quote": "Two months before his death, in a ceremony at the White House, ... Norbert Wiener was awarded the National Medal of Science.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "וינר נפטר ב-18 במרץ 1964 בעת סיור בסטוקהולם.",
+   "source": "src2",
+   "quote": "died on March 18, 1964, while on tour in Stockholm",
+   "locator": "chronology",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "ההתמוטטות האחרונה של וינר אירעה במעבדת דיבור.",
+   "source": "src4",
+   "quote": "His final collapse took place, fittingly enough, in a speech laboratory,",
+   "locator": "p. 409",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לפי המגזין \"המהנדס\", הוריו היו מהגרים יהודים מפולין ומגרמניה.",
+   "source": "src21",
+   "quote": "His parents were Jewish immigrants from Poland and Germany.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "וינר היה מתמטיקאי ופילוסוף אמריקאי.",
+   "source": "src1",
+   "quote": "Norbert Wiener, an American mathematician and philosopher, is best known for founding the field of cybernetics.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "וינר חלק את פרס בושר של 1933 עם מרסטון מורס.",
+   "source": "src4",
+   "quote": "the Bocher Prize (1933) of the American Mathematical Society ... jointly with Marston Morse",
+   "locator": "p. 424",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "שגיאות הדפוס של המהדורה הראשונה חזרו במהדורה האמריקאית.",
+   "source": "src13",
+   "quote": "the first edition contained many typographical errors which were repeated in the American edition",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "ספריית לינדה הול: מדען היום, נורברט וינר",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/norbert-wiener/",
+   "kind": "museum",
+   "date": "2024-11-26"
+  },
+  {
+   "id": "src2",
+   "label": "אגודת המחשבים של ארגון מהנדסי החשמל והאלקטרוניקה: חלוצי המחשב, נורברט וינר",
+   "url": "https://history.computer.org/pioneers/wiener.html",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "טיים: ספרים, פלא קטן, 30 במרץ 1953",
+   "url": "https://time.com/archive/6620419/books-small-wonder",
+   "kind": "news",
+   "date": "1953-03-30"
+  },
+  {
+   "id": "src4",
+   "label": "האקדמיה הלאומית למדעים: ספר זיכרון ביוגרפי, נורברט וינר",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/wiener-norbert.pdf",
+   "kind": "academic",
+   "date": "1992"
+  },
+  {
+   "id": "src5",
+   "label": "הרווארד מגזין: קטע מספרה של אן הולברט על ילדי פלא",
+   "url": "https://www.harvardmagazine.com/index%2Ephp/2017/12/child-prodigies-as-adults",
+   "kind": "news",
+   "date": "2017-12-08"
+  },
+  {
+   "id": "src6",
+   "label": "אוניברסיטת סנט אנדרוז, ארכיון תולדות המתמטיקה: ביוגרפיה של נורברט וינר",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wiener_Norbert/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src7",
+   "label": "ניו יורק ריוויו אוף בוקס, פרימן דייסון: סיפורו הטרגי של גאון",
+   "url": "https://nybooks.com/?p=33560",
+   "kind": "news",
+   "date": "2005-07-14"
+  },
+  {
+   "id": "src8",
+   "label": "העיתון היהודי של דטרויט, ספריית בנטלי: טור דעה מאת פיליפ סלומוביץ, 8 במאי 1953",
+   "url": "https://digital.bentley.umich.edu/djnews/djn.1953.05.08.001/2",
+   "kind": "news",
+   "date": "1953-05-08"
+  },
+  {
+   "id": "src9",
+   "label": "ארכיון מעבדת המדיה, המכון הטכנולוגי של מסצ'וסטס: נורברט וינר, חלק 1",
+   "url": "https://ic.media.mit.edu/projects/JBW/ARTICLES/WIENER/WIENER1.HTM",
+   "kind": "academic"
+  },
+  {
+   "id": "src10",
+   "label": "נורברט וינר, הספר \"קיברנטיקה\", ארכיון האינטרנט",
+   "url": "https://dn790006.ca.archive.org/0/items/norbert-wiener-cybernetics/Norbert_Wiener_Cybernetics_text.pdf",
+   "kind": "book",
+   "date": "1948, later edition with new preface"
+  },
+  {
+   "id": "src11",
+   "label": "ארכיון מעבדת המדיה, המכון הטכנולוגי של מסצ'וסטס: נורברט וינר, חלק 2",
+   "url": "https://ic.media.mit.edu/projects/JBW/ARTICLES/WIENER/WIENER2.HTM",
+   "kind": "academic"
+  },
+  {
+   "id": "src12",
+   "label": "בלוג ספריות המכון הטכנולוגי של מסצ'וסטס: 150 שנה בין המדפים, קיברנטיקה, 1948",
+   "url": "https://libraries.mit.edu/150books/?p=1598",
+   "kind": "blog",
+   "date": "2011-04-04"
+  },
+  {
+   "id": "src13",
+   "label": "האתר היסטוריה של המידע, ג'רמי נורמן: וינר מפרסם את \"קיברנטיקה\"",
+   "url": "https://historyofinformation.com/detail.php?id=664",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src14",
+   "label": "מכתבו של נורברט וינר, באתר אוניברסיטת קליפורניה בדייוויס: מדען מתמרד",
+   "url": "https://www.cs.ucdavis.edu/~rogaway/classes/188/materials/wiener1.pdf",
+   "kind": "archive",
+   "date": "1947-01"
+  },
+  {
+   "id": "src15",
+   "label": "כתב העת טכנולוגיה וחברה של ארגון מהנדסי החשמל והאלקטרוניקה, קטינה מייקל: לדבר נגד טכנולוגיות הרסניות לחברה",
+   "url": "https://technologyandsociety.org/speaking-out-against-socially-destructive-technologies/",
+   "kind": "academic",
+   "date": "2017-07-28"
+  },
+  {
+   "id": "src16",
+   "label": "סיינס פריידיי: המדען המורד שהיה השראה לקורט וונגוט",
+   "url": "https://www.sciencefriday.com/?p=29582",
+   "kind": "news",
+   "date": "2015-12-04"
+  },
+  {
+   "id": "src17",
+   "label": "דברי הכנס השני של האגודה האירופית לתולדות המדע, מתייה טריקלו: הפוליטיקה של נורברט וינר ותולדות הקיברנטיקה",
+   "url": "https://home.cyf-kr.edu.pl/~n1kokows/2nd_ICESHS/2ICESHS_Proceedings/Chapter_25/R-17_Triclot.pdf",
+   "kind": "academic",
+   "date": "2006"
+  },
+  {
+   "id": "src18",
+   "label": "פרויקט הנשיאות האמריקאית: דברים בטקס המדליה הלאומית למדע",
+   "url": "https://presidency.ucsb.edu/node/242236",
+   "kind": "official",
+   "date": "1964-01-13"
+  },
+  {
+   "id": "src19",
+   "label": "תערוכות דיגיטליות של ספריות המכון הטכנולוגי של מסצ'וסטס: וינר ואחרים מקבלים את המדליה הלאומית למדע, 1964",
+   "url": "https://digital-exhibits.libraries.mit.edu/s/south-asia-and-mit/item/3367",
+   "kind": "museum",
+   "date": "1964"
+  },
+  {
+   "id": "src20",
+   "label": "קרן המדע הלאומית של ארצות הברית: מקבלי המדליה הלאומית למדע, נורברט וינר",
+   "url": "https://www.nsf.gov/honorary-awards/national-medal-science/recipients/norbert-wiener",
+   "kind": "official"
+  },
+  {
+   "id": "src21",
+   "label": "המגזין \"המהנדס\": מהנדסים גדולים שהלכו לעולמם, נורברט וינר",
+   "url": "https://www.theengineer.co.uk/late-great-engineers-norbert-wiener",
+   "kind": "news"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 84,
+   "w1_fixed": 11
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 11,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "norbert-wiener-named-cybernetics",
+  "lead_id": "L0167",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Wiener, who was himself Jewish",
+   "url": "https://nybooks.com/?p=33560"
+  }
+ }
+}

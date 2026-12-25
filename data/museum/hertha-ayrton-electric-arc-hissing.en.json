@@ -4,21 +4,22 @@
  "deed": "הרתה איירטון הראתה שהתקלות העיקריות של הקשת החשמלית, ששימשה לתאורה, נגרמו מחמצון של קצה הפחם החיובי.",
  "canonical_type": "scientific-discovery",
  "year": "1899",
- "title": "Hertha Ayrton Found Out Why Electric Arc Lamps Hissed",
+ "title": "Physicist Hertha Ayrton Found Why Electric Street Lamps Hissed and How to Prevent It",
  "trailer": [
   {
-   "text": "A paper on the electric arc, a source of light, was accidentally used as kindling for a fire.",
+   "text": "The physicist Hertha Ayrton found out why the electric arc, used for street lighting in the 1890s, hissed, and showed how the hissing could be prevented.",
    "claims": [
-    "c26",
-    "c28",
-    "c3"
+    "c1",
+    "c42",
+    "c56",
+    "c79"
    ]
   },
   {
-   "text": "Its author, William Ayrton, had no wish to rewrite it, and his wife Hertha began her own research.",
+   "text": "The light came from a white spark between two carbon rods, and the hissing came from air rushing in.",
    "claims": [
-    "c30",
-    "c27"
+    "c3",
+    "c42"
    ]
   },
   {
@@ -29,17 +30,30 @@
    ]
   },
   {
-   "text": "She found where the hissing of the arc came from, and showed how to prevent it.",
+   "text": "Her husband, William Ayrton, studied the arc before her, but the paper he wrote was accidentally used as kindling for a fire.",
    "claims": [
-    "c42",
-    "c56"
+    "c25",
+    "c26",
+    "c28"
    ]
   },
   {
-   "text": "Nine Fellows of the Royal Society signed her candidacy, and then came the legal opinion.",
+   "text": "He had no wish to rewrite it, and she began her own research.",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "text": "Nine Fellows of the Royal Society signed her candidacy, but the legal opinion was that married women were not eligible as Fellows.",
    "claims": [
     "c64",
     "c65"
+   ]
+  },
+  {
+   "text": "In 1906 the same Society awarded her the Hughes Medal.",
+   "claims": [
+    "c66"
    ]
   }
  ],

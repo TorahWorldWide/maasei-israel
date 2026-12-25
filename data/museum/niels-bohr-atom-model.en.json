@@ -4,10 +4,20 @@
  "deed": "נילס בוהר הציע ב-1913 מודל של האטום שבו האלקטרונים נעים רק במסלולים מסוימים בעלי אנרגיה מוגדרת",
  "canonical_type": "scientific-discovery",
  "year": "1913",
- "title": "Niels Bohr and the Atom That Should Have Collapsed in Less Than a Millisecond",
+ "title": "Physicist Niels Bohr Proposed That Electrons in an Atom Move Only in Certain Orbits",
  "trailer": [
   {
-   "text": "According to classical physics, the atom should have collapsed in less than a millisecond.",
+   "text": "The physicist Niels Bohr, born in Copenhagen, proposed in 1913 that the electrons in an atom move around the nucleus only in certain orbits, each with a set energy.",
+   "claims": [
+    "c1",
+    "c33",
+    "c34",
+    "c48",
+    "c60"
+   ]
+  },
+  {
+   "text": "According to classical physics, the electrons should have spiraled into the nucleus in less than a millisecond.",
    "claims": [
     "c18",
     "c19",
@@ -15,14 +25,15 @@
    ]
   },
   {
-   "text": "A colleague asked Niels Bohr about formulae that Bohr, by his own account, knew nothing about.",
+   "text": "A colleague asked Bohr about the spectral formulae, and Bohr, by his own account, knew nothing about them.",
    "claims": [
+    "c28",
     "c29",
     "c30"
    ]
   },
   {
-   "text": "When he saw Balmer's formula, he said, it was immediately clear to him.",
+   "text": "When he saw one of them, Balmer's formula, it was immediately clear to him, he said.",
    "claims": [
     "c32"
    ]
@@ -40,7 +51,7 @@
    ]
   },
   {
-   "text": "In 1943 Bohr had to escape to Sweden by fishing boat, and afterwards he was received by the king.",
+   "text": "In 1943, when Denmark was under Nazi occupation, Bohr had to escape to Sweden by fishing boat, and afterwards he was received by the king.",
    "claims": [
     "c-fix-4",
     "c71"

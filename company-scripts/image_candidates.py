@@ -39,8 +39,13 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUERIES = os.path.join(ROOT, "company-scripts", "image_queries.json")
-OUT = os.path.join(ROOT, "image-candidates", "2026-12-23-round2")
-BRANCH = "image-candidates-round2-2026-12-23"
+# weekend 25.12: batches. A batch is company-scripts/weekend/batch-NN.json plus the marker
+# WEEKEND-BATCH-NN-READY.txt at the repository root. Results go to
+# image-candidates/weekend-2026-12-25/batch-NN/, which gets DONE.txt when the batch is finished.
+WK = os.path.join(ROOT, "image-candidates", "weekend-2026-12-25")
+BATCH_DIR = os.path.join(ROOT, "company-scripts", "weekend")
+OUT = WK
+BRANCH = "image-candidates-weekend-2026-12-25"
 
 UA = "MaaseiIsraelImageCandidates/1.0 (research script; python-urllib)"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -362,88 +367,105 @@ def git(*args):
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--no-push", action="store_true")
-    ap.add_argument("--only", nargs="+")
-    a = ap.parse_args()
+def ready_batches():
+    out = []
+    for name in sorted(os.listdir(ROOT)):
+        m = re.fullmatch(r"WEEKEND-BATCH-(\d+)-READY\.txt", name)
+        if not m:
+            continue
+        nn = m.group(1)
+        qf = os.path.join(BATCH_DIR, "batch-%s.json" % nn)
+        done = os.path.join(WK, "batch-%s" % nn, "DONE.txt")
+        if os.path.exists(qf) and not os.path.exists(done):
+            out.append((nn, qf))
+    return out
 
-    log("Maasei Israel image candidates")
-    try:
-        get_json(COMMONS_API, {"action": "query", "meta": "siteinfo"})
-    except Exception as e:  # noqa: BLE001
-        log("\nFAILED: can't reach Wikimedia Commons from this computer (%s)." % e)
-        log("Check the internet connection and run the same command again.")
-        sys.exit(2)
 
-    specs = json.load(open(QUERIES, encoding="utf-8"))
-    slugs = a.only or list(specs)
+def sync_push(message, no_push):
+    """Commit the results and push them to the branch, pulling first."""
+    if no_push:
+        return "not pushed (--no-push)"
+    git("add", "-A", "image-candidates")
+    ident = []
+    if not git("config", "user.email").stdout.strip():
+        ident = ["-c", "user.name=Maasei image script",
+                 "-c", "user.email=image-script@users.noreply.github.com"]
+    c = git(*ident, "commit", "-m", message)
+    if c.returncode != 0 and "nothing to commit" not in (c.stdout + c.stderr):
+        return "COMMIT FAILED: " + (c.stderr or c.stdout).strip()[:300]
+    last = ""
+    for _ in range(3):
+        git(*ident, "pull", "--rebase", "--autostash", "origin", BRANCH)
+        p = git("push", "origin", "HEAD:" + BRANCH)
+        if p.returncode == 0:
+            return "pushed to branch " + BRANCH
+        last = (p.stderr or p.stdout).strip()[:300]
+        time.sleep(10)
+    return "PUSH FAILED: " + last
+
+
+def run_batch(nn, qf, no_push, only):
+    global OUT
+    OUT = os.path.join(WK, "batch-%s" % nn)
     os.makedirs(OUT, exist_ok=True)
-    counts = {}
-    started = time.time()
+    specs = json.load(open(qf, encoding="utf-8"))
+    slugs = only or list(specs)
+    counts, started = {}, time.time()
+    del failures[:]
     for i, slug in enumerate(slugs, 1):
         if slug not in specs:
-            failures.append((slug, "page", "not in image_queries.json"))
             continue
         prev = done_count(slug)
         if prev is not None:
             counts[slug] = prev
-            log("[%d/%d] %s: %d images (done in an earlier run)" % (i, len(slugs), slug, prev))
+            log("[batch %s %d/%d] %s: %d images (done earlier)" % (nn, i, len(slugs), slug, prev))
             continue
         try:
             counts[slug] = do_page(slug, specs[slug])
         except Exception as e:  # noqa: BLE001
             counts[slug] = 0
             failures.append((slug, "whole page", str(e)))
-        log("[%d/%d] %s: %d images" % (i, len(slugs), slug, counts[slug]))
-
-    few = [s for s, c in counts.items() if c < 10]
+        log("[batch %s %d/%d] %s: %d images" % (nn, i, len(slugs), slug, counts[slug]))
+        if i % 8 == 0:  # push progress now and then, so a stop loses little
+            log("  progress upload: " + sync_push("Weekend batch %s: progress (%d pages)" % (nn, i), no_push))
     total = sum(counts.values())
-    lines = [
-        "# Image candidates, run of %s" % datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
-        "",
-        "Pages: %d. Images downloaded: %d. Minutes: %.0f." % (len(counts), total,
-                                                              (time.time() - started) / 60),
-        "Pages with fewer than 10 candidates: %d." % len(few),
-        "Failures: %d." % len(failures),
-        "",
-        "| page | images |", "|---|---|",
-    ] + ["| %s | %d |" % (s, c) for s, c in counts.items()] + ["", "## Failures", ""]
-    lines += ["- %s: %s: %s" % f for f in failures] or ["None."]
+    lines = ["# Weekend batch %s, run of %s" % (nn, datetime.datetime.now().strftime("%Y-%m-%d %H:%M")), "",
+             "Pages: %d. Images: %d. Minutes this run: %.0f. Failures this run: %d." % (
+                 len(counts), total, (time.time() - started) / 60, len(failures)), "",
+             "| page | images |", "|---|---|"] + ["| %s | %d |" % kv for kv in counts.items()]
+    lines += ["", "## Failures", ""] + (["- %s: %s: %s" % f for f in failures] or ["None."])
     with open(os.path.join(OUT, "SUMMARY.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
+    if not only:
+        with open(os.path.join(OUT, "DONE.txt"), "w", encoding="utf-8") as f:
+            f.write("done %s\n" % datetime.datetime.now().isoformat(timespec="minutes"))
+    up = sync_push("Weekend batch %s: %d images, %d pages" % (nn, total, len(counts)), no_push)
+    log("RESULT batch %s: %d images on %d pages, %d failures; upload: %s" % (nn, total, len(counts), len(failures), up))
+    return up
 
-    status = "SUCCESS" if not failures else "PARTIAL (%d failures, listed in SUMMARY.md)" % len(failures)
-    if total == 0:
-        status = "FAILED (no images downloaded)"
 
-    pushed = "not pushed (--no-push)"
-    if not a.no_push:
-        git("add", "-A", "image-candidates")
-        ident = []
-        if not git("config", "user.email").stdout.strip():
-            ident = ["-c", "user.name=Maasei image script",
-                     "-c", "user.email=image-script@users.noreply.github.com"]
-        c = git(*ident, "commit", "-m", "Image candidates from Wikimedia Commons (%d images, %d pages)"
-                % (total, len(counts)))
-        if c.returncode != 0 and "nothing to commit" not in (c.stdout + c.stderr):
-            pushed = "COMMIT FAILED: " + (c.stderr or c.stdout).strip()[:300]
-        else:
-            p = git("push", "origin", "HEAD:" + BRANCH)
-            if p.returncode == 0:
-                pushed = "pushed to branch " + BRANCH
-            else:
-                pushed = "PUSH FAILED: " + (p.stderr or p.stdout).strip()[:300]
-
-    log("\n" + "=" * 60)
-    log("RESULT: " + status)
-    log("Images: %d on %d pages; pages with under 10: %d" % (total, len(counts), len(few)))
-    log("Upload: " + pushed)
-    if pushed.startswith("PUSH FAILED") or pushed.startswith("COMMIT FAILED"):
-        log("The images are saved on this computer. Sign in to GitHub if asked,")
-        log("then run only this:  git push origin HEAD:" + BRANCH)
-    log("=" * 60)
-    sys.exit(0 if total and not pushed.startswith(("PUSH", "COMMIT")) else 1)
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--no-pull", action="store_true")
+    ap.add_argument("--only", nargs="+")
+    a = ap.parse_args()
+    if not a.no_pull and not a.no_push:
+        git("pull", "--rebase", "--autostash", "origin", BRANCH)
+    todo = ready_batches()
+    if not todo:
+        log("Nothing to do: every ready batch has results.")
+        return
+    try:
+        get_json(COMMONS_API, {"action": "query", "meta": "siteinfo"})
+    except Exception as e:  # noqa: BLE001
+        log("FAILED: can't reach Wikimedia Commons (%s). Try again later." % e)
+        sys.exit(2)
+    bad = False
+    for nn, qf in todo:
+        up = run_batch(nn, qf, a.no_push, a.only)
+        bad = bad or up.startswith(("PUSH", "COMMIT"))
+    sys.exit(1 if bad else 0)
 
 
 if __name__ == "__main__":

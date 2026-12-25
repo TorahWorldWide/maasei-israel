@@ -273,7 +273,9 @@
         "m3",
         "m4",
         "m5",
-        "m6"
+        "m6",
+        "m8",
+        "m9"
       ]
     },
     {
@@ -2022,6 +2024,42 @@
       "width": 345,
       "height": 408,
       "caption": "תקריב בשחור לבן של פיקסל במסך פליטת שדה, 2006"
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coolidge%20xray%20tube.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coolidge_xray_tube.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Daniel Frost Comstock",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "1917",
+      "width": 1076,
+      "height": 412,
+      "caption": "שפופרת רנטגן מסוג קולידג', שבה חוט מחומם בקתודה משחרר אלקטרונים, תחילת המאה ה־20"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coolidge%20tube%2C%20United%20States%2C%201920%20Wellcome%20L0065143.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coolidge_tube,_United_States,_1920_Wellcome_L0065143.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "https://wellcomeimages.org/indexplus/obf_images/5f/79/94a62f39fcb9b0c26dbc6f12deb1.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0065143.html Wellcom",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "width": 2658,
+      "height": 4118,
+      "caption": "שפופרת קולידג' של ג'נרל אלקטריק, עם קתודה של חוט טונגסטן מחומם"
     }
   ],
   "check": {

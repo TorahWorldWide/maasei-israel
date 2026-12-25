@@ -218,7 +218,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s3",
@@ -288,7 +290,8 @@
         ]
       ],
       "media": [
-        "m5"
+        "m5",
+        "m14"
       ]
     },
     {
@@ -616,7 +619,8 @@
       "media": [
         "m2",
         "m6",
-        "m7"
+        "m7",
+        "m13"
       ]
     },
     {
@@ -739,7 +743,10 @@
       ],
       "media": [
         "m2",
-        "m4"
+        "m4",
+        "m10",
+        "m11",
+        "m12"
       ]
     }
   ],
@@ -1751,6 +1758,113 @@
       "width": 2502,
       "height": 3200,
       "caption": "A tube labelled Rous sarcoma in an apparatus for concentrating virus particles, about 1966"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold%20E.%20Varmus%20Nlm%20nlmuid-101441494-img.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Harold_E._Varmus_Nlm_nlmuid-101441494-img.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown author Unknown author",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s2"
+      ],
+      "width": 2294,
+      "height": 3517,
+      "caption": "Harold E. Varmus in a white coat, in a black and white portrait"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nci-vol-8619-300%20Harold%20Vamus.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nci-vol-8619-300_Harold_Vamus.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Matthew Septimus (photographer)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "2009",
+      "width": 2014,
+      "height": 2020,
+      "caption": "Harold Varmus, director of the National Cancer Institute, at his desk, 2009"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Town%20hall%20meeting%20-%202010.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Town_hall_meeting_-_2010.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Daniel Sone (Photographer)",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "2010-07-12",
+      "width": 2000,
+      "height": 3000,
+      "caption": "Harold Varmus, National Cancer Institute director, addressing staff at a 2010 town hall"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Cancer%20Institute%20director%20Harold%20E.%20Varmus%20%286%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:National_Cancer_Institute_director_Harold_E._Varmus_(6).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown photographer",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s10"
+      ],
+      "date": "1998",
+      "width": 938,
+      "height": 1054,
+      "caption": "Harold Varmus standing beside a painting, 1998"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HEVarmus.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:HEVarmus.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "https://www.nlm.nih.gov/hmd/frankenstein/frank_promise.html . From en:Image:HEVarmus.jpg .",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "deed",
+      "illustrates": [
+        "s8"
+      ],
+      "width": 493,
+      "height": 657,
+      "caption": "Harold E. Varmus, in a photo from the National Institutes of Health website"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20California%20San%20Francisco%20-%20Parnassus%20campus.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:University_of_California_San_Francisco_-_Parnassus_campus.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Alfred Twu",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2021-09-21",
+      "width": 4464,
+      "height": 2124,
+      "caption": "The Parnassus campus of the University of California, San Francisco, 2021"
     }
   ],
   "check": {

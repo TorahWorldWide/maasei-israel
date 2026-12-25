@@ -238,7 +238,8 @@
         "m4",
         "m5",
         "m6",
-        "m7"
+        "m7",
+        "m11"
       ]
     },
     {
@@ -449,7 +450,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s6",
@@ -1818,6 +1821,43 @@
       "width": 2288,
       "height": 1712,
       "caption": "מיכלי סינון חול שדרכם המים נשאבים לעצים בחווה בטקסס, 2010"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Furrow%20irrigated%20Sugar.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Furrow_irrigated_Sugar.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "HoraceG",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2006-12-14",
+      "width": 2272,
+      "height": 1704,
+      "caption": "קני סוכר מושקים בתלמים בצפון קווינסלנד שבאוסטרליה, 2006"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Agriculture%202%29%20412-DSP-2-Agriculture%20327.jpg%20-%20DPLA%20-%2043382bb5b9db426d6cc33aa55988e9e8.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:(Agriculture_2)_412-DSP-2-Agriculture_327.jpg_-_DPLA_-_43382bb5b9db426d6cc33aa55988e9e8.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Environmental Protection Agency. 12/2/1970",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1999-11-03",
+      "width": 7360,
+      "height": 4912,
+      "caption": "השקיה בתלמים בשדה בלונגמונט שבקולורדו, 2014"
     }
   ],
   "check": {

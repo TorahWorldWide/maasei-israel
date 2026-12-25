@@ -1,0 +1,1578 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "hertha-ayrton-electric-arc-hissing",
+ "deed": "הרתה איירטון הראתה שהתקלות העיקריות של הקשת החשמלית, ששימשה לתאורה, נגרמו מחמצון של קצה הפחם החיובי.",
+ "canonical_type": "scientific-discovery",
+ "year": "1899",
+ "title": "הרתה איירטון גילתה למה פנסי הקשת החשמלית רחשו",
+ "trailer": [
+  {
+   "text": "מאמר על הקשת החשמלית, מקור של אור, שימש בשוגג חומר להצתת אש.",
+   "claims": [
+    "c26",
+    "c28",
+    "c3"
+   ]
+  },
+  {
+   "text": "מחברו, ויליאם איירטון, לא רצה לכתוב אותו מחדש, ואשתו הרתה פתחה במחקר משלה.",
+   "claims": [
+    "c30",
+    "c27"
+   ]
+  },
+  {
+   "text": "אביה, שען יהודי מפולין, מת כשהייתה בת שבע, ואמה פרנסה את כל המשפחה בעבודות מחט.",
+   "claims": [
+    "c82",
+    "c17"
+   ]
+  },
+  {
+   "text": "היא גילתה מאין בא הרחש של הקשת, והראתה איך מונעים אותו.",
+   "claims": [
+    "c42",
+    "c56"
+   ]
+  },
+  {
+   "text": "תשעה עמיתים של החברה המלכותית חתמו על מועמדותה, ואז הגיעה חוות הדעת המשפטית.",
+   "claims": [
+    "c64",
+    "c65"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולדה",
+   "value": "28 באפריל 1854, פורטסי, אנגליה",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "label": "הגילוי",
+   "value": "הרחש בא מאוויר שחדר אל הקשת",
+   "claims": [
+    "c42"
+   ]
+  },
+  {
+   "label": "ההרצאה",
+   "value": "23 במרס 1899, מוסד מהנדסי החשמל",
+   "claims": [
+    "c46"
+   ]
+  },
+  {
+   "label": "הספר",
+   "value": "הקשת החשמלית, 1902",
+   "claims": [
+    "c60"
+   ]
+  },
+  {
+   "label": "הפרס",
+   "value": "מדליית יוז של החברה המלכותית, 1906",
+   "claims": [
+    "c66",
+    "c68"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "האור שרחש",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בשנות ה-90 של המאה ה-19 שימשו קשתות חשמליות בזרם ישר לתאורה ציבורית, והן הלכו והחליפו את פנסי הגז ברחובות.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "כדי להצית קשת יצרו מתח גבוה בין שני מוטות פחם.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "האור בא מניצוץ לבן ובהיר, שיצר זרם חשמלי שעבר בין המוטות.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הקשתות סבלו מזמזום, מרחש, מהתזות ומחוסר יציבות.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "הרחש היה סימן שהקשת נעשית לא יציבה ויעילה פחות.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "הרתה איירטון החליטה לחקור אותו לפרטי פרטים.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "הבת של השען מפורטסי",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "היא נולדה ב-28 באפריל 1854 בשם פיבי שרה מרקס.",
+      "claims": [
+       "c7",
+       "c8"
+      ]
+     },
+     {
+      "text": "בית הולדתה עמד ברחוב קווין 6 בפורטסי, בחוף הדרומי של אנגליה.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "אביה, לוי מרקס, היה יהודי שנולד בפולין, בנו של פונדקאי.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "הוא היה שען ותכשיטן.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "לפי תוכנית למלסון של המכון הטכנולוגי של מסצ'וסטס, הוא נמלט מרדיפות אנטישמיות בפולין.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "אמה, אליס תרזה מוס, הייתה בתו של ג'וזף מוס, סוחר זכוכית יהודי מפורטסי.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "הרתה איירטון נשארה תמיד גאה במוצאה היהודי.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אביה מת ב-1861 והשאיר את אמה עם שבעה ילדים, ושמיני עמד להיוולד.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "המשפחה נותרה בלי פרוטה.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "האם פרנסה את כולם בעבודות מחט.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "הבת נשלחה לגור אצל דודה שניהלה בית ספר.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "שם חדש וכיתה בפינסברי",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "חברתה אוטילי בלינד נתנה לה את הכינוי הרתה.",
+      "claims": [
+       "c19",
+       "c-fix-1",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "ב-1877 היא נכנסה לגירטון קולג' באוניברסיטת קיימברידג'.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "ברברה בודישון גייסה כסף לשכר הלימוד שלה.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את בעלה לעתיד, ויליאם איירטון, היא פגשה כשלמדה בשיעורים במכללה הטכנית פינסברי.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "הם נישאו ב-1885, ובשנה שלאחר מכן נולדה להם בת.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "ירושה מברברה בודישון אפשרה לה להעסיק מנהלת משק בית ולפנות זמן למחקר.",
+      "claims": [
+       "c24"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "המאמר שנשרף",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ויליאם איירטון ערך ניסויים בקשת החשמלית לפני אשתו.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "המאמר שלו נשרף בשוגג במשרדו של המזכיר בזמן שחיכה לפרסום, כתבה הרתה איירטון.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "לפי ארכיון הנשים היהודיות, משרת הדליק בניירות את האש.",
+      "claims": [
+       "c27",
+       "c28"
+      ]
+     },
+     {
+      "text": "א' פ' טרוטר כתב בזיכרונותיו שלא נשארו ממנו טיוטה ואפילו לא תקציר.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ויליאם לא רצה לכתוב את המאמר מחדש, והרתה פתחה במחקר משלה.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "תחילה היא חזרה על המחקר של בעלה, ומהר מאוד המשיכה מעבר לו.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "לפי טרוטר, ויליאם פרש מן המחקר לא כל כך בגלל הכתיבה מחדש, אלא מפני שרצה שהקרדיט יהיה כולו שלה.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "יותר משעה מול הקשת",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "איירטון כתבה שהקשת נראית כמו נקודה בוהקת ומסנוורת, שקרניים דקות כמחטים יוצאות ממנה.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "קצות שני הפחמים לוהטים בלבן, וביניהם אור סגול חלש.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "בקצה הפחם החיובי יש שקע, והיא הסבירה שהוא נקרא מכתש.",
+      "claims": [
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "טרוטר סיפר שהיא שלטה בקשת ביד, בסבלנות.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "כך היא החזיקה קשת בזרם יציב יותר משעה בכל פעם.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "התוצאות שלה היו עקביות, והיא הציגה אותן תחילה בעקומות ואחר כך במשוואות.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "משוואת איירטון מתארת קשר ליניארי בין אורך הקשת, הלחץ והפרש הפוטנציאלים.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1895 וב-1896 היא פרסמה את תוצאותיה ב-12 מאמרים.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "בהקדמה לספרה הודתה למר מאת'ר על עצות ועל עזרה בניסויים.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "החמצן והמכתש",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "איירטון מצאה שהרחש נוצר מחמצון של הפחם החיובי.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "אוויר פרץ פנימה, הגדיל את המכתש ועודד חוסר יציבות.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "החמצן הגיע אל המכתש והתרכב עם הפחם שעל פניו.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "היא ייחסה את הרעש לחמצון, ולא להתאדות של חומר האלקטרודה.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "היא הראתה שהתקלות העיקריות של הקשת נגרמו מחמצון של הפחם החיובי בקצהו.",
+      "claims": [
+       "c45"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "ההרצאה במרס 1899",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-23 במרס 1899 קראה איירטון את המאמר \"הרחש של הקשת החשמלית\" לפני מוסד מהנדסי החשמל.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "היא הייתה האישה הראשונה שהציגה מאמר במוסד.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "עיתונאי תיאר גברת קטנה, כהת שיער וכהת עיניים, במשקפי צבט.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "בעיתונות נכתב שהיא עוררה סנסציה, ושאולי בגללה באו חברים צעירים רבים מן הרגיל.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "נשיא המוסד, סר ג'וזף סוואן, אמר שזה המאמר הראשון שהתקבל מגברת איירטון.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "הוא הוסיף שהוא מקווה בכנות שלא יהיה האחרון.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "סוואן אמר שהוא מקווה לראות אותה בקרוב בין חברי המוסד.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "עוד באותה שנה היא נבחרה לחברה הראשונה במוסד.",
+      "claims": [
+       "c53",
+       "c54"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "בלי אוויר אין רחש",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "החברה המלכותית הזמינה את איירטון להדגים את ניסויי הקשת בערב השנתי שלה.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "היא הרחיקה את האוויר מן האור.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "כך, דיווח הדיילי ניוז, היא הראתה בשלווה שאפשר למנוע את הרחש הלא נעים.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מאמר שלה הוקרא לפני החברה המלכותית מפיו של ג'ון פרי, עמית של בעלה.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "נשים עדיין לא יכלו להציג שם מאמרים.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "ספר, סירוב ומדליה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1902 פרסמה איירטון את הספר \"הקשת החשמלית\", סיכום מקיף של מחקרה.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "הוא צמח מסדרת מאמרים שפרסמה בעיתון \"האלקטרישן\" ב-1895 וב-1896.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "בהקדמה היא ציינה שחלק מן הניסויים שבספר, ובהם כמה על הרחש, באו מן המאמר של בעלה שנשרף.",
+      "claims": [
+       "c-fix-3",
+       "c26"
+      ]
+     },
+     {
+      "text": "סקירה בכתב העת נייצ'ר ב-1902 בירכה אותה על מחקריה הקפדניים.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "לפי החברה המלכותית, הספר נעשה לחיבור המקובל בתחום.",
+      "claims": [
+       "c63"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "תשעה עמיתים של החברה המלכותית חתמו על תעודת המועמדות שלה.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "חוות הדעת המשפטית קבעה שנשים נשואות אינן יכולות להיות עמיתות בחברה.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "לפי טרוטר, מאמר שלה על אדוות החול שעל חוף הים נדחה תחילה בידי מי שבדק אותו, והתקבל אחרי שהלורד ריילי נאבק למענה.",
+      "claims": [
+       "c59",
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "ב-1906 העניקה לה אותה חברה את מדליית יוז.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "המדליה ניתנה על מחקרי הניסוי שלה בקשת החשמלית ובאדוות חול.",
+      "claims": [
+       "c67",
+       "c68"
+      ]
+     },
+     {
+      "text": "היא הייתה האישה הראשונה שקיבלה אותה.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "עברו עוד 102 שנים עד שהמדליה ניתנה שוב לאישה.",
+      "claims": [
+       "c69"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "הזרקורים והבית במספר 41",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "איירטון רשמה פטנטים על שיפורים בפחמים לזרקורים, שפיתחה בשביל האדמירליות הבריטית.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "טרוטר כתב שפחם גדול בעל קצה מרובע נרגע אחרי רחש רק כעבור עשרים דקות או יותר.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "כשעיצבו את הקצוות כראוי, הקשת פעלה היטב שניות אחדות אחרי החלפת הפחמים, לפי טרוטר.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "לפי טרוטר, האדמירליות ומשרד המלחמה קבעו בעקבות זאת תקן לפחמי הזרקורים.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "ארבעת הדוחות שהוגשו לאדמירליות בשנים 1904 עד 1908 נחשבו רשמית לדוחות של בעלה, כתב טרוטר.",
+      "claims": [
+       "c74"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "היא תכננה גם מקרני קולנוע משופרים.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "שלושה עשר מן הפטנטים שלה עסקו במנורות קשת ובאלקטרודות.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "את המעבדה היא העבירה אל חדר האורחים של ביתה, במספר 41.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "במלחמת העולם הראשונה היא תכננה מתקן ידני לפינוי גזים רעילים מן השוחות.",
+      "claims": [
+       "c78"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לוח על הבית מציין שהפיזיקאית הרתה איירטון גרה בו מ-1903 עד 1923.",
+      "claims": [
+       "c79"
+      ]
+     },
+     {
+      "text": "בהספד מ-1923 נכתב שהמוסד איבד את האישה היחידה שהייתה חברה בו.",
+      "claims": [
+       "c80"
+      ]
+     },
+     {
+      "text": "עד 1958 לא הייתה במוסד אישה נוספת שהיא חברה מלאה.",
+      "claims": [
+       "c81"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי נבחרה איירטון לחברה במוסד מהנדסי החשמל?",
+   "versions": [
+    {
+     "says": "לפי כתב העת של קבוצת מוזיאון המדע, יומיים בלבד אחרי שהציגה את מאמרה.",
+     "claims": [
+      "c54"
+     ]
+    },
+    {
+     "says": "לפי מילון הביוגרפיות המדעיות, במאי 1899.",
+     "claims": [
+      "c53"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "על שם מה ניתן לה הכינוי הרתה?",
+   "versions": [
+    {
+     "says": "לפי ארכיון הנשים היהודיות, על שם גיבורה שאפתנית של רומן.",
+     "claims": [
+      "c19"
+     ]
+    },
+    {
+     "says": "לפי כתב העת של קבוצת מוזיאון המדע והמוסד להנדסה ולטכנולוגיה, על שם שיר של המשורר אלג'רנון סווינברן.",
+     "claims": [
+      "c-fix-1",
+      "c-fix-2"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "לא מצאנו מספר של פנסי רחוב שהשתפרו בזכות הגילוי.",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "text": "בחלק של ספרה שנפתח לנו לא מצאנו את ההסבר על החמצן במילים שלה.",
+   "claims": [
+    "c60"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "קשתות חשמליות שימשו לתאורה ציבורית והחליפו את פנסי הגז ברחובות.",
+   "source": "src1",
+   "quote": "direct-current electric arcs were widely used for public lighting and were replacing gaslights as street lighting",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "כדי להצית קשת נוצר מתח גבוה בין שני מוטות פחם.",
+   "source": "src2",
+   "quote": "To strike the arc, a high voltage was established between two carbon rods",
+   "locator": "electric arc",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "האור בא מניצוץ לבן בין שני מוטות פחם.",
+   "source": "src3",
+   "quote": "The light came from a bright white spark generated by an electric current travelling between two carbon rods.",
+   "locator": "arc lamp paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "הקשתות סבלו מזמזום, רחש, התזות וחוסר יציבות.",
+   "source": "src2",
+   "quote": "Arcs were plagued with problems of humming, hissing, spluttering and instability",
+   "locator": "electric arc",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "הרחש העיד שהקשת נעשית לא יציבה ויעילה פחות.",
+   "source": "src3",
+   "quote": "This hissing meant that the arc was becoming unstable and less efficient.",
+   "locator": "arc lamp paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "היא החליטה לחקור את הרחש לפרטי פרטים.",
+   "source": "src3",
+   "quote": "Ayrton set out to study the phenomenon in painstaking detail.",
+   "locator": "arc lamp paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "היא נולדה ב-28 באפריל 1854 בפורטסי.",
+   "source": "src4",
+   "quote": "Born on April 28, 1854 in Portsea, England by the name of Phoebe Sarah Marks",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "השם שניתן לה בלידתה היה פיבי שרה מרקס.",
+   "source": "src2",
+   "quote": "Hertha Marks Ayrton was given the name Phoebe Sarah Marks when she was born.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "היא נולדה ברחוב קווין 6 בפורטסי, בחוף הדרומי של אנגליה.",
+   "source": "src2",
+   "quote": "She was born at 6 Queen Street, Portsea, on the south coast of England",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "אביה של הרתה איירטון, לוי מרקס, היה יהודי יליד פולין ובנו של פונדקאי.",
+   "source": "src2",
+   "quote": "The Jewish Levi Marks had been born in Poland, the son of a Polish innkeeper,",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "לוי מרקס היה שען ותכשיטן יהודי מפולין.",
+   "source": "src1",
+   "quote": "a Polish Jewish watchmaker and jeweller, Levi Marks",
+   "locator": "section 'Living and learning'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "אביה נמלט מרדיפות אנטישמיות בפולין.",
+   "source": "src4",
+   "quote": "Her father was a clockmaker and jeweler, who had escaped anti-Semitic persecution in his native Poland.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "אבי אמה, ג'וזף מוס, היה סוחר זכוכית יהודי מפורטסי.",
+   "source": "src2",
+   "quote": "Alice Theresa Moss, the daughter of Joseph Moss who was a Jewish glass merchant of Portsea.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "היא נשארה תמיד גאה במוצאה היהודי.",
+   "source": "src5",
+   "quote": "she always remained proud of her Jewish heritage.",
+   "locator": "main entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "אביה מת ב-1861 והשאיר שבעה ילדים ושמיני בדרך.",
+   "source": "src6",
+   "quote": "Her father died in 1861, leaving Sarah's mother with seven children and an eighth expected.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "מות האב הותיר את המשפחה בלי פרוטה.",
+   "source": "src1",
+   "quote": "leaving his family penniless",
+   "locator": "section 'Living and learning'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "אמה פרנסה את כל המשפחה בעבודות מחט.",
+   "source": "src7",
+   "quote": "supported the entire family by her needlework",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "היא נשלחה לגור אצל דודה שניהלה בית ספר.",
+   "source": "src3",
+   "quote": "she was sent to live with an aunt who ran a school.",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "הכינוי הרתה ניתן לה על שם גיבורת רומן.",
+   "source": "src7",
+   "quote": "Ottilie, (married name, Hancock) nicknamed Sarah “Hertha” after the ambitious heroine of a novel",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "היא נכנסה לגירטון קולג' בקיימברידג' ב-1877.",
+   "source": "src2",
+   "quote": "Hertha entered Girton College, University of Cambridge, in 1877.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ברברה בודישון גייסה כסף לשכר הלימוד שלה.",
+   "source": "src3",
+   "quote": "raised money for Hertha’s college fees",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "היא פגשה את בעלה כשלמדה במכללה הטכנית פינסברי.",
+   "source": "src3",
+   "quote": "while attending classes at Finsbury Technical College.",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "היא נישאה לוויל איירטון ב-1885, ובשנה שאחריה נולדה להם בת.",
+   "source": "src2",
+   "quote": "In 1885 Hertha married Will Ayrton and in the following year they had a daughter",
+   "locator": "marriage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ירושה מברברה בודישון אפשרה לה לפנות זמן למחקר.",
+   "source": "src3",
+   "quote": "it was a legacy from Barbara Bodichon which enabled her to employ a housekeeper and free up time for research.",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "היא קיבלה לידיה את הניסויים שערך קודם בעלה.",
+   "source": "src1",
+   "quote": "Ayrton took over the experiments previously conducted by her husband",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "המאמר נשרף בשוגג במשרד המזכיר בזמן שחיכה לפרסום.",
+   "source": "src8",
+   "quote": "was accidentally burnt in the Secretary's office, whilst awaiting publication.",
+   "locator": "Preface, p. vi, on Prof. Ayrton's Chicago Paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "משרת השתמש בניירות המחקר של ויל איירטון להדלקת האש.",
+   "source": "src7",
+   "quote": "Will Ayrton’s research papers on the electric arc were used by a servant to light the fire.",
+   "locator": "arc research",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "כתב היד שימש בשוגג חומר להצתת אש.",
+   "source": "src1",
+   "quote": "it was accidentally used as kindling for a fire",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "לא הייתה טיוטה ולא היה תקציר של המאמר.",
+   "source": "src9",
+   "quote": "No rough copy or even an abstract existed of the paper which had not been read in full",
+   "locator": "on the Chicago paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בעלה לא רצה לכתוב את המאמר מחדש, והיא פתחה במחקר משלה.",
+   "source": "src2",
+   "quote": "had no wish to rewrite it so his wife began her own research",
+   "locator": "electric arc",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "היא חזרה על המחקר של בעלה ומהר המשיכה מעבר לו.",
+   "source": "src1",
+   "quote": "at first replicating his research but quickly moving beyond it.",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "ויליאם פרש מן המחקר בעיקר מפני שרצה שהקרדיט יהיה כולו שלה.",
+   "source": "src9",
+   "quote": "from a staunch and largehearted wish that the credit for the work should be entirely her own",
+   "locator": "on the arc work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "איירטון תיארה את הקשת כנקודה מסנוורת עם קרניים דמויות מחט.",
+   "source": "src8",
+   "quote": "it appears to be simply a dazzlingly bright spot with needle-like rays diverging from it",
+   "locator": "Chapter I, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "קצות הפחמים לוהטים בלבן וביניהם אור סגול חלש.",
+   "source": "src8",
+   "quote": "The tips of both carbons are white hot, and in the space between them there is a faint purple light",
+   "locator": "Chapter I, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "השקע בקצה הפחם החיובי נקרא מכתש.",
+   "source": "src8",
+   "quote": "In all, the end of the positive carbon is more or less pointed, with a depression at the tip called the crater.",
+   "locator": "Chapter I, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "היא החזיקה ביד קשת בזרם יציב יותר משעה בכל פעם.",
+   "source": "src9",
+   "quote": "Mrs. Ayrton, by patient hand control, kept an arc under a steady current for more than an hour at a time",
+   "locator": "on the arc experiments",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "היא הגיעה לתוצאות עקביות והציגה אותן בעקומות ובמשוואות.",
+   "source": "src9",
+   "quote": "She obtained consistent results, expressed them, first in plotted curves, and then as equations",
+   "locator": "on the arc experiments",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "משוואת איירטון קושרת בין אורך הקשת, הלחץ והפרש הפוטנציאלים.",
+   "source": "src1",
+   "quote": "a linear relationship between arc length, pressure, and potential difference, the 'Ayrton equation'",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "ב-1895 וב-1896 היא פרסמה את תוצאותיה ב-12 מאמרים.",
+   "source": "src2",
+   "quote": "In the years 1895 and 1896 she published her results in 12 papers",
+   "locator": "electric arc",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "היא הודתה למר מאת'ר על עצות ועל עזרה בניסויים.",
+   "source": "src8",
+   "quote": "Mr. Mather for much valuable advice and assistance with experiments",
+   "locator": "Preface, p. vii",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "היא מצאה שמקור התופעה בחמצון של הפחם החיובי.",
+   "source": "src5",
+   "quote": "She found that this undesirable condition resulted from oxidation of the positive carbon.",
+   "locator": "arc research",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "הרחש בא מאוויר שפרץ פנימה והגדיל את המכתש.",
+   "source": "src2",
+   "quote": "The hissing was due to air rushing in, enlarging the crater and promoting unstable conditions.",
+   "locator": "electric arc, quoting J. Mason",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "החמצן הגיע אל המכתש והתרכב עם הפחם שעל פניו.",
+   "source": "src3",
+   "quote": "the effect of oxygen reaching this crater and combining with the carbon on the surface.",
+   "locator": "arc lamp paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "היא ייחסה את הרחש לחמצון ולא להתאדות של חומר האלקטרודה.",
+   "source": "src7",
+   "quote": "traced the hissing noise to oxidation rather than evaporation of the electrode material",
+   "locator": "arc research",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "היא הראתה שהתקלות העיקריות נגרמו מחמצון קצה הפחם החיובי.",
+   "source": "src2",
+   "quote": "Hertha Ayrton showed that the major problems were caused by oxidation of the carbon anode at its tip.",
+   "locator": "electric arc",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "ב-23 במרס 1899 היא קראה את מאמרה על הרחש לפני מוסד מהנדסי החשמל.",
+   "source": "src1",
+   "quote": "On 23 March 1899, Ayrton read a paper 'The Hissing of the Electric Arc' before the IEE",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "היא הייתה האישה הראשונה שהציגה מאמר במוסד.",
+   "source": "src6",
+   "quote": "in March 1899, was the first woman to present a paper to the Institution.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "עיתונאי תיאר אותה כגברת קטנה וכהת שיער במשקפי צבט.",
+   "source": "src2",
+   "quote": "a little dark-haired, dark-eyed lady, wearing pince-nez",
+   "locator": "press reports, 1899",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "העיתונות קשרה בין הסנסציה שעוררה לנוכחות הגדולה של חברים צעירים.",
+   "source": "src9",
+   "quote": "created a sensation which perhaps accounted in some degree for the unusually large attendance of young men members.",
+   "locator": "London press on the lecture",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "סוואן אמר שזה המאמר הראשון שהתקבל מגברת איירטון.",
+   "source": "src3",
+   "quote": "It is the first paper we have had the pleasure of receiving from Mrs Ayrton",
+   "locator": "quoted Swan",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "סוואן קיווה שזה לא יהיה המאמר האחרון.",
+   "source": "src3",
+   "quote": "I sincerely hope it will not be the last.",
+   "locator": "quoted Swan",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "סוואן קיווה לראות אותה בקרוב בין חברי המוסד.",
+   "source": "src10",
+   "quote": "If not, I hope we may look forward to the pleasure of numbering Mrs Ayrton among the members of the Institution before long.",
+   "locator": "quoted Swan",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "היא נבחרה לחברה הראשונה במאי 1899.",
+   "source": "src5",
+   "quote": "In May 1899 she was elected the first woman member.",
+   "locator": "IEE",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "היא נבחרה לחברה הראשונה במוסד יומיים אחרי הצגת המאמר.",
+   "source": "src1",
+   "quote": "Just two days after she delivered her paper, Ayrton was elected the first female member of the IEE.",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "החברה המלכותית הזמינה אותה להדגים את ניסוייה בערב השנתי.",
+   "source": "src1",
+   "quote": "invited by the Royal Society to demonstrate her electric arc experiments at their annual conversazione",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "היא הראתה שהרחקת האוויר מן האור מונעת את הרחש.",
+   "source": "src2",
+   "quote": "She calmly showed how, by excluding air from the light, its unpleasant hissing could be prevented",
+   "locator": "Daily News report of the Royal Society demonstration, 1899",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ג'ון פרי, עמית של בעלה, קרא את מאמרה לפני החברה המלכותית.",
+   "source": "src2",
+   "quote": "this was read to the Society by John Perry (a colleague of her husband)",
+   "locator": "Royal Society",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "נשים עדיין לא יכלו להציג מאמרים בחברה המלכותית.",
+   "source": "src1",
+   "quote": "women were still unable to present papers before this prestigious and traditional scientific society.",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הבודק דחה את מאמרה, והוא התקבל אחרי שהלורד ריילי נאבק למענה.",
+   "source": "src9",
+   "quote": "Her paper was rejected by the referee; but Lord Rayleigh entered the lists, championed her cause, her paper was accepted, and the Hughes gold medal was awarded to her for this and her work on the electric arc.",
+   "locator": "on the sand ripple paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ב-1902 היא פרסמה את הספר הקשת החשמלית.",
+   "source": "src1",
+   "quote": "In 1902, Ayrton published The Electric Arc, a comprehensive summary of her research",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "הספר צמח מסדרת מאמרים מ-1895 ו-1896.",
+   "source": "src8",
+   "quote": "This book, which owes its origin to a series of articles published in The Electrician in 1895-6,",
+   "locator": "Preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "סקירה בנייצ'ר בירכה אותה על מחקריה הקפדניים.",
+   "source": "src11",
+   "quote": "Mrs. Ayrton is to be congratulated, not only on the painstaking investigations which she has carried out",
+   "locator": "p. 124",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הספר נעשה לחיבור המקובל בתחום.",
+   "source": "src12",
+   "quote": "which became the standard work on the field",
+   "locator": "blog post",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "תשעה עמיתים חתמו על תעודת המועמדות שלה.",
+   "source": "src12",
+   "quote": "with the support of nine Fellows who signed her certificate of candidacy",
+   "locator": "blog post",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "חוות הדעת המשפטית קבעה שנשים נשואות אינן יכולות להיות עמיתות.",
+   "source": "src12",
+   "quote": "We are of opinion that married women are not eligible as Fellows of the Royal Society.",
+   "locator": "legal opinion quoted in blog post",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "ב-1906 היא הייתה האישה הראשונה שקיבלה את מדליית יוז.",
+   "source": "src2",
+   "quote": "they did award her their Hughes Medal in 1906 (the first award of this medal to a woman).",
+   "locator": "Royal Society",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "נימוקי המדליה מציינים את מחקרי הניסוי שלה בקשת ובאדוות חול.",
+   "source": "src13",
+   "quote": "for her experimental investigations on the electric arc, and also on sand ripples.",
+   "locator": "medal citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "מדליית יוז ניתנה לה על עבודתה בקשת החשמלית ובאדוות חול.",
+   "source": "src12",
+   "quote": "the Hughes medal for her work on the electric arc and on sand ripples",
+   "locator": "blog post",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "עברו עוד 102 שנים עד שאישה קיבלה שוב את המדליה.",
+   "source": "src12",
+   "quote": "It was another 102 years before the Hughes medal was again awarded to a woman.",
+   "locator": "blog post",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "היא רשמה פטנטים על שיפורים בפחמי זרקורים שפיתחה בשביל האדמירליות.",
+   "source": "src5",
+   "quote": "Ayrton patented a number of improvements in searchlight carbons that she developed for the British Admiralty.",
+   "locator": "arc research",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "פחם גדול בעל קצה מרובע נרגע אחרי רחש כעבור עשרים דקות או יותר.",
+   "source": "src9",
+   "quote": "A large square-ended carbon takes twenty minutes or more to settle down quietly after hissing",
+   "locator": "on searchlight carbons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "עיצוב נכון של הקצוות הביא את הקשת לפעולה טובה בתוך שניות אחדות.",
+   "source": "src9",
+   "quote": "by properly shaping the ends, the arc was in good order a few seconds after recarboning",
+   "locator": "on searchlight carbons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "האדמירליות ומשרד המלחמה קבעו תקן לפחמי הזרקורים.",
+   "source": "src9",
+   "quote": "Acting on this, the Admiralty and War Office standardized the carbons used for searchlights.",
+   "locator": "on searchlight carbons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "ארבעת הדוחות לאדמירליות נחשבו רשמית לדוחות של בעלה.",
+   "source": "src9",
+   "quote": "The four reports submitted to the Admiralty in 1904 - 8 were treated officially as his",
+   "locator": "on searchlight carbons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "היא תכננה מקרני קולנוע משופרים.",
+   "source": "src1",
+   "quote": "she also designed improved cinema projectors and more general arc lamp technology",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "שלושה עשר פטנטים שלה עסקו במנורות קשת ובאלקטרודות.",
+   "source": "src1",
+   "quote": "thirteen on arc lamps and electrodes.",
+   "locator": "section on patents",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "היא העבירה את המעבדה לחדר האורחים בבית מספר 41.",
+   "source": "src14",
+   "quote": "moved her laboratory into the drawing room at number 41",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "במלחמת העולם הראשונה היא תכננה מתקן ידני לפינוי גזים רעילים מן השוחות.",
+   "source": "src5",
+   "quote": "a hand-operated device she designed during World War 1 to clear poisonous gases from the trenches",
+   "locator": "later work",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "לוח מציין שהיא גרה בבית מ-1903 עד 1923.",
+   "source": "src14",
+   "quote": "HERTHA AYRTON 1854-1923 Physicist lived here 1903-1923",
+   "locator": "plaque wording",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "בהספד נכתב שהמוסד איבד את האישה היחידה שהייתה חברה בו.",
+   "source": "src15",
+   "quote": "has lost its only lady member.",
+   "locator": "1923 obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "היא נשארה האישה היחידה שהייתה חברה מלאה במוסד עד 1958.",
+   "source": "src1",
+   "quote": "Ayrton remained the sole female full member of the institution until 1958",
+   "locator": "section 'Arc angel: Ayrton's research on electric arcs in the 1890s'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "אביה, שען יהודי מפולין, מת כשהייתה בת שבע.",
+   "source": "src3",
+   "quote": "The third of a large family whose father, a Polish Jewish watchmaker, died when she was seven.",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "חברתה אוטילי בלינד כינתה אותה הרתה, על שם שיר של אלג'רנון סווינברן.",
+   "source": "src1",
+   "quote": "it was their daughter Ottilie Blind who nicknamed Ayrton ‘Hertha’ after Algernon Swinburne’s poem of the same name",
+   "locator": "section 'Living and learning'",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "חברה נתנה לה את השם הרתה, מתוך שיר של סווינברן.",
+   "source": "src3",
+   "quote": "It was at this time that a friend christened her ‘Hertha’, from a poem by Swinburne.",
+   "locator": "family paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "חלק מן הניסויים שבספר, ובהם כמה על הרחש, היו שייכים למאמר של בעלה.",
+   "source": "src8",
+   "quote": "some of those on hissing in the tenth, also belonged to this Chicago Paper",
+   "locator": "Preface, on Prof. Ayrton's Chicago Paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "אדוות החול שעל חוף הים משכו את תשומת ליבה ואת סקרנותה המדעית.",
+   "source": "src9",
+   "quote": "The wrinkles and ridges of sand on the sea shore attracted her attention and scientific inquisitiveness.",
+   "locator": "on the sand ripple work",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "כתב העת של קבוצת מוזיאון המדע: חייה ועולמה החומרי של הרתה מרקס איירטון",
+   "url": "https://journal.sciencemuseum.ac.uk/article/hertha-marks-ayrton/",
+   "kind": "academic",
+   "date": "2018"
+  },
+  {
+   "id": "src2",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: הרתה איירטון",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ayrton/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "המוסד להנדסה ולטכנולוגיה, חדשות לחברים: לכבוד הרתה איירטון",
+   "url": "https://www.theiet.org/membership/member-news/member-news-january-february-2026/celebrating-hertha-ayrton",
+   "kind": "official",
+   "date": "2026"
+  },
+  {
+   "id": "src4",
+   "label": "תוכנית למלסון, המכון הטכנולוגי של מסצ'וסטס: הרתה מרקס איירטון",
+   "url": "https://lemelson.mit.edu/resources/hertha-marks-ayrton",
+   "kind": "official"
+  },
+  {
+   "id": "src5",
+   "label": "מילון הביוגרפיות המדעיות השלם: איירטון, הרתה",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ayrton-hertha",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src6",
+   "label": "ארכיון המוסד להנדסה ולטכנולוגיה: ביוגרפיה של הרתה איירטון",
+   "url": "https://www.theiet.org/resources/library/archives/biographies/ayrtonh.cfm",
+   "kind": "archive"
+  },
+  {
+   "id": "src7",
+   "label": "ארכיון הנשים היהודיות: הרתה מרקס איירטון",
+   "url": "http://jwa.org/encyclopedia/article/ayrton-hertha-marks",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src8",
+   "label": "הרתה איירטון, הספר הקשת החשמלית, 1902, טקסט מלא",
+   "url": "https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t9b56fg1h.txt",
+   "kind": "academic",
+   "date": "1902"
+  },
+  {
+   "id": "src9",
+   "label": "א' פ' טרוטר, זיכרונות על גברת איירטון, באתר הספרייה של אוניברסיטת קליפורניה בלוס אנג'לס, באדיבות ארכיון מוסד מהנדסי החשמל",
+   "url": "http://cwp.library.ucla.edu/articles/ayrton/ayrtonrem.html",
+   "kind": "archive"
+  },
+  {
+   "id": "src10",
+   "label": "המוסד להנדסה ולטכנולוגיה, בלוג: על הרתה איירטון",
+   "url": "https://engx.theiet.org/b/blogs/posts/making-marks-the-ripple-of-a-stem-pioneer",
+   "kind": "blog",
+   "date": "2026-03-05"
+  },
+  {
+   "id": "src11",
+   "label": "נייצ'ר, 5 ביוני 1902: סקירת הספר הקשת החשמלית",
+   "url": "https://www.nature.com/articles/066124a0.pdf",
+   "kind": "academic",
+   "date": "1902-06-05"
+  },
+  {
+   "id": "src12",
+   "label": "החברה המלכותית, בלוג: כמעט עמיתה, הרתה איירטון",
+   "url": "https://royalsociety.org/blog/2012/03/almost-a-fellow/",
+   "kind": "official",
+   "date": "2012-03-08"
+  },
+  {
+   "id": "src13",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: הרתה איירטון ומדליית יוז",
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Ayrton_Hughes_Medal/",
+   "kind": "academic",
+   "date": "2016-08"
+  },
+  {
+   "id": "src14",
+   "label": "המורשת האנגלית: הלוח הכחול של הרתה איירטון",
+   "url": "https://english-heritage.org.uk/visit/blue-plaques/hertha-ayrton",
+   "kind": "official"
+  },
+  {
+   "id": "src15",
+   "label": "מדריך גרייס לתולדות התעשייה הבריטית: הרתה איירטון, הספדים מ-1923",
+   "url": "https://www.gracesguide.co.uk/Hertha_Ayrton",
+   "kind": "archive",
+   "date": "1923"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 86,
+   "w1_fixed": 6
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 6,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "hertha-ayrton-electric-arc-hissing",
+  "lead_id": "L0134",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "The Jewish Levi Marks had been born in Poland, the son of a Polish innkeeper,",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ayrton/"
+  }
+ }
+}

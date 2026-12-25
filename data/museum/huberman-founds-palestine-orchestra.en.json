@@ -4,7 +4,7 @@
  "deed": "הכנר ברוניסלב הוברמן ייסד ב-1936 את התזמורת הארץ-ישראלית וסייע למוזיקאים יהודים ולבני משפחותיהם להגר מאירופה לארץ ישראל.",
  "canonical_type": "rescue-operation",
  "year": "1936",
- "title": "The violinist who founded an orchestra in Palestine and opened an escape route for Jewish musicians",
+ "title": "The violinist who founded the Israel Philharmonic and saved Jewish musicians from the Nazis",
  "trailer": [
   {
    "text": "The violinist who founded the orchestra deliberately took no part in concerts it gave in its early days, so that it could take centre stage.",
@@ -98,6 +98,27 @@
    "title": "The boy from Częstochowa",
    "kind": "story",
    "paragraphs": [
+    [
+     {
+      "text": "In 1936 Palestine was the name of the territory under the British Mandate, and the orchestra was first called the Palestine Orchestra.",
+      "claims": [
+       "c-fix-21",
+       "c-fix-22"
+      ]
+     },
+     {
+      "text": "Jewish institutions used the name too: The Jerusalem Post was then called The Palestine Post.",
+      "claims": [
+       "c-fix-23"
+      ]
+     },
+     {
+      "text": "In 1948, when Israel became an independent state, the orchestra's name was changed to the Israel Philharmonic Orchestra.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ],
     [
      {
       "text": "Bronisław Huberman was born on 19 December 1882 in Częstochowa, Poland.",
@@ -1534,6 +1555,30 @@
    "quote": "Huberman invited the greatest conductor of the time, Arturo Toscanini, to conduct the opening concert, performed at the Levant Fair in Tel Aviv on 26 December 1936.",
    "locator": "history",
    "status": "confirmed"
+  },
+  {
+   "id": "c-fix-21",
+   "text": "פלשתינה היה שם שטח המנדט הבריטי: המטבעות של פלשתינה המנדטורית נטבעו בשנים 1927 עד 1946.",
+   "source": "src-fix-21",
+   "quote": "Coins for Mandatory Palestine were minted from 1927 until 1946 and were based on the Palestine Pound.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-22",
+   "text": "התזמורת נקראה בתחילה תזמורת פלשתינה.",
+   "source": "src17",
+   "quote": "On 26 December 1936, The Palestine Orchestra was born.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-23",
+   "text": "בתקופת המנדט נקראו התזמורת והעיתון ג'רוזלם פוסט בשמות שיש בהם פלשתינה.",
+   "source": "src-fix-21",
+   "quote": "were then called the Palestine Philharmonic Orchestra and The Palestine Post, respectively.",
+   "locator": "body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1650,6 +1695,13 @@
    "label": "Leo Baeck Institute, archive record: Palestine Orchestra, Tel Aviv, signed photograph postcard",
    "url": "https://www.lbi.org/griffinger/record/210514",
    "kind": "archive"
+  },
+  {
+   "id": "src-fix-21",
+   "label": "The Jerusalem Post, Jerusalem Report: article by Jacob Sivak on the name Palestine and Mandate coins, 2021",
+   "url": "https://www.jpost.com/jerusalem-report/how-was-israel-once-palestine-new-books-and-old-coins-680467",
+   "kind": "news",
+   "date": "2021-09-27"
   }
  ],
  "media": [
@@ -1713,7 +1765,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 86,
+   "confirmed": 89,
    "w1_fixed": 12
   },
   "w1": {

@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -247,7 +249,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -615,7 +619,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -703,7 +709,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1566,7 +1574,62 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SzAq60VvbXw",
+   "youtube_id": "SzAq60VvbXw",
+   "source_page": "https://www.youtube.com/watch?v=SzAq60VvbXw",
+   "source_name": "NOVA PBS Official",
+   "credit": "NOVA PBS Official",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של תוכנית המדע \"נובה\" ברשת השידור הציבורית האמריקנית: איך ורה רובין פרצה מחסומים באסטרונומיה.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xenpyjMNngI",
+   "youtube_id": "xenpyjMNngI",
+   "source_page": "https://www.youtube.com/watch?v=xenpyjMNngI",
+   "source_name": "AIP History",
+   "credit": "AIP History",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מריאיון היסטוריה שבעל פה: ורה רובין על הפיזיקה והאסטרונומיה באוניברסיטת קורנל, בערוץ ההיסטוריה של המכון האמריקני לפיזיקה.",
+   "illustrates": [
+    "s2"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=c68iCJAn2mM",
+   "youtube_id": "c68iCJAn2mM",
+   "source_page": "https://www.youtube.com/watch?v=c68iCJAn2mM",
+   "source_name": "Carnegie Earth & Planets Laboratory",
+   "credit": "Carnegie Earth & Planets Laboratory",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מעבדת כדור הארץ וכוכבי הלכת של קרנגי על המשך מסעה של ורה רובין להבנת החומר האפל.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

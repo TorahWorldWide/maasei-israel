@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -725,7 +727,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1684,7 +1688,26 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RRDQhBFhuiE",
+   "youtube_id": "RRDQhBFhuiE",
+   "source_page": "https://www.youtube.com/watch?v=RRDQhBFhuiE",
+   "source_name": "ResearchChannel",
+   "credit": "ResearchChannel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על חייה של ליזה מייטנר ועל הישג שהתעלמו ממנו, בערוץ ריסרץ' צ'אנל.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

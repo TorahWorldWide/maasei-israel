@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -247,7 +249,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -615,7 +619,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -703,7 +709,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1566,7 +1574,62 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SzAq60VvbXw",
+   "youtube_id": "SzAq60VvbXw",
+   "source_page": "https://www.youtube.com/watch?v=SzAq60VvbXw",
+   "source_name": "NOVA PBS Official",
+   "credit": "NOVA PBS Official",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from the PBS science program NOVA on how Vera Rubin broke barriers in astronomy.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xenpyjMNngI",
+   "youtube_id": "xenpyjMNngI",
+   "source_page": "https://www.youtube.com/watch?v=xenpyjMNngI",
+   "source_name": "AIP History",
+   "credit": "AIP History",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An oral history excerpt: Vera Rubin on physics and astronomy at Cornell University, on the American Institute of Physics history channel.",
+   "illustrates": [
+    "s2"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=c68iCJAn2mM",
+   "youtube_id": "c68iCJAn2mM",
+   "source_page": "https://www.youtube.com/watch?v=c68iCJAn2mM",
+   "source_name": "Carnegie Earth & Planets Laboratory",
+   "credit": "Carnegie Earth & Planets Laboratory",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from the Carnegie Earth & Planets Laboratory on continuing Vera Rubin's quest to understand dark matter.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

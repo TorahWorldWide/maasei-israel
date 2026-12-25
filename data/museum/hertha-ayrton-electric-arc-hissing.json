@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולדה",
@@ -381,7 +383,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -1545,7 +1549,26 @@
    "date": "1923"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ahLt9Aqc_wM",
+   "youtube_id": "ahLt9Aqc_wM",
+   "source_page": "https://www.youtube.com/watch?v=ahLt9Aqc_wM",
+   "source_name": "The Royal Society",
+   "credit": "The Royal Society",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של החברה המלכותית הבריטית על הרתה איירטון והקשת החשמלית.",
+   "illustrates": [
+    "s5"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

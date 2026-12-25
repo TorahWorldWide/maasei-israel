@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -145,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -505,7 +509,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -1603,7 +1609,44 @@
    "date": "2023-06-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tNNyAyMRsgE",
+   "youtube_id": "tNNyAyMRsgE",
+   "source_page": "https://www.youtube.com/watch?v=tNNyAyMRsgE",
+   "source_name": "Perimeter Institute for Theoretical Physics",
+   "credit": "Perimeter Institute for Theoretical Physics",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A public lecture on Emmy Noether's life, work and influence, on the channel of the Perimeter Institute for Theoretical Physics.",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w7Q5mQA_74o",
+   "youtube_id": "w7Q5mQA_74o",
+   "source_page": "https://www.youtube.com/watch?v=w7Q5mQA_74o",
+   "source_name": "World Science Festival",
+   "credit": "World Science Festival",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Episode 25 of the World Science Festival series \"Your Daily Equation\", on Noether's theorem: symmetry and conservation.",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

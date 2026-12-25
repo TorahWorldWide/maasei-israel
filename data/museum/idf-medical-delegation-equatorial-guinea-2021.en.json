@@ -56,7 +56,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "When",
@@ -153,7 +155,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s2",
@@ -257,7 +261,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s3",
@@ -339,7 +345,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -1619,7 +1627,65 @@
       "date": "2021-02-21"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bata%20%288078054292%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bata_(8078054292).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "carlos de celis from madrid, ESPAÑA",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-10-11",
+      "width": 768,
+      "height": 512,
+      "caption": "A view over the city of Bata, Equatorial Guinea, 2012"
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bata%2C%202015-02%20-i---i-%20%2816325440088%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bata,_2015-02_-i---i-_(16325440088).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ben Sutherland from Crystal Palace, London, UK",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2015-02-04",
+      "width": 4928,
+      "height": 3264,
+      "caption": "An avenue in Bata, February 2015"
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bata%2C%202015-02%20-i---i-%20%2816513151145%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bata,_2015-02_-i---i-_(16513151145).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ben Sutherland from Crystal Palace, London, UK",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2015-02-04",
+      "width": 4928,
+      "height": 3264,
+      "caption": "The seafront and promenade in Bata, February 2015"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -1,0 +1,1723 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "benoit-mandelbrot-fractal-geometry",
+ "deed": "המתמטיקאי בנואה מנדלברוט יצר את תחום הגאומטריה הפרקטלית וטבע ב-1975 את המילה פרקטל.",
+ "canonical_type": "idea-that-changed",
+ "year": "1975",
+ "title": "המתמטיקאי בנואה מנדלברוט נתן לצורות המחוספסות של הטבע שם: פרקטלים",
+ "trailer": [
+  {
+   "text": "המתמטיקאי בנואה מנדלברוט, שנולד למשפחה יהודית בוורשה, טבע ב-1975 את המילה פרקטל לצורות המחוספסות שראה סביבו.",
+   "claims": [
+    "c3",
+    "c10",
+    "c29"
+   ]
+  },
+  {
+   "text": "פרקטל הוא צורה שאפשר לפרק לחלקים קטנים, וכל אחד מהם דומה לשלם, כמו בכרובית.",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "text": "בצרפת של ימי הכיבוש הגרמני השתמש מנדלברוט בשם בדוי ובניירות מזויפים, והתחזה לשוליה של יצרן כלים.",
+   "claims": [
+    "c22",
+    "c19"
+   ]
+  },
+  {
+   "text": "הוא שאל מה אורכו של החוף של בריטניה, והראה שהתשובה תלויה בכמה מקרוב מסתכלים.",
+   "claims": [
+    "c41",
+    "c44",
+    "c-fix-3"
+   ]
+  },
+  {
+   "text": "כשהופיעו על מסך המחשב צורות פרועות, הוא חשד בתחילה שהציוד מקולקל.",
+   "claims": [
+    "c63"
+   ]
+  },
+  {
+   "text": "ואת השם לכל זה הוא מצא במילון לטיני, בחדר העבודה של אחד מבניו.",
+   "claims": [
+    "c49",
+    "c50",
+    "c52"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "20 בנובמבר 1924, ורשה",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "label": "המילה פרקטל",
+   "value": "נטבעה ב-1975",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "label": "מקום העבודה",
+   "value": "מרכז המחקר של יבמ בניו יורק, משנת 1958",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "label": "הספר המרכזי",
+   "value": "הגאומטריה הפרקטלית של הטבע, 1982",
+   "claims": [
+    "c67"
+   ]
+  },
+  {
+   "label": "פרסים",
+   "value": "פרס וולף לפיזיקה, 1993. פרס יפן, 2003, עם ג'יימס יורק",
+   "claims": [
+    "c78",
+    "c79"
+   ]
+  },
+  {
+   "label": "נפטר",
+   "value": "14 באוקטובר 2010, קיימברידג', מסצ'וסטס",
+   "claims": [
+    "c84"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "מהו פרקטל",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פרקטל הוא צורה גאומטרית שאפשר לפרק לחלקים קטנים יותר, וכל אחד מהם דומה לשלם.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "כרובית היא דוגמה יומיומית: כל חלק שלה מזכיר את השלם.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "את המילה טבע בנואה מנדלברוט ב-1975, כדי לתאר את הצורות המחוספסות אך המובנות שראה סביבו.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "\"עננים אינם כדורים, הרים אינם חרוטים, קווי חוף אינם מעגלים\", כך ניסח זאת.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מתמטיקאים תיארו צורות מהסוג הזה כבר מסוף המאה ה-19.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "לפי כתב העת פיזיקס טודיי, מנדלברוט המציא את המונח אבל לא גילה את הפרקטלים.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "הוא עצמו דימה את תרומתו ליצירת שפה ממילים שכבר היו קיימות.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "בטבע יש לדפוס הזה גבול: הוא נשבר ברמה של מולקולות ואטומים.",
+      "claims": [
+       "c8"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "משפחה יהודית מוורשה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מנדלברוט נולד בוורשה ב-20 בנובמבר 1924.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "משפחתו הייתה משפחה יהודית ליטאית שחיה בעיר.",
+      "claims": [
+       "c10",
+       "c11"
+      ]
+     },
+     {
+      "text": "אביו התפרנס ממכירת בגדים, ואמו למדה רפואה והתמחתה ברפואת שיניים.",
+      "claims": [
+       "c12",
+       "c-fix-8"
+      ]
+     },
+     {
+      "text": "דודו, שולם מנדלברוט, היה פרופסור למתמטיקה בקולז' דה פראנס.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "הילד אהב במיוחד מפות ושחמט.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "הוא ראה במשחקי שחמט צורות גאומטריות ולא תרגילי היגיון.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1936 ברחה המשפחה מהצרות שהלכו והתפתחו בפולין ועברה לפריז.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "\"מכל האנשים שהכרנו, רק אנחנו עברנו לצרפת ושרדנו\", כתב מנדלברוט.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "שם בדוי וניירות מזויפים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "גם בצרפת, תחת הכיבוש הגרמני, ריחף איום תמידי על היהודים.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "המשפחה ברחה מפריז לדרום, לאזור שלא נכבש.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "היא שרדה בעיירה טול.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "אבל ב-1943 נעשתה טול מסוכנת מדי, והמשפחה התפצלה.",
+      "claims": [
+       "c-fix-6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מנדלברוט השתמש בשם בדוי ובניירות מזויפים, והתחזה לשוליה של יצרן כלים.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "אחרי שכמעט נעצר הוא הגיע לליון.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "בשלב מסוים ניצל בקושי מגירוש וממוות סביר.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "את הצלת חייו הוא זקף לנדיבותם של אנשי טול.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "המלחמה ואיום העוני הרחיקו אותו מבית הספר, והוא למד במידה רבה לבדו.",
+      "claims": [
+       "c26"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "המאמר מסל הניירות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "דודו שולם שלף מסל הניירות תדפיס על משהו שנקרא חוק ציפף, והושיט לו אותו בזלזול.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "מנדלברוט קרא אותו במטרו, בדרך הביתה מהדוד.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "ב-1952 קיבל דוקטורט במדעים מתמטיים מאוניברסיטת פריז.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1958 התחיל לעבוד במרכז המחקר על שם תומס ג'יי ווטסון של חברת יבמ, ביורקטאון הייטס שבמדינת ניו יורק.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "הוא בא לעבודת קיץ, אבל לפי הביוגרפיה של האקדמיה הלאומית למדעים היא נמשכה 35 שנה, עם עיקופים רבים בדרך.",
+      "claims": [
+       "c31",
+       "c-fix-7"
+      ]
+     },
+     {
+      "text": "\"לא היה שום מקום אחר, בשום מדינה, שבו יכולתי לעשות את סוג העבודה שלי\", אמר.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "הרעש שהפריע למידע",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1961 עבד מנדלברוט ביבמ כמדען מחקר.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "סוג של רעש לבן הפריע שוב ושוב לזרימת המידע.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "החברה ביקשה ממנו לעבוד על סילוק הרעש, שנראה אקראי.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "על התפלגות השגיאות בקווי הטלפון הוא עבד יחד עם ג'יי ברגר.",
+      "claims": [
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "התברר שהשגיאות לא היו אקראיות לגמרי.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "הרעש נטה להופיע בצרורות, בדפוסים שנשארו קבועים.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "הדפוס היה דומה במפתיע ביממה, בשעה ובשנייה.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כשניתח רישומים של מחירי כותנה, מצא שהעקומות של השינויים היומיים, החודשיים והשנתיים זהות.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "נתונים דומים מצא גם בשיטפונות הנילוס, במחירי החיטה ובשערי הריבית.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "מה אורכו של החוף של בריטניה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מנדלברוט פרסם מאמר ששמו פותח בשאלה: \"מה אורכו של החוף של בריטניה?\"",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "הרשימו אותו גם תצפיותיו של החוקר לואיס פריי ריצ'רדסון על אורכם של קווי חוף.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "ריצ'רדסון כבר ראה שאורכי הגבולות שפורסמו משתנים לפי רזולוציית המדידה.",
+      "claims": [
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "הוא מת ב-1953, ומנדלברוט הוא שקידם את ממצאיו.",
+      "claims": [
+       "c43",
+       "c-fix-1"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מנדלברוט הראה שהתשובה תלויה בכמה מקרוב מסתכלים.",
+      "claims": [
+       "c44",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "קו החוף מתארך כשמביאים בחשבון כל מפרץ וכל מפרצון.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "לכן אורכו הוא, במובן מסוים, אינסופי.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "החוף של בריטניה מפותל עד כדי כך שהממד הפרקטלי שלו הוא 1.25.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "המילון הלטיני",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1975, סיפר מנדלברוט, עבודתו אילצה אותו לטבוע מילה: פרקטל.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "הוא הלך לחדר העבודה של אחד מבניו, ושם היה מילון לטיני.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "המילים הובילו אותו כולן למילה הלטינית פרקטוס.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "היא מתארת, לדבריו, מה שאבן נעשית אחרי שמכים בה.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "הוא חיפש מילה שתתאים לפחות לצרפתית ולאנגלית, והגיע לפרקטל.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "שם ספרו הצרפתי שונה ל\"העצמים הפרקטליים\".",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "המילה החדשה שובצה לאורך הספר בכל מקום שבו התאימה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "הספר יצא בצרפתית ב-1975, וכותרת המשנה שלו הייתה \"צורה, מקריות וממד\".",
+      "claims": [
+       "c55"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "הצורה שעל המסך",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מנדלברוט היה מהראשונים שהשתמשו בגרפיקה ממוחשבת כדי ליצור ולהציג תמונות פרקטליות מורכבות.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "בעזרת כישורי התכנות של עמיתו ביבמ ריצ'רד ווס הוא בנה תמונות מלאכותיות של איים וקווי חוף.",
+      "claims": [
+       "c-fix-5"
+      ]
+     },
+     {
+      "text": "פרקטל אחד, שנקרא על שמו קבוצת מנדלברוט, נעשה מוכר בכל העולם.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "דודו שולם הוא שהפנה אותו בתחילה לעבודתם של ז'וליה ופאטו.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "המקורות חלוקים מתי והיכן ראה מנדלברוט את הקבוצה לראשונה.",
+      "claims": [
+       "c59",
+       "c60",
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי הסופר ג'ים הולט, הוא עבד על מחשב וקס חדש לגמרי במרתף של מרכז המדע בהרווארד.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "בתחילה חשד שהמהומה הגאומטרית שראה נגרמה מציוד מקולקל.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "אבל ככל שהמחשב התקרב, הדפוס נעשה מדויק יותר.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "\"הראשונות היו מאוד גסות\", אמר מנדלברוט על התמונות, \"כל תמונה גסה שאלה שאלה\".",
+      "claims": [
+       "c65",
+       "c66"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "\"יפות, אבל די חסרות תועלת\"",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1982 יצא ספרו \"הגאומטריה הפרקטלית של הטבע\".",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "ההכרה בפרקטלים התעכבה עשורים, למורת רוחו.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "מסקנותיו סתרו לא פעם את הדעה המקובלת, וזה האט את קבלתן.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "הוא סיפר ששמע אינספור פעמים שפרקטלים הם \"תמונות יפות, אבל די חסרות תועלת\".",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "היינץ אוטו פייטגן, פרופסור למתמטיקה באוניברסיטת ברמן, צוטט ב-2010 בעיתון דה טק ואמר שמנדלברוט לא מקדיש חודשים או שנים להוכחת מה שראה.",
+      "claims": [
+       "c71",
+       "c-fix-9"
+      ]
+     },
+     {
+      "text": "אבל מבחינת ההשפעה בתוך המתמטיקה והיישומים במדעים, הוסיף פייטגן, הוא מהדמויות החשובות ביותר ב-50 השנים האחרונות.",
+      "claims": [
+       "c72"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מעצבים גרפיים ויוצרי סרטים השתמשו בעבודתו כדי לבנות עולמות פרקטליים שנראים כמו במציאות.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "לפי יבמ, אנטנות פרקטליות משמשות במכשירים אלחוטיים רבים.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "חוקרים יצרו מודלים של זרימת דם לגילוי מוקדם של תאים סרטניים.",
+      "claims": [
+       "c75"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m2"
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "קביעות בגיל 75",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1974 מונה מנדלברוט לעמית יבמ, הדרגה הטכנית הגבוהה ביותר בחברה.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "מכון פרנקלין הוקיר אותו ב-1986 על יצירת תחום הגאומטריה הפרקטלית.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "ב-1993 זכה בפרס וולף לפיזיקה.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "את פרס יפן לשנת 2003 קיבל יחד עם ג'יימס יורק, על מושגים אוניברסליים במערכות מורכבות: כאוס ופרקטלים.",
+      "claims": [
+       "c79",
+       "c80"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1987 התחיל ללמד באוניברסיטת ייל.",
+      "claims": [
+       "c81"
+      ]
+     },
+     {
+      "text": "קביעות אקדמית קיבל שם ב-1999, בגיל 75.",
+      "claims": [
+       "c81",
+       "c82"
+      ]
+     },
+     {
+      "text": "\"זה לא היה קו ישר בין ההתחלה לסוף\", אמר, \"זה היה קו עקום מאוד\".",
+      "claims": [
+       "c83"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מנדלברוט נפטר מסרטן הלבלב ב-14 באוקטובר 2010 בקיימברידג' שבמסצ'וסטס.",
+      "claims": [
+       "c84"
+      ]
+     },
+     {
+      "text": "הוא השאיר אחריו את אשתו אלייט ושני בנים.",
+      "claims": [
+       "c85"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי והיכן ראה מנדלברוט לראשונה את קבוצת מנדלברוט?",
+   "versions": [
+    {
+     "says": "לפי הגרדיאן, ב-1 במרץ 1980, במרכז המחקר של יבמ על שם ווטסון.",
+     "claims": [
+      "c59"
+     ]
+    },
+    {
+     "says": "לפי ג'ים הולט, ב-1980, בהרווארד.",
+     "claims": [
+      "c60"
+     ]
+    },
+    {
+     "says": "לפי סטיבן וולפרם, ב-1979.",
+     "claims": [
+      "c61"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "בהקלטה מנדלברוט אומר רק שהלך לחדר העבודה של אחד מבניו, בלי לומר באיזה בן מדובר.",
+   "claims": [
+    "c49"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פרקטלים הם צורות שאפשר לפרק לחלקים קטנים שכל אחד מהם דומה לשלם.",
+   "source": "src1",
+   "quote": "Fractals are geometric shapes that can be broken down into smaller parts ... each of which resembles the whole",
+   "locator": "definition",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "כל חלק של כרובית מזכיר את השלם.",
+   "source": "src2",
+   "quote": "Each of its parts echoes the whole.",
+   "locator": "cauliflower",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "ב-1975 טבע מנדלברוט את המונח פרקטל לצורות מחוספסות אך מובנות.",
+   "source": "src3",
+   "quote": "In 1975 he coined the term fractal to describe the rough but structured forms he saw all around him.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "מנדלברוט ניסח שעננים אינם כדורים, הרים אינם חרוטים וקווי חוף אינם מעגלים.",
+   "source": "src4",
+   "quote": "Clouds are not spheres, mountains are not cones, coastlines are not circles,",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "מתמטיקאים תיארו צורות כאלה מסוף המאה ה-19.",
+   "source": "src4",
+   "quote": "Mathematicians had been describing these types of shapes since the late 19th century.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "פיזיקס טודיי כותב שמנדלברוט המציא את המונח אך לא גילה את הפרקטלים.",
+   "source": "src5",
+   "quote": "Although Mandelbrot invented the term in 1975, he didn’t actually discover fractals.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "מנדלברוט דימה את תרומתו ליצירת שפה ממילים קיימות.",
+   "source": "src5",
+   "quote": "He likened his contribution to that of creating a language from previously existing words.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "בטבע הדפוס נשבר ברמה של מולקולות ואטומים.",
+   "source": "src4",
+   "quote": "the pattern breaks down at the level of molecules and atoms.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "מנדלברוט נולד ב-20 בנובמבר 1924 בוורשה.",
+   "source": "src6",
+   "quote": "was born on November 20 1924 in Warsaw, Poland",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "מנדלברוט נולד בוורשה ב-1924 למשפחה יהודית ליטאית.",
+   "source": "src7",
+   "quote": "Born to a Lithuanian Jewish family in Warsaw in 1924, he fled from the Nazis with his family in 1936",
+   "locator": "Childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הגרדיאן כותב שמנדלברוט נולד למשפחה יהודית ליטאית שחיה בוורשה.",
+   "source": "src8",
+   "quote": "into a Lithuanian-Jewish family living in Warsaw",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "אביו של מנדלברוט התפרנס ממכירת בגדים.",
+   "source": "src6",
+   "quote": "His father made his living selling clothes",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "דודו שולם מנדלברוט היה פרופסור למתמטיקה בקולז' דה פראנס.",
+   "source": "src6",
+   "quote": "one uncle, Szolem Mandelbrot, a Professor of Mathematics at the Collège de France",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "בילדותו אהב מנדלברוט במיוחד מפות ושחמט.",
+   "source": "src9",
+   "quote": "Young Benoit was especially fond of maps and chess.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "בילדותו ראה מנדלברוט משחקי שחמט במונחים גאומטריים ולא לוגיים.",
+   "source": "src5",
+   "quote": "As a boy, he saw chess games in geometric rather than logical terms",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "ב-1936 ברחה המשפחה מהצרות שהתפתחו בפולין ועברה לפריז.",
+   "source": "src9",
+   "quote": "In 1936 the family fled the troubles developing in Poland and moved to Paris.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "מנדלברוט כתב שמכל האנשים שהכירו רק בני משפחתו עברו לצרפת ושרדו.",
+   "source": "src2",
+   "quote": "Of the people we knew, we alone moved to France and survived,",
+   "locator": "review of the memoir",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "תחת הכיבוש הגרמני היה האיום על היהודים נוכח תמיד.",
+   "source": "src3",
+   "quote": "the threat to Jews from the German occupation was ever present.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "המשפחה ברחה מפריז לאזור הדרומי שלא נכבש.",
+   "source": "src10",
+   "quote": "fled Paris for the southern, unoccupied zone",
+   "locator": "review",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "המשפחה שרדה בעיירה טול.",
+   "source": "src10",
+   "quote": "survived in the small town of Tulle",
+   "locator": "review",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "מנדלברוט השתמש בשם בדוי ובניירות מזויפים והתחזה לשוליה של יצרן כלים.",
+   "source": "src2",
+   "quote": "Using an assumed name and furnished with fake papers, Mandelbrot pretended to be an apprentice toolmaker",
+   "locator": "war years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "אחרי שכמעט נעצר הגיע מנדלברוט לליון.",
+   "source": "src2",
+   "quote": "After a close brush with arrest, he made his way to Lyon,",
+   "locator": "war years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "בשלב מסוים ניצל מנדלברוט בקושי מגירוש וממוות סביר.",
+   "source": "src3",
+   "quote": "At one point, he narrowly escaped deportation and probable death.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "מנדלברוט זקף את הצלת חייו לנדיבותם של אנשי טול.",
+   "source": "src9",
+   "quote": "In fact, Benoit credited the generosity of the people of Tulle for saving his life.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "המלחמה ואיום העוני הרחיקו את מנדלברוט מבית הספר והוא למד במידה רבה לבדו.",
+   "source": "src6",
+   "quote": "the war, the constant threat of poverty and the need to survive kept him away from school ... he was largely self taught",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "דודו של מנדלברוט שלף מסל הניירות תדפיס על חוק ציפף והושיט לו אותו.",
+   "source": "src2",
+   "quote": "disdainfully pulled from a wastebasket and handed to him a reprint about something called Zipf’s law.",
+   "locator": "Paris after the war",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "מנדלברוט קרא את התדפיס במטרו בדרך הביתה מדודו.",
+   "source": "src2",
+   "quote": "on the metro ride home from his uncle's",
+   "locator": "Paris after the war",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "מנדלברוט קיבל דוקטורט במדעים מתמטיים מאוניברסיטת פריז ב-1952.",
+   "source": "src9",
+   "quote": "Benoit earned his Ph.D. in mathematical sciences from the University of Paris in 1952.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "ב-1958 התחיל מנדלברוט לעבוד במרכז המחקר של יבמ ביורקטאון הייטס.",
+   "source": "src7",
+   "quote": "In 1958, Mandelbrot took a position at the Thomas J. Watson Research Center in Yorktown Heights, New York",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "עבודת הקיץ של מנדלברוט ביבמ נמשכה 35 שנה.",
+   "source": "src9",
+   "quote": "This “summer job” continued for 35 years, though the path from 1958 to 1993 was far from direct and included many detours.",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "מנדלברוט אמר שלא היה מקום אחר שבו יכול לעשות את סוג העבודה שלו.",
+   "source": "src11",
+   "quote": "There was no other place in any country where I could do my kind of work.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ב-1961 עבד מנדלברוט ביבמ כמדען מחקר.",
+   "source": "src12",
+   "quote": "In 1961, Mandelbrot was working for IBM as a research scientist",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "סוג של רעש לבן הפריע לזרימת המידע.",
+   "source": "src12",
+   "quote": "a kind of white noise kept disturbing the information flow",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "יבמ ביקשה ממנדלברוט לעבוד על סילוק רעש שנראה אקראי.",
+   "source": "src8",
+   "quote": "The company asked him to work on eliminating the apparently random noise",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "השגיאות לא היו אקראיות לגמרי.",
+   "source": "src8",
+   "quote": "The errors were not in fact completely random",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "מנדלברוט גילה שהרעש מופיע בצרורות ובדפוסים קבועים.",
+   "source": "src7",
+   "quote": "He discovered that the noise tended to appear in bunches, with patterns that remained constant",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "דפוס הרעש היה דומה במפתיע ביממה, בשעה ובשנייה.",
+   "source": "src12",
+   "quote": "whether it represented data over the course of a day, an hour or a second, the pattern of disturbance was surprisingly similar.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "עקומות השינוי היומיות, החודשיות והשנתיות של מחירי הכותנה היו זהות.",
+   "source": "src6",
+   "quote": "when he analysed statistical records of cotton prices ... the curves of daily monthly and yearly price changes were identical",
+   "locator": "cotton",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "מנדלברוט מצא נתונים דומים בשיטפונות הנילוס, במחירי כותנה וחיטה ובשערי ריבית.",
+   "source": "src3",
+   "quote": "He went on to find similar data for the floods of the Nile, cotton prices, wheat prices and interest rates.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "מנדלברוט פרסם מאמר על השאלה מה אורכו של החוף של בריטניה.",
+   "source": "src3",
+   "quote": "How Long is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+   "locator": "references",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "תצפיותיו של ריצ'רדסון מ-1961 על אורכם של קווי חוף הרשימו את מנדלברוט.",
+   "source": "src8",
+   "quote": "Mandelbrot was struck too by Richardson's 1961 observations on the lengths of coastlines",
+   "locator": "coast",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "אחרי מותו של ריצ'רדסון קידם מנדלברוט את ממצאיו.",
+   "source": "src5",
+   "quote": "Richardson’s death soon after left Mandelbrot to promote Richardson’s findings",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "מנדלברוט הופתע לגלות שאורך החוף תלוי בכמה מקרוב מסתכלים.",
+   "source": "src7",
+   "quote": "The answer, he was surprised to discover, depends on how closely one looks.",
+   "locator": "coast",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "קו החוף מתארך כשמביאים בחשבון כל מפרץ ומפרצון.",
+   "source": "src6",
+   "quote": "the coastline grows longer as one takes into account first every bay or inlet",
+   "locator": "coast",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "אורכו של קו החוף הוא במובן מסוים אינסופי.",
+   "source": "src12",
+   "quote": "As a result, the length of the coastline is, in a sense, infinite.",
+   "locator": "coast",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "לקו החוף של בריטניה יש ממד פרקטלי של 1.25.",
+   "source": "src2",
+   "quote": "The coastline of Britain, for example, is so wiggly that it has a fractal dimension of 1.25;",
+   "locator": "fractal dimension",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "מנדלברוט אמר שב-1975 עבודתו אילצה אותו לטבוע את המילה פרקטל.",
+   "source": "src11",
+   "quote": "In 1975, my work forced me to coin one: fractal.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "מנדלברוט הלך לחדר העבודה של אחד מבניו, ושם היה מילון לטיני.",
+   "source": "src13",
+   "quote": "I went to one of our sons' study. ... He had the Latin dictionary",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "המילים במילון הובילו כולן למילה הלטינית פרקטוס.",
+   "source": "src13",
+   "quote": "They all refer to the Latin word fractus.",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "לדברי מנדלברוט, פרקטוס מתארת מה שאבן נעשית אחרי שמכים בה.",
+   "source": "src13",
+   "quote": "it describes what a stone becomes after you hit it",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "מנדלברוט חיפש מילה שתתאים לפחות לצרפתית ולאנגלית והגיע לפרקטל.",
+   "source": "src13",
+   "quote": "trying to get a word good in French and English at least ... and hit upon fractal.",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "שם הספר שונה לעצמים הפרקטליים.",
+   "source": "src13",
+   "quote": "The title was changed to Les Objets Fractal",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "המילה פרקטל שובצה לאורך הספר במקומות שבהם התאימה.",
+   "source": "src13",
+   "quote": "the word 'fractal' was put all over where it belonged.",
+   "locator": "transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "הספר העצמים הפרקטליים: צורה, מקריות וממד יצא בצרפתית ב-1975.",
+   "source": "src9",
+   "quote": "Les objets fractals: Forme, hazard, et dimension.",
+   "locator": "bibliography, 1975",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "מנדלברוט היה מהראשונים שיצרו תמונות פרקטליות מורכבות בגרפיקה ממוחשבת.",
+   "source": "src12",
+   "quote": "was among the first to use computer graphics to create and display complex fractal geometric images.",
+   "locator": "computers",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "קבוצת מנדלברוט נעשתה מוכרת בכל העולם.",
+   "source": "src3",
+   "quote": "One fractal, suitably named the Mandelbrot set, became globally recognized",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "דודו שולם הפנה את מנדלברוט לעבודתם של ז'וליה ופאטו.",
+   "source": "src8",
+   "quote": "It was Mandelbrot's uncle Szolem who initially directed him to the work of Julia and Fatou",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הגרדיאן כותב שמנדלברוט ראה את הקבוצה לראשונה ב-1 במרץ 1980 ביבמ.",
+   "source": "src8",
+   "quote": "Mandelbrot first visualised the set on 1 March 1980 at IBM's Thomas J Watson Research Centre",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ג'ים הולט כותב שהתגלית הייתה בהרווארד ב-1980.",
+   "source": "src2",
+   "quote": "It was at Harvard in 1980 that Mandelbrot made the most momentous discovery of his career.",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "סטיבן וולפרם מתארך את גילוי קבוצת מנדלברוט ל-1979.",
+   "source": "src14",
+   "quote": "discovering in 1979 the intricate shape known as the Mandelbrot set.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "בהרווארד עבד מנדלברוט על מחשב וקס חדש במרתף מרכז המדע.",
+   "source": "src2",
+   "quote": "got his hands on a brand-new Vax supermini in the basement of Harvard's science center",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "בתחילה חשד מנדלברוט שהצורות שראה נגרמו מציוד מקולקל.",
+   "source": "src2",
+   "quote": "At first he suspected that the geometrical riot he was seeing was due to faulty equipment.",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "ככל שהמחשב התקרב נעשה הדפוס מדויק יותר.",
+   "source": "src2",
+   "quote": "the more the computer zoomed in, the more precise (and fantastic) the pattern became.",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "מנדלברוט אמר שהתמונות הראשונות היו גסות מאוד.",
+   "source": "src8",
+   "quote": "The first ones were very rough.",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "מנדלברוט אמר שכל תמונה גסה שאלה שאלה.",
+   "source": "src8",
+   "quote": "Each rough picture asked a question.",
+   "locator": "Mandelbrot set",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "ספרו של מנדלברוט הגאומטריה הפרקטלית של הטבע יצא ב-1982.",
+   "source": "src3",
+   "quote": "culminating in his book The Fractal Geometry of Nature (1982).",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הפרקטלים לא זכו להערכה במשך עשורים, למורת רוחו של מנדלברוט.",
+   "source": "src1",
+   "quote": "they languished unappreciated for decades, much to his consternation",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "מסקנותיו של מנדלברוט סתרו לא פעם את הדעה המקובלת וקבלתן הואטה.",
+   "source": "src3",
+   "quote": "Mandelbrot's remarkable conclusions often directly contradicted the accepted view. ... Inevitably, this slowed their acceptance, but he always persisted with an intellectual courage",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "מנדלברוט סיפר ששמע פעמים רבות שפרקטלים הם תמונות יפות אך חסרות תועלת.",
+   "source": "src11",
+   "quote": "I heard fractals described endless times as \"pretty pictures, but pretty useless.\"",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "פייטגן אמר שמנדלברוט לא מקדיש חודשים או שנים להוכחת מה שראה.",
+   "source": "src15",
+   "quote": "He doesn't spend months or years proving what he has observed,",
+   "locator": "colleagues",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "פייטגן אמר שמנדלברוט הוא מהדמויות החשובות ביותר ב-50 השנים האחרונות מבחינת השפעה ויישומים.",
+   "source": "src15",
+   "quote": "But if we talk about impact inside mathematics, and applications in the sciences, ... he is one of the most important figures of the last 50 years.",
+   "locator": "colleagues",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "מעצבים גרפיים ויוצרי סרטים בנו בעזרת עבודתו עולמות פרקטליים.",
+   "source": "src12",
+   "quote": "Graphic designers and filmmakers took advantage of Mandelbrot’s creation to model lifelike “fractal worlds,”",
+   "locator": "applications",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "אנטנות פרקטליות משמשות במכשירים אלחוטיים רבים.",
+   "source": "src7",
+   "quote": "Fractal-based antennae that pick up the widest range of known frequencies are now used in many wireless devices.",
+   "locator": "applications",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "חוקרים יצרו מודלים של זרימת דם לגילוי מוקדם של תאים סרטניים.",
+   "source": "src12",
+   "quote": "researchers have created models of blood flows for early detection of cancerous cells",
+   "locator": "applications",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "ב-1974 מונה מנדלברוט לעמית יבמ, הדרגה הטכנית הגבוהה בחברה.",
+   "source": "src3",
+   "quote": "In 1974 he became an IBM Fellow, IBM's highest technical distinction",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "מכון פרנקלין הוקיר את מנדלברוט על יצירת תחום הגאומטריה הפרקטלית.",
+   "source": "src16",
+   "quote": "For the creation of the field of fractal geometry.",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "מנדלברוט זכה בפרס וולף לפיזיקה ב-1993.",
+   "source": "src17",
+   "quote": "the Wolf prize for physics in 1993",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "מנדלברוט ויורק קיבלו את פרס יפן לשנת 2003.",
+   "source": "src18",
+   "quote": "Dr. Mandelbrot and Dr. Yorke deserve the 2003 Japan Prize.",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "פרס יפן ניתן על מושגים אוניברסליים במערכות מורכבות: כאוס ופרקטלים.",
+   "source": "src18",
+   "quote": "Creation of universal concepts in complex systems-chaos and fractals",
+   "locator": "category",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "מנדלברוט התחיל ללמד בייל ב-1987 וקיבל שם קביעות ב-1999.",
+   "source": "src15",
+   "quote": "it was not until 1987 that he began to teach at Yale, where he earned tenure in 1999.",
+   "locator": "Yale",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "מנדלברוט קיבל קביעות אקדמית בגיל 75.",
+   "source": "src2",
+   "quote": "at the age of seventy-five, he finally got academic tenure.",
+   "locator": "Yale",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "מנדלברוט אמר שהדרך שלו לא הייתה קו ישר אלא קו עקום מאוד.",
+   "source": "src15",
+   "quote": "But it was not a straight line between the beginning and the end. It was a very crooked line.",
+   "locator": "closing",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "מנדלברוט נפטר מסרטן הלבלב ב-14 באוקטובר 2010 בקיימברידג', מסצ'וסטס.",
+   "source": "src5",
+   "quote": "died of pancreatic cancer on 14 October 2010 in Cambridge, Massachusetts",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "מנדלברוט השאיר אחריו את אשתו אלייט ושני בנים.",
+   "source": "src19",
+   "quote": "is survived by his wife Aliette and two sons.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לואיס פריי ריצ'רדסון מת ב-30 בספטמבר 1953.",
+   "source": "src-fix-1",
+   "quote": "30 September 1953",
+   "locator": "Quick Info, Died",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "אורכי הגבולות שריצ'רדסון מצא בספרות השתנו לפי רזולוציית המדידה.",
+   "source": "src5",
+   "quote": "the boundary lengths quoted in the literature varied with measurement resolution.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "מנדלברוט הראה שהתשובה לשאלה על אורך החוף תלויה בקנה המידה של המדידה.",
+   "source": "src6",
+   "quote": "Mandelbrot showed that the answer to that question depends on the scale at which one measures it",
+   "locator": "coast",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "מנדלברוט עבד עם ג'יי ברגר על התפלגות השגיאות בקווי טלפון.",
+   "source": "src9",
+   "quote": "Benoit worked with Jay Berger on the distribution of errors in telephone lines",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "בעזרת כישורי התכנות של עמיתו ביבמ ריצ'רד ווס בנה מנדלברוט תמונות מלאכותיות של איים וקווי חוף.",
+   "source": "src9",
+   "quote": "with the programming skill of his IBM colleague Richard Voss, Benoit constructed artificial images of islands and coastlines.",
+   "locator": "computer images",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "ב-1943 נעשתה טול מסוכנת מדי והמשפחה התפצלה.",
+   "source": "src9",
+   "quote": "Still, in 1943 Tulle became too dangerous and the family split up",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "ב-1958 עזב מנדלברוט את צרפת לעבודת קיץ במרכז המחקר של יבמ.",
+   "source": "src9",
+   "quote": "So in 1958, Benoit left France for a summer job at the IBM Thomas J. Watson Research Center in Yorktown Heights, New York.",
+   "locator": "IBM",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "אמו של מנדלברוט סיימה לימודי רפואה בוורשה ובחרה להתמחות ברפואת שיניים.",
+   "source": "src9",
+   "quote": "graduated first in her class from the Imperial University of Warsaw Medical School, where she chose dentistry as a specialty",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-9",
+   "text": "היינץ אוטו פייטגן היה פרופסור למתמטיקה ולמדעים ביו-רפואיים באוניברסיטת ברמן.",
+   "source": "src15",
+   "quote": "a professor of mathematics and biomedical sciences at the University of Bremen",
+   "locator": "colleagues",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "אינסייד סאיינס, לזכר אבי הפרקטלים, מאת קארי ארנולד",
+   "url": "https://www.aip.org/inside-science/remembering-the-father-of-fractals",
+   "kind": "news",
+   "date": "2010-10-22"
+  },
+  {
+   "id": "src2",
+   "label": "ניו יורק ריוויו אוף בוקס, מאמר מאת ג'ים הולט",
+   "url": "https://www.nybooks.com/articles/2013/05/23/mandlebrot-mathematics-of-roughness/",
+   "kind": "news",
+   "date": "2013-05-23"
+  },
+  {
+   "id": "src3",
+   "label": "נייצ'ר, הספד מאת ראלף גומורי",
+   "url": "https://www.nature.com/articles/468378a",
+   "kind": "academic",
+   "date": "2010"
+  },
+  {
+   "id": "src4",
+   "label": "סאיינס ניוז, מאמר מאת סטיבן אורנס",
+   "url": "https://www.sciencenews.org/article/fractals-math-science-society-50-years",
+   "kind": "news",
+   "date": "2025-08-19"
+  },
+  {
+   "id": "src5",
+   "label": "פיזיקס טודיי, הספד מאת ריצ'רד טיילור",
+   "url": "https://physicstoday.aip.org/obituaries/benoit-mandelbrot",
+   "kind": "academic",
+   "date": "2011-06-01"
+  },
+  {
+   "id": "src6",
+   "label": "הדיילי טלגרף, הספד, עותק באתר אוניברסיטת סנט אנדרוז",
+   "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Mandelbrot_Telegraph",
+   "kind": "news",
+   "date": "2010"
+  },
+  {
+   "id": "src7",
+   "label": "יבמ, דף החברה: בנואה מנדלברוט",
+   "url": "https://www.ibm.com/history/benoit-mandelbrot",
+   "kind": "official"
+  },
+  {
+   "id": "src8",
+   "label": "הגרדיאן, הספד מאת נייג'ל לזמואר גורדון, עותק באתר אוניברסיטת סנט אנדרוז",
+   "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Mandelbrot_Guardian",
+   "kind": "news",
+   "date": "2010-10-18"
+  },
+  {
+   "id": "src9",
+   "label": "האקדמיה הלאומית למדעים של ארצות הברית, ביוגרפיה מאת מייקל פריים",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/mandelbrot-benoit.pdf",
+   "kind": "academic",
+   "date": "2014"
+  },
+  {
+   "id": "src10",
+   "label": "מגזין טאבלט, ביקורת מאת אדם קירש",
+   "url": "https://www.tabletmag.com/jewish-arts-and-culture/books/114766/a-math-genius-sad-calculus",
+   "kind": "news",
+   "date": "2012-10-25"
+  },
+  {
+   "id": "src11",
+   "label": "נובה, רשת PBS, ריאיון עם מנדלברוט",
+   "url": "https://dipsy.pbs.org/wgbh/nova/fractals/mandelbrot.html",
+   "kind": "news",
+   "date": "2008-10"
+  },
+  {
+   "id": "src12",
+   "label": "יבמ, דף החברה: גאומטריה פרקטלית",
+   "url": "https://www.ibm.com/history/fractal-geometry",
+   "kind": "official"
+  },
+  {
+   "id": "src13",
+   "label": "ווב אוף סטוריז, מנדלברוט מספר על הדפסת הספר",
+   "url": "https://www.webofstories.com/play/10504",
+   "kind": "video",
+   "date": "1998-05"
+  },
+  {
+   "id": "src14",
+   "label": "האתר של סטיבן וולפרם, ביקורת ספר שלו שפורסמה במקור בוול סטריט ג'ורנל: אבי הפרקטלים",
+   "url": "https://publications.stephenwolfram.com/publications/the-father-of-fractals/",
+   "kind": "news"
+  },
+  {
+   "id": "src15",
+   "label": "דה טק, העיתון של MIT, כתבה על פטירתו של מנדלברוט",
+   "url": "https://www.thetech.com/2010/10/19/mandelbrotwire-v130-n46",
+   "kind": "news",
+   "date": "2010-10-19"
+  },
+  {
+   "id": "src16",
+   "label": "מכון פרנקלין, דף חתן הפרס",
+   "url": "https://www.fi.edu/laureates/benoit-mandelbrot",
+   "kind": "official",
+   "date": "1986"
+  },
+  {
+   "id": "src17",
+   "label": "אוניברסיטת סנט אנדרוז, מאגר מקטיוטור: ביוגרפיה של מנדלברוט",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Mandelbrot/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src18",
+   "label": "קרן פרס יפן, זוכי 2003",
+   "url": "https://www.japanprize.jp/en/prize_past_2003_prize01.html",
+   "kind": "official",
+   "date": "2003"
+  },
+  {
+   "id": "src19",
+   "label": "טיימס הייר אדיוקיישן, הספד",
+   "url": "https://www.timeshighereducation.com/node/105783",
+   "kind": "news",
+   "date": "2010-10-28"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "אוניברסיטת סנט אנדרוז, מאגר מקטיוטור: ביוגרפיה של לואיס פריי ריצ'רדסון",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Richardson/",
+   "kind": "encyclopedia"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ay8OMOsf6AQ",
+   "youtube_id": "ay8OMOsf6AQ",
+   "source_page": "https://www.youtube.com/watch?v=ay8OMOsf6AQ",
+   "source_name": "TED",
+   "credit": "TED",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בנואה מנדלברוט בהרצאה על פרקטלים ועל אומנות החספוס. סרטון של טד.",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ock9Gk_aqw4",
+   "youtube_id": "ock9Gk_aqw4",
+   "source_page": "https://www.youtube.com/watch?v=ock9Gk_aqw4",
+   "source_name": "MIT Video Productions",
+   "credit": "MIT Video Productions",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בנואה מנדלברוט במכון הטכנולוגי של מסצ׳וסטס, 2001, על פרקטלים במדע, בהנדסה ובפיננסים. סרטון של מחלקת הווידאו של המכון.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 93,
+   "w1_fixed": 13
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 13,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "benoit-mandelbrot-fractal-geometry",
+  "lead_id": "L0322",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Born to a Lithuanian Jewish family in Warsaw in 1924, he fled from the Nazis with his family in 1936",
+   "url": "https://www.ibm.com/history/benoit-mandelbrot"
+  }
+ }
+}

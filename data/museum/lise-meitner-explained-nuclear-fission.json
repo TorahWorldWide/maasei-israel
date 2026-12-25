@@ -172,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -227,7 +229,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m10",
+    "m11",
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -374,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -549,7 +559,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -599,7 +611,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -740,7 +755,19 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m8",
+    "m9",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m21",
+    "m22",
+    "m23"
    ]
   }
  ],
@@ -1718,6 +1745,416 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hahn%20Meitner%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hahn_Meitner_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1566,
+   "height": 1764,
+   "caption": "ליזה מייטנר ואוטו האן במעבדה, 1912"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IAEA Imagebank",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-01-28",
+   "width": 2697,
+   "height": 2007,
+   "caption": "מייטנר מקבלת את פרס אנריקו פרמי מגלן סיבורג, ואוטו פריש משמאל"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 1374,
+   "height": 2145,
+   "caption": "ליזה מייטנר בווינה, בסביבות 1906"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Hahn%20und%20Lise%20Meitner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Hahn_und_Lise_Meitner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1913",
+   "width": 2291,
+   "height": 3000,
+   "caption": "מייטנר והאן במעבדה במכון הקיסר וילהלם לכימיה בברלין, 1913"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nuclear%20Fission%20Experimental%20Apparatus%201938%20-%20Deutsches%20Museum%20-%20Munich.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nuclear_Fission_Experimental_Apparatus_1938_-_Deutsches_Museum_-_Munich.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J Brew",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-05-28",
+   "width": 2592,
+   "height": 1944,
+   "caption": "מערך הניסוי שבו גילו האן ושטרסמן את הביקוע ב־1938, במוזיאון הגרמני"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid%20drop%20model%20of%20nuclear%20fission.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liquid_drop_model_of_nuclear_fission.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BC Open Textbooks",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2015-08-18",
+   "width": 967,
+   "height": 322,
+   "caption": "איור של מודל טיפת הנוזל לביקוע גרעיני"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%20NatGeo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1960",
+   "width": 2354,
+   "height": 3072,
+   "caption": "דיוקן של הפיזיקאית ליזה מייטנר, בסביבות 1960"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Frisch%20Los%20Alamos%20ID%20badge%20photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Frisch_Los_Alamos_ID_badge_photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1944",
+   "width": 1489,
+   "height": 2165,
+   "caption": "תג הזיהוי של הפיזיקאי אוטו רוברט פריש בפרויקט מנהטן, בסביבות 1944"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Physiker%20u%20Chemiker%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Physiker_u_Chemiker_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 1516,
+   "height": 1080,
+   "caption": "פיזיקאים וכימאים בברלין ב־1920, ביניהם מייטנר, איינשטיין והאן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunsentagung%201932%20M%C3%BCnster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bunsentagung_1932_M%C3%BCnster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedrich Paneth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1932",
+   "width": 2382,
+   "height": 1685,
+   "caption": "כנס בונזן על רדיואקטיביות במינסטר, 1932: מייטנר עם ראתרפורד, האן וגייגר"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bohr%20Heisenberg%20Pauli%20Meitner%20u.a.%201937%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bohr_Heisenberg_Pauli_Meitner_u.a._1937_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedrich Hund",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1937",
+   "width": 3594,
+   "height": 2016,
+   "caption": "בוהר, הייזנברג, פאולי, מייטנר ופיזיקאים נוספים בקופנהגן, 1937"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20Meitner%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_Meitner_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1937",
+   "width": 630,
+   "height": 600,
+   "caption": "אוטו שטרן וליזה מייטנר, כנראה ב־1937"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%20standing%20at%20meeting%20with%20Arthur%20H.%20Compton%20and%20Katherine%20Cornell.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_standing_at_meeting_with_Arthur_H._Compton_and_Katherine_Cornell.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution from United States",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-02-27",
+   "width": 3542,
+   "height": 2844,
+   "caption": "מייטנר עם השחקנית קתרין קורנל והפיזיקאי ארתור קומפטון, 6 ביוני 1946"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%20%281878-1968%29%20with%20Science%20Talent%20Search%20finalists%2C%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_(1878-1968)_with_Science_Talent_Search_finalists,_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2010-03-01",
+   "width": 7505,
+   "height": 6100,
+   "caption": "מייטנר עם פיינליסטים בתחרות כישרונות מדע, וושינגטון, 1946"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Penney%2C%20Otto%20Frisch%2C%20Rudolf%20Peierls%20and%20John%20Cockroft.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:William_Penney,_Otto_Frisch,_Rudolf_Peierls_and_John_Cockroft.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos National Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1946",
+   "width": 1200,
+   "height": 885,
+   "caption": "פני, פריש, פיירלס וקוקרופט עונדים את מדליית החירות האמריקנית, 1946"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemist%20Lise%20Meitner%20with%20students.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chemist_Lise_Meitner_with_students.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bryn Mawr College",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1959",
+   "width": 1280,
+   "height": 942,
+   "caption": "מייטנר עם סטודנטיות על מדרגות בניין הכימיה בקולג' ברין מור, 1959"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck%20Otto%20Hahn%2C%20L.%20Meitner%20-%20W134Nr.069602d%20-%20Willy%20Pragher.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck_Otto_Hahn,_L._Meitner_-_W134Nr.069602d_-_Willy_Pragher.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "date": "1962",
+   "width": 1089,
+   "height": 723,
+   "caption": "אוטו האן וליזה מייטנר בארוחת בוקר בכנס פיזיקה, 1962"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck-%20Otto%20Hahn%2C%20Graf%20Lennart%20Bernadotte%2C%20L.%20Meitner%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069602e.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck-_Otto_Hahn,_Graf_Lennart_Bernadotte,_L._Meitner_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069602e.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 1108,
+   "height": 725,
+   "caption": "אוטו האן, הרוזן לנארט ברנדוטה וליזה מייטנר בארוחת בוקר, 1962"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dahlem%20Thielallee%20Hahn-Meitner-Bau.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dahlem_Thielallee_Hahn-Meitner-Bau.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fridolin freudenfett (Peter Kuley)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-01-15",
+   "width": 2354,
+   "height": 1653,
+   "caption": "בניין האן מייטנר ברחוב תילאלה 63 בברלין דאלם, 2012"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%20Denkmal%20Unter%20den%20Linden%20Berlin%20%283%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_Denkmal_Unter_den_Linden_Berlin_(3).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kvikk",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-07-27",
+   "width": 3699,
+   "height": 4000,
+   "caption": "אנדרטה למייטנר בחצר אוניברסיטת הומבולדט בברלין, שהוקמה ב־2014"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%20Denkmal%20vor%20dem%20Lise-Meitner-Wohnheim%20in%20Kaiserslautern2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner_Denkmal_vor_dem_Lise-Meitner-Wohnheim_in_Kaiserslautern2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChrisZ86",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 3000,
+   "height": 4000,
+   "caption": "אנדרטה למייטנר מול מעונות הסטודנטים על שמה בקייזרסלאוטרן, 2024"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lise%20Meitner%27s%20gravestone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lise_Meitner%27s_gravestone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Damaris237",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-06-17",
+   "width": 2064,
+   "height": 2672,
+   "caption": "מצבתה של ליזה מייטנר בברמלי שבהמפשייר, יוני 2026"
   }
  ],
  "check": {

@@ -151,7 +151,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m12"
    ]
   },
   {
@@ -222,7 +223,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -304,7 +309,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -436,7 +443,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -513,7 +522,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -585,7 +595,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -661,7 +675,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -723,7 +740,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1648,6 +1668,264 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noether.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author Publisher: Mathematical Association of America [3] , Brooklyn Museum [4] , Agnes Scott College [5] , [6]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 1208,
+   "height": 1840,
+   "caption": "Portrait of Emmy Noether, around 1900"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noether%20theorem%201st%20page.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Noether_theorem_1st_page.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emmy Noether",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1918",
+   "width": 569,
+   "height": 735,
+   "caption": "First page of Noether's 1918 paper Invariante Variationsprobleme, where she proved the theorem"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EmmyNoether%20MFO3096.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EmmyNoether_MFO3096.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs, Erlangen",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "1930",
+   "width": 900,
+   "height": 862,
+   "caption": "Emmy Noether, 1930"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noether%20theorem%20scheme.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Noether_theorem_scheme.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "L3erdnik",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-12",
+   "width": 1110,
+   "height": 928,
+   "caption": "Diagram of Noether's theorem: a body's path, a symmetry flow and the varied path"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ErnstWitt%20PaulBernays%20etc%201932%20MFO.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ErnstWitt_PaulBernays_etc_1932_MFO.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Natascha Artin",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "1932",
+   "width": 600,
+   "height": 376,
+   "caption": "Witt, Bernays, the Weyls, Artin, Emmy Noether and others at Nikolausberg near Göttingen, 1932"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hilbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 437,
+   "height": 592,
+   "caption": "David Hilbert, before 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EmmyNoether%20OswaldVeblen%201932%20MFO3108.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EmmyNoether_OswaldVeblen_1932_MFO3108.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs, Erlangen",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "1932",
+   "width": 400,
+   "height": 280,
+   "caption": "Emmy Noether and Oswald Veblen, 1932"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmy%20noether%20postcard%201915.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emmy_noether_postcard_1915.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emmy Noether",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1915-04-10",
+   "width": 1403,
+   "height": 1789,
+   "caption": "Postcard from Emmy Noether to E. Fischer, postmarked 10 April 1915"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NoetherFamily%201933%20MFO3116.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NoetherFamily_1933_MFO3116.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs, Erlangen",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "1993",
+   "width": 400,
+   "height": 292,
+   "caption": "Emmy, Fritz and Regine Noether at Dierhagen, summer 1933"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noether%202514.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Noether_2514.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "University of Heidelberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1870",
+   "width": 745,
+   "height": 1073,
+   "caption": "Max Noether in his years at the University of Heidelberg"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erlangen%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erlangen_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous (see Image:Erlangen - Bahnhof.jpg and Image:Erlangen - Schlossplatz.jpg )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 1616,
+   "height": 1020,
+   "caption": "University Street in Erlangen"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mathematik%20G%C3%B6ttingen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mathematik_G%C3%B6ttingen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Schwen",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2007-04-10",
+   "width": 3612,
+   "height": 1600,
+   "caption": "Mathematics faculty building of the University of Göttingen, Bunsenstraße, 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnchen%2C%20Emmy%20Noether%20in%20der%20Ruhmeshalle%2C%204.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Emmy_Noether_in_der_Ruhmeshalle,_4.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009",
+   "width": 3200,
+   "height": 4800,
+   "caption": "Bust of Emmy Noether in the Hall of Fame in Munich"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmy-noether-campus%20siegen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emmy-noether-campus_siegen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bob Ionescu",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2005-03-15",
+   "width": 1600,
+   "height": 978,
+   "caption": "The Emmy Noether Campus of the University of Siegen, 2005"
   }
  ],
  "check": {

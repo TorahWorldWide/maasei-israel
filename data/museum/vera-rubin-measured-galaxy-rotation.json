@@ -406,7 +406,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -572,7 +574,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -633,7 +638,10 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m7",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -723,7 +731,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
    ]
   }
  ],
@@ -1656,6 +1668,194 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vera%20Rubin%20using%20Kitt%20Peak%20National%20Observatory%27s%2036-inch%20telescope.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vera_Rubin_using_Kitt_Peak_National_Observatory%27s_36-inch_telescope.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KPNO/NOIRLab/NSF/AURA",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2588,
+   "height": 1918,
+   "caption": "ורה רובין מפעילה את טלסקופ 36 האינץ' בקיט פיק, עם הספקטרוגרף של קנט פורד"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vera%20Rubin%20measuring%20spectra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vera_Rubin_measuring_spectra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NOIRLab/NSF/AURA",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1974",
+   "width": 1920,
+   "height": 1525,
+   "caption": "ורה רובין מודדת ספקטרים במכון קרנגי בוושינגטון, 1974"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy%20rotation%20under%20the%20influence%20of%20dark%20matter.ogv?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Galaxy_rotation_under_the_influence_of_dark_matter.ogv",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ingo Berg",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-03-28",
+   "width": 720,
+   "height": 360,
+   "caption": "גלקסיה בלי חומר אפל מול גלקסיה עם עקומת סיבוב שטוחה, הדמיה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comparison%20of%20rotating%20disc%20galaxies%20in%20the%20distant%20Universe%20and%20the%20present%20day.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Comparison_of_rotating_disc_galaxies_in_the_distant_Universe_and_the_present_day.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ESO/L. Calçada",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-03-15",
+   "width": 3840,
+   "height": 2600,
+   "caption": "איור של גלקסיות דיסק מסתובבות ביקום המוקדם ובימינו"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collage%20of%20six%20cluster%20collisions%20with%20dark%20matter%20maps.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collage_of_six_cluster_collisions_with_dark_matter_maps.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA, ESA, D. Harvey (École Polytechnique Fédérale de Lausanne, Switzerland), R. Massey (Durham University, UK), the Hubble SM4 ERO Team, ST-ECF, ESO, D. Coe (S",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2015-03-26",
+   "width": 6432,
+   "height": 3872,
+   "caption": "שש התנגשויות של צבירי גלקסיות במצלמת האבל, עם מפות של חומר אפל"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dark%20matter%20map%20of%20KiDS%20survey%20region%20%28region%20G12%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dark_matter_map_of_KiDS_survey_region_(region_G12).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kilo-Degree Survey Collaboration/H. Hildebrandt & B. Giblin/ESO",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2016-12-07",
+   "width": 9152,
+   "height": 3377,
+   "caption": "מפת חומר אפל של אזור בשמיים מסקר KiDS, 2016"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Several%20women%20scientists%20who%20changed%20astronomy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Several_women_scientists_who_changed_astronomy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carnegie Institution/NOIRLab/NSF/AURA",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1988",
+   "width": 2606,
+   "height": 1794,
+   "caption": "ורה רובין, שנייה משמאל, עם וונדי פרידמן, סנדרה פייבר ואחרות, 1988"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vera%20Rubin%20second%20from%20left.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vera_Rubin_second_from_left.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009-10-23",
+   "width": 1189,
+   "height": 767,
+   "caption": "ורה רובין, שנייה משמאל, עם אן קיני, ננסי גרייס רומן ואחרות, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubin%20Observatory%20and%20Its%20Target.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubin_Observatory_and_Its_Target.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rubin Observatory/NSF/AURA/B. Quint",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-02-16",
+   "width": 7396,
+   "height": 4002,
+   "caption": "מצפה ורה רובין בצ'ילה ושביל החלב מעליו"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vera%20C%20Rubin%20Observatory%27s%20Namesake%20%28rubin-VeraRubin-Astronomer-and-Inspiration-3%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vera_C_Rubin_Observatory%27s_Namesake_(rubin-VeraRubin-Astronomer-and-Inspiration-3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rubin Obs./NSF/AURA",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025",
+   "width": 2500,
+   "height": 1406,
+   "caption": "איור של ורה רובין מאת מצפה ורה רובין, הקרוי על שמה"
   }
  ],
  "check": {

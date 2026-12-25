@@ -145,7 +145,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -274,7 +279,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -398,7 +405,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10"
    ]
   },
   {
@@ -441,7 +449,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -544,7 +556,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -631,7 +645,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -717,7 +734,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1581,6 +1602,280 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertha%20Ayrton%20LCCN2014716701%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hertha_Ayrton_LCCN2014716701_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author , for en:Bain News Service (publisher)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 3234,
+   "height": 4384,
+   "caption": "הרטה איירטון, צילום של סוכנות ביין בסביבות שנת 1900"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IET%20Archives%20UK%20108%20Figure%208%20%28apparatus%29%20from%20Hertha%20Ayrton%27s%20paper.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IET_Archives_UK_108_Figure_8_(apparatus)_from_Hertha_Ayrton%27s_paper.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hertha Ayrton et al",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1899",
+   "width": 852,
+   "height": 948,
+   "caption": "איור 8 מהמאמר של איירטון משנת 1899: פחמים בתוך כלי חרס סגור"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arc%20light%20and%20battery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arc_light_and_battery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Augustin Privat Deschanel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1873",
+   "width": 1471,
+   "height": 849,
+   "caption": "מנורת קשת פחם ניסיונית מוזנת מסוללת תאים, איור משנת 1873"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arc%20lamp%20carbons%20%28Forty%20Years%20of%20Electrical%20Progress%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arc_lamp_carbons_(Forty_Years_of_Electrical_Progress).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andy Dingley (scanner)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1930",
+   "width": 792,
+   "height": 245,
+   "caption": "שני מוטות פחם של מנורת קשת והקשת ביניהם, איור משנת 1930"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AbgebrannteKohlenKohlebogenlampe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AbgebrannteKohlenKohlebogenlampe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Phrontis",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-12-25",
+   "width": 800,
+   "height": 229,
+   "caption": "מוטות פחם שרופים ממנורת קשת של מקרן קולנוע"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archereau%27s%20regulator.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Archereau%27s_regulator.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown illustrator",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1886",
+   "width": 380,
+   "height": 656,
+   "caption": "ווסת הפחמים של ארשרו למנורת קשת, איור משנת 1886"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Medical%20arc%20lamp.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Medical_arc_lamp.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert McIntosh",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 492,
+   "height": 733,
+   "caption": "מנורת קשת פחם רפואית מסביבות שנת 1909"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus-Efron%20Electric%20Lighting%2020.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus-Efron_Electric_Lighting_20.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Брокгауз и Ефрон",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1905",
+   "width": 221,
+   "height": 631,
+   "caption": "איור של שני פחמים מתוך ערך התאורה החשמלית באנציקלופדיה ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lichtbogen%203000%20Volt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lichtbogen_3000_Volt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Achim Grochowski -- Achgro",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2005-06-27",
+   "width": 600,
+   "height": 520,
+   "caption": "קשת חשמלית בין שני מסמרים במתח של 3000 וולט"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertha%20Ayrton%20died%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hertha_Ayrton_died_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 1178,
+   "height": 1751,
+   "caption": "הרטה איירטון, דיוקן מצולם משנת 1910"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helena%20Ars%C3%A8ne%20Darmesteter%20-%20Portrait%20of%20Hertha%20Ayrton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Helena_Ars%C3%A8ne_Darmesteter_-_Portrait_of_Hertha_Ayrton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Héléna Arsène Darmesteter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1905",
+   "width": 618,
+   "height": 944,
+   "caption": "דיוקן הרטה איירטון בצבעי שמן מאת הלנה ארסן דרמסטטר, מכללת גירטון"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertha%20Ayrton%20in%20Prabaasi%20Patrika%201921.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hertha_Ayrton_in_Prabaasi_Patrika_1921.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prabaasi Patrika",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1921",
+   "width": 417,
+   "height": 526,
+   "caption": "הרטה איירטון בכתב העת פרבאסי, 1921"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HERTHA%20AYRTON%201854-1923%20Physicist%20lived%20here%201903-1923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HERTHA_AYRTON_1854-1923_Physicist_lived_here_1903-1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-25",
+   "width": 1500,
+   "height": 2000,
+   "caption": "השלט הכחול לזכרה בכיכר נורפוק 41 בלונדון: גרה כאן בשנים 1903 עד 1923"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HERTHA%20AYRTON%20-%2041%20Norfolk%20Square%20Paddington%20London%20W2%20IRX.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HERTHA_AYRTON_-_41_Norfolk_Square_Paddington_London_W2_IRX.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-25",
+   "width": 1500,
+   "height": 2000,
+   "caption": "הבית בכיכר נורפוק 41 בפדינגטון, לונדון, שבו גרה בשנים 1903 עד 1923"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Patent%20310%2C450%20%E2%80%98Draftsman%E2%80%99s%20Dividing%20Instrument%E2%80%99%2C%203%20May%201884%20granted%20on%206%20January%201885%20by%20Hertha%20Ayrton.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US_Patent_310,450_%E2%80%98Draftsman%E2%80%99s_Dividing_Instrument%E2%80%99,_3_May_1884_granted_on_6_January_1885_by_Hertha_Ayrton.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hertha Ayrton et al",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1885",
+   "width": 372,
+   "height": 605,
+   "caption": "הפטנט האמריקאי שלה על מכשיר לחלוקת קווים לשרטטים, 1885"
   }
  ],
  "check": {

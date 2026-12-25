@@ -192,7 +192,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -1656,6 +1658,24 @@
    "illustrates": [
     "s2",
     "s3"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=oiuy-gSTAEM",
+   "youtube_id": "oiuy-gSTAEM",
+   "source_page": "https://www.youtube.com/watch?v=oiuy-gSTAEM",
+   "source_name": "WETA National Productions",
+   "credit": "WETA National Productions",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על פסל החירות מהסדרה \"אייקוניק אמריקה\", מערוץ ההפקות של תחנת השידור הציבורית ויטה.",
+   "illustrates": [
+    "s1"
    ],
    "spoken": "en",
    "role": "related"

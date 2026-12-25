@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "תפקיד",
@@ -380,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -522,7 +526,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -1605,7 +1611,27 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zem8h9MWDNI",
+   "youtube_id": "zem8h9MWDNI",
+   "source_page": "https://www.youtube.com/watch?v=zem8h9MWDNI",
+   "source_name": "New Hampshire Humanities",
+   "credit": "New Hampshire Humanities",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של New Hampshire Humanities על ספרה של ההיסטוריונית רבקה ארבלדינג, \"Rescue Board\", על מאמצי אמריקה להציל את יהודי אירופה.",
+   "illustrates": [
+    "s4",
+    "s7"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מתי",
@@ -247,7 +249,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -412,7 +417,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -1675,7 +1683,46 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iD74CtrlYUs",
+   "youtube_id": "iD74CtrlYUs",
+   "source_page": "https://www.youtube.com/watch?v=iD74CtrlYUs",
+   "source_name": "World Jewish Congress",
+   "credit": "World Jewish Congress",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של הקונגרס היהודי העולמי על חילוץ יהודי עיראק בידי ישראל.",
+   "illustrates": [
+    "s2",
+    "s5"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eCM_QCO78YU",
+   "youtube_id": "eCM_QCO78YU",
+   "source_page": "https://www.youtube.com/watch?v=eCM_QCO78YU",
+   "source_name": "World Jewish Congress",
+   "credit": "World Jewish Congress",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון נוסף של הקונגרס היהודי העולמי, על המבצע הישראלי לחילוץ יהודי עיראק.",
+   "illustrates": [
+    "s2",
+    "s5"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

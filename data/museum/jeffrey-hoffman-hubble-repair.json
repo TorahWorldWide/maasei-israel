@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -276,7 +278,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +348,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -426,7 +433,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -1633,7 +1643,47 @@
    "date": "1994-01-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=q4HFKeso5hs",
+   "youtube_id": "q4HFKeso5hs",
+   "source_page": "https://www.youtube.com/watch?v=q4HFKeso5hs",
+   "source_name": "NASA Goddard",
+   "credit": "NASA Goddard",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מרכז גודארד של נאס\"א על משימת השירות הראשונה לטלסקופ האבל, מנקודת מבטם של האסטרונאוטים.",
+   "illustrates": [
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Lwaqdyi7Tpc",
+   "youtube_id": "Lwaqdyi7Tpc",
+   "source_page": "https://www.youtube.com/watch?v=Lwaqdyi7Tpc",
+   "source_name": "Museum of Science",
+   "credit": "Museum of Science",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מוזיאון המדע (Museum of Science) על חלקו של האסטרונאוט ג'פרי הופמן בהצלת טלסקופ האבל.",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

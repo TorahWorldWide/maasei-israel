@@ -1,0 +1,1623 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "israel-lyons-astronomer-of-the-1773-arctic-voyage",
+ "deed": "ישראל ליונס, מתמטיקאי יהודי מקיימברידג', היה האסטרונום של משלחת קפטן פיפס לעבר הקוטב הצפוני ב-1773.",
+ "canonical_type": "historical-figure",
+ "year": "1773",
+ "title": "ישראל ליונס, האסטרונום היהודי של המשלחת הבריטית לעבר הקוטב הצפוני ב-1773",
+ "trailer": [
+  {
+   "text": "ישראל ליונס, מתמטיקאי יהודי מקיימברידג', היה האסטרונום של המשלחת שהפליגה ב-1773 לעבר הקוטב הצפוני בפיקודו של קפטן קונסטנטין פיפס.",
+   "claims": [
+    "c6",
+    "c4",
+    "c30",
+    "c31"
+   ]
+  },
+  {
+   "text": "מוצאו היהודי והצנוע מנע ממנו להתקבל כחבר באוניברסיטת קיימברידג'.",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "text": "במסע הזה הייתה בידיו האחריות הכוללת לפעילות המדעית בשתי ספינות.",
+   "claims": [
+    "c35"
+   ]
+  },
+  {
+   "text": "הקרח עצר את הספינות, והייתה הסכמה פה אחד שאין תקווה לחלץ אותן.",
+   "claims": [
+    "c54",
+    "c58"
+   ]
+  },
+  {
+   "text": "הן נחלצו, אבל אחר כך התגלו טעויות בחישובים של ליונס, ואת האשמה הוא קיבל עליו מיד.",
+   "claims": [
+    "c62",
+    "c69",
+    "c72"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "מי",
+   "value": "ישראל ליונס, 1739 עד 1775",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "label": "תחומים",
+   "value": "אסטרונומיה, בוטניקה ומתמטיקה",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "label": "המסע",
+   "value": "לעבר הקוטב הצפוני, 1773",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "label": "הספינות",
+   "value": "רייסהורס וקארקאס",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "label": "השכר שהובטח למסע",
+   "value": "150 לירות, נקי מכל הוצאות",
+   "claims": [
+    "c39"
+   ]
+  },
+  {
+   "label": "הנקודה הצפונית ביותר",
+   "value": "80 מעלות ו-48 דקות צפון, לפי אומדן",
+   "claims": [
+    "c54",
+    "c55"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "בנו של הצורף",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ליונס האב נולד בפולין והתיישב בקיימברידג' בסביבות 1732.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "הוא עבד כצורף ונעשה מורה מוסמך לעברית באוניברסיטה.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "בנו, ישראל ליונס, נולד בקיימברידג' ב-1739.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "אנציקלופדיה יודאיקה מתארת את הבן כאסטרונום, בוטנאי, חוקר ארצות ומתמטיקאי.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "מילון ביוגרפי מראשית המאה ה-19 כותב שהאב היה יהודי פולני.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הבן גדל בין גדולי המלומדים של קיימברידג' באמצע המאה ה-18.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "מוצאו היהודי והצנוע מנע ממנו להיות חבר באוניברסיטה.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "החוקר פטר פיוגסונד כותב שכיהודי ממוצא צנוע נחסמה בפניו גם משרה אקדמית בקיימברידג', וגם החברות בחברה המלכותית.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "שעה לבד במקום יום עם מורה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "כבר בילדותו גילה ליונס כישרון יוצא דופן ללימוד, ובמיוחד למתמטיקה.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "ד\"ר סמית, אז ראש טריניטי קולג', הציע לשלוח אותו לבית ספר על חשבונו.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "לפי המילון הביוגרפי של צ'למרס, ליונס אמר שבשעה לבדו הוא לומד יותר מאשר ביום שלם עם המורה.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1755 התחיל ללמוד בוטניקה, והמשיך בה עד מותו.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "לפי צ'למרס, הוא זכר את השמות הלינאיים של כמעט כל צמחי אנגליה.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "ב-1758 פרסם ספר מתמטי, \"מסה על פלוקסיות\", והקדיש אותו לפטרונו ד\"ר סמית.",
+      "claims": [
+       "c12",
+       "c13"
+      ]
+     },
+     {
+      "text": "הוא היה אז בן 19.",
+      "claims": [
+       "c12",
+       "c14"
+      ]
+     },
+     {
+      "text": "ב-1763 יצא ספרו בלטינית על הצמחים הגדלים סביב קיימברידג'.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "ההרצאות באוקספורד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אוקספורד בחרה בו, בזכות ידיעותיו בבוטניקה, להרצות על יסודות התחום.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "האוניברסיטה עצמה לא הציעה אז לימודי בוטניקה.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "אל ההרצאות באו לפחות שישים תלמידים.",
+      "claims": [
+       "c16",
+       "c18"
+      ]
+     },
+     {
+      "text": "לפי צ'למרס, הן התקבלו בתשואות רבות.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחד השומעים היה ג'וזף בנקס הצעיר, שהיה סטודנט באוקספורד.",
+      "claims": [
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה היהודית כותבת שבנקס, נשיא החברה המלכותית, קיבל מליונס את שיעוריו הראשונים במדע.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "מחשב, כשהמילה תיארה אדם",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "האסטרונום המלכותי בחר בליונס להיות אחד ה\"מחשבים\" הראשונים של האלמנך הימי.",
+      "claims": [
+       "c20",
+       "c21"
+      ]
+     },
+     {
+      "text": "\"מחשב\" היה אדם שעורך חישובים.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "לצד ליונס נשכר לעבודה הזאת גם חשבן בשם ויטשל.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "לפי צ'למרס, ליונס קיבל על החישובים מאה לירות בשנה.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "האלמנך השתמש גם בשיטה של ליונס לתיקון מרחקים.",
+      "claims": [
+       "c24"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הספרייה הדיגיטלית של קיימברידג' מונה אותו גם בין אסטרונומי המשלחות של ועדת קווי האורך.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "שתי ספינות צפונה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מטרת המסע הייתה לנסות עד כמה אפשר להפליג לעבר הקוטב הצפוני.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "דיינס ברינגטון, שקרא לעצמו המציע הלא ראוי של המסע, האמין בתוקף בים קוטבי פתוח.",
+      "claims": [
+       "c27",
+       "c28"
+      ]
+     },
+     {
+      "text": "הספינות נשלחו לבדוק את ההשערה שדרך חלקים פתוחים באוקיינוס הארקטי אפשר אולי להגיע אל האוקיינוס השקט.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "ב-1773 שלחה האדמירליות שתי ספינות, רייסהורס וקארקאס, בפיקודו של קפטן קונסטנטין פיפס.",
+      "claims": [
+       "c30",
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פיפס כתב שוועדת קווי האורך סיכמה עם ליונס שיצטרף למסע ויערוך תצפיות אסטרונומיות.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "מקורות שונים מכנים אותו האסטרונום של המסע, האסטרונום הבכיר או האסטרונום הראשי.",
+      "claims": [
+       "c31",
+       "c33",
+       "c34"
+      ]
+     },
+     {
+      "text": "לפי פיוגסונד, המינוי נתן לו אחריות כוללת לפעילות המדעית בשתי הספינות.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "במאמר מודגש שליונס, ולא פיפס, היה אחראי לניסויים המדעיים על הסיפון.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "שלושה מפתחות לכל תיבה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-22 באפריל 1773 הוקראו ההוראות לליונס במועצת החברה המלכותית, וב-24 באפריל הן נשלחו.",
+      "claims": [
+       "c37",
+       "c38"
+      ]
+     },
+     {
+      "text": "הובטחו לו 150 לירות, נקי מכל הוצאות.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "הוא נדרש למדוד את גובה השמש בצהריים כדי למצוא את קו הרוחב.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "בסקסטנט היה עליו למדוד את מרחקי הירח מן השמש ומכוכבי השבת.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "ברשימת הציוד שלו הופיע סקסטנט מפליז של דולונד.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "הוא נדרש גם לבדוק את מליחות הים, ולהוריד מדחום לעומק רב כדי לבדוק את הקור.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "היה עליו ללמד כל קצין שירצה בכך את השימוש במכשירים.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ההוראות ביקשו ממנו לקבוע קווי רוחב ואורך של כפים, איים ונמלים.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "בכל פעם שירצה לערוך תצפיות בחוף היו אמורים לתת לו סירה ודי אנשים כדי לעזור לו, ואם יהיה צורך גם להגן עליו.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ועדת קווי האורך שלחה גם שני שעונים, לקביעת קו האורך לפי הפרש הזמן.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "אחד בנה לרקום קנדל ואת השני ג'ון ארנולד, והם נשלחו לניסוי תחת השגחתו של ליונס.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "ליונס היה אמור למתוח אותם מדי יום, סמוך ככל האפשר לאחר הצהריים.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "לכל אחת מתיבות השעונים נקבעו שלושה מפתחות, לפיפס, לקצין הראשון שלו ולליונס.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "כך נכתב בפקודות, ואין בכך עדות שהן בוצעו.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "הרביע במבצר שירנס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "עוד לפני היציאה למסע ירד ליונס לחוף במבצר שירנס עם רביע אסטרונומי, ומצא את קו הרוחב.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "רוחות מזרחיות מנעו מהספינות להרים עוגן עד 4 ביוני.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "באמצע יולי כתב פיפס ביומנו שליונס לא הצליח אף פעם להשיג את תצפיות הגובה הדרושות לבדיקת קצב השעונים.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-27 ביולי הגיעו הספינות לנקודה הצפונית ביותר שלהן.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "לפי האומדן שלהן זה היה קו רוחב 80 מעלות ו-48 דקות צפון.",
+      "claims": [
+       "c54",
+       "c55"
+      ]
+     },
+     {
+      "text": "שם עצר אותן הקרח שוב.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "סירות על הקרח",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בסוף יולי פיקד פרח הקצונה הורשיו נלסון על אחת מסירות המשלחת.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "באותם ימים רשם פיפס ביומנו שאנשי הספינה שיחקו על הקרח כל היום.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "עד 5 באוגוסט הלך וקטן הסיכוי להוציא את הספינות.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "הייתה הסכמה פה אחד שאין תקווה להיחלץ.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "הוכנו רצועות, כדי שהאנשים יגררו את הסירות על הקרח.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "קצינים ו-40 איש גררו סירה למרחק של כשני מייל.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-10 באוגוסט הגיע החילוץ.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "פיפס כתב שבסביבות הצהריים עברה הספינה את כל הקרח ויצאה לים.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "לפי הספרייה הדיגיטלית של קיימברידג', הוא הצליח אך בקושי להוציא את הספינות מן הקרח הארקטי.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "אחרי החילוץ הורדו המכשירים לחוף והוקם האוהל.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הטעות והאשמה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "המשלחת חזרה בלי למצוא מעבר דרך הקוטב.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "פיוגסונד כותב שמבחינת גילוי ארץ חדשה או מעבר חדש לאסיה היא הייתה במובן מסוים כישלון גמור.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "על ספרו של פיפס כתב מגזין בן התקופה שלא הופיע בשום שפה תיאור מסע עשיר כל כך במידע ימי.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "סמואל הורסלי פרסם חוברת שהצביעה על טעויות בחישובים של ישראל ליונס.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "פיפס כתב שהוא מוטרד מאוד מן הטעות של ליונס, מפני שהיא משווה לחיבור כולו מראה של חוסר דיוק.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "הוא קרא לה \"טעות מפלצתית\", והעניין נעשה בעיניו שאלה של כבוד.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "פיוגסונד סבור שהטעות עצמה הייתה חסרת חשיבות יחסית.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "את האשמה הטילו על ליונס, והוא קיבל אותה מיד.",
+      "claims": [
+       "c72"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "בלונדון, בין כתביו של האלי",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אחרי שובו נשא ליונס אישה והתיישב בלונדון.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "לפי צ'למרס, הוא מת מחצבת ב-1775.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "לפי מאמר של לין גלין, הוא היה בן 36 במותו.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "באותו מאמר נכתב שפרסומו בימי חייו היה ניכר.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "בעת מותו עסק ליונס בהוצאה לאור של כתבים מאת אדמונד האלי, מזכיר החברה המלכותית.",
+      "claims": [
+       "c76",
+       "c77"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "איזה תואר היה לליונס במשלחת?",
+   "versions": [
+    {
+     "says": "ערך על נוסעים וחוקרי ארצות באנציקלופדיה יודאיקה קורא לו האסטרונום הראשי.",
+     "claims": [
+      "c33"
+     ]
+    },
+    {
+     "says": "הערך על ליונס באותה אנציקלופדיה קורא לו האסטרונום הבכיר.",
+     "claims": [
+      "c34"
+     ]
+    },
+    {
+     "says": "לפי לין גלין, הוא היה האסטרונום של המסע.",
+     "claims": [
+      "c31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "האם ג'וזף בנקס השיג לליונס את המקום במשלחת?",
+   "versions": [
+    {
+     "says": "לפי לין גלין, ליונס נבחר בזכות חסותו של בנקס.",
+     "claims": [
+      "c31"
+     ]
+    },
+    {
+     "says": "פטר פיוגסונד כותב רק שבנקס כנראה משך בחוטים.",
+     "claims": [
+      "c78"
+     ]
+    },
+    {
+     "says": "צ'למרס כותב שוועדת קווי האורך מינתה אותו.",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "מתי הרצה ליונס באוקספורד?",
+   "versions": [
+    {
+     "says": "לפי האנציקלופדיה היהודית, ב-1762.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "לפי צ'למרס, בסביבות 1762 או 1763.",
+     "claims": [
+      "c81"
+     ]
+    },
+    {
+     "says": "לפי פיוגסונד, ב-1764, כשבנקס עוד היה סטודנט.",
+     "claims": [
+      "c17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "כמה \"מחשבים\" ראשונים היו לאלמנך הימי?",
+   "versions": [
+    {
+     "says": "לפי לין גלין, ליונס היה אחד משני הראשונים.",
+     "claims": [
+      "c20"
+     ]
+    },
+    {
+     "says": "לפי אן סאבורס, הוא היה אחד מארבעת הראשונים.",
+     "claims": [
+      "c21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "מתי מת ליונס?",
+   "versions": [
+    {
+     "says": "לפי צ'למרס, הוא מת ב-1775.",
+     "claims": [
+      "c74"
+     ]
+    },
+    {
+     "says": "לפי האנציקלופדיה היהודית, הוא מת כשנה אחרי שהתיישב בלונדון עם שובו.",
+     "claims": [
+      "c82"
+     ]
+    },
+    {
+     "says": "במאמר של אן סאבורס מודפסת במקום אחד שנת המוות 1773, ובמקום אחר 1775.",
+     "claims": [
+      "c83",
+      "c84"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "מה מכתבי האלי הכין ליונס לדפוס?",
+   "versions": [
+    {
+     "says": "לפי צ'למרס, מהדורה מלאה של כל כתביו.",
+     "claims": [
+      "c76"
+     ]
+    },
+    {
+     "says": "לפי האנציקלופדיה היהודית, כמה מכתביו.",
+     "claims": [
+      "c77"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "באנציקלופדיה יודאיקה נכתב שליונס מופיע באור מחמיא מאוד ברומן של מריה אדג'וורת'. לא ברור מן הערך אם הכוונה לאב או לבן.",
+   "claims": [
+    "c85"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "ליונס האב נולד בפולין והתיישב בקיימברידג' בסביבות 1732.",
+   "source": "src1",
+   "quote": "Lyons, who was born in Poland, settled in Cambridge (c. 1732)",
+   "locator": "paragraph 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "האב עבד כצורף ונעשה מורה מוסמך לעברית באוניברסיטה.",
+   "source": "src1",
+   "quote": "worked as a silversmith, and became an authorized teacher of Hebrew at the university.",
+   "locator": "paragraph 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו של ליונס היה יהודי פולני, צורף ומורה לעברית בקיימברידג', והבן נולד שם ב-1739.",
+   "source": "src2",
+   "quote": "son of a Polish Jew, who was a silversmith ... and teacher of Hebrew at Cambridge, was born there, in 1739.",
+   "locator": "opening of entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "ישראל ליונס, 1739 עד 1775, היה אסטרונום, בוטנאי, חוקר ארצות ומתמטיקאי.",
+   "source": "src1",
+   "quote": "(1739–1775) was an astronomer, botanist, explorer, and mathematician.",
+   "locator": "paragraph 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "מוצאו היהודי והצנוע של ליונס מנע ממנו להיות חבר באוניברסיטת קיימברידג', שבין מלומדיה גדל.",
+   "source": "src3",
+   "quote": "Israel Lyons grew up among the academic luminaries of mid–eighteenth–century Cambridge, but his humble Jewish origins prevented him from becoming a member of the university.",
+   "locator": "abstract, sentence 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "כיהודי ממוצא צנוע נחסמו בפני ליונס משרה אקדמית בקיימברידג' וחברות בחברה המלכותית.",
+   "source": "src4",
+   "quote": "because as a Jew of humble origins, he was excluded from an academic position at Cambridge, where he lived, as well as membership in the Royal Society.",
+   "locator": "p. 81",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "בילדותו גילה כישרון יוצא דופן ללימוד, ובמיוחד למתמטיקה.",
+   "source": "src5",
+   "quote": "In his earliest youth he showed a remarkable aptitude for study, especially for mathematics.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "ד\"ר סמית, אז ראש טריניטי קולג', הציע לשלוח אותו לבית ספר על חשבונו.",
+   "source": "src2",
+   "quote": "Dr. Smith, then master of Trinity-college, offered to put him to school at his own expence",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "ליונס אמר שבשעה לבדו הוא יכול ללמוד יותר מאשר ביום עם המורה.",
+   "source": "src2",
+   "quote": "he could learn more by himself in an hour than in a day with his master.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא התחיל ללמוד בוטניקה ב-1755 והמשיך עד מותו.",
+   "source": "src5",
+   "quote": "He began in 1755 the study of botany, which he continued till his death.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הוא זכר את השמות הלינאיים של כמעט כל צמחי אנגליה.",
+   "source": "src2",
+   "quote": "could remember, not only the Linniean names of almost all the English plants",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "כישרונו המתמטי הביא לפרסום על פלוקסיות בגיל 19, וכמה שנים אחר כך פרסם סקר של צמחיית קיימברידג'.",
+   "source": "src3",
+   "quote": "his precocious mathematical genius and his botanical enthusiasm led to a publication on fluxions at the age of 19, and a survey of Cambridge flora a few years later.",
+   "locator": "abstract, sentence 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ב-1758 פרסם את \"מסה על פלוקסיות\" והקדיש אותה לפטרונו ד\"ר סמית.",
+   "source": "src5",
+   "quote": "In 1758 he published a \"Treatise on Fluxions,\" dedicated to his patron, Dr. Smith",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הוא פרסם בגיל 19.",
+   "source": "src1",
+   "quote": "At the age of 19 he published",
+   "locator": "paragraph 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "ב-1763 יצא ספרו בלטינית על הצמחים הגדלים סביב קיימברידג'.",
+   "source": "src5",
+   "quote": "in 1763 \"Fasciculus Plantarum Circa Cantabrigiam Nascentium, Quæ post Raium Observatæ Fuere.\"",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "אוקספורד בחרה בו להרצות על יסודות הבוטניקה לג'וזף בנקס הצעיר ול-60 מחבריו ללימודים.",
+   "source": "src3",
+   "quote": "His botanical skills made him Oxford's choice to lecture on the principles of botany to the young Joseph Banks and 60 of his fellow students",
+   "locator": "abstract, sentence 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "פיוגסונד מתארך את ההרצאות ל-1764, כשבנקס היה סטודנט והאוניברסיטה לא הציעה בוטניקה.",
+   "source": "src4",
+   "quote": "while Banks was still a student at Oxford in 1764 and desired to be taught botany, which was not offered by the university, Lyons \"rode over […] and gave a successful course of lectures,\"",
+   "locator": "p. 81",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "לפי צ'למרס, ההרצאות נישאו בפני לפחות שישים תלמידים והתקבלו בתשואות רבות.",
+   "source": "src2",
+   "quote": "which he did with great applause, to at least sixty pupils",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "ג'וזף בנקס, נשיא החברה המלכותית, קיבל מליונס את שיעוריו הראשונים במדע.",
+   "source": "src5",
+   "quote": "Sir Joseph Banks, president of the Royal Society, who had received his earliest lessons in science from him",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "האסטרונום המלכותי בחר בליונס לאחד משני המחשבים הראשונים של האלמנך הימי.",
+   "source": "src3",
+   "quote": "his mathematical abilities made him the Astronomer Royal's choice for one of the first two computers for the Nautical Almanac.",
+   "locator": "abstract, sentence 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "לפי סאבורס, ליונס היה אחד מארבעת המחשבים הראשונים של האלמנך הימי.",
+   "source": "src6",
+   "quote": "He was appointed one of the first four computers of the Nautical Almanac and Astronomical Ephemeris",
+   "locator": "biographical note on Lyons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "ויטשל וליונס נשכרו שניהם כמחשבים, כלומר חשבנים, לאלמנכים הימיים הראשונים.",
+   "source": "src7",
+   "quote": "Witchell and Lyons were both hired as computers (calculators) for the first of the Nautical Almanacs",
+   "locator": "commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "לפי צ'למרס, שכרו על חישובי האלמנך הימי היה מאה לירות בשנה.",
+   "source": "src2",
+   "quote": "He had a salary of a hundred pounds per annum for calculating the “Nautical Almanack,”",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "באלמנך הימי נעשה שימוש בשיטה של ליונס לתיקון מרחקים.",
+   "source": "src6",
+   "quote": "in which his method ... for the correction of distance on account of reflection and parallax was used.",
+   "locator": "biographical note on Lyons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "ליונס היה גם אחד מאסטרונומי המשלחות של הוועדה.",
+   "source": "src7",
+   "quote": "and was also one of its expedition astronomers.",
+   "locator": "commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "מטרת המסע הייתה לנסות עד כמה אפשר להפליג לעבר הקוטב הצפוני.",
+   "source": "src8",
+   "quote": "to try how far navigation was practicable towards the North Pole",
+   "locator": "introduction, p. 10",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "דיינס ברינגטון קרא לעצמו המציע הלא ראוי של המסע.",
+   "source": "src6",
+   "quote": "As I was the unworthy proposer of the voyage towards the N Pole",
+   "locator": "section on origins",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ברינגטון האמין בתוקף בים קוטבי פתוח.",
+   "source": "src4",
+   "quote": "a firm believer in an open polar sea",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "הספינות נשלחו לבדוק אם חלקים פתוחים באוקיינוס הארקטי מאפשרים דרך אל האוקיינוס השקט.",
+   "source": "src9",
+   "quote": "to test the theory that open parts of the Arctic Ocean might allow a route to the Pacific.",
+   "locator": "commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "האדמירליות שלחה את קארקאס ואת רייסהורס בפיקודו של קפטן קונסטנטין פיפס.",
+   "source": "src9",
+   "quote": "Under the command of Captain Constantine Phipps ... the Carcass and Racehorse had been sent by the Admiralty",
+   "locator": "commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "ליונס נבחר, בחסותו של בנקס, לאסטרונום של המסע לעבר הקוטב הצפוני ב-1773 בהנהגת פיפס.",
+   "source": "src3",
+   "quote": "Eventually chosen, through Banks's patronage, as the astronomer for the 1773 voyage toward the North Pole, led by the Hon. Constantine Phipps, F.R.S.",
+   "locator": "abstract, sentence 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "פיפס כתב שוועדת קווי האורך סיכמה עם ליונס שיצטרף למסע ויערוך תצפיות אסטרונומיות.",
+   "source": "src8",
+   "quote": "The Board of Longitude agreed with Mr. Ifrael Lyons to embark in this voyage, to make aftronomical obfervations.",
+   "locator": "introduction, p. 12",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ערך באנציקלופדיה יודאיקה קורא לליונס האסטרונום הראשי של משלחת פיפס ב-1773.",
+   "source": "src10",
+   "quote": "Israel Lyons (1739–1775) who served as chief astronomer with Captain Phipps' expedition to the Polar regions in 1773",
+   "locator": "list of Jewish travellers",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "הערך על ליונס באנציקלופדיה יודאיקה קורא לו האסטרונום הבכיר של המשלחת.",
+   "source": "src1",
+   "quote": "In 1773 he was appointed principal astronomer to the expedition of Captain Phipps",
+   "locator": "paragraph 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "כאסטרונום של המשלחת הייתה לליונס אחריות כוללת לפעילות המדעית בשתי הספינות.",
+   "source": "src4",
+   "quote": "who was appointed astronomer of the expedition and thus had overall responsibility for the scientific activities on board the two vessels.",
+   "locator": "p. 81",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "ליונס, ולא פיפס, היה אחראי לניסויים המדעיים על הסיפון.",
+   "source": "src4",
+   "quote": "Still, it was Lyons and not Phipps who was responsible for the scientific experiments on board",
+   "locator": "p. 85",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "ההוראות לליונס הוקראו במועצת החברה המלכותית ב-22 באפריל 1773.",
+   "source": "src6",
+   "quote": "for the Board of Longitude and read to the Council of the Royal Society on 22 April 1773.",
+   "locator": "section on instructions",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "ההוראות נשלחו ב-24 באפריל 1773.",
+   "source": "src6",
+   "quote": "were transmitted on 24 April 1773.",
+   "locator": "section on instructions to Lyons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "לליונס הובטחו 150 לירות, נקי מכל הוצאות.",
+   "source": "src6",
+   "quote": "you will be allowed €150 - clear of all expences.",
+   "locator": "Appendix A, Instructions to Lyons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "הוא נדרש למדוד את גובה השמש בצהריים כדי למצוא את קו הרוחב.",
+   "source": "src6",
+   "quote": "observe meridian altitudes of the Sun for finding the Latitude",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "הוא נדרש למדוד בסקסטנט את מרחקי הירח מן השמש ומכוכבי השבת.",
+   "source": "src6",
+   "quote": "observe distances of the Moon from the Sun and fixt Stars with the Hadley's Sextant",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "בציוד היה סקסטנט מפליז של דולונד.",
+   "source": "src6",
+   "quote": "A Brass Hadley's Sextant, by Mr Dollond, with Mr Maskelyne's & Mr Dollond's new improvements.",
+   "locator": "Appendix A, schedule of instruments",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "הוא נדרש לבדוק את מליחות הים ואת הקור בעומק רב בעזרת מדחום.",
+   "source": "src6",
+   "quote": "make experiments of the Saltness of the Sea, & the degree of Cold by letting down the Thermometer to great depths",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "הוא נדרש ללמד קצינים שירצו בכך את השימוש במכשירים.",
+   "source": "src6",
+   "quote": "You are to teach such of the Officers on board the Vessel as may desire it the use of the Instruments",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הוא נדרש לקבוע קווי רוחב ואורך של כפים, איים ונמלים.",
+   "source": "src6",
+   "quote": "to settle the position of Head-Lands, Islands, & Harbours in Latitude & Longitude",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "לתצפיות בחוף היו אמורים לתת לו סירה ודי אנשים לעזרה ולהגנה.",
+   "source": "src6",
+   "quote": "Whenever he wished to make observations on shore, he was to be furnished with a boat ... and enough men to help and if need be, to protect him",
+   "locator": "section on instructions to Phipps",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "ועדת קווי האורך שלחה שני שעונים לקביעת קו האורך לפי הפרש הזמן.",
+   "source": "src8",
+   "quote": "The Board of Longitude fent two watch machines for keeping the longitude by difference of time",
+   "locator": "introduction, p. 13",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "שעון אחד בנה לרקום קנדל ואת השני ג'ון ארנולד, והם נשלחו לניסוי תחת השגחתו של ליונס.",
+   "source": "src6",
+   "quote": "two Watch Machines (one made by Mr Larcum Kendal and the other by Mr John Arnold) should be sent out for trial in the said sloop under the care of Mr Lyons",
+   "locator": "Admiralty instructions of 21 May 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "הוא נדרש למתוח את השעונים מדי יום סמוך לאחר הצהריים.",
+   "source": "src6",
+   "quote": "wind up the Watches every Day as soon after the time of noon as you can conveniently",
+   "locator": "Appendix A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לפי הפקודות, לכל תיבת שעון שלושה מפתחות, לפיפס, לקצין הראשון שלו ולליונס.",
+   "source": "src6",
+   "quote": "yourself, your First Lieutenant and the above mentioned Mr Lyons ... one of three keys belonging to each of the boxes",
+   "locator": "Admiralty instructions of 21 May 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ליונס ירד במבצר שירנס עם הרביע האסטרונומי ומצא את קו הרוחב.",
+   "source": "src8",
+   "quote": "During our stay here, Mr. Lyons landed with the aftronomical quadrant at Sheernefs fort, and found the latitude",
+   "locator": "journal, 27 May 1773 onwards",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "רוחות מזרחיות מנעו מהספינות להרים עוגן עד 4 ביוני.",
+   "source": "src6",
+   "quote": "Easterly winds prevented the ships from weighing anchor until 4 June.",
+   "locator": "narrative of the voyage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "ליונס לא הצליח להשיג את תצפיות הגובה הדרושות לקביעת קצב השעונים.",
+   "source": "src8",
+   "quote": "Mr. Lyons never having been able to get equal altitudes for fettling the rates of going of the time-keepers",
+   "locator": "journal, p. 45, mid-July 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "לפי האומדן הגיעו הספינות ל-80 מעלות ו-48 דקות צפון, הנקודה הצפונית ביותר שלהן, ושם עצר אותן הקרח שוב.",
+   "source": "src6",
+   "quote": "reckoned to be in Lat. 80”48’N, their furthest north, when they were stopped again by the ice.",
+   "locator": "narrative, 27 July 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "פיפס רשם את קו הרוחב הזה לפי אומדן, בסביבות הצהריים.",
+   "source": "src8",
+   "quote": "about noon, being in the latitude of eighty and forty-eight, by our reckoning,",
+   "locator": "journal, 27 July 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "אנשי הספינה שיחקו על הקרח כל היום.",
+   "source": "src8",
+   "quote": "The fhip's company were playing on the ice all day.",
+   "locator": "journal, 30-31 July 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "עד 5 באוגוסט הלך וקטן הסיכוי להוציא את הספינות.",
+   "source": "src6",
+   "quote": "By 5 August the likelihood of getting the ships out seemed less and less.",
+   "locator": "narrative",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הייתה הסכמה פה אחד שאין תקווה להיחלץ.",
+   "source": "src6",
+   "quote": "it was unanimously agreed that their deliverance was hopeless",
+   "locator": "narrative, late July - early August 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הוכנו רצועות כדי שהאנשים יגררו את הסירות על הקרח.",
+   "source": "src6",
+   "quote": "to make Belts for the Men to drag the Boats over the Ice.",
+   "locator": "narrative, August 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "קצינים ו-40 איש גררו סירה כשני מייל.",
+   "source": "src6",
+   "quote": "officers and 40 men to haul her about two miles",
+   "locator": "narrative, 7 August 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "פרח הקצונה הורשיו נלסון פיקד על סירה.",
+   "source": "src6",
+   "quote": "The midshipman in command of this boat was Horatio Nelson",
+   "locator": "narrative, 29 July - August 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "החילוץ הגיע ב-10 באוגוסט.",
+   "source": "src6",
+   "quote": "Deliverance came on 10 August (civil time)",
+   "locator": "narrative",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "פיפס כתב שבסביבות הצהריים עברה הספינה את כל הקרח ויצאה לים.",
+   "source": "src8",
+   "quote": "About noon we had got her through all the ice, and out to fea.",
+   "locator": "journal, p. 68, 10 August 1773",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "פיפס הצליח אך בקושי להוציא את ספינותיו מן הקרח הארקטי.",
+   "source": "src9",
+   "quote": "Phipps barely managed to get his ships out of the Arctic ice.",
+   "locator": "commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "המכשירים הורדו לחוף והאוהל הוקם.",
+   "source": "src8",
+   "quote": "Got the inftruments on fhore, and the tent pitched",
+   "locator": "journal, 12 August 1773 (Smeerenburg)",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "המשלחת חזרה בלי למצוא מעבר דרך הקוטב.",
+   "source": "src4",
+   "quote": "returned with nothing gained, at least in terms of discovering a passage across the Pole",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "מבחינת גילוי ארץ חדשה או מעבר לאסיה המשלחת הייתה במובן מסוים כישלון גמור.",
+   "source": "src4",
+   "quote": "in a sense a complete failure in terms of discovering new land or a new passage to Asia",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "מגזין בן התקופה כתב שלא הופיע בשום שפה תיאור מסע עשיר כל כך במידע ימי.",
+   "source": "src6",
+   "quote": "there has not appeared a voyage in any language so replete with nautical information",
+   "locator": "reception of the book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "החוברת של הורסלי הצביעה על טעויות בחישובים של ישראל ליונס.",
+   "source": "src6",
+   "quote": "the pamphlet pointed out errors in calculations made by Israel Lyons.",
+   "locator": "section on Horsley's Remarks",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "פיפס כתב שהוא מוטרד מאוד מן הטעות של ליונס, שמשווה לחיבור מראה של חוסר דיוק.",
+   "source": "src6",
+   "quote": "much vexed at Lyons’ blunder as it gives an appearance of inaccuracy to the whole work which I flatter myself it does not merit",
+   "locator": "section on Horsley's Remarks",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "פיפס קרא לטעות \"מפלצתית\", ופיוגסונד סבור שהיא הייתה חסרת חשיבות יחסית.",
+   "source": "src4",
+   "quote": "despite the relative insignificance of the error, it quickly became a question of honour for Phipps himself, who called it a “monstrous blunder” (Glyn 2002: 298).",
+   "locator": "p. 87",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "את האשמה הטילו על ליונס, והוא קיבל אותה מיד.",
+   "source": "src4",
+   "quote": "As a result, Lyons was made to carry the blame, which he immediately accepted.",
+   "locator": "p. 87",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "אחרי שובו נשא אישה והתיישב בלונדון.",
+   "source": "src2",
+   "quote": "After his return he married and settled in London",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "לפי צ'למרס, ליונס מת מחצבת ב-1775.",
+   "source": "src2",
+   "quote": "1, 1775, he died of the measles.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "ליונס מת בגיל 36, ופרסומו בימי חייו היה ניכר.",
+   "source": "src3",
+   "quote": "his career ended with a tragically early death at the age of 36, but his contemporary fame had been considerable and his achievements were remarkable in the light of his background.",
+   "locator": "abstract, sentence 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "לפי צ'למרס, הוא עסק אז בהוצאת מהדורה מלאה של כל כתבי האלי.",
+   "source": "src2",
+   "quote": "He was then engaged in publishing a complete edition of all the works of Dr. Halley.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "לפי האנציקלופדיה היהודית, הוא עסק בהוצאת כמה מכתביו של אדמונד האלי, מזכיר החברה המלכותית.",
+   "source": "src5",
+   "quote": "publishing some papers of Edmund Halley, secretary of the Royal Society.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "פיוגסונד כותב שבנקס כנראה משך בחוטים.",
+   "source": "src4",
+   "quote": "Once again, the influential Joseph Banks was probably pulling the strings",
+   "locator": "p. 81",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "ועדת קווי האורך מינתה אותו לצאת עם קפטן פיפס.",
+   "source": "src2",
+   "quote": "He was appointed by the board of longitude to go with captain Phipps",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "האנציקלופדיה היהודית מתארכת את ההרצאות באוקספורד ל-1762.",
+   "source": "src5",
+   "quote": "to lecture at Oxford in 1762, but he soon returned to Cambridge.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "צ'למרס מתארך את הקריאה לאוקספורד לסביבות 1762 או 1763.",
+   "source": "src2",
+   "quote": "sent for him to Oxford, about 1762 or 1763, to read lectures",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לפי האנציקלופדיה היהודית, הוא מת בלונדון כשנה אחרי שובו ונישואיו.",
+   "source": "src5",
+   "quote": "On his return he married and settled in London, where he died in about a year.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "במאמר של סאבורס מודפסות במקום אחד את השנים 1739 עד 1773.",
+   "source": "src6",
+   "quote": "Further Instructions followed on 21 May concerning Mr. Israel Lyons ... (1739-1773, the Astronomer, who had been appointed by the Board of Longitude",
+   "locator": "section on instructions",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "במקום אחר במאמר של סאבורס מודפסות את השנים 1739 עד 1775.",
+   "source": "src6",
+   "quote": "Israel Lyons the younger (1739-1775) was no stranger to the Board of Longitude.",
+   "locator": "biographical note on Lyons",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "ליונס מופיע באור מחמיא מאוד ברומן של מריה אדג'וורת'.",
+   "source": "src1",
+   "quote": "Lyons appears in a most flattering light in Maria Edgeworth's novel",
+   "locator": "end of entry",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "אנציקלופדיה יודאיקה, באתר Encyclopedia.com: הערך על ישראל ליונס",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lyons-israel",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src2",
+   "label": "המילון הביוגרפי הכללי של צ'למרס, 1812 עד 1817: הערך על ישראל ליונס",
+   "url": "https://words.fromoldbooks.org/Chalmers-Biography/l/lyons-israel.html",
+   "kind": "encyclopedia",
+   "date": "1812-1817"
+  },
+  {
+   "id": "src3",
+   "label": "החברה המלכותית, כתב העת Notes and Records: תקציר המאמר של לין גלין על ישראל ליונס",
+   "url": "https://royalsocietypublishing.org/doi/10.1098/rsnr.2002.0184",
+   "kind": "academic",
+   "date": "2002"
+  },
+  {
+   "id": "src4",
+   "label": "אוניברסיטת אומאו, Journal of Northern Studies: מאמרו של פטר פיוגסונד על משלחת פיפס לשפיצברגן ב-1773",
+   "url": "https://journals.ub.umu.se/index.php/jns/article/download/562/308/1839",
+   "kind": "academic",
+   "date": "2008"
+  },
+  {
+   "id": "src5",
+   "label": "האנציקלופדיה היהודית, 1906: הערך על ישראל ליונס",
+   "url": "https://jewishencyclopedia.com/articles/10214-lyons-israel",
+   "kind": "encyclopedia",
+   "date": "1906"
+  },
+  {
+   "id": "src6",
+   "label": "המכון הארקטי של צפון אמריקה, כתב העת Arctic: מאמר של אן סאבורס על משלחת פיפס",
+   "url": "https://pubs.aina.ucalgary.ca/arctic/Arctic37-4-402.pdf",
+   "kind": "academic",
+   "date": "December 1984"
+  },
+  {
+   "id": "src7",
+   "label": "הספרייה הדיגיטלית של קיימברידג': ניירות נוויל מסקליין, טעויות במרחקי ירח",
+   "url": "https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00292",
+   "kind": "archive"
+  },
+  {
+   "id": "src8",
+   "label": "ארכיון האינטרנט: ספרו של קונסטנטין ג'ון פיפס על המסע לעבר הקוטב הצפוני, סריקת מהדורת 1774",
+   "url": "https://dn720201.ca.archive.org/0/items/voyagetowardsnor00mulg/voyagetowardsnor00mulg_bw.pdf",
+   "kind": "archive",
+   "date": "1774"
+  },
+  {
+   "id": "src9",
+   "label": "הספרייה הדיגיטלית של קיימברידג': ניירות נוויל מסקליין, השוואת כרונומטרים",
+   "url": "https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00154",
+   "kind": "archive"
+  },
+  {
+   "id": "src10",
+   "label": "אנציקלופדיה יודאיקה, באתר Encyclopedia.com: הערך על נוסעים וחוקרי ארצות",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/travelers-and-explorers",
+   "kind": "encyclopedia"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 85,
+   "w1_fixed": 3
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 3,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "israel-lyons-astronomer-of-the-1773-arctic-voyage",
+  "lead_id": "L0196",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "because as a Jew of humble origins, he was excluded from an academic position at Cambridge, where he lived, as well as membership in the Royal Society.",
+   "url": "https://journals.ub.umu.se/index.php/jns/article/download/562/308/1839"
+  }
+ }
+}

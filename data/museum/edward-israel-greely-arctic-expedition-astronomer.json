@@ -1,0 +1,1746 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "edward-israel-greely-arctic-expedition-astronomer",
+ "deed": "אדוארד ישראל, בן למשפחה יהודית מקלמזו שבמישיגן, היה האסטרונום של משלחת גרילי האמריקאית לאזור הארקטי, ערך בה מדידות מדעיות וגווע בה ברעב ב-1884.",
+ "canonical_type": "historical-figure",
+ "year": "1881",
+ "title": "אדוארד ישראל, האסטרונום של משלחת גרילי האמריקאית לארקטי, שגווע שם ברעב",
+ "trailer": [
+  {
+   "text": "אדוארד ישראל ממישיגן היה האסטרונום של משלחת גרילי, משלחת אמריקאית שיצאה ב-1881 לאזור הארקטי כדי לערוך ניסויים ומדידות מדעיות.",
+   "claims": [
+    "c1",
+    "c9",
+    "c10",
+    "c11",
+    "c20",
+    "c79"
+   ]
+  },
+  {
+   "text": "בתחנה של המשלחת, פורט קונגר, הוא מדד בכל יום והרצה לאנשים על הכוכבים.",
+   "claims": [
+    "c26",
+    "c31",
+    "c34"
+   ]
+  },
+  {
+   "text": "ספינות הסיוע לא הצליחו להגיע אל המשלחת, לא בקיץ 1882 ולא בקיץ 1883.",
+   "claims": [
+    "c40",
+    "c-fix-1"
+   ]
+  },
+  {
+   "text": "כשהאנשים נמלטו דרומה בסירות, ישראל מדד מתוך הסירה את קו הרוחב.",
+   "claims": [
+    "c45",
+    "c46",
+    "c47"
+   ]
+  },
+  {
+   "text": "החילוץ הגיע 26 ימים אחרי שגווע ברעב.",
+   "claims": [
+    "c65",
+    "c67"
+   ]
+  },
+  {
+   "text": "מתוך 25 אנשי המשלחת חזרו שישה.",
+   "claims": [
+    "c70"
+   ]
+  },
+  {
+   "text": "כשקרא את תפילת הקבורה זכר המפקד גרילי שישראל היה יהודי, והשמיט ממנה את מה שלא התאים.",
+   "claims": [
+    "c66"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "תפקיד",
+   "value": "אסטרונום המשלחת, סמל בחיל הקשר של צבא ארצות הברית",
+   "claims": [
+    "c9",
+    "c19",
+    "c28"
+   ]
+  },
+  {
+   "label": "המשלחת",
+   "value": "משלחת מפרץ ליידי פרנקלין בפיקוד גרילי, יצאה ב-1881",
+   "claims": [
+    "c10",
+    "c20"
+   ]
+  },
+  {
+   "label": "נולד",
+   "value": "1 ביולי 1859, קלמזו, מישיגן",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "label": "מת",
+   "value": "27 במאי 1884, קייפ סבין",
+   "claims": [
+    "c63",
+    "c64"
+   ]
+  },
+  {
+   "label": "חזרו בחיים",
+   "value": "6 מתוך 25",
+   "claims": [
+    "c70"
+   ]
+  },
+  {
+   "label": "שלט היסטורי",
+   "value": "1972, ליד קברו בקלמזו",
+   "claims": [
+    "c79"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "ילד מקלמזו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אדוארד ישראל נולד בקלמזו שבמישיגן ב-1 ביולי 1859.",
+      "claims": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "הוריו, מאנס וטילי ישראל, היו יהודים שהגיעו מגרמניה.",
+      "claims": [
+       "c1",
+       "c3"
+      ]
+     },
+     {
+      "text": "הספרייה הציבורית של קלמזו כותבת שמאנס היה האזרח היהודי הראשון שהתגורר בכפר.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אדוארד למד בבתי הספר הציבוריים של קלמזו וסיים את התיכון בגיל 16.",
+      "claims": [
+       "c5",
+       "c6"
+      ]
+     },
+     {
+      "text": "משם המשיך לאוניברסיטת מישיגן.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "הוא היה מהמבריקים ומהצעירים במחזור שלו, והיהודי היחיד בו.",
+      "claims": [
+       "c7",
+       "c8"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "האוניברסיטה בוחרת אסטרונום",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1881 הוצעה לישראל משרת האסטרונום במשלחת קוטב שהממשל הפדרלי האמריקאי תמך בה.",
+      "claims": [
+       "c9",
+       "c10"
+      ]
+     },
+     {
+      "text": "המשלחת הייתה חלק מתוכנית כלל עולמית לשלוח קבוצות לאזורי הקוטב, כדי לערוך שם ניסויים ומדידות מדעיות.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "מארק הרינגטון, המנהל השלישי של מצפה הכוכבים דטרויט של האוניברסיטה, חשב מיד על תלמידו המצטיין.",
+      "claims": [
+       "c12",
+       "c13"
+      ]
+     },
+     {
+      "text": "הוא המליץ על ישראל, ואנשי הסגל האחרים הסכימו.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ישראל ידע איזה כאב תגרום הסכמתו לאמו האלמנה.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "לבסוף היא נתנה את ברכתה, והוא קיבל את המינוי.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "חבר הנאמנים של האוניברסיטה אישר באופן מיוחד להעניק לו את התואר שלא בנוכחותו.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "עיתון האוניברסיטה דיווח ב-30 באפריל 1881 שהמשלחת תיעדר שנתיים.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "המכתב לאמא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ישראל הצטרף לחיל הקשר של צבא ארצות הברית ונעשה סמל.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "שם המשלחת היה משלחת מפרץ ליידי פרנקלין, ופיקד עליה אדולפוס גרילי.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "ב-9 ביוני 1881 היא יצאה מוושינגטון לניופאונדלנד.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-29 ביוני 1881 כתב אדוארד מכתב לאמו.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "\"מבחינת בטיחות ונוחות, אף משלחת לא הייתה מצוידת טוב כמו שלנו\", כתב.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הספינה פרוטאוס הפליגה צפונה לאורך החוף המערבי של גרינלנד ונאבקה בקרח צף.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "ב-15 ביולי 1881 רשם ביומנו הסמל ג'ורג' רייס, איש המשלחת, שהקברניט וישראל הצליחו לערוך תצפית מרידיאן.",
+      "claims": [
+       "c24",
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1",
+    "m2"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "מאות מדידות ביום",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "האנשים בנו צריף מגורים וקראו למקום פורט קונגר, על שם הסנאטור עומר קונגר ממישיגן, שנתן חסות למשלחת.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     },
+     {
+      "text": "ישראל היה הצעיר מכולם.",
+      "claims": [
+       "c28",
+       "c29"
+      ]
+     },
+     {
+      "text": "ספריית דארטמות' כותבת שהיה רק בן 21, ובשלט של מדינת מישיגן כתוב בן 22.",
+      "claims": [
+       "c28",
+       "c30"
+      ]
+     },
+     {
+      "text": "בגלל גילו כינו אותו \"בנימין\".",
+      "claims": [
+       "c29"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בכל יום הוא מדד במגנטומטר, במטוטלת, בתאודוליט, במכשיר מעבר ובכרונומטר כוכבי.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "לפי הספרייה הציבורית של קלמזו, הוא היה אחראי למאות קריאות ביום, בהן אסטרונומיות, מגנטיות ומטאורולוגיות וקריאות מטוטלת.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה ארקטיקה, נרשמו יותר מ-500 תצפיות ביום, כפי שדרשה ועידת הקוטב הבינלאומית.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "הוא גם הרצה לאנשים על הכוכבים ועל גרמי שמיים אחרים.",
+      "claims": [
+       "c34"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-10 בינואר 1882 כתב רייס ביומנו שלישראל קפאה הבוהן בזמן תצפיותיו במצפה האסטרונומי.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "רשת פי-בי-אס כותבת שהיה אדם קטן גוף שסבל מהקור, ושקפאה לו אחת מכפות הרגליים.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "הזוהר הצפוני",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בפורט קונגר ראה אדוארד זוהר צפוני מרהיב.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "הוא קרא ללוטננט גרילי לבוא לראות אותו.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "בתיאור שמצטט העיתון אן ארבור כרוניקל נראו חניתות של אור וקרני אור שזינקו כלפי מטה.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "כותבת הכרוניקל חושבת שאולי הרגע הזה, רגע של אושר, הוא המצבה הטובה ביותר שלו.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "הספינות שלא הגיעו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בקיץ 1882 לא הגיעה הספינה שהייתה אמורה לחדש את האספקה של המשלחת.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "הקרח חסם אותה מאות מיילים דרומה משם.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "גם בקיץ 1883 לא הצליחה ספינת סיוע להגיע אליהם.",
+      "claims": [
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "ב-29 ביולי אותה שנה כתב רייס ביומנו שאם הספינה לא תגיע קודם, הם ינסו לסגת ב-7 באוגוסט.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "לפי הספרייה הציבורית של קלמזו ולפי האנציקלופדיה ארקטיקה, האנשים עזבו את פורט קונגר ב-9 באוגוסט 1883.",
+      "claims": [
+       "c43",
+       "c44"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "קו הרוחב מתוך הסירה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "האנשים יצאו דרומה בסירות קטנות, בים מלא קרח.",
+      "claims": [
+       "c45",
+       "c46"
+      ]
+     },
+     {
+      "text": "ישראל מדד מתוך הסירה כדי לקבוע את קו הרוחב, בניסיון לכוון את הקבוצה אל קייפ סבין.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "לפי הספרייה הציבורית של קלמזו, הקריאות שלו היו הדרך היחידה של הקבוצה לדעת היכן היא נמצאת על הקרח, שזז כל הזמן.",
+      "claims": [
+       "c48"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בשלב מסוים טיפסו האנשים על גוש קרח צף ונסחפו עם הקרח 34 ימים.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "לפי ספריית בנטלי, הם היו בים 51 ימים.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "תחת סירה הפוכה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בקייפ סבין חיכתה לאנשים אספקת מזון, והמקורות חלוקים אם הספיקה ל-40 ימים או לחודשיים.",
+      "claims": [
+       "c51",
+       "c52"
+      ]
+     },
+     {
+      "text": "ספינת הסיוע של 1883 נמחצה בקרח וטבעה, ורק חלק מהאספקה הנחוצה נמסר.",
+      "claims": [
+       "c53",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "גרילי קיצץ את המזון לפחות מליברה ליום לאדם, חמישית ממה שנדרש לחיים בארקטי.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא סימן בצעדים שטח של 18 על 25 רגל, בערך 5.5 על 7.6 מטרים.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "הגג היה סירת ציד לווייתנים הפוכה שנשענה על משוטים, ומעליה ברזנט ושלג.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "האנשים אכלו את עור כלב הים שעל המגפיים שלהם.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "אנציקלופדיה יודאיקה מזכירה גם דיווחים על קניבליזם במסע חזרה.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כדי להתחמם חלקו האנשים שקי שינה, וישראל חלק עם גרילי.",
+      "claims": [
+       "c59",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "גרילי תיאר אותו כ\"עידוד ונחמה גדולים\" בשבילו בחורף הארוך והמתיש, ואמר שכל האנשים אהבו אותו.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה היהודית, גם כשהיה חולה ורעב הוא סירב לקבל יותר ממנה שווה.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-12 באפריל 1884 כתב ביומנו דייוויד בריינרד, איש המשלחת, על דוב שניצוד, וקרא לו \"אמצעי ההצלה שלנו\".",
+      "claims": [
+       "c62",
+       "c-fix-4",
+       "c-fix-5"
+      ]
+     },
+     {
+      "text": "בלי הדוב, כתב, שמונה מהאנשים, וישראל ביניהם, יהיו בקבריהם בתוך שבועיים.",
+      "claims": [
+       "c62"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "התפילה שגרילי קיצר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-27 במאי 1884 איבד ישראל את הכרתו ומת, \"בקלות רבה\".",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "הוא מת באוהל בקייפ סבין, 35 ימים לפני יום הולדתו ה-25.",
+      "claims": [
+       "c2",
+       "c64"
+      ]
+     },
+     {
+      "text": "פי-בי-אס כותבת שמת מרעב.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גרילי קרא את תפילת הקבורה.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "הוא זכר שישראל היה בן הדת היהודית, והשמיט את החלקים שלא התאימו.",
+      "claims": [
+       "c66"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ספינות החילוץ תטיס ובר הגיעו ב-22 ביוני 1884, 26 ימים אחרי מותו.",
+      "claims": [
+       "c63",
+       "c67",
+       "c68"
+      ]
+     },
+     {
+      "text": "היו שבעה ניצולים, ואחד מהם מת זמן קצר אחר כך.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "מתוך 25 אנשי המשלחת חזרו שישה.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "קלמזו סוגרת את העסקים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "גופתו של אדוארד ישראל הוחזרה לקלמזו ב-11 באוגוסט 1884.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "אלפים באו לתחנת הרכבת, וכל העסקים בעיר נסגרו.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "ראש העיר ומועצת העיר השתתפו בקבורתו בקרקע היהודית של קלמזו.",
+      "claims": [
+       "c73",
+       "c74"
+      ]
+     },
+     {
+      "text": "על המצבה נכתב שהיה בחייו \"בן אמת לאלוהים\" ובמותו גיבור.",
+      "claims": [
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחד הניצולים כתב שגילוי הלב, היושר ורוחב הלב שלו כבשו את לב כל חבריו.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "גרילי אמר שהרישומים והחישובים שישראל ערך בפורט קונגר מעידים על קפדנותו.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אמו תרמה בהמשך לאוספי האוניברסיטה 50 צמחים ארקטיים שהוא אסף.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "ב-1972 הוצב ליד קברו שלט היסטורי.",
+      "claims": [
+       "c79"
+      ]
+     },
+     {
+      "text": "כתוב בו שהוא אסף מידע אסטרונומי בעל ערך.",
+      "claims": [
+       "c80"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי עזבו האנשים את פורט קונגר?",
+   "versions": [
+    {
+     "says": "הספרייה הציבורית של קלמזו והאנציקלופדיה ארקטיקה: 9 באוגוסט 1883.",
+     "claims": [
+      "c43",
+      "c44"
+     ]
+    },
+    {
+     "says": "ספריית בנטלי: 9 באוגוסט 1882.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "איך יצאו דרומה?",
+   "versions": [
+    {
+     "says": "אן ארבור כרוניקל: בחמש סירות קטנות.",
+     "claims": [
+      "c45"
+     ]
+    },
+    {
+     "says": "כתב העת ארקטיק: בשלוש סירות קטנות.",
+     "claims": [
+      "c46"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה יודאיקה: המשלחת ניסתה לחזור ברגל.",
+     "claims": [
+      "c58"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "לכמה זמן הספיק המזון שחיכה בקייפ סבין?",
+   "versions": [
+    {
+     "says": "ספריית בנטלי: 40 ימים בלבד.",
+     "claims": [
+      "c51"
+     ]
+    },
+    {
+     "says": "אן ארבור כרוניקל: חודשיים.",
+     "claims": [
+      "c52"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "בן כמה היה ישראל במותו?",
+   "versions": [
+    {
+     "says": "הספרייה הציבורית של קלמזו: כמעט 25. לפי תאריכי הלידה והמוות שהיא נותנת הוא היה בן 24.",
+     "claims": [
+      "c2",
+      "c64"
+     ]
+    },
+    {
+     "says": "ג'ואיש פרס והרינגטון: בן 25.",
+     "claims": [
+      "c82",
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "היכן מת?",
+   "versions": [
+    {
+     "says": "הספרייה הציבורית של קלמזו: באוהל בקייפ סבין.",
+     "claims": [
+      "c64"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה יודאיקה, בערך עליו: בדרך חזרה, ושם גם נקבר.",
+     "claims": [
+      "c84"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה יודאיקה, בערך על נוסעים וחוקרי ארצות: בגרינלנד.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "היכן בדיוק נקבר בקלמזו?",
+   "versions": [
+    {
+     "says": "אן ארבור כרוניקל: בחלקה היהודית של בית הקברות מאונטיין הום.",
+     "claims": [
+      "c73"
+     ]
+    },
+    {
+     "says": "הספרייה הציבורית של קלמזו: בבית הקברות היהודי הסמוך לבית הקברות מאונטיין הום.",
+     "claims": [
+      "c74"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "הספרייה הציבורית של קלמזו מצטטת ניצול שכתב על ישראל, אבל לא מוסרת את שמו.",
+   "claims": [
+    "c76"
+   ]
+  },
+  {
+   "text": "לא מצאנו במקורות שקראנו אם ישראל ציין את חגי ישראל במשלחת.",
+   "claims": [
+    "c66"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "אדוארד ישראל נולד להורים יהודים שהגיעו מגרמניה לקלמזו שבמישיגן.",
+   "source": "src1",
+   "quote": "Born to Jewish parents who had come to Kalamazoo, Michigan, from Germany",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "אדוארד ישראל נולד בקלמזו ב-1 ביולי 1859.",
+   "source": "src2",
+   "quote": "Edward Israel was born in Kalamazoo on 1 July 1859.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "הוריו היו מאנס וטילי ישראל מקלמזו.",
+   "source": "src3",
+   "quote": "Edward was the son of Kalamazoo’s Mannes and Tillie Israel.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו מאנס היה האזרח היהודי הראשון שהתגורר בכפר קלמזו.",
+   "source": "src2",
+   "quote": "Mannes Israel, Edward’s father, was the first Jewish citizen to reside in the village of Kalamazoo.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "הוא למד בבתי הספר הציבוריים של קלמזו ואחר כך באוניברסיטת מישיגן.",
+   "source": "src2",
+   "quote": "Edward attended the Kalamazoo Public Schools and then continued his education at the University of Michigan.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "הוא סיים את התיכון בגיל 16.",
+   "source": "src3",
+   "quote": "He finished high school at age 16.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "אדוארד היה היהודי היחיד במחזור שלו.",
+   "source": "src3",
+   "quote": "His father had been the first Jewish man to settle in Kalamazoo, and Edward was the only Jewish man in his class.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "הוא היה מהמבריקים ומהצעירים במחזור שלו.",
+   "source": "src3",
+   "quote": "Edward Israel was one of the brightest students in his class, and one of the youngest.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "המשרה הייתה אסטרונום במשלחת קוטב שהממשל הפדרלי תמך בה.",
+   "source": "src3",
+   "quote": "the prestigious post of astronomer on a federally-backed polar expedition.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "ב-1881 התנדב ישראל למשלחת מפרץ ליידי פרנקלין בפיקוד גרילי.",
+   "source": "src4",
+   "quote": "In 1881 Israel volunteered for the Lady Franklin Bay Expedition, under the command of Gen. A. W. Greely,",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "המשלחת הייתה חלק מתוכנית כלל עולמית לניסויים ולמדידות מדעיות באזורי הקוטב.",
+   "source": "src2",
+   "quote": "part of a worldwide plan to send groups to the polar regions to conduct scientific experiments and measurements",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הרינגטון חשב מיד על תלמידו המצטיין, אדוארד ישראל.",
+   "source": "src1",
+   "quote": "His mind went immediately to his prize pupil: Edward Israel.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הרינגטון היה המנהל השלישי של מצפה הכוכבים דטרויט של האוניברסיטה.",
+   "source": "src1",
+   "quote": "third director of the University's Detroit Observatory",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הרינגטון המליץ על ישראל, ואנשי הסגל האחרים הסכימו.",
+   "source": "src3",
+   "quote": "Harrington recommended Israel, and the other faculty agreed.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "ישראל ידע שהסכמתו תכאיב לאמו האלמנה.",
+   "source": "src1",
+   "quote": "a knowledge of the pain his acceptance would cause his [widowed] mother.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "אמו נתנה לבסוף את ברכתה, והוא קיבל את המינוי.",
+   "source": "src1",
+   "quote": "Eventually, Israel’s mother gave her blessing, and Israel accepted the nomination.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "חבר הנאמנים אישר באופן מיוחד להעניק לו את התואר שלא בנוכחותו.",
+   "source": "src1",
+   "quote": "The Board of Regents made a special dispensation to grant him his degree in absentia",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "עיתון האוניברסיטה דיווח ב-30 באפריל 1881 שהמשלחת תיעדר שנתיים.",
+   "source": "src3",
+   "quote": "“The expedition will be absent two years,” reported the April 30, 1881 University of Michigan Chronicle,",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "הוא הצטרף לחיל הקשר של צבא ארצות הברית ונעשה סמל.",
+   "source": "src4",
+   "quote": "He joined the Signal Corps of the United States Army and became a sergeant.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "המשלחת יצאה מוושינגטון לניופאונדלנד ב-9 ביוני 1881.",
+   "source": "src2",
+   "quote": "set out from Washington, D.C., for Newfoundland on 9 June 1881.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ב-29 ביוני 1881 כתב אדוארד מכתב לאמו.",
+   "source": "src3",
+   "quote": "There, on June 29, 1881, Edward wrote a letter to his mother.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "ישראל כתב לאמו שאף משלחת לא הייתה מצוידת טוב כמו שלהם מבחינת בטיחות ונוחות.",
+   "source": "src3",
+   "quote": "As far as safety and comfort are concerned, no expedition was ever as well-equipped as ours.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "הספינה פרוטאוס הפליגה צפונה לאורך מערב גרינלנד ונאבקה בקרח.",
+   "source": "src3",
+   "quote": "The expedition’s ship Proteus sailed north along Greenland’s western coast and battled pack ice",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ספר מ-1885 מונה את ישראל ואת ג'ורג' רייס בין סמלי חיל הקשר במשלחת.",
+   "source": "src5",
+   "quote": "Edward Israel, Winfield S. Jewell, George W. Rice, David O. Ralston, Hampden S. Gardiner, sergeants in the Signal Corps;",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "ביומנו של רייס, ברשומה מ-15 ביולי 1881, כתוב שהקברניט וישראל הצליחו לערוך תצפית מרידיאן.",
+   "source": "src6",
+   "quote": "The captain and Mr. Israel were successful in getting a Meridian observation.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "המקום נקרא פורט קונגר על שם הסנאטור עומר קונגר ממישיגן, נותן חסות למשלחת.",
+   "source": "src1",
+   "quote": "They dubbed it Fort Conger, after expedition sponsor Senator Omar Conger of Michigan",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "גרילי נתן למקום את שמו, והאנשים בנו צריף מגורים.",
+   "source": "src3",
+   "quote": "Greely christened the place “Fort Conger” after the senator and the men built a barracks.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ישראל היה האסטרונום וחבר המשלחת הצעיר ביותר, רק בן 21.",
+   "source": "src7",
+   "quote": "perhaps supplied to him by Edward (Ned) Israel, their astronomer and youngest member, only twenty-one",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "כצעיר הקבוצה כונה בנימין.",
+   "source": "src4",
+   "quote": "being the youngest in the party, he was familiarly denominated \"Benjamin.\"",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בשלט המדינה כתוב שישראל, מדען המשלחת, היה בן 22.",
+   "source": "src8",
+   "quote": "Expedition scientist was Israel of Kalamazoo, age twenty-two",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "הוא ערך מדידות יומיות במגנטומטר, במטוטלת, בתאודוליט, במכשיר מעבר ובכרונומטר כוכבי.",
+   "source": "src3",
+   "quote": "Edward faithfully took a range of daily measurements with his magnetometer, pendulum, theodolite, Perry transit, and sidereal chronometer.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "הוא היה אחראי למאות קריאות ביום, אסטרונומיות, מגנטיות, מטאורולוגיות וקריאות מטוטלת.",
+   "source": "src2",
+   "quote": "Israel was responsible for taking hundreds of readings each day, including astronomical, pendulum, magnetic, and meteorological observations",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "נרשמו יותר מ-500 תצפיות ביום לפי דרישות ועידת הקוטב הבינלאומית.",
+   "source": "src9",
+   "quote": "Over 500 observations a day had been recorded in accordance with the International Polar Conference requirements.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "הוא הרצה לאנשים על הכוכבים ועל גרמי שמיים אחרים.",
+   "source": "src10",
+   "quote": "He also took magnetic data and gave lectures to the men about the stars and other celestial bodies.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "ביומנו של רייס, ברשומה מ-10 בינואר 1882, כתוב שלישראל קפאה הבוהן בזמן תצפיותיויו במצפה.",
+   "source": "src6",
+   "quote": "Israel, in taking it his observations at the astronomical observatory, froze his toe.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "לפי פי-בי-אס הוא היה קטן גוף, סבל מהקור וקפאה לו כף רגל.",
+   "source": "src10",
+   "quote": "A small man, Israel suffered in the cold, even freezing one of his feet while taking routine measurements outside.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "אדוארד ראה בפורט קונגר זוהר מרהיב, והכותבת רואה ברגע הזה אולי את מצבתו הטובה ביותר.",
+   "source": "src3",
+   "quote": "Perhaps his best memorial is from a moment of happiness at Fort Conger, when Edward observed a stunning aurora.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "הוא קרא ללוטננט גרילי לראות את הזוהר.",
+   "source": "src3",
+   "quote": "He called Lieutenant Greely to see it too",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "בתיאור הזוהר מוזכרות חניתות של אור וקרניים שזינקו כלפי מטה.",
+   "source": "src3",
+   "quote": "The finest display of colors was afforded by the spears of light and streamers darting downward",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "בקיץ 1882 לא הגיעה הספינה שהייתה אמורה לחדש את האספקה.",
+   "source": "src2",
+   "quote": "The first sign that something was wrong came in the summer of 1882 when the ship that was supposed to resupply the expedition failed to arrive.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "ספינת האספקה הראשונה, של קיץ 1882, נחסמה בקרח מאות מיילים דרומה.",
+   "source": "src1",
+   "quote": "By the summer of 1882, the men were expecting their first supply ship, but it was blocked by ice hundreds of miles to the south.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "ביומנו של רייס, ברשומה מ-29 ביולי 1883, כתוב שינסו לסגת ב-7 באוגוסט אם הספינה לא תגיע.",
+   "source": "src6",
+   "quote": "an attempt to retreat will be made on the 7th day of August in case the ship does not reach us before that time.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "האנשים עזבו את פורט קונגר ב-9 באוגוסט 1883.",
+   "source": "src2",
+   "quote": "It was 9 August 1883 when the men finally left Fort Conger",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "גם האנציקלופדיה ארקטיקה מתארכת את העזיבה ל-9 באוגוסט 1883.",
+   "source": "src9",
+   "quote": "August 9th, 1883, the Lady Franklin Bay Expedition abandoned Fort Conger",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "לפי אן ארבור כרוניקל נמלטו האנשים בחמש סירות קטנות בים מלא קרח.",
+   "source": "src3",
+   "quote": "The men fled Fort Conger in five small boats through ice-choked seas.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "לפי כתב העת ארקטיק הם יצאו דרומה בשלוש סירות קטנות.",
+   "source": "src11",
+   "quote": "moved south in August in three small boats",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "אדוארד מדד מהסירה את קו הרוחב בניסיון לכוון את הקבוצה לקייפ סבין.",
+   "source": "src3",
+   "quote": "Edward took measurements from the boat to determine latitude, in trying to steer the party towards Cape Sabine.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "הקריאות של ישראל היו הדרך היחידה של הקבוצה לקבוע את מקומה על הקרח.",
+   "source": "src2",
+   "quote": "Israel's readings were the only way the party could determine their location on the constantly shifting ice.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "האנשים טיפסו על גוש קרח ונסחפו 34 ימים.",
+   "source": "src3",
+   "quote": "the men climbed onto a floe and drifted with the pack ice for 34 days",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הם היו 51 ימים בים.",
+   "source": "src1",
+   "quote": "After a nightmarish 51 days at sea",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "לפי ספריית בנטלי היו שם מנות ל-40 ימים בלבד.",
+   "source": "src1",
+   "quote": "there were only 40 days' worth of rations",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "לפי אן ארבור כרוניקל נמצאה שם אספקה לחודשיים.",
+   "source": "src3",
+   "quote": "There the party found two months' worth of supplies cached.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "ספינת הסיוע נמחצה בקרח וטבעה, ורק חלק מהאספקה נמסר.",
+   "source": "src2",
+   "quote": "The relief ship had been crushed in the ice and sunk, and only a fraction of the necessary supplies had been delivered.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "גרילי קיצץ את המזון לפחות מליברה ליום לאדם, חמישית מהנדרש בארקטי.",
+   "source": "src7",
+   "quote": "now he cut it to less than a daily pound per man, one-fifth of what was required for Arctic living.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "גרילי סימן בקייפ סבין שטח של 18 על 25 רגל.",
+   "source": "src7",
+   "quote": "On Cape Sabine Lt. Greely paced off a space that measured 18 by 25 feet.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "הגג היה סירה הפוכה על משוטים, עם ברזנט ושלג.",
+   "source": "src7",
+   "quote": "Their roof was the whale boat, up-turned, resting on oars, draped with a tarpaulin, with snow piled on top.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "הם אכלו את עור כלב הים שעל מגפיהם.",
+   "source": "src7",
+   "quote": "They had eaten the seal skin on their boots.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "לפי אנציקלופדיה יודאיקה ניסתה המשלחת לחזור ברגל, במסע של קור, רעב ודיווחים על קניבליזם.",
+   "source": "src12",
+   "quote": "it sought to return on foot in what became a nightmarish trial of cold, hunger, and reported cannibalism",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "כשהאנשים חלקו שקי שינה, ישראל חלק עם גרילי.",
+   "source": "src1",
+   "quote": "Israel paired with Greely, who described him",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "גרילי תיאר אותו כנחמה גדולה בחורף הארוך וכאהוב על כל האנשים.",
+   "source": "src1",
+   "quote": "as a great comfort and consolation to me, during the long weary winter . . . He was warmly loved by all the men.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "כשהיה חולה ורעב סירב לקבל יותר ממנה שווה.",
+   "source": "src4",
+   "quote": "When ill and starving, he refused to accept more than an equal ration.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ביומנו של בריינרד, ברשומה מ-12 באפריל 1884, ישראל נמנה בין שמונה שהיו מתים בתוך שבועיים בלי הדוב, שאותו כינה \"אמצעי ההצלה שלנו\".",
+   "source": "src13",
+   "quote": "We look on this fellow as the means of our salvation; without him, in two weeks Eillis, Connell, Bender, Biederbick, Israel, Gardiner, Salor and Kislingbury would be in their graves",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "ישראל מת ב-27 במאי 1884 בקלות רבה, אחרי שאיבד את הכרתו.",
+   "source": "src1",
+   "quote": "Edward Israel died “very easily and after losing consciousness” on May 27, 1884.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "הוא מת כמעט 25 שנים אחרי לידתו, ב-27 במאי 1884, באוהל בקייפ סבין.",
+   "source": "src2",
+   "quote": "He died almost 25 years later on 27 May 1884 in a tent at Cape Sabine",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "לפי פי-בי-אס הוא מת מרעב במחנה קליי ב-27 במאי 1884.",
+   "source": "src10",
+   "quote": "Died: May 27, 1884 of starvation at Camp Clay",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "גרילי קרא את תפילת הקבורה, זכר שישראל היה יהודי והשמיט חלקים שלא התאימו.",
+   "source": "src4",
+   "quote": "In reading the burial service, General Greely, remembering that Israel was of the Jewish faith, omitted such portions as were inappropriate.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "החילוץ הגיע 26 ימים אחרי מותו.",
+   "source": "src1",
+   "quote": "Twenty-six days later, rescue finally arrived.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "ספינות החילוץ תטיס ובר הגיעו ב-22 ביוני 1884.",
+   "source": "src3",
+   "quote": "the emergency rescue ships Thetis and Bear arrived on June 22, 1884",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "היו רק שבעה ניצולים, ואחד מהם מת זמן קצר אחר כך.",
+   "source": "src1",
+   "quote": "By then, there were only seven survivors, one of whom died soon after.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "מתוך 25 אנשי המשלחת חזרו רק שישה.",
+   "source": "src7",
+   "quote": "Of the twenty-five men who made up the Lady Franklin Bay Expedition, only six returned.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "גופתו הוחזרה לקלמזו ב-11 באוגוסט 1884.",
+   "source": "src2",
+   "quote": "Edward Israel’s body was returned to Kalamazoo on 11 August 1884.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "אלפים באו לתחנת הרכבת, והעסקים בעיר נסגרו.",
+   "source": "src2",
+   "quote": "Thousands turned out at the railway station to pay their respects, and the businesses of the town were all closed.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "ראש העיר ומועצת העיר השתתפו בקבורתו בחלקה היהודית של מאונטיין הום.",
+   "source": "src3",
+   "quote": "The mayor and city council attended Edward’s burial in the Jewish section of Mountain Home Cemetery.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "הוא נקבר בבית הקברות היהודי הסמוך למאונטיין הום.",
+   "source": "src2",
+   "quote": "He was buried in the Jewish cemetery adjacent to Mountain Home Cemetery.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "הכתובת על המצבה קוראת לו בן אמת לאלוהים בחייו וגיבור במותו.",
+   "source": "src14",
+   "quote": "HERE RESTS IN GOD, OUR BELOVED SON. IN LIFE A TRUE CHILD OF GOD, IN DEATH A HERO",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "ניצול כתב שגילוי ליבו, יושרו ורוחב ליבו כבשו את לב כל חבריו.",
+   "source": "src2",
+   "quote": "His frankness, his honesty, and his noble generosity of nature had won the hearts of all his companions.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "הרישומים והחישובים שערך ישראל בפורט קונגר מעידים על קפדנותו.",
+   "source": "src3",
+   "quote": "The records and computations made at Fort Conger by Sergeant Israel bear witness to his carefulness",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "אמו תרמה לאוניברסיטה 50 צמחים ארקטיים שאסף.",
+   "source": "src1",
+   "quote": "His mother would later donate 50 arctic plants he had collected to the University’s collections.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "שלט היסטורי הוצב ליד קברו ב-1972.",
+   "source": "src2",
+   "quote": "A historical marker was erected near his gravesite in 1972 to commemorate Kalamazoo’s Arctic explorer.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "בשלט המדינה כתוב שאסף מידע אסטרונומי בעל ערך.",
+   "source": "src8",
+   "quote": "He collected valuable astronomical information",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "ספריית בנטלי מתארכת את היציאה לסירות ל-9 באוגוסט 1882.",
+   "source": "src1",
+   "quote": "Greely ordered his team into boats on August 9, 1882",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לפי ג'ואיש פרס הוא היה רק בן 25.",
+   "source": "src15",
+   "quote": "He was only 25.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "בדברי ההספד של הרינגטון כתוב שחייו נקטעו בגיל 25.",
+   "source": "src1",
+   "quote": "cut off at the early age of 25",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "בערך על ישראל כתוב שמת ונקבר בדרך.",
+   "source": "src12",
+   "quote": "Israel died and was buried on the way",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "בערך על נוסעים כתוב שישראל, האסטרונום של משלחת גרילי, מת מתת תזונה בגרינלנד.",
+   "source": "src16",
+   "quote": "Edward Israel (1859–1884), astronomer with the Greely expedition to Greenland, where he died of malnutrition;",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ספינות הסיוע לא הצליחו להגיע אל המשלחת בקיץ 1882 ובקיץ 1883.",
+   "source": "src12",
+   "quote": "relief ships failed to get through to the party in the summers of 1882 and 1883",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "הניסיון השני, ב-1883, הסתיים כשספינת הסיוע נמחצה בקרח.",
+   "source": "src1",
+   "quote": "A second attempt in 1883 ended with the relief vessel crushed by ice.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "כדי להתחמם חלקו האנשים שקי שינה.",
+   "source": "src1",
+   "quote": "In an effort to stay warm, the survivors shared sleeping bags.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "ב-12 באפריל 1884 כתב בריינרד שהאנשים גררו פנימה את הדוב.",
+   "source": "src13",
+   "quote": "our still more feeble men hauled this glorious prize, the bear, through the passage",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "ב-11 באפריל 1884 כתב בריינרד על פצעי הקליעים של הדוב.",
+   "source": "src13",
+   "quote": "The blood which had flowed over the ice from the bullet wounds was chopped out with a hatchet and saved.",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "ספריית בנטלי, אוניברסיטת מישיגן: טרגדיה על הקרח",
+   "url": "https://bentley.umich.edu/news-events/magazine/tragedy-on-the-ice/",
+   "kind": "archive"
+  },
+  {
+   "id": "src2",
+   "label": "הספרייה הציבורית של קלמזו: אדוארד ישראל",
+   "url": "https://www.kpl.gov/local-history/kalamazoo-history/biographies/israel-edward/",
+   "kind": "official",
+   "date": "August 2005"
+  },
+  {
+   "id": "src3",
+   "label": "אן ארבור כרוניקל: שמי הקוטב של אדוארד ישראל",
+   "url": "http://annarborchronicle.com/2011/01/21/in-the-archives-edward-israels-polar-sky/",
+   "kind": "news",
+   "date": "2011-01-21"
+  },
+  {
+   "id": "src4",
+   "label": "האנציקלופדיה היהודית: ישראל, אדוארד",
+   "url": "https://www.jewishencyclopedia.com/articles/8274",
+   "kind": "encyclopedia",
+   "date": "1901-1906"
+  },
+  {
+   "id": "src5",
+   "label": "פרויקט גוטנברג: הצפון הרחוק ביותר, חיי לוטננט לוקווד, מאת צ'ארלס לנמן",
+   "url": "https://gutenberg.org/cache/epub/54019/pg54019-images.html",
+   "kind": "archive",
+   "date": "1885"
+  },
+  {
+   "id": "src6",
+   "label": "פי-בי-אס, החוויה האמריקאית: יומנו של ג'ורג' רייס",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/greely-rice-journal/",
+   "kind": "archive"
+  },
+  {
+   "id": "src7",
+   "label": "ספריית דארטמות': מבוא ליומן מחנה קליי של דייוויד בריינרד",
+   "url": "https://dartmouth.edu/library/digital/collections/manuscripts/brainard-diary/introduction-camp-clay-diary.html",
+   "kind": "academic"
+  },
+  {
+   "id": "src8",
+   "label": "הוועדה ההיסטורית של מישיגן: שלט אדוארד ישראל, חלוץ ארקטי",
+   "url": "https://www2.dnr.state.mi.us/Publications/PDFS/ArcGISOnline/StoryMaps/mhc_historical_markers/pdfs/MHC391972017.pdf",
+   "kind": "official",
+   "date": "1972 (marker erected)"
+  },
+  {
+   "id": "src9",
+   "label": "ספריית דארטמות', אנציקלופדיה ארקטיקה: אדולפוס ושינגטון גרילי",
+   "url": "https://collections.dartmouth.edu/teitexts/arctica/diplomatic/EA15-32-diplomatic.html",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src10",
+   "label": "פי-בי-אס, החוויה האמריקאית: אנשי משלחת גרילי, ביוגרפיות",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/greely-bios/",
+   "kind": "museum"
+  },
+  {
+   "id": "src11",
+   "label": "כתב העת ארקטיק, אוניברסיטת קלגרי: אדולפוס ושינגטון גרילי",
+   "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/65178/49092/185208",
+   "kind": "academic"
+  },
+  {
+   "id": "src12",
+   "label": "אנציקלופדיה יודאיקה, באתר אנציקלופדיה דוט קום: ישראל, אדוארד",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/israel-edward",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src13",
+   "label": "פי-בי-אס, החוויה האמריקאית: יומנו של דייוויד בריינרד",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/greely-brainard-journal",
+   "kind": "archive"
+  },
+  {
+   "id": "src14",
+   "label": "פיינד א גרייב, דף שמעלים גולשים: סמל אדוארד ישראל",
+   "url": "https://www.findagrave.com/memorial/36881285",
+   "kind": "other",
+   "date": "2009-05-08"
+  },
+  {
+   "id": "src15",
+   "label": "ג'ואיש פרס: גאוגרפיה יהודית, חלק שלישי",
+   "url": "https://jewishpress.com/sections/features/features-on-jewish-world/jewish-geography-part-iii-to-the-ends-of-the-earth/2017/01/27/2",
+   "kind": "news",
+   "date": "2017-01-27"
+  },
+  {
+   "id": "src16",
+   "label": "אנציקלופדיה יודאיקה, באתר אנציקלופדיה דוט קום: נוסעים וחוקרי ארצות",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/travelers-and-explorers",
+   "kind": "encyclopedia"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KaIX0hXvMaI",
+   "youtube_id": "KaIX0hXvMaI",
+   "source_page": "https://www.youtube.com/watch?v=KaIX0hXvMaI",
+   "source_name": "American Experience | PBS",
+   "credit": "American Experience | PBS",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קדימון של סדרת הטלוויזיה \"אמריקן אקספיריאנס\" ברשת השידור הציבורית האמריקאית לסרט על משלחת גרילי.",
+   "illustrates": [
+    "s3"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hoKS2TcrV7E",
+   "youtube_id": "hoKS2TcrV7E",
+   "source_page": "https://www.youtube.com/watch?v=hoKS2TcrV7E",
+   "source_name": "Thomas Balch Library",
+   "credit": "Thomas Balch Library",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ספריית תומאס באלץ': שיחה עם הסופר אנדרו ג'מפולר על משלחת גרילי.",
+   "illustrates": [
+    "s3"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 90,
+   "w1_fixed": 8
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 8,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "edward-israel-greely-arctic-expedition-astronomer",
+  "lead_id": "L0198",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Born to Jewish parents who had come to Kalamazoo, Michigan, from Germany",
+   "url": "https://bentley.umich.edu/news-events/magazine/tragedy-on-the-ice/"
+  }
+ }
+}

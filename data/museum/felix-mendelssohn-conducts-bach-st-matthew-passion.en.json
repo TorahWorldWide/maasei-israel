@@ -4,7 +4,7 @@
  "deed": "פליקס מנדלסון, יחד עם אדוארד דבריינט, הביא את מתאוס פסיון של באך לאולם הזינגאקדמי בברלין וניצח עליו ב-11 במרץ 1829, בביצוע שממנו החלה תחיית יצירותיו של באך.",
  "canonical_type": "cultural-creation",
  "year": "1829",
- "title": "Felix Mendelssohn, born to a Jewish family, sparked the revival of Bach's music",
+ "title": "Felix Mendelssohn, born to a Jewish family, conducted the performance that began the revival of Bach's music",
  "trailer": [
   {
    "text": "On 11 March 1829 the composer Felix Mendelssohn, aged 20, conducted Bach's St. Matthew Passion in Berlin, a performance that marked the beginning of the revival of Bach's works.",
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "text": "When he asked to perform it, the choir's director wondered whether a couple of young donkeys like them could manage it.",
+   "text": "When he and his friend, the actor Eduard Devrient, asked to perform it, the choir's director wondered whether a couple of young donkeys like them could manage it.",
    "claims": [
     "c27",
     "c30"
@@ -53,9 +53,10 @@
    ]
   },
   {
-   "text": "The second performance was one that someone tried to prevent.",
+   "text": "Spontini, the general music director in Berlin, tried to prevent the second performance.",
    "claims": [
-    "c58"
+    "c58",
+    "c-fix-1"
    ]
   }
  ],

@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -615,7 +617,38 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25",
+    "m26",
+    "m27",
+    "m28",
+    "m29",
+    "m30"
+   ]
   },
   {
    "id": "s10",
@@ -1517,7 +1550,553 @@
    "date": "2007"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20Altman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Altman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ellen Emmet Rand",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1914",
+   "width": 507,
+   "height": 675,
+   "caption": "Portrait of Benjamin Altman by Ellen Emmet Rand, 1914"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/61027%20Portrait%20of%20a%20Man%20with%20a%20Magnifying%20Glass.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:61027_Portrait_of_a_Man_with_a_Magnifying_Glass.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1660",
+   "width": 450,
+   "height": 563,
+   "caption": "Rembrandt, Portrait of a Man with a Magnifying Glass, 1660s"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20a%20Woman%20with%20a%20Pink%20Carnation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Woman_with_a_Pink_Carnation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1660",
+   "width": 488,
+   "height": 599,
+   "caption": "Rembrandt, Portrait of a Woman with a Pink Carnation, 1660s"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20The%20Toilet%20of%20Bathseba.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Toilet_of_Bathseba.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt or workshop",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1643",
+   "width": 5957,
+   "height": 4467,
+   "caption": "Rembrandt or workshop, The Toilet of Bathsheba, 1643"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20a%20Man%20%28%22The%20Auctioneer%22%29%20MET%20DP145912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_(%22The_Auctioneer%22)_MET_DP145912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1658",
+   "width": 2983,
+   "height": 3722,
+   "caption": "Rembrandt, Portrait of a Man (\"The Auctioneer\"), probably about 1658 to 1662"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20cena%20de%20Ema%C3%BAs%2C%20by%20Diego%20Vel%C3%A1zquez.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_cena_de_Ema%C3%BAs,_by_Diego_Vel%C3%A1zquez.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Diego Velázquez",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1618",
+   "width": 3479,
+   "height": 3261,
+   "caption": "Diego Velázquez, Supper at Emmaus, 1618"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rodr%C3%ADguez%20Vel%C3%A1zquez%20-%20Felipe%20IV%20Rey%20de%20Espa%C3%B1a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diego_Rodr%C3%ADguez_Vel%C3%A1zquez_-_Felipe_IV_Rey_de_Espa%C3%B1a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Diego Velázquez",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1624",
+   "width": 1998,
+   "height": 3869,
+   "caption": "Diego Velázquez, Philip IV, King of Spain, 1624"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Virgin%20and%20Child%20with%20Saint%20Anne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Virgin_and_Child_with_Saint_Anne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albrecht Dürer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1519",
+   "width": 4555,
+   "height": 5504,
+   "caption": "Albrecht Dürer, Virgin and Child with Saint Anne, 1519"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memling%2C%20tommaso%20portinari%20e%20la%20moglie%2C%20metropolitan%20museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memling,_tommaso_portinari_e_la_moglie,_metropolitan_museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Memling",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 1160,
+   "height": 750,
+   "caption": "Hans Memling, Tommaso Portinari and his wife, 1470"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memling-RetratHomeGran-Metropolitan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memling-RetratHomeGran-Metropolitan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Memling",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 2725,
+   "height": 3722,
+   "caption": "Hans Memling, Portrait of an Old Man, 1475"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonello%20da%20Messina%20057.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_057.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antonello da Messina",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 2757,
+   "height": 3678,
+   "caption": "Antonello da Messina, portrait of a young man, 1470"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosm%C3%A8%20Tura%20026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cosm%C3%A8_Tura_026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cosimo Tura",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 2024,
+   "height": 2935,
+   "caption": "Cosmè Tura, a portrait from the Este court of Ferrara, 1470s"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Federico%20II%20Gonzaga%20%28age%2010%29%20-%20Francesco%20Francia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Federico_II_Gonzaga_(age_10)_-_Francesco_Francia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Francesco Francia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1510",
+   "width": 2598,
+   "height": 3518,
+   "caption": "Francesco Francia, Federico II Gonzaga at about age 10, 1510"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Filippo%20Archinto%20%28born%20about%201500%2C%20died%201558%29%2C%20Archbishop%20of%20Milan%20MET%20DT5147.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Filippo_Archinto_(born_about_1500,_died_1558),_Archbishop_of_Milan_MET_DT5147.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Titian",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1550",
+   "width": 2947,
+   "height": 3722,
+   "caption": "Titian, Filippo Archinto, Archbishop of Milan, mid 1550s"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20a%20Man%20MET%20DT2774.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_MET_DT2774.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Titian",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1515",
+   "width": 3294,
+   "height": 3692,
+   "caption": "Titian, Portrait of a Man, about 1515"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas%20van%20Uffel%20%28died%201637%29%20by%20Anthony%20van%20Dyck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lucas_van_Uffel_(died_1637)_by_Anthony_van_Dyck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony van Dyck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1621",
+   "width": 3010,
+   "height": 3719,
+   "caption": "Anthony van Dyck, Lucas van Uffel, about 1621"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20a%20Woman%2C%20Called%20the%20Marchesa%20Durazzo%20MET%20ep14.40.615.R.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Woman,_Called_the_Marchesa_Durazzo_MET_ep14.40.615.R.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony van Dyck",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1622",
+   "width": 1413,
+   "height": 1677,
+   "caption": "Anthony van Dyck, Portrait of a Woman, Called the Marchesa Durazzo, about 1622 to 1625"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20-%20Shrovetide%20Revellers%20-%20WGA11050.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Shrovetide_Revellers_-_WGA11050.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frans Hals",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1616",
+   "width": 882,
+   "height": 1150,
+   "caption": "Frans Hals, Shrovetide Revellers, about 1616 to 1617"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Hals%20001.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frans_Hals_001.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frans Hals",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1626",
+   "width": 3052,
+   "height": 3726,
+   "caption": "A painting by Frans Hals, 1626"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%2C%20Lady%20Rich%2C%20after%20Hans%20Holbein%20the%20Younger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth,_Lady_Rich,_after_Hans_Holbein_the_Younger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Workshop of Hans Holbein the Younger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1540",
+   "width": 1321,
+   "height": 1728,
+   "caption": "Workshop of Hans Holbein the Younger, Elizabeth, Lady Rich, 1540"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christ%20Taking%20Leave%20of%20His%20Mother%20MET%20DT7217.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Christ_Taking_Leave_of_His_Mother_MET_DT7217.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerard David",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1500",
+   "width": 3050,
+   "height": 3722,
+   "caption": "Gerard David, Christ Taking Leave of His Mother, about 1500"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Woman%20Playing%20the%20Theorbo-Lute%20and%20a%20Cavalier%20MET%20DP145907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Woman_Playing_the_Theorbo-Lute_and_a_Cavalier_MET_DP145907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerard ter Borch",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1658",
+   "width": 3295,
+   "height": 3692,
+   "caption": "Gerard ter Borch, A Woman Playing the Theorbo-Lute and a Cavalier, about 1658"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aelbert%20Cuyp%20-%20Young%20Herdsman%20with%20Cows%20-%20WGA5829.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aelbert_Cuyp_-_Young_Herdsman_with_Cows_-_WGA5829.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aelbert Cuyp",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1655",
+   "width": 700,
+   "height": 627,
+   "caption": "Aelbert Cuyp, Young Herdsman with Cows, between 1655 and 1660"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Isaaksz.%20van%20Ruisdael%20019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Isaaksz._van_Ruisdael_019.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacob van Ruisdael",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1670",
+   "width": 3695,
+   "height": 2831,
+   "caption": "A landscape by Jacob van Ruisdael, about 1670"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20to%20a%20Village%20MET%20DP146444.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_a_Village_MET_DP146444.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meindert Hobbema",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1665",
+   "width": 3901,
+   "height": 2751,
+   "caption": "Meindert Hobbema, Entrance to a Village, about 1665"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaes%20Maes%20-%20Young%20Girl%20peeling%20Apples.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_Young_Girl_peeling_Apples.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicolaes Maes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1655",
+   "width": 3079,
+   "height": 3712,
+   "caption": "Nicolaes Maes, Young Girl Peeling Apples, 1655"
+  },
+  {
+   "id": "m27",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20de%20hooch%2C%20interno%20con%20giovane%20coppia%2C%201662-65%20ca..JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pieter_de_hooch,_interno_con_giovane_coppia,_1662-65_ca..JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2014-01-23",
+   "width": 2592,
+   "height": 2399,
+   "caption": "Pieter de Hooch, interior with a young couple, about 1662 to 1665, in its frame"
+  },
+  {
+   "id": "m28",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20Portrait%20of%20a%20woman%20-%20MET%20DP145913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Portrait_of_a_woman_-_MET_DP145913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1633",
+   "width": 2760,
+   "height": 3721,
+   "caption": "Rembrandt, Portrait of a Woman, 1633"
+  },
+  {
+   "id": "m29",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Corot%20-%20The%20Ferryman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Corot_-_The_Ferryman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Baptiste Camille Corot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1865",
+   "width": 4369,
+   "height": 5924,
+   "caption": "Jean-Baptiste Camille Corot, The Ferryman, about 1865"
+  },
+  {
+   "id": "m30",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20River%20Landscape%20with%20Storks%20MET%20EP1038.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_River_Landscape_with_Storks_MET_EP1038.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles-François Daubigny",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1864",
+   "width": 1958,
+   "height": 1056,
+   "caption": "Charles-François Daubigny, A River Landscape with Storks, 1864"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

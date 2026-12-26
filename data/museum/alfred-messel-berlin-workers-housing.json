@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד ונפטר",
@@ -166,7 +168,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -214,7 +219,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -283,7 +291,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -600,7 +611,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -671,7 +686,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -1575,7 +1593,210 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architekt%20Alfred%20Messel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Architekt_Alfred_Messel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 977,
+   "height": 1295,
+   "caption": "דיוקן של האדריכל אלפרד מסל, 1909"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Messel%201902.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Messel_1902.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 2717,
+   "height": 2717,
+   "caption": "האדריכל אלפרד מסל, נובמבר 1902"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Gedenktafel%20Bissingzeile%2011%20%28Tierg%29%20Alfred%20Messel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Gedenktafel_Bissingzeile_11_(Tierg)_Alfred_Messel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2023-06-08",
+   "width": 1975,
+   "height": 1420,
+   "caption": "לוח זיכרון ברלינאי לאלפרד מסל ברחוב ביסינגצייל 11"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Volkskaffeehaus%20ChausseeStr.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Volkskaffeehaus_ChausseeStr.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1892-01-30",
+   "width": 564,
+   "height": 965,
+   "caption": "בית הקפה העממי ברחוב שוסיישטראסה בברלין, שתכנן אלפרד מסל, 1891 עד 1892"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Kaufhaus%20Wertheim%201900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Kaufhaus_Wertheim_1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bildarchiv Foto Marburg / Foto: unbekannt",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1900",
+   "width": 6534,
+   "height": 8757,
+   "caption": "פנים חנות הכלבו ורטהיים בברלין, 1900"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred-Messel-Kaufhaus-Wertheim-Leipziger-Platz-Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred-Messel-Kaufhaus-Wertheim-Leipziger-Platz-Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otto Hagemann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1910",
+   "width": 1154,
+   "height": 793,
+   "caption": "חנות הכלבו ורטהיים בכיכר לייפציג בברלין, בסביבות 1910"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ansicht%20der%20R%C3%BCckseite%20an%20der%20Vo%C3%9Fstra%C3%9Fe%2C%20Eingangshof.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ansicht_der_R%C3%BCckseite_an_der_Vo%C3%9Fstra%C3%9Fe,_Eingangshof.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Messel (1853-1909)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 3000,
+   "height": 2184,
+   "caption": "החזית האחורית של חנות הכלבו ורטהיים מרחוב פוסשטראסה, 1913"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pergamonmuseum%20Front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pergamonmuseum_Front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2004",
+   "width": 1024,
+   "height": 611,
+   "caption": "אזור הכניסה למוזיאון פרגמון בברלין, 2004"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Messel%20by%20Georg%20Wrba%20%281872-1939%29%2C%20before%201915%2C%20bronze%20-%20Hessisches%20Landesmuseum%20Darmstadt%20-%20Darmstadt%2C%20Germany%20-%20DSC00021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Messel_by_Georg_Wrba_(1872-1939),_before_1915,_bronze_-_Hessisches_Landesmuseum_Darmstadt_-_Darmstadt,_Germany_-_DSC00021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2016-10-19",
+   "width": 3648,
+   "height": 5472,
+   "caption": "פסל ראש מברונזה של אלפרד מסל מאת גאורג ורבה, במוזיאון הממלכתי של הסן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlfredMesselHermannHahn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AlfredMesselHermannHahn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Hahn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1946",
+   "width": 564,
+   "height": 757,
+   "caption": "דיוקן תבליט של אלפרד מסל מאת הרמן האן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Gro%C3%9Fg%C3%B6rschenstr%2012-14%20%28Sch%C3%B6n%29%20Alfred%20Messel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Gro%C3%9Fg%C3%B6rschenstr_12-14_(Sch%C3%B6n)_Alfred_Messel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2618,
+   "height": 2024,
+   "caption": "קבר הכבוד של אלפרד מסל ברחוב גרוסגרשנשטראסה בברלין"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

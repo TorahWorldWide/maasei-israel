@@ -155,7 +155,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -230,7 +232,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m17"
    ]
   },
   {
@@ -279,7 +282,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -360,7 +365,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -459,7 +466,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -533,7 +543,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -594,7 +608,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -643,7 +660,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m12",
+    "m13",
+    "m15",
+    "m19",
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -693,7 +717,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m14",
+    "m16",
+    "m20"
+   ]
   }
  ],
  "disagreements": [
@@ -1781,6 +1810,385 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scheherazade%20%28Rimsky-Korsakov%29%2002%20by%20L.%20Bakst%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Scheherazade_(Rimsky-Korsakov)_02_by_L._Bakst_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Бакст Лев Самуилович.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1917",
+   "width": 1971,
+   "height": 1410,
+   "caption": "Set for the ballet Schéhérazade, made from a sketch by Léon Bakst"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bakst%20Nizhinsky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bakst_Nizhinsky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 1700,
+   "height": 2334,
+   "caption": "Léon Bakst's picture of Vaslav Nijinsky in Afternoon of a Faun, on a 1912 programme"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cleopatra%20ballet%20by%20Bakst%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cleopatra_ballet_by_Bakst_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 1600,
+   "height": 1064,
+   "caption": "Léon Bakst's set design for the 1909 Ballets Russes production of Cléopâtre"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Dieu%20Bleu%20Nijinsky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Dieu_Bleu_Nijinsky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911",
+   "width": 1012,
+   "height": 1600,
+   "caption": "Costume design for Le Dieu Bleu by Léon Bakst, 1911"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvard%20Theatre%20Collection%20-%20Bakst%2C%20MS%20Thr%20414.4%20%289%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Harvard_Theatre_Collection_-_Bakst,_MS_Thr_414.4_(9).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 6313,
+   "height": 4494,
+   "caption": "Bakst's watercolour set design for Act I of Daphnis and Chloe, 1912"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Bakst%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Bakst_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910",
+   "width": 1576,
+   "height": 2152,
+   "caption": "Costume design by Léon Bakst, 1910"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stage%20Furniture%20Spectre%20de%20la%20rose%20Bakst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stage_Furniture_Spectre_de_la_rose_Bakst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911",
+   "width": 1000,
+   "height": 1520,
+   "caption": "Stage furniture for Le Spectre de la rose, designed by Bakst, around 1911"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negro%20boy%20by%20L.Bakst%20%281910%2C%20MAGMA%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Negro_boy_by_L.Bakst_(1910,_MAGMA).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1950",
+   "width": 1092,
+   "height": 1968,
+   "caption": "Costume sketch of a boy by Léon Bakst, 1910, in pencil, watercolour and silver paint"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Josephslegende%20by%20L.Bakst%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Josephslegende_by_L.Bakst_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1914",
+   "width": 824,
+   "height": 1024,
+   "caption": "Bakst's costume design for Richard Strauss's Legend of Joseph, 1914"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping%20Beauty%20by%20L.%20Bakst%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_by_L._Bakst_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 888,
+   "height": 700,
+   "caption": "Bakst's design for Scene 4, The Awakening, of Tchaikovsky's Sleeping Princess, 1921"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20boutique%20fantastique%20by%20L.%20Bakst%2009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_boutique_fantastique_by_L._Bakst_09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1919",
+   "width": 599,
+   "height": 900,
+   "caption": "Bakst's costume design for the Puppet Girl in La Boutique fantasque"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Designs%20for%20the%20Russian%20Ballet%20by%20Bakst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Designs_for_the_Russian_Ballet_by_Bakst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexey Yakovlev",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-12-24",
+   "width": 4060,
+   "height": 5170,
+   "caption": "A 1915 New York newspaper supplement page with colour prints of Bakst's costume designs"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Bakst%20%28en%20tenue%20de%20peintre%2C%20un%20crayon%20dans%20la%20main%20droite%29%20-%20btv1b70020683.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Bakst_(en_tenue_de_peintre,_un_crayon_dans_la_main_droite)_-_btv1b70020683.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Choumoff, Pierre (1872-1936). Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1950",
+   "width": 6762,
+   "height": 9633,
+   "caption": "Léon Bakst dressed for painting, a pencil in his right hand, photo by Choumoff"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Samoilovitch%20Bakst%20in%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Samoilovitch_Bakst_in_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916",
+   "width": 504,
+   "height": 753,
+   "caption": "Léon Bakst in 1916"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Bakst%20%28debout%20dans%20un%20salon%20d%27appartement%29%20-%20photo%20de%20Choumoff%20-%20btv1b70020705.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Bakst_(debout_dans_un_salon_d%27appartement)_-_photo_de_Choumoff_-_btv1b70020705.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Choumoff, Pierre (1872-1936). Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1950",
+   "width": 6762,
+   "height": 9633,
+   "caption": "Léon Bakst standing in an apartment salon, photo by Choumoff"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bakst%20self.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bakst_self.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1893",
+   "width": 610,
+   "height": 1057,
+   "caption": "Self-portrait by Léon Bakst, 1893"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Bakst%2C%20Lyubov%20Gritsenko-Bakst%20%28n%C3%A9e%20Tretyakova%29%2C%201903%2C%20Tretyakov%20Gallery%2022001%3B%20from%20goskatalog.ru.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Bakst,_Lyubov_Gritsenko-Bakst_(n%C3%A9e_Tretyakova),_1903,_Tretyakov_Gallery_22001;_from_goskatalog.ru.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1903",
+   "width": 1479,
+   "height": 2048,
+   "caption": "Bakst's portrait of Lyubov Gritsenko-Bakst, née Tretyakova, 1903"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Pisanella%20by%20L.%20Bakst%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Pisanella_by_L._Bakst_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1913",
+   "width": 2500,
+   "height": 1540,
+   "caption": "Bakst's set design The Port of Famagusta for La Pisanelle, 1913"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ida%20Rubinstein%27s%20costume%20for%20Phaedra%20by%20L.Bakst%20%281923%2C%20MAGMA%29%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ida_Rubinstein%27s_costume_for_Phaedra_by_L.Bakst_(1923,_MAGMA)_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "L.Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 1327,
+   "height": 2000,
+   "caption": "Bakst's costume sketch for Ida Rubinstein as Phaedra, 1923"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Textile%20print%20by%20Leon%20Bakst%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Textile_print_by_Leon_Bakst_05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922",
+   "width": 999,
+   "height": 1296,
+   "caption": "Textile design by Bakst, watercolour on paper, around 1922"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20of%20Belarus%202016%20L%C3%A9on%20Bakst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Belarus_2016_L%C3%A9on_Bakst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "RUEP Belpochta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2016-05-11",
+   "width": 1769,
+   "height": 1236,
+   "caption": "Belarus stamp of 2016 for the 150th anniversary of Léon Bakst's birth"
   }
  ],
  "check": {

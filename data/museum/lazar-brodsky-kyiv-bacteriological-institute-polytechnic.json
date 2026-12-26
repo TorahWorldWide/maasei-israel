@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -171,7 +173,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -415,7 +423,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -1613,7 +1628,212 @@
    "date": "2024-09-22"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lazar%20Izrailevich%20Brodsky%20%28by%20N.%20K.%20Pimonenko%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lazar_Izrailevich_Brodsky_(by_N._K._Pimonenko).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mykola Pymonenko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1897",
+   "width": 635,
+   "height": 960,
+   "caption": "לזר ישראלביץ' ברודסקי, ציור של מיקולה פימוננקו, 1897"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lazar%20Brodsky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lazar_Brodsky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1904",
+   "width": 1105,
+   "height": 1629,
+   "caption": "לזר ברודסקי, תעשיין סוכר ופטרון, לפני 1904"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebruder%20Brodsky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gebruder_Brodsky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1928",
+   "width": 594,
+   "height": 373,
+   "caption": "האחים ברודסקי מקייב, דפוס שפורסם בווינה בערך ב1928"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brodsky%20melnica%201907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brodsky_melnica_1907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1907",
+   "width": 2086,
+   "height": 1674,
+   "caption": "טחנת הקמח \"לזר ברודסקי\" בקייב, 1907"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brodsky%20melnica%201910e.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brodsky_melnica_1910e.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 2200,
+   "height": 1582,
+   "caption": "טחנת הקמח \"לזר ברודסקי\" בקייב, בגלויה משנות ה1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B8%D0%B9%20%D1%96%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%20P1940882.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%96%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_P1940882.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Posterrr",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-23",
+   "width": 4000,
+   "height": 2872,
+   "caption": "מתחם המבנים של המכון הפוליטכני של קייב, 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%9F%D0%86%201%D0%BA%D0%BE%D1%80%D0%BF.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%9F%D0%86_1%D0%BA%D0%BE%D1%80%D0%BF.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Akva 1984",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-01",
+   "width": 4000,
+   "height": 3000,
+   "caption": "הבניין הראשי של המכון הפוליטכני של קייב, 2021"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9%20%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%20%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%96%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D1%83%20%D0%BF%D1%96%D0%B4%20%D1%87%D0%B0%D1%81%20%D0%BF%D0%BE%D0%B2%D0%BD%D0%BE%D0%BB%D1%83%D0%BD%D0%BD%D1%8F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D1%96%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D1%83_%D0%BF%D1%96%D0%B4_%D1%87%D0%B0%D1%81_%D0%BF%D0%BE%D0%B2%D0%BD%D0%BE%D0%BB%D1%83%D0%BD%D0%BD%D1%8F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wavemeart",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-25",
+   "width": 2417,
+   "height": 3022,
+   "caption": "הבניין הראשי של המכון הפוליטכני של קייב בירח מלא, 2020"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%9F%D0%86%201%D0%BA%D0%BE%D1%80%D0%BF3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%9F%D0%86_1%D0%BA%D0%BE%D1%80%D0%BF3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Akva 1984",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-06",
+   "width": 3000,
+   "height": 4000,
+   "caption": "מגדל הבניין הראשי של המכון הפוליטכני של קייב, 2021"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Politeknika%20-Kiev%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Politeknika_-Kiev_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Bergonzo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-10-16",
+   "width": 4804,
+   "height": 2704,
+   "caption": "הגנים של המכון הפוליטכני בקייב, 2016"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%9F%D0%86%201%D0%BA%D0%BE%D1%80%D0%BF6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%9F%D0%86_1%D0%BA%D0%BE%D1%80%D0%BF6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Akva 1984",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-20",
+   "width": 3651,
+   "height": 2592,
+   "caption": "מסדרון בבניין הראשי של המכון הפוליטכני של קייב, 2021"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

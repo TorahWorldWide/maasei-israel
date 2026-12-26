@@ -155,7 +155,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -216,7 +218,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -483,7 +487,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -555,7 +564,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -630,7 +645,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -707,7 +726,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m10",
+    "m12"
    ]
   }
  ],
@@ -1723,6 +1744,305 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KITLV%20100093%20-%20Unknown%20-%20Sassoon%20Hospital%20in%20Pune%20in%20India%20-%20Around%201875.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KITLV_100093_-_Unknown_-_Sassoon_Hospital_in_Pune_in_India_-_Around_1875.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1875",
+   "width": 5443,
+   "height": 4254,
+   "caption": "בית החולים ששון בפונה שבהודו, בסביבות 1875"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Sassoon%20and%20sons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Sassoon_and_sons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer, mid-19th century",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1850",
+   "width": 414,
+   "height": 508,
+   "caption": "דוד ששון יושב, עם בניו אליאס, אלברט וששון, בסביבות 1850"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sassoon%20Hospital%2C%20Pune%20c.1870.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sassoon_Hospital,_Pune_c.1870.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2015-02-09",
+   "width": 2000,
+   "height": 1530,
+   "caption": "חזית בית החולים ששון בפונה, בסביבות 1870"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Sassoon%20Library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Sassoon_Library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Ravi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-01-07",
+   "width": 2448,
+   "height": 2503,
+   "caption": "ספריית דוד ששון במומבאי שבהודו"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heritage%20building%20of%20Sassoon%20Hospital%2C%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heritage_building_of_Sassoon_Hospital,_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-21",
+   "width": 4000,
+   "height": 3000,
+   "caption": "המגדל של הבניין הישן של בית החולים ששון בפונה, כיום מבנה מורשת"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock%20tower%20of%20Sassoon%20Hospital%2C%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clock_tower_of_Sassoon_Hospital,_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-18",
+   "width": 3000,
+   "height": 4000,
+   "caption": "מגדל השעון בבניין דוד ששון של בית החולים ששון בפונה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Part%20of%20Sassoon%20Hospital%27s%20heritage%20building%20in%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Part_of_Sassoon_Hospital%27s_heritage_building_in_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-21",
+   "width": 4000,
+   "height": 3000,
+   "caption": "חלק מבניין המורשת של בית החולים ששון בפונה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Sasoon%20Library%2C%20Mumbai%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Sasoon_Library,_Mumbai_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rangan Datta Wiki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-03-01",
+   "width": 4283,
+   "height": 2837,
+   "caption": "פסל ראש של דוד ששון בספריית דוד ששון במומבאי"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20of%20David%20Sassoon%20Library%2C%20Mumbai.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_of_David_Sassoon_Library,_Mumbai.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pinakpani",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-06-09",
+   "width": 4128,
+   "height": 3096,
+   "caption": "הכניסה לספריית דוד ששון במומבאי"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staircase%20of%20David%20Sassoon%20Library%20in%20May%202023%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staircase_of_David_Sassoon_Library_in_May_2023_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JSW Group",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2023-05-28",
+   "width": 6240,
+   "height": 4160,
+   "caption": "גרם המדרגות בספריית דוד ששון, מאי 2023"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Sassoon%20Library%20and%20Army%20%26%20Navy%20Building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Sassoon_Library_and_Army_%26_Navy_Building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-02-02",
+   "width": 4000,
+   "height": 3000,
+   "caption": "ספריית דוד ששון ולצידה בניין הצבא והצי במומבאי"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20about%20Mahatama%20Gandhi%20in%20Sassoon%20Hospital%2C%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_about_Mahatama_Gandhi_in_Sassoon_Hospital,_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-21",
+   "width": 3000,
+   "height": 4000,
+   "caption": "שלט בבניין הישן: גנדי נותח כאן מדלקת התוספתן ביום 22 בינואר 1924"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Wards%2C%20Sassoon%20Hospital%20-%20Poona.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:European_Wards,_Sassoon_Hospital_-_Poona.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Printed By:Raphael Tucks & Sons, England Printed For: Scottish Mission Industries, Poona",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1606,
+   "height": 1012,
+   "caption": "גלויה של המחלקות לאירופים בבית החולים ששון בפונה"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Sassoon%20building%20of%20Sassoon%20Hospital%2C%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Sassoon_building_of_Sassoon_Hospital,_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-18",
+   "width": 4000,
+   "height": 3000,
+   "caption": "בניין יעקב ששון בבית החולים ששון בפונה, שהוקם בשנת 1911"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20building%20of%20Sassoon%20Hospital%2C%20Pune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_building_of_Sassoon_Hospital,_Pune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DesiBoy101",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-08",
+   "width": 2650,
+   "height": 1988,
+   "caption": "הבניין החדש של בית החולים ששון בפונה, 2023"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sassoon%20family%20tree.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sassoon_family_tree.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "the 1901-1906 Jewish Encyclopedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014-02-13",
+   "width": 518,
+   "height": 241,
+   "caption": "אילן היוחסין של משפחת ששון מתוך האנציקלופדיה היהודית, 1901 עד 1906"
   }
  ],
  "check": {

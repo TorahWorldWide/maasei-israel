@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -152,7 +154,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -202,7 +206,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -283,7 +295,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   },
   {
    "id": "s4",
@@ -358,7 +372,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s5",
@@ -542,7 +565,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +634,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -1605,7 +1635,407 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lessing%20J.%20Rosenwald%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lessing_J._Rosenwald_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Danor",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1941",
+   "width": 623,
+   "height": 876,
+   "caption": "Lessing J. Rosenwald, 1941"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inspecting%20the%20gates%20of%20the%20old%20McLean%20Mansion.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inspecting_the_gates_of_the_old_McLean_Mansion.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Danor",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1941",
+   "width": 4479,
+   "height": 6619,
+   "caption": "Lessing J. Rosenwald of the War Production Board inspects gates turned in for scrap, 1941"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R.W.%20Sears%2C%20president%20-%20A.E.%20Nusbaum%2C%20treas.%20and%20gen%27l.%20manager%20-%20J.%20Rosenwald%2C%20vice%20president%20LCCN2015645507.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:R.W._Sears,_president_-_A.E._Nusbaum,_treas._and_gen%27l._manager_-_J._Rosenwald,_vice_president_LCCN2015645507.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1895",
+   "width": 7424,
+   "height": 5796,
+   "caption": "R. W. Sears, A. E. Nusbaum and J. Rosenwald, the heads of Sears, 1895"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20Songs%20of%20Innocence%20and%20Experience%20-%20The%20Lamb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Songs_of_Innocence_and_Experience_-_The_Lamb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Blake",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1794",
+   "width": 1384,
+   "height": 1892,
+   "caption": "William Blake, \"The Lamb\", from Songs of Innocence and of Experience, 1794"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blake%20si%20intro.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Blake_si_intro.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Blake",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 1045,
+   "height": 1549,
+   "caption": "William Blake, \"Introduction\" to Songs of Innocence, a copy bought for Rosenwald in 1938"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/For%20Children%20The%20Gates%20of%20Paradise%20copy%20D%20object%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:For_Children_The_Gates_of_Paradise_copy_D_object_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Blake",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1793",
+   "width": 804,
+   "height": 1178,
+   "caption": "William Blake, \"For Children: The Gates of Paradise\", copy D, 1793"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Entertaining%20the%20Angels.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Entertaining_the_Angels.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1656",
+   "width": 323,
+   "height": 390,
+   "caption": "Rembrandt, Abraham Entertaining the Angels, 1656"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Christ%20Preaching%20%28The%20Hundred%20Guilder%20Print%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Christ_Preaching_(The_Hundred_Guilder_Print)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1646",
+   "width": 4479,
+   "height": 3212,
+   "caption": "Rembrandt, Christ Preaching (The Hundred Guilder Print), about 1646 to 1650"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20van%20Rijn%20-%20Zelfportret%2C%20ca.1637%20%28National%20Gallery%20of%20Art%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Zelfportret,_ca.1637_(National_Gallery_of_Art).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rembrandt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1637",
+   "width": 3348,
+   "height": 3642,
+   "caption": "Rembrandt, self-portrait, about 1637"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%2C%20The%20Penance%20of%20Saint%20John%20Chrysostom%2C%20c.%201497%2C%20NGA%206578.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Penance_of_Saint_John_Chrysostom,_c._1497,_NGA_6578.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albrecht Dürer",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 2632,
+   "height": 4000,
+   "caption": "Albrecht Dürer, The Penance of Saint John Chrysostom, about 1497"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Bible%20of%20Mainz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giant_Bible_of_Mainz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/rr/rarebook/guide/ra036001.jpg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 432,
+   "height": 625,
+   "caption": "A page of the Giant Bible of Mainz, 1452 to 1453"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bible.%20Manuscripts.%20Latin.%20Biblia%20latina.%20April%204%2C%201452-July%209%2C%201453.%20%22Giant%20Bible%20of%20Mainz%22%20LCCN2005693157.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bible._Manuscripts._Latin._Biblia_latina._April_4,_1452-July_9,_1453._%22Giant_Bible_of_Mainz%22_LCCN2005693157.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1051,
+   "height": 1536,
+   "caption": "Another page of the Giant Bible of Mainz, 1452"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Cassatt%2C%20Woman%20Bathing%2C%201890-1891%2C%20NGA%2071034.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt,_Woman_Bathing,_1890-1891,_NGA_71034.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mary Cassatt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1890",
+   "width": 2978,
+   "height": 4000,
+   "caption": "Mary Cassatt, Woman Bathing, 1890 to 1891"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Cassatt%2C%20The%20Fitting%2C%201890-1891%2C%20NGA%2071035.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt,_The_Fitting,_1890-1891,_NGA_71035.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mary Cassatt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1890",
+   "width": 2759,
+   "height": 4000,
+   "caption": "Mary Cassatt, The Fitting, 1890 to 1891"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Cassatt%2C%20Afternoon%20Tea%20Party%2C%201890-1891%2C%20NGA%2071033.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt,_Afternoon_Tea_Party,_1890-1891,_NGA_71033.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mary Cassatt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1890",
+   "width": 3005,
+   "height": 4000,
+   "caption": "Mary Cassatt, Afternoon Tea Party, 1890 to 1891"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Baldung%20Grien%2C%20Saint%20James%20the%20Less%2C%201519%2C%20NGA%204132.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Baldung_Grien,_Saint_James_the_Less,_1519,_NGA_4132.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Baldung Grien",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1519",
+   "width": 2459,
+   "height": 4000,
+   "caption": "Hans Baldung Grien, Saint James the Less, 1519"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrik%20Goltzius%2C%20Saint%20James%20the%20Less%2C%20probably%201589%2C%20NGA%2011911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hendrik_Goltzius,_Saint_James_the_Less,_probably_1589,_NGA_11911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hendrik Goltzius",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1589",
+   "width": 2769,
+   "height": 4000,
+   "caption": "Hendrick Goltzius, Saint James the Less, probably 1589"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Della%20Bella%2C%20Fantastic%20Vases%2C%20probably%201646%2C%20NGA%2071040.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stefano_Della_Bella,_Fantastic_Vases,_probably_1646,_NGA_71040.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stefano Della Bella",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1646",
+   "width": 4000,
+   "height": 1709,
+   "caption": "Stefano Della Bella, Fantastic Vases, probably 1646"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vniversale%20descrittione%20di%20tvtta%20la%20terra%20conoscivta%20fin%20qvi.%20LOC%2085690919.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vniversale_descrittione_di_tvtta_la_terra_conoscivta_fin_qvi._LOC_85690919.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Forlani, Paolo; Bertelli, Ferando; Gastaldi, Giacomo; Rosenwald, Lessing J. (Lessing Julius)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1565",
+   "width": 9801,
+   "height": 6029,
+   "caption": "Paolo Forlani world map, 1565, from the Rosenwald Collection, Library of Congress"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Americ%C3%A6%20descriptio%20nova%20LOC%2084695068.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Americ%C3%A6_descriptio_nova_LOC_84695068.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Trevethen, William; Chetwind, Philip; Rosenwald, Lessing J. (Lessing Julius)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1660",
+   "width": 5245,
+   "height": 4324,
+   "caption": "Map of America from a Cosmography, 1660, from the Rosenwald Collection, Library of Congress"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenochtitlan%20y%20Golfo%20de%20Mexico%201524.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tenochtitlan_y_Golfo_de_Mexico_1524.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 1600,
+   "height": 1010,
+   "caption": "Map of Tenochtitlan and the Gulf of Mexico, 1524"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abington%20Art%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abington_Art_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Montgomery County Planning Commission",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-09-15",
+   "width": 4272,
+   "height": 2848,
+   "caption": "Abington Art Center, in a 1939 manor house, Abington Township, Pennsylvania, 2012"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

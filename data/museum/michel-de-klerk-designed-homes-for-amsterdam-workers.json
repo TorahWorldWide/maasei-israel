@@ -144,7 +144,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -198,7 +200,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -235,7 +239,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -358,7 +364,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -433,7 +445,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m10",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -508,7 +525,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -576,7 +596,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -638,7 +662,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m19"
+   ]
   },
   {
    "id": "s10",
@@ -1585,6 +1612,356 @@
    ],
    "spoken": "nl",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Het%20Schip%20007.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Het_Schip_007.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janericloebe",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011",
+   "width": 2200,
+   "height": 1768,
+   "caption": "בניין הספינה באמסטרדם, עם הצריח, 2011"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Het%20Schip%20005.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Het_Schip_005.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janericloebe",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011",
+   "width": 2044,
+   "height": 2001,
+   "caption": "בניין הספינה באמסטרדם, 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20de%20Klerk%20Spaarndammerplantsoen%20Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michel_de_Klerk_Spaarndammerplantsoen_Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk (1884-1923)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1917",
+   "width": 925,
+   "height": 498,
+   "caption": "ציור של דה קלרק למתחם ברחוב זאנסטראט ובספארנדאמרפלנטסון, 1917"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architect%20Michel%20de%20Klerk%2C%20overleden%20op%2024%20november%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Architect_Michel_de_Klerk,_overleden_op_24_november_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 836,
+   "height": 965,
+   "caption": "האדריכל מישל דה קלרק, 1923"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Spaarndammerplantsoen%200033%20001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Spaarndammerplantsoen_0033_001.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janericloebe",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011",
+   "width": 1104,
+   "height": 1932,
+   "caption": "גוש הדירות של מישל דה קלרק משנת 1914 בספארנדאמרפלנטסון 33"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woningbouw%20-%20Housing%20Spaarndammerplantsoen%20%286142993705%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Woningbouw_-_Housing_Spaarndammerplantsoen_(6142993705).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Het Nieuwe Instituut - Architecture Collection",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2000-01-01",
+   "width": 1200,
+   "height": 660,
+   "caption": "ציור של דה קלרק לדיור בספארנדאמרפלנטסון באמסטרדם, 1917"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sdb3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sdb3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "bureau Monumenten & Archeologie (bMA)",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2007",
+   "width": 1480,
+   "height": 940,
+   "caption": "בניין הספינה בשכונת ספארנדאמר באמסטרדם"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20schip%20postkantoor%20ingang%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_schip_postkantoor_ingang_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jvhertum",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-02",
+   "width": 2000,
+   "height": 1500,
+   "caption": "סניף הדואר לשעבר והכניסה למוזיאון הספינה באמסטרדם, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luchtfoto%20Spaarndammerplantsoen%20-%20Amsterdam%20-%2020410372%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luchtfoto_Spaarndammerplantsoen_-_Amsterdam_-_20410372_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2953,
+   "height": 2365,
+   "caption": "צילום אוויר של ספארנדאמרפלנטסון באמסטרדם"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.de%20Klerk%20Spaarndammerplantsoen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M.de_Klerk_Spaarndammerplantsoen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk (1884-1923)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913",
+   "width": 1000,
+   "height": 476,
+   "caption": "ציור של דה קלרק לגוש הראשון בספארנדאמרפלנטסון, 1913 עד 1914"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20de%20Klerk%20Spaarndammerplantsoen%20II%20Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michel_de_Klerk_Spaarndammerplantsoen_II_Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk (1884-1923)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1914",
+   "width": 1000,
+   "height": 514,
+   "caption": "ציור של דה קלרק לדיור הציבורי בספארנדאמרפלנטסון, 1914"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woningbouw%20-%20Housing%20Spaarndammerplantsoen%20%286828946909%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Woningbouw_-_Housing_Spaarndammerplantsoen_(6828946909).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Het Nieuwe Instituut - Architecture Collection",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-11-09",
+   "width": 1280,
+   "height": 967,
+   "caption": "דירות אייחן הארד בספארנדאמרפלנטסון, האדריכל דה קלרק, 1913"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Woningen%20-%20Houses%20%22Eigen%20Haard%22%20%286828945457%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Woningen_-_Houses_%22Eigen_Haard%22_(6828945457).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Het Nieuwe Instituut - Architecture Collection",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-11-12",
+   "width": 1280,
+   "height": 891,
+   "caption": "בתי אייחן הארד בספארנדאמרפלנטסון, האדריכל דה קלרק, 1913"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spaarnbrt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spaarnbrt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "bureau Monumenten & Archeologie (bMA)",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2007",
+   "width": 1480,
+   "height": 612,
+   "caption": "תוכנית מתאר של ספארנדאמרפלנטסון"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wendingen1920-3-4deKlerk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wendingen1920-3-4deKlerk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lithograph by Michel de Klerk (1884-1923)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-12-17",
+   "width": 2832,
+   "height": 2825,
+   "caption": "עטיפת גיליון הדיור של כתב העת ונדינגן, 1920, ליתוגרפיה של דה קלרק"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20de%20Klerk%20%281884-1923%29%2C%20Afb%20OSIM00006002510.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michel_de_Klerk_(1884-1923),_Afb_OSIM00006002510.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk (1884-1923)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 1964,
+   "height": 2623,
+   "caption": "מישל דה קלרק, צילום מבסביבות 1909, מתוך ארכיון העיר אמסטרדם"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zelfportret%20van%20Michel%20de%20Klerk%2C%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zelfportret_van_Michel_de_Klerk,_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 928,
+   "height": 1336,
+   "caption": "דיוקן עצמי של מישל דה קלרק, 1910"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zelfportret%20van%20Michel%20de%20Klerk%2C%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zelfportret_van_Michel_de_Klerk,_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel de Klerk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1921",
+   "width": 1282,
+   "height": 1629,
+   "caption": "דיוקן עצמי של מישל דה קלרק, 1921"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architectenbureau%20van%20Ed.%20Cuypers%2C%201906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Architectenbureau_van_Ed._Cuypers,_1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alex Bratsch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1906-04-13",
+   "width": 1280,
+   "height": 950,
+   "caption": "משרד האדריכלים של אדוארד קאויפרס, 1906"
   }
  ],
  "check": {

@@ -163,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -353,7 +355,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -413,7 +417,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -549,7 +555,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -590,7 +601,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -684,7 +698,11 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
    ]
   }
  ],
@@ -1625,6 +1643,250 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20Deutsch%20de%20la%20Meurthe%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Deutsch_de_la_Meurthe_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1921",
+   "width": 430,
+   "height": 463,
+   "caption": "אמיל דויטש דה לה מרט, 1921"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fondation%20Deutsch%20de%20la%20Meurthe%2C%20actuelle%20cit%C3%A9%20universitaire%2C%20Porte%20d%27Arcueil%2C%20Boulevard%20Jourdan%2C%20zone%20des%20fortification%2C%20PH58824.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fondation_Deutsch_de_la_Meurthe,_actuelle_cit%C3%A9_universitaire,_Porte_d%27Arcueil,_Boulevard_Jourdan,_zone_des_fortification,_PH58824.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Attribué à Direction Générale des Travaux de Paris et du Département de la Seine, photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1925",
+   "width": 3000,
+   "height": 1872,
+   "caption": "קרן דויטש דה לה מרט בפורט ד'ארקיי, פריז, בין 1925 ל1933"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cit%C3%A9%20U%20Fondation%20Deutsch%20de%20la%20Meurthe%20%285%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_U_Fondation_Deutsch_de_la_Meurthe_(5).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ibex73",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-18",
+   "width": 1842,
+   "height": 629,
+   "caption": "כתובת באולם הביתן המרכזי של קרן דויטש דה לה מרט"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pavillon%20liard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pavillon_liard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alliance internationale",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-05",
+   "width": 2000,
+   "height": 1333,
+   "caption": "ביתן ליאר של קרן דויטש דה לה מרט, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9molition%20des%20fortifications%20%C3%A0%20la%20porte%20d%27Arcueil%2C%20pr%C3%A8s%20de%20la%20cit%C3%A9%20universitaire%20-%20A62499.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%A9molition_des_fortifications_%C3%A0_la_porte_d%27Arcueil,_pr%C3%A8s_de_la_cit%C3%A9_universitaire_-_A62499.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1929",
+   "width": 2560,
+   "height": 1899,
+   "caption": "הריסת הביצורים בפורט ד'ארקיי, ליד הקריה האוניברסיטאית, 28 באוגוסט 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Fondation%20Deutsch%20de%20la%20Meurthe%2C%20actuelle%20Cit%C3%A9%20internationale%20universitaire%20pr%C3%A8s%20de%20l%27aqueduc%20de%20la%20Vanne%2C%20rue%20Jourda%2C%20PH58839.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Fondation_Deutsch_de_la_Meurthe,_actuelle_Cit%C3%A9_internationale_universitaire_pr%C3%A8s_de_l%27aqueduc_de_la_Vanne,_rue_Jourda,_PH58839.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Direction Générale des Travaux de Paris et du Département de la Seine, photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1925",
+   "width": 3000,
+   "height": 2215,
+   "caption": "השטח הפתוח ליד אמת המים של הוואן, באתר קרן דויטש דה לה מרט, 1925 עד 1933"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20%28Andr%C3%A9%29%20Honnorat%20%28ministre%20de%20l%27Instruction%20publique%29%20-%20btv1b530363491.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._(Andr%C3%A9)_Honnorat_(ministre_de_l%27Instruction_publique)_-_btv1b530363491.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 3058,
+   "height": 4206,
+   "caption": "אנדרה אונורה, שר החינוך הציבורי, פברואר 1920"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%2014e%20Cit%C3%A9%20internationale%20universitaire%20de%20Paris%20%C3%89mile%20Deutsch%20de%20la%20Meurthe%2045.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_14e_Cit%C3%A9_internationale_universitaire_de_Paris_%C3%89mile_Deutsch_de_la_Meurthe_45.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-28",
+   "width": 5152,
+   "height": 7728,
+   "caption": "האנדרטה לאמיל דויטש דה לה מרט בקריה האוניברסיטאית הבינלאומית, 2024"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cimeti%C3%A8re%20Montmartre%20-%20Tombe%20d%27Emile%20Deutsch%20de%20la%20Meurthe%20et%20de%20son%20%C3%A9pouse%20n%C3%A9e%20Louise%20Henriette%20Halphen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_Montmartre_-_Tombe_d%27Emile_Deutsch_de_la_Meurthe_et_de_son_%C3%A9pouse_n%C3%A9e_Louise_Henriette_Halphen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MOSSOT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-12",
+   "width": 4896,
+   "height": 2752,
+   "caption": "קבר אמיל דויטש דה לה מרט ורעייתו לואיז הנרייט הלפן, בית הקברות מונמארטר"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Rue%20%C3%89mile%20Deutsch%20Meurthe%20-%20Paris%20XIV%20%28FR75%29%20-%202024-08-08%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Rue_%C3%89mile_Deutsch_Meurthe_-_Paris_XIV_(FR75)_-_2024-08-08_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-08",
+   "width": 3176,
+   "height": 2160,
+   "caption": "שלט רחוב אמיל דויטש דה לה מרט ברובע ה14 של פריז, 2024"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maison%20des%20Provinces%20de%20France%20%40%20Cit%C3%A9%20internationale%20universitaire%20%40%20Paris%20%2832086714060%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maison_des_Provinces_de_France_@_Cit%C3%A9_internationale_universitaire_@_Paris_(32086714060).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guilhem Vellut from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-01-22",
+   "width": 5072,
+   "height": 3266,
+   "caption": "בית מחוזות צרפת בקריה האוניברסיטאית הבינלאומית, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cit%C3%A9%20internationale%20universitaire%20de%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_internationale_universitaire_de_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vinicius Pinheiro",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-11-26",
+   "width": 3872,
+   "height": 2592,
+   "caption": "הקריה האוניברסיטאית הבינלאומית של פריז, 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20th%C3%A9%C3%A2tre%20de%20la%20Maison%20internationale%2C%20Cit%C3%A9%20internationale%20universitaire%20de%20Paris%2C%2014%C3%A8me%20arrondissement%2C%20PH83174.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_th%C3%A9%C3%A2tre_de_la_Maison_internationale,_Cit%C3%A9_internationale_universitaire_de_Paris,_14%C3%A8me_arrondissement,_PH83174.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fiorillo, Edouard ou Eugène, photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 3000,
+   "height": 2221,
+   "caption": "התיאטרון של הבית הבינלאומי בקריה האוניברסיטאית של פריז, המאה ה20"
   }
  ],
  "check": {

@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "השיר",
@@ -174,7 +176,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -234,7 +239,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -288,7 +295,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -330,7 +340,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -397,7 +410,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -639,7 +654,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -707,7 +726,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1641,7 +1664,262 @@
    "date": "1954-07-19"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Richard%20Nixon%20Sings%20%22God%20Bless%20America%22%20with%20Composer%20Irving%20Berlin%20during%20the%20Vietnam%20POW%20Dinner%20at%20the%20White%20House%20-%20DPLA%20-%205848837ece6db5c86bfe9024351eb0e5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Sings_%22God_Bless_America%22_with_Composer_Irving_Berlin_during_the_Vietnam_POW_Dinner_at_the_White_House_-_DPLA_-_5848837ece6db5c86bfe9024351eb0e5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974, General Services Administration. National Archives and Records Service. Office of Presidenti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1973",
+   "width": 3854,
+   "height": 2314,
+   "caption": "הנשיא ניקסון שר את \"אלוהים, ברך את אמריקה\" עם המלחין אירווינג ברלין, 1973."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Hope%20and%20Irving%20Berlin%20Shakes%20Hands%20on%20Stage%20at%20a%20White%20House%20Dinner%20Held%20in%20Honor%20of%20Returning%20Vietnam%20Prisoners%20of%20War%20-%20DPLA%20-%2064d50ccef7c3c9f46a7c1cc6a280defe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bob_Hope_and_Irving_Berlin_Shakes_Hands_on_Stage_at_a_White_House_Dinner_Held_in_Honor_of_Returning_Vietnam_Prisoners_of_War_-_DPLA_-_64d50ccef7c3c9f46a7c1cc6a280defe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974, General Services Administration. National Archives and Records Service. Office of Presidenti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1974",
+   "width": 4000,
+   "height": 2715,
+   "caption": "בוב הופ ואירווינג ברלין לוחצים ידיים בארוחה בבית הלבן לשבויי מלחמה ששבו."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Smith%20-%20Radio%20Mirror%2C%20June%201934%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kate_Smith_-_Radio_Mirror,_June_1934_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1934-06-01",
+   "width": 1776,
+   "height": 2757,
+   "caption": "הזמרת קייט סמית בדיוקן מתוך המגזין רדיו מירור, יוני 1934."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate%20Smith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kate_Smith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection (Library of Congress)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009-03-27",
+   "width": 1743,
+   "height": 2621,
+   "caption": "הזמרת האמריקאית קייט סמית."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pentagon%20Memorial%20dedication%202008%20Crowd.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pentagon_Memorial_dedication_2008_Crowd.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DoD photo by Master Sgt. Adam Stump, U.S. Air Force",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2008",
+   "width": 4241,
+   "height": 2817,
+   "caption": "הקהל שר את \"אלוהים, ברך את אמריקה\" בחנוכת אנדרטת הפנטגון, 11 בספטמבר 2008."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%201906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Life magazine images",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 1920,
+   "height": 2560,
+   "caption": "תמונת פרסום של אירווינג ברלין ליד הפסנתר, 1906."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20%281907%20portrait%2C%20NPG.93.388.3%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_(1907_portrait,_NPG.93.388.3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pach Brothers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1907",
+   "width": 3033,
+   "height": 3798,
+   "caption": "דיוקן של כותב השירים אירווינג ברלין מאת האחים פאך, בערך 1907."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20in%20New%20York%20City%2C%20circa%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_in_New_York_City,_circa_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1911",
+   "width": 602,
+   "height": 802,
+   "caption": "אירווינג ברלין בעיר ניו יורק, בערך 1911."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin-doorway.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin-doorway.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 418,
+   "height": 642,
+   "caption": "תצלום חתום של אירווינג ברלין, בערך 1920."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Radio-photo by Ray Lee Jackson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937-04-22",
+   "width": 1166,
+   "height": 1483,
+   "caption": "אירווינג ברלין ליד הפסנתר בתצלום של רדיו אן בי סי, אפריל 1937."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20%281944%20portrait%20by%20Samuel%20Johnson%20Woolf%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_(1944_portrait_by_Samuel_Johnson_Woolf).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Samuel Johnson Woolf",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1944",
+   "width": 3448,
+   "height": 4000,
+   "caption": "רישום של אירווינג ברלין מאת סמואל ג׳ונסון וולף, 1944."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20aboard%20the%20USS%20Arkansas%2C%20944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_aboard_the_USS_Arkansas,_944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Govt.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1944",
+   "width": 804,
+   "height": 604,
+   "caption": "אירווינג ברלין על סיפון אוניית הצי ארקנסו, 25 ביולי 1944."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20NYWTS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_NYWTS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Al Aumuller, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1948",
+   "width": 1221,
+   "height": 1791,
+   "caption": "אירווינג ברלין צופה באודישנים בתיאטרון סנט ג׳יימס, 1948."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irving%20Berlin%20Grave%201024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irving_Berlin_Grave_1024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony22 ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-10-23",
+   "width": 1024,
+   "height": 766,
+   "caption": "קברו של אירווינג ברלין בבית הקברות וודלון, ברונקס, ניו יורק."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

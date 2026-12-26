@@ -161,7 +161,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -277,7 +279,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -395,7 +399,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -443,7 +449,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -513,7 +522,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m9",
+    "m11"
    ]
   },
   {
@@ -583,7 +594,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m10"
    ]
   },
   {
@@ -726,7 +739,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1752,6 +1769,228 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uriah%20Phillips%20Levy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Uriah_Phillips_Levy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://loebjewishportraits.com/portrait/uriah-phillips-levy/",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1860",
+   "width": 1292,
+   "height": 2000,
+   "caption": "Portrait of Uriah Phillips Levy in naval uniform, oil on canvas, 1860."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lt.%20Uriah%20Phillips%20Levy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lt._Uriah_Phillips_Levy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://library.frick.org/permalink/01NYA_INST/no2n2l/alma991013492949707141",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1815",
+   "width": 1233,
+   "height": 1536,
+   "caption": "Lieutenant Uriah Phillips Levy, 1815."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20USCapitol%20-%20Thomas%20Jefferson%20Statue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Thomas_Jefferson_Statue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USCapitol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2011-11-14",
+   "width": 1127,
+   "height": 2793,
+   "caption": "Statue of Thomas Jefferson by David d'Angers in the Capitol Rotunda, presented by Levy in 1834."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Jean%20David%20d%27Angers%2C%20Uriah%20P.%20Levy%2C%201792-1862%2C%20American%20Naval%20Officer%2C%201833%2C%20NGA%20131087.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pierre-Jean_David_d%27Angers,_Uriah_P._Levy,_1792-1862,_American_Naval_Officer,_1833,_NGA_131087.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pierre-Jean David d'Angers",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1833",
+   "width": 4000,
+   "height": 4000,
+   "caption": "Portrait medallion of Uriah P. Levy by Pierre-Jean David d'Angers, 1833."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS%20Vandalia%20%281828%29%20sketch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:USS_Vandalia_(1828)_sketch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harper's Weekly",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1861-07-20",
+   "width": 402,
+   "height": 450,
+   "caption": "Sketch of the sloop of war USS Vandalia, from Harper's Weekly, 1861."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monticello%2C%20Charlottesville%2C%20Virginia%20LCCN00652045.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monticello,_Charlottesville,_Virginia_LCCN00652045.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1906",
+   "width": 4096,
+   "height": 3307,
+   "caption": "Monticello near Charlottesville, Virginia, in a photograph from 1906."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monticello%20.August%202021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monticello_.August_2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allreet",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-23",
+   "width": 6000,
+   "height": 4000,
+   "caption": "Monticello, Thomas Jefferson's home near Charlottesville, Virginia, in August 2021."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monticello%20house.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monticello_house.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AgnosticPreachersKid",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-10-04",
+   "width": 3590,
+   "height": 2504,
+   "caption": "The neoclassical house at Monticello, designed by Jefferson, photographed in 2013."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Jefferson%27s%20House%20at%20Monticello%20Front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson%27s_House_at_Monticello_Front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oscopo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-29",
+   "width": 2592,
+   "height": 1936,
+   "caption": "The front of Jefferson's Monticello on a clear day, 2016."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monticello%20dependencies%20on%20the%20south%20side%20of%20the%20house%20-%20home%20of%20US%20President%20Thomas%20Jefferson%20-%20near%20Charlottesville%2C%20Virginia%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monticello_dependencies_on_the_south_side_of_the_house_-_home_of_US_President_Thomas_Jefferson_-_near_Charlottesville,_Virginia_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Broad",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013",
+   "width": 4288,
+   "height": 2848,
+   "caption": "Dependencies on the south side of the house at Monticello, January 2013."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levy-Monticello.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Levy-Monticello.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivier Lévy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2004",
+   "width": 3424,
+   "height": 2111,
+   "caption": "Commemorative plaque at the grave of Rachel Phillips Levy at Monticello, photographed 2004."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uriah-P-Levy-Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Uriah-P-Levy-Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cwh2010",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010-06-26",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The Commodore Uriah P. Levy Center and Jewish Chapel, 2010."
   }
  ],
  "check": {

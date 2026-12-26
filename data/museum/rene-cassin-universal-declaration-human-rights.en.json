@@ -285,7 +285,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -351,7 +353,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -409,7 +413,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -534,7 +540,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -612,7 +621,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -695,7 +707,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m9",
+    "m15",
+    "m16"
    ]
   },
   {
@@ -732,7 +748,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m14",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1679,6 +1701,304 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9%20Cassin%20nobel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Cassin_nobel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1968",
+   "width": 280,
+   "height": 396,
+   "caption": "René Cassin, portrait"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9%20Cassin%20-%20photographie%20Henri%20Manuel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Cassin_-_photographie_Henri_Manuel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Manuel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1947",
+   "width": 739,
+   "height": 1108,
+   "caption": "René Cassin photographed by Henri Manuel, before 1947"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comit%C3%A9%20national%20fran%C3%A7ais.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Comit%C3%A9_national_fran%C3%A7ais.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone-France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1941-10-31",
+   "width": 2048,
+   "height": 1546,
+   "caption": "French National Committee in London in a minute of silence, incl. de Gaulle and Cassin, 1941"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor%20Roosevelt%20and%20Human%20Rights%20Declaration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_and_Human_Rights_Declaration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.fdrlibrary.marist.edu/photos.html",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1949",
+   "width": 450,
+   "height": 340,
+   "caption": "Eleanor Roosevelt with the English text of the Universal Declaration of Human Rights, 1949"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Analysis%20of%20Various%20Draft%20International%20Bills%20of%20Rights%20-%201947%20-%20p.g.%203.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Analysis_of_Various_Draft_International_Bills_of_Rights_-_1947_-_p.g._3.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "UN Digital Library",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2020-11-03",
+   "width": 2498,
+   "height": 3505,
+   "caption": "A 1947 United Nations analysis of various draft bills of rights"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%20francs%201998%20Rene%20Cassen-reverse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2_francs_1998_Rene_Cassen-reverse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Numizmat 675",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-16",
+   "width": 715,
+   "height": 706,
+   "caption": "French 2 franc coin from 1998 honouring Cassin and the Declaration"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando%20Lara%20Bustamante%20y%20Rene%20Cassin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fernando_Lara_Bustamante_y_Rene_Cassin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando Lara G.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1969",
+   "width": 1653,
+   "height": 1078,
+   "caption": "Costa Rican Foreign Minister Fernando Lara Bustamante with René Cassin, 1969"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buste%20de%20Ren%C3%A9%20Cassin%20au%20Conseil%20d%27%C3%89tat.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buste_de_Ren%C3%A9_Cassin_au_Conseil_d%27%C3%89tat.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "MOSSOT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 3672,
+   "height": 4896,
+   "caption": "Bust of René Cassin at the Council of State, Paris"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Ren%C3%A9%20Cassin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Ren%C3%A9_Cassin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moonik",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-03",
+   "width": 622,
+   "height": 476,
+   "caption": "Plaque on the Paris building where Cassin lived from 1952 to 1976"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Ren%C3%A9%20Cassin%20Rueil.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Ren%C3%A9_Cassin_Rueil.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Annesov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 645,
+   "height": 800,
+   "caption": "Plaque honouring René Cassin at the Jewish community centre of Rueil-Malmaison"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20RER%20Antony.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_RER_Antony.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AntonyB",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2008-05-10",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Plaque in Antony bearing a quotation by René Cassin"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalle%20pour%20l%27Europe%20%28Strasbourg%29-Ren%C3%A9%20Cassin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dalle_pour_l%27Europe_(Strasbourg)-Ren%C3%A9_Cassin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ji-Elle",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-09",
+   "width": 2958,
+   "height": 2958,
+   "caption": "Paving slab in honour of René Cassin in Strasbourg"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReneCassin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReneCassin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Bohr ( Thommess )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2003-02-14",
+   "width": 1467,
+   "height": 1834,
+   "caption": "Memorial to René Cassin in Forbach"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ren%C3%A9Cassin-Annemasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9Cassin-Annemasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MHM55",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-13",
+   "width": 1613,
+   "height": 2122,
+   "caption": "Monument to René Cassin in Annemasse"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9notaphe%20Ren%C3%A9%20Cassin%2C%20Cimeti%C3%A8re%20du%20Montparnasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A9notaphe_Ren%C3%A9_Cassin,_Cimeti%C3%A8re_du_Montparnasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikimedia Commons / Mu",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-07",
+   "width": 3072,
+   "height": 2304,
+   "caption": "Cenotaph of René Cassin in Montparnasse cemetery"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R.%20Cassin%20paraphe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:R._Cassin_paraphe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CéCédille",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1974-02-16",
+   "width": 2474,
+   "height": 850,
+   "caption": "René Cassin's signature"
   }
  ],
  "check": {

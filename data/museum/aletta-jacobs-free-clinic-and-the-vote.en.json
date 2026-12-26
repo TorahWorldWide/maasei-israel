@@ -278,7 +278,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -370,7 +374,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -419,7 +426,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s6",
@@ -579,7 +589,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m14",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -640,7 +655,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -710,7 +732,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m15",
+    "m16"
    ]
   }
  ],
@@ -1696,6 +1720,351 @@
    ],
    "spoken": "nl",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs%2C%201895-1905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs,_1895-1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Büttinghausen / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1895",
+   "width": 2434,
+   "height": 2439,
+   "caption": "Dr. Aletta Jacobs, between 1895 and 1905"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaco045heri01ill07.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jaco045heri01ill07.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1882",
+   "width": 400,
+   "height": 597,
+   "caption": "Aletta Jacobs with one of her patients, 1882"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs%20arts.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs_arts.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1880",
+   "width": 655,
+   "height": 1000,
+   "caption": "Dr. Aletta H. Jacobs, physician, around 1880"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs%281854-1929%29%20arts%20en%20feministe%20zittend%20aan%20een%20bureau%2C%20SFA001005955.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs(1854-1929)_arts_en_feministe_zittend_aan_een_bureau,_SFA001005955.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 2092,
+   "height": 2939,
+   "caption": "Aletta Jacobs seated at a desk, 1907"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%2C%20SFA022001703.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr,_SFA022001703.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1912",
+   "width": 2877,
+   "height": 3514,
+   "caption": "Dr. Aletta Jacobs, Dutch physician and feminist, 1912"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%2C%20SFA022001705.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr,_SFA022001705.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916",
+   "width": 3540,
+   "height": 2859,
+   "caption": "Aletta Jacobs, left, at the opening of the States General on the Binnenhof, The Hague, 1916"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/International%20Congress%20of%20Women1915%20%2822785230005%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:International_Congress_of_Women1915_(22785230005).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Flickr Commons",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 2620,
+   "height": 1291,
+   "caption": "International Congress of Women, including Aletta Jacobs and Jane Addams, 1915"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suffrage%20Alliance%20Congress%2C%20London%201909.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Suffrage_Alliance_Congress,_London_1909.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nasjonalbiblioteket",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-01-11",
+   "width": 2048,
+   "height": 1393,
+   "caption": "Suffrage Alliance Congress in London, among them Dr. Aletta Jacobs, 1909"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs%281854-1929%29%20arts%20en%20feministe%2C%20zit%20in%20het%20midden%20van%20een%20groep%20vrouwen%20op%20het%20congres%2C%20SFA001014016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs(1854-1929)_arts_en_feministe,_zit_in_het_midden_van_een_groep_vrouwen_op_het_congres,_SFA001014016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1911",
+   "width": 3021,
+   "height": 2153,
+   "caption": "Aletta Jacobs in the middle of a group of women at the congress in Stockholm, 1911"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Group%20photo%20International%20Woman%20Suffrage%20Alliance%20June%201908%20in%20Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Group_photo_International_Woman_Suffrage_Alliance_June_1908_in_Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schuitvlot, Nic. (The photographer died in 1947 according to [1] )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1908-06-01",
+   "width": 590,
+   "height": 438,
+   "caption": "Group photo of the International Woman Suffrage Alliance in Amsterdam, 1908"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20album%20of%20who%27s%20who%20at%20the%20International%20Congress%20of%20Women%20-%20Dr%20Aletta%20H%20Jacobs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_album_of_who%27s_who_at_the_International_Congress_of_Women_-_Dr_Aletta_H_Jacobs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1899",
+   "width": 355,
+   "height": 437,
+   "caption": "Dr. Aletta Jacobs in the album of the International Congress of Women, London, 1899"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chicago Daily News, Inc. (publisher)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915-09-29",
+   "width": 406,
+   "height": 500,
+   "caption": "Aletta Jacobs in a photo taken in The Hague, published in Chicago, 1915"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrouwenkiesrecht1914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vrouwenkiesrecht1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1914",
+   "width": 2989,
+   "height": 2153,
+   "caption": "Women's Suffrage Association demonstration for constitutional equality of men and women, 1914"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs.%20152013v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs._152013v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julius Oppenheim, Den Haag (Photographer)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1924",
+   "width": 3215,
+   "height": 4469,
+   "caption": "Formal portrait of Dr. Aletta H. Jacobs seated, The Hague, 1924"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aletta%20Jacobs%281854-1929%29%20arts%20en%20feministe%2C%20SFA001020797.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aletta_Jacobs(1854-1929)_arts_en_feministe,_SFA001020797.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1929",
+   "width": 2184,
+   "height": 2977,
+   "caption": "Aletta Jacobs, physician and feminist, 1929"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Vrouw.%20Haar%20bouw%20en%20haar%20inwendige%20organen%2C%20Aletta%20Jacobs.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Vrouw._Haar_bouw_en_haar_inwendige_organen,_Aletta_Jacobs.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kluwer Publishing (original) / Jeroen Hellingman (Gutenberg pdf)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1897",
+   "width": 479,
+   "height": 635,
+   "caption": "Cover of Dr. Aletta Jacobs's book on the female body, 1897"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20comm%C3%A9morative%20d%27Aletta%20Henr%C3%AFetta%20Jacobs%20au%2015%2C%20Tesselschadestraat%2C%20Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_d%27Aletta_Henr%C3%AFetta_Jacobs_au_15,_Tesselschadestraat,_Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ailurus~frwiki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-27",
+   "width": 5152,
+   "height": 3864,
+   "caption": "Memorial plaque to Aletta Jacobs at 15 Tesselschadestraat, Amsterdam"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CarelVictorGerritsen-IMG0084.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CarelVictorGerritsen-IMG0084.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hendrik Coenraad de Graaff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2014-03-31",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Carel Victor Gerritsen, husband of Aletta Jacobs, photo from the 1890s"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Broche%20van%20Aletta%20Jacobs%2C%20objectnr%201442.12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Broche_van_Aletta_Jacobs,_objectnr_1442.12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amsterdam Museum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1900",
+   "width": 1500,
+   "height": 1164,
+   "caption": "Brooch belonging to Aletta Jacobs in its box, around 1900"
   }
  ],
  "check": {

@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -160,7 +162,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -222,7 +228,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s3",
@@ -277,7 +290,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +368,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -415,7 +433,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s6",
@@ -548,7 +569,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   },
   {
    "id": "s8",
@@ -609,7 +632,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -726,7 +753,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1696,7 +1728,414 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nobel foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1962",
+   "width": 1080,
+   "height": 1527,
+   "caption": "לב לנדאו, דיוקן מ־1962"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1938-LandauL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1938-LandauL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The People's Commissariat for Internal Affairs (Народный комиссариат внутренних дел, Narodnyy Komissariat Vnutrennikh Del), abbreviated NKVD (НКВД)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1938-06-01",
+   "width": 700,
+   "height": 560,
+   "caption": "לב לנדאו בתצלומי המעצר בכלא של הנקוו״ד, 1938"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landau1910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landau1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georgy Shamkharov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 239,
+   "height": 420,
+   "caption": "דוד לנדאו עם אשתו וילדיו סוניה ולב, 1910"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rundyna5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rundyna5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fyodor Kokovikhin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1914",
+   "width": 366,
+   "height": 600,
+   "caption": "סוניה ולב לנדאו בבאקו, 1914"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryndina%20Dav%20Ljub%201904.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ryndina_Dav_Ljub_1904.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georgy Shamkharov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1904",
+   "width": 421,
+   "height": 600,
+   "caption": "דוד וליובוב לנדאו בבאקו, בערך 1904"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A5%D0%A4%D0%A2%D0%98.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%A4%D0%A2%D0%98.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1934",
+   "width": 640,
+   "height": 473,
+   "caption": "לנדאו וקפיצה עם עמיתים, ביניהם שובניקוב ולייפונסקי, 1934"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landau%201964.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landau_1964.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Главархив Москвы",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1964",
+   "width": 1600,
+   "height": 1064,
+   "caption": "לנדאו במרכז, בטיול עם תלמידיו בחצר המכון לבעיות פיזיקליות, 1964"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lev%20Landau%27s%20office%20at%20Hudanova%20str.%2C%2013%20in%20Kharkiv%2009.2020%20%2801%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lev_Landau%27s_office_at_Hudanova_str.,_13_in_Kharkiv_09.2020_(01).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kharkivian (Сергій Петров) If you have any questions please contact with me . Other photos see here . Якщо у Вас є якісь запитання будь ласка зв'яжіться зі мною",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2020-09-26",
+   "width": 3456,
+   "height": 4608,
+   "caption": "המשרד של לב לנדאו בבניין הישן של המכון בחרקוב"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9B%D0%B5%D0%B2%20%D0%9B%D0%B0%D0%BD%D0%B4%D0%B0%D1%83%20-%20%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B2_%D0%9B%D0%B0%D0%BD%D0%B4%D0%B0%D1%83_-_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5_%D1%82%D1%80%D1%83%D0%B4%D0%BE%D0%B2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dmitry Makeev",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-12",
+   "width": 2223,
+   "height": 2526,
+   "caption": "כרכים של אוסף עבודותיו של לב לנדאו"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lev%20Landau%20memorial%20desk%20on%20the%20wall%20of%20Landau%20Institute%20for%20Theoretical%20Physics%2C%20Moscow%2C%20Russia.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lev_Landau_memorial_desk_on_the_wall_of_Landau_Institute_for_Theoretical_Physics,_Moscow,_Russia.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zac allan",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-28",
+   "width": 2592,
+   "height": 1944,
+   "caption": "לוח זיכרון ללנדאו על קיר מכון לנדאו לפיזיקה עיונית במוסקבה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2008.%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%20stamp%20hi12735121754be840efc8511.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2008._%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_stamp_hi12735121754be840efc8511.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Почта России",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 392,
+   "height": 392,
+   "caption": "בול רוסי לזכר לב לנדאו, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RR5110-0083R.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RR5110-0083R.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Банк России",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008-01-09",
+   "width": 390,
+   "height": 390,
+   "caption": "מטבע כסף רוסי במלאת מאה שנה להולדת לנדאו, 2008"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Russia%20stamp%202000%20%E2%84%96%20597.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Russia_stamp_2000_%E2%84%96_597.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stamps.ru",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2000",
+   "width": 779,
+   "height": 558,
+   "caption": "בול רוסי משנת 2000 המוקדש לפיוטר קפיצה, עם דיוקנו ומכשיר שלו"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid%20helium%20lambda%20point%20transition.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liquid_helium_lambda_point_transition.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Leitner photographed this as part of his movie \"Liquid Helium, Superfluid\".",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1963",
+   "width": 1376,
+   "height": 1410,
+   "caption": "הליום נוזלי רותח בעוז ואז נרגע במעבר למצב על נוזלי, 1963"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid%20helium%20Rollin%20film.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liquid_helium_Rollin_film.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "I, AlfredLeitner, took this photograph as part of my movie \"Liquid Helium,Superfluid\"",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1963",
+   "width": 2504,
+   "height": 2214,
+   "caption": "שכבה דקה של הליום על נוזלי זוחלת מתוך כוס ויוצרת טיפה, 1963"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid%20Helium%20Superfluid%20Phase.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liquid_Helium_Superfluid_Phase.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "I, Alfred Leitner, took this photograph as part of my movie \"Liquid Helium, Superfluid.\".",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1963",
+   "width": 1972,
+   "height": 1350,
+   "caption": "הליום נוזלי בבקבוק ואקום בשלב העל נוזלי, בלי רתיחה, 1963"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helium%20fountain%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Helium_fountain_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adwaele",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 2088,
+   "height": 2124,
+   "caption": "תרשים של מזרקת הליום"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heat%20capacity%20of%204He%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heat_capacity_of_4He_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adwaele",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 2604,
+   "height": 2124,
+   "caption": "גרף קיבול החום של הליום 4 לפי הטמפרטורה"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phase%20diagram%20of%204He%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Phase_diagram_of_4He_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adwaele",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 2404,
+   "height": 1908,
+   "caption": "דיאגרמת הפאזות של הליום 4"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal%20and%20superfluid%20density%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Normal_and_superfluid_density_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adwaele",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 2432,
+   "height": 2196,
+   "caption": "גרף הצפיפות הרגילה והצפיפות העל נוזלית של הליום II"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helium%20dispersion.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Helium_dispersion.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "D.G. Henshaw and A.D. B. Woods",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1960-10-27",
+   "width": 1110,
+   "height": 1348,
+   "caption": "עקומת הנפיצה של הליום נוזלי ב־1.12 קלווין, מ־1960"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Counterflow%20heat%20exchange%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Counterflow_heat_exchange_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adwaele",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-24",
+   "width": 2424,
+   "height": 1276,
+   "caption": "תרשים של ניסוי חילופי חום בזרימה נגדית"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

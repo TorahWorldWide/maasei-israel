@@ -154,7 +154,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -448,7 +450,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -569,7 +574,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3",
+    "m6"
    ]
   },
   {
@@ -740,7 +747,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1748,6 +1762,214 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%2C%202013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter,_2013.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "iBooCREATION",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-31",
+   "width": 400,
+   "height": 600,
+   "caption": "רובר בדנטר בפואטייה, 2013"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%20Badinter%20Janson-de-Sailly%20vers%201938.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:R_Badinter_Janson-de-Sailly_vers_1938.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Pierre Petit",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1938",
+   "width": 2200,
+   "height": 1605,
+   "caption": "רובר בדנטר הילד בתמונת מחזור בתיכון ז׳נסון דה סיי, בערך 1938"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%20et%20Patrick%20Henry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter_et_Patrick_Henry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Calvi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-01",
+   "width": 2964,
+   "height": 2287,
+   "caption": "רישום מבית המשפט של בדנטר ופטריק אנרי במשפט, ינואר 1977"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%20et%20le%20pr%C3%A9sident%20de%20l%27USM%20Jean-Jacques%20Gomez%20en%201982.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter_et_le_pr%C3%A9sident_de_l%27USM_Jean-Jacques_Gomez_en_1982.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elzepequeno1234",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1982",
+   "width": 752,
+   "height": 505,
+   "caption": "רובר בדנטר ונשיא איגוד השופטים ז׳אן ז׳אק גומז, 1982"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%20on%20demo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter_on_demo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Denis from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-02-03",
+   "width": 2294,
+   "height": 1721,
+   "caption": "קורין לפאז׳, סקאה מנדה ובדנטר בהפגנה נגד עונש מוות, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%2C%202007%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter,_2007_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Denis from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-02-03",
+   "width": 494,
+   "height": 749,
+   "caption": "רובר בדנטר בהפגנה נגד עונש מוות, 3 בפברואר 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%20funeral%20at%20Place%20Vend%C3%B4me.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter_funeral_at_Place_Vend%C3%B4me.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Quintin Soloviev",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-02-14",
+   "width": 2811,
+   "height": 3514,
+   "caption": "עמנואל מקרון מול ארונו של בדנטר בהלוויה בכיכר ונדום, 2024"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Badinter%20Panth%C3%A9onisation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Badinter_Panth%C3%A9onisation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "2Sp7Ir06",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-10-09",
+   "width": 3888,
+   "height": 2915,
+   "caption": "טקס הכנסתו של רובר בדנטר לפנתאון, 2025"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Panth%C3%A9on%20de%20Paris%20avec%20le%20portrait%20de%20Robert%20Badinter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Panth%C3%A9on_de_Paris_avec_le_portrait_de_Robert_Badinter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Plindenbaum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-10-14",
+   "width": 3000,
+   "height": 4000,
+   "caption": "הפנתאון בפריז עם דיוקנו של בדנטר, בוקר 10 באוקטובר 2025"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombeau%20de%20Robert%20Badinter%20%281928%E2%80%932024%29%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombeau_de_Robert_Badinter_(1928%E2%80%932024)_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoine Rex",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-07-05",
+   "width": 4608,
+   "height": 3456,
+   "caption": "קברו של רובר בדנטר בקריפטה של הפנתאון"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais%20Justice%20Troyes%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palais_Justice_Troyes_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-12-16",
+   "width": 6207,
+   "height": 3474,
+   "caption": "ארמון המשפט בטרואה"
   }
  ],
  "check": {

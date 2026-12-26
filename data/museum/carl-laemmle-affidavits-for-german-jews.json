@@ -148,7 +148,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -199,7 +202,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -274,7 +281,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -507,7 +520,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -649,7 +664,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +737,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1699,6 +1719,260 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laupheim%20birthplace%20Laemmle.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laupheim_birthplace_Laemmle.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ekki01",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-04-23",
+   "width": 600,
+   "height": 450,
+   "caption": "בית הולדתו של קרל למלה בלאופהיים, בצילום משנת 2007."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Resslaemmle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Resslaemmle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "portrait, photographer unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1937",
+   "width": 818,
+   "height": 546,
+   "caption": "אירווינג לרוי רס עם קרל למלה, 1937."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20holding%20an%20Oscar%20trophy%2C%201930%20Retouched.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_holding_an_Oscar_trophy,_1930_Retouched.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1930-11-06",
+   "width": 4428,
+   "height": 5664,
+   "caption": "קרל למלה מחזיק פסלון אוסקר, נובמבר 1930."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20Moving%20Picture%20News%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_Moving_Picture_News_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Apeda",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1117,
+   "height": 1655,
+   "caption": "המפיק קרל למלה בעיתון מובינג פיקצ׳ר ניוז, 1912."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20in%201918.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_in_1918.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1918",
+   "width": 3365,
+   "height": 4953,
+   "caption": "קרל למלה ב־1918."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20-%20July%201922%20UW.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_-_July_1922_UW.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1922-07-08",
+   "width": 494,
+   "height": 649,
+   "caption": "נשיא יוניברסל קרל למלה בעיתון יוניברסל ויקלי, יולי 1922."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20aboard%20ship%20in%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_aboard_ship_in_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 4841,
+   "height": 3303,
+   "caption": "קרל למלה על סיפון אונייה ב־1920."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20LCCN2014717736.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_LCCN2014717736.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1924",
+   "width": 2959,
+   "height": 4296,
+   "caption": "קרל למלה, במרכז, על סיפון אונייה, 3 באוקטובר 1924."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20and%20co.%20visit%20Universal%E2%80%99s%20Berlin%20office%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_and_co._visit_Universal%E2%80%99s_Berlin_office_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1925",
+   "width": 1564,
+   "height": 1282,
+   "caption": "קרל למלה ועמיתיו מבקרים במשרד יוניברסל בברלין, 1925."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20and%20Gaston%20Leroux%20at%20the%20Paris%20Opera.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_and_Gaston_Leroux_at_the_Paris_Opera.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1925",
+   "width": 630,
+   "height": 473,
+   "caption": "קרל למלה וגסטון לרו מול האופרה של פריז, בערך 1925."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20anniversary%201931.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_anniversary_1931.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Acme Newspictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1931-02-06",
+   "width": 1473,
+   "height": 1161,
+   "caption": "חגיגת 25 שנותיו של קרל למלה בקולנוע, פברואר 1931."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%2C%20Carl%20Jt.%20%26%20Rosabelle%20LCCN2014718849.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle,_Carl_Jt._%26_Rosabelle_LCCN2014718849.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1925",
+   "width": 4730,
+   "height": 3190,
+   "caption": "קרל למלה עם קרל הבן ורוזבל, 1925."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Laemmle%20and%20Samuel%20Van%20Ronkel%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Laemmle_and_Samuel_Van_Ronkel_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1927",
+   "width": 380,
+   "height": 656,
+   "caption": "סמואל ואן רונקל מבקר את קרל למלה באחוזתו החדשה בבוורלי הילס, 1927."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20L%C3%A4mmle%20Gedenktafel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_L%C3%A4mmle_Gedenktafel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DJNevage",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2019-08-03",
+   "width": 4128,
+   "height": 2322,
+   "caption": "לוח לזכר קרל למלה באולפני יוניברסל, 2019."
   }
  ],
  "check": {

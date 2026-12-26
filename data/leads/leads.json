@@ -7701,11 +7701,16 @@
    "deed_en": "Botanist Michael Evenari reconstructed ancient farms in the Negev desert that grew crops on runoff rainwater.",
    "source": "https://www.geschichte.tu-darmstadt.de/institut_fuer_geschichte_1/evenari_forum_ifg/ueber_das_evenari_forum/michaelevenari/index.en.jsp",
    "found_in": "hunt3-I (Israel and the Yishuv), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T10:22:21Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Avdat experimental farm",
@@ -7767,11 +7772,16 @@
    "deed_en": "The National Library, founded in 1892 to preserve Jewish thought and culture, works to give free access to all its collections.",
    "source": "https://www.nli.org.il/en/at-your-service/who-we-are",
    "found_in": "hunt3-I (Israel and the Yishuv), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T10:22:21Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "new library building",
@@ -8478,7 +8488,7 @@
    "deed_en": "In the early 1930s engineer and journalist Josef Ganz campaigned for a small affordable people's car and advised on prototypes such as the Maikäfer and the Standard Superior.",
    "source": "https://www.timesofisrael.com/the-unknown-jewish-engineer-behind-hitlers-vaunted-volkswagen-beetle/",
    "found_in": "hunt4-T (science and engineering), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -8486,6 +8496,10 @@
     {
      "at": "2026-12-26T07:50:43Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T10:22:19Z",
+     "status": "researched"
     }
    ],
    "images": "some",
@@ -8494,7 +8508,8 @@
     "Swiss Rapid car",
     "Adler cars",
     "portraits"
-   ]
+   ],
+   "slug": "josef-ganz-peoples-car"
   },
   {
    "id": "L0641",
@@ -8784,7 +8799,7 @@
    "deed_en": "Auschwitz survivor Simone Veil became the first woman president of the European Parliament after its first direct elections in 1979.",
    "source": "https://jwa.org/encyclopedia/article/veil-simone",
    "found_in": "hunt5-V (statesmen, philanthropists, reformers, architects, astronauts)",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -8792,6 +8807,10 @@
     {
      "at": "2026-12-26T07:50:19Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T10:22:19Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -8801,7 +8820,8 @@
     "Agora Simone Veil in Brussels",
     "street art and plaques",
     "places named after Veil"
-   ]
+   ],
+   "slug": "simone-veil-first-woman-president-european-parliament"
   },
   {
    "id": "L0654",
@@ -8938,6 +8958,181 @@
     "construction photos of the 1930s",
     "Geneva Cornavin station",
     "stamps showing the palace"
+   ]
+  },
+  {
+   "id": "L0660",
+   "name_he": "סיימון פלקסנר",
+   "name_en": "Simon Flexner",
+   "deed": "הרופא סיימון פלקסנר פיתח במכון רוקפלר בניו יורק נסיוב נגד דלקת קרום המוח, שהוריד בחצי את התמותה מהמחלה.",
+   "deed_en": "Physician Simon Flexner developed at the Rockefeller Institute a serum against meningitis that cut deaths from the disease by half.",
+   "source": "https://www.faqs.org/health/bios/26/Simon-Flexner.html",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits of Flexner",
+    "Rockefeller Institute buildings and hospital",
+    "laboratory and serum work",
+    "Shigella flexneri under the microscope"
+   ]
+  },
+  {
+   "id": "L0661",
+   "name_he": "ויקטור מוריץ גולדשמידט",
+   "name_en": "Victor Moritz Goldschmidt",
+   "deed": "המדען ויקטור מוריץ גולדשמידט ניסח את חוקי היסוד של הגאוכימיה, המדע שמסביר איך היסודות הכימיים מתפזרים בסלעים ובכדור הארץ.",
+   "deed_en": "Scientist Victor Moritz Goldschmidt laid out the fundamental laws of geochemistry, the science of how chemical elements are spread through rocks and the Earth.",
+   "source": "https://geochemsoc.org/honors/society-awards/vm-goldschmidt-award/victor-moritz-goldschmidt",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits of Goldschmidt",
+    "Oslo mineralogical museum at Toyen",
+    "Goldschmidt classification periodic table",
+    "Goettingen institute",
+    "minerals he studied"
+   ]
+  },
+  {
+   "id": "L0662",
+   "name_he": "אדוארד פיילין",
+   "name_en": "Edward Filene",
+   "deed": "הסוחר אדוארד פיילין מבוסטון הוביל ב־1909 לחקיקת חוק איגודי האשראי הראשון באמריקה, שאפשר לעובדים ללוות בלי מלווים בריבית נשך.",
+   "deed_en": "Boston merchant Edward Filene secured in 1909 the first credit union law in America, giving workers an alternative to loan sharks.",
+   "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/filene",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits of Filene (Library of Congress press photos)",
+    "Filene's department store in Boston",
+    "Filene's Basement",
+    "credit union buildings",
+    "Filene plaque or memorial"
+   ]
+  },
+  {
+   "id": "L0663",
+   "name_he": "משה נובומייסקי",
+   "name_en": "Moshe Novomeysky",
+   "deed": "המהנדס משה נובומייסקי השיג אחרי כעשור של מאמץ את הזיכיון על ים המלח והקים את חברת האשלג, מהמפעלים החשובים במזרח התיכון.",
+   "deed_en": "Engineer Moshe Novomeysky won the Dead Sea concession after about a decade of effort and founded the Palestine Potash Company, the leading enterprise of its kind in the Middle East.",
+   "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/novomeysky-moshe",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "potash works at Kalia (Matson collection)",
+    "evaporation pans on the Dead Sea",
+    "Sodom plant",
+    "workers and camp in the 1930s",
+    "portraits of Novomeysky"
+   ]
+  },
+  {
+   "id": "L0664",
+   "name_he": "אדוארד ארנהולד",
+   "name_en": "Eduard Arnhold",
+   "deed": "איש העסקים אדוארד ארנהולד בנה מכספו ברומא את וילה מאסימו, אקדמיה שמארחת אמנים גרמנים, ונתן אותה במתנה למדינה הפרוסית ב־1913.",
+   "deed_en": "Businessman Eduard Arnhold built the Villa Massimo in Rome, an academy hosting German artists, with his own money and gave it to the Prussian state in 1913.",
+   "source": "https://www.juedische-allgemeine.de/kultur/geschenk-an-preussen",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Villa Massimo buildings and garden",
+    "portraits of Arnhold",
+    "Arnhold villa on the Wannsee",
+    "paintings from his collection",
+    "Johanna and Eduard Arnhold Square in Berlin"
+   ]
+  },
+  {
+   "id": "L0665",
+   "name_he": "אנרי ברגסון",
+   "name_en": "Henri Bergson",
+   "deed": "הפילוסוף אנרי ברגסון, חתן פרס נובל, עמד מ־1922 בראש הוועדה הבינלאומית לשיתוף פעולה אינטלקטואלי, שקירבה מדענים והוגים מארצות שונות אחרי מלחמת העולם הראשונה.",
+   "deed_en": "Philosopher and Nobel laureate Henri Bergson was appointed in 1922 president of the International Commission for Intellectual Cooperation, which linked scholars across nations after the First World War.",
+   "source": "https://plato.stanford.edu/entries/bergson/",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits of Bergson",
+    "committee session with Einstein and Curie",
+    "Pantheon inscription in Paris",
+    "College de France",
+    "Nobel diploma or stamp"
+   ]
+  },
+  {
+   "id": "L0666",
+   "name_he": "סמואל אונטרמאייר",
+   "name_en": "Samuel Untermyer",
+   "deed": "עורך הדין סמואל אונטרמאייר פתח פעם בשבוע לקהל את גני הפאר שלו ביונקרס שליד ניו יורק, וב־1946 נמסר חלק מהם לעיר כפארק ציבורי.",
+   "deed_en": "Lawyer Samuel Untermyer opened his grand gardens in Yonkers, New York, to the public once a week, and in 1946 part of them became a city park.",
+   "source": "https://www.untermyergardens.org/uploads/2/5/8/5/25851288/2022-brochure-blue__2_.pdf",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Persian walled garden",
+    "Temple of Love",
+    "mosaics and sphinx columns",
+    "vista steps to the Hudson",
+    "press photos of Untermyer"
+   ]
+  },
+  {
+   "id": "L0667",
+   "name_he": "אוסקר טרופלוביץ",
+   "name_en": "Oscar Troplowitz",
+   "deed": "הרוקח אוסקר טרופלוביץ, מייצר הקרם ניוואה, הנהיג במפעלו שבוע עבודה של 48 שעות והקים קרנות לעובדים במצוקה, לאלמנות וליתומים.",
+   "deed_en": "Pharmacist Oscar Troplowitz, maker of Nivea cream, introduced a 48-hour week in his factory and set up funds for workers in hardship, widows and orphans.",
+   "source": "https://sztetl.org.pl/de/miejscowosci/g/76-gliwice/106-biogramy/4689-troplowitz--oscar",
+   "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "old Nivea tins and adverts",
+    "Leukoplast tins",
+    "Beiersdorf buildings in Hamburg",
+    "portrait of Troplowitz",
+    "paintings he left to the Hamburg Kunsthalle"
    ]
   }
  ]

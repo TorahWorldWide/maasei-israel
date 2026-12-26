@@ -1,0 +1,1571 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "adolph-frank-potash-fertilizer-stassfurt",
+ "deed": "הכימאי אדולף פרנק פתח ב-1861 מפעל אשלג בשטספורט והיה ממייסדי תעשיית האשלג הגרמנית, שעשתה ממלחי פסולת דשן.",
+ "canonical_type": "idea-that-changed",
+ "year": "1861",
+ "title": "הכימאי אדולף פרנק הקים בגרמניה מפעל שעזר להפוך מלח פסולת ממכרה לדשן לשדות",
+ "trailer": [
+  {
+   "text": "הכימאי היהודי הגרמני אדולף פרנק היה בין הראשונים שהבינו מה אפשר לעשות, בתעשייה ובחקלאות, במלח מריר שנזרק כפסולת במכרה בשטספורט שבגרמניה.",
+   "claims": [
+    "c4",
+    "c19",
+    "c8",
+    "c9"
+   ]
+  },
+  {
+   "text": "המלח היה אשלג, מלח אשלגן שאפשר לעשות ממנו דשן, וב-1860 עזב פרנק את משרתו כדי להקים מפעל אשלג.",
+   "claims": [
+    "c11",
+    "c16",
+    "c46",
+    "c21"
+   ]
+  },
+  {
+   "text": "לפי ההספד עליו, הכסף למפעל בא מהלוואה בתנאים קשים.",
+   "claims": [
+    "c24",
+    "c25"
+   ]
+  },
+  {
+   "text": "ב-1872 כבר היו בענף 33 מפעלים.",
+   "claims": [
+    "c37"
+   ]
+  },
+  {
+   "text": "שנים אחר כך פיתחו פרנק, ניקודם קארו ופריץ רותה שיטה לקשירת חנקן מן האוויר, ובמלחמת העולם הראשונה הגיע התוצר שלה גם לייצור תחמושת.",
+   "claims": [
+    "c55",
+    "c58",
+    "c-fix-4",
+    "c-fix-5",
+    "c69"
+   ]
+  },
+  {
+   "text": "הסיפור מתחיל בערימה של כ-600 טון מלח שנחשב לפסולת.",
+   "claims": [
+    "c9",
+    "c10"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "מי",
+   "value": "אדולף פרנק, כימאי יהודי גרמני, 1834 עד 1916",
+   "claims": [
+    "c3",
+    "c4",
+    "c1"
+   ]
+  },
+  {
+   "label": "מה עשה",
+   "value": "פתח מפעל אשלג ב-1861 והיה ממייסדי הענף בגרמניה",
+   "claims": [
+    "c26",
+    "c32"
+   ]
+  },
+  {
+   "label": "איפה",
+   "value": "שטספורט, ליד מסילת הברזל לפרדרשטט",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "label": "ממה",
+   "value": "מלחי אשלג שעלו בכריית מלח אבן ונזרקו תחילה כפסולת",
+   "claims": [
+    "c9",
+    "c11"
+   ]
+  },
+  {
+   "label": "הכרה",
+   "value": "מדליית זהב לדשני האשלג שלו, פריז 1867",
+   "claims": [
+    "c46"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הנער מקלצה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אדולף פרנק נולד ב-20 בינואר 1834 בקלצה שבחבל אלטמרק.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "אביו, סלומון, היה סוחר.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "הביוגרפיה הלאומית הגרמנית רושמת את דתו של אדולף פרנק כיהודית.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "גם אנציקלופדיה על המזרח התיכון קוראת לו יהודי גרמני, וכותבת שעבודתו עזרה ליצור את תעשיית האשלג.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בגיל 14 התחיל פרנק להתלמד בבית מרקחת, דרך מקובלת אז ללמוד כימיה.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "ב-1857 הוא עבר את בחינת המדינה לרוקחים.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "אחריה נכנס לעבוד ככימאי בבית חרושת לסוכר בשטספורט.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "ערימה של מלח מריר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בשטספורט התחילו לחפור שני פירי מכרה סביב חילופי השנים 1851 ו-1852.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "בדרך למטה נמצאו מלחים שבלטו בטעמם המר.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "את השארית הזאת שפכו תחילה על ערימה, כפסולת.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "כשהושלמו הפירים, בסוף 1856, כבר הצטברו כ-600 טון ממנה.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "אלה היו מלחי אשלג, כלומר מלחי אשלגן, שעלו עם כריית מלח האבן.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1857 הציעו השלטונות הפרוסיים את המלח הזה למכירה.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "עד מהרה נמצאו חקלאים שניסו לדשן בו.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "ניסיונות מוקדמים לדשן בקרנליט לא מעובד, המינרל הגולמי, נכשלו, לפי חברת האשלג קיי פלוס אס.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "מה חסר לשדות הסלק",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "סלק סוכר צורך הרבה אשלגן, וכבר באמצע המאה ה-19 הביא הדבר לסימני מצוקה ראשונים בשדות.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "תורת ההזנה המינרלית של ליביג הראתה שאשלגן נחוץ כחומר דישון.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "ליביג לימד שיש להחזיר לאדמה את מה שהיבולים מוציאים ממנה, וחקלאי שאינו עושה זאת בוזז אותה.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בסוף שנות ה-50 של המאה ה-19 זיהה פרנק שמלחי האשלג יכולים לשמש דשן לאדמה שגידול הסלק התיש.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "קיי פלוס אס מונה אותו עם הראשונים שהבינו מה ערכו של המלח הזה לתעשייה ולחקלאות.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "לפי ההספד, השיטה שרשם כפטנט הייתה לקלות את הקרנליט כדי לפרק את המגנזיום הכלורי, ואז למצות את האשלגן הכלורי, אבל הוא מעולם לא עבד בה בקנה מידה גדול.",
+      "claims": [
+       "c20",
+       "c-fix-2"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "בלי משרה ועם חוב",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1860 ויתר פרנק על משרתו כדי להתמסר כולו להקמת מפעל אשלג.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "ב-1861 הוא קיבל פטנט על שיפור בהפרדה בין אשלגן כלורי למגנזיום כלורי.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי ההספד, משקיעים נמצאו לבסוף בבית העסק פיליפ ושפייר מהמבורג.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "8,000 הטאלרים שנדרשו לציוד המפעל הראשון ניתנו כהלוואה.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "תנאי ההלוואה היו קשים.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "סתיו 1861",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "באוקטובר 1861 נפתח המפעל של פרנק, ליד מסילת הברזל שבין שטספורט לפרדרשטט.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     },
+     {
+      "text": "לפי ההספד, האשלגן הכלורי הראשון היה מוכן בנובמבר.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "קיי פלוס אס מספרת על מפעל קטן ליד מגדבורג שהתחיל כבר ביוני 1861.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "בסתיו 1861 התחילה חברת פורסטר וגרינברג לבנות מפעל גדול יותר.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "אנציקלופדיה יודאיקה, לעומת זאת, כותבת שפרנק הקים את מפעל האשלג הראשון בגרמניה.",
+      "claims": [
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ההספד מונה את פרנק עם מייסדי תעשיית האשלג הגרמנית.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "הוא מביא גם הערכה שלפיה פרנק הוא שהניע את ההתפתחות המהירה של הענף בשטספורט.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "בהלת האשלג",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "קיי פלוס אס משווה את מה שקרה בשטספורט ובסביבתה לבהלה לזהב.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "בתוך שלוש שנים בלבד קמו שם עוד 17 מפעלים לעיבוד אשלג.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "ב-1867 כבר העסיקו מפעלי האשלג 1,000 עובדים.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "ב-1872 כבר היו 33 מפעלים.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "עשן המפעלים זיהם את האוויר.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "הפועלים באזור חיו ועבדו, בחלקם, בתנאים משפילים.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "אשלג שימש גם לייצור מלחת, וממנה עשו אבק שרפה וחומרי נפץ.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1865 התחיל פרנק להפיק במפעלו ברום מהנוזל שנותר בייצור, והביוגרפיה הלאומית כותבת שהיה הראשון שעשה זאת.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "בהמשך היה למנהל הכללי של המפעלים הכימיים המאוחדים בלאופולדסהאל, ועזב ב-1876.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "לשכנע את החקלאים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "השימוש באשלג כדשן התפתח לאט.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "בשנותיו הראשונות של הענף לקחו על עצמם פרנק והרמן גרינברג, באופן אישי, לשכנע את החקלאים.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "ב-1865 עודד ליביג את פרנק להמשיך בניסיונותיו.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "ב-1867 זכו דשני האשלג של פרנק במדליית זהב בתערוכה העולמית בפריז.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פרנק ייצא מלחי אשלג לארצות הברית בהיקף גדול.",
+      "claims": [
+       "c-fix-1",
+       "c47"
+      ]
+     },
+     {
+      "text": "ספינות מפרש גדולות הובילו את האשלג מהמבורג לאמריקה.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "חקלאים אמריקאים השתמשו בדשן מ-1866, בעיקר בגידול טבק וכותנה.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "עד 1880 עלה ייצור דשן האשלג למעט יותר מ-29,000 טון, מחושבים כתחמוצת אשלגן.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "כ-25,000 טון מהם נשלחו לייצוא.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "בגרמניה עצמה עלה השימוש בדשן אשלג ל-26,700 טון ב-1890, באותו חישוב.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "יבול החיטה בגרמניה עלה מ-1,460 קילוגרם להקטר ב-1880 ל-1,580 קילוגרם ב-1890.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "קיי פלוס אס זוקפת את העלייה לדשן האשלג יחד עם מכונות ושיטות עיבוד חדשות.",
+      "claims": [
+       "c52",
+       "c53"
+      ]
+     },
+     {
+      "text": "מאמר של המוזיאון ההיסטורי הגרמני כותב שהדשנים המינרליים, כקבוצה, חוללו מהפכה בחקלאות.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "חנקן מן האוויר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1895 התחילו פרנק וניקודם קארו בניסויים בסידן קרביד.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "קארו היה כימאי ותעשיין, וגם אותו רושמת הביוגרפיה הלאומית הגרמנית כיהודי.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "ב-1897 הצטרף אליהם פריץ רותה, וב-1898 הוא פיתח תהליך שהתבסס על סידן קרביד.",
+      "claims": [
+       "c-fix-4",
+       "c-fix-5"
+      ]
+     },
+     {
+      "text": "לפי דף ההיסטוריה של חברת אבוניק, הם קיוו לקבל ציאניד וקיבלו סידן ציאנמיד.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "השיטה קשרה חנקן חופשי מן האוויר לקרבידים.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "ב-1899, ולפי הביוגרפיה הלאומית כבר ב-1898, ייסדו פרנק, קארו ורותה, עם שותפים מהתעשייה, את חברת ציאניד.",
+      "claims": [
+       "c59",
+       "c-fix-3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי אבוניק, אלברט פרנק, בנו של אדולף, והרמן פרוידנברג הציעו ב-1901 להשתמש בסידן ציאנמיד כדשן.",
+      "claims": [
+       "c-fix-6",
+       "c60"
+      ]
+     },
+     {
+      "text": "החומר יכול לשמש דשן כמות שהוא, או להפוך לאמוניה בעזרת מים.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "לפי הביוגרפיה הלאומית, המפעלים הראשונים לייצורו נבנו באיטליה ב-1904 ובגרמניה ב-1908.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "ב-1908 נוסדה בהנהגת קארו גם חברת מפעלי החנקן הבוואריים.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "לפי אומדן, ב-1913 סיפק תהליך הציאנמיד 24,000 טון חנקן קשור, 3 אחוזים מהכמות בעולם.",
+      "claims": [
+       "c64"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "מהשדה לתחמושת",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "כמעט כל חומרי הנפץ שמתאימים לשימוש צבאי הם תרכובות חנקן.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "במלחמת העולם הראשונה פסק לגמרי יבוא המלחת מצ'ילה לגרמניה.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "באביב 1915 חתם משרד האוצר הגרמני עם מפעלי החנקן הבוואריים על הקמה והפעלה של מפעלי ציאנמיד ממשלתיים.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "תוכניות המלחמה נועדו להעלות את ייצור הציאנמיד בגרמניה מכ-10,000 ל-86,000 טון חנקן בשנה.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "על ציאנמיד שסופק משווייץ בזמן המלחמה כתב החוקר סנדרו פהר שכל המעורבים ידעו שהוא לא יפוזר כדשן בשדות.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "הוא עובד לחומצה חנקתית, ששימשה לייצור חומרי נפץ ותחמושת.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "החקלאות הגרמנית קיבלה בחלק משנות הדישון רק כשליש מצורכי דשן החנקן שלה לפני המלחמה.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "ההספד על פרנק, מ-1916, אומר שהמלחמה קידמה מאוד את התעשייה הזאת בגרמניה.",
+      "claims": [
+       "c71"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "המדליה שהוקיר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בית הספר הטכני הגבוה בדרזדן העניק לפרנק תואר דוקטור לשם כבוד בהנדסה.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "לפי ההספד, הוא הוקיר במיוחד את מדליית ליביג של אגודת הכימאים הגרמנים.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "פרנק מת ב-30 במאי 1916 בשרלוטנבורג, היום חלק מברלין, בגיל 82.",
+      "claims": [
+       "c1",
+       "c74"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי אתר הכימיה כמיסטרי ויוז, שיטת הציאנמיד לייצור אמוניה התיישנה ברובה כעשור אחרי שהופיעה, כשבא תהליך הבר-בוש היעיל יותר.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "קארו עזב את גרמניה ב-1933, אחרי עליית הנאצים לשלטון.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "לפי דף ההיסטוריה של אבוניק, נכון ל-2020 סידן ציאנמיד עדיין נמכר מהאתר בטרוסטברג.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "האם המפעל של פרנק היה מפעל האשלג הראשון בגרמניה?",
+   "versions": [
+    {
+     "says": "אנציקלופדיה יודאיקה כותבת שפרנק הקים את הראשון, ב-1861, וגם אתר כימיה בשם כמיסטרי ויוז מייחס לו את המפעל הראשון למלחי אשלגן.",
+     "claims": [
+      "c31",
+      "c78"
+     ]
+    },
+    {
+     "says": "קיי פלוס אס כותבת שמפעל קטן ליד מגדבורג התחיל ביוני 1861, ושפרנק פתח את שלו באוקטובר.",
+     "claims": [
+      "c29",
+      "c27"
+     ]
+    },
+    {
+     "says": "לפי ההספד, מפעל אחר הפיק אשלגן כלורי כבר בספטמבר 1861.",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "לא מצאנו נתון שמפריד את חלקו של האשלג לבדו בעליית יבולי החיטה.",
+   "claims": [
+    "c53"
+   ]
+  },
+  {
+   "text": "המקורות שקראנו אינם מראים שפרנק עצמו היה מעורב בשימוש בציאנמיד לתחמושת.",
+   "claims": [
+    "c69"
+   ]
+  },
+  {
+   "text": "קיי פלוס אס אינה מסבירה למה נכשל הדישון בקרנליט לא מעובד.",
+   "claims": [
+    "c14"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פרנק, כימאי, נולד ב-20 בינואר 1834 בקלצה שבאלטמרק.",
+   "source": "src1",
+   "quote": "Chemiker, * (geboren) 20.1.1834 Klötze Kreis Gardelegen (Altmark)",
+   "locator": "heading",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "אביו סלומון היה סוחר.",
+   "source": "src1",
+   "quote": "V Salomon (1803–57), Kaufm., Kaufm.-S;",
+   "locator": "Genealogie",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "הביוגרפיה הלאומית הגרמנית רושמת את דתו של אדולף פרנק כיהודית.",
+   "source": "src1",
+   "quote": "† (gestorben) 30.5.1916 Berlin-Charlottenburg. (israelitisch)",
+   "locator": "heading",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אנציקלופדיה של המזרח התיכון קוראת לפרנק יהודי גרמני וכותבת שעבודתו עזרה ליצור את תעשיית האשלג.",
+   "source": "src2",
+   "quote": "In 1861 Adolph Frank, a German Jew, discovered the benefits of potash, and his work helped create the potash industry.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "בגיל 14 התחיל להתלמד בבית מרקחת, דרך מקובלת אז ללמוד כימיה.",
+   "source": "src3",
+   "quote": "He started an apprenticeship in a pharmacy when he was 14 years old, a common way to study chemistry at the time.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "אחרי בחינת הרוקחים ב-1857 עבד ככימאי בבית חרושת לסוכר בשטספורט.",
+   "source": "src1",
+   "quote": "Nach dem Staatsexamen für Apotheker (1857) trat er als Chemiker bei der Zuckerfabrik ... von Bennecke, Hecker & Co. (Compagnie) in Staßfurt ein.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "בניית שני הפירים התחילה סביב חילופי השנים 1851 ו-1852.",
+   "source": "src4",
+   "quote": "um die Jahreswende 1851/52 mit dem Bau von zwei Schächten.",
+   "locator": "p. 22",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "המלחים בלטו בטעמם המר.",
+   "source": "src4",
+   "quote": "die durch ihren bitteren Geschmack auffielen",
+   "locator": "p. 22",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "השארית נשפכה תחילה על ערימה כפסולת.",
+   "source": "src4",
+   "quote": "Der anfallende Rückstand wurde zunächst als Abfall auf eine Halde geschüttet.",
+   "locator": "p. 22",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "בסוף 1856 הצטברו כ-600 טון מלח שארית.",
+   "source": "src4",
+   "quote": "Bei Fertigstellung der Schachtanlage Ende 1856 hatten sich etwa 600 Tonnen dieses Rückstandsalzes angesammelt.",
+   "locator": "p. 22",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "מלחי הפסולת היו מלחי אשלג שעלו בכריית מלח אבן.",
+   "source": "src5",
+   "quote": "die sogenannten „Abraumsalze“ (Kalisalze), die beim Abbau von Steinsalz anfielen",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ב-1857 הציעו השלטונות הפרוסיים את המלח למכירה.",
+   "source": "src4",
+   "quote": "Als die preußischen Behörden 1857 das Rückstandsalz zum Verkauf anboten",
+   "locator": "p. 23",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "במהירות נמצאו חקלאים שניסו לדשן במינרל.",
+   "source": "src4",
+   "quote": "fanden sich schnell Landwirte, die mit dem Mineral Probedüngungen vornahmen",
+   "locator": "pp. 22-23",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "ניסיונות מוקדמים לדשן בקרנליט לא מעובד נכשלו.",
+   "source": "src4",
+   "quote": "Frühe Versuche, mit dem unbehandelten Carnallit zu düngen, waren fehlgeschlagen.",
+   "locator": "p. 26",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "הצורך הגבוה של סלק הסוכר באשלגן הביא לסימנים ראשונים כבר באמצע המאה ה-19.",
+   "source": "src4",
+   "quote": "Der hohe Kaliumbedarf der Zuckerrüben führte schon Mitte des 19. Jahrhunderts zu ersten Anzeichen",
+   "locator": "p. 23",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "תורת ליביג הראתה את הצורך באשלגן כחומר דישון.",
+   "source": "src6",
+   "quote": "Liebig's doctrine of mineral nutrition had demonstrated the need for K as a valuable fertilizer nutrient.",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "לפי ליביג, חקלאי שאינו מחזיר לאדמה את מה שנלקח ממנה בוזז אותה.",
+   "source": "src4",
+   "quote": "Geschieht dies nicht, so betreibt der Landwirt Raubbau.",
+   "locator": "pp. 18-19",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "בסוף שנות ה-50 זיהה פרנק את ערך מלחי האשלג כדשן לאדמת סלק מותשת.",
+   "source": "src1",
+   "quote": "Ende der 50er Jahre hatte F. ... die Bedeutung der Kalisalze als Düngemittel für den erschöpften Boden des Rübenanbaus erkannt",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "פרנק היה מהראשונים שזיהו את ערך מלחי השארית לתעשייה ולחקלאות.",
+   "source": "src4",
+   "quote": "Er war einer der Ersten, der die Bedeutung der Staßfurter Rückstandsalze für Industrie und Landwirtschaft erkannte",
+   "locator": "p. 24",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "השיטה: קליית הקרנליט לפירוק המגנזיום הכלורי ומיצוי האשלגן הכלורי.",
+   "source": "src7",
+   "quote": "den Carnallit zur Zerstörung des Chlormagnesiums zu calcinieren ... das Chlorkalium auszuziehen",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ב-1860 ויתר פרנק על משרתו כדי להקים מפעל אשלג.",
+   "source": "src1",
+   "quote": "Um sich ganz dem Bauprojekt einer Kalifabrik widmen zu können, gab F. 1860 seine bisherige Stellung auf.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "הפטנט מ-1861 היה על שיפור ההפרדה בין אשלגן כלורי למגנזיום כלורי.",
+   "source": "src1",
+   "quote": "erwarb 1861 ein Patent auf Verbesserung der Trennung des Chlorkaliums von Chlormagnesium",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "פרנק מצא משקיעים בבית פיליפ ושפייר בהמבורג.",
+   "source": "src7",
+   "quote": "Endlich fand er in dem Hamburger Hause Philipp & Speyer Kapitalisten für sein Unternehmen",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ההון למפעל הראשון, 8,000 טאלר, התקבל כהלוואה.",
+   "source": "src7",
+   "quote": "das zur ersten Fabrikeinrichtung erforderliche Kapital von 8000 Talern als Darlehen zu erhalten",
+   "locator": "p. 375",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "תנאי ההלוואה היו קשים.",
+   "source": "src7",
+   "quote": "waren aus diesem Grunde auch recht drückende",
+   "locator": "p. 375",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "ב-1861 נפתח המפעל ליד מסילת שטספורט פרדרשטט.",
+   "source": "src1",
+   "quote": "1861 wurde der Betrieb einer Fabrik an der Staßfurt-Förderstedter Bahn eröffnet.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "פרנק פתח באוקטובר 1861 מפעל אשלג משלו.",
+   "source": "src4",
+   "quote": "und eröffnete im Oktober 1861 eine eigene Kalifabrik.",
+   "locator": "p. 24",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "המפעל התחיל לפעול באוקטובר 1861 והשלים אשלגן כלורי בנובמבר.",
+   "source": "src7",
+   "quote": "im Oktober 1861 in Betrieb kam und im November 1861 Chlorkalium fertigstellte",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "מפעל קטן ליד מגדבורג התחיל ביוני 1861.",
+   "source": "src4",
+   "quote": "Den Anfang machte im Juni 1861 eine kleine Fabrik in der Nähe von Magdeburg.",
+   "locator": "p. 24",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בסתיו 1861 התחילה בניית מפעל גדול יותר של פורסטר וגרינברג.",
+   "source": "src7",
+   "quote": "im Herbst 1861 sogleich mit dem Bau einer größer angelegten Fabrik",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "אנציקלופדיה יודאיקה כותבת שפרנק הקים ב-1861 את מפעל האשלג הראשון בגרמניה.",
+   "source": "src8",
+   "quote": "The first potash plant in Germany was established by Adolph Frank in 1861.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "פרנק נמנה עם מייסדי תעשיית האשלג הגרמנית.",
+   "source": "src7",
+   "quote": "zu den Begründern der deutschen Kaliindustrie",
+   "locator": "p. 373-374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "הערכה המובאת בהספד זוקפת לזכות פרנק את הנעת ההתפתחות המהירה של תעשיית האשלג בשטספורט.",
+   "source": "src7",
+   "quote": "Dem Dr. Frank gebührt daher unbestreitbar das Verdienst, ... das Steinchen zu der demnächstigen schnellen Entwicklung der Staßfurter Kaliindustrie ins Rollen gebracht zu haben",
+   "locator": "p. 375",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "גילוי מרבצי האשלג עורר אווירה של בהלה לזהב.",
+   "source": "src4",
+   "quote": "Die Entdeckung der Kalilager in Staßfurt und Umgebung löste eine wahre Goldgräberstimmung aus.",
+   "locator": "pp. 24-25",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "בתוך שלוש שנים קמו בשטספורט ובסביבתה עוד 17 מפעלים לעיבוד אשלג.",
+   "source": "src4",
+   "quote": "Innerhalb von nur drei Jahren entstanden in und um Staßfurt 17 weitere Kali verarbeitende Betriebe.",
+   "locator": "pp. 24-25",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "ב-1867 העסיקו מפעלי האשלג 1,000 עובדים.",
+   "source": "src4",
+   "quote": "1867 beschäftigten die Kalifabriken bereits 1.000 Arbeitskräfte.",
+   "locator": "p. 27",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "ב-1872 כבר היו 33 מפעלים.",
+   "source": "src1",
+   "quote": "1872 bestanden bereits 33 Fabriken.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "עשן המפעלים זיהם את האוויר.",
+   "source": "src4",
+   "quote": "Der Rauch der Fabriken verpestete die Luft.",
+   "locator": "p. 27",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "הפועלים באזור חיו ועבדו בחלקם בתנאים משפילים.",
+   "source": "src4",
+   "quote": "das zum Teil unter unwürdigen Bedingungen lebte und arbeitete",
+   "locator": "p. 27",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "אשלג שימש לייצור מלחת, שעובדה לאבק שרפה ולחומרי נפץ.",
+   "source": "src4",
+   "quote": "zur Herstellung von Konversionssalpeter ... zu Schießpulver und Sprengstoffen verarbeitet wurde",
+   "locator": "p. 26",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "ב-1865 היה פרנק הראשון שהפיק ברום מנוזלי השארית, במפעלו.",
+   "source": "src1",
+   "quote": "1865 nahm er in seiner Fabrik als erster die Gewinnung von Brom und Bromverbindungen aus den Mutterlaugen auf.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "פרנק היה המנהל הכללי של המפעלים הכימיים המאוחדים בלאופולדסהאל ועזב ב-1876.",
+   "source": "src1",
+   "quote": "wurde F. Generaldirektor der Vereinigten Chemischen Fabriken in Leopoldshall ... schied aber 1876 wieder aus",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "השימוש באשלג כדשן התפתח לאט.",
+   "source": "src6",
+   "quote": "Use of potash as a crop fertilizer was slow to develop, however.",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "בשנים הראשונות לקחו פרנק וגרינברג באופן אישי את המלאכה לשכנע חקלאים.",
+   "source": "src9",
+   "quote": "In den Anfangsjahren der Kaliindustrie hatten diese Aufgabe die Pioniere Adolph Frank und Hermann Grüneberg persönlich übernommen.",
+   "locator": "pp. 44-45",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "ב-1865 עודד ליביג את פרנק להמשיך בניסיונותיו.",
+   "source": "src4",
+   "quote": "Liebig selbst forderte bereits 1865 verstärkte Anstrengungen in diese Richtung und ermutigte Frank, mit seinen Versuchen fortzufahren",
+   "locator": "pp. 27-28",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "דשני האשלג של פרנק זכו במדליית זהב בפריז ב-1867.",
+   "source": "src4",
+   "quote": "Franks Kalidüngemittel auf der Leistungsschau der modernen Industriegesellschaft ... der Pariser Weltausstellung von 1867, eine Goldmedaille erhielten.",
+   "locator": "p. 28",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "פרנק ייצא מלחי אשלג לארצות הברית בהיקף גדול יותר.",
+   "source": "src7",
+   "quote": "exportierte zuerst in größerem Umfange Kalisalze nach den Vereinigten Staaten von Nordamerika.",
+   "locator": "p. 375",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "ספינות מפרש גדולות הובילו אשלג מהמבורג לאמריקה.",
+   "source": "src4",
+   "quote": "Mit großen Frachtseglern wurde das Kali von Hamburg nach Amerika verschifft.",
+   "locator": "p. 29",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "חקלאים אמריקאים השתמשו בדשן מ-1866, בעיקר לטבק ולכותנה.",
+   "source": "src4",
+   "quote": "deren fortschrittliche Farmer das Düngemittel seit 1866 vor allem im Tabak- und Baumwollanbau einsetzten.",
+   "locator": "p. 29",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "עד 1880 עלה הייצור למעט יותר מ-29,000 טון תחמוצת אשלגן.",
+   "source": "src4",
+   "quote": "bis 1880 stieg die Produktion von Kalidünger auf gut 29.000 Tonnen K2O",
+   "locator": "pp. 28-29",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "כ-25,000 טון מהם יוצאו.",
+   "source": "src4",
+   "quote": "von denen etwa 25.000 Tonnen K2O in den Export gingen.",
+   "locator": "p. 29",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "השימוש בדשן אשלג בגרמניה עלה ל-26,700 טון תחמוצת אשלגן ב-1890.",
+   "source": "src9",
+   "quote": "Allein der Einsatz von Kalidünger stieg in Deutschland auf 26.700 Tonnen K2O im Jahr 1890",
+   "locator": "pp. 42-43",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "יבול החיטה עלה מ-1,460 ל-1,580 קילוגרם להקטר בין 1880 ל-1890.",
+   "source": "src9",
+   "quote": "von 1.460 Kilogramm je Hektar im Jahr 1880 auf 1.580 Kilogramm je Hektar im Jahr 1890.",
+   "locator": "pp. 42-43",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הדשנים המינרליים חוללו מהפכה בחקלאות.",
+   "source": "src5",
+   "quote": "Durch die mineralischen Düngemittel wurde die Landwirtschaft revolutioniert",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "ב-1895 התחילו פרנק וקארו בניסויים בסידן קרביד.",
+   "source": "src10",
+   "quote": "In 1895, Adolph Frank and Nikodem Caro began experiments on calcium carbide",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "ניקודם קארו, כימאי ותעשיין, רשום גם הוא כיהודי.",
+   "source": "src11",
+   "quote": "Chemiker und Industrieller, * (geboren) 23.5.1871 Lodz, † (gestorben) 27.6.1935 Zürich (?). (israelitisch)",
+   "locator": "heading",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "התוצר לא היה ציאניד, כפי שקיוו, אלא סידן ציאנמיד.",
+   "source": "src12",
+   "quote": "was not cyanide, as they had hoped, but calcium cyanamide",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "התהליך קשר חנקן חופשי מן האוויר לקרבידים.",
+   "source": "src1",
+   "quote": "ein technisch brauchbares Verfahren zur Bindung des freien Stickstoffes der Luft an die Karbide der Erdalkalien",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "ב-1899 ייסדו פרנק, קארו ורותה את חברת ציאניד עם שותפים מהתעשייה.",
+   "source": "src10",
+   "quote": "In 1899, Frank, Caro, and Rothe founded the Cyanidgesellschaft with other industrial partners",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ב-1901 זיהה אלברט פרנק, בנו של אדולף, את הפוטנציאל של החומר.",
+   "source": "src12",
+   "quote": "in 1901, did Dr. Albert Frank, son of Adolph Frank, recognize the enormous potential",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "סידן ציאנמיד משמש ישירות כדשן או מעובד עם מים לאמוניה.",
+   "source": "src13",
+   "quote": "kann entweder direkt als Dünger eingesetzt oder mit Wasser zu Ammoniak weiterverarbeitet werden",
+   "locator": "p. 482",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "מפעלי הציאנמיד הראשונים נבנו באיטליה ב-1904 ובגרמניה ב-1908.",
+   "source": "src1",
+   "quote": "schließlich der Bau der ersten Kalkstickstoff-Fabriken (1904 in Italien, 1908 in Deutschland)",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "מפעלי החנקן הבוואריים נוסדו ב-1908 בהנהגת קארו.",
+   "source": "src11",
+   "quote": "1908 erfolgte unter C.s Leitung die Gründung der Bayerischen Stickstoff-Werke AG (Aktiengesellschaft), München",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "ב-1913 סיפק תהליך הציאנמיד 24,000 טון, 3 אחוזים.",
+   "source": "src10",
+   "quote": "24,000 tons (3%) from the cyanamide process, and 15,000 tons (2%) from the electric arc.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "כמעט כל חומרי הנפץ הצבאיים הם תרכובות חנקן.",
+   "source": "src13",
+   "quote": "Praktisch alle militärisch brauchbaren Explosivstoffe, d.h. Sprengstoffe, Schießpulver und Zündmittel, sind selbst Stickstoffverbindungen und werden auch aus solchen hergestellt.",
+   "locator": "p. 484",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "יבוא המלחת מצ'ילה פסק לגמרי.",
+   "source": "src13",
+   "quote": "Die Einfuhren von Chilesalpeter fielen sogar vollständig aus.",
+   "locator": "p. 486",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "באביב 1915 נחתם חוזה בין האוצר הגרמני למפעלי החנקן הבוואריים על מפעלי ציאנמיד ממשלתיים.",
+   "source": "src13",
+   "quote": "Im Frühling 1915 schloss zudem das Reichsschatzamt mit den Bayerischen Stickstoffwerken – trotz des erbitterten Widerstands der BASF – einen Vertrag über die Errichtung und den Betrieb von staatlichen Kalkstickstofffabriken, sogenannten „Reichsstickstoffwerken“",
+   "locator": "p. 489",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "התוכניות נועדו להעלות את הייצור מכ-10,000 ל-86,000 טון חנקן בשנה.",
+   "source": "src13",
+   "quote": "Durch diese Maßnahmen sollte die Kalkstickstoffproduktion in Deutschland insgesamt von rund 10.000 auf 86.000 Tonnen Stickstoff pro Jahr",
+   "locator": "p. 489",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "המעורבים ידעו שהציאנמיד מיועד לחומצה חנקתית ולתחמושת ולא לשדות.",
+   "source": "src13",
+   "quote": "war allen Beteiligten bewusst, dass er nicht etwa als Dünger auf die Äcker gestreut, sondern in der Stickstoffindustrie zu Salpetersäure weiterverarbeitet wurde und diese wiederum der Explosivstoff- bzw. der Munitionserzeugung diente.",
+   "locator": "p. 500",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "החקלאות קיבלה בחלק מהשנים רק כשליש מצורכי דשן החנקן שלפני המלחמה.",
+   "source": "src13",
+   "quote": "Eingespart wurde dieser in erster Linie in der Landwirtschaft, die in gewissen Düngejahren nur noch rund ein Drittel ihres Vorkriegsbedarfs an Stickstoffdünger zugeteilt erhielt.",
+   "locator": "pp. 491-492",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "המלחמה קידמה מאוד את התעשייה הזאת בגרמניה.",
+   "source": "src7",
+   "quote": "Durch den Krieg aber ist insbesondere in Deutschland diese Industrie mächtig gefördert worden.",
+   "locator": "p. 376",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "פרנק קיבל תואר דוקטור לשם כבוד בהנדסה מדרזדן.",
+   "source": "src1",
+   "quote": "Dr.-Ing. E. h. (Dresden), Prof., GR, Ehrenmitgl. d. Ver. dt. Ing.",
+   "locator": "Auszeichnungen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "פרנק הוקיר במיוחד את מדליית ליביג.",
+   "source": "src7",
+   "quote": "die Liebig-Denkmünze des Vereins Deutscher Chemiker stets besonders hoch geschätzt.",
+   "locator": "obituary, honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "פרנק מת ב-30 במאי 1916 בשרלוטנבורג, היום בברלין.",
+   "source": "src3",
+   "quote": "Adolph Frank died on May 30, 1916, in Charlottenburg (in today's Berlin).",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "תהליך הבר-בוש היעיל יותר דחק ברובו את השיטה בייצור אמוניה.",
+   "source": "src3",
+   "quote": "It was rendered mostly obsolete for the production of ammonia a decade later by the more efficient Haber-Bosch process.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "קארו עזב את גרמניה ב-1933, אחרי עליית הנאצים.",
+   "source": "src14",
+   "quote": "After the National Socialists seized power, Caro left Germany in 1933,",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "סידן ציאנמיד עדיין נמכר מהאתר בטרוסטברג.",
+   "source": "src12",
+   "quote": "Today, calcium cyanamide is available on the market from the Trostberg site in two forms",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "אתר כימיה מייחס לפרנק את ייסוד המפעל הראשון למלחי אשלגן בגרמניה.",
+   "source": "src3",
+   "quote": "Frank saw the potential for agricultural use and was responsible for founding the first potassium salt plant in Germany.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "מפעל אחר הפיק אשלגן כלורי כבר בספטמבר 1861.",
+   "source": "src7",
+   "quote": "sind dort schon im September 1861 50 dz Chlorkalium von 80% KCl-Gehalt hergestellt worden",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "פרנק ייצא מלחי אשלג לארצות הברית בהיקף גדול.",
+   "source": "src1",
+   "quote": "exportierte Kalisalze in großem Umfange nach den Vereinigten Staaten",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "פרנק מעולם לא עבד בקנה מידה גדול בשיטה שרשם כפטנט.",
+   "source": "src7",
+   "quote": "hat Frank jedoch nie im Großen gearbeitet",
+   "locator": "p. 374",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "לפי הביוגרפיה הלאומית, חברת ציאניד נוסדה כבר ב-1898.",
+   "source": "src1",
+   "quote": "Schon 1898 hatte F. zur Ausnutzung seiner zahlreichen Patente zusammen mit Siemens",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "פריץ רותה הצטרף אליהם ב-1897.",
+   "source": "src10",
+   "quote": "They were joined by Fritz Rothe in 1897",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "רותה פיתח ב-1898 תהליך המבוסס על סידן קרביד.",
+   "source": "src10",
+   "quote": "Rothe developed a process in 1898 on the basis of the cheaper calcium carbide",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "אלברט פרנק והרמן פרוידנברג הציעו ב-1901 להשתמש בסידן ציאנמיד כדשן.",
+   "source": "src14",
+   "quote": "In 1901 Albert Frank, son of Adolph Frank, and Dr. Hermann Freudenberg proposed calcium cyanamide as a fertilizer",
+   "locator": "text",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "הביוגרפיה הלאומית הגרמנית (NDB), הערך אדולף פרנק",
+   "url": "https://www.deutsche-biographie.de/sfz16831.html",
+   "kind": "encyclopedia",
+   "date": "1961"
+  },
+  {
+   "id": "src2",
+   "label": "אנציקלופדיה של המזרח התיכון וצפון אפריקה, הערך תעשיית האשלג",
+   "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/potash-industry",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "כמיסטרי ויוז, חידון נחש את הכימאי: אדולף פרנק",
+   "url": "https://www.chemistryviews.org/?p=39647",
+   "kind": "academic"
+  },
+  {
+   "id": "src4",
+   "label": "קיי פלוס אס, ספר היובל של החברה, 1856 עד 2006 (פרסום החברה)",
+   "url": "https://media.k-plus-s.com/pdf/wachstum_erleben.pdf",
+   "kind": "company",
+   "date": "2006"
+  },
+  {
+   "id": "src5",
+   "label": "המוזיאון ההיסטורי הגרמני, מאמר על דשנים מינרליים, מאת אנדראס דורנהיים",
+   "url": "https://www.dhm.de/archiv/ausstellungen/gruenderzeit/exposes/Dornheim%20-%20Gruenderzeit%20-%20Hungerzeit.pdf",
+   "kind": "museum",
+   "date": "unknown (about 2007)"
+  },
+  {
+   "id": "src6",
+   "label": "כתב העת פרטילייזר ריסרץ', התפתחות תעשיית דשן האשלג, מאת ב' ק' דארסט",
+   "url": "https://link.springer.com/article/10.1007/BF01048861",
+   "kind": "academic",
+   "date": "1991"
+  },
+  {
+   "id": "src7",
+   "label": "כתב העת לכימיה שימושית, הספד על אדולף פרנק מאת ה' גרוסמן, סריקה באתר זנודו",
+   "url": "https://zenodo.org/record/1424476/files/article.pdf",
+   "kind": "academic",
+   "date": "1916-10-24"
+  },
+  {
+   "id": "src8",
+   "label": "אנציקלופדיה יודאיקה, הערך מלאכות ותעשיות כימיות",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/chemical-crafts-and-industries",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src9",
+   "label": "קיי פלוס אס, ספר היובל של החברה, פרק 2 (פרסום החברה)",
+   "url": "https://media.k-plus-s.com/pdf/wachstum_erleben_kapitel_2.pdf",
+   "kind": "company",
+   "date": "2006"
+  },
+  {
+   "id": "src10",
+   "label": "שפרינגר, הספר ליצור אמוניה, פרק על סינתזת האמוניה בתחילת המאה ה-20",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-85532-1_9",
+   "kind": "academic",
+   "date": "2022"
+  },
+  {
+   "id": "src11",
+   "label": "הביוגרפיה הלאומית הגרמנית (NDB), הערך ניקודם קארו",
+   "url": "https://www.deutsche-biographie.de/sfz7939.html",
+   "kind": "encyclopedia",
+   "date": "1957"
+  },
+  {
+   "id": "src12",
+   "label": "אבוניק, דף החברה על סידן ציאנמיד",
+   "url": "https://history.evonik.com/en/predecessor-companies/skw-trostberg/calcium-cyanamide",
+   "kind": "company"
+  },
+  {
+   "id": "src13",
+   "label": "השנתון להיסטוריה כלכלית, אנרגיה למלחמה, מאת סנדרו פהר",
+   "url": "https://doc.rero.ch/record/324918/files/jbwg-2015-0019.pdf",
+   "kind": "academic",
+   "date": "2015"
+  },
+  {
+   "id": "src14",
+   "label": "אבוניק, דף החברה על ניקודם קארו",
+   "url": "https://history.evonik.com/en/predecessor-companies/skw-trostberg/caro-nikodem",
+   "kind": "company"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 85,
+   "w1_fixed": 9
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 9,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "adolph-frank-potash-fertilizer-stassfurt",
+  "lead_id": "L0465",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "† (gestorben) 30.5.1916 Berlin-Charlottenburg. (israelitisch)",
+   "url": "https://www.deutsche-biographie.de/sfz16831.html"
+  }
+ }
+}

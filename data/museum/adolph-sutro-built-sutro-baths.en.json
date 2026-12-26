@@ -152,7 +152,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -194,7 +198,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -256,7 +262,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -380,7 +393,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -441,7 +455,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4"
    ]
   },
   {
@@ -504,7 +520,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -667,7 +687,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m9",
+    "m10",
+    "m14"
    ]
   },
   {
@@ -710,7 +733,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m20",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1711,6 +1738,354 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sutrobaths-1894-lookingnorth.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sutrobaths-1894-lookingnorth.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "date": "1894-06-08",
+   "width": 8968,
+   "height": 5416,
+   "caption": "Interior of the Sutro Baths looking north, 8 June 1894"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20%281895%29%20%2814578578327%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_(1895)_(14578578327).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holmes, Eugenia Kellogg, Mrs. [from old catalog]",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1895",
+   "width": 3216,
+   "height": 1848,
+   "caption": "Exterior of the Sutro Baths and the new Cliff House, an illustration from an 1895 book"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20Taber%20Portrait%201886.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_Taber_Portrait_1886.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "I. W. Taber",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1886",
+   "width": 2785,
+   "height": 3000,
+   "caption": "Portrait of Adolph Sutro by I. W. Taber, 1886"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20by%20Brady.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_by_Brady.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mathew Benjamin Brady / Levin Corbin Handy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1865",
+   "width": 2912,
+   "height": 4168,
+   "caption": "Adolph Sutro, photographed by the Brady studio between 1865 and 1880"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%2C%20his%20brother%2C%20and%20cousins%20Slide%203%20Crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro,_his_brother,_and_cousins_Slide_3_Crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 4949,
+   "height": 3654,
+   "caption": "Adolph Sutro, his brother and his cousins"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Profile%20portrait%20of%20Adolph%20Sutro.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Profile_portrait_of_Adolph_Sutro.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 664,
+   "height": 1065,
+   "caption": "Profile portrait of Adolph Sutro"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1899",
+   "width": 713,
+   "height": 1150,
+   "caption": "Portrait of Adolph Sutro, taken before 1899"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20in%20his%20library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_in_his_library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hamilton Henry Dobbin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1890",
+   "width": 4726,
+   "height": 4218,
+   "caption": "Adolph Sutro in his library, around 1890"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Campaign%20Advertisement%20for%20Adolph%20Sutro%2C%20San%20Francisco%20Mayoral%20Candidate%2C%201894.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Campaign_Advertisement_for_Adolph_Sutro,_San_Francisco_Mayoral_Candidate,_1894.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jos. Winterburn Co. Print, 417 Clay Street",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1894",
+   "width": 1502,
+   "height": 829,
+   "caption": "Campaign card for Adolph Sutro as candidate for mayor of San Francisco, 1894"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pizness%20Vos%20Pizness%20You%20Know%2C%20Wasp%20Caricature%20of%20Adolph%20Sutro%2C%201895.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pizness_Vos_Pizness_You_Know,_Wasp_Caricature_of_Adolph_Sutro,_1895.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Wasp",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1895-06-01",
+   "width": 4875,
+   "height": 3339,
+   "caption": "Caricature of Adolph Sutro in the satirical weekly The Wasp, 1895"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Sutro%20of%20San%20Francisco%20and%20Mayor%20Davie%20of%20Oakland%20comparing%20notes%20%281896%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Sutro_of_San_Francisco_and_Mayor_Davie_of_Oakland_comparing_notes_(1896).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "San Francisco Call artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1896-01-10",
+   "width": 822,
+   "height": 714,
+   "caption": "Mayor Sutro of San Francisco and Mayor Davie of Oakland comparing notes, 1896"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%2C%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro,_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1913",
+   "width": 1857,
+   "height": 2481,
+   "caption": "Portrait of Adolph Sutro, published in 1913"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20HOUSE%20AND%20FRAME%20TERRACE%20-%20Adolph%20Sutro%20House%2C%20Point%20Lobos%20and%20Forty-Eighth%20Avenue%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20CA%20HABS%20CAL%2C38-SANFRA%2C31-2%20Trim.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_HOUSE_AND_FRAME_TERRACE_-_Adolph_Sutro_House,_Point_Lobos_and_Forty-Eighth_Avenue,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,31-2_Trim.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/pictures/item/ca0729.photos.016764p",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1933",
+   "width": 3695,
+   "height": 2232,
+   "caption": "Adolph Sutro House and its frame terrace, Historic American Buildings Survey"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20CA%20-%20Parapet%2C%20Sutro%20Heights%20%28NBY%20431679%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_CA_-_Parapet,_Sutro_Heights_(NBY_431679).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 825,
+   "height": 521,
+   "caption": "Postcard of people gathered near the parapet at Sutro Heights"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20%281895%29%20%2814578391159%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_(1895)_(14578391159).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1895",
+   "width": 3168,
+   "height": 1436,
+   "caption": "A garden with flower beds and statues, from the 1895 book Adolph Sutro"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20%281895%29%20%2814578389689%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_(1895)_(14578389689).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1895",
+   "width": 2448,
+   "height": 2080,
+   "caption": "An arched gate with lion statues, from the 1895 book Adolph Sutro"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sutro%20Heights%20Park%20lions%2C%20San%20Francisco%20%28June%202013%29%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sutro_Heights_Park_lions,_San_Francisco_(June_2013)_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JCruzTheTruth",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-06-15",
+   "width": 4320,
+   "height": 2432,
+   "caption": "Lion sculptures at the entrance of Sutro Heights Park, 2013"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%20the%20Huntress%20statue%2C%20Sutro%20Heights%20Park%2C%20San%20Francisco%20%28June%202013%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diana_the_Huntress_statue,_Sutro_Heights_Park,_San_Francisco_(June_2013).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JCruzTheTruth",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-06-15",
+   "width": 4320,
+   "height": 2432,
+   "caption": "Diana the Huntress statue in Sutro Heights Park, 2013"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Sutro%20memorial%2C%20view%202%20-%20San%20Francisco%20City%20Hall%20-%20San%20Francisco%2C%20CA%20-%20DSC02751.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Sutro_memorial,_view_2_-_San_Francisco_City_Hall_-_San_Francisco,_CA_-_DSC02751.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-05-14",
+   "width": 3648,
+   "height": 5472,
+   "caption": "Adolph Sutro memorial in San Francisco City Hall, 2015"
   }
  ],
  "check": {

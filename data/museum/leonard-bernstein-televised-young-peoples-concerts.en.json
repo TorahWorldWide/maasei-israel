@@ -141,7 +141,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -196,7 +198,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7",
+    "m10",
+    "m11"
    ]
   },
   {
@@ -297,7 +302,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m8",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -359,7 +368,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -495,7 +506,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -571,7 +584,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -620,7 +635,11 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -678,7 +697,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m19",
+    "m20",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1658,6 +1682,353 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernstein%20with%20TV%20Camera.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bernstein_with_TV_Camera.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Bial",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "1958",
+   "width": 1800,
+   "height": 1417,
+   "caption": "Bernstein with a TV camera and Philharmonic players rehearsing for a broadcast, c. 1958."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20NYWTS%201955.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_NYWTS_1955.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Al Ravenna, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1955",
+   "width": 3331,
+   "height": 2778,
+   "caption": "Leonard Bernstein at the piano, writing notes on a musical score, 1955."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20-%201950s.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_-_1950s.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1950",
+   "width": 538,
+   "height": 700,
+   "caption": "Publicity photo of Leonard Bernstein, 1950s."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20in%20his%20apartment%2C%20New%20York%2C%20N.Y.%2C%20between%201946%20and%201948%20%28William%20P.%20Gottlieb%2000671%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_in_his_apartment,_New_York,_N.Y.,_between_1946_and_1948_(William_P._Gottlieb_00671).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William P. Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 1024,
+   "height": 1345,
+   "caption": "Leonard Bernstein at the piano in his New York apartment, between 1946 and 1948."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1943%20Nov%2014%20NYPhil%20Bernstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1943_Nov_14_NYPhil_Bernstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Philharmonic-Symphony Society of New York",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1943-11-14",
+   "width": 440,
+   "height": 718,
+   "caption": "New York Philharmonic program for Bernstein's concert at Carnegie Hall, 14 November 1943."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard-Bernstein-1959.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard-Bernstein-1959.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pertti Jenytin / Lehtikuva",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1959",
+   "width": 529,
+   "height": 540,
+   "caption": "Leonard Bernstein during his visit to Finland, 1959."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20and%20Benny%20Goodman%20in%20rehearsal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_and_Benny_Goodman_in_rehearsal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William P. Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1940",
+   "width": 2393,
+   "height": 1922,
+   "caption": "Leonard Bernstein and Benny Goodman in rehearsal, 1940s."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20NYWTS%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_NYWTS_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Palumbo, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1945",
+   "width": 2160,
+   "height": 2702,
+   "caption": "Leonard Bernstein, music director of the New York City Symphony, 1945."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernstein%2C%20Leonard%20%281918-1990%29%20-%201944%20-%20foto%20van%20Vechten2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bernstein,_Leonard_(1918-1990)_-_1944_-_foto_van_Vechten2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 346,
+   "height": 498,
+   "caption": "Leonard Bernstein in 1944, photographed by Carl Van Vechten."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%2C%201953%20-%20collezione%20Tino%20Barindelli.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein,_1953_-_collezione_Tino_Barindelli.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1953",
+   "width": 4446,
+   "height": 6970,
+   "caption": "Portrait of Leonard Bernstein inscribed to Tino Barindelli, 1953."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20and%20Felicia%20Bernstein%20leaving%20for%20Israel%2C%201957%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_and_Felicia_Bernstein_leaving_for_Israel,_1957_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "1957",
+   "width": 2932,
+   "height": 3801,
+   "caption": "Leonard and Felicia Bernstein leaving for Israel, 1957."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Concerto%20no.%204%2C%20in%20G%20major%2C%20for%20piano%20and%20orchestra%2C%20op.%2058%20%28Gould%20and%20Bernstein%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_no._4,_in_G_major,_for_piano_and_orchestra,_op._58_(Gould_and_Bernstein).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Avedon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1961",
+   "width": 3720,
+   "height": 3643,
+   "caption": "Record cover: Glenn Gould and Leonard Bernstein with the New York Philharmonic, 1961."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20in%20een%20ontspannen%20pose%2C%20Bestanddeelnr%20921-6976.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_in_een_ontspannen_pose,_Bestanddeelnr_921-6976.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1968-09-20",
+   "width": 2407,
+   "height": 3658,
+   "caption": "Leonard Bernstein in a relaxed pose in Amsterdam, 20 September 1968."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%201971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_1971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marion S. Trikosko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1971-09-01",
+   "width": 2475,
+   "height": 3743,
+   "caption": "Leonard Bernstein in rehearsal of his Mass, 1971."
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20Allan%20Warren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_Allan_Warren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan warren",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1973",
+   "width": 3108,
+   "height": 3972,
+   "caption": "Leonard Bernstein conducting at the Albert Hall, 1973."
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schell%20and%20Bernstein-83-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schell_and_Bernstein-83-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1983",
+   "width": 1351,
+   "height": 941,
+   "caption": "Bernstein and Maximilian Schell in a publicity photo for TV series Bernstein/Beethoven, 1983."
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20by%20Jack%20Mitchell%20%28high%20quality%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack Mitchell",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1977-12-01",
+   "width": 2544,
+   "height": 3200,
+   "caption": "Leonard Bernstein, photographed by Jack Mitchell, 1977."
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985-9-3%20Leonard%20BernsteinImg%E3%80%81Israel%20Philharmonic%20Orchestra%20in%20Osaka%20Festival%20Hall%2C%20Mahler%20Symphony%20No.%209%20in%20D%20major%20861%E2%98%86%E5%BD%A1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1985-9-3_Leonard_BernsteinImg%E3%80%81Israel_Philharmonic_Orchestra_in_Osaka_Festival_Hall,_Mahler_Symphony_No._9_in_D_major_861%E2%98%86%E5%BD%A1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "松岡明芳",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1985-09-03",
+   "width": 3507,
+   "height": 2325,
+   "caption": "Leonard Bernstein conducting the Israel Philharmonic in Osaka, 3 September 1985."
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20Grave%2C%20Sunset%2C%20Green-Wood%20Cemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_Grave,_Sunset,_Green-Wood_Cemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tony",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009",
+   "width": 2543,
+   "height": 3542,
+   "caption": "Grave of Leonard Bernstein in Green-Wood Cemetery, Brooklyn, 2009."
   }
  ],
  "check": {

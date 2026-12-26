@@ -138,7 +138,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -196,7 +200,10 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m6",
+    "m19",
+    "m20"
    ]
   },
   {
@@ -332,7 +339,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s5",
@@ -404,7 +413,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -524,7 +536,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -683,7 +698,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m23",
+    "m24",
+    "m25"
+   ]
   }
  ],
  "disagreements": [
@@ -1615,6 +1642,414 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20von%20Angeli%20Portrait%20of%20Albert%20Ballin%201906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_von_Angeli_Portrait_of_Albert_Ballin_1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinrich von Angeli",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 3963,
+   "height": 4980,
+   "caption": "דיוקן של אלברט באלין בשמן על בד, מאת היינריך פון אנג'לי, 1906"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Veddel-Auswandererhallen%20um%201900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Veddel-Auswandererhallen_um_1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 1200,
+   "height": 838,
+   "caption": "בניין הקבלה של אולמות המהגרים של הפאג על האי פדל בהמבורג, בערך 1900"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Ballin%20LCCN2014701035.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Ballin_LCCN2014701035.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1915",
+   "width": 4160,
+   "height": 5741,
+   "caption": "אלברט באלין, תצלום משנת 1915"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-08788%2C%20Hamburg%2C%20Deutsch-russische%20Auswanderer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-08788,_Hamburg,_Deutsch-russische_Auswanderer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1929",
+   "width": 800,
+   "height": 566,
+   "caption": "מהגרים גרמנים מרוסיה מול בית המהגרים של הפאג בהמבורג, נובמבר 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BallinStadt%20in%20Hamburg-Veddel%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BallinStadt_in_Hamburg-Veddel_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claus-Joachim Dickow",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-20",
+   "width": 1280,
+   "height": 960,
+   "caption": "מפת באלינשטאדט על האי פדל, צולמה בשנת 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BallinStadt%20in%20Hamburg-Veddel%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BallinStadt_in_Hamburg-Veddel_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claus-Joachim Dickow",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-20",
+   "width": 1280,
+   "height": 960,
+   "caption": "באלינשטאדט על האי פדל, שמזכירה את אולמות המהגרים של הפאג, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%2C%20BallinStadt%20museum%202015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 4152,
+   "height": 2896,
+   "caption": "בניין מוזיאון באלינשטאדט בהמבורג, 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BallinStadt%20Hamburg%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BallinStadt_Hamburg_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GeorgHH",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007",
+   "width": 1600,
+   "height": 1200,
+   "caption": "אולמות המהגרים של באלינשטאדט בפדל שבהמבורג, מאי 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BallinStadt%20in%20Hamburg-Veddel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BallinStadt_in_Hamburg-Veddel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claus-Joachim Dickow",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-20",
+   "width": 1280,
+   "height": 960,
+   "caption": "ביתן של באלינשטאדט על האי פדל, זכר לאולמות המהגרים של הפאג, 2008"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%2C%20BallinStadt%20museum%202015d.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015d.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 4248,
+   "height": 3032,
+   "caption": "מיטות קומתיים בחדר במוזיאון באלינשטאדט בהמבורג, 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%2C%20BallinStadt%20museum%202015b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 4232,
+   "height": 3028,
+   "caption": "בתוך מוזיאון באלינשטאדט בהמבורג, חדר עם דלפק עץ, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%2C%20BallinStadt%20museum%202015a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 4220,
+   "height": 2960,
+   "caption": "אולם הכניסה של מוזיאון באלינשטאדט בהמבורג, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%2C%20BallinStadt%20museum%202015i.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015i.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 4284,
+   "height": 3056,
+   "caption": "תצוגה עם מזוודות בתוך מוזיאון באלינשטאדט בהמבורג, 2015"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BS-Haus%201%20B%C3%BCro%20Ballin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BS-Haus_1_B%C3%BCro_Ballin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Enter",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2018-06-15",
+   "width": 5472,
+   "height": 3648,
+   "caption": "חדר במוזיאון באלינשטאדט ובו פריטים מהמשרד של אלברט באלין, 2018"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BallinStadt%20Hamburg%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BallinStadt_Hamburg_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GeorgHH",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007",
+   "width": 1600,
+   "height": 1200,
+   "caption": "רציף הסירות של באלינשטאדט בנמל המכס מיגנבורג בהמבורג, 2007"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Ballin%201891%2C%20von%20C.W.%20Allers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Ballin_1891,_von_C.W._Allers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Wilhelm Allers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1891-01-27",
+   "width": 2180,
+   "height": 2813,
+   "caption": "רישום של אלברט באלין מאת כ. ו. אלרס, על סיפון אוגוסטה ויקטוריה, 1891"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiegand-und-Ballin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wiegand-und-Ballin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 1644,
+   "height": 1162,
+   "caption": "היינריך ויגנד משמאל ואלברט באלין מימין, בהפלגה לניו יורק, 1902"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Ballin%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Ballin_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918",
+   "width": 1680,
+   "height": 2341,
+   "caption": "תצלום דיוקן של אלברט באלין"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Ballin%20%281857%E2%80%931918%29%201917.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Ballin_(1857%E2%80%931918)_1917.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author (The photographer is unknown and not mentioned in the source.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1917",
+   "width": 1134,
+   "height": 1581,
+   "caption": "אלברט באלין יושב, תצלום מלפני אוגוסט 1917"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg%20-%20Hapag-Lloyd-Geb%C3%A4ude%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg_-_Hapag-Lloyd-Geb%C3%A4ude_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Llez",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-08-21",
+   "width": 6000,
+   "height": 2105,
+   "caption": "מטה חברת הפאג לויד ברחוב באלינדאם 25 בהמבורג"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Ballin%20%28timbre%20RFA%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Ballin_(timbre_RFA).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutsche Bundespost",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1957",
+   "width": 555,
+   "height": 666,
+   "caption": "בול של גרמניה המערבית לכבוד אלברט באלין, הונפק ב 15 באוגוסט 1957"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Albert%20Ballin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Albert_Ballin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernhard Diener",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-25",
+   "width": 3024,
+   "height": 4032,
+   "caption": "קברו של אלברט באלין, צולם בשנת 2020"
   }
  ],
  "check": {

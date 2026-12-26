@@ -154,7 +154,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -211,7 +214,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -354,7 +359,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -449,7 +456,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m7",
+    "m8"
    ]
   },
   {
@@ -495,7 +505,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -557,7 +570,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -668,7 +683,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
    ]
   },
   {
@@ -740,7 +759,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1746,6 +1770,341 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund%20Freud%2C%20by%20Max%20Halberstadt%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Halberstadt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1921",
+   "width": 1647,
+   "height": 2240,
+   "caption": "דיוקן מצולם של זיגמונד פרויד מאת מקס הלברשטדט, בערך 1921"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AmaliaFreud.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AmaliaFreud.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1872",
+   "width": 3012,
+   "height": 4294,
+   "caption": "זיגמונד פרויד עם אמו אמליה, 1872"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pribor%20-%20Birthplace%20of%20Sigmund%20Freud.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pribor_-_Birthplace_of_Sigmund_Freud.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michal Novak",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007-08-01",
+   "width": 2048,
+   "height": 1536,
+   "caption": "בית הולדתו של זיגמונד פרויד בפרשיבור שבצ'כיה, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pappenheim%201882.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pappenheim_1882.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1882",
+   "width": 546,
+   "height": 1028,
+   "caption": "ברטה פפנהיים בגיל 22, בשנת 1882, מארכיון סנטוריום בלוויו"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freud%27s%20couch%20-%20geograph.org.uk%20-%208063268.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freud%27s_couch_-_geograph.org.uk_-_8063268.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "A J Paxton",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2024-08-24",
+   "width": 3000,
+   "height": 3000,
+   "caption": "הספה של פרויד, צולמה בשנת 2024"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Study%20with%20the%20couch%2C%20Freud%20Museum%20London%2C%2018M0138.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Study_with_the_couch,_Freud_Museum_London,_18M0138.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zde",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-03-25",
+   "width": 2582,
+   "height": 1721,
+   "caption": "חדר העבודה עם הספה והשולחן של פרויד במוזיאון פרויד בלונדון, 2018"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freud%20Museum%20%28Couch%20and%20Office%29%20in%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freud_Museum_(Couch_and_Office)_in_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcelo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2024-05-29",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הספה וחדר העבודה של פרויד במוזיאון שלו בהמפסטד שבלונדון, 2024"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freud%20and%20other%20psychoanalysts%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freud_and_other_psychoanalysts_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Becker & Maass / Marie Boehm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1922",
+   "width": 640,
+   "height": 459,
+   "caption": "פרויד יושב עם פרנצי וזקס, ומאחור רנק, אברהם, איטינגון וג'ונס, 1922"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freuds%20Wartezimmer%20in%20der%20Berggasse%2019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freuds_Wartezimmer_in_der_Berggasse_19.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Siesta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-31",
+   "width": 4160,
+   "height": 2336,
+   "caption": "חדר ההמתנה של פרויד בברגגאסה 19 בווינה, 2016"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hall%20Freud%20Jung%20in%20front%20of%20Clark.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hall_Freud_Jung_in_front_of_Clark.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 650,
+   "height": 586,
+   "caption": "פרויד, הול ויונג עם עמיתים מול אוניברסיטת קלארק"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freudsdoor.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freudsdoor.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Motmit at English Wikipedia ( Original text: Motmit ( talk ) )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 768,
+   "height": 1024,
+   "caption": "הכניסה לחדר הטיפולים של פרויד, ברגגאסה, וינה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien%20-%20Wohnhaus%20Sigmund%20Freuds.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien_-_Wohnhaus_Sigmund_Freuds.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.Stadler/Bwag",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-07-19",
+   "width": 4300,
+   "height": 3000,
+   "caption": "ביתו של זיגמונד פרויד בווינה, 2021"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund%20Freud%20Museum%20entrance.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud_Museum_entrance.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robot8A",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-03-27",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הכניסה למוזיאון זיגמונד פרויד בווינה, מרץ 2021"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freud%20Museum%20London%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freud_Museum_London_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rup11",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-04-18",
+   "width": 4416,
+   "height": 3312,
+   "caption": "מוזיאון פרויד בלונדון, מבט מהרחוב, 2010"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund%20Freud%20%284625084022%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud_(4625084022).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Simon Harriyott from Uckfield, England",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-05-20",
+   "width": 2295,
+   "height": 1723,
+   "caption": "שלט כחול של אינגליש הריטג' לזכר זיגמונד פרויד"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund%20Freud%20statue%2C%20London%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud_statue,_London_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-04-25",
+   "width": 2592,
+   "height": 3888,
+   "caption": "פסל של זיגמונד פרויד בלונדון, 2010"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ausstellung%20im%20Sigmund%20Freud%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ausstellung_im_Sigmund_Freud_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Siesta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-31",
+   "width": 4160,
+   "height": 2336,
+   "caption": "תערוכה במוזיאון זיגמונד פרויד, ברגגאסה 19, וינה, 2016"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freud%27s%20ashes%20in%20Golder%27s%20Green%20Columbarium.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freud%27s_ashes_in_Golder%27s_Green_Columbarium.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephencdickson",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-16",
+   "width": 2056,
+   "height": 3088,
+   "caption": "הכד עם אפרו של זיגמונד פרויד במשרפת גולדרס גרין, 2013"
   }
  ],
  "check": {

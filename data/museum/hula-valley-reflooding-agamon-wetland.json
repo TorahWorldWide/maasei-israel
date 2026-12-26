@@ -150,7 +150,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -226,7 +235,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s3",
@@ -391,7 +402,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -577,7 +595,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -639,7 +660,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4",
+    "m5"
    ]
   },
   {
@@ -1728,6 +1752,378 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Agamon%20Hula.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_of_Agamon_Hula.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jotpe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-21",
+   "width": 4608,
+   "height": 3072,
+   "caption": "מבט על אגמון החולה מתצפית האגמון, 2014"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%96%D7%A8%D7%99%D7%97%D7%94%20%D7%91%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%97%D7%95%D7%9C%D7%94%20%D7%91%D7%96%D7%9E%D7%9F%20%D7%A0%D7%93%D7%99%D7%93%D7%AA%20%D7%94%D7%A2%D7%92%D7%95%D7%A8%D7%99%D7%9D.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%96%D7%A8%D7%99%D7%97%D7%94_%D7%91%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%97%D7%95%D7%9C%D7%94_%D7%91%D7%96%D7%9E%D7%9F_%D7%A0%D7%93%D7%99%D7%93%D7%AA_%D7%94%D7%A2%D7%92%D7%95%D7%A8%D7%99%D7%9D.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tomere",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-25",
+   "width": 5760,
+   "height": 3840,
+   "caption": "זריחה באגמון החולה בזמן נדידת העגורים, 2015"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cranes-lots.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cranes-lots.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JulianAlper",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-11-02",
+   "width": 6000,
+   "height": 4000,
+   "caption": "להקה גדולה של עגורים בעמק החולה, 2022"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1864%20%D7%A2%D7%92%D7%95%D7%A8%D7%99%D7%9D%20%D7%91%D7%96%D7%9E%D7%9F%20%D7%94%D7%90%D7%9B%D7%9C%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1864_%D7%A2%D7%92%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%96%D7%9E%D7%9F_%D7%94%D7%90%D7%9B%D7%9C%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "טלי אראל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 4691,
+   "height": 3127,
+   "caption": "עגורים בזמן האכלה באגמון החולה, 2016"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1980%20%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1980_%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "טלי אראל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 4449,
+   "height": 2966,
+   "caption": "אגמון החולה, 2016"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988%20%D7%9E%D7%91%D7%98%20%D7%A6%D7%A4%D7%95%D7%A0%D7%94%20%D7%9E%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1988_%D7%9E%D7%91%D7%98_%D7%A6%D7%A4%D7%95%D7%A0%D7%94_%D7%9E%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "טלי אראל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 4752,
+   "height": 3168,
+   "caption": "מבט צפונה מאגמון החולה, 2016"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2013%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%94%D7%97%D7%95%D7%9C%D7%94_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Iditmiyara",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-12-24",
+   "width": 3013,
+   "height": 2017,
+   "caption": "אגמון החולה והחרמון המושלג, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2013%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%94%D7%97%D7%95%D7%9C%D7%94_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Iditmiyara",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-12-24",
+   "width": 3760,
+   "height": 2517,
+   "caption": "מים ועצים באגמון החולה, 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1931%20%D7%90%D7%92%D7%9E%D7%95%D7%9F%20%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1931_%D7%90%D7%92%D7%9E%D7%95%D7%9F_%D7%94%D7%97%D7%95%D7%9C%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "טלי אראל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 3168,
+   "height": 4752,
+   "caption": "תעלת מים באגמון החולה, 2016"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011%20%D7%A9%D7%99%D7%98%20%D7%91%D7%90%D7%97%D7%AA%20%D7%94%D7%A9%D7%9C%D7%95%D7%97%D7%95%D7%AA%20%D7%A9%D7%9C%20%D7%94%D7%90%D7%92%D7%9E%D7%95%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2011_%D7%A9%D7%99%D7%98_%D7%91%D7%90%D7%97%D7%AA_%D7%94%D7%A9%D7%9C%D7%95%D7%97%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%90%D7%92%D7%9E%D7%95%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "טלי אראל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-13",
+   "width": 4752,
+   "height": 3168,
+   "caption": "ציפורים באחת השלוחות של אגמון החולה, 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10%20Black%20Kites%20over%20Naftali%20Mountains.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10_Black_Kites_over_Naftali_Mountains.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jotpe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-21",
+   "width": 4608,
+   "height": 3072,
+   "caption": "דיות שחורות מעל הרי נפתלי ועמק החולה ברקע, 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hula%20Valley.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hula_Valley.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mikenorton",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-12-03",
+   "width": 998,
+   "height": 1083,
+   "caption": "מפה של עמק החולה, אגם החולה לשעבר והביצות סביבו"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hula%201930s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hula_1930s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 1024,
+   "height": 670,
+   "caption": "עמק החולה במבט מנבי יושע, שנות השלושים"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%97%D7%95%D7%9C%D7%94%20-%20%D7%94%D7%9E%D7%A2%D7%91%D7%A8%20%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%AA%20%D7%94%D7%97%D7%95%D7%9C%D7%94%20%D7%A2%22%D7%99%20%D7%A4%D7%A4%D7%99%D7%A8%D7%95%D7%A1-JNF036767.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%97%D7%95%D7%9C%D7%94_-_%D7%94%D7%9E%D7%A2%D7%91%D7%A8_%D7%91%D7%91%D7%99%D7%A6%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94_%D7%A2%22%D7%99_%D7%A4%D7%A4%D7%99%D7%A8%D7%95%D7%A1-JNF036767.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן-דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1926",
+   "width": 600,
+   "height": 426,
+   "caption": "מעבר בביצות החולה בין צמחי הפפירוס, 1926"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hooleh%20Huts%20v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hooleh_Huts_v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MacGregor, John (1869) The Rob Roy on The Jordan. A Canoe Cruise in Palestine, Egypt, and the Wates of Damascus John Murray 8th Edition 1904. The Rob Roy on the",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1869",
+   "width": 1187,
+   "height": 882,
+   "caption": "בקתות בחולה, תחריט מינואר 1869"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%99%D7%A1%D7%95%D7%93%20%D7%94%D7%9E%D7%A2%D7%9C%D7%94%20-%20%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%20%D7%91%D7%93%D7%95%D7%90%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%97%D7%95%D7%A3%20%D7%94%D7%90%D7%92%D7%9D%20%D7%9E%D7%99%20%D7%9E%D7%A8%D7%95%D7%9D-JNF024135.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%A1%D7%95%D7%93_%D7%94%D7%9E%D7%A2%D7%9C%D7%94_-_%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%91%D7%93%D7%95%D7%90%D7%99%D7%9D_%D7%A2%D7%9C_%D7%97%D7%95%D7%A3_%D7%94%D7%90%D7%92%D7%9D_%D7%9E%D7%99_%D7%9E%D7%A8%D7%95%D7%9D-JNF024135.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "שמואל יוסף שויג",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 600,
+   "height": 397,
+   "caption": "משפחת בדואים על חוף אגם מי מרום, ליד יסוד המעלה"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%93%D7%95%D7%90%D7%99%D7%9D%20%D7%9C%D7%99%D7%93%20%D7%A1%D7%95%D7%9B%D7%AA%20%D7%92%D7%95%D7%9E%D7%90%20%D7%91%D7%A2%D7%9E%D7%A7%20%D7%94%D7%97%D7%95%D7%9C%D7%94-JNF022405.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%93%D7%95%D7%90%D7%99%D7%9D_%D7%9C%D7%99%D7%93_%D7%A1%D7%95%D7%9B%D7%AA_%D7%92%D7%95%D7%9E%D7%90_%D7%91%D7%A2%D7%9E%D7%A7_%D7%94%D7%97%D7%95%D7%9C%D7%94-JNF022405.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ארכיון זאב וילנאי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 600,
+   "height": 532,
+   "caption": "בדואים ליד סוכת גומא בעמק החולה"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%93%D7%95%D7%90%D7%99%D7%AA%20%D7%90%D7%95%D7%A8%D7%92%D7%AA%20%D7%9E%D7%97%D7%A6%D7%9C%D7%AA%20%D7%91%D7%A2%D7%9E%D7%A7%20%D7%94%D7%97%D7%95%D7%9C%D7%94-JNF022420.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%93%D7%95%D7%90%D7%99%D7%AA_%D7%90%D7%95%D7%A8%D7%92%D7%AA_%D7%9E%D7%97%D7%A6%D7%9C%D7%AA_%D7%91%D7%A2%D7%9E%D7%A7_%D7%94%D7%97%D7%95%D7%9C%D7%94-JNF022420.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ארכיון זאב וילנאי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1925",
+   "width": 567,
+   "height": 571,
+   "caption": "אישה בדואית אורגת מחצלת בעמק החולה"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BUFFALOS%20SOAKING%20IN%20A%20MUD%20HOLE%20IN%20THE%20HULA%20VALLEY.%20%D7%AA%D7%90%D7%95%20%D7%9E%D7%A9%D7%AA%D7%9B%D7%A9%D7%9B%D7%99%D7%9D%20%D7%91%D7%91%D7%99%D7%A6%D7%AA%20%D7%94%D7%97%D7%95%D7%9C%D7%94.D828-050.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BUFFALOS_SOAKING_IN_A_MUD_HOLE_IN_THE_HULA_VALLEY._%D7%AA%D7%90%D7%95_%D7%9E%D7%A9%D7%AA%D7%9B%D7%A9%D7%9B%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%A6%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94.D828-050.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1946",
+   "width": 3066,
+   "height": 2052,
+   "caption": "תאואים משתכשכים בביצה בעמק החולה, 1946"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheat-haHula-ISRAEL2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wheat-haHula-ISRAEL2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Public domain Public domain false false I, the copyright holder of this work, release this work into the public domain . This applies worldwide. In some countri",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007-03-25",
+   "width": 2773,
+   "height": 2055,
+   "caption": "שדה חיטה בעמק החולה והחרמון ברקע, מרץ 2007"
   }
  ],
  "check": {

@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -246,7 +248,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -341,7 +347,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -401,7 +409,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -468,7 +479,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -548,7 +565,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +627,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1704,7 +1730,283 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthias%20Anthias%20%281785-1997%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anthias_Anthias_(1785-1997).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bloch, Marcus Elieser , 1723-1799 -- Author; Laveaux, J.-Charles (Jean-Charles), 1749-1827 -- unknown role.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1785",
+   "width": 760,
+   "height": 406,
+   "caption": "Plate of the fish Anthias, its engraving paid for by Sigmund Zois"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Eli%C3%A9zier%20Bloch.%20Stipple%20engraving%20by%20A.%20Tardieu%20after%20A%20Wellcome%20V0000596.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Eli%C3%A9zier_Bloch._Stipple_engraving_by_A._Tardieu_after_A_Wellcome_V0000596.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/57/14/cdb7c0a46a150dea7a23a5815b13.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0000596.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2242,
+   "height": 3237,
+   "caption": "Marc Eliezer Bloch, stipple engraving by A. Tardieu after A. Graff"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcus%20Elieser%20Bloch%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Elieser_Bloch_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jüdisches Museum Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2015-10-17",
+   "width": 3291,
+   "height": 2981,
+   "caption": "Portrait of Marcus Elieser Bloch, around 1780"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldfisch%20Bloch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldfisch_Bloch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Elieser Bloch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s8"
+   ],
+   "date": "1782",
+   "width": 819,
+   "height": 497,
+   "caption": "Etching of fantail goldfish from China in Bloch's book on foreign fishes, 1782"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giebel1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giebel1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Elieser Bloch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1782",
+   "width": 861,
+   "height": 484,
+   "caption": "Etching of Carassius gibelio in Bloch's book, 1782"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bloch%20-%20Exocoetus%20volitans.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bloch_-_Exocoetus_volitans.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Elieser Bloch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s8"
+   ],
+   "date": "2014-08-05",
+   "width": 700,
+   "height": 491,
+   "caption": "Flying gurnard, plate 351 of Bloch's natural history of fishes, copper engraving"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawken%27s%20Fish%20Drawing.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hawken%27s_Fish_Drawing.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Elieser Bloch (1723 - 1799)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1797",
+   "width": 600,
+   "height": 302,
+   "caption": "Hand-coloured fish plate by Marcus Elieser Bloch, 1797"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spicara%20maena%20-%20Bloch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spicara_maena_-_Bloch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Friedrich Hennig",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1791",
+   "width": 800,
+   "height": 503,
+   "caption": "Drawing of Spicara maena by J. F. Hennig for Bloch's book, 1791"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazza%20minuta%20Bloch%201795.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gazza_minuta_Bloch_1795.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. F. Hennig",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1795",
+   "width": 913,
+   "height": 597,
+   "caption": "Drawing of the little mackerel by J. F. Hennig, 1795"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthias%20johnii%20Bloch.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anthias_johnii_Bloch.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "J.F. Hennig, possibly from an original by an Indian artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1792",
+   "width": 2073,
+   "height": 1095,
+   "caption": "Lutjanus johnii from Bloch's work, drawn by J. F. Hennig in Copenhagen for Lorentz Spengler"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthias%20testudineus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anthias_testudineus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "D. Marcus Elieser Bloch",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1792",
+   "width": 1155,
+   "height": 774,
+   "caption": "Anthias testudineus in Bloch's book on foreign fishes, 1792"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaetodon%20chinensis%20BLOCH.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chaetodon_chinensis_BLOCH.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Elieser Bloch",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1790",
+   "width": 703,
+   "height": 375,
+   "caption": "Etching of Chaetodon chinensis in Bloch's book, Berlin, 1790"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aetobatus%20flagellum%20%28BLOCH%26SCHNEIDER%2C1801%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aetobatus_flagellum_(BLOCH%26SCHNEIDER,1801).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BLOCH, M.E. & SCHNEIDER, J.G. (1801)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2015-06-30",
+   "width": 450,
+   "height": 254,
+   "caption": "The ray Raja flagellum in the 1801 work of Bloch and Schneider"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcus%20Eliezer%20Bloch%2C%20fish%20classification.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcus_Eliezer_Bloch,_fish_classification.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Eliezer Bloch (1723—1799) — text Jacques de Sève (1742–1788) — painting",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1801",
+   "width": 2634,
+   "height": 2372,
+   "caption": "A page from an 1801 French edition of Bloch: weever, haddock and cod"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.E.%20Bloch%2C%20%22Abhandlung%20vonder%20Erzugung%20der%20Eingeweidewurmer%22%20Wellcome%20L0019873.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M.E._Bloch,_%22Abhandlung_vonder_Erzugung_der_Eingeweidewurmer%22_Wellcome_L0019873.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/95/25/eba5f11f458dd6f6f0c73caba1e8.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0019873.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1242,
+   "height": 1628,
+   "caption": "Plate III from Bloch's treatise on intestinal worms"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

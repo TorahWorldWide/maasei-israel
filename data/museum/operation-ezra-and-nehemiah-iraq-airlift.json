@@ -480,7 +480,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -710,7 +712,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1721,6 +1729,118 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Immigrants%201951.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Immigrants_1951.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1951-05-01",
+   "width": 3072,
+   "height": 2048,
+   "caption": "עולים יהודים מעיראק יוצאים משדה התעופה לוד, 1951"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20-year%20stamp%20for%20Operation%20Ezra%20and%20Nehemiah.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20-year_stamp_for_Operation_Ezra_and_Nehemiah.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1970",
+   "width": 320,
+   "height": 391,
+   "caption": "בול ישראלי לציון 20 שנה למבצע עזרא ונחמיה, 1970"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016.07.06%20Tel%20Aviv%20People%20and%20Places%2006706%20%2827705569434%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016.07.06_Tel_Aviv_People_and_Places_06706_(27705569434).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ted Eytan",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-07-06",
+   "width": 4240,
+   "height": 2400,
+   "caption": "מפת קיר של דרכי היציאה: בחמור, ברגל, במים דרך איראן ובמטוס"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Mosque%20of%20the%20Jews%27%20in%20Sulaymaniyah%20is%20a%20synagogue%20used%20as%20a%20mosque%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%27Mosque_of_the_Jews%27_in_Sulaymaniyah_is_a_synagogue_used_as_a_mosque_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Levi Clancy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-13",
+   "width": 4000,
+   "height": 6016,
+   "caption": "\"מסגד היהודים\" בסולימאניה, בית כנסת שמשמש מסגד מאז המבצע"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Mosque%20of%20the%20Jews%27%20in%20Sulaymaniyah%20is%20a%20synagogue%20used%20as%20a%20mosque%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%27Mosque_of_the_Jews%27_in_Sulaymaniyah_is_a_synagogue_used_as_a_mosque_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Levi Clancy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-13",
+   "width": 3600,
+   "height": 5415,
+   "caption": "שני קברים יהודיים מאחורי חומה בבית הכנסת לשעבר בסולימאניה, 2017"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Babylonian%20Jewry%20Heritage%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Babylonian_Jewry_Heritage_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ted Eytan",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-07-06",
+   "width": 3766,
+   "height": 2309,
+   "caption": "מרכז מורשת יהדות בבל, מוזיאון ליהודים שמוצאם בעיראק"
   }
  ],
  "check": {

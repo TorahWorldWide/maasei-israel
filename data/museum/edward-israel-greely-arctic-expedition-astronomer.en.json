@@ -225,7 +225,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -362,7 +366,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -437,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -707,7 +719,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1712,6 +1728,223 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwardisrael.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edwardisrael.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1881-01-01",
+   "width": 1125,
+   "height": 1447,
+   "caption": "Portrait of polar explorer Edward Israel."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Franklin%20Bay%20Expedition%20personnel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Franklin_Bay_Expedition_personnel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moses Parker Rice, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1881",
+   "width": 789,
+   "height": 477,
+   "caption": "Lady Franklin Bay Expedition members before embarking, 1881; a partly altered group portrait."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Franklin%20Bay%20expedition.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Franklin_Bay_expedition.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George W. Rice , photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1881",
+   "width": 5583,
+   "height": 4398,
+   "caption": "The steamer Proteus in the harbour at Qeqertarsuaq during the Lady Franklin Bay Expedition."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Franklin%20Bay%20Expedition%20members%20Sgt.%20Jewell%20and%20Eskimo%20Christansen%20starting%20from%20Ft.%20Conger%20to%20support%20Dr.%20Octave%20Pavy%2C%20March%2C%201882%20LCCN2006676072.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Franklin_Bay_Expedition_members_Sgt._Jewell_and_Eskimo_Christansen_starting_from_Ft._Conger_to_support_Dr._Octave_Pavy,_March,_1882_LCCN2006676072.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1882",
+   "width": 1024,
+   "height": 827,
+   "caption": "Sgt. Jewell and Christiansen set out from Fort Conger to support Dr. Octave Pavy, March 1882."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital%20Steward%20Henry%20Biederbick%20on%20ice%20during%20Lady%20Franklin%20Bay%20Expedition%2C%201882%20%2842300556312%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hospital_Steward_Henry_Biederbick_on_ice_during_Lady_Franklin_Bay_Expedition,_1882_(42300556312).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2018-05-25",
+   "width": 2405,
+   "height": 1742,
+   "caption": "Hospital Steward Henry Biederbick on the ice during the expedition, June 1882."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20standing%20in%20front%20of%20mountain%20during%20the%20Lady%20Franklin%20Bay%20Expedition%20LCCN2009634168.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_standing_in_front_of_mountain_during_the_Lady_Franklin_Bay_Expedition_LCCN2009634168.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rice, G. W. (George W.), photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1881",
+   "width": 5998,
+   "height": 4866,
+   "caption": "A man standing in front of a mountain during the Lady Franklin Bay Expedition."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Members%20of%20the%20Lady%20Franklin%20Bay%20Expedition%20LCCN2006676070.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Members_of_the_Lady_Franklin_Bay_Expedition_LCCN2006676070.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1881",
+   "width": 1024,
+   "height": 820,
+   "caption": "Members of the Lady Franklin Bay Expedition with sledges on the ice."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Report%20on%20the%20proceedings%20of%20the%20United%20States%20expedition%20to%20Lady%20Franklin%20Bay%2C%20Grinnell%20Land%20%28microform%29%20%281888%29%20%2820003951233%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Report_on_the_proceedings_of_the_United_States_expedition_to_Lady_Franklin_Bay,_Grinnell_Land_(microform)_(1888)_(20003951233).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greely, A. W. (Adolphus Washington), 1844-1935; servations",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1888",
+   "width": 3310,
+   "height": 2488,
+   "caption": "Chart of tide waves from Greely's 1888 report on the expedition."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Proteus%20of%20the%20Lady%20Franklin%20Bay%20Expedition.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Proteus_of_the_Lady_Franklin_Bay_Expedition.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NOAA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2005-03-10",
+   "width": 751,
+   "height": 800,
+   "caption": "The Proteus on the morning of 23 July, the day she was crushed that evening."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NH%2002145%20%2818902735569%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NH_02145_(18902735569).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2015-06-23",
+   "width": 5026,
+   "height": 3876,
+   "caption": "Relief ship USS Thetis in the ice off Greenland on 4 June 1884, with USS Bear astern."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thetis%2C%20Arctic%2C%20Aurora%2C%20and%20Bear%20of%20the%20Lady%20Franklin%20Bay%20Expedition.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thetis,_Arctic,_Aurora,_and_Bear_of_the_Lady_Franklin_Bay_Expedition.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NOAA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2005-03-03",
+   "width": 800,
+   "height": 548,
+   "caption": "The ships Thetis, Arctic, Aurora and Bear at the Duck Islands, 7 June."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greely%20relief%20expedition%20-%20labelled.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Greely_relief_expedition_-_labelled.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1884",
+   "width": 5304,
+   "height": 4380,
+   "caption": "The six survivors of the Greely expedition with their Navy rescuers at Upernavik, July 1884."
   }
  ],
  "check": {

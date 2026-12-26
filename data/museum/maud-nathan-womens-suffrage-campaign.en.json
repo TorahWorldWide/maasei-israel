@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -358,7 +360,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -486,7 +490,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -1591,7 +1598,62 @@
    "date": "1922"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maud%20Nathan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maud_Nathan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913",
+   "width": 404,
+   "height": 610,
+   "caption": "Maud Nathan, 1913."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/International%20Woman%20Suffrage%20Alliance%20board%2C%20Budapest%2C%201913.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:International_Woman_Suffrage_Alliance_board,_Budapest,_1913.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 950,
+   "height": 657,
+   "caption": "Board of the International Woman Suffrage Alliance at its congress in Budapest, 1913."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Presidential%20table%20during%20the%20Seventh%20congress%20of%20the%20International%20Woman%20Suffrage%20Alliance%20IWSA%20in%20Budapest%201913.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Presidential_table_during_the_Seventh_congress_of_the_International_Woman_Suffrage_Alliance_IWSA_in_Budapest_1913.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-06-26",
+   "width": 1130,
+   "height": 657,
+   "caption": "The presidential table at the world congress for women's suffrage in Budapest, 1913."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

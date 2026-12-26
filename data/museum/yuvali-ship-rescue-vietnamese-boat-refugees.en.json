@@ -429,7 +429,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3"
    ]
   },
   {
@@ -537,7 +539,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -632,7 +637,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -1622,6 +1629,99 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Vietnamese%20refugees%20happily%20waving%20to%20the%20welcoming%20crowd%20at%20Ben%20Gurion%20Airport.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Vietnamese_refugees_happily_waving_to_the_welcoming_crowd_at_Ben_Gurion_Airport.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Milner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1977-06-26",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Vietnamese refugees waving to the welcoming crowd at Ben Gurion Airport, June 1977."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20A%20VIETNAMESE%20YOUNGSTER%20WITH%20MAGEN%20DAVID%20ADOM%20%22TEMBEL%22%20HAT%20AT%20BEN%20GURION%20AIRPORT.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_A_VIETNAMESE_YOUNGSTER_WITH_MAGEN_DAVID_ADOM_%22TEMBEL%22_HAT_AT_BEN_GURION_AIRPORT.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Milner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1977-06-26",
+   "width": 2048,
+   "height": 3072,
+   "caption": "A Vietnamese youngster in a Magen David Adom \"tembel\" hat at Ben Gurion Airport, 1977."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy%20Carter%20and%20Rosalynn%20Carter%20welcome%20Menahem%20Begin%20and%20Mrs.%20Begin%20during%20an%20arrival%20ceremony%20for%20a%20state%20visit%20of...%20-%20NARA%20-%20175512.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jimmy_Carter_and_Rosalynn_Carter_welcome_Menahem_Begin_and_Mrs._Begin_during_an_arrival_ceremony_for_a_state_visit_of..._-_NARA_-_175512.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1977",
+   "width": 2020,
+   "height": 2962,
+   "caption": "Jimmy and Rosalynn Carter welcome Menachem Begin and his wife at an arrival ceremony, 1977."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israeli%20Prime%20Minister%20Menahem%20Begin%20and%20Jimmy%20Carter%20-%20NARA%20-%20175513.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israeli_Prime_Minister_Menahem_Begin_and_Jimmy_Carter_-_NARA_-_175513.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1977",
+   "width": 2060,
+   "height": 3000,
+   "caption": "Israeli Prime Minister Menachem Begin and President Jimmy Carter, July 19, 1977."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20A%20Vietnamese%20boy%20in%20Wizo%20kindergarten%20in%20Afula.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_A_Vietnamese_boy_in_Wizo_kindergarten_in_Afula.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1979-02-04",
+   "width": 3072,
+   "height": 2048,
+   "caption": "A Vietnamese boy in a WIZO kindergarten in Afula, 1979."
   }
  ],
  "check": {

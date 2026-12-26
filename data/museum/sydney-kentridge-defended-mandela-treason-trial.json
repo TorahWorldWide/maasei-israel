@@ -228,7 +228,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -372,7 +374,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -1662,6 +1667,62 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TreasonTrial1956.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TreasonTrial1956.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eli Weinberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1956-12-01",
+   "width": 2000,
+   "height": 2518,
+   "caption": "הנאשמים במשפט הבגידה של 1956 מצטלמים יחד"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/9%202%20258%200020-Old%20Synagogue-Pretoria-s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:9_2_258_0020-Old_Synagogue-Pretoria-s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janek Szymanowski",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1988",
+   "width": 1500,
+   "height": 1106,
+   "caption": "בית הכנסת הישן בפרטוריה, אתר מוגן, 1988"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Synagogue%20Paul%20Kruger%20Street%20Pretoria%20009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Synagogue_Paul_Kruger_Street_Pretoria_009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PHParsons",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-24",
+   "width": 4608,
+   "height": 3072,
+   "caption": "בית הכנסת הישן ברחוב פול קרוגר בפרטוריה, 2013"
   }
  ],
  "check": {

@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -373,7 +375,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -593,7 +599,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -1590,7 +1598,64 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20voyage%20towards%20the%20North%20pole%20undertaken%20by%20His%20Majesty%27s%20command%2C%201773%20%281774%29%20%2814759932446%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_voyage_towards_the_North_pole_undertaken_by_His_Majesty%27s_command,_1773_(1774)_(14759932446).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s8"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1774",
+   "width": 2388,
+   "height": 2022,
+   "caption": "Engraving 'View of an Iceberg' from the 1774 book on the 1773 voyage toward the North Pole."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Captain%20Constantine%20John%20Phipps%2C%201744-92%2C%202nd%20Baron%20Mulgrave%20RMG%20BHC2872.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Captain_Constantine_John_Phipps,_1744-92,_2nd_Baron_Mulgrave_RMG_BHC2872.tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ozias Humphry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1779",
+   "width": 4008,
+   "height": 4800,
+   "caption": "Captain Constantine John Phipps, who in 1773 led an Arctic expedition toward Spitsbergen."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Constantine%20John%20Phipps%2C%202nd%20Baron%20Mulgrave%20from%20NPG.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Constantine_John_Phipps,_2nd_Baron_Mulgrave_from_NPG.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "one or more third parties have made copyright claims against Wikimedia Commons in relation to the work from which this is sourced or a purely mechanical reprodu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1775",
+   "width": 2400,
+   "height": 2938,
+   "caption": "Portrait of Constantine Phipps, 2nd Baron Mulgrave, about 1775."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

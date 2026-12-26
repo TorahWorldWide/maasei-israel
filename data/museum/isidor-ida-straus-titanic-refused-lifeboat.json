@@ -177,7 +177,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4",
+    "m5",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -507,7 +512,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -688,7 +695,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -723,7 +737,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1722,6 +1738,245 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ida%20and%20Isidor%20Straus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ida_and_Isidor_Straus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pach Brothers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 1131,
+   "height": 1500,
+   "caption": "אידה ואיזידור שטראוס, צילום של האחים פאך מלפני 1912"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Titanic%20Straus%20Isidore%20%26%20Ida%20last%20moments.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Titanic_Straus_Isidore_%26_Ida_last_moments.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Thiriat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1912-04-20",
+   "width": 482,
+   "height": 633,
+   "caption": "ציור של פול תיריא: רגעיהם האחרונים של בני הזוג שטראוס בטיטניק, 1912"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isidor%20Straus%20LCCN2014686850%20Trim%20Edit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isidor_Straus_LCCN2014686850_Trim_Edit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 3426,
+   "height": 4630,
+   "caption": "איזידור שטראוס בצילום של סוכנות ביין, 1906"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosalie%20Ida%20Blun%20%26%20Isidor%20%28Isador%29%20Straus%20marriage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosalie_Ida_Blun_%26_Isidor_(Isador)_Straus_marriage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1871",
+   "width": 1012,
+   "height": 1358,
+   "caption": "רוזלי אידה בלון ואיזידור שטראוס בעת נישואיהם, 1871"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Straus%2C%20Hon.%20I.%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Straus,_Hon._I._Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. M. Bell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1894",
+   "width": 6434,
+   "height": 8356,
+   "caption": "איזידור שטראוס כחבר קונגרס מניו יורק, בערך 1894 עד 1895"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Three%20Straus%20Brothers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Three_Straus_Brothers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 977,
+   "height": 1285,
+   "caption": "שלושת האחים שטראוס, משמאל לימין: נתן, אוסקר ואיזידור"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isidore%20and%20Ida%20Strauss%2C%20sacrifices%20of%20the%20ship%20Titanic.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isidore_and_Ida_Strauss,_sacrifices_of_the_ship_Titanic.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Morris Rund (Life time: 1912)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1912",
+   "width": 1627,
+   "height": 2306,
+   "caption": "דף שיר ביידיש משנת 1912: מלאך מברך את דמויות איזידור ואידה שטראוס"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wreck%20and%20sinking%20of%20the%20Titanic%20-%20the%20ocean%27s%20greatest%20disaster%20-%20a%20graphic%20and%20thrilling%20account%20of%20the%20sinking%20of%20the%20greatest%20floating%20palace%20ever%20built%2C%20carrying%20down%20to%20watery%20graves%20more%20than%20%2814593185379%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wreck_and_sinking_of_the_Titanic_-_the_ocean%27s_greatest_disaster_-_a_graphic_and_thrilling_account_of_the_sinking_of_the_greatest_floating_palace_ever_built,_carrying_down_to_watery_graves_more_than_(14593185379).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1912",
+   "width": 2080,
+   "height": 1628,
+   "caption": "ציור מספר על טיטניק משנת 1912: אנדרטה עם שמות, ובהם איזידור שטראוס"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurban%20Titanic%20%28The%20Titanic%27s%20Disaster%29%20Yiddish%20song%20Solomon%20Smulewitz%20%28Small%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hurban_Titanic_(The_Titanic%27s_Disaster)_Yiddish_song_Solomon_Smulewitz_(Small).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. Keller",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1912",
+   "width": 592,
+   "height": 768,
+   "caption": "עטיפת השיר ביידיש \"חורבן טיטאניק\" של שלמה סמולביץ, ניו יורק 1912"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CMEMORY%E2%80%9D%20at%20Isidor%20and%20Ida%20Straus%20Memorial%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CMEMORY%E2%80%9D_at_Isidor_and_Ida_Straus_Memorial_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PortableNYCTours",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-20",
+   "width": 2160,
+   "height": 3840,
+   "caption": "הפסל \"זיכרון\" של אוגוסטוס לוקמן באנדרטת איזידור ואידה שטראוס"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CMEMORY%E2%80%9D%20at%20Isidor%20and%20Ida%20Straus%20Memorial%2010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E2%80%9CMEMORY%E2%80%9D_at_Isidor_and_Ida_Straus_Memorial_10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PortableNYCTours",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-20",
+   "width": 3840,
+   "height": 2160,
+   "caption": "אנדרטת איזידור ואידה שטראוס בברודוויי פינת רחוב 106, ניו יורק, 2020"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ida%20and%20Isidor%20Straus%20Memorial%20Plaque.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ida_and_Isidor_Straus_Memorial_Plaque.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "KMJKWhite",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-02",
+   "width": 3648,
+   "height": 2736,
+   "caption": "לוח זיכרון לאידה ואיזידור שטראוס בחנות הכלבו מייסיז במנהטן"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravesite%20of%20Isidor%20Straus.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gravesite_of_Isidor_Straus.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony22 ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-02-25",
+   "width": 2288,
+   "height": 1712,
+   "caption": "קבר איזידור שטראוס בבית הקברות וודלון בברונקס, ניו יורק"
   }
  ],
  "check": {

@@ -163,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -282,7 +284,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -618,7 +622,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -661,7 +667,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -731,7 +740,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1728,6 +1744,205 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20D.%20Goode.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_D._Goode.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Army",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1943",
+   "width": 280,
+   "height": 356,
+   "caption": "הרב אלכסנדר דוד גוד, סגן בצבא ארצות הברית"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USAT%20Dorchester.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:USAT_Dorchester.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Most likely, U.S.Army",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 600,
+   "height": 414,
+   "caption": "ספינת התובלה של צבא ארצות הברית דורצ'סטר"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escanaba-Dorchester%20rescue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Escanaba-Dorchester_rescue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Lavin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 2840,
+   "height": 1929,
+   "caption": "ציור של רוברט לאווין: הספינה אסקנבה מצילה ניצולי דורצ'סטר, 3 בפברואר 1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%20stamp1.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains_stamp1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Post Office Department",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1948-05-28",
+   "width": 700,
+   "height": 468,
+   "caption": "בול אמריקני משנת 1948 לזכר ארבעת אנשי הדת: פוקס, פולינג, וושינגטון וגוד"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%20Medal%20of%20John%20Washington%20%28reverse%20emphasized%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains_Medal_of_John_Washington_(reverse_emphasized).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Darth Stabro",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-06-24",
+   "width": 807,
+   "height": 786,
+   "caption": "גב מדליית ארבעת אנשי הדת של ג'ון וושינגטון, במוזיאון חיל הדת של הצבא"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%27%20Medal%20in%20display%20in%20the%20Queen%20Mary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains%27_Medal_in_display_in_the_Queen_Mary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "U S Government",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1960",
+   "width": 300,
+   "height": 683,
+   "caption": "מדליית ארבעת אנשי הדת מוצגת על סיפון הקווין מרי"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%20Stained%20Glass%20USA-IRL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains_Stained_Glass_USA-IRL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2026-06-24",
+   "width": 1869,
+   "height": 3986,
+   "caption": "ויטראז' של ארבעת אנשי הדת ליד כיתת פוקס ופולינג במכון הצבאי למנהיגות דתית"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%20monument%2C%20Ann%20Arbor%2C%20Michigan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains_monument,_Ann_Arbor,_Michigan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User Carptrash on en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2006",
+   "width": 1400,
+   "height": 912,
+   "caption": "אנדרטת ארבעת אנשי הדת של קרלטון אנג'ל באן ארבור, מישיגן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20Chaplains%27%20Memorial%20Pool%2C%20Bronx%20Veterans%20Hospital%2C%20Bronx%2C%20New%20York%20City%20%286875843418%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Four_Chaplains%27_Memorial_Pool,_Bronx_Veterans_Hospital,_Bronx,_New_York_City_(6875843418).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boston Public Library",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-02-10",
+   "width": 1500,
+   "height": 972,
+   "caption": "גלויה של בריכת הזיכרון לארבעת אנשי הדת בבית החולים לחיילים משוחררים בברונקס"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Military%20Funeral%20Honors%20with%20Funeral%20Escort%20are%20Conducted%20for%20U.S.%20Army%20Chaplain%20%281st%20Lt.%29%20George%20Fox%20at%20Arlington%20National%20Cemetery%2C%20Virginia%2C%20September%204%2C%202024%20-%2025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Military_Funeral_Honors_with_Funeral_Escort_are_Conducted_for_U.S._Army_Chaplain_(1st_Lt.)_George_Fox_at_Arlington_National_Cemetery,_Virginia,_September_4,_2024_-_25.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arlington National Cemetery",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2024-09-04",
+   "width": 8256,
+   "height": 5504,
+   "caption": "קיפול הדגל בטקס לוויה צבאי לכומר ג'ורג' פוקס בארלינגטון, 4 בספטמבר 2024"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Military%20Funeral%20Honors%20with%20Funeral%20Escort%20are%20Conducted%20for%20U.S.%20Army%20Chaplain%20%281st%20Lt.%29%20George%20Fox%20at%20Arlington%20National%20Cemetery%2C%20Virginia%2C%20September%204%2C%202024%20-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Military_Funeral_Honors_with_Funeral_Escort_are_Conducted_for_U.S._Army_Chaplain_(1st_Lt.)_George_Fox_at_Arlington_National_Cemetery,_Virginia,_September_4,_2024_-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arlington National Cemetery",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2024-09-04",
+   "width": 7538,
+   "height": 5025,
+   "caption": "משמר ותזמורת הצבא בטקס לכומר ג'ורג' פוקס בארלינגטון, 4 בספטמבר 2024"
   }
  ],
  "check": {

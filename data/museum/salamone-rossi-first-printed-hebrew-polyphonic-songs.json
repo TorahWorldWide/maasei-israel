@@ -167,7 +167,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -218,7 +221,8 @@
    "media": [
     "m2",
     "m4",
-    "m5"
+    "m5",
+    "m7"
    ]
   },
   {
@@ -461,7 +465,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -613,7 +619,8 @@
    ],
    "media": [
     "m1",
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -1701,6 +1708,98 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salamone%20Rossi%2C%20Hashirim%20asher%20leSholomon%20first%20edition%20title%20page.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salamone_Rossi,_Hashirim_asher_leSholomon_first_edition_title_page.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pietro e Lorenzo Bragadino (illustrations and printing)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1623",
+   "width": 1152,
+   "height": 1600,
+   "caption": "שער המהדורה הראשונה של השירים אשר לשלמה מאת סלמונה רוסי, ונציה 1623"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salamone%20Rossi%20madrigaletti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salamone_Rossi_madrigaletti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2011-08-08",
+   "width": 2845,
+   "height": 2024,
+   "caption": "עמוד הפתיחה של המדריגלטי של סלומונה דה רוסי, ונציה 1628"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leone%20Modena%20artistic%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leone_Modena_artistic_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Monozigote",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-06-21",
+   "width": 990,
+   "height": 543,
+   "caption": "ציור אמנותי מודרני של הרב יהודה אריה ממודנה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans%20Pourbus%20the%20younger%20-%20Portrait%20of%20Vincenzo%20Gonzaga%2C%20Duke%20of%20Mantua%2C%20wearing%20armour%20and%20the%20Order%20of%20the%20Golden%20Fleece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frans_Pourbus_the_younger_-_Portrait_of_Vincenzo_Gonzaga,_Duke_of_Mantua,_wearing_armour_and_the_Order_of_the_Golden_Fleece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frans Pourbus the Younger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1602",
+   "width": 4536,
+   "height": 5773,
+   "caption": "וינצ'נצו גונזגה, דוכס מנטובה, בשריון, דיוקן מאת פרנס פורבוס הצעיר, 1602"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mantoue%20palais%20ducal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mantoue_palais_ducal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Velvet",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-09-23",
+   "width": 4162,
+   "height": 2500,
+   "caption": "ארמון הדוכסים במנטובה"
   }
  ],
  "check": {

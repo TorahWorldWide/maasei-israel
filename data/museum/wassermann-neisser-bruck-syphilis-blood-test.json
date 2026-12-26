@@ -241,7 +241,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -369,7 +371,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4",
+    "m8"
    ]
   },
   {
@@ -501,7 +506,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -606,7 +615,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -668,7 +679,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +738,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1627,6 +1643,207 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/August%20Wassermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:August_Wassermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "anonymous/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 1074,
+   "height": 1536,
+   "caption": "דיוקן של אוגוסט פון וסרמן"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Specimen%20bottle%20for%20blood%20for%20a%20test%20for%20syphilis%2C%20England%2C%20Wellcome%20L0058017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Specimen_bottle_for_blood_for_a_test_for_syphilis,_England,_Wellcome_L0058017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/03/9c/de91771586fae6453e372751d9c5.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0058017.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2832,
+   "height": 4256,
+   "caption": "בקבוקון זכוכית לדגימת דם לבדיקת עגבת, אנגליה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Citron%20with%20historic%20group%20of%20medical%20researchers%20at%20the%20Charite%20in%201909.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Citron_with_historic_group_of_medical_researchers_at_the_Charite_in_1909.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1909-03-30",
+   "width": 1100,
+   "height": 872,
+   "caption": "יוליוס ציטרון עם קבוצת חוקרים רפואיים בשאריטה, 1909"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Een%20schaap%20wordt%20het%20bloed%20afgetapt%20voor%20onderzoek%20naar%20de%20Wassermann-reactie%20in%20het%20Geneeskundig%20Laboratorium%20te%20Weltevreden%20Batavia.%20TMnr%2060047762.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Een_schaap_wordt_het_bloed_afgetapt_voor_onderzoek_naar_de_Wassermann-reactie_in_het_Geneeskundig_Laboratorium_te_Weltevreden_Batavia._TMnr_60047762.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1920",
+   "width": 700,
+   "height": 550,
+   "caption": "נטילת דם מכבשה לתגובת וסרמן במעבדת הבריאות בבטביה, בשנים 1920 עד 1925"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20August%20von%20Wassermann%20Wellcome%20M0012813.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_August_von_Wassermann_Wellcome_M0012813.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/b9/1e/f5ed8a61937b017ec63aa97c5288.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0012813.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2717,
+   "height": 3974,
+   "caption": "דיוקן של אוגוסט פון וסרמן עם חתימתו"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20August%20Von%20Wassermann%20Wellcome%20M0012739.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_August_Von_Wassermann_Wellcome_M0012739.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/17/90/7fa11ba365bac97b33b728470871.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0012739.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2764,
+   "height": 3820,
+   "caption": "דיוקן של אוגוסט פון וסרמן"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deutsche%20Medizinische%20Wochenschrift%201906%2044%20Titel.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deutsche_Medizinische_Wochenschrift_1906_44_Titel.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Titel Unknown author Unknown author Titelvignette Unknown author Unknown author Text August von Wassermann; Felix Plaut",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 522,
+   "height": 465,
+   "caption": "שער גיליון 44 של כתב העת דויטשה מדיצינישה וכנשריפט, 1906"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Road%20to%20Ruin%20%281934%29%20-%20Eve%27s%20Positive%20Wassermann%20Test.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Road_to_Ruin_(1934)_-_Eve%27s_Positive_Wassermann_Test.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willis Kent Productions",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1934",
+   "width": 1276,
+   "height": 975,
+   "caption": "כרטיס מהסרט הדרך לחורבן משנת 1934 עם תוצאה חיובית בבדיקת וסרמן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20August-von-Wassermann-Platz%20%28Dahlem%29%20August%20von%20Wassermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_August-von-Wassermann-Platz_(Dahlem)_August_von_Wassermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2023-03-01",
+   "width": 1435,
+   "height": 1950,
+   "caption": "שלט הזיכרון בכיכר אוגוסט פון וסרמן בדאהלם, ברלין"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wedding%20Gerichtstra%C3%9Fe%20Urnenfriedhof%20Columbarium%20Urne%20August%20von%20Wassermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wedding_Gerichtstra%C3%9Fe_Urnenfriedhof_Columbarium_Urne_August_von_Wassermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fridolin freudenfett",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-28",
+   "width": 3672,
+   "height": 4896,
+   "caption": "כד האפר של אוגוסט פון וסרמן בקולומבריום של בית העלמין בגריכטשטראסה, ודינג"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Gerichtstr%2037%20%28Wedding%29%20August%20von%20Wassermann2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Gerichtstr_37_(Wedding)_August_von_Wassermann2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1755,
+   "height": 2085,
+   "caption": "הכתובת על קבר הכבוד של אוגוסט פון וסרמן, גריכטשטראסה 37, ודינג"
   }
  ],
  "check": {

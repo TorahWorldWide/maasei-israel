@@ -151,7 +151,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -277,7 +279,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -376,7 +380,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -437,7 +443,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -523,7 +531,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -603,7 +614,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +680,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -729,7 +748,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m16"
    ]
   }
  ],
@@ -1749,6 +1769,246 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Saperstein.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abe_Saperstein.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1950",
+   "width": 1492,
+   "height": 1840,
+   "caption": "אייב סאפרסטיין, בסביבות 1950"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1950%20World%20Series%20Harlem%20Globetrotters.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1950_World_Series_Harlem_Globetrotters.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1950",
+   "width": 1400,
+   "height": 755,
+   "caption": "קבוצת הגלובטרוטרס עם הבעלים והמאמן אייב סאפרסטיין, מימין, בסביבות 1950"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haynes%20Mikan%20Bergstein%20Tatum1948.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haynes_Mikan_Bergstein_Tatum1948.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albergstein",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1948-10-10",
+   "width": 780,
+   "height": 979,
+   "caption": "מרקס היינס, ג'ורג' מיקן, הכרוז סטן ברגשטיין וגוס טייטום במשחק מול הלייקרס, 1948"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Saperstein%2C%20Newt%20Oliver%20and%20Bevo%20Francis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abe_Saperstein,_Newt_Oliver_and_Bevo_Francis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1954",
+   "width": 1938,
+   "height": 1769,
+   "caption": "סאפרסטיין שופך סל ובו 30,000 דולר למאמן ניוט אוליבר ולשחקן בבו פרנסיס, 1954"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Globetrotters%20vs.%20College%20All-Stars%20April%208%2C%201953.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Globetrotters_vs._College_All-Stars_April_8,_1953.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Loran Patty",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1953",
+   "width": 2456,
+   "height": 2037,
+   "caption": "הגלובטרוטרס מול נבחרת המכללות לפני 35,256 צופים בלוס אנג'לס, 1953"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Match%20Basketball%20Globetrotters%20Harlem%2C%20Bestanddeelnr%20904-6010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Match_Basketball_Globetrotters_Harlem,_Bestanddeelnr_904-6010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nationaal Archief",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1951-06-04",
+   "width": 2885,
+   "height": 2734,
+   "caption": "משחק כדורסל של הארלם גלובטרוטרס, 4 ביוני 1951"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Match%20Basketball%20Globetrotters%20Harlem%2C%20Bestanddeelnr%20904-6014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Match_Basketball_Globetrotters_Harlem,_Bestanddeelnr_904-6014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nationaal Archief",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1951-06-04",
+   "width": 2606,
+   "height": 2887,
+   "caption": "רגע נוסף מאותו משחק של הגלובטרוטרס, 4 ביוני 1951"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nat%20Clifton%201949.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nat_Clifton_1949.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1949",
+   "width": 1903,
+   "height": 1521,
+   "caption": "השחקן נט קליפטון בגופיית הארלם גלובטרוטרס, 1949"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilt%20Chamberlain%20%28restored%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_(restored).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Palumbo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1959",
+   "width": 2894,
+   "height": 3616,
+   "caption": "וילט צ'מברליין במדי הארלם גלובטרוטרס, 1959"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Dukes%2C%201954.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Dukes,_1954.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1954-01-30",
+   "width": 964,
+   "height": 1282,
+   "caption": "וולטר דיוקס מהארלם גלובטרוטרס, 1954"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abe%20Saperstein%20wedding.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abe_Saperstein_wedding.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wedding photographer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-23",
+   "width": 480,
+   "height": 640,
+   "caption": "חתונתם של אייב סאפרסטיין וסילביה פרנקלין, 1934"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20040220-N-8977L-003%20John%20Lane%20from%20Hamburg%2C%20Ark.%2C%20a%206-foot-6-inch%20flamboyant%20rookie%20point%20guard%20for%20the%20%22world%20famous%22%20Harlem%20Globetrotters%20spins%20a%20ball%20on%20top%20of%20his%20head.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US_Navy_040220-N-8977L-003_John_Lane_from_Hamburg,_Ark.,_a_6-foot-6-inch_flamboyant_rookie_point_guard_for_the_%22world_famous%22_Harlem_Globetrotters_spins_a_ball_on_top_of_his_head.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Navy photo by Photographer’s Mate 3rd Class Johansen Laurel.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2004-02-20",
+   "width": 1500,
+   "height": 2100,
+   "caption": "ג'ון ליין מהגלובטרוטרס מסובב כדור על ראשו בסן דייגו, 2004"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20Abe%20Saperstein%20%281902%E2%80%931966%29%20at%20Westlawn%20Cemetery%2C%20Norridge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_Abe_Saperstein_(1902%E2%80%931966)_at_Westlawn_Cemetery,_Norridge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nick Number",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-03-06",
+   "width": 2000,
+   "height": 1214,
+   "caption": "קברו של אייב סאפרסטיין בבית העלמין וסטלון בנוריג'"
   }
  ],
  "check": {

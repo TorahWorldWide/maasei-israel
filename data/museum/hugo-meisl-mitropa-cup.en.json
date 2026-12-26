@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -220,7 +222,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -470,7 +474,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -655,7 +661,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -715,7 +723,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1677,7 +1687,82 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Meisl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Meisl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not named in the source",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1930",
+   "width": 350,
+   "height": 455,
+   "caption": "Hugo Meisl, circa 1930."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bologna%20FC%20-%201961%20Mitropa%20Cup%20-%20Renato%20Dall%27Ara%2C%20Mirko%20Pavinato.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bologna_FC_-_1961_Mitropa_Cup_-_Renato_Dall%27Ara,_Mirko_Pavinato.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1962",
+   "width": 647,
+   "height": 510,
+   "caption": "Bologna's president Renato Dall'Ara and captain Mirko Pavinato with the 1961 Mitropa Cup, 1962."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitropa%20Cup%20Trophy.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mitropa_Cup_Trophy.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "MacMoreno",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-15",
+   "width": 647,
+   "height": 899,
+   "caption": "An illustration of the Mitropa Cup trophy."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HugoMeisl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HugoMeisl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinz Winterleitner",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2011-02-23",
+   "width": 1436,
+   "height": 1915,
+   "caption": "The grave of Hugo Meisl."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -156,7 +156,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -274,7 +276,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -525,7 +529,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -580,7 +586,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -649,7 +658,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +730,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1631,6 +1648,212 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Rotblat%20Los%20Alamos%20identity%20badge%20photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Rotblat_Los_Alamos_identity_badge_photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1944",
+   "width": 3300,
+   "height": 4297,
+   "caption": "תמונת התג של יוסף רוטבלט מלוס אלמוס, בסביבות 1944"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thinkers%27%20Lodge%20Today.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thinkers%27_Lodge_Today.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johneaton66",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-06",
+   "width": 640,
+   "height": 457,
+   "caption": "בית ההוגים בפגוואש, נובה סקוטיה, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thinkers%27%20Lodge%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thinkers%27_Lodge_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fralambert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-10",
+   "width": 4530,
+   "height": 3642,
+   "caption": "בית ההוגים בפגוואש, נובה סקוטיה, 2017"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thinkers%27%20Lodge%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thinkers%27_Lodge_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fralambert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-10",
+   "width": 4896,
+   "height": 3672,
+   "caption": "בית ההוגים בפגוואש מצד אחר, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pugwash%20NAL%20tour%201970-com.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pugwash_NAL_tour_1970-com.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://history.fnal.gov/rrw_photoalbum/pugwash.htm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1970-09-12",
+   "width": 600,
+   "height": 481,
+   "caption": "מפגש וסיור של ועידת פגוואש במעבדת המאיצים הלאומית, 1970"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caxton%20Hall%2C%20London%20%2842562016484%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caxton_Hall,_London_(42562016484).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dmitry Djouce",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-06-24",
+   "width": 4516,
+   "height": 3379,
+   "caption": "קקסטון הול בלונדון, 2018"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Joseph%20Rotblat%20plaque%20-%2065%20Great%20Russell%20Street%20Holborn%20London%20WC1B%203BL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Joseph_Rotblat_plaque_-_65_Great_Russell_Street_Holborn_London_WC1B_3BL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-01-01",
+   "width": 1500,
+   "height": 2000,
+   "caption": "לוח זיכרון לסר יוסף רוטבלט ברחוב גרייט ראסל 65 בלונדון"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tablica%20upami%C4%99tniaj%C4%85ca%20J%C3%B3zefa%20Rotblata%20w%20Auditorium%20Maximum%20Uniwersytetu%20Warszawskiego.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tablica_upami%C4%99tniaj%C4%85ca_J%C3%B3zefa_Rotblata_w_Auditorium_Maximum_Uniwersytetu_Warszawskiego.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY-SA 3.0 pl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "date": "2022-10-07",
+   "width": 6990,
+   "height": 3596,
+   "caption": "לוח זיכרון ליוזף רוטבלט באוניברסיטת ורשה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nuclear%20Weapons%20The%20Road%20to%20Zero.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nuclear_Weapons_The_Road_to_Zero.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "w:en:Joseph Rotblat or w:en:Westview Press",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1998",
+   "width": 440,
+   "height": 655,
+   "caption": "כריכת הספר נשק גרעיני: הדרך לאפס, בעריכת יוסף רוטבלט, 1998"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Courtesy%20visit%20by%20the%20SG%20of%20Pugwash%20%2816660219062%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Courtesy_visit_by_the_SG_of_Pugwash_(16660219062).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Official CTBTO Photostream",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2015-02-27",
+   "width": 2560,
+   "height": 1929,
+   "caption": "מזכ\"ל ועידות פגוואש בביקור בארגון לאיסור ניסויים גרעיניים, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/65%20Great%20Russell%20Street%20Holborn%20London%20WC1B%203BL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:65_Great_Russell_Street_Holborn_London_WC1B_3BL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-01-01",
+   "width": 2000,
+   "height": 1500,
+   "caption": "הבניין ברחוב גרייט ראסל 65 בלונדון, 2020"
   }
  ],
  "check": {

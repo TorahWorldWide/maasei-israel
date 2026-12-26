@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "המעשה",
@@ -156,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -281,7 +285,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -395,7 +401,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -457,7 +465,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -596,7 +607,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +680,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -708,7 +727,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1580,7 +1601,225 @@
    "date": "2010-03"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%20isolating%20fluorine%201886%20crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_isolating_fluorine_1886_crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Fouché.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1891",
+   "width": 1326,
+   "height": 659,
+   "caption": "ציור משנת 1891 של הנרי מואסן מבודד פלואור מחומצה הידרופלואורית"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moissons%20fluorine%20apparatus%2C%20replica.%201886%20Wellcome%20M0004591.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moissons_fluorine_apparatus,_replica._1886_Wellcome_M0004591.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/e3/4d/2cfb591f11a9d7535db0413d153f.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0004591.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 4430,
+   "height": 2407,
+   "caption": "העתק של מכשיר הפלואור של מואסן"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moissan%20color%20images.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moissan_color_images.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Moissan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1892",
+   "width": 1018,
+   "height": 412,
+   "caption": "תצפית של מואסן על צבע הפלואור מול אוויר או כלור, פורסמה ב־1892"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%20making%20diamonds.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_making_diamonds.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Bain News Service, publisher)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 805,
+   "height": 589,
+   "caption": "הנרי מואסן ליד תנור קשת חשמלי בניסיון ליצור יהלומים"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%20HiRes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_HiRes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "sv:Generalstabens litografiska anstalt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 3111,
+   "height": 4400,
+   "caption": "דיוקן של הנרי מואסן, 1906"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquid%20fluorine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liquid_fluorine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prof B. G. Mueller",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-10",
+   "width": 397,
+   "height": 674,
+   "caption": "מבחנה עם פלואור נוזלי באמבט קירור"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 367,
+   "height": 512,
+   "caption": "דיוקן של הנרי מואסן בסביבות 1896"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 1573,
+   "height": 2318,
+   "caption": "דיוקן של הנרי מואסן, בסביבות 1906"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%20portrait%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan_portrait_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 2209,
+   "height": 3085,
+   "caption": "דיוקן נוסף של הנרי מואסן, בסביבות 1906"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Sorbonne.%20M.%20le%20professeur%20Moissan%2C%20membre%20de%20l%27Institut.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Sorbonne._M._le_professeur_Moissan,_membre_de_l%27Institut.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 3264,
+   "height": 2120,
+   "caption": "גלויה: הפרופסור מואסן בסורבון, חבר המכון"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Moissan%2C%20MTA%20eml%C3%A9kbesz%C3%A9dek%2C%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Moissan,_MTA_eml%C3%A9kbesz%C3%A9dek,_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author, not named in the original source",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 1386,
+   "height": 2161,
+   "caption": "דיוקן של הנרי מואסן עם חתימתו, מספר זיכרון הונגרי משנת 1910"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue%20Henri-Moissan%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rue_Henri-Moissan_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CVB",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-15",
+   "width": 4032,
+   "height": 1960,
+   "caption": "רחוב הנרי מואסן בפריז, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

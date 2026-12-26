@@ -691,7 +691,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1547,6 +1549,25 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.S.%20253%20Ezra%20Jack%20Keats%20International%20School.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P.S._253_Ezra_Jack_Keats_International_School.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Multiplicitous",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-10",
+   "width": 3648,
+   "height": 2736,
+   "caption": "P.S. 253 Ezra Jack Keats International School in Brighton Beach."
   }
  ],
  "check": {

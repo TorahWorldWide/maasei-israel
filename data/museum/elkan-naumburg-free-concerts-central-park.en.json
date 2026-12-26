@@ -483,7 +483,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -544,7 +546,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -674,7 +678,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +726,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m7",
+    "m8"
    ]
   }
  ],
@@ -1616,6 +1626,139 @@
    ],
    "spoken": "none",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naumburg%20Bandshell%20en%20Central%20Park%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naumburg_Bandshell_en_Central_Park_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pablo Costa Tirado (…",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 3132,
+   "height": 2456,
+   "caption": "The Naumburg Bandshell in Central Park, 2009"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naumburg%20Bandshell%2C%20New%20York%20City.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naumburg_Bandshell,_New_York_City.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Syed07",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 5803,
+   "height": 3869,
+   "caption": "The curved ceiling of the Naumburg Bandshell in Central Park, December 2024"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/At%20New%20York%20City%202024%20281.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_281.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 6960,
+   "height": 4640,
+   "caption": "The Naumburg Bandshell in Central Park, March 2024"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central%20Park%20Jul%202019%2035.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Central_Park_Jul_2019_35.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Epicgenius",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-16",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The Naumburg Bandshell on the Mall in Central Park, July 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naumburg%20bandshell%20%283849040641%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naumburg_bandshell_(3849040641).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Estitxu Carton from San Sebastián, Spain",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009",
+   "width": 3565,
+   "height": 2336,
+   "caption": "Visitors on sand in front of the Naumburg Bandshell, June 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naumburg%20Bandshell%20in%20Central%20Park%2C%20New%20York%20City%20-%20Oct%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naumburg_Bandshell_in_Central_Park,_New_York_City_-_Oct_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LR.127",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-10-03",
+   "width": 2592,
+   "height": 3872,
+   "caption": "People taking a photo in front of the Naumburg Bandshell, Central Park, October 2024"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central%20Park%20New%20York%20%2811599730625%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_(11599730625).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mack Male from Edmonton, AB, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013",
+   "width": 5472,
+   "height": 3648,
+   "caption": "The Naumburg Bandshell in snow, Central Park, December 2013"
   }
  ],
  "check": {

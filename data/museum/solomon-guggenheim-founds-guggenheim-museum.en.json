@@ -152,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -242,7 +244,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -324,7 +333,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -373,7 +385,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s5",
@@ -448,7 +462,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -536,7 +553,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -610,7 +629,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s8",
@@ -714,7 +739,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   }
  ],
@@ -1597,6 +1623,337 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Solomon%20Guggenheim%2C%20RP-F-F01486.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Solomon_Guggenheim,_RP-F-F01486.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1949",
+   "width": 3628,
+   "height": 5234,
+   "caption": "Portrait of Solomon Guggenheim, New York, 1949"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs.%20Guggenheim%2C%20Vassily%20Kandinsky%2C%20Hilla%20von%20Rebay%2C%20Solomon%20R.%20Guggenheim%20in%20the%20Bauhaus%20garden%20in%20Dessau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mrs._Guggenheim,_Vassily_Kandinsky,_Hilla_von_Rebay,_Solomon_R._Guggenheim_in_the_Bauhaus_garden_in_Dessau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1929",
+   "width": 2773,
+   "height": 1916,
+   "caption": "Mrs. Guggenheim, Kandinsky, Hilla von Rebay and Solomon Guggenheim in the Bauhaus garden, 1929"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meyer%20Guggenheim%20and%20his%20seven%20sons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meyer_Guggenheim_and_his_seven_sons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "1905",
+   "width": 3957,
+   "height": 1277,
+   "caption": "Meyer Guggenheim, center, with his seven sons, among them Solomon"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20Museum-%20New%20York%20City%20%2817207156426%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum-_New_York_City_(17207156426).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam valadi",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008",
+   "width": 1416,
+   "height": 709,
+   "caption": "The Solomon R. Guggenheim Museum at 1071 Fifth Avenue, New York, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.%20R.%20Guggenheim%20portrait%20by%20Pirie%20MacDonald.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S._R._Guggenheim_portrait_by_Pirie_MacDonald.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pirie MacDonald",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1904",
+   "width": 741,
+   "height": 1242,
+   "caption": "Solomon R. Guggenheim, portrait by photographer Pirie MacDonald"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.R.%20Guggenheim%20LCCN2014712024%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S.R._Guggenheim_LCCN2014712024_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1915",
+   "width": 1053,
+   "height": 1405,
+   "caption": "S. R. Guggenheim in a bowler hat and fur-collared coat, around 1915 to 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solomon%20R.%20Guggenheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown artist Unknown artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1904",
+   "width": 484,
+   "height": 718,
+   "caption": "Engraved portrait of Solomon R. Guggenheim with his signature, 1904"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.R.%20Guggenheim%20%26%20daughter%20LCCN2014711412.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S.R._Guggenheim_%26_daughter_LCCN2014711412.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 5766,
+   "height": 4116,
+   "caption": "S. R. Guggenheim and his daughter on a ship's deck, 1920"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Public%20school%20athletic%20meet%20at%20Central%20Park%20LCCN2013651268.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Public_school_athletic_meet_at_Central_Park_LCCN2013651268.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1913",
+   "width": 3068,
+   "height": 2428,
+   "caption": "Guggenheim with Theodore Roosevelt and others at a school athletics meet, Central Park, 1913"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilla%20von%20Rebay%20by%20L%C3%A1szl%C3%B3%20Moholy-Nagy%2C%201924.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hilla_von_Rebay_by_L%C3%A1szl%C3%B3_Moholy-Nagy,_1924.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "László Moholy-Nagy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "date": "1924",
+   "width": 800,
+   "height": 1134,
+   "caption": "Hilla von Rebay, photographed by László Moholy-Nagy, 1924"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Der%20Sturm%20Dreiundsiebzigste%20Ausstellung%20April%201919.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Der_Sturm_Dreiundsiebzigste_Ausstellung_April_1919.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verlag Der Sturm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1919",
+   "width": 710,
+   "height": 975,
+   "caption": "Notice of the Der Sturm exhibition of Hugo Händel and Hilla von Rebay, Berlin, April 1919"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W.Kandinsky%2C%20Schalmei.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:W.Kandinsky,_Schalmei.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wassily Kandinsky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 1024,
+   "height": 740,
+   "caption": "Kandinsky woodcut Birches, 1907, from the Hilla von Rebay Foundation, on loan to the Guggenheim"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York World-Telegram and the Sun staff photographer: Al Ravenna",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1954",
+   "width": 2928,
+   "height": 3735,
+   "caption": "Architect Frank Lloyd Wright, 1954"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20LC-USZ62-36384.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_LC-USZ62-36384.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1926",
+   "width": 914,
+   "height": 1500,
+   "caption": "Architect Frank Lloyd Wright, around 1926"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20NYWTS%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_NYWTS_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York World-Telegram and the Sun staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1957",
+   "width": 2401,
+   "height": 3000,
+   "caption": "Frank Lloyd Wright seated, 1957"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebay%20Haus%20in%20Teningen%2CTafel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rebay_Haus_in_Teningen,Tafel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andreas Schwarzkopf",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-13",
+   "width": 3600,
+   "height": 2766,
+   "caption": "Teningen plaque naming Hilla Rebay founding director of the Guggenheim Foundation"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilla%20von%20Rebay%20%28Teningen%29%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hilla_von_Rebay_(Teningen)_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "user:Joergens.mi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-01-31",
+   "width": 4154,
+   "height": 2773,
+   "caption": "The Hilla von Rebay house in Teningen, Germany, 2010"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Rebay%20in%20Teningen%2C%20Detail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Rebay_in_Teningen,_Detail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andreas Schwarzkopf",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-13",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The grave of Hildegard Rebay von Ehrenwiesen in Teningen"
   }
  ],
  "check": {

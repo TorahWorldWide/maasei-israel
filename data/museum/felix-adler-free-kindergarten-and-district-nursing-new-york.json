@@ -331,7 +331,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -576,7 +578,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -661,7 +668,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +733,11 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5",
+    "m10",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1605,6 +1618,189 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix-Adler-Hine.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix-Adler-Hine.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis Hine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1913",
+   "width": 1980,
+   "height": 2876,
+   "caption": "ד\"ר פליקס אדלר, יושב ראש הוועדה הלאומית לעבודת ילדים, בערך 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Adler%20LCCN2014699412.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Adler_LCCN2014699412.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 4260,
+   "height": 5835,
+   "caption": "פליקס אדלר, 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Adler%20MET%20ap15.81.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Adler_MET_ap15.81.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Douglas Volk",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1914",
+   "width": 1567,
+   "height": 2089,
+   "caption": "דיוקן של פליקס אדלר מאת דאגלס וולק, 1914"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20doll%20house%2C%20center%20of%20group%20play.%20Grade%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_doll_house,_center_of_group_play._Grade_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 1718,
+   "height": 1213,
+   "caption": "בית הבובות במרכז המשחק הקבוצתי, כיתה א', בית הספר לתרבות אתית בניו יורק, 1921"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Candle%20making%20in%20the%20school%20kitchen.%20Grade%20III.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Candle_making_in_the_school_kitchen._Grade_III.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 1690,
+   "height": 1204,
+   "caption": "הכנת נרות במטבח בית הספר, כיתה ג', בית הספר לתרבות אתית, 1921"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Class%20Post%20Office.%20Grade%20III.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Class_Post_Office._Grade_III.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 2609,
+   "height": 1720,
+   "caption": "סניף הדואר של הכיתה, כיתה ג', בית הספר לתרבות אתית, 1921"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-elected%20Work%20and%20Play%20in%20the%20Class%20Room.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Self-elected_Work_and_Play_in_the_Class_Room.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 2770,
+   "height": 1719,
+   "caption": "עבודה ומשחק לפי בחירה בכיתה, בית הספר לתרבות אתית בניו יורק, 1921"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/33%20Central%20Park%20West%20%28Ethical%20Culture%20School%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:33_Central_Park_West_(Ethical_Culture_School).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fbv65edel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-06-12",
+   "width": 1280,
+   "height": 960,
+   "caption": "בניין בית הספר לתרבות אתית בסנטרל פארק ווסט 33 בניו יורק, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/33%20Central%20Park%20West%20%28Ethical%20Culture%20School%29%20front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:33_Central_Park_West_(Ethical_Culture_School)_front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fbv65edel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-06-12",
+   "width": 960,
+   "height": 1280,
+   "caption": "הכניסה לבית הספר לתרבות אתית בסנטרל פארק ווסט 33, 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethical%20Culture%20Society%20%26%20school%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethical_Culture_Society_%26_school_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 2865,
+   "height": 2312,
+   "caption": "בנייני האגודה לתרבות אתית ובית הספר שלה, מבט מסנטרל פארק, 2008"
   }
  ],
  "check": {

@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -174,7 +176,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -228,7 +232,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -344,7 +351,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -416,7 +426,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -456,7 +469,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -504,7 +521,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -565,7 +584,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -651,7 +673,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -711,7 +735,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1637,7 +1663,283 @@
    "date": "2024-12-05"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Briand1931.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Briand1931.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 587,
+   "height": 447,
+   "caption": "Paul Reynaud, Aristide Briand, Champetier de Ribes, Edouard Herriot, Leon Berard, August 1931"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erich%20Salomon%20-%20The%20Supreme%20Court%2C%201932.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erich_Salomon_-_The_Supreme_Court,_1932.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1932",
+   "width": 1758,
+   "height": 1224,
+   "caption": "The United States Supreme Court, photographed by Erich Salomon in 1932"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Hague%20Reparation%20Conference.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Hague_Reparation_Conference.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930-01-03",
+   "width": 700,
+   "height": 466,
+   "caption": "The Second Hague Reparation Conference, photographed by Erich Salomon, 1930"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ErichSalomon1930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ErichSalomon1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 1030,
+   "height": 2154,
+   "caption": "Erich Salomon in 1930"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20group%20including%20Albert%20Einstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_group_including_Albert_Einstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 512,
+   "height": 372,
+   "caption": "Max Planck, Ramsay MacDonald, Albert Einstein and Robert Millikan in Berlin, July 1931"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarleneDietrich1930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MarleneDietrich1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1930",
+   "width": 576,
+   "height": 448,
+   "caption": "Marlene Dietrich phones her daughter in Berlin from Hollywood, photographed by Salomon, 1930"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OttoErichSalomon1935.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OttoErichSalomon1935.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon (camera cable release, see his left hand)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1935",
+   "width": 486,
+   "height": 700,
+   "caption": "Erich Salomon and his son Otto, later Peter Hunter, in London, 1935"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JulianaBernhard1937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JulianaBernhard1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1937",
+   "width": 405,
+   "height": 608,
+   "caption": "Wedding of Princess Juliana and Prince Bernhard in The Hague, 7 January 1937"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VisserRuttledgeSalomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:VisserRuttledgeSalomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nationaal Archief",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1930",
+   "width": 3256,
+   "height": 2366,
+   "caption": "Ph. C. Visser, Hugh Ruttledge and Erich Salomon, 1930"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erich%20Salomon%20-%20Ber%C3%BChmte%20Zeitgenossen%20in%20unbewachten%20Augenblicken.%20Engelhorn%2C%20Stuttgart%201931.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erich_Salomon_-_Ber%C3%BChmte_Zeitgenossen_in_unbewachten_Augenblicken._Engelhorn,_Stuttgart_1931.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 2147,
+   "height": 3000,
+   "caption": "Cover of Salomon's book 'Famous Contemporaries in Unguarded Moments', first edition, 1931"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacten%2C%20SFA022825023.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pacten,_SFA022825023.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author (most likely Erich Salomon)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1928",
+   "width": 3541,
+   "height": 2482,
+   "caption": "Briand speaks at the signing of the Kellogg Pact, 1928"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Technische%20Sammlungen%20Dresden%20-%20Foto%20-%20Ernemann%20Werke%20-%20Ermanox%20um%201925%20-%20DSC4340.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Technische_Sammlungen_Dresden_-_Foto_-_Ernemann_Werke_-_Ermanox_um_1925_-_DSC4340.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wuselig",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-05",
+   "width": 4496,
+   "height": 2996,
+   "caption": "An Ermanox camera made by the Ernemann works, about 1925, in a Dresden collection"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermanox%20img%200793.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ermanox_img_0793.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rama",
+   "licence": "CC BY-SA 2.0 fr",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "date": "2010",
+   "width": 3744,
+   "height": 3744,
+   "caption": "An Ermanox camera, front view of the lens"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20H%C3%B6lderlinstr%2011%20%28Weste%29%20Erich%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_H%C3%B6lderlinstr_11_(Weste)_Erich_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-08-19",
+   "width": 2213,
+   "height": 1660,
+   "caption": "Berlin memorial plaque for Erich Salomon at Hoelderlinstrasse 11"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20H%C3%B6lderlinstr%2011%20%28Weste%29%20Erich%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_H%C3%B6lderlinstr_11_(Weste)_Erich_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 2809,
+   "height": 2820,
+   "caption": "Stolperstein for Erich Salomon at Hoelderlinstrasse 11, Berlin"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

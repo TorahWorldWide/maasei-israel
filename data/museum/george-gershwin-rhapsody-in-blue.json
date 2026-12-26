@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -405,7 +407,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   },
   {
@@ -440,7 +443,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -537,7 +542,12 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m6",
+    "m7",
+    "m9",
+    "m10",
+    "m13"
    ]
   },
   {
@@ -618,7 +628,8 @@
    ],
    "media": [
     "m2",
-    "m4"
+    "m4",
+    "m11"
    ]
   },
   {
@@ -736,7 +747,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1784,6 +1799,220 @@
    ],
    "spoken": "none",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GershwinStandingFacingLeftBain.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GershwinStandingFacingLeftBain.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unnamed photographer in employ of Bain News Service",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 1079,
+   "height": 1432,
+   "caption": "ג'ורג' גרשווין בדיוקן עמידה"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeolian%20Hall%20%281923%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aeolian_Hall_(1923).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1923-04-01",
+   "width": 505,
+   "height": 661,
+   "caption": "אולם איאוליאן בניו יורק, 1923"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Experiment%20in%20Modern%20Music%20ad%20Theatre%20Magazine%20March%201924.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Experiment_in_Modern_Music_ad_Theatre_Magazine_March_1924.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Whiteman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1924",
+   "width": 2600,
+   "height": 3460,
+   "caption": "מודעה לקונצרט \"ניסוי במוזיקה מודרנית\" באולם איאוליאן, מרץ 1924"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grofe%20LCCN2014718606.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grofe_LCCN2014718606.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1925",
+   "width": 4086,
+   "height": 5637,
+   "caption": "פרדה גרופה ליד הפסנתר, 1925"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Whiteman%20in%20Radio%20Stars.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Whiteman_in_Radio_Stars.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934-02-01",
+   "width": 2336,
+   "height": 3364,
+   "caption": "פול וייטמן בשרביט מנצחים, בעיתון רדיו סטארס, 1934"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitemanband1921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Whitemanband1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 816,
+   "height": 952,
+   "caption": "התזמורת של פול וייטמן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhapsody%20in%20Blue%20cover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rhapsody_in_Blue_cover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harms",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1924",
+   "width": 583,
+   "height": 772,
+   "caption": "עטיפת התווים המקוריים של רפסודיה בכחול, 1924"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhap%20in%20blue%20opening.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rhap_in_blue_opening.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tjako van Schie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2007-12-15",
+   "width": 1000,
+   "height": 552,
+   "caption": "תיבות הפתיחה של רפסודיה בכחול"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foyer%20of%20the%20Vocalion%20Display%20Rooms%2C%20Aeolian%20Hall%2C%20New%20York%2C%201916.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Foyer_of_the_Vocalion_Display_Rooms,_Aeolian_Hall,_New_York,_1916.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1916",
+   "width": 1727,
+   "height": 1386,
+   "caption": "המבואה של אולמות התצוגה של ווקליון באולם איאוליאן, 1916"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Gershwin.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Gershwin.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1937",
+   "width": 2852,
+   "height": 3569,
+   "caption": "ג'ורג' גרשווין בשנת 1937, צילום של קרל ואן וכטן"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20George%20Gershwin%20LCCN2004662906.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662906.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1937",
+   "width": 4524,
+   "height": 5710,
+   "caption": "דיוקן של ג'ורג' גרשווין מאת קרל ואן וכטן, 1937"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20George%20Gershwin%20LCCN2004662905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1937",
+   "width": 538,
+   "height": 420,
+   "caption": "דיוקן של ג'ורג' גרשווין מאת קרל ואן וכטן, 1937"
   }
  ],
  "check": {

@@ -132,7 +132,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -202,7 +204,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -262,7 +270,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -317,7 +327,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m8"
    ]
   },
   {
@@ -367,7 +379,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -632,7 +646,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -706,7 +723,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   }
  ],
  "disagreements": [
@@ -1532,6 +1557,353 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20of%20Gustav%20Mahler%20by%20Moritz%20N%C3%A4hr%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Nähr",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 801,
+   "height": 956,
+   "caption": "Gustav Mahler in the foyer of the Vienna opera house, 1907"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahler%20Composition%20Hut%20Klagenfurt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mahler_Composition_Hut_Klagenfurt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OboeCrack",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 2592,
+   "height": 1944,
+   "caption": "Mahler's composition hut at Maiernigg on the shore of the Woerthersee"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%201909%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Either Aimé Dupont's (1842–1900) [1] wife, Madame Etta Greer, or their son Albert Dupont. [2] Photoprint copyrighted by the studio A. Dupont, N.Y.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1909-03-16",
+   "width": 976,
+   "height": 1390,
+   "caption": "Gustav Mahler, left profile, published in 1909"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20gustav%20mahler%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_gustav_mahler_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arnold Schönberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 1540,
+   "height": 1575,
+   "caption": "Portrait of Gustav Mahler by Arnold Schoenberg, 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste%20Rodin%20-%20Gustav%20Mahler%20%281909%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auguste_Rodin_-_Gustav_Mahler_(1909).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ablakok",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-30",
+   "width": 3456,
+   "height": 4456,
+   "caption": "Bronze head of Gustav Mahler by Auguste Rodin, 1909"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MengelbergMahlerDiepenbrock1906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MengelbergMahlerDiepenbrock1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 1681,
+   "height": 1603,
+   "caption": "Willem Mengelberg, Gustav Mahler and Alphons Diepenbrock in Valkeveen, March 1906"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/YoungAlmaMahler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YoungAlmaMahler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Not known; Specht does not identify photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1902",
+   "width": 1983,
+   "height": 2560,
+   "caption": "Alma Mahler, the composer's wife, about 1902"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahler%20conducting%20caricature.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mahler_conducting_caricature.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Schließmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1901",
+   "width": 1379,
+   "height": 1743,
+   "caption": "Caricatures of Gustav Mahler's conducting style, 1901"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%20silhouette%20Otto%20B%C3%B6hler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_silhouette_Otto_B%C3%B6hler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otto Böhler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1900",
+   "width": 4869,
+   "height": 6271,
+   "caption": "Silhouettes of Gustav Mahler by Otto Boehler"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Orlik%20Gustav%20Mahler%201902.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emil_Orlik_Gustav_Mahler_1902.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlík",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 940,
+   "height": 1396,
+   "caption": "Gustav Mahler, etching by Emil Orlik, 1902"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%20-%20Compositeur%20et%20chef%20d%27orchestre%20autrichien%20-%20btv1b10219716c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_-_Compositeur_et_chef_d%27orchestre_autrichien_-_btv1b10219716c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1905",
+   "width": 1256,
+   "height": 1672,
+   "caption": "Portrait of Gustav Mahler, 1905"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1896",
+   "width": 1110,
+   "height": 1536,
+   "caption": "Gustav Mahler in 1896"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav-Mahler-Kohut.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav-Mahler-Kohut.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leonard Berlin / E. Bieber",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1892",
+   "width": 1140,
+   "height": 1443,
+   "caption": "Gustav Mahler, 1892"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%20-%20Debut%20am%20Hofoperntheater%2011-05-1897%20Lohengrin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_-_Debut_am_Hofoperntheater_11-05-1897_Lohengrin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown; irrelevant",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1897-05-11",
+   "width": 1923,
+   "height": 2784,
+   "caption": "Vienna Court Opera playbill for Lohengrin, 11 May 1897, conducted by Mahler"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staatsoper%20%28ca.1898%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staatsoper_(ca.1898).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef Löwy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1898",
+   "width": 1397,
+   "height": 1095,
+   "caption": "The Vienna opera house, about 1898"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20begrafenis%20van%20Gustav%20Mahler%20in%20Wenen%2C%20RP-F-2015-6-4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_begrafenis_van_Gustav_Mahler_in_Wenen,_RP-F-2015-6-4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1911",
+   "width": 6562,
+   "height": 5034,
+   "caption": "Gustav Mahler's funeral in Vienna, May 1911"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20begrafenis%20van%20Gustav%20Mahler%20in%20Wenen%2C%20RP-F-2015-6-5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_begrafenis_van_Gustav_Mahler_in_Wenen,_RP-F-2015-6-5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1911",
+   "width": 6650,
+   "height": 5024,
+   "caption": "The funeral procession for Gustav Mahler in Vienna, 1911"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav%20Mahler%20%281860%E2%80%931911%29%20Todesanzeige%20Death%20notice.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gustav_Mahler_(1860%E2%80%931911)_Todesanzeige_Death_notice.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown; perhaps his wife Alma Mahler / Alma Mahler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1911-05-20",
+   "width": 3222,
+   "height": 1278,
+   "caption": "Death notice of Gustav Mahler, 1911"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedhof%20Grinzing%20Gustav%20Mahler%202024-08-08.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedhof_Grinzing_Gustav_Mahler_2024-08-08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert Ortner",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-08-08",
+   "width": 3016,
+   "height": 4000,
+   "caption": "Gustav Mahler's grave at Grinzing cemetery"
   }
  ],
  "check": {

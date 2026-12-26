@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -151,7 +153,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -206,7 +212,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -272,7 +282,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -319,7 +331,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9",
+    "m14"
+   ]
   },
   {
    "id": "s5",
@@ -404,7 +420,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s6",
@@ -538,7 +561,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m21"
+   ]
   },
   {
    "id": "s8",
@@ -578,7 +607,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -636,7 +667,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -710,7 +743,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m23",
+    "m24"
+   ]
   }
  ],
  "disagreements": [
@@ -1535,7 +1574,446 @@
    "date": "1996"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stieglitz%201907c%20autochrome%20self-portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stieglitz_1907c_autochrome_self-portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1907",
+   "width": 3600,
+   "height": 4803,
+   "caption": "Alfred Stieglitz, colour autochrome self-portrait, around 1907"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stieglitz%20-%20The%20Steerage%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s10"
+   ],
+   "date": "1907",
+   "width": 4150,
+   "height": 5203,
+   "caption": "The Steerage, photograph by Alfred Stieglitz, 1907"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Alfred%20Stieglitz%201935%20Apr%2017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alfred_Stieglitz_1935_Apr_17.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1935",
+   "width": 2943,
+   "height": 3757,
+   "caption": "Alfred Stieglitz, photographed by Carl Van Vechten, 17 April 1935"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stieglitz%20self-portrait%2C%20freienwald%2C%201886.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_self-portrait,_freienwald,_1886.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1886",
+   "width": 3934,
+   "height": 5539,
+   "caption": "Stieglitz self-portrait beside a camera on a tripod, Freienwalde, 1886"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stieglitz%20-%20The%20Last%20Joke%20Bellagio%2C%201887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Last_Joke_Bellagio,_1887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1887",
+   "width": 4000,
+   "height": 3157,
+   "caption": "The Last Joke, Bellagio, a Stieglitz photograph that won first place in a contest, 1887"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stieglitz%2C%20Terminal%2C%201892.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stieglitz,_Terminal,_1892.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1892",
+   "width": 2000,
+   "height": 1516,
+   "caption": "The Terminal, photograph by Alfred Stieglitz, 1892"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stieglitz%20Winter%20Fifth%20Avenue%201892.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_Winter_Fifth_Avenue_1892.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1893",
+   "width": 2974,
+   "height": 4272,
+   "caption": "Winter, Fifth Avenue, photograph by Alfred Stieglitz, 1892"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring%20Showers%2C%20the%20Coach%20MET%20%28color%20corrected%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spring_Showers,_the_Coach_MET_(color_corrected).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1899",
+   "width": 1912,
+   "height": 3544,
+   "caption": "Spring Showers, the Coach, photograph by Stieglitz, 1899 to 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stieglitz%20-%20The%20Hand%20of%20Man%20-%20Google%20Art%20Project%20%28color%20corrected%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project_(color_corrected).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz (American, 1864 - 1946) (1864 - 1946) – photographer (American) Details on Google Art Project",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1902",
+   "width": 4339,
+   "height": 3220,
+   "caption": "The Hand of Man, photograph by Alfred Stieglitz, 1902"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stieglitz-Venetian%20Canal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stieglitz-Venetian_Canal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1897",
+   "width": 869,
+   "height": 1296,
+   "caption": "Venetian Canal, photograph by Alfred Stieglitz, 1897"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stieglitz-NewYorkOldNew.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stieglitz-NewYorkOldNew.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910",
+   "width": 2384,
+   "height": 3063,
+   "caption": "Old and New New York, photograph by Alfred Stieglitz, 1910"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Little%20Galleries%20of%20the%20Photo-Secession%20...%20opening%20exhibition%2C%20November%2024%2C%201905-January%205%2C%201906%20LCCN2003652522.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Little_Galleries_of_the_Photo-Secession_..._opening_exhibition,_November_24,_1905-January_5,_1906_LCCN2003652522.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 4210,
+   "height": 5114,
+   "caption": "The Little Galleries of the Photo-Secession at the opening exhibition, November 1905"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/291%20exterior%20view%2C%20before%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:291_exterior_view,_before_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s9"
+   ],
+   "date": "1913",
+   "width": 542,
+   "height": 666,
+   "caption": "The building at 291 Fifth Avenue, before 1913"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo%20Secession%20poster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photo_Secession_poster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edward Steichen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1906",
+   "width": 399,
+   "height": 1068,
+   "caption": "Edward Steichen's advertisement for the Photo-Secession galleries, from Camera Work, 1906"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/291-Kasebier%20White-1906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:291-Kasebier_White-1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1906",
+   "width": 1388,
+   "height": 830,
+   "caption": "The Gertrude Käsebier and Clarence H. White exhibition at the Little Galleries, February 1906"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/291-Brancusi-1014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:291-Brancusi-1014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1916",
+   "width": 864,
+   "height": 630,
+   "caption": "The Brancusi sculpture exhibition at gallery 291, 1914"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/291%20%E2%80%93%20Picasso-Braque%20Exhibition%20MET%20DP146914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1915",
+   "width": 1949,
+   "height": 1556,
+   "caption": "The Picasso and Braque exhibition at 291, photographed by Stieglitz, 1915"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis%20Picabia%20paintings%20published%20in%20New%20York%20Tribune%2C%209%20March%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Francis_Picabia_paintings_published_in_New_York_Tribune,_9_March_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Francis Picabia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 6091,
+   "height": 9066,
+   "caption": "Paintings by Francis Picabia in the New York Tribune, 9 March 1913"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene%2C%20Stieglitz%2C%20K%C3%BChn%20and%20Steichen%20Admiring%20the%20Work%20of%20Eugene.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eugene,_Stieglitz,_K%C3%BChn_and_Steichen_Admiring_the_Work_of_Eugene.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Eugene",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 1117,
+   "height": 807,
+   "caption": "Eugene, Stieglitz, Kühn and Steichen looking at Eugene's work, 1907"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Steichen%20%28American%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_Steichen_(American_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edward Steichen (American, 1879 - 1973) (1879 - 1973) – photographer (American) Details on Google Art Project",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1901",
+   "width": 3208,
+   "height": 4271,
+   "caption": "Self-portrait of photographer Edward Steichen, 1901"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artists%20at%20Mount%20Kisco%201912-restored.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Artists_at_Mount_Kisco_1912-restored.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 2083,
+   "height": 1373,
+   "caption": "A group of artists at Mount Kisco, among them Alfred Stieglitz and his wife, 1912"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20and%20Emmeline%20O.%20Stieglitz-restored.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Emmeline_O._Stieglitz-restored.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Attributed to Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011-01-29",
+   "width": 1108,
+   "height": 1524,
+   "caption": "Alfred Stieglitz and his wife Emmeline"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/O%27Keeffe-%28hands%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:O%27Keeffe-(hands).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Stieglitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1918",
+   "width": 2306,
+   "height": 2917,
+   "caption": "Georgia O'Keeffe, photograph by Alfred Stieglitz, 1918"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Alfred%20Stieglitz%20by%20Florine%20Stettheimer%2C%201928%2C%20oil%20on%20canvas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alfred_Stieglitz_by_Florine_Stettheimer,_1928,_oil_on_canvas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hiart",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1928",
+   "width": 3096,
+   "height": 4365,
+   "caption": "Portrait of Alfred Stieglitz by Florine Stettheimer, 1928, oil on canvas"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

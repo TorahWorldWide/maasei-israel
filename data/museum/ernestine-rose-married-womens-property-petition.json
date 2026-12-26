@@ -361,7 +361,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -500,7 +501,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5"
    ]
   },
   {
@@ -737,7 +740,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1703,6 +1709,99 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Ernestine%20Rose%20holding%20a%20book%2C%20ca.%201850-1855.%20%2815559760666%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ernestine_Rose_holding_a_book,_ca._1850-1855._(15559760666).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schlesinger Library, RIAS, Harvard University",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2014-10-20",
+   "width": 1976,
+   "height": 2972,
+   "caption": "דיוקן של ארנסטין רוז אוחזת בספר, בערך בשנים 1850 עד 1855"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HOWS%20V1%20D112%20Ernestine%20Rose.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HOWS_V1_D112_Ernestine_Rose.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elizabeth Cady Stanton, Susan B. Anthony, and Matilda Joslyn Gage.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1887-06-12",
+   "width": 2081,
+   "height": 2857,
+   "caption": "תחריט דיוקן של ארנסטין רוז מתוך תולדות זכות הבחירה לנשים"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20life%20and%20work%20of%20Susan%20B.%20Anthony%3B%20including%20public%20addresses%2C%20her%20own%20letters%20and%20many%20from%20her%20contemporaries%20during%20fifty%20years%20%281898%29%20%2814594470698%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_life_and_work_of_Susan_B._Anthony;_including_public_addresses,_her_own_letters_and_many_from_her_contemporaries_during_fifty_years_(1898)_(14594470698).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1898",
+   "width": 1420,
+   "height": 2010,
+   "caption": "דיוקן של ארנסטין רוז בספר על חייה ועבודתה של סוזן ב. אנתוני, 1898"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Champions%20of%20Woman%27s%20Suffrage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Champions_of_Woman%27s_Suffrage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1869-06-12",
+   "width": 687,
+   "height": 1055,
+   "caption": "דיוקנאות אלופות זכות הבחירה לנשים בהרפרס בזאר, 1869, ובהן ארנסטין רוז"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Highgate%20Cemetery%20-%20East%20-%20Rose%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Highgate_Cemetery_-_East_-_Rose_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pierre-Yves Beaudouin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-13",
+   "width": 3840,
+   "height": 5760,
+   "caption": "המצבה של ארנסטין וויליאם רוז בבית הקברות הייגייט בלונדון"
   }
  ],
  "check": {

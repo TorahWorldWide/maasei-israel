@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -142,7 +144,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -216,7 +220,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -365,7 +373,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -524,7 +537,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +623,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -1689,7 +1708,228 @@
    "kind": "news"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20and%20Tzilla%20Idelsohn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_and_Tzilla_Idelsohn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AriBraun",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-12-07",
+   "width": 3072,
+   "height": 4096,
+   "caption": "אברהם צבי אידלסון ורעייתו צילה, בערך 1935"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Committee%20of%20the%20Hebrew%20Language%2C%20Jerusalem%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Committee_of_the_Hebrew_Language,_Jerusalem_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1026,
+   "height": 756,
+   "caption": "ועד הלשון העברית הראשון, ירושלים 1912, ואידלסון בין העומדים"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No%20Known%20Restrictions%20Jew%20from%20Yemen%2C%20Matson%20Collection%2C%20ca.%201890s-1900s%20%28LOC%29%20%28465736251%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Jew_from_Yemen,_Matson_Collection,_ca._1890s-1900s_(LOC)_(465736251).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "pingnews.com",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1914",
+   "width": 4339,
+   "height": 6136,
+   "caption": "יהודי מתימן, צילום מאוסף מטסון, בערך 1890 עד 1900"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jemenite%20Jew%20in%20front%20of%20Silwan%2C%20Jerusalem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jemenite_Jew_in_front_of_Silwan,_Jerusalem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George W. Griffith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1901-12-31",
+   "width": 1024,
+   "height": 530,
+   "caption": "יהודי תימני מול הכפר סילואן בירושלים, צילום סטריאו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IdelsohnTunes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IdelsohnTunes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abraham Zevi Idelsohn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1929",
+   "width": 1027,
+   "height": 1158,
+   "caption": "תווים לשלוש מנגינות יהודיות מגרמניה, מספרו של אידלסון משנת 1929"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mordkhe%20Rivesman%27s%20Hanukkah%20song%20%22Khaneke%2C%20oy%20Khaneke%22%20%28Idelsohn%2C%201932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mordkhe_Rivesman%27s_Hanukkah_song_%22Khaneke,_oy_Khaneke%22_(Idelsohn,_1932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mordkhe (Mark) Rivesman (1868–1924), author; Abraham Zevi Idelsohn (1882–1938). ed.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1932",
+   "width": 1024,
+   "height": 499,
+   "caption": "שיר החנוכה של מרדכי ריבסמן, במהדורה של אידלסון משנת 1932"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%2C%20Tiferet%20Yisrael%20Synagogue%20%2802%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem,_Tiferet_Yisrael_Synagogue_(02).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 2160,
+   "height": 1620,
+   "caption": "בית הכנסת תפארת ישראל בירושלים, שנות העשרים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%2C%20Tiferet%20Yisrael%20Synagogue%20%2804%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem,_Tiferet_Yisrael_Synagogue_(04).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underwood & Underwood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1500,
+   "height": 1125,
+   "caption": "בית הכנסת תפארת ישראל ובתי ירושלים, 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edison%20phonograph%20with%20wax%20cylinder%20record%2C%201811%20Kid%20Ory%20Historic%20House%2C%20LaPlace%2C%20Louisiana%20B.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edison_phonograph_with_wax_cylinder_record,_1811_Kid_Ory_Historic_House,_LaPlace,_Louisiana_B.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Infrogmation of New Orleans",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-08-31",
+   "width": 5184,
+   "height": 3888,
+   "caption": "פונוגרף של אדיסון עם גליל שעווה, בבית מוזיאון בלואיזיאנה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EdisonWaxCylinderPhonograph.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EdisonWaxCylinderPhonograph.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DanielPenfield",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-20",
+   "width": 2322,
+   "height": 4128,
+   "caption": "פונוגרף של חברת אדיסון עם משפך, במוזיאון למורשת האמריקנית"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%20original%20Edison%E2%80%99s%20wax%20cylinder%2C%20predating%20vinyl%20records%20%285956769940%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:An_original_Edison%E2%80%99s_wax_cylinder,_predating_vinyl_records_(5956769940).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcin Wichary from San Francisco, Calif.",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-07-17",
+   "width": 3168,
+   "height": 4752,
+   "caption": "גליל שעווה מקורי של אדיסון ונרתיקו"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20wax%20cylinder%2C%20NPS%20catalog%20number%20EDIS%2093947.%20%28Credit-%20National%20Park%20Service%29%20%288cea3ebe-155d-451f-676a-8db9ca2398ae%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brown_wax_cylinder,_NPS_catalog_number_EDIS_93947._(Credit-_National_Park_Service)_(8cea3ebe-155d-451f-676a-8db9ca2398ae).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NPS Photo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2011",
+   "width": 576,
+   "height": 512,
+   "caption": "גליל שעווה חום מאוסף שירות הפארקים הלאומיים של ארצות הברית"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

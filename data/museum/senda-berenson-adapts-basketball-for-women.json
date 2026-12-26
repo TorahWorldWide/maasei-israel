@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -211,7 +213,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -271,7 +275,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -339,7 +346,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -449,7 +459,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -497,7 +509,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -571,7 +586,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -1760,6 +1777,189 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senda%20Berenson.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Senda_Berenson.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1893",
+   "width": 250,
+   "height": 317,
+   "caption": "סנדה ברנסון, מייסדת כדורסל הנשים, 1893"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senda%20Berenson%20%28c.%201888%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Senda_Berenson_(c._1888).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1888",
+   "width": 300,
+   "height": 355,
+   "caption": "סנדה ברנסון בפרופיל, בערך 1888"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1882%20SendaBerenson%20byJamesNotman.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1882_SendaBerenson_byJamesNotman.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "James Notman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1882",
+   "width": 299,
+   "height": 546,
+   "caption": "דיוקן של סנדה ברנסון בצילום של ג'יימס נוטמן, 1882"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basketball%20court%20diagram%201903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basketball_court_diagram_1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Senda Berenson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2013-04-04",
+   "width": 2095,
+   "height": 1499,
+   "caption": "תרשים של מגרש כדורסל הנשים לפי הכללים שאומצו ב 1899"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith-College-Class-1902-basketball-team.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smith-College-Class-1902-basketball-team.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown ca. 1902 photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1902",
+   "width": 1061,
+   "height": 608,
+   "caption": "קבוצת הכדורסל של מחזור 1902 בסמית קולג'"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith%20College%20basketball%20tickets.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smith_College_basketball_tickets.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sphilbrick",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-04-04",
+   "width": 2191,
+   "height": 1515,
+   "caption": "כרטיסים למשחקי כדורסל נשים בין המחזורים בסמית קולג', 1897 ו 1900"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20Basketball%20Guide%20for%20Women%20%281915%20edition%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Official_Basketball_Guide_for_Women_(1915_edition).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1915",
+   "width": 250,
+   "height": 337,
+   "caption": "עטיפת המדריך הרשמי של ספולדינג לכדורסל נשים, מהדורת 1915"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith%20College%20Gym%20after1891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smith_College_Gym_after1891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1891",
+   "width": 2293,
+   "height": 1527,
+   "caption": "אולם הספורט של הבוגרות בסמית קולג', נורת'המפטון, אחרי 1891"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alumnae%20Gymnasium%20%28Smith%20College%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alumnae_Gymnasium_(Smith_College).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sphilbrick",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-04-04",
+   "width": 2056,
+   "height": 1426,
+   "caption": "חזית אולם הבוגרות; מאחורי החלונות העליונים נערכו משחקי כדורסל הנשים הראשונים"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith%20Alumnae%20Gymnasium%2C%20Smith%20College%2C%20Northampton%20MA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smith_Alumnae_Gymnasium,_Smith_College,_Northampton_MA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Phelan",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-15",
+   "width": 3072,
+   "height": 2304,
+   "caption": "אולם הספורט של הבוגרות בסמית קולג', נורת'המפטון, 2012"
   }
  ],
  "check": {

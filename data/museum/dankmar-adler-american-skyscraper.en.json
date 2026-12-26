@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -150,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -329,7 +333,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m11",
+    "m12",
+    "m13",
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -389,7 +400,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -470,7 +488,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -585,7 +605,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -668,7 +690,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +743,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m20"
+   ]
   }
  ],
  "disagreements": [
@@ -1680,7 +1710,383 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wainwright%20Building%2C%20St.%20Louis%20-%2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_St._Louis_-_13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dwhartwig",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-10-17",
+   "width": 4000,
+   "height": 5424,
+   "caption": "The Wainwright Building in St. Louis, photographed in 2021"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dankmar%20Adler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dankmar_Adler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 382,
+   "height": 537,
+   "caption": "Portrait photograph of Dankmar Adler, taken before 1900"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wainwright%20building%20st%20louis%20USA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wainwright_building_st_louis_USA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 3192,
+   "height": 3576,
+   "caption": "The Wainwright Building in St. Louis"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auditorium%20Building%2C%20Chicago%20%283678137097%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auditorium_Building,_Chicago_(3678137097).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cornell University Library",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1890-01-01",
+   "width": 1536,
+   "height": 1091,
+   "caption": "The Auditorium Building in Chicago by Adler & Sullivan, photographed about 1890 to 1895"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auditorium%20Building4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auditorium_Building4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cervin Robinson, photographer.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1963-07-21",
+   "width": 1024,
+   "height": 743,
+   "caption": "The Auditorium Building in Chicago, seen from the southeast in 1963"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicago%20Auditorium%20Building%20Postcard%201906%20%28Front%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chicago_Auditorium_Building_Postcard_1906_(Front).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "V. O. Hammon Publishing Co., Chicago",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 1650,
+   "height": 1049,
+   "caption": "A 1906 postcard of the Auditorium Hotel and Annex in Chicago"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auditorium%20Building%2C%20Michigan%20Avenue%2C%20Chicago%2C%20IL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auditorium_Building,_Michigan_Avenue,_Chicago,_IL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Warren LeMay",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2022-11-07",
+   "width": 3822,
+   "height": 2866,
+   "caption": "The Auditorium Building on Michigan Avenue, Chicago, 2022"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20H.%20Sullivan%20-%20Auditorium%20Building%20%28K%29%2C%20Chicago%2C%20IL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_H._Sullivan_-_Auditorium_Building_(K),_Chicago,_IL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bmzuckerman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1999",
+   "width": 5728,
+   "height": 3824,
+   "caption": "The arched entrance of the Auditorium Building in Chicago, 1999"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20H.%20Sullivan%20-%20Auditorium%20Building%2C%20Chicago%2C%20IL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_H._Sullivan_-_Auditorium_Building,_Chicago,_IL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bmzuckerman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1999",
+   "width": 3824,
+   "height": 5728,
+   "caption": "The tower of the Auditorium Building, designed by Adler & Sullivan, 1999"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20H.%20Sullivan%20-%20Auditorium%20Building%20%28M%29%2C%20Chicago%2C%20IL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_H._Sullivan_-_Auditorium_Building_(M),_Chicago,_IL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bmzuckerman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1999",
+   "width": 5728,
+   "height": 3824,
+   "caption": "The rough stone ground floor of the Auditorium Building, 1999"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wainwright%20Building%2C%20St.%20Louis%20-%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_St._Louis_-_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dwhartwig",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-10-17",
+   "width": 3974,
+   "height": 3225,
+   "caption": "The entrance of the Wainwright Building in St. Louis, 2021"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wainwright%20Building%2C%20St.%20Louis%20-%2011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_St._Louis_-_11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dwhartwig",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-10-17",
+   "width": 5530,
+   "height": 3884,
+   "caption": "Upper floors and decorated cornice of the Wainwright Building, 2021"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wainwright%20Building%2C%20St.%20Louis%20-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_St._Louis_-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dwhartwig",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-10-17",
+   "width": 4000,
+   "height": 6000,
+   "caption": "An ornamented panel on the Wainwright Building in St. Louis, 2021"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChicagoStockExchange01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChicagoStockExchange01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:JeremyA",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2004",
+   "width": 2000,
+   "height": 1500,
+   "caption": "The former entrance arch of the Chicago Stock Exchange, now at the Art Institute of Chicago"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elevator%20Enclosure%20Grill%20with%20T-Plate%20from%20the%20Chicago%20Stock%20Exchange%2C%20by%20Dankmar%20Adler%20and%20Louis%20Henri%20Sullivan%2C%201893-1894%2C%20cast%20iron%2C%20wrought%20iron%2C%20and%20copper%20alloy%20-%20Chazen%20Museum%20of%20Art%20-%20DSC02457.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elevator_Enclosure_Grill_with_T-Plate_from_the_Chicago_Stock_Exchange,_by_Dankmar_Adler_and_Louis_Henri_Sullivan,_1893-1894,_cast_iron,_wrought_iron,_and_copper_alloy_-_Chazen_Museum_of_Art_-_DSC02457.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2013-07-21",
+   "width": 3648,
+   "height": 5472,
+   "caption": "An elevator grille from the Chicago Stock Exchange, in the Chazen Museum of Art"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staircase%20from%20Chicago%20Stock%20Exchange%20Building%2C%20Chicago%20MET%20243867.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staircase_from_Chicago_Stock_Exchange_Building,_Chicago_MET_243867.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Sullivan / Dankmar Adler",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1893",
+   "width": 2400,
+   "height": 3000,
+   "caption": "A staircase from the Chicago Stock Exchange Building, 1893"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staircase%20from%20Chicago%20Stock%20Exchange%20Building%2C%20Chicago%20MET%20243868.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staircase_from_Chicago_Stock_Exchange_Building,_Chicago_MET_243868.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Sullivan / Dankmar Adler",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1893",
+   "width": 1912,
+   "height": 2384,
+   "caption": "A railing section from the Chicago Stock Exchange staircase, 1893"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20H.%20Sullivan%20-%20Prudential%20%28Guaranty%29%20Building%20%283%29%2C%20Buffalo%2C%20NY.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_H._Sullivan_-_Prudential_(Guaranty)_Building_(3),_Buffalo,_NY.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bmzuckerman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1991",
+   "width": 3824,
+   "height": 5728,
+   "caption": "Corner detail of the Guaranty (Prudential) Building in Buffalo, built 1895 to 1896"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliel%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eliel_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Legimet",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-11",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Eliel House in Chicago, built in 1886 to a design by Adler and Sullivan for Adler's cousin"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auditorium%20Building%20Chicago%20June%2030%2C%202012-91.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auditorium_Building_Chicago_June_30,_2012-91.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victorgrigas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012",
+   "width": 2706,
+   "height": 4059,
+   "caption": "Historic landmark plaques on the Auditorium Building, 2012"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

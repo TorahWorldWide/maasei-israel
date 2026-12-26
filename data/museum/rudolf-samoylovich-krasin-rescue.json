@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "תפקיד",
@@ -138,7 +140,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -268,7 +272,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s4",
@@ -333,7 +339,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -382,7 +392,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -430,7 +442,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -519,7 +533,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -593,7 +611,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -653,7 +673,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -713,7 +738,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1759,7 +1788,336 @@
    "date": "1928-07-17"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Samoylovich%20Alexandra%20Kollontai%20Paul%20Oras%201928.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf_Samoylovich_Alexandra_Kollontai_Paul_Oras_1928.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1928-09-10",
+   "width": 1392,
+   "height": 1084,
+   "caption": "סמוילוביץ', השגרירה אלכסנדרה קולונטאי והקומיסר פאול אוראס על הקרסין, 1928"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87%20%D0%A0%D1%83%D0%B4%D0%BE%D0%BB%D1%8C%D1%84%20%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%BE%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D1%83%D0%B4%D0%BE%D0%BB%D1%8C%D1%84_%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1940",
+   "width": 1063,
+   "height": 1418,
+   "caption": "רודולף לזרביץ' סמוילוביץ', לפני 1940"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Professeur%20Rudolf%20Samo%C3%AFlovitch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Professeur_Rudolf_Samo%C3%AFlovitch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georges Chevalier",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1929-03-08",
+   "width": 1519,
+   "height": 2048,
+   "caption": "הפרופסור רודולף סמוילוביץ', 1929"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska%20unds%C3%A4ttningsexpeditionen%201928-%20Isbrytaren%20Krasin-%20DIG131415.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Svenska_unds%C3%A4ttningsexpeditionen_1928-_Isbrytaren_Krasin-_DIG131415.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1928",
+   "width": 3543,
+   "height": 2288,
+   "caption": "שוברת הקרח קרסין, ולפניה אנשי משלחת ואוהל, 1928"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska%20unds%C3%A4ttningsexpeditionen%201928-%20Isbrytaren%20Krasin-%20DIG131403.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Svenska_unds%C3%A4ttningsexpeditionen_1928-_Isbrytaren_Krasin-_DIG131403.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1928",
+   "width": 3543,
+   "height": 2665,
+   "caption": "שוברת הקרח קרסין במפרץ קינגס ביי, 1928"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0363Fb.%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3.%20%D0%9C%D1%83%D0%B7%D0%B5%D0%B9%20%22%D0%9B%D0%B5%D0%B4%D0%BE%D0%BA%D0%BE%D0%BB%20%22%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BD%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0363Fb._%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%22%D0%9B%D0%B5%D0%B4%D0%BE%D0%BA%D0%BE%D0%BB_%22%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BD%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Александровы АГ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-08-09",
+   "width": 3960,
+   "height": 3209,
+   "caption": "העתק של הציור \"קרסין בקרח\", 1928, במוזיאון קרסין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IJsbrekers%2C%20SFA022806447.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IJsbrekers,_SFA022806447.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928",
+   "width": 3543,
+   "height": 2226,
+   "caption": "קבלת הפנים לקרסין בלנינגרד, 1928: סמוילוביץ' עם אשתו ובנו"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IJsbrekers%2C%20SFA022806446.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IJsbrekers,_SFA022806446.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928",
+   "width": 3543,
+   "height": 2203,
+   "caption": "מסע הניצחון בלנינגרד, 1928: סמוילוביץ', הקפטן אגה והטייס צ'וחנובסקי"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IJsbrekers%2C%20SFA022806445.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IJsbrekers,_SFA022806445.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928-10-06",
+   "width": 3542,
+   "height": 2589,
+   "caption": "חגיגה לשובה של הקרסין אחרי 112 ימים בקוטב, לנינגרד, 6 באוקטובר 1928"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2000.%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%200556%20hi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2000._%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8_0556_hi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Почта России",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2000",
+   "width": 555,
+   "height": 255,
+   "caption": "בול רוסי משנת 2000 לזכר סמוילוביץ', עם הקרסין והצלת משלחת איטליה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20luchtschip%20Italia%20onder%20commando%20van%20generaal%20Arturo%20Nobile%20bij%20de%20afvaart%20voor%20de%2C%20SFA001014043.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_luchtschip_Italia_onder_commando_van_generaal_Arturo_Nobile_bij_de_afvaart_voor_de,_SFA001014043.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 2915,
+   "height": 2193,
+   "caption": "ספינת האוויר איטליה יוצאת לטיסה לקוטב הצפוני, שפיצברגן, מאי 1928"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Generaal%20Umberto%20Nobile%20neemt%20vanuit%20een%20raam%20van%20zijn%20luchtschip%20Italia%20afscheid%20voor%20een%20vlucht%2C%20SFA003000975.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Generaal_Umberto_Nobile_neemt_vanuit_een_raam_van_zijn_luchtschip_Italia_afscheid_voor_een_vlucht,_SFA003000975.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 3033,
+   "height": 2320,
+   "caption": "אומברטו נובילה נפרד מחלון ספינת האוויר איטליה, שפיצברגן, 1928"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20Italiaanse%20luchtschip%20Italia%20in%20Kingsbay%20op%20Spitsbergen%20voor%20zijn%20fatale%20vlucht%20over%20de%2C%20SFA003000962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_Italiaanse_luchtschip_Italia_in_Kingsbay_op_Spitsbergen_voor_zijn_fatale_vlucht_over_de,_SFA003000962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 2847,
+   "height": 2469,
+   "caption": "ספינת האוויר איטליה בקינגס ביי לפני טיסתה האחרונה, 1928"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radioapparatuur%20van%20het%20verongelukte%20luchtschip%20Italia%20tijdens%20de%20noordpool-expeditie%20van%20N%2C%20SFA022814969.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Radioapparatuur_van_het_verongelukte_luchtschip_Italia_tijdens_de_noordpool-expeditie_van_N,_SFA022814969.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 3544,
+   "height": 2801,
+   "caption": "ציוד רדיו של ספינת האוויר איטליה שהתרסקה, 1928"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Generaal%20Arturo%20Nobile%2C%20met%20gebroken%20arm%20en%20gebroken%20been%2C%20gered%20na%20de%20ramp%20met%20zijn%20luchtschip%2C%20SFA001014046.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Generaal_Arturo_Nobile,_met_gebroken_arm_en_gebroken_been,_gered_na_de_ramp_met_zijn_luchtschip,_SFA001014046.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1928",
+   "width": 2961,
+   "height": 2114,
+   "caption": "הגנרל נובילה, עם יד ורגל שבורות, בתא שלו על הספינה צ'יטה די מילאנו, יולי 1928"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Cervantes%20in%20harbour.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monte_Cervantes_in_harbour.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1928",
+   "width": 1079,
+   "height": 905,
+   "caption": "אוניית הנוסעים הגרמנית מונטה סרוונטס בנמל"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-12068%2C%20%22Graf%20Zeppelin%22%2C%20Samoilowitsch%20am%20Kabinenfenster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12068,_%22Graf_Zeppelin%22,_Samoilowitsch_am_Kabinenfenster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1931",
+   "width": 567,
+   "height": 797,
+   "caption": "סמוילוביץ' בחלון התא של הגרף צפלין, יולי 1931"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-12053%2C%20Rudolf%20Lasarewitsch%20Samoilowitsch%20und%20Hugo%20Eckener.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12053,_Rudolf_Lasarewitsch_Samoilowitsch_und_Hugo_Eckener.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1931",
+   "width": 581,
+   "height": 800,
+   "caption": "סמוילוביץ' והוגו אקנר, ראשי טיסת הגרף צפלין לקוטב, פרידריכסהפן, 1931"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

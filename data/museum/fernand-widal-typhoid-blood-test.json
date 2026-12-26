@@ -44,7 +44,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -167,7 +169,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -228,7 +233,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -374,7 +381,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -495,7 +507,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -549,7 +564,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -722,7 +739,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m12",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1797,7 +1819,247 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Fernand%20Isidore%20Widal.%20Photograph%20by%20Studio%20Phebus.%20Wellcome%20V0027334.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges_Fernand_Isidore_Widal._Photograph_by_Studio_Phebus._Wellcome_V0027334.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/bf/0a/f5d08368903dcfc784a863f29e68.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027334.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2382,
+   "height": 3240,
+   "caption": "פרננד וידאל ליד מיקרוסקופ, צילום של סטודיו פבוס"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Widal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fernand_Widal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 954,
+   "height": 1338,
+   "caption": "דיוקן של פרננד וידאל"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Fernand%20Isidore%20Widal.%20Photograph%20by%20Kaufmann-Fabry.%20Wellcome%20V0027333.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges_Fernand_Isidore_Widal._Photograph_by_Kaufmann-Fabry._Wellcome_V0027333.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/00/69/548041f8ee168fd36f0fa03f2cc0.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027333.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2492,
+   "height": 2892,
+   "caption": "פרננד וידאל, צילום של קאופמן ופברי"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Fernand%20Isidore%20Widal.%20Photograph%20by%20Eug%C3%A8ne%20Pirou.%20Wellcome%20V0027332.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges_Fernand_Isidore_Widal._Photograph_by_Eug%C3%A8ne_Pirou._Wellcome_V0027332.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/1a/53/a00faf55c2460ba9dbf6e55b164b.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027332.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2300,
+   "height": 3053,
+   "caption": "פרננד וידאל, צילום של אז'ן פירו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges-Ferdinand%20Isidor%20Widal.%20Etching.%20Wellcome%20V0006277.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georges-Ferdinand_Isidor_Widal._Etching._Wellcome_V0006277.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/ee/68/4d8330847399cce224458a05ad48.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0006277.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2480,
+   "height": 2873,
+   "caption": "פרננד וידאל, תחריט"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20G.F.I.%20Widal%20Wellcome%20L0000441.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_G.F.I._Widal_Wellcome_L0000441.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/58/7b/51038500a55888c2a8e40a99e58a.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0000441.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1201,
+   "height": 1718,
+   "caption": "קריקטורה של פרופסור וידאל"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Widal%20Test%20Slide.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Widal_Test_Slide.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sujith",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-28",
+   "width": 1920,
+   "height": 2560,
+   "caption": "לוח בדיקת וידאל ובו גושי צבירה בתגובה לאנטיגנים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Chantemesse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Chantemesse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1128,
+   "height": 1428,
+   "caption": "אנדרה שנטמס, בערך 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue%20de%20l%27ancien%20h%C3%B4pital%20Cochin%2C%20boulevard%20Port%20Royal%2C%2014%C3%A8me%20arrondissement%2C%20Paris%2C%20PH81506.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vue_de_l%27ancien_h%C3%B4pital_Cochin,_boulevard_Port_Royal,_14%C3%A8me_arrondissement,_Paris,_PH81506.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Godefroy, Henri Emile Cimarosa (Paris, 07–08–1837 - 19–09–1913), photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 3000,
+   "height": 2239,
+   "caption": "בית החולים קושן הישן בשדרות פור רויאל בפריז"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baraques%20en%20bois%20de%20l%27ancien%20h%C3%B4pital%20Cochin%2C%2014%C3%A8me%20arrondissement%2C%20Paris%2C%20PH81550.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Baraques_en_bois_de_l%27ancien_h%C3%B4pital_Cochin,_14%C3%A8me_arrondissement,_Paris,_PH81550.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roux, Ferdinand, photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1906",
+   "width": 3000,
+   "height": 2401,
+   "caption": "צריפי עץ של בית החולים קושן הישן בפריז, 14 באוגוסט 1906"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B4pital%20Cochin%2C%20Paris%208%20May%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Cochin,_Paris_8_May_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guilhem Vellut from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-05-08",
+   "width": 3648,
+   "height": 4514,
+   "caption": "בית החולים קושן בפריז, 2017"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B4pital%20Fernand-Widal%2C%20fa%C3%A7ade%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Fernand-Widal,_fa%C3%A7ade_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Coyau",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-10",
+   "width": 3456,
+   "height": 2304,
+   "caption": "הכניסה לבית החולים פרננד וידאל בפריז"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernand%20Widal%20tombe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fernand_Widal_tombe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ManoSolo13241324",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-15",
+   "width": 3072,
+   "height": 4080,
+   "caption": "קברו של פרננד וידאל בבית הקברות מונמרטר"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

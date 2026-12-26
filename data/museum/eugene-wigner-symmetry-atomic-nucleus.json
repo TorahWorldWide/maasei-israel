@@ -1,0 +1,1651 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "eugene-wigner-symmetry-atomic-nucleus",
+ "deed": "הפיזיקאי יוג'ין ויגנר גילה ויישם עקרונות סימטריה יסודיים בתורת גרעין האטום והחלקיקים היסודיים.",
+ "canonical_type": "scientific-discovery",
+ "year": "1927",
+ "title": "יוג'ין ויגנר, הפיזיקאי שחקר את גרעין האטום בעזרת הסימטריה",
+ "trailer": [
+  {
+   "text": "הפיזיקאי יוג'ין ויגנר גילה ויישם עקרונות סימטריה יסודיים בתורת גרעין האטום והחלקיקים היסודיים, ועל כך קיבל פרס נובל.",
+   "claims": [
+    "c66",
+    "c67"
+   ]
+  },
+  {
+   "text": "בגיל 22 הוא חזר לבודפשט לעזור לאביו בבית העורות, ולדבריו לא הסתדר שם במיוחד.",
+   "claims": [
+    "c12",
+    "c13"
+   ]
+  },
+  {
+   "text": "אחר כך, בברלין, נשאל מדוע האטומים בגבישים נמצאים לעתים כה קרובות על צירי סימטריה או במישורי סימטריה.",
+   "claims": [
+    "c15",
+    "c16",
+    "c18"
+   ]
+  },
+  {
+   "text": "כשהגיש לכתב עת מתמטי את כתב היד של מאמר שנעשה מפורסם, הוא נדחה כלא מעניין.",
+   "claims": [
+    "c53",
+    "c56"
+   ]
+  },
+  {
+   "text": "ובאמצע שנות ה-50 הראו תצפיות בדעיכת ביתא שהסימטריה בין ימין לשמאל לא מתקיימת שם, וויגנר הופתע מאוד.",
+   "claims": [
+    "c63",
+    "c61"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "בודפשט, 17 בנובמבר 1902",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "משפחה",
+   "value": "משפחה יהודית שהתנצרה בשנות העשרה שלו",
+   "claims": [
+    "c2",
+    "c4"
+   ]
+  },
+  {
+   "label": "מושג הזוגיות",
+   "value": "מאמר מ-1927",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "label": "המאמר על חבורת לורנץ",
+   "value": "ינואר 1939",
+   "claims": [
+    "c51"
+   ]
+  },
+  {
+   "label": "פרס נובל",
+   "value": "פיזיקה, 1963",
+   "claims": [
+    "c66"
+   ]
+  },
+  {
+   "label": "נפטר",
+   "value": "פרינסטון, 1 בינואר 1995",
+   "claims": [
+    "c70"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הבית בבודפשט",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "יוג'ין ויגנר נולד בבודפשט ב-17 בנובמבר 1902.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "לפי קתרין וסטפול במילון הביוגרפי המדעי, שני הוריו היו יהודים, אבל היהדות לא נשמרה בבית בקפדנות.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "כנער הוא קיבל חינוך דתי מרב מקומי וגם מכומר.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "בגיל 13 הוא התכונן לבר המצווה שלו.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "מאוחר יותר בשנות העשרה שלו התנצרה המשפחה ועברה לכנסייה הלותרנית.",
+      "claims": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אביו ניהל בית חרושת לעורות, וקיווה שבנו ימלא את מקומו בבוא היום.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "ב-1915 נכנס ויגנר לתיכון הלותרני בבודפשט.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "שם הוא פגש את ג'ון פון נוימן, שלמד בכיתה שמתחתיו.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "בנאומו בסעודת הנובל ב-1963 סיפר ויגנר שראץ, המורה שלו למתמטיקה בתיכון, עורר בו חוש ליופיו של המקצוע.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "מבית העורות אל הגבישים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אביו טען שמסלול ההכנה המעשי היחיד הוא לימודי הנדסה כימית.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "ב-1921 נרשם ויגנר ללימודי הנדסה כימית בבית הספר הטכני הגבוה בברלין.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "ב-1925 הוא קיבל תואר דוקטור, ובגיל 22 חזר לבודפשט לעזור לאביו בבית העורות.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "לדבריו, הוא לא הסתדר שם במיוחד.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אחרי שנה, לא מרוצה מהעבודה, הוא קיבל בשמחה משרת עוזר.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "המשרה הייתה אצל קרל ויסנברג, חוקר גבישים בקרני רנטגן, באוניברסיטת ברלין.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "ויסנברג הבחין בשליטה של ויגנר במתמטיקה ונתן לו בעיה.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "הבעיה דרשה בירור של יסודות תורת החבורות, שנקראת במקור גם תורת הסימטריה.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "בריאיון מ-1981 שחזר ויגנר את השאלה: איך זה שהאטומים בגבישים נמצאים לעתים כה קרובות על צירי סימטריה או במישורי סימטריה?",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "בריאיון אחר הוא זכר שהתבקש להוכיח שהמצבים היציבים בגבישים הם נקודות סימטריה.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "העצה של פון נוימן",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "תורת הסימטריה משכה את ויגנר, והוא תהה אם יש לה שימושים במכניקת הקוונטים.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "הוא דן בשאלה עם פון נוימן, שאותו פגש בתיכון.",
+      "claims": [
+       "c21",
+       "c8"
+      ]
+     },
+     {
+      "text": "פון נוימן הרהר בבעיה זמן קצר והמליץ לו לקרוא מאמרים של פרובניוס ושור על ההצגות האי-פריקות של חבורות סימטריה.",
+      "claims": [
+       "c21",
+       "c22"
+      ]
+     },
+     {
+      "text": "ויגנר זכר שפון נוימן אמר לו שאולי יוכל לפתח את זה בעצמו, אבל שזה אחד הדברים שעליהם בנה פרובניוס הזקן את שמו.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בעזרת הכלים של תורת החבורות הוא גזר כללים רבים לספקטרום של האטומים.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "בגטינגן חלה המתמטיקאי דויד הילברט במחלה קשה ופרש כמעט לגמרי מעבודתו המקצועית.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "כך מצא את עצמו ויגנר במשרה בלי חובות רשמיות.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "שמאל, ימין והספר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "במאמר מ-1927 על חוקי השימור של מכניקת הקוונטים הציג ויגנר מושג חדש, זוגיות.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "לפי הערך של EBSCO, הוא פרסם עם ג'ון פון נוימן שלושה מאמרים על מה שנקרא לימים חוק שימור הזוגיות, שקובע שאי אפשר לזהות שמאל וימין בתגובות יסודיות.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "ויגנר אמר שהוא לא ראה בזוגיות תגלית.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "המושגים על סימטריית ימין ושמאל תוקנו חלקית בהמשך, בידי יאנג ולי.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ויגנר סיפר על עוינות מסוימת כלפי תורת החבורות.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "הוא הזכיר ביטוי על חיסול \"מטרד החבורות\".",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "בריאיון אחר נקשר הביטוי לפיזיקאי פאולי, וויגנר חשב שגם שרדינגר כנראה השתמש בו, אבל אמר שהוא לא זוכר היטב.",
+      "claims": [
+       "c-fix-5",
+       "c32"
+      ]
+     },
+     {
+      "text": "ליאו סילארד ביקש ממנו בכל הרצינות לכתוב ספר על תורת החבורות ושימושיה.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "ויגנר התחיל לכתוב את ספרו על תורת החבורות ומכניקת הקוונטים של הספקטרום האטומי.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "זה לא היה הספר הראשון על שימושי תורת החבורות במכניקת הקוונטים.",
+      "claims": [
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בטקס פרס נובל ב-1963 נאמר לו שבסוף שנות ה-20 הוא הניח את היסוד לתורת הסימטריות במכניקת הקוונטים.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "לפי הפרופיל שלו באתר מפגשי לינדאו, הוא לא היה לבד במאמץ הזה, אבל היה הפיזיקאי הראשון שהשתמש בטיעונים מתורת החבורות ובתכונות סימטריה כדי לגזור חוקי פיזיקה.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "המשרה שנעלמה בברלין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בין 1930 ל-1933 חילק ויגנר את השנה בין פרינסטון לברלין.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "ב-1933 נעלמה המשרה שלו בברלין בגלל החוקים שהעבירו הנאצים.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "המשפחה התנצרה כבר בשנות העשרה שלו.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "ובכל זאת הוא ידע שהמינויים שלו בברלין יבוטלו בגלל הרקע היהודי שלו, כך לפי ספר הזיכרון של האקדמיה הלאומית.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "הכוח שבתוך הגרעין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מיד אחרי גילוי הנייטרון ב-1932 חקר ויגנר את הקשר בין תכונת הרוויה של אנרגיות הקשר בגרעין לבין הטווח הקצר של הכוח בין הנוקלאונים, וגם את תכונות הסימטריה של הכוח הזה.",
+      "claims": [
+       "c41",
+       "c42"
+      ]
+     },
+     {
+      "text": "נוקלאון הוא פרוטון או נייטרון.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "בנאום הענקת הפרס נאמר שב-1933 עשה ויגנר צעד חשוב מאוד בחקר הכוחות האלה.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "הכוח בין שני נוקלאונים חלש מאוד, אלא אם המרחק ביניהם קטן מאוד.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "במרחק קטן כזה הוא חזק פי מיליון מהכוחות החשמליים שבין האלקטרונים בחלק החיצוני של האטום.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "הכוח הזה זהה, בין שהנוקלאונים הם פרוטונים ובין שהם נייטרונים.",
+      "claims": [
+       "c43"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "יחד עם גרגורי ברייט, יוג'ין פינברג ואחרים פיתח ויגנר את תורת הסופר-מולטיפלטים.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "לסימטריה מרחבית היה בה תפקיד מפתח בתיאור מצבי הגרעין.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי נאום הענקת הפרס, רוב התכונות המהותיות של הגרעינים נובעות מסימטריות של חוקי התנועה, שתקפותן כללית.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "סימטריות כאלה חקר ויגנר עוד קודם לכן, בחוקי התנועה של האלקטרונים.",
+      "claims": [
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "החוקים האלה לא מבדילים בין שמאל לימין, ולפיהם אחורה בזמן שקול לקדימה בזמן.",
+      "claims": [
+       "c49",
+       "c50"
+      ]
+     },
+     {
+      "text": "אותו נאום הזכיר גם שיאנג ולי תיקנו חלקית את המושגים הקודמים על ימין ושמאל.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "המאמר שנדחה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בינואר 1939 פרסם ויגנר מאמר על ההצגות האוניטריות של חבורת לורנץ הלא הומוגנית.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "הוא כתב שהנושא הוצע לו כבר ב-1928 בידי הפיזיקאי פול דיראק.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "את החקירה הראשונה בנושא הוא זקף לזכות מאיורנה.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ברשימה שהתפרסמה ב-1979 סיפר ויגנר מה קרה לכתב היד.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "כתב היד הוגש לכתב עת מתמטי, ונדחה כלא מעניין.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "פון נוימן, ששמע על כך מוויגנר, ענה לו שישמחו מאוד לפרסם את המאמר בכתב העת Annals of Mathematics.",
+      "claims": [
+       "c-fix-7",
+       "c-fix-8"
+      ]
+     },
+     {
+      "text": "המאמר היה מתמטי לגמרי, אבל הוא נולד כדי לענות על שאלה בפיזיקה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "נכון ל-1979 הוא צוטט יותר מ-430 פעמים מאז 1961.",
+      "claims": [
+       "c55"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ג'ון באאז ואהרון לאודה מכנים את המאמר מ-1939 מפורסם.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "קתרין וסטפול כותבת במילון הביוגרפי המדעי שוויגנר הצליח לתת מיון מלא של כל החלקיקים היסודיים שהיו ידועים אז.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "גם במודל הסטנדרטי, כותבים באאז ולאודה, חלקיקים יסודיים מתוארים כהצגות אי-פריקות בעלות אנרגיה חיובית.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "הכורים של המלחמה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "במלחמת העולם השנייה עמד ויגנר בראש קבוצה שתכננה כורים גרעיניים לייצור.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "הכורים נועדו להפוך אורניום לפלוטוניום לנשק.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "כשחברת דופונט בנתה את הכורים בהנפורד, עבר ויגנר בעצמו על כל שרטוט.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הסימטריה שלא התקיימה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "באמצע שנות ה-50 בחנו ניסויים את דעיכת ביתא של גרעינים.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "את הניסוי הראשון ביצעו הפיזיקאית צ'יין-שיונג וו ושותפיה.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "נמצא שבתהליך חסרה סימטריית ימין ושמאל, שקודם לכן הניחו שהיא קיימת.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "ויגנר הופתע מאוד.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "יאנג ולי, שתיקנו חלקית את המושגים הקודמים על ימין ושמאל, קיבלו את פרס נובל לפיזיקה לשנת 1957.",
+      "claims": [
+       "c29",
+       "c64"
+      ]
+     },
+     {
+      "text": "לפי מאמרו של לאונרד סולון, תורת הזוגיות של ויגנר הופרכה במקרה המיוחד הזה, אבל נשארה ברובה על כנה.",
+      "claims": [
+       "c-fix-6",
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "חצי פרס ודלת פתוחה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1963 קיבל ויגנר פרס נובל לפיזיקה על תרומותיו לתורת גרעין האטום והחלקיקים היסודיים.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "הנימוק ציין במיוחד את הגילוי והיישום של עקרונות סימטריה יסודיים.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "הוא קיבל חצי מהפרס, ואת החצי השני חלקו מריה גפרט מאייר והנס ינסן על תגליותיהם בנוגע למבנה הקליפות של הגרעין.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "בנאום הענקת הפרס נאמר שהשיטות הכלליות של ויגנר היו חשובות ביותר גם ליישומים של מודל הקליפות.",
+      "claims": [
+       "c69"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ויגנר נפטר בפרינסטון ב-1 בינואר 1995.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "פרדריק זייץ כתב עליו בכתב העת נייצ'ר שהוא הכניס לפיזיקה את השיטות רבות העוצמה של תורת החבורות.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "בספר הזיכרון של האקדמיה הלאומית מסופר שוויגנר התעקש שאחרים יעברו בדלת לפניו, וכמעט אי אפשר היה לסרב לו.",
+      "claims": [
+       "c72"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "האם היהדות נשמרה בבית?",
+   "versions": [
+    {
+     "says": "לפי וסטפול, היא לא נשמרה בקפדנות.",
+     "claims": [
+      "c2"
+     ]
+    },
+    {
+     "says": "לפי אתר MacTutor, ההורים באו מרקע יהודי אבל לא קיימו את היהדות.",
+     "claims": [
+      "c73"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "האם ויגנר הכיר את ספר האלגברה של ובר לפני שקיבל את הבעיה על הגבישים?",
+   "versions": [
+    {
+     "says": "ויגנר זכר בריאיון שנאמר לו לקרוא את ובר ואז להוכיח את הטענה על הגבישים.",
+     "claims": [
+      "c19"
+     ]
+    },
+    {
+     "says": "לפי MacTutor, הוא כבר קרא את ספר האלגברה של היינריך ובר בגלל התעניינותו בגבישים.",
+     "claims": [
+      "c74"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "האם מושג הזוגיות היה חידוש?",
+   "versions": [
+    {
+     "says": "לפי MacTutor, ויגנר הציג אותו במאמר מ-1927 כמושג חדש.",
+     "claims": [
+      "c26"
+     ]
+    },
+    {
+     "says": "ויגנר עצמו אמר שהוא לא ראה בזה תגלית.",
+     "claims": [
+      "c28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "מתי התחיל ויגנר לעבוד על הכוחות בגרעין?",
+   "versions": [
+    {
+     "says": "לפי ספר הזיכרון של האקדמיה הלאומית, מיד אחרי גילוי הנייטרון ב-1932.",
+     "claims": [
+      "c41"
+     ]
+    },
+    {
+     "says": "נאום הענקת פרס נובל מתארך את הצעד החשוב שלו ל-1933.",
+     "claims": [
+      "c44"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "האם גם משפחת האב הייתה יהודית?",
+   "versions": [
+    {
+     "says": "לפי וסטפול, שני ההורים היו יהודים.",
+     "claims": [
+      "c2"
+     ]
+    },
+    {
+     "says": "גם לפי MacTutor, שני ההורים באו מרקע יהודי.",
+     "claims": [
+      "c73"
+     ]
+    },
+    {
+     "says": "ויגנר עצמו אמר בריאיון שאמו הייתה יהודייה. על משפחת אביו הוא ידע מעט מאוד, והתרשמותו הייתה שהיא לא יהודית.",
+     "claims": [
+      "c-fix-1",
+      "c-fix-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "איפה הופיע לראשונה רעיון הזוגיות?",
+   "versions": [
+    {
+     "says": "לפי MacTutor, במאמר של ויגנר מ-1927.",
+     "claims": [
+      "c26"
+     ]
+    },
+    {
+     "says": "הערך של EBSCO קושר את חוק שימור הזוגיות לשלושה מאמרים שוויגנר פרסם עם פון נוימן.",
+     "claims": [
+      "c27"
+     ]
+    },
+    {
+     "says": "לפי לאונרד סולון, ויגנר פיתח את החוק בגטינגן ב-1928.",
+     "claims": [
+      "c-fix-4"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "ויגנר סיפר שכתב היד נדחה, אבל במקורות שבדקנו לא מצאנו את שם כתב העת.",
+   "claims": [
+    "c53"
+   ]
+  },
+  {
+   "text": "לא ברור מי טבע את הביטוי \"מטרד החבורות\". בריאיון עם ויגנר הוא נקשר לפאולי, וויגנר חשב שגם שרדינגר כנראה השתמש בו, אבל לא זכר היטב.",
+   "claims": [
+    "c31",
+    "c32",
+    "c-fix-5"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "ויגנר נולד בבודפשט ב-17 בנובמבר 1902.",
+   "source": "src1",
+   "quote": "Wigner was born in Budapest on November 17, 1902, into an upper middle class, predominantly Jewish family.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "שני הוריו של ויגנר היו יהודים, אבל היהדות לא נשמרה בבית בקפדנות.",
+   "source": "src2",
+   "quote": "Although both parents were Jewish, Judaism was not practiced strictly in the home.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "כנער קיבל ויגנר חינוך דתי מרב מקומי וגם מכומר.",
+   "source": "src2",
+   "quote": "As an adolescent Wigner received religious education from a local rabbi as well as a priest.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "הוא התכונן לבר מצווה בגיל 13, ומאוחר יותר בשנות העשרה שלו התנצרה המשפחה.",
+   "source": "src2",
+   "quote": "Although he prepared for his bar mitzvah at thirteen, later in his teens his family converted to Lutheranism.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "לפי MacTutor, המשפחה כולה עברה ללותרניות כשהיה בסוף שנות העשרה שלו.",
+   "source": "src3",
+   "quote": "When he was in his late teens the whole Wigner family became converts to Lutheranism",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "אביו ניהל בית חרושת לעורות וקיווה שבנו ימלא את מקומו.",
+   "source": "src1",
+   "quote": "His father was manager of a leather factory, and clearly hoped that his son eventually would follow him in that post.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "ב-1915 הוא נכנס לתיכון הלותרני בבודפשט.",
+   "source": "src3",
+   "quote": "In 1915 Wigner entered the Lutheran High School in Budapest.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "בתיכון הוא פגש את ג'ון פון נוימן, שלמד בכיתה שמתחתיו.",
+   "source": "src3",
+   "quote": "Here he met John von Neumann who was in the class below him.",
+   "locator": "education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "בנאום הסעודה אמר ויגנר שראץ, המורה שלו למתמטיקה, עורר בו חוש ליופיו של המקצוע.",
+   "source": "src4",
+   "quote": "my mathematics teacher, Ratz, gave me books to read and evoked in me a sense for the beauty of his subject.",
+   "locator": "banquet speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "אביו טען שהנדסה כימית היא מסלול ההכנה המעשי היחיד.",
+   "source": "src2",
+   "quote": "Wigner's father argued that the only practical course was to take chemical engineering as preparation",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "ב-1921 הוא נרשם ללימודי הנדסה כימית בברלין.",
+   "source": "src5",
+   "quote": "he enrolled at the Technische Hochschule in Berlin in 1921 to study chemical engineering.",
+   "locator": "profile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "אחרי הדוקטורט ב-1925 חזר ויגנר בן ה-22 לבודפשט לעזור לאביו.",
+   "source": "src2",
+   "quote": "After receiving his doctoral degree in 1925, the twenty-two-year-old Wigner dutifully returned home to Budapest to help his father at the tannery.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ויגנר אמר שלא הסתדר במיוחד בבית העורות.",
+   "source": "src3",
+   "quote": "I did not get along very well in the tannery.",
+   "locator": "tannery, Wigner's own words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "אחרי שנה הוא קיבל בשמחה משרת עוזר.",
+   "source": "src2",
+   "quote": "Not satisfied with the work, however, after a year he happily accepted an assistantship",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "המשרה הייתה אצל קרל ויסנברג באוניברסיטת ברלין.",
+   "source": "src2",
+   "quote": "with the x-ray crystallographer Karl Weissenberg at the University of Berlin.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "ויסנברג הבחין בשליטתו במתמטיקה ונתן לו בעיה.",
+   "source": "src2",
+   "quote": "Recognizing Wigner's fine command of mathematics, Weissenberg assigned him a problem",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הבעיה דרשה בירור של יסודות תורת החבורות או הסימטריה.",
+   "source": "src2",
+   "quote": "that required an exploration of the elementary aspects of group or symmetry theory.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "ויגנר זכר את השאלה מדוע האטומים בגבישים נמצאים על צירי סימטריה או במישורי סימטריה.",
+   "source": "src6",
+   "quote": "How does it come that the atoms in crystals are so often located on symmetry axes or in symmetry planes?",
+   "locator": "interview, 1981",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "ויגנר זכר שנאמר לו לקרוא את ובר ולהוכיח שמצבים יציבים בגבישים הם נקודות סימטריה.",
+   "source": "src7",
+   "quote": "Here is Weber's read that and then you will prove to me that stable positions in crystals are symmetry points",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "ויגנר תהה אם לתורת הסימטריה יש שימושים במכניקת הקוונטים.",
+   "source": "src1",
+   "quote": "Once caught up in symmetry theory, Wigner wondered if it had applications in the field of quantum mechanics.",
+   "locator": "Berlin",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ויגנר דן בשאלה עם פון נוימן, שהרהר בה זמן קצר.",
+   "source": "src1",
+   "quote": "This led him to discuss the issue with von Neumann, who, after pondering the problem briefly, recommended",
+   "locator": "Berlin",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "פון נוימן המליץ על מאמרי פרובניוס ושור.",
+   "source": "src1",
+   "quote": "recommended that he read the papers of G. Frobenius and I. Schur on the irreducible representations of symmetry groups.",
+   "locator": "Berlin",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "ויגנר זכר את דברי פון נוימן על פרובניוס הזקן.",
+   "source": "src7",
+   "quote": "you could perhaps work it out but this is one of the things on which old Frobenius made his reputation",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "בעזרת תורת החבורות גזר ויגנר כללים רבים לספקטרום האטומי.",
+   "source": "src2",
+   "quote": "Using the tools of group theory, Wigner was able to derive many rules for atomic spectra",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "הילברט חלה קשה, וויגנר נשאר במשרה בלי חובות רשמיות.",
+   "source": "src1",
+   "quote": "Hilbert had become seriously ill and withdrew essentially permanently from professional work, so that Wigner found himself with a position with no formal responsibilities.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "במאמר מ-1927 הציג ויגנר את המושג החדש זוגיות.",
+   "source": "src3",
+   "quote": "introducing in his paper On the conservation laws of quantum mechanics (1927) the new concept of parity.",
+   "locator": "parity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "לפי EBSCO, ויגנר פרסם עם פון נוימן שלושה מאמרים על חוק שימור הזוגיות, שקובע שאי אפשר לזהות שמאל וימין בתגובות יסודיות.",
+   "source": "src8",
+   "quote": "He published three papers with John von Neumann on what came to be called the law of conservation of parity, which states that left and right cannot be identified in fundamental reactions.",
+   "locator": "parity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ויגנר אמר שלא ראה בזוגיות תגלית.",
+   "source": "src7",
+   "quote": "I did not consider that a discovery.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "יאנג ולי תיקנו חלקית את המושגים הקודמים על סימטריית ימין ושמאל.",
+   "source": "src9",
+   "quote": "the partial revision of the earlier concepts concerning the right-left symmetry which was accomplished by Yang and Lee",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "ויגנר סיפר על עוינות מסוימת כלפי תורת החבורות.",
+   "source": "src7",
+   "quote": "There was, first of all, a certain enmity to group theory;",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "ויגנר הזכיר ביטוי על חיסול מטרד החבורות.",
+   "source": "src10",
+   "quote": "You probably know the phrase about abolishing the group pest.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "ויגנר חשב ששרדינגר כנראה השתמש בביטוי, אבל לא זכר היטב.",
+   "source": "src7",
+   "quote": "I think Schroedinger probably used it; I don't really remember too well",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ליאו סילארד ביקש מוויגנר לכתוב ספר על תורת החבורות ושימושיה.",
+   "source": "src1",
+   "quote": "Leo Szilard earnestly requested that Wigner write a book on group theory and its applications",
+   "locator": "book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "ויגנר התחיל לכתוב את ספרו על תורת החבורות.",
+   "source": "src1",
+   "quote": "Thus, Wigner began writing his famous book Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra,",
+   "locator": "book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "ספרו לא היה הראשון בנושא.",
+   "source": "src3",
+   "quote": "Wigner's book on the applications of group theory to quantum mechanics was not the first to appear",
+   "locator": "book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "בטקס נובל נאמר לו שהניח את היסוד לתורת הסימטריות במכניקת הקוונטים.",
+   "source": "src9",
+   "quote": "Professor Wigner. In the late 1920's you laid the foundation of the theory of symmetries in quantum mechanics",
+   "locator": "closing address",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "לפי פרופיל לינדאו, ויגנר לא היה לבד במאמץ הזה, אבל היה הפיזיקאי הראשון שגזר חוקי פיזיקה מתורת החבורות.",
+   "source": "src11",
+   "quote": "Although he was not alone in this endeavour, he was the first physicist to use group-theoretical arguments and symmetry properties to derive physical laws.",
+   "locator": "profile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "בין 1930 ל-1933 הוא חילק את השנה בין פרינסטון לברלין.",
+   "source": "src3",
+   "quote": "From 1930 to 1933 Wigner spent part of the year at Princeton, part at Berlin.",
+   "locator": "Princeton",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "משרתו בברלין נעלמה בגלל החוקים הנאציים מ-1933.",
+   "source": "src3",
+   "quote": "His Berlin post vanished under the Nazi rules passed in 1933",
+   "locator": "Princeton",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ויגנר ידע שמינוייו בברלין יבוטלו בגלל הרקע היהודי שלו.",
+   "source": "src1",
+   "quote": "Wigner was dismayed, since he knew that his appointments in Berlin would be canceled because of his Jewish background.",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "מיד אחרי גילוי הנייטרון ב-1932 פנה ויגנר למחקר בתחום.",
+   "source": "src1",
+   "quote": "Immediately after the discovery of the neutron in 1932, Wigner studied",
+   "locator": "nuclear physics",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "ויגנר חקר את הקשר בין אנרגיות הקשר בגרעין לטווח הקצר של הכוח, ואת תכונות הסימטריה של הכוח.",
+   "source": "src1",
+   "quote": "the connection between the saturation property of nuclear binding energies and the short range nature of the inter-nucleon force, and the symmetry properties of the force.",
+   "locator": "nuclear physics",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "הכוח זהה בין שהנוקלאונים הם פרוטונים ובין שהם נייטרונים.",
+   "source": "src9",
+   "quote": "the same whether either of the nucleons is a proton or a neutron.",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "לפי נאום נובל, ב-1933 עשה ויגנר צעד חשוב מאוד בחקר הכוחות בגרעין.",
+   "source": "src9",
+   "quote": "A very important step in the investigation of these forces was taken by Wigner in 1933",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הכוח בין שני נוקלאונים חלש מאוד אלא אם המרחק ביניהם קטן מאוד.",
+   "source": "src9",
+   "quote": "the force between two nucleons is very weak except when their distance apart is very small",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "במרחק קטן הכוח חזק פי מיליון מהכוחות החשמליים שבין האלקטרונים בחלק החיצוני של האטומים.",
+   "source": "src9",
+   "quote": "the force is then a million times stronger than the electric forces between the electrons in the outer part of the atoms",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "ויגנר, ברייט, פינברג ואחרים פיתחו את תורת הסופר-מולטיפלטים.",
+   "source": "src1",
+   "quote": "Wigner, together with Gregory Breit, Eugene Feenberg, and others, developed the supermultiplet theory in which spatial symmetry played a key role in the description of nuclear states.",
+   "locator": "nuclear physics",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "רוב התכונות המהותיות של הגרעינים נובעות מסימטריות של חוקי התנועה.",
+   "source": "src9",
+   "quote": "most essential properties of the nuclei follow from generally valid symmetries of the laws of motion",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "חוקי התנועה של האלקטרונים לא מבדילים בין שמאל לימין.",
+   "source": "src9",
+   "quote": "the laws mentioned make no difference between left and right",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לפי חוקי התנועה של האלקטרונים, אחורה בזמן שקול לקדימה בזמן.",
+   "source": "src9",
+   "quote": "backward in time according to them is equivalent to forward in time",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ויגנר כתב שדיראק הציע לו את נושא המאמר כבר ב-1928.",
+   "source": "src12",
+   "quote": "The subject of this paper was suggested to me as early as 1928 by P. A. M. Dirac.",
+   "locator": "acknowledgement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ויגנר זקף את החקירה הראשונה לזכות מאיורנה.",
+   "source": "src12",
+   "quote": "The first investigation is due to Majorana who in fact found all representations of the class to be dealt with in the present work excepting two sets of representations.",
+   "locator": "section 2A",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "כתב היד נדחה בכתב עת מתמטי כלא מעניין.",
+   "source": "src13",
+   "quote": "when the manuscript was submit-ted to one of our mathematical jour-nals, it was rejected as uninteresting.",
+   "locator": "Citation Classic commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "המאמר היה מתמטי לגמרי, ונולד כדי לענות על שאלה בפיזיקה.",
+   "source": "src13",
+   "quote": "The article in question, though of an entirely mathematical nature, was conceived to answer a question of physics,",
+   "locator": "Citation Classic commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "נכון ל-1979 צוטט המאמר יותר מ-430 פעמים מאז 1961.",
+   "source": "src13",
+   "quote": "The SCI® indicates that this paper has been cited over 430 times since 1961.",
+   "locator": "citation box",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "באאז ולאודה מכנים את המאמר מ-1939 מפורסם.",
+   "source": "src14",
+   "quote": "In a famous 1939 paper, Eugene Wigner [11] classified the positive-energy representations of the Poincaré group.",
+   "locator": "section on 1939",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "לפי וסטפול, ויגנר מיין את כל החלקיקים היסודיים שהיו ידועים אז.",
+   "source": "src2",
+   "quote": "he was able to provide a complete classification of all the elementary particles that were then known.",
+   "locator": "Westfall article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "במודל הסטנדרטי חלקיקים יסודיים מתוארים כהצגות אי-פריקות בעלות אנרגיה חיובית.",
+   "source": "src14",
+   "quote": "In the Standard Model, elementary particles are described as irreducible positive-energy representations of",
+   "locator": "1939 section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "ויגנר עמד בראש קבוצה שתכננה את כורי הייצור הגרעיניים, שנועדו להפוך אורניום לפלוטוניום לנשק.",
+   "source": "src5",
+   "quote": "During the Manhattan Project, Wigner led a group responsible for the design of the production nuclear reactors that would convert uranium into weapons grade plutonium.",
+   "locator": "profile",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ויגנר עבר בעצמו על כל שרטוט של כורי הנפורד.",
+   "source": "src1",
+   "quote": "When the Dupont company later built the Hanford reactors, Wigner personally reviewed every blueprint.",
+   "locator": "war years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "ויגנר הופתע מאוד מהתצפיות בדעיכת ביתא באמצע שנות ה-50.",
+   "source": "src1",
+   "quote": "Wigner was quite taken aback when, in the mid-1950s experimental observations of the details of nuclear beta decay demonstrated that we live in a portion of the universe where inversion symmetry is not valid for the so-called weak interactions involved in such decay.",
+   "locator": "parity",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "את הניסוי הראשון ביצעו וו ושותפיה.",
+   "source": "src15",
+   "quote": "The first of these experiments was carried out by the Chinese physicist, Mrs. C.S. Wu and her collaborators.",
+   "locator": "presentation speech 1957",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "בתהליך חסרה סימטריית ימין ושמאל שהונחה קודם.",
+   "source": "src15",
+   "quote": "From this it follows unambiguously that the process lacks that right-left symmetry, which one had earlier assumed.",
+   "locator": "presentation speech 1957",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "יאנג ולי קיבלו את פרס נובל לפיזיקה לשנת 1957.",
+   "source": "src9",
+   "quote": "They were therefore awarded the Nobel Prize in Physics of 1957.",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "לפי מאמרו של סולון, תורת הזוגיות של ויגנר נשארה ברובה על כנה.",
+   "source": "src2",
+   "quote": "The theory however remained substantially intact",
+   "locator": "Solon article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "ויגנר קיבל את הפרס על תרומותיו לתורת גרעין האטום והחלקיקים היסודיים.",
+   "source": "src16",
+   "quote": "for his contributions to the theory of the atomic nucleus and the elementary particles",
+   "locator": "prize motivation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "הנימוק ציין במיוחד גילוי ויישום של עקרונות סימטריה יסודיים.",
+   "source": "src5",
+   "quote": "particularly through the discovery and application of fundamental symmetry principles.",
+   "locator": "profile, quoting the citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "ויגנר קיבל חצי מהפרס, ואת החצי השני חלקו גפרט מאייר וינסן על תגליות בנוגע למבנה הקליפות של הגרעין.",
+   "source": "src16",
+   "quote": "one half awarded to Eugene Paul Wigner for his contributions to the theory of the atomic nucleus and the elementary particles, particularly through the discovery and application of fundamental symmetry principles, the other half jointly to Maria Goeppert Mayer and J. Hans D. Jensen for their discoveries concerning nuclear shell structure",
+   "locator": "prize motivation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "השיטות הכלליות של ויגנר היו חשובות ביותר ליישומי מודל הקליפות.",
+   "source": "src9",
+   "quote": "The general methods introduced by Wigner have been most important for the applications of the shell model.",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "ויגנר נפטר בפרינסטון ב-1 בינואר 1995.",
+   "source": "src17",
+   "quote": "EUGENE Wigner died in Princeton, New Jersey on 1 January 1995.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "לפי זייץ, ויגנר הכניס לפיזיקה את שיטות תורת החבורות.",
+   "source": "src17",
+   "quote": "It was during this period that Wigner introduced the enormously powerful methods of group theory into physics.",
+   "locator": "obituary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "כמעט אי אפשר היה לסרב לוויגנר כשהתעקש שיעברו בדלת לפניו.",
+   "source": "src1",
+   "quote": "It was essentially impossible not to obey his insistence that you pass through a door before him.",
+   "locator": "personality",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "לפי MacTutor, שני ההורים באו מרקע יהודי אבל לא קיימו את היהדות.",
+   "source": "src3",
+   "quote": "Both Antal and Erzsébet were from a Jewish background but they did not practice Judaism.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "לפי MacTutor, ויגנר כבר קרא את ספר האלגברה של היינריך ובר.",
+   "source": "src3",
+   "quote": "Wigner, because of his interest in crystals, had already read Heinrich Weber's Lehrbuch der Algebra",
+   "locator": "group theory",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ויגנר אמר שהתרשמותו היא שמשפחת אביו לא הייתה יהודית, ושהוא יודע עליה מעט מאוד.",
+   "source": "src7",
+   "quote": "I know very little about my father's family; there are all sorts of things which I don't know end which he never told me, but my impression is that his family was not Jewish.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "ויגנר אמר שאמו הייתה יהודייה.",
+   "source": "src7",
+   "quote": "My mother was.",
+   "locator": "interview, asked about being Jewish",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "קודם לכן חקר ויגנר סימטריות כאלה בחוקי התנועה של האלקטרונים.",
+   "source": "src9",
+   "quote": "Earlier Wigner had performed pioneering work by studying such symmetries in the laws of motion for the electrons",
+   "locator": "presentation speech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי סולון, חוק שימור הזוגיות של ויגנר פותח בגטינגן ב-1928.",
+   "source": "src2",
+   "quote": "his law of the conservation of parity developed at Göttingen in 1928",
+   "locator": "Solon article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "בריאיון נשאל ויגנר אם לדעתו המילה \"מטרד החבורות\" הייתה של פאולי.",
+   "source": "src7",
+   "quote": "But you think the word \"Gruppenpest\" was Pauli's?",
+   "locator": "interview, interviewer's question",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "לפי סולון, לי ויאנג הפריכו את תורת הזוגיות של ויגנר במקרה המיוחד הזה.",
+   "source": "src2",
+   "quote": "their empirical refutation of Wigner's parity theory in this special case.",
+   "locator": "Solon article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "ויגנר סיפר לפון נוימן שכתב היד נדחה.",
+   "source": "src13",
+   "quote": "when this writer mentioned this to John Von Neumann",
+   "locator": "Citation Classic commentary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "פון נוימן ענה שישמחו מאוד לקבל את המאמר לפרסום ב-Annals.",
+   "source": "src13",
+   "quote": "We would be very pleased if you gave us this article for publication; we'd like to have it in the Annals.",
+   "locator": "Citation Classic commentary",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "האקדמיה הלאומית למדעים של ארצות הברית, ספר זיכרון, כרך 74, מאת זייץ, ווגט ווינברג",
+   "url": "https://www.nationalacademies.org/read/6201/chapter/21",
+   "kind": "academic",
+   "date": "1998"
+  },
+  {
+   "id": "src2",
+   "label": "Encyclopedia.com, ערך יוג'ין ויגנר במילון לביוגרפיות מדעיות ובמילונים נוספים",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/eugene-paul-wigner",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "אוניברסיטת סנט אנדרוז, אתר MacTutor, ביוגרפיה של יוג'ין ויגנר",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wigner/",
+   "kind": "academic"
+  },
+  {
+   "id": "src4",
+   "label": "פרס נובל, נאומו של ויגנר בסעודה, 1963",
+   "url": "https://www.nobelprize.org/prizes/physics/1963/wigner/speech/",
+   "kind": "official",
+   "date": "1963"
+  },
+  {
+   "id": "src5",
+   "label": "קרן המורשת האטומית, המוזיאון הלאומי למדע והיסטוריה גרעיניים, פרופיל של ויגנר",
+   "url": "https://ahf.nuclearmuseum.org/ahf/profile/eugene-wigner/",
+   "kind": "museum"
+  },
+  {
+   "id": "src6",
+   "label": "המכון האמריקאי לפיזיקה, ריאיון בעל פה עם ויגנר, 24 בינואר 1981",
+   "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/4965",
+   "kind": "archive",
+   "date": "24 January 1981"
+  },
+  {
+   "id": "src7",
+   "label": "המכון האמריקאי לפיזיקה, ריאיון בעל פה עם ויגנר, מספר 4963-2",
+   "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/4963-2",
+   "kind": "archive"
+  },
+  {
+   "id": "src8",
+   "label": "EBSCO, ערך יוג'ין ויגנר מאת אלן ביילי",
+   "url": "https://www.ebsco.com/research-starters/history/eugene-p-wigner",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src9",
+   "label": "פרס נובל, נאום הענקת הפרס לפיזיקה 1963",
+   "url": "https://www.nobelprize.org/prizes/physics/1963/ceremony-speech/",
+   "kind": "official",
+   "date": "1963"
+  },
+  {
+   "id": "src10",
+   "label": "המכון האמריקאי לפיזיקה, ריאיון בעל פה עם ויגנר, מספר 4964",
+   "url": "https://www.aip.org/history-programs/niels-bohr-library/oral-histories/4964",
+   "kind": "archive"
+  },
+  {
+   "id": "src11",
+   "label": "מפגשי חתני פרס נובל בלינדאו, פרופיל מחקרי מאת רוברטו לאלי",
+   "url": "https://mediatheque.lindau-nobel.org/laureates/wigner/research-profile",
+   "kind": "academic"
+  },
+  {
+   "id": "src12",
+   "label": "כתב העת Annals of Mathematics, מאמרו של ויגנר מינואר 1939, עותק באתר אוניברסיטת טורונטו",
+   "url": "https://www.math.toronto.edu/mgualt/courses/25-QM/docs/Wigner-1939.pdf",
+   "kind": "academic",
+   "date": "January 1939"
+  },
+  {
+   "id": "src13",
+   "label": "Current Contents, המדור Citation Classic, רשימה מאת ויגנר, 11 ביוני 1979",
+   "url": "https://garfield.library.upenn.edu/classics1979/A1979HZ36600001.pdf",
+   "kind": "academic",
+   "date": "11 June 1979"
+  },
+  {
+   "id": "src14",
+   "label": "arXiv, מאמר של ג'ון באאז ואהרון לאודה, 2009",
+   "url": "https://arxiv.org/pdf/0908.2469",
+   "kind": "academic",
+   "date": "18 August 2009"
+  },
+  {
+   "id": "src15",
+   "label": "פרס נובל, נאום הענקת הפרס לפיזיקה 1957",
+   "url": "https://www.nobelprize.org/prizes/physics/1957/ceremony-speech/",
+   "kind": "official",
+   "date": "1957"
+  },
+  {
+   "id": "src16",
+   "label": "פרס נובל, פרס הפיזיקה 1963, תקציר",
+   "url": "https://www.nobelprize.org/prizes/physics/1963/summary/",
+   "kind": "official"
+  },
+  {
+   "id": "src17",
+   "label": "כתב העת Nature, הספד מאת פרדריק זייץ, 26 בינואר 1995",
+   "url": "https://nature.com/articles/373288a0.pdf",
+   "kind": "news",
+   "date": "26 January 1995"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 82,
+   "w1_fixed": 12
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 12,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "eugene-wigner-symmetry-atomic-nucleus",
+  "lead_id": "L0591",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Although both parents were Jewish, Judaism was not practiced strictly in the home.",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/eugene-paul-wigner"
+  }
+ }
+}

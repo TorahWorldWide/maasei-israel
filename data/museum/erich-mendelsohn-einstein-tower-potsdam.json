@@ -373,7 +373,16 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m5",
+    "m6",
+    "m8",
+    "m12",
+    "m13",
+    "m14",
+    "m16"
    ]
   },
   {
@@ -465,7 +474,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -539,7 +550,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -716,7 +730,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1640,6 +1658,288 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteinturm%207443.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteinturm_7443.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Astrophysikalisches Institut Potsdam",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2005",
+   "width": 819,
+   "height": 614,
+   "caption": "מגדל איינשטיין בפוטסדאם"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Einstein%2C%20Potsdam%2C%20Alemanha%2C%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Torre_Einstein,_Potsdam,_Alemanha,_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 532,
+   "height": 413,
+   "caption": "צילום ישן של מגדל איינשטיין בפוטסדאם"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20146-1978-069-15A%2C%20Potsdam%2C%20Einsteinturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-069-15A,_Potsdam,_Einsteinturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1927",
+   "width": 547,
+   "height": 800,
+   "caption": "מגדל איינשטיין בזמן שיפוץ בשנים 1927 ו1928, פוטסדאם"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20tour%20Einstein%20%28Potsdam%2C%20Allemagne%29%20%289652519967%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_tour_Einstein_(Potsdam,_Allemagne)_(9652519967).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-08-16",
+   "width": 664,
+   "height": 1009,
+   "caption": "חזית מגדל איינשטיין, המכון לאסטרופיזיקה בפוטסדאם, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein%20Tower%20rear%20view.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einstein_Tower_rear_view.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcus Winter from Potsdam, Germany",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-05-24",
+   "width": 3888,
+   "height": 2592,
+   "caption": "מבט על מגדל איינשטיין מאחור, על גבעת הטלגרף בפוטסדאם, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteinturm%20im%20Dom.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteinturm_im_Dom.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shy halatzi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-12-22",
+   "width": 3072,
+   "height": 2304,
+   "caption": "בתוך כיפת המגדל: ההליוסטט ומראה שמחזירה את אור השמש למטה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potsdam-Einsteinturm-5-2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Potsdam-Einsteinturm-5-2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Coenen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2848,
+   "height": 2134,
+   "caption": "דגם של מגדל איינשטיין בפוטסדאם"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-20686-0001%2C%20Potsdam%2C%20Einsteinturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-20686-0001,_Potsdam,_Einsteinturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinz Funck",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1953",
+   "width": 538,
+   "height": 800,
+   "caption": "מגדל איינשטיין של המצפה בפוטסדאם, 7 באוגוסט 1953"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-20686-0002%2C%20Potsdam%2C%20Einsteinturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-20686-0002,_Potsdam,_Einsteinturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinz Funck",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1953",
+   "width": 539,
+   "height": 800,
+   "caption": "מגדל איינשטיין של המצפה בפוטסדאם מקרוב, 7 באוגוסט 1953"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-B1029-0009-007%2C%20Potsdam%2C%20Einsteinturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B1029-0009-007,_Potsdam,_Einsteinturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Junge, Peter Heinz",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1963",
+   "width": 624,
+   "height": 800,
+   "caption": "מגדל איינשטיין במצפה האסטרופיזי בפוטסדאם, 29 באוקטובר 1963"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20tour%20Einstein%20%28Potsdam%2C%20Allemagne%29%20%289613326143%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_tour_Einstein_(Potsdam,_Allemagne)_(9613326143).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-08-16",
+   "width": 1344,
+   "height": 1002,
+   "caption": "הכניסה למגדל איינשטיין והבסיס המעוגל שלו, 2013"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteinturm%2C%20Telegrafenberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteinturm,_Telegrafenberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chnum86",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-07-21",
+   "width": 721,
+   "height": 1024,
+   "caption": "דלת הכניסה והמדרגות של מגדל איינשטיין, 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteintower%20back.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteintower_back.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph: Doris Antony , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2003-09-16",
+   "width": 960,
+   "height": 1280,
+   "caption": "מגדל איינשטיין בפוטסדאם, מבט מאחור, 2003"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteinturm%20mit%20Sonne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteinturm_mit_Sonne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eckart.jansen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-10-14",
+   "width": 2288,
+   "height": 1712,
+   "caption": "מגדל איינשטיין בפוטסדאם והשמש מאחוריו, 2007"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einsteinturm%20in%20Potsdam.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einsteinturm_in_Potsdam.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guido Radig",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2006-03-17",
+   "width": 3008,
+   "height": 2000,
+   "caption": "מגדל איינשטיין בפוטסדאם בשלג, 2006"
   }
  ],
  "check": {

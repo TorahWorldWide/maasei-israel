@@ -178,7 +178,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -258,7 +262,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -504,7 +516,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -545,7 +559,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -684,7 +701,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m18",
+    "m19"
    ]
   },
   {
@@ -750,7 +769,11 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m9",
+    "m20",
+    "m21",
+    "m22"
    ]
   }
  ],
@@ -1768,6 +1791,354 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CheloucheHubermanToscanini.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CheloucheHubermanToscanini.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": ". The original uploader was Gadial at Hebrew Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 3952,
+   "height": 2814,
+   "caption": "ברוניסלב הוברמן, משה שלוש וארטורו טוסקניני יחד, 1936"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A6%D7%99%D7%9C%D7%95%D7%9D%20%D7%A9%D7%9C%20%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%90%D7%91%20%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F%20%D7%98%D7%95%D7%A1%D7%A7%D7%90%D7%A0%D7%99%D7%A0%D7%99%20%D7%9E%D7%A9%D7%94%20%D7%A9%D7%9C%D7%95%D7%A9%20%D7%A9%D7%98%D7%99%D7%99%D7%A0%D7%91%D7%A8%D7%921936%20-%20i%D7%9B%D7%A6%D7%A0%D7%9C%D7%A1%D7%95%D7%9Fi%20btm8248.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A9%D7%9C_%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%90%D7%91_%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F_%D7%98%D7%95%D7%A1%D7%A7%D7%90%D7%A0%D7%99%D7%A0%D7%99_%D7%9E%D7%A9%D7%94_%D7%A9%D7%9C%D7%95%D7%A9_%D7%A9%D7%98%D7%99%D7%99%D7%A0%D7%91%D7%A8%D7%921936_-_i%D7%9B%D7%A6%D7%A0%D7%9C%D7%A1%D7%95%D7%9Fi_btm8248.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 509,
+   "height": 453,
+   "caption": "הוברמן, טוסקניני, משה שלוש ושטיינברג בצילום עיתון, 1936"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronislaw%20Huberman%2C%20full-length%20portrait%2C%20seated%2C%20facing%20right%2C%20playing%20violin%29%20-%20photo%20by%20Bain%20News%20Service%2C%20New%20York%20LCCN90712461.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronislaw_Huberman,_full-length_portrait,_seated,_facing_right,_playing_violin)_-_photo_by_Bain_News_Service,_New_York_LCCN90712461.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 3274,
+   "height": 4096,
+   "caption": "ברוניסלב הוברמן יושב ומנגן בכינור ליד פסנתר"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronislaw%20Huberman%2C%20c.%201896%2C%20by%20R.%20Wilhelm%2C%20from%20the%20Digital%20Commonwealth%20-%201%2016%2004%20000309%20a%20image%20primary.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronislaw_Huberman,_c._1896,_by_R._Wilhelm,_from_the_Digital_Commonwealth_-_1_16_04_000309_a_image_primary.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "R. Wilhelm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1896",
+   "width": 2590,
+   "height": 3940,
+   "caption": "ברוניסלב הוברמן כילד מנגן בכינור, בערך 1896"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno%20Walter%20%281876%E2%80%931962%29%20und%20Bronislaw%20Huberman%20%281882%E2%80%931947%29%201935%20%C2%A9%20Max%20Fenichel%20%281885%E2%80%931942%29%20OeNB%208075461.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bruno_Walter_(1876%E2%80%931962)_und_Bronislaw_Huberman_(1882%E2%80%931947)_1935_%C2%A9_Max_Fenichel_(1885%E2%80%931942)_OeNB_8075461.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Fenichel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1935-11-14",
+   "width": 468,
+   "height": 661,
+   "caption": "המנצח ברונו ולטר והכנר הוברמן באולם המוזיקפריין בווינה, 1935"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Violist%20Bronislaw%20Huberman%20%28rechts%29%20en%20dirigent%20Eduard%20van%20Beinum%2C%20Bestanddeelnr%20901-0188.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Violist_Bronislaw_Huberman_(rechts)_en_dirigent_Eduard_van_Beinum,_Bestanddeelnr_901-0188.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Theo van Haren Noman / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1945-11-06",
+   "width": 2868,
+   "height": 2883,
+   "caption": "הכנר הוברמן (מימין) והמנצח אדוארד ואן ביינום, 6 בנובמבר 1945"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronis%C5%82aw%20Huberman%20a.%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronis%C5%82aw_Huberman_a._1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous photographer, not identified anywhere",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1905",
+   "width": 813,
+   "height": 1258,
+   "caption": "הכנר ברוניסלב הוברמן בצעירותו, בערך 1905"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronis%C5%82aw%20Huberman%20%28-1905%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronis%C5%82aw_Huberman_(-1905).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1905",
+   "width": 475,
+   "height": 612,
+   "caption": "דיוקן של ברוניסלב הוברמן במעיל פרווה, לפני 1905"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronis%C5%82aw%20Huberman%20%28-1917%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronis%C5%82aw_Huberman_(-1917).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"Nowości Illustrowane\" 47/1917 ( https://jbc.bj.uj.edu.pl/publication/114085 )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1917",
+   "width": 923,
+   "height": 1376,
+   "caption": "ברוניסלב הוברמן עם כינור, 1917"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Bronislaw%20Hubermann%20-%20Violoniste%20polonais%20-%20btv1b102196410.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Bronislaw_Hubermann_-_Violoniste_polonais_-_btv1b102196410.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rossi, G. ((Photogr.)). Fonction indéterminée",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1950",
+   "width": 1140,
+   "height": 1852,
+   "caption": "הוברמן עם כינורו בעמוד של כתב עת צרפתי, צילום של ג. רוסי"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronislaw%20Hubermann%20-%20Mi-corps%2C%20profil%203-4%20%C3%A0%20g.%20-%20Violoniste%20polonais%20-%20btv1b10219482b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronislaw_Hubermann_-_Mi-corps,_profil_3-4_%C3%A0_g._-_Violoniste_polonais_-_btv1b10219482b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1932",
+   "width": 1404,
+   "height": 1940,
+   "caption": "דיוקן מצויר של הוברמן מנגן, עם הקדשה בכתב יד, 1932"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronislaw%20Huberman%20by%20Emil%20Orlik.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronislaw_Huberman_by_Emil_Orlik.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlík",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1921",
+   "width": 352,
+   "height": 456,
+   "caption": "רישום של הוברמן מאת אמיל אורליק, שצויר בזמן נגינה בברלין, 1921"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B.%20Huberman%20LCCN2014713379.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B._Huberman_LCCN2014713379.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 5180,
+   "height": 7571,
+   "caption": "ברוניסלב הוברמן במעיל ובכובע, צילום של סוכנות ביין"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Huberman%20LCCN2014713512.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Huberman_LCCN2014713512.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 8884,
+   "height": 6447,
+   "caption": "הוברמן ליד לוח שחמט, צילום של סוכנות ביין"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%95%D7%AA%20%D7%94%D7%9E%D7%A6%D7%99%D7%9C%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A9%D7%94%D7%95%D7%A2%D7%A0%D7%A7%20%D7%9C%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%91%20%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%95%D7%AA_%D7%94%D7%9E%D7%A6%D7%99%D7%9C_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99_%D7%A9%D7%94%D7%95%D7%A2%D7%A0%D7%A7_%D7%9C%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%91_%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Funcs",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-19",
+   "width": 1468,
+   "height": 2140,
+   "caption": "אות המציל היהודי שהוענק לברוניסלב הוברמן ב19 בינואר 2025"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%98%D7%A7%D7%A1%20%D7%94%D7%A2%D7%A0%D7%A7%D7%AA%20%D7%90%D7%95%D7%AA%20%D7%94%D7%9E%D7%A6%D7%99%D7%9C%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%9C%D7%91%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%91%20%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%98%D7%A7%D7%A1_%D7%94%D7%A2%D7%A0%D7%A7%D7%AA_%D7%90%D7%95%D7%AA_%D7%94%D7%9E%D7%A6%D7%99%D7%9C_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99_%D7%9C%D7%91%D7%95%D7%A0%D7%99%D7%A1%D7%9C%D7%91_%D7%94%D7%95%D7%91%D7%A8%D7%9E%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Funcs",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-19",
+   "width": 2048,
+   "height": 1536,
+   "caption": "טקס הענקת אות המציל היהודי להוברמן בתזמורת הפילהרמונית, 2025"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronis%C5%82aw%20Huberman-Arturo%20Toscanini-Streetcorner-Tel%20Aviv.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronis%C5%82aw_Huberman-Arturo_Toscanini-Streetcorner-Tel_Aviv.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-09",
+   "width": 4128,
+   "height": 2322,
+   "caption": "פינת הרחובות הוברמן וטוסקניני בתל אביב, 2017"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronislaw%20Huberman%2020240214%20115930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bronislaw_Huberman_20240214_115930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bo Basil",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-02-14",
+   "width": 3060,
+   "height": 4080,
+   "caption": "האנדרטה להוברמן ביער שבין הר נוף לבית זית, 2024"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985-9-3%20Leonard%20BernsteinImg%E3%80%81Israel%20Philharmonic%20Orchestra%20in%20Osaka%20Festival%20Hall%2C%20Mahler%20Symphony%20No.%209%20in%20D%20major%20855%E2%98%86%E5%BD%A1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1985-9-3_Leonard_BernsteinImg%E3%80%81Israel_Philharmonic_Orchestra_in_Osaka_Festival_Hall,_Mahler_Symphony_No._9_in_D_major_855%E2%98%86%E5%BD%A1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "松岡明芳",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1985-09-03",
+   "width": 3507,
+   "height": 2233,
+   "caption": "התזמורת הפילהרמונית הישראלית באולם הפסטיבל באוסקה, 1985"
   }
  ],
  "check": {

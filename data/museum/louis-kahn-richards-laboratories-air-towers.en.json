@@ -288,7 +288,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m10",
+    "m12",
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -349,7 +358,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -436,7 +447,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -511,7 +526,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m14"
    ]
   },
   {
@@ -646,7 +663,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -697,7 +717,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m13",
+    "m15"
    ]
   }
  ],
@@ -1603,6 +1625,337 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richards%20Labs%20Penn.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richards_Labs_Penn.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2010-10-24",
+   "width": 2275,
+   "height": 1706,
+   "caption": "The Richards and Goddard buildings on the University of Pennsylvania campus, 2010."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20tall%20R%20corner.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_tall_R_corner.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2011-01-03",
+   "width": 3240,
+   "height": 4320,
+   "caption": "Entrance to the Richards labs: stair tower on the left, exhaust fume tower on the right."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20Tower%20tops.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_Tower_tops.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2011-01-03",
+   "width": 4168,
+   "height": 3126,
+   "caption": "Tower tops at the Richards labs: a ventilation tower (left) and a stair tower (right)."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20Vent%20Towers.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_Vent_Towers.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2011-01-03",
+   "width": 3126,
+   "height": 4168,
+   "caption": "Four fresh air intake towers on the service section of the Richards labs."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richards%20and%20Goddard%20research%20labs%20outline%20U%20Penn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richards_and_Goddard_research_labs_outline_U_Penn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bilpen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-12-15",
+   "width": 1344,
+   "height": 816,
+   "caption": "Outline of an aerial view of the combined Richards and Goddard laboratory buildings."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20G%20windows.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_G_windows.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2011-01-03",
+   "width": 2596,
+   "height": 3894,
+   "caption": "Windows in the Goddard labs, showing steps taken to keep out the sunlight."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20Concrete%20porch.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_Concrete_porch.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2011-01-03",
+   "width": 3085,
+   "height": 4114,
+   "caption": "Concrete work on the entrance porch ceiling of the Richards labs."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20entrance%20porch.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_entrance_porch.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2011-01-03",
+   "width": 3203,
+   "height": 4271,
+   "caption": "Entrance porch at the Richards labs."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WTP2%20Mike%20Reali%2001b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:WTP2_Mike_Reali_01b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael E Reali Jr (Wiki Takes Philadelphia 2 participant)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010-04-17",
+   "width": 2674,
+   "height": 1766,
+   "caption": "Richards Medical Research Laboratories in Philadelphia, 2010."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20R%20corner.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_R_corner.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2011-01-03",
+   "width": 3151,
+   "height": 4202,
+   "caption": "Corner of the Richards labs from the southwest, with part of the Goddard labs at left."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WTP2%20Mike%20Reali%2001f.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:WTP2_Mike_Reali_01f.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael E Reali Jr (Wiki Takes Philadelphia 2 participant)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010-04-17",
+   "width": 1958,
+   "height": 2954,
+   "caption": "Richards Medical Research Laboratories in Philadelphia, PA, 2010."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20G%20corner.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_G_corner.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2011-01-03",
+   "width": 3101,
+   "height": 4135,
+   "caption": "Corner of the Goddard labs with cantilevered library carrels on the top two floors."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richards%20windows%20Penn.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richards_windows_Penn.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-06-22",
+   "width": 2788,
+   "height": 4182,
+   "caption": "Windows at the Richards labs on the University of Pennsylvania campus."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goddard%20South.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goddard_South.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2010-10-10",
+   "width": 1901,
+   "height": 1900,
+   "caption": "The Goddard Research Labs, attached to the Richards labs, 2010."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RnG%20labs%20G%20Tower.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RnG_labs_G_Tower.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smallbones",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2011-01-03",
+   "width": 3105,
+   "height": 4141,
+   "caption": "Service tower of the Goddard labs on the west end of the complex."
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salk%20Institute%20courtyard%20looking%20west%20to%20the%20Pacific.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salk_Institute_courtyard_looking_west_to_the_Pacific.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Travis Zhang (Qi Zhang)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 1600,
+   "height": 1066,
+   "caption": "Central courtyard of the Salk Institute, designed by Louis Kahn, looking west to the Pacific."
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salk%20Institute%2C%20La%20Jolla%2C%20west%20laboratory%20wing.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salk_Institute,_La_Jolla,_west_laboratory_wing.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Travis Zhang (Qi Zhang)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 1600,
+   "height": 1067,
+   "caption": "Laboratory wings and study towers of the Salk Institute, designed by Louis Kahn."
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Gimignano%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Gimignano_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Inga Tomane",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-01-26",
+   "width": 3072,
+   "height": 2304,
+   "caption": "The towers of San Gimignano, Italy, 2014."
   }
  ],
  "check": {

@@ -148,7 +148,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s2",
@@ -383,7 +387,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m15"
    ]
   },
   {
@@ -550,7 +555,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -598,7 +605,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -655,7 +664,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m16",
+    "m20",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s9",
@@ -710,7 +728,13 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m5",
+    "m6",
+    "m7",
+    "m13",
+    "m14"
    ]
   }
  ],
@@ -1612,6 +1636,371 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Lippmann%20Le%20Cervin%201891-1899.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Lippmann_Le_Cervin_1891-1899.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Lippmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1891",
+   "width": 1010,
+   "height": 1024,
+   "caption": "הר המטרהורן בצילום צבע של גבריאל ליפמן, בשנים 1891 עד 1899"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippmann%20autoportrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lippmann_autoportrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Lippmann (1845-1921)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1910",
+   "width": 2400,
+   "height": 2008,
+   "caption": "דיוקן צבעוני של גבריאל ליפמן, שלפי המסורת צילם את עצמו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippmann%20Venice.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lippmann_Venice.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Lippmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1890",
+   "width": 2353,
+   "height": 2400,
+   "caption": "ונציה בצילום צבע של ליפמן: ארמון קוואלי פרנקטי וארמון ברברו"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippmann%20Still%20life.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lippmann_Still_life.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Lippmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1890",
+   "width": 1511,
+   "height": 2400,
+   "caption": "טבע דומם בצילום צבע של גבריאל ליפמן"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippmann%20Saas%20Fee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lippmann_Saas_Fee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Lippmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1891",
+   "width": 1024,
+   "height": 671,
+   "caption": "הכפר סאס פה בצילום צבע של גבריאל ליפמן, בשנים 1891 עד 1899"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Lippmann2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Lippmann2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nobel Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1908",
+   "width": 280,
+   "height": 396,
+   "caption": "גבריאל ליפמן, חתן פרס נובל לפיזיקה לשנת 1908"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Gabriel%20Lippmann%2C%20dans%20son%20laboratoire%20de%20la%20Sorbonne%2C%20regardant%20une%20plaque%20de%20verre%20-%20btv1b69048263.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Gabriel_Lippmann,_dans_son_laboratoire_de_la_Sorbonne,_regardant_une_plaque_de_verre_-_btv1b69048263.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1908",
+   "width": 2000,
+   "height": 2746,
+   "caption": "גבריאל ליפמן במעבדתו בסורבון מתבונן בלוח זכוכית, 1908"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Gabriel%20Lippmann%2C%20dans%20son%20laboratoire%20de%20la%20Sorbonne%20-%20btv1b69048248.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Gabriel_Lippmann,_dans_son_laboratoire_de_la_Sorbonne_-_btv1b69048248.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1908",
+   "width": 2746,
+   "height": 2000,
+   "caption": "גבריאל ליפמן במעבדתו בסורבון, 1908"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Gabriel%20Lippmann%2C%20dans%20son%20laboratoire%20de%20la%20Sorbonne%20-%20btv1b6904825p.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Gabriel_Lippmann,_dans_son_laboratoire_de_la_Sorbonne_-_btv1b6904825p.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1908",
+   "width": 2746,
+   "height": 2000,
+   "caption": "גבריאל ליפמן ליד מיקרוסקופ במעבדתו בסורבון, 1908"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20professeur%20Lippmann%20dans%20le%20laboratoire%20des%20recherches%20physiques%20de%20la%20Sorbonne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_professeur_Lippmann_dans_le_laboratoire_des_recherches_physiques_de_la_Sorbonne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007-10-12",
+   "width": 2104,
+   "height": 3264,
+   "caption": "גלויה: הפרופסור ליפמן במעבדה לחקר הפיזיקה בסורבון"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parrot%20photo%20made%20by%20Gabriel%20Lippmann%20in%201891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parrot_photo_made_by_Gabriel_Lippmann_in_1891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Richard Neuhauss (1855-1915)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1899",
+   "width": 800,
+   "height": 400,
+   "caption": "תוכי בצילום צבע של ריכרד נויהאוס בשיטת ליפמן, בערך 1899"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interferenz-Earbenphotographie%20von%20Dr.%20Hans%20Lehmann%20in%20Jena1907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interferenz-Earbenphotographie_von_Dr._Hans_Lehmann_in_Jena1907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "la peinture originale est de Erich Kuithan plaque interférentielle de la peinture de Hans Lehmann en 1907 cliché trichrome de la plaque par J. G. Scheiter et Gi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-14",
+   "width": 518,
+   "height": 575,
+   "caption": "ציור של אריך קויטן שצילם הנס להמן על לוח בשיטת ליפמן"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kapillarelektrometer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kapillarelektrometer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1872",
+   "width": 362,
+   "height": 328,
+   "caption": "האלקטרומטר שתכנן גבריאל ליפמן בהיידלברג, 1872"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CFP-2%20Lippmann%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CFP-2_Lippmann_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Félix Potin company (1908)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1909",
+   "width": 708,
+   "height": 1337,
+   "caption": "קלף אספנות של חברת פליקס פוטן עם דיוקן ליפמן, בערך 1909"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CFP-2%20Lippmann%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CFP-2_Lippmann_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Félix Potin company (1908)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 739,
+   "height": 1391,
+   "caption": "קלף אספנות נוסף של פליקס פוטן עם דיוקן ליפמן, בערך 1909"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20Bonnevoie%20pl%20parc%2014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luxembourg_Bonnevoie_pl_parc_14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cayambe",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-22",
+   "width": 2739,
+   "height": 1832,
+   "caption": "בית הולדתו של גבריאל ליפמן בכיכר הפארק 14 בעיר לוקסמבורג"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20Bonnevoie%20plaque%20Gabriel%20Lippmann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luxembourg_Bonnevoie_plaque_Gabriel_Lippmann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cayambe",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-21",
+   "width": 2428,
+   "height": 1620,
+   "caption": "השלט על בית הולדתו של גבריאל ליפמן בלוקסמבורג"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Baptiste%20Auguste%20Chauveau%20and%20Gabriel%20Lippmann%20at%20Lord%20Wellcome%20V0027887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Auguste_Chauveau_and_Gabriel_Lippmann_at_Lord_Wellcome_V0027887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/3e/0d/0b062a8f24796fc21c0bb3946258.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027887.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3100,
+   "height": 2340,
+   "caption": "ז'אן בטיסט שובו וגבריאל ליפמן בהלוויית לורד ליסטר, 1912"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MCurieThese1903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MCurieThese1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marie Curie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1903-06-12",
+   "width": 650,
+   "height": 996,
+   "caption": "עבודת הדוקטור של מארי קירי, 1903; ליפמן בוועדת הבוחנים"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Gabriel%20Lippmann%20%281845%E2%80%931921%29%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Gabriel_Lippmann_(1845%E2%80%931921)_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoine Rex",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-02-08",
+   "width": 4608,
+   "height": 3456,
+   "caption": "קברו של גבריאל ליפמן בבית הקברות מונפרנאס בפריז"
   }
  ],
  "check": {

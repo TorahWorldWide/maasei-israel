@@ -165,7 +165,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -284,7 +286,16 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -353,7 +364,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -597,7 +610,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m11",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -648,7 +664,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -739,7 +757,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m19"
    ]
   }
  ],
@@ -1729,6 +1748,308 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Movie%20star%20Danny%20Kaye%20visited%20Finland%20as%20a%20goodwill%20ambassador%20of%20UNICEF%20in%20October%201955%20%28JOKAUAS2%203182-1%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Movie_star_Danny_Kaye_visited_Finland_as_a_goodwill_ambassador_of_UNICEF_in_October_1955_(JOKAUAS2_3182-1).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "U. A. Saarinen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1955",
+   "width": 4659,
+   "height": 6472,
+   "caption": "דני קיי בביקור בפינלנד כשגריר רצון טוב של יוניסף, אוקטובר 1955"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20en%20een%20kinderkoor%20bij%20een%20uitvoering%20voor%20Unicef%2C%20Bestanddeelnr%20907-3716.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_en_een_kinderkoor_bij_een_uitvoering_voor_Unicef,_Bestanddeelnr_907-3716.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daan Noske / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1955-10-06",
+   "width": 4247,
+   "height": 3304,
+   "caption": "דני קיי ומקהלת ילדים במופע למען יוניסף, 6 באוקטובר 1955"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koningin%20Juliana%20en%20Danny%20Kaye%20bij%20een%20uitvoering%20voor%20Unicef%2C%20Bestanddeelnr%20907-3714.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Koningin_Juliana_en_Danny_Kaye_bij_een_uitvoering_voor_Unicef,_Bestanddeelnr_907-3714.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daan Noske / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1955-10-06",
+   "width": 4265,
+   "height": 3126,
+   "caption": "המלכה יוליאנה ודני קיי במופע למען יוניסף, 6 באוקטובר 1955"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minister%20Tyyne%20Leivo-Larsson%20greeted%20by%20Danny%20Kaye%20October%201955%20%28JOKAUAS2%203182-6%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Minister_Tyyne_Leivo-Larsson_greeted_by_Danny_Kaye_October_1955_(JOKAUAS2_3182-6).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "U. A. Saarinen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1955",
+   "width": 6472,
+   "height": 4684,
+   "caption": "דני קיי מקבל את פני השרה טיינה לייבו לרסון, פינלנד, אוקטובר 1955"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20is%20interviewed%20in%20October%201955%20%28JOKAUAS2%203182-2%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_is_interviewed_in_October_1955_(JOKAUAS2_3182-2).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "U. A. Saarinen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1955",
+   "width": 4682,
+   "height": 6433,
+   "caption": "דני קיי מתראיין, אוקטובר 1955"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20visit%20to%20Israel%20%28997009327076905171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_visit_to_Israel_(997009327076905171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1956",
+   "width": 1597,
+   "height": 1465,
+   "caption": "דני קיי בביקור בישראל, 1956"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20and%20Dr.%20Asa%20Matsuoka%20Presenting%20Dolls%20to%20Letitia%20Baldrige-A.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_and_Dr._Asa_Matsuoka_Presenting_Dolls_to_Letitia_Baldrige-A.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "White House Photographs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1961-07-18",
+   "width": 1000,
+   "height": 790,
+   "caption": "דני קיי וד\"ר אסה מטסואוקה מיוניסף יפן מגישים בובות בבית הלבן, 1961"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20Danny%20Kaye%20op%20Schiphol%20hier%20stapt%20Kaye%20uit%20vliegtuig%2C%20Bestanddeelnr%20921-8291.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_Danny_Kaye_op_Schiphol_hier_stapt_Kaye_uit_vliegtuig,_Bestanddeelnr_921-8291.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack de Nijs for Anefo / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1968-11-05",
+   "width": 2425,
+   "height": 3684,
+   "caption": "דני קיי יורד ממטוס בנמל התעופה סכיפהול, 5 בנובמבר 1968"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20Danny%20Kaye%20op%20Schiphol%20Danny%20Kaye%20met%20filmmateriaal%20voor%20zijn%20aktie-fil%2C%20Bestanddeelnr%20921-8292.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_Danny_Kaye_op_Schiphol_Danny_Kaye_met_filmmateriaal_voor_zijn_aktie-fil,_Bestanddeelnr_921-8292.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack de Nijs for Anefo / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1968-11-05",
+   "width": 3687,
+   "height": 2440,
+   "caption": "דני קיי עם חומרי צילום לסרט שלו בסכיפהול, 5 בנובמבר 1968"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20Danny%20Kaye%20op%20Schiphol.%20Danny%20Kaye%20tijdens%20interview%20met%20Ageeth%20Scherph%2C%20Bestanddeelnr%20921-8295.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_Danny_Kaye_op_Schiphol._Danny_Kaye_tijdens_interview_met_Ageeth_Scherph,_Bestanddeelnr_921-8295.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack de Nijs for Anefo / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1968-11-05",
+   "width": 3687,
+   "height": 2398,
+   "caption": "דני קיי בראיון עם אגת סכרפהאוס בסכיפהול, 5 בנובמבר 1968"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20%28reizende%20ambassadeur%20Unicef%29%20arriveert%20op%20Schiphol%2C%20Kaye%20met%20Unicef%20%2C%20Bestanddeelnr%20925-1235.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_(reizende_ambassadeur_Unicef)_arriveert_op_Schiphol,_Kaye_met_Unicef_,_Bestanddeelnr_925-1235.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Verhoeff for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-11-10",
+   "width": 3677,
+   "height": 2444,
+   "caption": "דני קיי, השגריר הנודד של יוניסף, מגיע לסכיפהול עם ורד יוניסף, 1971"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20%28reizende%20ambassadeur%20Unicef%29%20arriveert%20op%20Schiphol%2C%20Kaye%20laat%20fotos%20%2C%20Bestanddeelnr%20925-1236.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_(reizende_ambassadeur_Unicef)_arriveert_op_Schiphol,_Kaye_laat_fotos_,_Bestanddeelnr_925-1236.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Verhoeff for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-11-10",
+   "width": 2444,
+   "height": 3677,
+   "caption": "דני קיי, שגריר יוניסף, מראה תמונות לאחר הגעתו לסכיפהול, 1971"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%20%28reizende%20ambassadeur%20Unicef%29%20arriveert%20op%20Schiphol%2C%20Kaye%20kop%2C%20Bestanddeelnr%20925-1237.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_(reizende_ambassadeur_Unicef)_arriveert_op_Schiphol,_Kaye_kop,_Bestanddeelnr_925-1237.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Verhoeff for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-11-10",
+   "width": 2444,
+   "height": 3677,
+   "caption": "דני קיי, השגריר הנודד של יוניסף, בסכיפהול, 10 בנובמבר 1971"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20van%20de%20komiek%20Danny%20Kaye%2C%20UNICEF%20ambassadeur%2C%20op%20Schiphol%2C%20Bestanddeelnr%20930-3178.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_van_de_komiek_Danny_Kaye,_UNICEF_ambassadeur,_op_Schiphol,_Bestanddeelnr_930-3178.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando Pereira / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979-06-19",
+   "width": 3659,
+   "height": 2418,
+   "caption": "הקומיקאי דני קיי, שגריר יוניסף, מגיע לסכיפהול, 19 ביוני 1979"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaye%2C%20Danny.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaye,_Danny.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikiwatcher1 at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011",
+   "width": 566,
+   "height": 698,
+   "caption": "דני קיי, תצלום פרסום מהאולפן"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danny%20Kaye%209%20Allan%20Warren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danny_Kaye_9_Allan_Warren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan warren",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1986",
+   "width": 4620,
+   "height": 5920,
+   "caption": "דני קיי בביתו בבוורלי הילס, קליפורניה, 1986"
   }
  ],
  "check": {

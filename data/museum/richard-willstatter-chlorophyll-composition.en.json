@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -153,7 +155,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -279,7 +283,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m7",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -390,7 +400,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -522,7 +534,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m6",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -599,7 +618,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -709,7 +731,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1721,7 +1745,301 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Willst%C3%A4tter%20Portr%2007881.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Willst%C3%A4tter_Portr_07881.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ruf, Camille",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1916",
+   "width": 2625,
+   "height": 3561,
+   "caption": "Richard Willstätter, portrait from ETH Zurich, 1905 to 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Willst%C3%A4tter%20Labor%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Willst%C3%A4tter_Labor_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 2173,
+   "height": 1557,
+   "caption": "Richard Willstätter, Kaiser Wilhelm Institute for Chemistry, Berlin-Dahlem, 1913"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Willstatter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Willstatter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nobel Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1915",
+   "width": 280,
+   "height": 396,
+   "caption": "Richard Willstätter, Nobel Foundation portrait, 1915"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Willst%C3%A4tter%20ETH-Bib%20PI%2055-BO-0022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Willst%C3%A4tter_ETH-Bib_PI_55-BO-0022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographisches Institut der ETH Zürich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1905",
+   "width": 1160,
+   "height": 1497,
+   "caption": "Portrait of Richard Willstätter, ETH Zurich, 1905"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemical%20Laboratory%2C%20Academy%20of%20Science%20Munich%20%281893%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chemical_Laboratory,_Academy_of_Science_Munich_(1893).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author Pizza1512 at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1893",
+   "width": 3401,
+   "height": 2448,
+   "caption": "The chemistry laboratory in Munich, 1893, with Willstätter in the second row"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Willst%C3%A4tter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Willst%C3%A4tter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 1433,
+   "height": 2083,
+   "caption": "Richard Willstätter, 1912"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20R.%20Willst%C3%A4tter%20LCCN2014700559.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prof._R._Willst%C3%A4tter_LCCN2014700559.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 743,
+   "height": 1024,
+   "caption": "Professor Richard Willstätter, 1910"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20R.%20Willst%C3%A4tter%20LCCN2014700560.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prof._R._Willst%C3%A4tter_LCCN2014700560.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 1024,
+   "height": 742,
+   "caption": "Professor Richard Willstätter at a desk, 1910"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R.%20Willst%C3%A4tter%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:R._Willst%C3%A4tter_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1923",
+   "width": 1938,
+   "height": 2792,
+   "caption": "Richard Willstätter, signed portrait, 1923"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChlorophyllA.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChlorophyllA.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 610,
+   "height": 408,
+   "caption": "Structure diagram of chlorophyll a, with magnesium at its centre"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chlorophyll%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chlorophyll_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Матвей Тузов",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2020-05-06",
+   "width": 6000,
+   "height": 4000,
+   "caption": "Green leaves; chlorophyll is the pigment that makes plants green"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KWI%20f%20Chemie%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KWI_f_Chemie_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 1847,
+   "height": 985,
+   "caption": "The Kaiser Wilhelm Institute for Chemistry in Dahlem, 1912"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Faradayweg%2010%20Berlin-Dahlem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Faradayweg_10_Berlin-Dahlem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bodo Kubrak",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-03-18",
+   "width": 3693,
+   "height": 2770,
+   "caption": "The house at Faradayweg 10, Berlin-Dahlem"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Faradayweg%2010%20%28Dahl%29%20Richard%20Willst%C3%A4tter.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Faradayweg_10_(Dahl)_Richard_Willst%C3%A4tter.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1348,
+   "height": 1039,
+   "caption": "Berlin memorial plaque for Richard Willstätter at Faradayweg 10"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruhmeshalle%20Muenchen%20Richard%20Willstaetter%20Chemiker-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruhmeshalle_Muenchen_Richard_Willstaetter_Chemiker-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rufus46",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-06-15",
+   "width": 1679,
+   "height": 2300,
+   "caption": "Bust of Richard Willstätter in the Hall of Fame, Munich"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabmal%20f%C3%BCr%20Richard%20Willst%C3%A4tter%2C%20Friedhof%20Muralto%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabmal_f%C3%BCr_Richard_Willst%C3%A4tter,_Friedhof_Muralto_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariusowitsch",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-11-21",
+   "width": 5223,
+   "height": 3918,
+   "caption": "Richard Willstätter's tomb in Muralto cemetery, work of Remo Rossi"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

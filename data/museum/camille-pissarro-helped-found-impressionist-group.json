@@ -138,7 +138,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -202,7 +206,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m21",
+    "m22"
    ]
   },
   {
@@ -277,7 +283,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -346,7 +356,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -444,7 +456,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -524,7 +538,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -567,7 +591,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -621,7 +648,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s9",
@@ -695,7 +726,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m25",
+    "m26",
+    "m27",
+    "m28"
+   ]
   }
  ],
  "disagreements": [
@@ -1656,6 +1694,480 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pissarro_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 450,
+   "height": 359,
+   "caption": "צילום של קאמי פיסארו, סוף המאה התשע עשרה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Self-portrait2%20-%20Tate%20Britain.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Self-portrait2_-_Tate_Britain.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1903",
+   "width": 1220,
+   "height": 1536,
+   "caption": "דיוקן עצמי של קאמי פיסארו, 1903"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%2C%20Le%20verger%20%28The%20Orchard%29%2C%201872.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_Le_verger_(The_Orchard),_1872.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1872",
+   "width": 13067,
+   "height": 10700,
+   "caption": "הפרדס, ציור של קאמי פיסארו, 1872"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Paul%20C%C3%A9zanne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Paul_C%C3%A9zanne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s8"
+   ],
+   "date": "1874",
+   "width": 900,
+   "height": 1114,
+   "caption": "דיוקנו של פול סזאן, ציור של קאמי פיסארו, 1874"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20%28French%2C%201830-1903%29%20Le%20grand%20noyer%20%C3%A0%20l%27Hermitage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_(French,_1830-1903)_Le_grand_noyer_%C3%A0_l%27Hermitage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1875",
+   "width": 3104,
+   "height": 2488,
+   "caption": "עץ האגוז הגדול בהרמיטאז', ציור של קאמי פיסארו, 1875"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Red%20roofs%2C%20corner%20of%20a%20village%2C%20winter%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Red_roofs,_corner_of_a_village,_winter_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s6"
+   ],
+   "date": "1877",
+   "width": 3212,
+   "height": 2624,
+   "caption": "גגות אדומים, פינת כפר בחורף, ציור של קאמי פיסארו, 1877"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Dans%20le%20jardin%20des%20Mathurins%2C%20Pontoise%20-%20503.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Dans_le_jardin_des_Mathurins,_Pontoise_-_503.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1877",
+   "width": 1320,
+   "height": 1770,
+   "caption": "בגן המתורנים בפונטואז, ציור של קאמי פיסארו, 1877"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20The%20Artist%27s%20Palette%20with%20a%20Landscape%20%28c.1878%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_Artist%27s_Palette_with_a_Landscape_(c.1878).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1878",
+   "width": 1863,
+   "height": 1300,
+   "caption": "פלטת הצבעים של האמן ועליה נוף, ציור של קאמי פיסארו, בערך 1878"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Ch%C3%A2taigniers%20%C3%A0%20Louveciennes%20-%201879.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Ch%C3%A2taigniers_%C3%A0_Louveciennes_-_1879.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1879",
+   "width": 3161,
+   "height": 2295,
+   "caption": "עצי ערמונים בלובסיין, ציור של קאמי פיסארו, 1879"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20The%20Hay%20Cart%2C%20Montfoucault%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_Hay_Cart,_Montfoucault_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1879",
+   "width": 3584,
+   "height": 3001,
+   "caption": "עגלת השחת במונפוקו, ציור של קאמי פיסארו, 1879"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Boulevard%20de%20Rochechouart%2C%201880.%20Pastel%2C%20Sterling%20and%20Francine%20Clark%20Art%20Institute.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_de_Rochechouart,_1880._Pastel,_Sterling_and_Francine_Clark_Art_Institute.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1880",
+   "width": 790,
+   "height": 640,
+   "caption": "שדרות רושואר, ציור פסטל של קאמי פיסארו, 1880"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Conversation%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Conversation_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1881",
+   "width": 3138,
+   "height": 3789,
+   "caption": "שיחה, ציור של קאמי פיסארו, 1881"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20The%20Harvest%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_Harvest_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1882",
+   "width": 4178,
+   "height": 2316,
+   "caption": "הקציר, ציור של קאמי פיסארו, 1882"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAMILLE%20PISSARRO%20%281830-1903%29%20Le%20jardin%20de%20Maubuisson%2C%20Pontoise%2C%20la%20m%C3%A8re%20Bellette%2021%207-16%20x%2025%207-8%20in.%20%2854.5%20x%2065.7cm%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAMILLE_PISSARRO_(1830-1903)_Le_jardin_de_Maubuisson,_Pontoise,_la_m%C3%A8re_Bellette_21_7-16_x_25_7-8_in._(54.5_x_65.7cm).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1882",
+   "width": 3556,
+   "height": 2956,
+   "caption": "הגן במובואסון שבפונטואז, ציור של קאמי פיסארו, 1882"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berg%C3%A8re%20rentrant%20des%20moutons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berg%C3%A8re_rentrant_des_moutons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1886",
+   "width": 535,
+   "height": 640,
+   "caption": "רועה מחזירה את הכבשים, מציוריו הראשונים של פיסארו בסגנון הנקודות, 1886"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20La%20R%C3%A9colte%20des%20Foins%2C%20%C3%89ragny%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_La_R%C3%A9colte_des_Foins,_%C3%89ragny_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1887",
+   "width": 3223,
+   "height": 2481,
+   "caption": "קציר השחת באראני, ציור של קאמי פיסארו, 1887"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20La%20Guaira.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_La_Guaira.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1852",
+   "width": 2849,
+   "height": 2145,
+   "caption": "לה גוואירה, רישום של קאמי פיסארו, 1852"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Paisaje%20tropical.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Paisaje_tropical.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1856",
+   "width": 1745,
+   "height": 1329,
+   "caption": "נוף טרופי, ציור של קאמי פיסארו, 1856"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20All%C3%A9e%20dans%20une%20f%C3%B4ret%20%28sur%201859%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_All%C3%A9e_dans_une_f%C3%B4ret_(sur_1859).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1859",
+   "width": 3236,
+   "height": 4000,
+   "caption": "שביל ביער, ציור של קאמי פיסארו, בערך 1859"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Le%20Labourage%2C%20B%C3%A9relles%20%28PD%2046%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Le_Labourage,_B%C3%A9relles_(PD_46).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1860",
+   "width": 2880,
+   "height": 1995,
+   "caption": "החריש בברל, ציור שמן על לוח של קאמי פיסארו, 1860"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro-Faneuses%20d%27Eragny.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro-Faneuses_d%27Eragny.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1897",
+   "width": 1340,
+   "height": 1804,
+   "caption": "מפזרות השחת באראני, תחריט של קאמי פיסארו, 1897"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Paysage%20a%20Osny%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Paysage_a_Osny_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1887",
+   "width": 2401,
+   "height": 1916,
+   "caption": "נוף באוסני, יצירה של קאמי פיסארו, 1887"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%2C%20La%20Place%20du%20Th%C3%A9%C3%A2tre%20Fran%C3%A7ais.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro,_La_Place_du_Th%C3%A9%C3%A2tre_Fran%C3%A7ais.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1898",
+   "width": 6473,
+   "height": 5142,
+   "caption": "כיכר התיאטרון הצרפתי בפריז, ציור של קאמי פיסארו, 1898"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20Boulevard%20Montmartre%20at%20Night%20-%20c%201897%20-%20National%20Gallery%20UK.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre_at_Night_-_c_1897_-_National_Gallery_UK.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1897",
+   "width": 6000,
+   "height": 4931,
+   "caption": "שדרות מונמרטר בלילה, ציור של קאמי פיסארו, 1897"
+  },
+  {
+   "id": "m27",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Pissarro%20-%20The%20Fish%20Market%20in%20Dieppe%2C%20Grey%20Weather%2C%20Morning%20-%201902%20-%20Dallas%20Museum%20of%20Art.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_Fish_Market_in_Dieppe,_Grey_Weather,_Morning_-_1902_-_Dallas_Museum_of_Art.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camille Pissarro",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1902",
+   "width": 6731,
+   "height": 5472,
+   "caption": "שוק הדגים בדיפ, בוקר אפור, ציור של קאמי פיסארו, 1902"
+  },
+  {
+   "id": "m28",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier%20de%20Camille%20Pissarro%20%C3%A0%20Eragny%20sur%20Epte%20en%20juin%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atelier_de_Camille_Pissarro_%C3%A0_Eragny_sur_Epte_en_juin_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlexDS05",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-06-03",
+   "width": 1600,
+   "height": 1200,
+   "caption": "הסטודיו של פיסארו באראני סור אפט, שנבנה בשנת 1893, בצילום משנת 2026"
   }
  ],
  "check": {

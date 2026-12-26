@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -138,7 +140,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -250,7 +254,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -325,7 +332,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -399,7 +408,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -467,7 +478,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -579,7 +593,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -730,7 +746,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1624,7 +1648,266 @@
    "date": "2025-05-09"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Volksk%C3%BCche%201868%20%28IZ%2051%20H%20Scherenberg%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Volksk%C3%BCche_1868_(IZ_51_H_Scherenberg).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Scherenberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "date": "1868",
+   "width": 1295,
+   "height": 967,
+   "caption": "A people's kitchen in Berlin, engraving by Hermann Scherenberg, 1868."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Morgenstern%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Morgenstern_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lina_Morgenstern.jpg : A. Weger derivative work: Itzuvit ( talk )",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2012-02-15",
+   "width": 1434,
+   "height": 1852,
+   "caption": "Portrait of Lina Morgenstern with her signature."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Linienstrasse%2047%2C%20Gedenktafel%20Lina%20Morgenstern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Linienstrasse_47,_Gedenktafel_Lina_Morgenstern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-03",
+   "width": 1266,
+   "height": 1261,
+   "caption": "Plaque at Linienstrasse 47, Berlin, where her association opened a people's kitchen in 1868."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Morgenstern%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Morgenstern_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1901",
+   "width": 418,
+   "height": 554,
+   "caption": "Portrait photograph of the women's rights activist Lina Morgenstern, before 1901."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paradies%20der%20Kindheit%2C%20Lina%20Morgenstern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paradies_der_Kindheit,_Lina_Morgenstern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verlag A.Pichlers Witwe und Sohn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1889",
+   "width": 958,
+   "height": 1490,
+   "caption": "Cover of the book Paradies der Kindheit by Lina Morgenstern, 1889."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Friedrichstr%209%20%28Kreuz%29%20Lina%20Morgenstern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Friedrichstr_9_(Kreuz)_Lina_Morgenstern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-08-11",
+   "width": 2307,
+   "height": 3294,
+   "caption": "Memorial plaque for Lina Morgenstern at Friedrichstrasse 9, Berlin-Kreuzberg."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Gartenlaube%20%281883%29%20b%20477.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1883)_b_477.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "478",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 2654,
+   "height": 1762,
+   "caption": "The Berlin people's kitchen and cooking school at the Hygiene Exhibition, drawing by H. Lüders."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Illustrirten%20Zeitung%20from%20September%2020%2C%201896%20on%20the%20International%20Women%27s%20Congress%20in%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Illustrirten_Zeitung_from_September_20,_1896_on_the_International_Women%27s_Congress_in_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1896-09-20",
+   "width": 433,
+   "height": 612,
+   "caption": "Front page of the Illustrirte Zeitung on the International Women's Congress in Berlin, 1896."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Gartenlaube%20%281883%29%20b%20721.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1883)_b_721.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "various",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1861,
+   "height": 2824,
+   "caption": "Leaders of the German women's movement, Lina Morgenstern among them; drawing by Adolf Neumann."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BChrerinnen%20der%20Frauenbewegung%20in%20Deutschland%201894.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%BChrerinnen_der_Frauenbewegung_in_Deutschland_1894.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Foto by Horst Ziegenfusz The copyright of the foto is with the Historical Museum Frankfurt who decided to release these media files under cc-by-sa license durin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1894",
+   "width": 2835,
+   "height": 2725,
+   "caption": "Die Gartenlaube, 1894: leaders of the German women's movement, Lina Morgenstern among them."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Morgenstern%20c.%201903.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Morgenstern_c._1903.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1903",
+   "width": 537,
+   "height": 705,
+   "caption": "Lina Morgenstern, around 1903."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Potsdamer%20Str%20139%20%28Sch%C3%B6n%29%20Lina%20Morgenstern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Potsdamer_Str_139_(Sch%C3%B6n)_Lina_Morgenstern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-11-26",
+   "width": 3666,
+   "height": 2683,
+   "caption": "Memorial plaque for Lina Morgenstern at Potsdamer Strasse 139, Berlin-Schöneberg."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Kreuzberg%2C%20Gneisenaustrasse%207%2C%20Lina-Morgenstern-Schule.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Kreuzberg,_Gneisenaustrasse_7,_Lina-Morgenstern-Schule.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-04",
+   "width": 3295,
+   "height": 2843,
+   "caption": "The Lina Morgenstern School at Gneisenaustrasse 7, Berlin-Kreuzberg."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%BCdischer%20Friedhof%20Berlin%20wei%C3%9Fensee%20-%2076.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Berlin_wei%C3%9Fensee_-_76.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 2336,
+   "height": 4160,
+   "caption": "Lina Morgenstern's honorary grave at the Jewish cemetery in Berlin-Weissensee."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

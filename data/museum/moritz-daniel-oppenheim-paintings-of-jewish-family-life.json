@@ -163,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -225,7 +227,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -274,7 +278,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -342,7 +350,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -405,7 +415,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -474,7 +486,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -516,7 +534,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -588,7 +612,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -713,7 +739,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m14"
    ]
   }
  ],
@@ -1674,6 +1701,230 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20The%20Return%20of%20the%20Volunteer%20from%20the%20Wars%20of%20Liberation%20to%20His%20Family%20Still%20Living%20in%20Accordance%20wit...%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_The_Return_of_the_Volunteer_from_the_Wars_of_Liberation_to_His_Family_Still_Living_in_Accordance_wit..._-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1833",
+   "width": 3775,
+   "height": 3516,
+   "caption": "שובו של המתנדב ממלחמות השחרור אל משפחתו, ציור של אופנהיים, 1833 עד 1834"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Self-Portrait%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Self-Portrait_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "1814",
+   "width": 3448,
+   "height": 4064,
+   "caption": "דיוקן עצמי של מוריץ דניאל אופנהיים, בשנים 1814 עד 1816"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Sabbath%20Rest%20%28Sabbath-Ruhe%20auf%20der%20Gasse%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sabbath_Rest_(Sabbath-Ruhe_auf_der_Gasse)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1866",
+   "width": 3987,
+   "height": 3393,
+   "caption": "מנוחת שבת בסמטה, ציור באפור של אופנהיים, 1866"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20The%20Conclusion%20of%20the%20Sabbath%20%28Sabbath-Ausgang%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_The_Conclusion_of_the_Sabbath_(Sabbath-Ausgang)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1866",
+   "width": 3101,
+   "height": 3663,
+   "caption": "צאת השבת, ציור באפור של אופנהיים, 1866"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Seder%20%28The%20Passover%20Meal%29%20%28Der%20Oster-Abend%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Seder_(The_Passover_Meal)_(Der_Oster-Abend)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1867",
+   "width": 3363,
+   "height": 4620,
+   "caption": "ליל הסדר, ציור באפור של אופנהיים, בערך 1867"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Sukkot%20%28Feast%20of%20Tabernacles%29%20%28Das%20Laubh%C3%BCtten-Fest%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sukkot_(Feast_of_Tabernacles)_(Das_Laubh%C3%BCtten-Fest)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1867",
+   "width": 3310,
+   "height": 3849,
+   "caption": "חג הסוכות, ציור באפור של אופנהיים, 1867"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Purim%20%28Feast%20of%20Esther%29%20%28Das%20Purim-Fest%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Purim_(Feast_of_Esther)_(Das_Purim-Fest)_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1873",
+   "width": 4008,
+   "height": 3244,
+   "caption": "חג הפורים, ציור באפור של אופנהיים, 1873"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%2C%20d%C3%A9but%20du%20chabbat%201882.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim,_d%C3%A9but_du_chabbat_1882.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ernst Keil's Nachfolger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s8"
+   ],
+   "date": "1867",
+   "width": 414,
+   "height": 500,
+   "caption": "לוח מתוך האלבום תמונות מחיי המשפחה היהודית של אופנהיים, פרנקפורט, 1867"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Daniel%20Oppenheim%20-%20Portr%C3%A4ts%20Gutle%20Rothschild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Portr%C3%A4ts_Gutle_Rothschild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1849",
+   "width": 1297,
+   "height": 1620,
+   "caption": "דיוקנה של גוטלה רוטשילד בגיל 96, ציור של אופנהיים, 1849"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathan%20Mayer%20Rothschild%20by%20Moritz%20Daniel%20Oppenheim%201853.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathan_Mayer_Rothschild_by_Moritz_Daniel_Oppenheim_1853.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1853",
+   "width": 1802,
+   "height": 2253,
+   "caption": "דיוקנו של נתן מאיר רוטשילד, ציור של אופנהיים, 1853"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e12%20111-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e12_111-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1906",
+   "width": 598,
+   "height": 842,
+   "caption": "מוריץ דניאל אופנהיים, איור מתוך האנציקלופדיה היהודית של ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israelitischer%20Friedhof%20%28Frankfurt-Nordend%29%2C%20Grab%20Moritz%20Daniel%20Oppenheim.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israelitischer_Friedhof_(Frankfurt-Nordend),_Grab_Moritz_Daniel_Oppenheim.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karsten Ratzke",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-03-14",
+   "width": 3264,
+   "height": 4928,
+   "caption": "קברו של מוריץ דניאל אופנהיים בבית הקברות היהודי בפרנקפורט, 2016"
   }
  ],
  "check": {

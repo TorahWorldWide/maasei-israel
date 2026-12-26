@@ -164,7 +164,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -221,7 +223,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m16"
    ]
   },
   {
@@ -291,7 +294,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +358,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -426,7 +433,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -555,7 +564,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -716,7 +737,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m17",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1665,6 +1690,349 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishermen%20carrying%20a%20drowned%20man%2C%20by%20Jozef%20Isra%C3%ABls.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fishermen_carrying_a_drowned_man,_by_Jozef_Isra%C3%ABls.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1861",
+   "width": 3487,
+   "height": 1844,
+   "caption": "יוזף ישראלס, דייגים נושאים אדם שטבע, שמן על בד, 1861"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Langsmoedersgraf1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Langsmoedersgraf1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1856",
+   "width": 696,
+   "height": 980,
+   "caption": "יוזף ישראלס, \"ליד קבר אמא\", 1856"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Navigators%20-%20Jozef%20Israels%20-%20ABDAG002478.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Young_Navigators_-_Jozef_Israels_-_ABDAG002478.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1501,
+   "height": 1002,
+   "caption": "יוזף ישראלס, \"נווטים צעירים\", באוסף מוזיאוני אברדין"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dutch%20painter%20Jozef%20Israels%20on%20the%20beach.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dutch_painter_Jozef_Israels_on_the_beach.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Collectie SPAARNESTAD PHOTO/Het Leven",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1911",
+   "width": 739,
+   "height": 648,
+   "caption": "יוזף ישראלס צועד על החוף בשבנינגן זמן קצר לפני מותו, 1911"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JozefIsraels.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JozefIsraels.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jan Veth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 370,
+   "height": 425,
+   "caption": "דיוקן של יוזף ישראלס מאת יאן וט"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20israels%20solo%20en%20mundo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_israels_solo_en_mundo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1996",
+   "width": 580,
+   "height": 360,
+   "caption": "יוזף ישראלס, \"לבד בעולם\""
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20-%20%27Moederweelde%27.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_%27Moederweelde%27.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1890",
+   "width": 2500,
+   "height": 2063,
+   "caption": "יוזף ישראלס, \"אושר של אם\", 1890"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20-%20De%20schoenmaker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_De_schoenmaker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1834",
+   "width": 1282,
+   "height": 1911,
+   "caption": "יוזף ישראלס, \"הסנדלר\""
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barberini%20August%202023-Jozef%20Isra%C3%ABls%20-%20Die%20sp%C3%A4te%20Stunde%2C%201880-1896%20-%20Singer%20Laren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barberini_August_2023-Jozef_Isra%C3%ABls_-_Die_sp%C3%A4te_Stunde,_1880-1896_-_Singer_Laren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GodeNehler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-08-26",
+   "width": 5252,
+   "height": 3376,
+   "caption": "יוזף ישראלס, \"השעה המאוחרת\", 1880 עד 1896, במוזיאון ברבריני בפוטסדאם"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israels%20at%20work.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israels_at_work.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emma Eames Chase",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1889",
+   "width": 662,
+   "height": 944,
+   "caption": "ישראלס בעבודה, איור מתוך \"ציירים הולנדים בביתם\", 1889"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vater%20und%20Sohn%20Israels%20Holzstich%20vor%201883.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vater_und_Sohn_Israels_Holzstich_vor_1883.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt. Holzstich nach einem Foto von vor 1883",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1883",
+   "width": 2585,
+   "height": 1945,
+   "caption": "יוזף ישראלס ובנו איזק על סיפון ליידי בירד, חיתוך עץ לפי תצלום, 1883"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Jozef%20Isra%C3%ABls%20in%20zijn%20atelier%20Serie%201%20No%201%20%28serietitel%29%2C%20RP-F-00-20.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Jozef_Isra%C3%ABls_in_zijn_atelier_Serie_1_No_1_(serietitel),_RP-F-00-20.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1904",
+   "width": 3596,
+   "height": 2894,
+   "caption": "יוזף ישראלס בסטודיו שלו, תצלום של זיגמונד לב, 1904"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20-%20Zelfportret%20-%202217%20-%20Royal%20Museum%20of%20Fine%20Arts%20Antwerp.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_Zelfportret_-_2217_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1905",
+   "width": 5170,
+   "height": 5606,
+   "caption": "יוזף ישראלס, דיוקן עצמי, 1905, המוזיאון המלכותי לאמנויות יפות באנטוורפן"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20-%20Louis%20Isra%C3%ABls%2C%20-%201935.0267%20-%20Groninger%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_-_Louis_Isra%C3%ABls,_-_1935.0267_-_Groninger_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1868",
+   "width": 964,
+   "height": 1063,
+   "caption": "יוזף ישראלס, דיוקן של לואי ישראלס, 1868, מוזיאון חרונינגן"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isra%C3%ABls-A%20Jewish%20Wedding-1903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isra%C3%ABls-A_Jewish_Wedding-1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozef Israëls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1903",
+   "width": 1501,
+   "height": 1402,
+   "caption": "יוזף ישראלס, \"חתונה יהודית\", 1903"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverse%20of%20medal%20to%20commemorate%20the%2080th%20birthday%20of%20Jozef%20Isra%C3%ABls%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reverse_of_medal_to_commemorate_the_80th_birthday_of_Jozef_Isra%C3%ABls_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2024",
+   "width": 3868,
+   "height": 3772,
+   "caption": "צדה האחורי של המדליה לכבוד יום הולדתו השמונים של יוזף ישראלס"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Godsdiensten%2C%20religies%2C%20Jodendom%2C%20SFA008000075.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Godsdiensten,_religies,_Jodendom,_SFA008000075.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1906",
+   "width": 2371,
+   "height": 3662,
+   "caption": "מכתב בכתב יד חתום בידי יוזף ישראלס, האג, 1906"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ontwerp%20herinneringsmonument%20voor%20Jozef%20Isra%C3%ABls%20door%20Joseph%20Mendes%20da%20Costa%20%28niet%20uitgevoerd%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ontwerp_herinneringsmonument_voor_Jozef_Isra%C3%ABls_door_Joseph_Mendes_da_Costa_(niet_uitgevoerd).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Mendes da Costa (1863-1939)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1915",
+   "width": 3612,
+   "height": 5320,
+   "caption": "תכנון של יוזף מנדס דה קוסטה לאנדרטה ליוזף ישראלס בחרונינגן, שלא נבנתה"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jozef%20Isra%C3%ABls%20%281824-1911%29%20een%20grote%20menigte%20is%20bijeen%20op%20de%20Joodse%20begraafplaats%20bij%20de%2C%20SFA022001699.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jozef_Isra%C3%ABls_(1824-1911)_een_grote_menigte_is_bijeen_op_de_Joodse_begraafplaats_bij_de,_SFA022001699.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1911",
+   "width": 3540,
+   "height": 2603,
+   "caption": "קהל גדול בבית הקברות היהודי בהלוויית יוזף ישראלס, האג, אוגוסט 1911"
   }
  ],
  "check": {

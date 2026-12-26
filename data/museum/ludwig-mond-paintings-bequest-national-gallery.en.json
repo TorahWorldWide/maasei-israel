@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -161,7 +163,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -217,7 +222,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -404,7 +415,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -1648,7 +1661,155 @@
    "date": "2026-06-10"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond%20by%20Solomon%20Joseph%20Solomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond_by_Solomon_Joseph_Solomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solomon Joseph Solomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 2400,
+   "height": 3052,
+   "caption": "Portrait of Ludwig Mond by Solomon Joseph Solomon, around 1909."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bellini-Cristo%20sorretto%20da%20due%20angeli-Londra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bellini-Cristo_sorretto_da_due_angeli-Londra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Giovanni Bellini",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2009",
+   "width": 490,
+   "height": 644,
+   "caption": "Giovanni Bellini, The Dead Christ Supported by Two Angels, about 1465 to 1470; Mond Bequest."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elliott & Fry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 551,
+   "height": 890,
+   "caption": "Ludwig Mond, photograph by Elliott & Fry."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Back%20row%2C%20left%20to%20right%20Leopold%20Schweich%2C%20Frida%20L%C3%B6wenthal%2C%20Ludwig%20Mond%201861.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Back_row,_left_to_right_Leopold_Schweich,_Frida_L%C3%B6wenthal,_Ludwig_Mond_1861.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1861",
+   "width": 300,
+   "height": 292,
+   "caption": "Ludwig Mond (back row, right) with Frida Löwenthal and Leopold Schweich, 1861."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rh%20Platz%20Mond.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rh_Platz_Mond.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NN",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1856",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Ludwig Mond (right) as a member of the Rhenania student corps in Heidelberg."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond%2C%20statuette%20by%20Edouard%20Lanteri.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond,_statuette_by_Edouard_Lanteri.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "14GTR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-09",
+   "width": 3456,
+   "height": 5184,
+   "caption": "Bronze statuette of Ludwig Mond by Edouard Lanteri, National Portrait Gallery, London."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ri%202014%20-%20Ludwig%20Mond%20bust%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ri_2014_-_Ludwig_Mond_bust_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vera de Kok",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2014-08-11",
+   "width": 3456,
+   "height": 5184,
+   "caption": "Bust of Ludwig Mond in the museum of the Royal Institution, 21 Albemarle Street, London."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Els Pam Pels",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-04-01",
+   "width": 900,
+   "height": 1600,
+   "caption": "Statue of Ludwig Mond in Clydach."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

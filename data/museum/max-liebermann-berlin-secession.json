@@ -158,7 +158,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -202,7 +208,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -292,7 +301,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m21"
+   ]
   },
   {
    "id": "s4",
@@ -367,7 +381,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -603,7 +621,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -725,7 +748,9 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m22",
+    "m23"
    ]
   }
  ],
@@ -1699,6 +1724,370 @@
    "illustrates": [],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier%20Schulgang%20Laren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atelier_Schulgang_Laren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max von Rüdiger (1862-1945)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2008",
+   "width": 2116,
+   "height": 2839,
+   "caption": "מקס ליברמן בסטודיו שלו בברלין, מול ציורו \"ההליכה לבית הספר בלארן\", 1898"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilsdorf%2C%20Jacob%20-%20Max%20Liebermann%20%28Zeno%20Fotografie%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hilsdorf,_Jacob_-_Max_Liebermann_(Zeno_Fotografie).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hilsdorf, Jacob",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1904",
+   "width": 1576,
+   "height": 2223,
+   "caption": "מקס ליברמן, תצלום של יעקב הילסדורף, בסביבות 1904"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%2C%20Self-Portrait%2C%201906%2C%20NGA%2074995.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann,_Self-Portrait,_1906,_NGA_74995.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1906",
+   "width": 3238,
+   "height": 4000,
+   "caption": "מקס ליברמן, דיוקן עצמי, 1906"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%20Boys%20Bathing.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_Boys_Bathing.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1898",
+   "width": 1341,
+   "height": 992,
+   "caption": "מקס ליברמן, \"נערים רוחצים\", 1898"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%2C%20Alte%20H%C3%A4user%20in%20Scheveningen%2C%201897%2C%20MGS-20160312-001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann,_Alte_H%C3%A4user_in_Scheveningen,_1897,_MGS-20160312-001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1897",
+   "width": 2783,
+   "height": 1882,
+   "caption": "מקס ליברמן, \"בתים ישנים בשבנינגן\", 1897"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%20-%20Zwei%20Reiter%20am%20Strand.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_-_Zwei_Reiter_am_Strand.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1901",
+   "width": 2000,
+   "height": 1541,
+   "caption": "מקס ליברמן, \"שני רוכבים על החוף\", 1901"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Das%20Atelier%20des%20K%C3%BCnstlers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Das_Atelier_des_K%C3%BCnstlers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1902",
+   "width": 2831,
+   "height": 2405,
+   "caption": "מקס ליברמן, \"הסטודיו של האמן\", 1902"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liebermann1902Jacobterrasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liebermann1902Jacobterrasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1902",
+   "width": 750,
+   "height": 530,
+   "caption": "מקס ליברמן, המרפסת של מסעדת יאקוב בנינשטדטן על האלבה, 1902"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%20-%20G%C3%A4nserupferinnen%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_-_G%C3%A4nserupferinnen_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1871",
+   "width": 3543,
+   "height": 2463,
+   "caption": "מקס ליברמן, \"מורטות האווזים\", 1871 עד 1872"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Der%20zw%C3%B6lfj%C3%A4hrige%20Jesus%20im%20Tempel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Der_zw%C3%B6lfj%C3%A4hrige_Jesus_im_Tempel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1879",
+   "width": 1667,
+   "height": 1920,
+   "caption": "מקס ליברמן, \"ישו בן השתים עשרה בבית המקדש\", 1879"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liebermann%2C%20Max%20-%20Freistunde%20im%20Amsterdamer%20Waisenhaus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liebermann,_Max_-_Freistunde_im_Amsterdamer_Waisenhaus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1881",
+   "width": 7109,
+   "height": 5244,
+   "caption": "מקס ליברמן, \"שעת חופש בבית היתומים באמסטרדם\", 1881 עד 1882"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Rasenbleiche.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Rasenbleiche.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1883",
+   "width": 2855,
+   "height": 1811,
+   "caption": "מקס ליברמן, \"שדה ההלבנה\", 1883"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20Liebermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Liebermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1867",
+   "width": 459,
+   "height": 619,
+   "caption": "מקס ליברמן, דיוקן של דודו בנימין ליברמן, סוחר, 1867"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1983-1222-507%2C%20Berlin%2C%20AdK%2C%20Ged%C3%A4chtnisausstellung%20August%20Gaul.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-1222-507,_Berlin,_AdK,_Ged%C3%A4chtnisausstellung_August_Gaul.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1922",
+   "width": 798,
+   "height": 530,
+   "caption": "נשיא האקדמיה מקס ליברמן פותח את תערוכת הזיכרון לאוגוסט גאול, ברלין, 1922"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liebermann%20Hindenburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liebermann_Hindenburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wide World (agency)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1927",
+   "width": 669,
+   "height": 1019,
+   "caption": "מקס ליברמן מול דיוקנו של פאול פון הינדנבורג, 1927"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arbeitszeugnis%20Max%20Liebermanns%20f%C3%BCr%20seinen%20Pf%C3%B6rtner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arbeitszeugnis_Max_Liebermanns_f%C3%BCr_seinen_Pf%C3%B6rtner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1927-03-01",
+   "width": 411,
+   "height": 650,
+   "caption": "המלצה בכתב ידו של מקס ליברמן לשוער ביתו, חתומה כנשיא האקדמיה, 1927"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%20-%20Terrace%20in%20the%20Garden%20near%20the%20Wannsee%20towards%20Northwest%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_-_Terrace_in_the_Garden_near_the_Wannsee_towards_Northwest_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916",
+   "width": 2401,
+   "height": 1554,
+   "caption": "מקס ליברמן, מרפסת בגן ליד הוואנזה, לכיוון צפון מערב, 1916"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1905%20Medaille%20Max%20Liebermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1905_Medaille_Max_Liebermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Münzkabinett der Staatlichen Museen zu Berlin – Preußischer Kulturbesitz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1905",
+   "width": 627,
+   "height": 636,
+   "caption": "מדליה של מקס ליברמן מאת הוגו קאופמן, ברונזה, 1905"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maxliebermannreal%20grave%20original.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maxliebermannreal_grave_original.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maxliebermannreal_grave.jpg : Photographer: en:user:Smerus derivative work: Foroa",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2012-04-24",
+   "width": 400,
+   "height": 438,
+   "caption": "קברו של מקס ליברמן בבית הקברות היהודי בפרנצלאואר ברג בברלין"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20of%20Frau%20Liebermann.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_of_Frau_Liebermann.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Drrcs15",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-05-26",
+   "width": 5472,
+   "height": 3648,
+   "caption": "אבן נגף למרתה ליברמן, אשת האמן, בכיכר פריזר פלאץ 7 בברלין"
   }
  ],
  "check": {

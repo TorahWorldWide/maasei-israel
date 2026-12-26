@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -170,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -239,7 +243,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s3",
@@ -300,7 +312,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -354,7 +369,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -415,7 +433,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -497,7 +517,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -545,7 +567,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -616,7 +641,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -659,7 +688,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s10",
@@ -707,7 +745,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m23",
+    "m24"
+   ]
   }
  ],
  "disagreements": [
@@ -1539,7 +1580,448 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lilien.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Lilien.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s8"
+   ],
+   "date": "1908",
+   "width": 1125,
+   "height": 1362,
+   "caption": "Abraham contemplates the stars, by Ephraim Moses Lilien, 1908"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilian002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1908",
+   "width": 1510,
+   "height": 1709,
+   "caption": "Joshua by Lilien, 1908; the figure resembles Theodor Herzl"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilian001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilian001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1903",
+   "width": 2532,
+   "height": 3223,
+   "caption": "Theodor Herzl dressed as an Arab, by Ephraim Moses Lilien, 1903"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bileam%20and%20his%20she-ass.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bileam_and_his_she-ass.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1925",
+   "width": 600,
+   "height": 394,
+   "caption": "Balaam and his donkey, an illustration by Lilien"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20Ephraim%20Moses%2C%201923%2C%20Adam%20i%20Ewa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_Ephraim_Moses,_1923,_Adam_i_Ewa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lilien Ephraim Moses 1923",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-20",
+   "width": 2126,
+   "height": 2500,
+   "caption": "Adam and Eve, a work by Ephraim Moses Lilien, 1923"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herzl%20on%20a%20balcony%20full.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Herzl_on_a_balcony_full.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1901",
+   "width": 3217,
+   "height": 4295,
+   "caption": "Theodor Herzl on the balcony of the Hotel Les Trois Rois in Basel, Fifth Zionist Congress, 1901"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May%20our%20eyes%20behold%20your%20return%20in%20mercy%20to%20Zion.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:May_our_eyes_behold_your_return_in_mercy_to_Zion.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1901",
+   "width": 2322,
+   "height": 1554,
+   "caption": "Lilien's engraving for the Fifth Zionist Congress in Basel, 1901"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E.%20M.%20Lilien%2C%20Selbsportrait.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E._M._Lilien,_Selbsportrait.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s9"
+   ],
+   "date": "1912",
+   "width": 1309,
+   "height": 969,
+   "caption": "Lilien's self-portrait with 'Vom Ghetto nach Zion' in the background, about 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephraim%20Moses%20Lilien%20%28FL12169799%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ephraim_Moses_Lilien_(FL12169799).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 522,
+   "height": 800,
+   "caption": "Portrait photograph of Lilien, signed by him, taken in Drohobych, his hometown"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E%20M%20Lilien.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E_M_Lilien.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1673,
+   "height": 2449,
+   "caption": "Ephraim Moses Lilien, about 1900"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20artist%20congress.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_artist_congress.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 3733,
+   "height": 2888,
+   "caption": "Ephraim Moses Lilien at a work table, 1902"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juda%2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Juda_13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Illustrations drawn by Lilien (1874-1925)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2012-04-06",
+   "width": 1070,
+   "height": 1449,
+   "caption": "The Sabbath Princess, Lilien's illustration for the ballad book Juda, Berlin, 1901"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lieder%20des%20Ghetto%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lieder_des_Ghetto_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "illustrations by E. M. Lilien (1874-1925)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2012-04-06",
+   "width": 2144,
+   "height": 2840,
+   "caption": "Lilien's illustration for Morris Rosenfeld's book Lieder des Ghetto, 1903"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ost%20und%20west.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ost_und_west.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1901",
+   "width": 753,
+   "height": 1024,
+   "caption": "Lilien's cover for the periodical Ost und West, 1901"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E.M.%20Lilien.%20Sein%20Werk.%20Mit%20einer%20Einleitung%20von%20Stefan%20Zweig%2C%201903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E.M._Lilien._Sein_Werk._Mit_einer_Einleitung_von_Stefan_Zweig,_1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1903",
+   "width": 547,
+   "height": 680,
+   "caption": "The book E. M. Lilien: Sein Werk, with an introduction by Stefan Zweig, Berlin, 1903"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephraim%20Moses%20Lilien%20Historical%20images%20of%20the%20Western%20Wall%20-%201920%20C%20SR%20019.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ephraim_Moses_Lilien_Historical_images_of_the_Western_Wall_-_1920_C_SR_019.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Israel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 2305,
+   "height": 3464,
+   "caption": "Women praying at the Western Wall, a painting by Lilien"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E.%20M.%20Lilien%2C.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E._M._Lilien,.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1905",
+   "width": 1186,
+   "height": 1475,
+   "caption": "Bookplate designed by Lilien, 1905, inscribed in Hebrew with the name Dov (Boris) Schatz"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20The%20Samaritan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_The_Samaritan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1925",
+   "width": 945,
+   "height": 1197,
+   "caption": "The Samaritan, an etching by Lilien of the Samaritan High Priest"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Talmud%20students.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Talmud_students.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 550,
+   "height": 499,
+   "caption": "The Talmud students, by Ephraim Moses Lilien, 1915"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torah%20scribe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Torah_scribe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1925",
+   "width": 616,
+   "height": 480,
+   "caption": "A scribe sewing together the parchment pieces of a Torah scroll, by Lilien"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20Bei%20der%20Arbeit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_Bei_der_Arbeit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 831,
+   "height": 1052,
+   "caption": "At Work, a work by Ephraim Moses Lilien, 1922"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20and%20glass%20window.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_and_glass_window.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1950",
+   "width": 1083,
+   "height": 1511,
+   "caption": "Lilien with a glass window he worked on"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Braunschweig%20Wolfenbuetteler%20Strasse%205%20Nordwest%20%28Brunswyk%202014%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Braunschweig_Wolfenbuetteler_Strasse_5_Nordwest_(Brunswyk_2014).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "de:Benutzer:Brunswyk",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2014",
+   "width": 3977,
+   "height": 2980,
+   "caption": "The house in Braunschweig where the Magnus and Lilien families lived, 2014"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilien%20EM%20und%20Helene%20Grabstaette%20Juedischer%20Friedhof%20HE-Strasse%20Braunschweig%20%28Brunswyk%202014%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilien_EM_und_Helene_Grabstaette_Juedischer_Friedhof_HE-Strasse_Braunschweig_(Brunswyk_2014).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "de:Benutzer:Brunswyk",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2014",
+   "width": 4558,
+   "height": 2687,
+   "caption": "Gravestone of E. M. Lilien and his wife Helene, Jewish cemetery of Braunschweig"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

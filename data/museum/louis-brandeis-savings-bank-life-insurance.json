@@ -162,7 +162,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -285,7 +287,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -481,7 +484,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -617,7 +622,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -674,7 +681,11 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -736,7 +747,16 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
    ]
   }
  ],
@@ -1701,6 +1721,279 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandeis%20office%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brandeis_office_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s10"
+   ],
+   "date": "1916",
+   "width": 467,
+   "height": 453,
+   "caption": "ברנדייס במרכז, עם אליס גריידי והאקטואר של מסצ'וסטס אירווין הירסט, בוסטון 1916"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Louis%20Brandeis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Picture_of_Louis_Brandeis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1916",
+   "width": 929,
+   "height": 1393,
+   "caption": "לואי ברנדייס, בתצלום שנעשה לא אחרי 1916"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Brandeis%20portrait%2C%201915.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Brandeis_portrait,_1915.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1915",
+   "width": 324,
+   "height": 394,
+   "caption": "דיוקן של לואי ברנדייס, 1915"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BRANDEIS%2C%20LOUIS%20LOC%20hec.05684.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BRANDEIS,_LOUIS_LOC_hec.05684.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 7511,
+   "height": 10317,
+   "caption": "לואי ברנדייס הולך ברחוב, צולם בשנים 1915 עד 1917"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandeis-Puck%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brandeis-Puck_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greene",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1916-06-01",
+   "width": 458,
+   "height": 683,
+   "caption": "קריקטורה משנת 1916 על כעס השמרנים על מינוי ברנדייס לבית המשפט העליון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandeisl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brandeisl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1916",
+   "width": 2097,
+   "height": 3000,
+   "caption": "לואי ברנדייס, צילום של הריס ואיווינג, בערך 1916"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BRANDEIS%2C%20LOUIS%20D.%20JUSTICE%20LCCN2016857621.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BRANDEIS,_LOUIS_D._JUSTICE_LCCN2016857621.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1905",
+   "width": 8139,
+   "height": 10339,
+   "caption": "השופט לואי ד. ברנדייס בגלימתו, צילום של הריס ואיווינג"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1925%20U.S.%20Supreme%20Court%20Justices.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1925_U.S._Supreme_Court_Justices.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1925",
+   "width": 9218,
+   "height": 7374,
+   "caption": "בית המשפט העליון של ארצות הברית בשנת 1925, וברנדייס יושב בשורה הראשונה"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice%20L.D.%20Brandeis%20of%20Supreme%20Court%20LCCN2016849493.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Justice_L.D._Brandeis_of_Supreme_Court_LCCN2016849493.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1924",
+   "width": 4375,
+   "height": 6060,
+   "caption": "השופט ל. ד. ברנדייס מבית המשפט העליון, ליד מדפי ספרים, 1924"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TIMEMagazine19Oct1925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TIMEMagazine19Oct1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TIME Magazine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1925-10-19",
+   "width": 400,
+   "height": 527,
+   "caption": "לואי ד. ברנדייס על שער המגזין טיים, 19 באוקטובר 1925"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Brandeis%20%28Lou%20Rogers%29-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Justice_Brandeis_(Lou_Rogers)-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lou Rogers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1920-04-03",
+   "width": 602,
+   "height": 1283,
+   "caption": "השופט ברנדייס, רישום של לו רוג'רס, 1920"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erich%20Salomon%20-%20The%20Supreme%20Court%2C%201932.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erich_Salomon_-_The_Supreme_Court,_1932.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Salomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1932",
+   "width": 1758,
+   "height": 1224,
+   "caption": "בית המשפט העליון של ארצות הברית בדיון, צילום חשאי של אריך סלומון, 1932"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retired%20Supreme%20Court%20Justice%20celebrates%2083rd%20birthday.%20Washington%2C%20D.C.%2C%20Nov.%2013.%20Celebrating%20his%2083rd%20birthday%20today%2C%20retired%20U.S.%20Supreme%20Court%20Justice%20Louis%20D.%20Brandeis%20is%20pictured%20with%20LCCN2016876609.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Retired_Supreme_Court_Justice_celebrates_83rd_birthday._Washington,_D.C.,_Nov._13._Celebrating_his_83rd_birthday_today,_retired_U.S._Supreme_Court_Justice_Louis_D._Brandeis_is_pictured_with_LCCN2016876609.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1939",
+   "width": 10013,
+   "height": 7943,
+   "caption": "השופט בדימוס לואי ד. ברנדייס ורעייתו ביום הולדתו השמונים ושלושה, וושינגטון 1939"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forward%2015%20November%201936%20Page%2023.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Forward_15_November_1936_Page_23.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Daily Forward",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "date": "1936-11-15",
+   "width": 2060,
+   "height": 2766,
+   "caption": "עמוד מן העיתון היידי פורוורטס, 15 בנובמבר 1936, עם תצלומי ברנדייס לאורך השנים"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Brandeis%20statue%20by%20Robert%20Berks.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Brandeis_statue_by_Robert_Berks.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Berks",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 2250,
+   "height": 3000,
+   "caption": "פסל הארד של השופט ברנדייס מאת רוברט ברקס, 1956, באוניברסיטת ברנדייס"
   }
  ],
  "check": {

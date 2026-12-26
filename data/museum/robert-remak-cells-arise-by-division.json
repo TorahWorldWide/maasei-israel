@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -150,7 +152,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -214,7 +221,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -352,7 +362,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -413,7 +425,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -475,7 +490,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -1522,7 +1541,209 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Robert%20Remak%20Wellcome%20M0010870.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Remak_Wellcome_M0010870.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/0a/0b/b15120384ac55330efc8d8c7e021.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0010870.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2654,
+   "height": 4222,
+   "caption": "דיוקן של רוברט רמק, עומד ליד שולחן"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Remak.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Remak.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lithographie von Georg Engelbach (1817—1897)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1865",
+   "width": 421,
+   "height": 511,
+   "caption": "רוברט רמק, ליתוגרפיה מאת גאורג אנגלבך"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Remak%20%22Untersuchungen...%22%2C%201855%3B%20title%20page%20Wellcome%20L0016334.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Remak_%22Untersuchungen...%22,_1855;_title_page_Wellcome_L0016334.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/41/5d/1520f3f60b61b857dfb410ed6492.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0016334.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1174,
+   "height": 1584,
+   "caption": "שער ספרו של רמק על התפתחות בעלי החוליות, 1855"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Microscopic%20examination%20of%20the%20nerves.%20Wellcome%20L0002021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Microscopic_examination_of_the_nerves._Wellcome_L0002021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/d1/e3/1cd8a67fe44a471623180aee0cd0.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0002021.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1176,
+   "height": 1570,
+   "caption": "בדיקה מיקרוסקופית של עצבים; האות e מסמנת סיב ללא מיילין, הסיב של רמק"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nerve%20Cells%20and%20Nerve%20Fibres%20Wellcome%20L0033035.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nerve_Cells_and_Nerve_Fibres_Wellcome_L0033035.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/4b/bb/f4652927dcb4ef7057236e79f209.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0033035.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3685,
+   "height": 4810,
+   "caption": "לוח של תאי עצב וסיבי עצב מספר נדיר, הקשור ברוברט רמק"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-06-15%20Memorial%20plaque%20for%20Robert%20Remak.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2023-06-15_Memorial_plaque_for_Robert_Remak.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bärbel Miemietz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-15",
+   "width": 4000,
+   "height": 6000,
+   "caption": "לוח זיכרון לרוברט רמק בפוזנן, בפולנית, עברית וגרמנית, הוצב ב־2003"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Universitaet%20um%201850.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Universitaet_um_1850.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "A. Carse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1850",
+   "width": 4042,
+   "height": 2659,
+   "caption": "אוניברסיטת ברלין בסביבות 1850, עם פסל הפרש של פרידריך הגדול"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joh.%20M%C5%B1ller%20%28BM%201933%2C0626.40%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joh._M%C5%B1ller_(BM_1933,0626.40).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Print made by: Paul Rohrbach After: S Friedländer Printed by: Königlich Lithographisches Institut Published by: E H Schroeder",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1858",
+   "width": 2008,
+   "height": 2500,
+   "caption": "הפיזיולוג יוהנס מילר, ליתוגרפיה משנת 1858"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joh.%20Lukas%20Schoenlein.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joh._Lukas_Schoenlein.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ohne Angabe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1864",
+   "width": 2175,
+   "height": 2626,
+   "caption": "דיוקן של יוהאן לוקאס שנליין (1793 עד 1864)"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20development%20of%20the%20chick%3B%20an%20introduction%20to%20embryology%20%281919%29%20%2814753118864%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_development_of_the_chick;_an_introduction_to_embryology_(1919)_(14753118864).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lillie, Frank Rattray, 1870-1947",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1919",
+   "width": 1210,
+   "height": 2966,
+   "caption": "ציורים של עוברי אפרוח מוקדמים, מספר לימוד בעוברות משנת 1919"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plate%20IV.%20Diagrammatic%20transverse%20sections%20of%20different%20embryos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plate_IV._Diagrammatic_transverse_sections_of_different_embryos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Haeckel, Ernst Heinrich Philipp August",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 1071,
+   "height": 1648,
+   "caption": "חתכי רוחב סכמטיים של עוברים ושכבות הנבט, מספר של ארנסט הקל"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -383,7 +383,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -594,7 +597,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3"
    ]
   },
   {
@@ -712,7 +717,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1742,6 +1753,155 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden%20Court%2C%20Southdale%20Shopping%20Center%20-%20DPLA%20-%207efdd551273e827e867985d63d37d009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garden_Court,_Southdale_Shopping_Center_-_DPLA_-_7efdd551273e827e867985d63d37d009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Colourpicture Publishers, Inc. (Boston, Mass.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 2193,
+   "height": 2803,
+   "caption": "Postcard of the Garden Court inside Southdale Shopping Center, Minnesota."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Southdale%20Shopping%20Center%2C%20Minneapolis%2C%20Minnesota%20-%20DPLA%20-%201d965cd9bd4d4b638e4477cd6ca10f3f.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Southdale_Shopping_Center,_Minneapolis,_Minnesota_-_DPLA_-_1d965cd9bd4d4b638e4477cd6ca10f3f.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Colourpicture Publishers, Inc. (Boston, Mass.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 2180,
+   "height": 2709,
+   "caption": "Postcard showing the exterior of Southdale Shopping Center."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-0611-004-Southdale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2009-0611-004-Southdale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bobak Ha'Eri",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-06-11",
+   "width": 3598,
+   "height": 2670,
+   "caption": "Inside Southdale Center in Edina, Minnesota, 2009."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-0611-003-Southdale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2009-0611-003-Southdale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bobak Ha'Eri",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-06-11",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Escalators and upper levels inside Southdale Center, 2009."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macy%27s%20at%20Northland%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macy%27s_at_Northland_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nikolai Nolan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Parking lot and Macy's at Northland Center, formerly Hudson's, 2015."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macy%27s%20at%20Northland%20Center%20%28East%20Entrance%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macy%27s_at_Northland_Center_(East_Entrance).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nikolai Nolan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Entrance to Macy's inside Northland Center, formerly Hudson's, 2015."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20from%20Detroit%20J.L.%20Hudson%20Store.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_from_Detroit_J.L._Hudson_Store.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nikolai Nolan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "A J. L. Hudson Co. plaque at Northland Center, 2015."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milliron%27s%20Westchester%20opened%201949%20photographed%202025%20Sepulveda%20Boulevard%20Los%20Angeles%20California.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milliron%27s_Westchester_opened_1949_photographed_2025_Sepulveda_Boulevard_Los_Angeles_California.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jengod",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-07-15",
+   "width": 5712,
+   "height": 4284,
+   "caption": "Milliron's Westchester store in Los Angeles, opened 1949, photographed 2025."
   }
  ],
  "check": {

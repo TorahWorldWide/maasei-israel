@@ -419,7 +419,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -481,7 +484,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -585,7 +592,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -634,7 +644,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m5"
    ]
   },
   {
@@ -1600,6 +1612,174 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Prigogine%201977.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ilya_Prigogine_1977.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Keystone - US)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977",
+   "width": 1024,
+   "height": 760,
+   "caption": "Ilya Prigogine at a blackboard, press photo from 1977"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilya%20Prigogine%201977c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ilya_Prigogine_1977c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Keystone - US)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977",
+   "width": 432,
+   "height": 577,
+   "caption": "Professor Ilya Prigogine of Belgium, press photo from 1977"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/With%20Gorbachev.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:With_Gorbachev.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrei V Belyi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1992-01-06",
+   "width": 960,
+   "height": 613,
+   "caption": "Ilya Prigogine with Mikhail Gorbachev, 1992"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/With%20Prigogine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:With_Prigogine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrei V Belyi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-01-17",
+   "width": 960,
+   "height": 699,
+   "caption": "Viacheslav Belyi with Ilya Prigogine and his younger son, Pascal"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brusselator%20Oscillations%20HQ%20Render.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brusselator_Oscillations_HQ_Render.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "H-Psi-is-E-Psi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-11-02",
+   "width": 1000,
+   "height": 750,
+   "caption": "Render of the Brusselator reaction-diffusion system in two dimensions"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brusselator%20plots.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brusselator_plots.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gisling",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-17",
+   "width": 1034,
+   "height": 400,
+   "caption": "Brusselator plots: two quantities rising and falling in a repeating cycle"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brusselator%20field%20plot.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brusselator_field_plot.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gisling",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-17",
+   "width": 512,
+   "height": 521,
+   "caption": "Brusselator field diagram"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turing%20morphogen%20pattern%20resembling%20cheetah%20dappling.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Turing_morphogen_pattern_resembling_cheetah_dappling.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philip Ball",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2015",
+   "width": 1000,
+   "height": 277,
+   "caption": "The dappled pattern Turing calculated by hand, beside cheetah markings"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Six%20States%20-%20Turing%20Patterns.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Six_States_-_Turing_Patterns.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shigeru Kondo and Takashi Miura",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2017-04-23",
+   "width": 1115,
+   "height": 475,
+   "caption": "Six states that solutions of Turing's reaction-diffusion equation converge to"
   }
  ],
  "check": {

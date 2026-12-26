@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -142,7 +144,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -220,7 +225,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -309,7 +316,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -360,7 +369,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -433,7 +444,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -562,7 +576,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -599,7 +615,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -635,7 +653,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -702,7 +724,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1632,7 +1656,248 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20Politzer.%20Photograph.%20Wellcome%20V0027026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adam_Politzer._Photograph._Wellcome_V0027026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/39/91/71a0539c7a53fa6ec5561af0a7f1.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027026.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3307,
+   "height": 2142,
+   "caption": "אדם פוליצר בחלוק לבן, בתצלום מאוסף וולקום"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Krziwanek%20-%20Adam%20Politzer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf_Krziwanek_-_Adam_Politzer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Krziwanek",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 458,
+   "height": 677,
+   "caption": "דיוקן של אדם פוליצר, רופא אוזניים הונגרי אוסטרי"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Politzer-Ballon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Politzer-Ballon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 200,
+   "height": 351,
+   "caption": "בלון פוליצר עם קצה בצורת זית"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20Politzer.%20Photogravure.%20Wellcome%20V0027027.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adam_Politzer._Photogravure._Wellcome_V0027027.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/ee/ae/e7e9ec8e1425302221dbb3da3487.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0027027.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2233,
+   "height": 3124,
+   "caption": "אדם פוליצר, הדפס פוטוגרבורה"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AdamPolitzer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AdamPolitzer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frmir",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 267,
+   "height": 400,
+   "caption": "דיוקן של אדם פוליצר במוזיאון לתולדות הרפואה בווינה"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JosephToynbee%3B%20Trommelfell-Prothese%20Skizze.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JosephToynbee;_Trommelfell-Prothese_Skizze.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ádám Politzer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1878",
+   "width": 571,
+   "height": 178,
+   "caption": "שרטוט של פוליצר משנת 1878: תותבת עור תוף של ג׳וזף טוינבי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vienna%20Group%20Portrait%20-%20Ear%2C%20Eye%2C%20Nose%20and%20Throat%2C%201905%20Wellcome%20M0017756.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vienna_Group_Portrait_-_Ear,_Eye,_Nose_and_Throat,_1905_Wellcome_M0017756.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/59/75/f208fa0c5bc100431168eee8a494.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0017756.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3378,
+   "height": 3118,
+   "caption": "רופאי אוזניים, עיניים, אף וגרון בווינה, 1905; פוליצר בשורה השנייה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salon%20of%20the%20otologist%20Dr.%20Adam%20Politzer%20%28Hugo%20Charlemont%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salon_of_the_otologist_Dr._Adam_Politzer_(Hugo_Charlemont).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hugo Charlemont",
+   "licence": "CC BY 3.0 at",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/at/deed.en",
+   "date": "1880",
+   "width": 2509,
+   "height": 1756,
+   "caption": "הסלון של רופא האוזניים ד״ר אדם פוליצר, ציור של הוגו שרלמון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%81d%C3%A1m%20Politzer%20here%20was%20born%20plaque%2C%202020%20Albertirsa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%81d%C3%A1m_Politzer_here_was_born_plaque,_2020_Albertirsa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2020",
+   "width": 1624,
+   "height": 1797,
+   "caption": "לוח זיכרון בבית שבו נולד פוליצר, באלברטירשה שבהונגריה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20%C3%81d%C3%A1m%20Politzer%2C%202020%20Albertirsa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_%C3%81d%C3%A1m_Politzer,_2020_Albertirsa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2020",
+   "width": 1704,
+   "height": 2272,
+   "caption": "פסל ראש של פוליצר מאת יוז׳ף קמפל בפארק באלברטירשה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20Politzer%20%281835-1920%29%2C%20physician%2C%20Nr.%20135%2C%20bust%20%28bronze%29%20in%20the%20Arkadenhof%20of%20the%20University%20of%20Vienna-3246-HDR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adam_Politzer_(1835-1920),_physician,_Nr._135,_bust_(bronze)_in_the_Arkadenhof_of_the_University_of_Vienna-3246-HDR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-02",
+   "width": 2053,
+   "height": 4923,
+   "caption": "פסל ראש של פוליצר בחצר הקשתות של אוניברסיטת וינה, הוסר הלוט ב־1983"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adam%20Politzer%20%281835-1920%29%2C%20physician%2C%20Nr.%20135%2C%20bust%20%28bronze%29%20in%20the%20Arkadenhof%20of%20the%20University%20of%20Vienna-3627.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adam_Politzer_(1835-1920),_physician,_Nr._135,_bust_(bronze)_in_the_Arkadenhof_of_the_University_of_Vienna-3627.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-02",
+   "width": 3648,
+   "height": 4910,
+   "caption": "פניו של פוליצר בפסל הברונזה באוניברסיטת וינה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20Adam%20Politzer%2C%20Vienna%2C%202020.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_Adam_Politzer,_Vienna,_2020.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eva Maria Mandl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-01-12",
+   "width": 3456,
+   "height": 4608,
+   "caption": "קברו של אדם פוליצר בחלק היהודי הישן של בית הקברות המרכזי בווינה"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

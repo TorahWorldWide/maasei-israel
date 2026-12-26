@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Inventor",
@@ -213,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -261,7 +265,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -355,7 +361,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -504,7 +513,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -605,7 +616,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -1562,7 +1575,102 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mr%20Potato%20Head%201952.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mr_Potato_Head_1952.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "w:National Institutes of Health",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s7"
+   ],
+   "width": 788,
+   "height": 436,
+   "caption": "The Mr. Potato Head Funny Face Kit, 1952"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mr%20Potato%20Head%20at%20Hasbro%20Pawtucket%20headquarters.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mr_Potato_Head_at_Hasbro_Pawtucket_headquarters.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-06-30",
+   "width": 3600,
+   "height": 2700,
+   "caption": "Mr. Potato Head statue at Hasbro headquarters in Pawtucket, Rhode Island"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mr.%20Potato%20Head%20Pirate%20Pumpkin%20%281834810532%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mr._Potato_Head_Pirate_Pumpkin_(1834810532).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Muttoo from Mississauga, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-10-31",
+   "width": 2816,
+   "height": 2112,
+   "caption": "Mr. Potato Head Halloween edition: a pumpkin dressed as a pirate"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Claus%20Parade%20%284107912568%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Parade_(4107912568).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "c'est la Viva",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-11-15",
+   "width": 2125,
+   "height": 1594,
+   "caption": "Mr. and Mrs. Potato Head at Toronto's Santa Claus Parade, 2009"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hasbro%2C%20Inc.%20Pawtucket%20world%20headquarters.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hasbro,_Inc._Pawtucket_world_headquarters.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-06-30",
+   "width": 3600,
+   "height": 2700,
+   "caption": "Hasbro world headquarters in Pawtucket, Rhode Island"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

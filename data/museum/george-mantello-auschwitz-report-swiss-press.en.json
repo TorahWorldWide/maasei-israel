@@ -169,7 +169,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -220,7 +222,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -388,7 +391,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -443,7 +449,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -646,7 +654,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -1767,6 +1782,207 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Mantello.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Mantello.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Holocaust Memorial Museum Copyright: United States Holocaust Memorial Museum Provenance: Enrico Mandel-Mantello Eric Saul Copyright: Agency Agreem",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2020-04-10",
+   "width": 757,
+   "height": 1200,
+   "caption": "George Mantello"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Arturo%20Castellanos%20Diplomat%20and%20Human%20Rights%20leader%20of%20El%20Salvador.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Arturo_Castellanos_Diplomat_and_Human_Rights_leader_of_El_Salvador.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The photos were published by the Jewish community and museum of El Salvador, this in honor of the colonel who saved Jews.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1940",
+   "width": 328,
+   "height": 396,
+   "caption": "José Arturo Castellanos, diplomat of El Salvador"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba-Wetzler%20report%20sketch.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vrba-Wetzler_report_sketch.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:Rudolf Vrba (1924–2006) and en:Alfred Wetzler (1918–1988)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 638,
+   "height": 478,
+   "caption": "Sketch of Auschwitz and Birkenau from the English version of the Vrba Wetzler report"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rough%20ground%20plan%20of%20Birkenau%2C%20April%201944.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rough_ground_plan_of_Birkenau,_April_1944.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Vrba and Alfred Wetzler , published by the War Refugee Board , 26 November 1944",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 1824,
+   "height": 1318,
+   "caption": "Rough ground plan of Birkenau by Vrba and Wetzler, April 1944"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrba-Wetzler%20report%20sketch%20%28crematoria%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vrba-Wetzler_report_sketch_(crematoria).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:Rudolf Vrba (1924–2006) and en:Alfred Wetzler (1918–1988)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944",
+   "width": 1058,
+   "height": 576,
+   "caption": "Sketch of the Birkenau gas chambers and crematoria from the Vrba Wetzler report"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selection%20on%20the%20ramp%20at%20Auschwitz-Birkenau%2C%201944%20%28Auschwitz%20Album%29%201b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernhard Walter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1944-05-19",
+   "width": 4205,
+   "height": 2814,
+   "caption": "Selection of Hungarian Jews on the ramp at Auschwitz Birkenau, 1944"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/May%201944%20-%20Jews%20from%20Carpathian%20Ruthenia%20arrive%20at%20Auschwitz-Birkenau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:May_1944_-_Jews_from_Carpathian_Ruthenia_arrive_at_Auschwitz-Birkenau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown. Several sources believe the photographer to have been Ernst Hoffmann or Bernhard Walter of the SS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1944",
+   "width": 1687,
+   "height": 1200,
+   "caption": "Jews from Carpathian Ruthenia arrive at Auschwitz Birkenau, May or June 1944"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-N0827-318%2C%20KZ%20Auschwitz%2C%20Ankunft%20ungarischer%20Juden.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0827-318,_KZ_Auschwitz,_Ankunft_ungarischer_Juden.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ernst Hofmann or Bernhard Walte",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1944",
+   "width": 2253,
+   "height": 1707,
+   "caption": "Arrival of Hungarian Jews at Auschwitz, May 1944"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Geza%20Lajtos%20from%20Budapest%20during%20a%20selection%20on%20the%20ramp%20in%20front%20of%20an%20SS%20physician.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Geza_Lajtos_from_Budapest_during_a_selection_on_the_ramp_in_front_of_an_SS_physician.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "anonymous, possibly SS photographers E. Hoffmann & B. Walter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1944",
+   "width": 637,
+   "height": 446,
+   "caption": "Geza Lajtos from Budapest at a selection on the Birkenau ramp, May 1944"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birkenau%20Loading%20personal%20possessions%20on%20trucks%20standing%20next%20to%20the%20platform.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Birkenau_Loading_personal_possessions_on_trucks_standing_next_to_the_platform.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "anonymous, possibly SS photographers E. Hoffmann & B. Walter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1944-05-27",
+   "width": 637,
+   "height": 431,
+   "caption": "Deportees' belongings loaded onto trucks by the Birkenau platform, 27 May 1944"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auschwitz%20II-Birkenau.%20The%20unloading%20ramp.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau._The_unloading_ramp.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paweł Sawicki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-12-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The unloading ramp at Auschwitz Birkenau, completed in spring 1944, seen in 2019"
   }
  ],
  "check": {

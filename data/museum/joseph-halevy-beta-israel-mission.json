@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מתי",
@@ -161,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -319,7 +323,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -407,7 +413,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -462,7 +472,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -544,7 +557,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -626,7 +641,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -1489,7 +1507,195 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Halevy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Halevy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eugène Pirou",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1886",
+   "width": 1500,
+   "height": 2052,
+   "caption": "יוסף הלוי, תצלום של אז'ן פירו משנת 1886"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e6%20074-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e6_074-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1906",
+   "width": 303,
+   "height": 429,
+   "caption": "יוסף הלוי, איור מהאנציקלופדיה היהודית של ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cultori%20di%20Studi%20Etiopici.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cultori_di_Studi_Etiopici.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknow authors",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1928",
+   "width": 2480,
+   "height": 3507,
+   "caption": "לוח משנת 1928 עם 17 חוקרי אתיופיה, ובהם יוסף הלוי"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Falasha%22%20Village%20Synagogue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Falasha%22_Village_Synagogue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Effron from Brooklyn!",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-01-08",
+   "width": 960,
+   "height": 1280,
+   "caption": "בית הכנסת בכפר לשעבר של ביתא ישראל באתיופיה"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned%20Synagogue%20-%20Wolleka%20%28Falasha%20Jewish%20Village%29%20-%20Outside%20Gondar%20-%20Ethiopia%20%288689307780%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abandoned_Synagogue_-_Wolleka_(Falasha_Jewish_Village)_-_Outside_Gondar_-_Ethiopia_(8689307780).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-04-28",
+   "width": 2736,
+   "height": 3648,
+   "caption": "בית כנסת נטוש בוולקה, כפר יהודי ליד גונדר, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sign%20Pointing%20Way%20to%20Wolleka%20%28Falasha%20Jewish%20Village%29%20-%20Outside%20Gondar%20-%20Ethiopia%20%288689184588%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sign_Pointing_Way_to_Wolleka_(Falasha_Jewish_Village)_-_Outside_Gondar_-_Ethiopia_(8689184588).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-04-28",
+   "width": 3648,
+   "height": 2736,
+   "caption": "שלט שמכוון לוולקה, כפר יהודי ליד גונדר באתיופיה, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Falasha%20village%2C%20Gonder%20Ethiopia%20%2817%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Falasha_village,_Gonder_Ethiopia_(17).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deirdre Snook",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-08-18",
+   "width": 2496,
+   "height": 1664,
+   "caption": "כלי חרס בכפר הפלאשים בגונדר שבאתיופיה, 2008"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Falasha%20village%2C%20Gonder%20Ethiopia%20Pottery.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Falasha_village,_Gonder_Ethiopia_Pottery.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deirdre Snook",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-18",
+   "width": 2435,
+   "height": 1453,
+   "caption": "כלי חרס מוצגים בכפר הפלאשים בגונדר, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Universal%20Israelite%20Alliance%20%2812307297494%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Universal_Israelite_Alliance_(12307297494).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2014-01-29",
+   "width": 426,
+   "height": 435,
+   "caption": "חותמת של כל ישראל חברים בפריז"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamadan%2C%20Perse%20Les%20%C3%A9l%C3%A8ves%20de%20l%27%20%C3%A9cole%20de%20l%27%20Alliance%20Isra%C3%A9lite%20Universelle%20A53543S.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamadan,_Perse_Les_%C3%A9l%C3%A8ves_de_l%27_%C3%A9cole_de_l%27_Alliance_Isra%C3%A9lite_Universelle_A53543S.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frédéric Gadmer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1927",
+   "width": 2560,
+   "height": 1899,
+   "caption": "תלמידי בית הספר של כל ישראל חברים בהמדאן שבפרס, 1927"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

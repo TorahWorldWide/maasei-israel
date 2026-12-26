@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -150,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -211,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +279,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -334,7 +345,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -700,7 +715,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1468,7 +1489,264 @@
    "date": "1907"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo%20Heilprin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Angelo_Heilprin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1908",
+   "width": 1523,
+   "height": 2562,
+   "caption": "אנג'לו היילפרין, דיוקן עם חתימתו"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/171%20of%20%27Town%20Geology-%20the%20lesson%20of%20the%20Philadelphia%20rocks%2C%20etc%27%20%2811180684476%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:171_of_%27Town_Geology-_the_lesson_of_the_Philadelphia_rocks,_etc%27_(11180684476).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The British Library",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2013-12-03",
+   "width": 2432,
+   "height": 1670,
+   "caption": "מפה גאולוגית של פילדלפיה מספרו של היילפרין על גאולוגיית העיר"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caloosahatcheerivermap.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caloosahatcheerivermap.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Kmusser assumed (based on copyright claims).",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2007",
+   "width": 500,
+   "height": 500,
+   "caption": "מפה של אגן נהר קלוסהאצ'י בפלורידה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Okeechobee%20lake%20from%20space.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Okeechobee_lake_from_space.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2005",
+   "width": 640,
+   "height": 633,
+   "caption": "אגם אוקיצ'ובי במבט מהחלל, 2005"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Okeechobee.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Okeechobee.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fl295 at English Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2006",
+   "width": 1024,
+   "height": 768,
+   "caption": "מבט על אגם אוקיצ'ובי מפהוקי שבפלורידה, 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Okeechobee%2C%20from%20Canal%20Point.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Okeechobee,_from_Canal_Point.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard apple",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-27",
+   "width": 1000,
+   "height": 538,
+   "caption": "אגם אוקיצ'ובי מקנאל פוינט שבפלורידה, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boats%20traveling%20on%20the%20Caloosahatchee%20River%20%288935799967%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boats_traveling_on_the_Caloosahatchee_River_(8935799967).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "State Library and Archives of Florida",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1955",
+   "width": 600,
+   "height": 466,
+   "caption": "סירות שטות בנהר קלוסהאצ'י, בערך 1955"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fishing%20on%20the%20Caloosahatchee%20River%20%288725104215%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fishing_on_the_Caloosahatchee_River_(8725104215).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "State Library and Archives of Florida",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1947",
+   "width": 600,
+   "height": 464,
+   "caption": "דיג בנהר קלוסהאצ'י, בערך 1947"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caloosahatchee.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caloosahatchee.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fl295 at English Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2006-01-27",
+   "width": 1024,
+   "height": 768,
+   "caption": "נהר קלוסהאצ'י במבט מאחוזות אדיסון ופורד בפורט מאיירס, 2006"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collectie%20Nationaal%20Museum%20van%20Wereldculturen%20TM-60045995%20Angelo%20Heilprin%20op%20weg%20om%20onderzoek%20te%20gaan%20doen%20naar%20de%20modderstroom%20na%20de%20uitbarsting%20van%20de%20vulkaan%20Pelee%20Martinique%20Underwood%20en%20Underwood.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collectie_Nationaal_Museum_van_Wereldculturen_TM-60045995_Angelo_Heilprin_op_weg_om_onderzoek_te_gaan_doen_naar_de_modderstroom_na_de_uitbarsting_van_de_vulkaan_Pelee_Martinique_Underwood_en_Underwood.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underwood & Underwood (Fotostudio)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1902",
+   "width": 1500,
+   "height": 753,
+   "caption": "אנג'לו היילפרין בדרכו לחקור את זרם הבוץ אחרי התפרצות הר פלה, 1902"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelee%201902%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pelee_1902_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angelo Heilprin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1902",
+   "width": 322,
+   "height": 378,
+   "caption": "שרידי סן פייר במרטיניק, צילום של אנג'לו היילפרין, 1902"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelee%201902%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pelee_1902_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angelo Heilprin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1902-08-30",
+   "width": 317,
+   "height": 378,
+   "caption": "ענן אפר מעל הר פלה, 30 באוגוסט 1902, צילום של היילפרין"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelee%201902%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pelee_1902_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angelo Heilprin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1902",
+   "width": 269,
+   "height": 378,
+   "caption": "ענן להט בהר פלה, צילום של אנג'לו היילפרין, 1902"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelee%201902%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pelee_1902_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angelo Heilprin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1902",
+   "width": 331,
+   "height": 378,
+   "caption": "זיז לבה בפסגת הר פלה במרטיניק, צילום של היילפרין, 1902"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

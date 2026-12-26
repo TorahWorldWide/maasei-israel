@@ -231,7 +231,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -286,7 +288,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -1655,6 +1659,42 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Mandela.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Young_Mandela.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 955,
+   "height": 1308,
+   "caption": "Nelson Mandela in Umtata at the age of 19, 1937"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sisulu%20wedding%20with%20mandela%20and%20lembede.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sisulu_wedding_with_mandela_and_lembede.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1944",
+   "width": 823,
+   "height": 552,
+   "caption": "Walter and Albertina Sisulu's wedding with Nelson Mandela and Anton Lembede, 1944"
   }
  ],
  "check": {

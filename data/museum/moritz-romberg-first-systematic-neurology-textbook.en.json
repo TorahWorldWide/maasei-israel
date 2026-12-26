@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -530,7 +532,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -706,7 +710,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m4",
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1596,7 +1605,100 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Moritz%20Heinrich%20Romberg%20Wellcome%20V0005073.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Moritz_Heinrich_Romberg_Wellcome_V0005073.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/39/1d/edecf5a530781f5c10603a50fa35.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0005073.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2362,
+   "height": 3258,
+   "caption": "Portrait of Dr. Moritz Heinrich Romberg"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Am%20Zeughaus%202%20Moritz%20Heinrich%20Romberg.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Am_Zeughaus_2_Moritz_Heinrich_Romberg.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-07-25",
+   "width": 2252,
+   "height": 1064,
+   "caption": "Memorial plaque for Moritz Heinrich Romberg at Am Zeughaus 2, Berlin"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Romberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gonad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 270,
+   "height": 529,
+   "caption": "Illustration of the Romberg sign"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-09-01%20Grab-Moritz-Heinrich-Romberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016-09-01_Grab-Moritz-Heinrich-Romberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Axel Mauruszat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-01",
+   "width": 3024,
+   "height": 2379,
+   "caption": "Grave of Moritz Heinrich Romberg in Friedrichswerder Cemetery II, Berlin"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Bergmannstr%2042%20%28Kreuz%29%20Moritz%20Heinrich%20Romberg2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Bergmannstr_42_(Kreuz)_Moritz_Heinrich_Romberg2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2514,
+   "height": 2018,
+   "caption": "Grave tablets of Moritz Heinrich Romberg and Friederike Johanna Romberg, Berlin"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

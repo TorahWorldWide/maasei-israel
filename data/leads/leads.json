@@ -7517,7 +7517,7 @@
    "deed_en": "Archaeologist Yigael Yadin directed the great excavation of the mountain palace-fortress of Masada in 1963-1965.",
    "source": "https://archaeology.huji.ac.il/node/28143",
    "found_in": "hunt3-I (Israel and the Yishuv), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -7525,6 +7525,10 @@
     {
      "at": "2026-12-26T17:13:15Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T19:36:36Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -7534,7 +7538,8 @@
     "northern palace and frescoes",
     "Masada synagogue",
     "cable car and museum"
-   ]
+   ],
+   "slug": "yigael-yadin-masada-excavation"
   },
   {
    "id": "L0603",
@@ -9311,7 +9316,7 @@
    "deed_en": "Philosopher and Nobel laureate Henri Bergson was appointed in 1922 president of the International Commission for Intellectual Cooperation, which linked scholars across nations after the First World War.",
    "source": "https://plato.stanford.edu/entries/bergson/",
    "found_in": "hunt6-W (much photographed people who died before 1956, donors, scientists)",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -9319,6 +9324,10 @@
     {
      "at": "2026-12-26T17:13:15Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T19:36:36Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -9328,7 +9337,8 @@
     "Pantheon inscription in Paris",
     "College de France",
     "Nobel diploma or stamp"
-   ]
+   ],
+   "slug": "henri-bergson-intellectual-cooperation"
   },
   {
    "id": "L0666",
@@ -10325,7 +10335,7 @@
    "deed_en": "Barbra Streisand set up the Streisand Foundation, which funds work on gender equality, gay rights and environmental protection.",
    "source": "https://jwa.org/encyclopedia/article/streisand-barbra",
    "found_in": "hunt7-Y (women, artists, film, athletes, mayors, astronomers), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -10333,6 +10343,10 @@
     {
      "at": "2026-12-26T17:13:15Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T19:36:37Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -10342,7 +10356,8 @@
     "Concerts",
     "Presidential Medal of Freedom 2015",
     "Visits to Israel (GPO)"
-   ]
+   ],
+   "slug": "barbra-streisand-foundation-women-gay-rights-climate"
   },
   {
    "id": "L0701",
@@ -10894,11 +10909,16 @@
    "deed_en": "Amsterdam teacher and naturalist Eli Heimans was a pioneer of nature education in the Netherlands, teaching people to look closely at nature and enjoy it.",
    "source": "https://natuurtijdschriften.nl/pub/642039/Natura2012109002005.pdf",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T19:36:37Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Heimansgroeve (Heimans quarry)",
@@ -11081,11 +11101,16 @@
    "deed_en": "Italian chemist and writer Primo Levi, an Auschwitz survivor, wrote If This Is a Man (Survival in Auschwitz) as testimony to the atrocities committed there.",
    "source": "https://www.encyclopedia.com/people/literature-and-arts/italian-literature-biographies/primo-levi",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T19:36:37Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Portraits of Levi",

@@ -60,7 +60,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -164,7 +166,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -339,7 +344,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -580,7 +587,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -659,7 +669,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +740,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1583,7 +1600,196 @@
    "date": "2023-07-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Wilfrid%20Israel%20in%20b%26w.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Wilfrid_Israel_in_b%26w.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WI Museum in Hazorea Israel. The original picture was taken in 1942, in London.",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1942",
+   "width": 966,
+   "height": 1340,
+   "caption": "דיוקן של וילפריד ישראל, 1942"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Spandauer%20Stra%C3%9Fe%2C%20Kaufhaus%20Nathan%20Israel%2C%201900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Spandauer_Stra%C3%9Fe,_Kaufhaus_Nathan_Israel,_1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 1081,
+   "height": 1439,
+   "caption": "בית הכלבו נתן ישראל בברלין, בפינת רחוב שפנדאואר, 1900"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaufhaus%20N.%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaufhaus_N._Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Foto: Steffen Mehnert, Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-19",
+   "width": 1152,
+   "height": 1536,
+   "caption": "אבני נגף לזכר בית הכלבו נתן ישראל ולזכר וילפריד ישראל בברלין"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1987-0928-501%2C%20England%2C%20J%C3%BCdische%20Fl%C3%BCchtlingskinder.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0928-501,_England,_J%C3%BCdische_Fl%C3%BCchtlingskinder.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1938",
+   "width": 796,
+   "height": 566,
+   "caption": "הקבוצה הראשונה של ילדים פליטים מגרמניה מגיעה לאנגליה, דצמבר 1938"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kindertransport%20-%20The%20Arrival%20%2843303573412%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kindertransport_-_The_Arrival_(43303573412).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alan Stanton",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018-06-30",
+   "width": 4000,
+   "height": 3000,
+   "caption": "\"קינדרטרנספורט, ההגעה\", פסל זיכרון ליד תחנת ליברפול סטריט בלונדון"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilfrid%20Israel%20marker%20Hoop%20Lane%2C%20Golders%20Green.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilfrid_Israel_marker_Hoop_Lane,_Golders_Green.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jrryjude",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-11",
+   "width": 2028,
+   "height": 1671,
+   "caption": "שלט זיכרון לוילפריד ישראל ברחוב הופ ליין, גולדרס גרין, לונדון"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilfrid%20Israel%20Museum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilfrid_Israel_Museum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Rav",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009-07-16",
+   "width": 2473,
+   "height": 1821,
+   "caption": "מוזיאון וילפריד ישראל בקיבוץ הזורע"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilfrid%20Israel%20Museum%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilfrid_Israel_Museum_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-01",
+   "width": 4160,
+   "height": 3120,
+   "caption": "אולם התצוגה במוזיאון וילפריד ישראל בקיבוץ הזורע"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilfrid%20Israel%20Museum%20%287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilfrid_Israel_Museum_(7).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-01",
+   "width": 4160,
+   "height": 3120,
+   "caption": "תצוגת תמונות במוזיאון וילפריד ישראל"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilfrid%20Israel%20Memorial%20-%20Yokneam%2C%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilfrid_Israel_Memorial_-_Yokneam,_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jrryjude",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-12-18",
+   "width": 559,
+   "height": 357,
+   "caption": "אנדרטה לוילפריד ישראל ביוקנעם"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -210,7 +210,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -260,7 +262,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -398,7 +403,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -464,7 +471,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -539,7 +548,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -657,7 +668,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -712,7 +726,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10"
    ]
   }
  ],
@@ -1700,6 +1715,171 @@
    ],
    "spoken": "es",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laszlo%20biro%20inventor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laszlo_biro_inventor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 1920,
+   "height": 2422,
+   "caption": "לאסלו בירו, הממציא ההונגרי והארגנטינאי, עם עט, בערך בשנות ה־50"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ladislao%20Biro%20Argentina%20Circa%201978.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ladislao_Biro_Argentina_Circa_1978.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1978",
+   "width": 1488,
+   "height": 1143,
+   "caption": "לדיסלאו בירו בארגנטינה, בערך 1978"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballpoint%20pen%20patent%202390636%20june1943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ballpoint_pen_patent_2390636_june1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "László Bíró and György Bíró",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1943-06-17",
+   "width": 533,
+   "height": 800,
+   "caption": "שרטוט מפטנט אמריקני 2,390,636 למכשיר כתיבה, שהגישו האחים בירו ביוני 1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bol%C3%ADgrafo%20marca%20birome%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bol%C3%ADgrafo_marca_birome_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 1660,
+   "height": 2192,
+   "caption": "מודעה משנת 1945 לבירומה, העט הכדורי המסחרי הראשון"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US392046-0.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US392046-0.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1888",
+   "width": 2320,
+   "height": 3408,
+   "caption": "שרטוט הפטנט של ג׳ון ג׳. לאוד לעט כדורי, 1888"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macro%20Biro%20tip.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macro_Biro_tip.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Schwen",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006-11-27",
+   "width": 5592,
+   "height": 5040,
+   "caption": "חוד של עט כדורי; הסרגל הלבן ברוחב מילימטר אחד"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tip%20of%20a%20Ballpoint%20pen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tip_of_a_Ballpoint_pen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ragnar Jensen from Stockholm, Sweden",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-02-14",
+   "width": 1024,
+   "height": 1024,
+   "caption": "חוד של עט כדורי במבט מלפנים; קוטר הכדור 0.8 מילימטר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biro%20Cimbalom12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Biro_Cimbalom12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Csurla",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-14",
+   "width": 1617,
+   "height": 1683,
+   "caption": "לוח זיכרון ללאסלו יוז׳ף בירו ברחוב צימבלום 12 בבודפשט"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A1szl%C3%B3%20B%C3%ADr%C3%B3%2C%20Graphisoft%20Park%20U4%2C%202016%20Aquincum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A1szl%C3%B3_B%C3%ADr%C3%B3,_Graphisoft_Park_U4,_2016_Aquincum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 1704,
+   "height": 2272,
+   "caption": "דיוקן של לאסלו בירו על קיר בניין בפארק גרפיסופט בבודפשט, 2016"
   }
  ],
  "check": {

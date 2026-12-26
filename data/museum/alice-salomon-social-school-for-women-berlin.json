@@ -249,7 +249,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -291,7 +293,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -347,7 +351,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -409,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -513,7 +525,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -607,7 +621,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -714,7 +730,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1587,6 +1606,230 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alice_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:Trans-Ocean News Service",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1945",
+   "width": 2195,
+   "height": 2916,
+   "caption": "אליס זלומון"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soziale.Frauenschule.Berlin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Soziale.Frauenschule.Berlin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt, gescannt von Manfi.B.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1919",
+   "width": 1878,
+   "height": 665,
+   "caption": "מודעה של בית הספר הסוציאלי לנשים בברלין שנברג, 1919"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20album%20of%20who%27s%20who%20at%20the%20International%20Congress%20of%20Women%20-%20Fraulein%20Alice%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_album_of_who%27s_who_at_the_International_Congress_of_Women_-_Fraulein_Alice_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1899",
+   "width": 386,
+   "height": 394,
+   "caption": "אליס זלומון באלבום הקונגרס הבינלאומי של נשים בלונדון, 1899"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Salomon%20%28Who%27s%20who%20at%20the%203d%20Intl%20Congress%20of%20Women%2C%201909%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alice_Salomon_(Who%27s_who_at_the_3d_Intl_Congress_of_Women,_1909).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not named.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1909",
+   "width": 369,
+   "height": 463,
+   "caption": "ד\"ר אליס זלומון, צירה מגרמניה לקונגרס הבינלאומי של נשים, 1909"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vorstand%20des%20ersten%20deutschen%20Frauenkongress%20Anfang%20M%C3%A4rz%201912%20in%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vorstand_des_ersten_deutschen_Frauenkongress_Anfang_M%C3%A4rz_1912_in_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutsche Illustrierten Gesellschaft, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1912-03-16",
+   "width": 753,
+   "height": 732,
+   "caption": "הנהלת הקונגרס הראשון של נשים גרמניות בברלין, 1912, ובה ד\"ר אליס זלומון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Karl-Schrader-Str%207%20%28Sch%C3%B6b%29%20Alice%20Salomon.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Karl-Schrader-Str_7_(Sch%C3%B6b)_Alice_Salomon.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-03-03",
+   "width": 2073,
+   "height": 1226,
+   "caption": "שלט זיכרון לאליס זלומון ברחוב קרל שרדר 7 בברלין שנברג"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl-Schrader-Stra%C3%9Fe%207-8%20%28Berlin-Sch%C3%B6neberg%29%20Haus%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl-Schrader-Stra%C3%9Fe_7-8_(Berlin-Sch%C3%B6neberg)_Haus_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bodo Kubrak",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-18",
+   "width": 3500,
+   "height": 2625,
+   "caption": "בית 1 של בית פסטלוצי פרבל ברחוב קרל שרדר 7 עד 8 בברלין שנברג"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl-Schrader-Stra%C3%9Fe%207-8%20%28Berlin-Sch%C3%B6neberg%29%20Haus%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl-Schrader-Stra%C3%9Fe_7-8_(Berlin-Sch%C3%B6neberg)_Haus_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bodo Kubrak",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-18",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בית 2 במתחם ברחוב קרל שרדר 7 עד 8 בברלין שנברג, אתר מורשת"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Salomon.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alice_Salomon.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Revista argentina Plus Ultra. Mayo de 1930.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1930-05-01",
+   "width": 616,
+   "height": 732,
+   "caption": "אליס זלומון בכתב עת ארגנטינאי, 1930"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Salomon%2C%20deprivation%20of%20german%20citizenship.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alice_Salomon,_deprivation_of_german_citizenship.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutscher Reichsanzeiger",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1939-01-23",
+   "width": 2557,
+   "height": 1480,
+   "caption": "הודעה על שלילת האזרחות הגרמנית של אליס זלומון, 1939"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BCste%20Alice-Salomon-Platz%205%20%28Helld%29%20Alice%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%C3%BCste_Alice-Salomon-Platz_5_(Helld)_Alice_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-08-04",
+   "width": 1835,
+   "height": 3432,
+   "caption": "פסל ראש של אליס זלומון בכיכר אליס זלומון 5 בברלין"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Salomon%20Hochschule%20Berlin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alice_Salomon_Hochschule_Berlin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auto1234",
+   "licence": "CC BY 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "date": "2011-02-10",
+   "width": 2681,
+   "height": 1953,
+   "caption": "המכללה על שם אליס זלומון בברלין הלרסדורף, 2011"
   }
  ],
  "check": {

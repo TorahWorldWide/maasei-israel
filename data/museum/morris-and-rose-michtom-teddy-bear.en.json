@@ -167,7 +167,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -232,7 +234,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m4",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -515,7 +520,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -592,7 +599,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -731,7 +743,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1746,6 +1760,189 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris%20Michtom%20in%20New%20York.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Morris_Michtom_in_New_York.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Public Domain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1869",
+   "width": 468,
+   "height": 674,
+   "caption": "Morris Michtom in New York."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%20the%20line%20in%20Mississipi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drawing_the_line_in_Mississipi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clifford K. Berryman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902-11-16",
+   "width": 1175,
+   "height": 1551,
+   "caption": "The cartoon \"Drawing the line in Mississippi\" in the Washington Post, 16 November 1902."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teddy%20bear%20early%201900s%20-%20Smithsonian%20Museum%20of%20Natural%20History.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Museum of Natural History",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-05-15",
+   "width": 777,
+   "height": 1000,
+   "caption": "An original 1903 teddy bear on display at the Smithsonian's Natural History Museum."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Teddy%20Bear.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Teddy_Bear.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The photo taken from the w:Smithsonian web site: http://www.npg.si.edu/exh/roosevelt/tbear.htm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 257,
+   "height": 300,
+   "caption": "The \"original\" Teddy B bear by the Ideal Novelty Company, about 1903, at Sagamore Hill."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Teddy%20Bears%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Teddy_Bears_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oberlehrer Erbsenzähler I cropped a picture of Fæ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-03-01",
+   "width": 2400,
+   "height": 1980,
+   "caption": "Old teddy bears made by the Ideal Novelty and Toy Company."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%20the%20line%20in%20Mississippi%20LCCN2008678324.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drawing_the_line_in_Mississippi_LCCN2008678324.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berryman, Clifford Kennedy, 1869-1949, artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 1536,
+   "height": 1297,
+   "caption": "Photographic print of the 1902 cartoon \"Drawing the line in Mississippi\"."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/After%20Him%20-%20DPLA%20-%20a37af1c009ed1bf2f2097df318b9d154.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:After_Him_-_DPLA_-_a37af1c009ed1bf2f2097df318b9d154.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bartholomew, Charles Lewis 'Bart', 1869-1949",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 3392,
+   "height": 4024,
+   "caption": "Cartoon \"After Him\": a bear flees while Roosevelt hunts bears in Mississippi."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steiff%20Replik%201b%20Cinnamon-B%C3%A4r%201903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steiff_Replik_1b_Cinnamon-B%C3%A4r_1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oberlehrer Erbsenzähler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-09-01",
+   "width": 1090,
+   "height": 1410,
+   "caption": "A Steiff replica of the 1903 Cinnamon bear, 16 cm tall."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electronic%20Detective%20by%20Ideal%20Toy%20Corporation%2C%20Copyright%201979%20%28Electronic%20Board%20Game%29%20-%20The%20Computerized%20Who-Done-It%20Game.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Electronic_Detective_by_Ideal_Toy_Corporation,_Copyright_1979_(Electronic_Board_Game)_-_The_Computerized_Who-Done-It_Game.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Haupt from USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-02-05",
+   "width": 4227,
+   "height": 2978,
+   "caption": "Electronic Detective, a 1979 electronic board game by the Ideal Toy Corporation."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20Toy%20Red%20Plastic%20Radio%20Bank%20By%20The%20Ideal%20Toy%20Company%2C%20Measures%203.875%20Inches%20Wide%2C%20Made%20In%20USA%2C%20Circa%201950s%20%2833219334238%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vintage_Toy_Red_Plastic_Radio_Bank_By_The_Ideal_Toy_Company,_Measures_3.875_Inches_Wide,_Made_In_USA,_Circa_1950s_(33219334238).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Haupt from USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-02-14",
+   "width": 3588,
+   "height": 2874,
+   "caption": "A red plastic radio bank made by the Ideal Toy Company, around the 1950s."
   }
  ],
  "check": {

@@ -172,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -226,7 +228,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -290,7 +294,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -394,7 +400,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -526,7 +534,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -598,7 +608,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -667,7 +680,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -710,7 +725,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1620,6 +1641,259 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Morgenthau%2C%20Ambassador%20to%20Turkey.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Ambassador_to_Turkey.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown, dedicated to Bettmann Archive",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1913",
+   "width": 1467,
+   "height": 2048,
+   "caption": "Henry Morgenthau, US Ambassador to Turkey, circa 1913 to 1916."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AmbassadorMorgenthautelegram.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AmbassadorMorgenthautelegram.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Morgenthau Sr",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1915-07-16",
+   "width": 597,
+   "height": 685,
+   "caption": "Morgenthau's telegram of 16 July 1915 on the deportation of Armenians and \"race extermination\"."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H.%20Morgenthau%2C%20Prof.%20Sam%27l%20Dutton%2C%20Cleveland%20H.%20Dodge%20LCCN2014701044%20trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H._Morgenthau,_Prof._Sam%27l_Dutton,_Cleveland_H._Dodge_LCCN2014701044_trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1915",
+   "width": 5223,
+   "height": 3486,
+   "caption": "Henry Morgenthau, Prof. Samuel Dutton and Cleveland H. Dodge, 1915."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Morgenthau%2C%20American%20Ambassador%20at%20Constantinople%20from%201913%20until%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_American_Ambassador_at_Constantinople_from_1913_until_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1919",
+   "width": 1468,
+   "height": 2242,
+   "caption": "Henry Morgenthau, American Ambassador at Constantinople from 1913 until 1916."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armenian%20refugees%20at%20Van%20crowding%20around%20a%20public%20oven%20during%201915.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armenian_refugees_at_Van_crowding_around_a_public_oven_during_1915.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Morgenthau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1918",
+   "width": 1000,
+   "height": 591,
+   "caption": "Armenian refugees at Van crowding around a public oven, hoping for bread, 1915."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Morgenthau%27s%20Story%20p314.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ambassador_Morgenthau%27s_Story_p314.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Morgenthau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1918",
+   "width": 3999,
+   "height": 2731,
+   "caption": "Armenians who fell by the wayside, a photo from Morgenthau's book published in 1918."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MORGENTHAU%2C%20HENRY%2C%20SR.%2C%20AMBASSADOR%20TO%20TURKEY%2C%201913-%20LCCN2016866696.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MORGENTHAU,_HENRY,_SR.,_AMBASSADOR_TO_TURKEY,_1913-_LCCN2016866696.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916",
+   "width": 7651,
+   "height": 10383,
+   "caption": "Henry Morgenthau Sr., US Ambassador to Turkey, 1916."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Morgenthau%20and%20Mrs.%20Morgenthau%20Home%20on%20Vacation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ambassador_Morgenthau_and_Mrs._Morgenthau_Home_on_Vacation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "International Film Service Inc.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916-03-15",
+   "width": 1303,
+   "height": 1147,
+   "caption": "Ambassador Morgenthau and Mrs. Morgenthau home on vacation, 1916."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Morgenthau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ambassador_Morgenthau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Morgenthau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1918-01-01",
+   "width": 500,
+   "height": 758,
+   "caption": "First edition cover of \"Ambassador Morgenthau's Story\", 1918."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Near%20East%20relief%20armenians%20bound%20for%20Greece.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Near_East_relief_armenians_bound_for_Greece.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:American Committee for Relief in the Near East",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915",
+   "width": 1536,
+   "height": 907,
+   "caption": "Near East Relief: Armenian orphans loaded onto barges at Constantinople, bound for Greece."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Near%20East%20Relief%20Orphans%20Arriving%20in%20Beirut%20%2814000328767%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Near_East_Relief_Orphans_Arriving_in_Beirut_(14000328767).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mennonite Church USA Archives",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2014-05-14",
+   "width": 591,
+   "height": 352,
+   "caption": "Near East Relief orphans arriving in Beirut from Caesarea."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mr.%20Morgenthau%20as%20one%20of%20the%20group%20of%20financiers%2C%20doctors%2C%20and%20sociologists%20who%20organized%20the%20international%20association%20of%20Red%20Cross%20societies%20at%20Cannes%20in%201919.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mr._Morgenthau_as_one_of_the_group_of_financiers,_doctors,_and_sociologists_who_organized_the_international_association_of_Red_Cross_societies_at_Cannes_in_1919.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1919",
+   "width": 2974,
+   "height": 1736,
+   "caption": "Morgenthau with the group that organized the League of Red Cross Societies at Cannes, 1919."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Morgenthau%20LCCN2016827674.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau_LCCN2016827674.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1920",
+   "width": 5132,
+   "height": 4148,
+   "caption": "Henry Morgenthau, 1920."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AM012-15.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AM012-15.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Post of Armenia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2015-05-06",
+   "width": 718,
+   "height": 954,
+   "caption": "Armenian stamp for the centennial of the Armenian Genocide, showing Henry Morgenthau."
   }
  ],
  "check": {

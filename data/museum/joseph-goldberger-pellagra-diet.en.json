@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -144,7 +146,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -186,7 +190,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -214,7 +220,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -263,7 +271,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -723,7 +733,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1576,7 +1589,118 @@
    "date": "2008"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Goldberger%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Goldberger_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://phil.cdc.gov/phil/home.asp Obtained from the CDC Public Health Image Library . Image credit: CDC (PHIL #8164).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2006",
+   "width": 1110,
+   "height": 1671,
+   "caption": "Portrait of Dr. Joseph Goldberger of the U.S. Public Health Service."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Joseph%20Goldberger%20Wellcome%20L0020205.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Joseph_Goldberger_Wellcome_L0020205.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/79/b2/cfe088b0d3db004d3a6513031330.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0020205.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1192,
+   "height": 1644,
+   "caption": "Joseph Goldberger reading a book."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldberger%2C%20Joseph.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldberger,_Joseph.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1914",
+   "width": 2700,
+   "height": 1800,
+   "caption": "Framed photograph of Dr. Joseph Goldberger in uniform, dated 1914."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraltovce%2016%20Slovakia76.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giraltovce_16_Slovakia76.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ing.Mgr.Jozef Kotulič",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-07",
+   "width": 1920,
+   "height": 2560,
+   "caption": "Bust of Dr. Jozef Goldberger outside the town clinic in Giraltovce, Slovakia."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Distillation%20column%20used%20to%20isolate%20niacin%20by%20Prof.%20Conrad%20Elvehjem%2C%20University%20of%20Wisconsin%20College%20of%20Agriculture%2C%20c.%201937%20-%20Wisconsin%20Historical%20Museum%20-%20DSC03373.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Distillation_column_used_to_isolate_niacin_by_Prof._Conrad_Elvehjem,_University_of_Wisconsin_College_of_Agriculture,_c._1937_-_Wisconsin_Historical_Museum_-_DSC03373.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-07-24",
+   "width": 3648,
+   "height": 5472,
+   "caption": "Distillation column Conrad Elvehjem used to isolate niacin, around 1937, on museum display."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linkomies%20and%20Elvehjelm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Linkomies_and_Elvehjelm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1961-11-01",
+   "width": 540,
+   "height": 429,
+   "caption": "Conrad Elvehjem, president of the University of Wisconsin, receives a medal in 1961."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

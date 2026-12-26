@@ -438,7 +438,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -478,7 +482,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -550,7 +556,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -604,7 +615,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -664,7 +677,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -1725,6 +1745,281 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Lemlich%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clara_Lemlich_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "International Ladies’ Garment Workers’ Union Archives, Kheel Center Collection, Cornell University",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1910",
+   "width": 4639,
+   "height": 6448,
+   "caption": "Portrait of Clara Lemlich, circa 1910."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clara%20Lemlich%20Sketch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clara_Lemlich_Sketch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1909-12-02",
+   "width": 220,
+   "height": 364,
+   "caption": "Sketch of Clara Lemlich published in The Kansas City Star, 2 December 1909."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Six%20Shirtwaist%20Strike%20women%201909.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Six_Shirtwaist_Strike_women_1909.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2010-10-04",
+   "width": 4730,
+   "height": 3135,
+   "caption": "Six women march arm in arm to City Hall during the shirtwaist strike."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Group%20of%20striking%20women%20-%20shirtwaist%20workers.%20NYC.%201909%20LCCN2007682973.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Group_of_striking_women_-_shirtwaist_workers._NYC._1909_LCCN2007682973.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1909",
+   "width": 1536,
+   "height": 1113,
+   "caption": "Group of striking women shirtwaist workers, New York City, 1909."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Group%20of%20mainly%20female%20shirtwaist%20workers%20on%20strike%2C%20in%20a%20room%2C%20New%20York.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Group_of_mainly_female_shirtwaist_workers_on_strike,_in_a_room,_New_York.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1910",
+   "width": 1448,
+   "height": 1206,
+   "caption": "Group of mainly female shirtwaist workers on strike, in a room, New York, January 1910."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saul%20Metz%20addressing%20shirt-waist%20strikers%2C%20New%20York%20LCCN2014684386.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saul_Metz_addressing_shirt-waist_strikers,_New_York_LCCN2014684386.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 5804,
+   "height": 4166,
+   "caption": "Saul Metz addressing shirtwaist strikers, New York."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ILGWU%20Local%2025%20Executive%20Board%20group%20photograph%2C%20which%20includes%20Clara%20Lemlich%20%28top%20row%2C%20third%20from%20left%29%2C%20Morris%20Hillquit%20%28lower%20standing%20row%2C%20second%20from%20right%29%20and%20Benjamin%20Schlessinger%20%28front%20row%2C%20second%20from%20left%291912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ILGWU_Local_25_Executive_Board_group_photograph,_which_includes_Clara_Lemlich_(top_row,_third_from_left),_Morris_Hillquit_(lower_standing_row,_second_from_right)_and_Benjamin_Schlessinger_(front_row,_second_from_left)1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-01",
+   "width": 3952,
+   "height": 3165,
+   "caption": "ILGWU Local 25 Executive Board, including Clara Lemlich, circa 1910."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cooper%20Union%20from%20Miller%27s%20New%20York%20as%20it%20is%20%2814596084839%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cooper_Union_from_Miller%27s_New_York_as_it_is_(14596084839).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1876",
+   "width": 2644,
+   "height": 2033,
+   "caption": "Cooper Union, New York, an engraving from 1876."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foundation%20Building%20NYC%20Astor%20and%20Lafayette.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Foundation_Building_NYC_Astor_and_Lafayette.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Illicitcoffee",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-18",
+   "width": 3316,
+   "height": 2487,
+   "caption": "The Cooper Union Foundation Building in New York, home of the Great Hall."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Image%20of%20Triangle%20Shirtwaist%20Factory%20fire%20on%20March%2025%20-%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1911",
+   "width": 675,
+   "height": 884,
+   "caption": "The Triangle Shirtwaist Factory fire, 25 March 1911."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph%20of%20the%20Asch%20Building%20after%20the%20Triangle%20Shirtwaist%20Factory%20Fire%20-%20DPLA%20-%20204cd0e0af94aeacac8516e9f43b9c03.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_Asch_Building_after_the_Triangle_Shirtwaist_Factory_Fire_-_DPLA_-_204cd0e0af94aeacac8516e9f43b9c03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives and Records Administration. Office of Presidential Libraries. Franklin D. Roosevelt Library. (4/1/1985 - 7/31/2011)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1911",
+   "width": 4069,
+   "height": 5883,
+   "caption": "The Asch Building after the Triangle Shirtwaist Factory fire, 1911."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph%20of%20the%20Building%20Interior%20after%20the%20Triangle%20Shirtwaist%20Factory%20Fire%20-%20DPLA%20-%20dc73cb90a8e9c21953a4cb1cfbb3392f.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_Building_Interior_after_the_Triangle_Shirtwaist_Factory_Fire_-_DPLA_-_dc73cb90a8e9c21953a4cb1cfbb3392f.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives and Records Administration. Office of Presidential Libraries. Franklin D. Roosevelt Library. (4/1/1985 - 7/31/2011)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1911",
+   "width": 5920,
+   "height": 4624,
+   "caption": "The building interior after the Triangle Shirtwaist Factory fire, 1911."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triangle%20Shirtwaist%20Factory%20fire%20building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-03-15",
+   "width": 1542,
+   "height": 2304,
+   "caption": "The Brown Building in Manhattan, site of the 1911 Triangle Shirtwaist Factory fire."
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Brown%20Building%20Plaque.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Brown_Building_Plaque.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Muncharelli",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The Brown Building plaque, Triangle Shirtwaist Factory site."
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20Building%20Looking%20Up%20from%20Triangle%20Shirtwaist%20Factory%20Fire%20Memorial%209.30.2024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brown_Building_Looking_Up_from_Triangle_Shirtwaist_Factory_Fire_Memorial_9.30.2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eejjmm8888",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-09-30",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Names of Triangle fire victims on the memorial at the Brown Building."
   }
  ],
  "check": {

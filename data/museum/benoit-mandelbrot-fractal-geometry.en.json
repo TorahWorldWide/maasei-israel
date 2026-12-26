@@ -159,7 +159,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10",
+    "m11",
+    "m12"
    ]
   },
   {
@@ -403,7 +406,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -594,7 +600,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -662,7 +674,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4"
    ]
   },
   {
@@ -733,7 +746,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1689,6 +1704,233 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandelbrot%20p1130876.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandelbrot_p1130876.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Mandelbrot speaks beside a projected Mandelbrot set, École Polytechnique, 2006."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benoit%20Mandelbrot%2C%20TED%202010%20%283x4%20cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot,_TED_2010_(3x4_cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steve Jurvetson",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-02-13",
+   "width": 1537,
+   "height": 2047,
+   "caption": "Benoit Mandelbrot speaking at the TED conference, 2010."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandelbrot%20p1130861.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandelbrot_p1130861.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Benoit Mandelbrot speaks at his Legion of Honour ceremony, École Polytechnique, 2006."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandel%20zoom%2000%20mandelbrot%20set.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_00_mandelbrot_set.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Created by Wolfgang Beyer with the program Ultra Fractal 3 .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The whole Mandelbrot set, the opening image of a zoom sequence."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandel%20zoom%2008%20satellite%20antenna.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_08_satellite_antenna.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Created by Wolfgang Beyer with the program Ultra Fractal 3 .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-09-12",
+   "width": 2560,
+   "height": 1920,
+   "caption": "A tiny region of the Mandelbrot set: the \"antenna\" of a satellite, from a zoom sequence."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandel%20zoom%2011%20satellite%20double%20spiral.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_11_satellite_double_spiral.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Created by Wolfgang Beyer with the program Ultra Fractal 3 .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-09-12",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Deep zoom into the Mandelbrot set: a double spiral at the end of a \"seahorse tail\"."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mandelbrot%20Set%20Image%2094.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_94.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aokoroko",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-04-06",
+   "width": 10000,
+   "height": 10000,
+   "caption": "A highly magnified fragment of the Mandelbrot set, a computer rendering."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romanesco%20Brassica%20oleracea%20Richard%20Bartz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Bartz , Munich aka Makro Freak",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2008-01-17",
+   "width": 2000,
+   "height": 1467,
+   "caption": "Romanesco, also called fractal broccoli, an edible variant of cauliflower."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romanesco%20Brassica%20oleracea%20close%20Richard%20Bartz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_close_Richard_Bartz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Bartz , Munich aka Makro Freak",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2008-01-17",
+   "width": 1200,
+   "height": 1920,
+   "caption": "Close-up of Romanesco, known as fractal broccoli."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pormenor%20das%20espirais%20da%20infloresc%C3%AAncia%20de%20uma%20couve%20Romanesco%20-%202015-01-31%20-%20DSC09222.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pormenor_das_espirais_da_infloresc%C3%AAncia_de_uma_couve_Romanesco_-_2015-01-31_-_DSC09222.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paulo SP/ Wikimedia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-01-31",
+   "width": 4320,
+   "height": 3240,
+   "caption": "Detail of a Romanesco head, its cone-shaped buds arranged in spirals."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM%20Watson%20Research%20Center%20entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IBM_Watson_Research_Center_entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Autopilot",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-02-23",
+   "width": 3927,
+   "height": 2946,
+   "caption": "Entrance to IBM's Thomas J. Watson Research Center, Yorktown Heights, New York, 2017."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IBM%20Thomas%20J%20Watson%20Research%20Laboratory%20and%20grounds.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IBM_Thomas_J_Watson_Research_Laboratory_and_grounds.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chris Samuel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010",
+   "width": 1280,
+   "height": 961,
+   "caption": "IBM's Thomas J. Watson Research Laboratory and its grounds, Yorktown Heights, 2010."
   }
  ],
  "check": {

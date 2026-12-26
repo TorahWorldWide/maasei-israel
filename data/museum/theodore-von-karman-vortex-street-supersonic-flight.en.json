@@ -1,0 +1,1704 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "theodore-von-karman-vortex-street-supersonic-flight",
+ "deed": "המהנדס תאודור פון קרמן ניתח ב-1911 את שובל המערבולות שנוצר מאחורי גוף בזרימה, ובהמשך הניח עם תלמידיו בקלטק יסודות לתכנון אווירודינמי שהוביל לטיסה על-קולית.",
+ "canonical_type": "scientific-discovery",
+ "year": "1911",
+ "title": "Theodore von Kármán, the engineer who analysed the vortices that form in air and water behind an obstacle and, with his students, laid foundations for flight faster than sound",
+ "trailer": [
+  {
+   "text": "The engineer Theodore von Kármán, born to a Jewish family in Budapest, analysed in 1911 the vortices that form behind an obstacle, such as a cylinder, when air or water flows past it.",
+   "claims": [
+    "c1",
+    "c6",
+    "c15",
+    "c17"
+   ]
+  },
+  {
+   "text": "In the United States he and his students laid foundations for aerodynamic design leading to flight faster than sound.",
+   "claims": [
+    "c50"
+   ]
+  },
+  {
+   "text": "The analysis of the vortices was prompted by an experiment that would not settle: every day he asked how it was going, and every day he got the same answer.",
+   "claims": [
+    "c13",
+    "c14"
+   ]
+  },
+  {
+   "text": "The vortices were named after him, and a French physicist who had reported on them before him fought against that name.",
+   "claims": [
+    "c18",
+    "c22",
+    "c27"
+   ]
+  },
+  {
+   "text": "In 1963 President Kennedy presented him with the National Medal of Science, and when he offered him help he got a one-sentence answer.",
+   "claims": [
+    "c69",
+    "c70"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "Born",
+   "value": "Budapest, May 11, 1881",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "Analysis of the vortices",
+   "value": "1911",
+   "claims": [
+    "c15"
+   ]
+  },
+  {
+   "label": "At Caltech",
+   "value": "First director of the aeronautical laboratory, 1930 to 1949",
+   "claims": [
+    "c36",
+    "c37"
+   ]
+  },
+  {
+   "label": "Partners and students",
+   "value": "Moore, Hsue-shen Tsien, Frank Malina",
+   "claims": [
+    "c45",
+    "c49",
+    "c59"
+   ]
+  },
+  {
+   "label": "Recognition",
+   "value": "First recipient of the US National Medal of Science",
+   "claims": [
+    "c69"
+   ]
+  },
+  {
+   "label": "Died",
+   "value": "Aachen, May 7, 1963",
+   "claims": [
+    "c71"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "A boy who multiplied in his head",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Theodore von Kármán was born in Budapest on May 11, 1881, to a middle-class Jewish family.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His father, Maurice (Mór) Kármán, was a university professor of education.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "His mother, Helen Konn, came from a distinguished Bohemian-Jewish family.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "When he was six, his brothers realised that he was a mathematical prodigy.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "He multiplied six-figure numbers in his head.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "His father discouraged his love of mathematics and forced him to pursue engineering as a career.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "A first airplane in Paris",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In March 1908, according to the history of mathematics site of the University of St Andrews, he made a short visit to Paris and watched some pioneering aviation flights.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "The first flight he saw was that of Henri Farman, who successfully completed a circular course.",
+      "claims": [
+       "c8",
+       "c9"
+      ]
+     },
+     {
+      "text": "According to NASA's Jet Propulsion Laboratory, that month he saw an airplane for the first time and was drawn to the physical principles of flying machines.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "\"It always oscillates\"",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "At Göttingen in Germany, von Kármán was greatly influenced by Klein, Hilbert and Prandtl.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "Prandtl was at first his teacher, and gave freely of his knowledge.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The National Academy of Sciences memoir tells of a flow experiment run there by the doctoral candidate Karl Hiemenz.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "Von Kármán asked every day how the experiment was progressing.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "The reply was always the same: \"It always oscillates.\"",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "That oscillation incited him to compute the stability of the vortex arrangements.",
+      "claims": [
+       "c14",
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1911 he analysed the alternating double row of vortices behind a bluff body.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "According to the St Andrews site, he used results from a wind tunnel in this analysis.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "A street of vortices",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Dictionary of Scientific Biography describes a flow past a cylindrical obstacle, at a right angle to the axis of the cylinder.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "Behind the obstacle the vortices line up in two rows, alternating.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "The phenomenon is known as the \"Kármán vortex street\", or simply \"Kármán vortices\".",
+      "claims": [
+       "c18"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to a historical study from 2017, von Kármán showed that one of the vortex arrangements is always unstable, whatever the ratio of the distances.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "His theory also predicts, as a condition, a ratio of 0.283 between the distance separating the two rows of vortices and the spacing of the vortices along each row.",
+      "claims": [
+       "c20",
+       "c-fix-6"
+      ]
+     },
+     {
+      "text": "According to the academy's memoir, it was this quantitative theoretical analysis that led to the naming of the arrangement.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "A street in Berlin, a boulevard in Paris",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Von Kármán was not the first to report on these vortices.",
+      "claims": [
+       "c22",
+       "c15"
+      ]
+     },
+     {
+      "text": "The French physicist Henri Bénard announced his results in November 1908.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "Von Kármán cited his work in his 1911 and 1912 papers.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Von Kármán recalled that Bénard popped up at an international congress.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "Bénard pointed out there that he had observed the phenomenon earlier.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "Von Kármán said he suggested two names: in Berlin it would be called \"Kármánsche Wirbelstrasse\", Kármán's vortex street, and in Paris \"Boulevard d'Henri Bénard\".",
+      "claims": [
+       "c26"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the 2017 study, Bénard was then fighting against the expression \"von Kármán street\".",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "Von Kármán said he never asked to have the theory named after him, but somehow the name remained.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "The phenomenon is also called after both of them: the \"Bénard-Kármán vortex street\".",
+      "claims": [
+       "c29"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "From Aachen to California",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Von Kármán accepted the post of director of the Aeronautical Institute at Aachen in Germany.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "In 1926 the Guggenheim Fund for the Promotion of Aeronautics brought him to the United States.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "It was his first visit there, on the invitation of Robert Millikan of Caltech, the California Institute of Technology.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Walter Boyne, in the US Air & Space Forces Magazine, writes of the rise of a Nazi movement in Germany that foreshadowed oppression for the country's Jews.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "According to the St Andrews site, the political events in Germany, and in particular the rising anti-Semitism, persuaded von Kármán to accept the offer from Caltech.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "The Dictionary of Scientific Biography states that he left Aachen at the end of 1929.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "According to Caltech, he was the first director of its aeronautical laboratory, from 1930 to 1949.",
+      "claims": [
+       "c36",
+       "c37"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Dictionary of Scientific Biography, in a patent dispute von Kármán, although Jewish, testified in support of the contention of the German firm Junkers.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "According to the dictionary, this came after the Nazi government had taken over the firm.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "Pounding on a closed door",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Dictionary of Scientific Biography sees a new law of turbulence, or turbulent flow, as von Kármán's most important contribution from his Aachen years after World War I.",
+      "claims": [
+       "c39",
+       "c-fix-7"
+      ]
+     },
+     {
+      "text": "The work produced the Kármán logarithmic formula for skin friction in such a flow.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "The theory was useful in predicting drag on the surface of aircraft and, later, rockets.",
+      "claims": [
+       "c41"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1935 von Kármán presented a paper on resistance in compressible fluids at the Volta Congress in Rome.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "In a 1941 paper he pictured the aeronautical engineer as pounding hard on the closed door leading into the field of supersonic motion.",
+      "claims": [
+       "c43",
+       "c-fix-4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "On the resistance of slender bodies at supersonic speeds, with special reference to projectiles, he developed with Moore a theory named after both of them.",
+      "claims": [
+       "c44",
+       "c45"
+      ]
+     },
+     {
+      "text": "Caltech, the institution where he worked, credits him with the first computation of drag for a supersonic projectile.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "He also described a similarity law of transonic flow, in the range around the speed of sound.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "A correction for the compressibility of air is named after him and Hsue-shen Tsien.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "Tsien was his student, an engineer from Shanghai whom the dictionary describes as extraordinarily talented.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "According to the dictionary, von Kármán and his students at Caltech laid the foundations for aerodynamic design leading to supersonic flight.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "The bridge that fell",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "On November 7, 1940, the Tacoma Narrows Bridge in Washington State, nicknamed \"Galloping Gertie\", collapsed.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "Von Kármán was convinced that the accident resulted from aerodynamic instability.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "He was appointed to a commission investigating the collapse.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "Othmar Ammann and Glenn Woodruff sat on it with him.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Dictionary of Scientific Biography, von Kármán later showed the collapse to have been caused by Kármán vortices.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "According to Washington State's transport department, vortex shedding occurs at relatively low wind speeds, like 25 to 35 miles per hour.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "The primary explanation for the failure, according to the department, is torsional flutter: a self-induced harmonic vibration that twists the bridge.",
+      "claims": [
+       "c-fix-1",
+       "c56"
+      ]
+     },
+     {
+      "text": "Vortex shedding also contributed to the twisting motion, and the exact cause of the failure remains a mystery.",
+      "claims": [
+       "c-fix-2",
+       "c-fix-3"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "A talk in the general's car",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Rocket experiments at Caltech began in 1935 with graduate student Frank J. Malina.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "Von Kármán allowed the group, which became known on campus as the \"Suicide Club\", to carry on experiments.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "In 1944 he and Malina played a key role in the creation of Caltech's Jet Propulsion Laboratory.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "According to Caltech, von Kármán was the laboratory's first director.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He met General Arnold at LaGuardia Field in New York, and they held their talks in the general's staff car.",
+      "claims": [
+       "c60",
+       "c61"
+      ]
+     },
+     {
+      "text": "Arnold asked him to organise and chair a Scientific Advisory Group.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "The first report, \"Where We Stand\", was submitted on August 22, 1945.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "According to Boyne, this report predicted, among other things, supersonic flight.",
+      "claims": [
+       "c62",
+       "c64"
+      ]
+     },
+     {
+      "text": "In December of that year von Kármán and the group presented their findings in a report entitled \"Toward New Horizons\".",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "The December report stated that a centre for developing supersonic and pilotless aircraft should be equipped with adequate wind tunnels.",
+      "claims": [
+       "c63",
+       "c65"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Guggenheim Medal biography, von Kármán's ideas started research on the Bell X-1, the first plane to break the sound barrier.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "The Encyclopedia of World Biography writes that he was instrumental in the decision to build it, and later the X-15.",
+      "claims": [
+       "c67"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "Help only for going up",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1955 von Kármán received the Guggenheim Medal, for long-continued leadership in the development of aerodynamic theory and its application to the practical problems of flight.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "On February 18, 1963, President Kennedy presented him with the National Medal of Science.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "He was its first recipient.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "According to the foundation that documents the medals, Kennedy offered him help at the ceremony.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "Von Kármán replied that one does not need help going down, only going up.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He died in Aachen on May 7, 1963, after a brief illness, a few days before his 82nd birthday.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "In an obituary in Caltech's magazine, W. D. Rannie wrote that his work earned him the popular title \"father of the supersonic age\".",
+      "claims": [
+       "c72"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "At the US Air Force's Arnold centre, a gas dynamics facility is named after him.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "Since 1970 a crater on the Moon has also carried his name.",
+      "claims": [
+       "c74"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "What brought down the Tacoma Narrows Bridge?",
+   "versions": [
+    {
+     "says": "The Dictionary of Scientific Biography writes that von Kármán showed the collapse to have been caused by Kármán vortices.",
+     "claims": [
+      "c54"
+     ]
+    },
+    {
+     "says": "Washington State's transport department writes that the primary explanation is torsional flutter, a self-induced vibration, that vortex shedding also contributed to the twisting motion, and that the exact cause remains a mystery.",
+     "claims": [
+      "c-fix-1",
+      "c56",
+      "c-fix-2",
+      "c-fix-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "What happened when Bénard objected to the name \"Kármán vortex street\"?",
+   "versions": [
+    {
+     "says": "Von Kármán said he suggested two names, a street in Berlin and a boulevard in Paris.",
+     "claims": [
+      "c26"
+     ]
+    },
+    {
+     "says": "According to the 2017 study, Bénard was then fighting against the expression.",
+     "claims": [
+      "c27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "When did von Kármán begin at Aachen?",
+   "versions": [
+    {
+     "says": "The St Andrews site: in February 1913 he accepted the post of director of the Aeronautical Institute.",
+     "claims": [
+      "c30"
+     ]
+    },
+    {
+     "says": "The Guggenheim Medal biography: in 1912 he became Professor of Aeronautics and Mechanics at the University of Aachen.",
+     "claims": [
+      "c75"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "When did he leave Germany?",
+   "versions": [
+    {
+     "says": "The Dictionary of Scientific Biography: he left Aachen at the end of 1929.",
+     "claims": [
+      "c35"
+     ]
+    },
+    {
+     "says": "Physics Today: in 1930 he left Germany to become director of the laboratory at Caltech.",
+     "claims": [
+      "c37"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "In which years did he direct the Jet Propulsion Laboratory?",
+   "versions": [
+    {
+     "says": "Caltech: from 1938 to 1944.",
+     "claims": [
+      "c36"
+     ]
+    },
+    {
+     "says": "The Encyclopedia of World Biography: from 1942 to 1945.",
+     "claims": [
+      "c76"
+     ]
+    },
+    {
+     "says": "The St Andrews site: the laboratory was set up in November 1944, with von Kármán as director.",
+     "claims": [
+      "c77"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "In which year did von Kármán first see an airplane fly in Paris?",
+   "versions": [
+    {
+     "says": "The St Andrews site: he visited Paris in March 1908 and watched some pioneering flights there.",
+     "claims": [
+      "c7"
+     ]
+    },
+    {
+     "says": "The National Academy of Sciences memoir: he saw his first airplane flight there in 1907.",
+     "claims": [
+      "c-fix-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "question": "When did he receive the National Medal of Science?",
+   "versions": [
+    {
+     "says": "The Guggenheim Medal biography: President Kennedy presented it to him on February 18, 1963.",
+     "claims": [
+      "c69"
+     ]
+    },
+    {
+     "says": "The foundation that documents the medals: he accepted it in 1962.",
+     "claims": [
+      "c-fix-8"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "In the sources we read we did not find how many aircraft or people were affected by von Kármán's theories.",
+   "claims": [
+    "c41"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פון קרמן נולד בבודפשט ב-11 במאי 1881 למשפחה יהודית מהמעמד הבינוני.",
+   "source": "src1",
+   "quote": "born to a middle-class Jewish family in Budapest on May 11, 1881.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "אביו היה פרופסור לחינוך באוניברסיטה.",
+   "source": "src2",
+   "quote": "Maurice (Mór) Kármán, a university professor of education",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אמו, הלן קון, באה ממשפחה יהודית מכובדת מבוהמיה.",
+   "source": "src2",
+   "quote": "Helen Konn, descendant of a distinguished Bohemian-Jewish family.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אחיו הבינו שהוא ילד פלא במתמטיקה כשהיה בן שש.",
+   "source": "src3",
+   "quote": "Theodore's three elder brothers realised that he was a mathematical prodigy when he was six years old.",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "הוא כפל בראש מספרים בני שש ספרות.",
+   "source": "src1",
+   "quote": "multiplying six-figure numbers in his head",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "אביו לא עודד את אהבתו למתמטיקה וכפה עליו קריירה בהנדסה.",
+   "source": "src4",
+   "quote": "His father discouraged his son's love of mathematics, however, and forced him to pursue engineering as a career.",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "במרץ 1908 ביקר בפריז לזמן קצר וצפה בטיסות חלוץ.",
+   "source": "src3",
+   "quote": "He made a short visit to Paris in March 1908 where he watched some pioneering aviation flights",
+   "locator": "Paris",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "הטיסה הראשונה שראה הייתה של אנרי פרמן במסלול מעגלי.",
+   "source": "src5",
+   "quote": "to see his first airplane flight, that of Henri Farman over a circular one-kilometer course.",
+   "locator": "Paris",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "פרמן השלים את המסלול בהצלחה.",
+   "source": "src6",
+   "quote": "successfully completed a 2-km (1.25-mile) course.",
+   "locator": "Paris",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "במרץ אותה שנה ראה מטוס לראשונה ונמשך לעקרונות הפיזיקליים של מכונות מעופפות.",
+   "source": "src7",
+   "quote": "In March of that year, he saw an airplane for the first time and was drawn to the physical principles of flying machines.",
+   "locator": "early career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "בגטינגן הושפע מאוד מקליין, מהילברט ומפרנדטל.",
+   "source": "src3",
+   "quote": "was greatly influenced by Klein, Hilbert and Prandtl.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "פרנדטל היה בתחילה מורו וחלק איתו ידע בנדיבות.",
+   "source": "src1",
+   "quote": "At the beginning, Prandtl was von Karman's teacher and gave freely of his knowledge.",
+   "locator": "Göttingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "על שאלתו היומית על התקדמות הניסוי קיבל תמיד אותה תשובה, זה תמיד מתנדנד.",
+   "source": "src5",
+   "quote": "To his daily question about the progress of the experiment, the reply was always the same, \"It always oscillates.\"",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "התנודה דחפה אותו לחשב את היציבות של סידורי המערבולות.",
+   "source": "src5",
+   "quote": "Von Karman was thus incited to compute the stability of the vortex arrangements",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "ב-1911 ניתח את השורה הכפולה של מערבולות לסירוגין מאחורי גוף קהה.",
+   "source": "src6",
+   "quote": "In 1911 he made an analysis of the alternating double row of vortices behind a bluff body",
+   "locator": "1911",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "ב-1911 ניתח את השורה הכפולה של המערבולות בעזרת תוצאות ממנהרת רוח.",
+   "source": "src3",
+   "quote": "In 1911, using results from the wind tunnel, he made an analysis of the alternating double row of vortices",
+   "locator": "1911",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "המילון מתאר זרימה על פני מכשול גלילי בזווית ישרה לציר הגליל.",
+   "source": "src2",
+   "quote": "when a fluid flows at a velocity V past a cylindrical obstacle of diameter d at right angle to the axis of the cylinder",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "התופעה ידועה כרחוב המערבולות של קרמן או כמערבולות קרמן.",
+   "source": "src2",
+   "quote": "The phenomenon is known as the Kármán vortex street (or “Karmansche Wirbelstrasse”) or simply Kármán vortices.",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "פון קרמן הראה שאחד מסידורי המערבולות תמיד אינו יציב.",
+   "source": "src8",
+   "quote": "Kármán shows that (a) is always unstable, whatever may be the ratio of h to λ.",
+   "locator": "stability analysis",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "התאוריה שלו חוזה כתנאי יחס של 0.283.",
+   "source": "src8",
+   "quote": "His theory [41] predicts, as a condition, a value of h/λ = 0.283",
+   "locator": "p. 454",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "הניתוח התאורטי הכמותי שלו הוביל לשמו של הסידור.",
+   "source": "src5",
+   "quote": "his quantitative theoretical analysis led to the naming of this arrangement",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "בנאר הודיע על תוצאותיו בנובמבר 1908.",
+   "source": "src8",
+   "quote": "Bénard announced his results in November 1908",
+   "locator": "p. 452",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "פון קרמן ציטט את עבודות בנאר במאמריו מ-1911 ומ-1912.",
+   "source": "src8",
+   "quote": "were cited by Theodore von Kármán in his 1911 and 1912 papers",
+   "locator": "p. 453",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "פון קרמן סיפר שבנאר הופיע בכנס בינלאומי.",
+   "source": "src8",
+   "quote": "a French professor named Henri Bénard popped up at an international congress",
+   "locator": "p. 461, footnote 37",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "בנאר ציין שצפה בתופעה קודם לכן.",
+   "source": "src8",
+   "quote": "He pointed out that he had observed the phenomenon earlier",
+   "locator": "footnote 37",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "פון קרמן הציע שם אחד לברלין ושם אחר לפריז.",
+   "source": "src8",
+   "quote": "In Berlin, let us call it Kármánsche Wirbelstrasse, and in Paris, Boulevard d'Henri Bénard.",
+   "locator": "footnote 37",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "בנאר נאבק אז בביטוי רחוב פון קרמן.",
+   "source": "src9",
+   "quote": "Bénard was then fighting against the expression “von Kármán street“",
+   "locator": "history",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "פון קרמן אמר שמעולם לא ביקש שהתאוריה תיקרא על שמו.",
+   "source": "src9",
+   "quote": "I never asked to have my vortex theory named after me, but somehow the name remained.",
+   "locator": "quoting von Kármán",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "התופעה נקראת גם רחוב המערבולות של בנאר וקרמן.",
+   "source": "src9",
+   "quote": "the vortex shedding behind a cylinder, called the Bénard-Kármán vortex street",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בפברואר 1913 קיבל את תפקיד מנהל המכון האווירונאוטי באאכן.",
+   "source": "src3",
+   "quote": "In February 1913 Kármán accepted a post as director of the Aeronautical Institute at Aachen in Germany.",
+   "locator": "Aachen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "ב-1926 הביאה אותו קרן גוגנהיים לארצות הברית.",
+   "source": "src10",
+   "quote": "In 1926 the Guggenheim Fund for the Promotion of Aeronautics brought von Karman to the United States",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "הוא הגיע לארצות הברית לראשונה ב-1926 בהזמנת רוברט מיליקן.",
+   "source": "src5",
+   "quote": "Von Karman first came to the United States in 1926 on invitation of Robert Millikan.",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "בוין כותב על עליית תנועה נאצית שבישרה דיכוי ליהודי גרמניה.",
+   "source": "src1",
+   "quote": "the rise of a Nazi movement in Germany that foreshadowed oppression for the country's Jews.",
+   "locator": "move to USA",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "האירועים הפוליטיים בגרמניה והאנטישמיות הגוברת שכנעו אותו לקבל את ההצעה.",
+   "source": "src3",
+   "quote": "the political events in Germany and in particular the rising anti-Semitism, persuaded him to accept",
+   "locator": "move to USA",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "הוא עזב את אאכן בסוף 1929.",
+   "source": "src2",
+   "quote": "He left Aachen at the end of 1929.",
+   "locator": "move to USA",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "הוא היה המנהל הראשון של המעבדה האווירונאוטית, 1930 עד 1949, ושל המעבדה להנעה סילונית, 1938 עד 1944.",
+   "source": "src6",
+   "quote": "He served as the first Director of GALCIT from 1930-1949 and the first director of JPL from 1938-1944.",
+   "locator": "Caltech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "ב-1930 עזב את גרמניה כדי לנהל את מעבדת גוגנהיים לאווירונאוטיקה בקלטק.",
+   "source": "src11",
+   "quote": "In 1930 he left Germany to become director of the Guggenheim Aeronautical Laboratory at Caltech.",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "המילון מציין שפון קרמן היה יהודי ושהעיד לטובת הטענה של יונקרס.",
+   "source": "src2",
+   "quote": "Although Jewish, Kármán testified in support of the Junkers contention",
+   "locator": "Junkers passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "המילון רואה בחוק חדש של טורבולנציה את תרומתו החשובה ביותר משנותיו באאכן אחרי המלחמה.",
+   "source": "src2",
+   "quote": "Kármán’s most important contribution stemming from this period was a new law of turbulence",
+   "locator": "turbulence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "התוצאה הייתה הנוסחה הלוגריתמית של קרמן לחיכוך פני שטח בזרימה טורבולנטית.",
+   "source": "src5",
+   "quote": "There resulted the Karman logarithmic formula for turbulent skin friction.",
+   "locator": "turbulence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "התאוריה שימשה לחיזוי הגרר על פני מטוסים, ומאוחר יותר רקטות.",
+   "source": "src2",
+   "quote": "in predicting drag on the surface of aircraft and—later—rockets",
+   "locator": "turbulence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "ב-1935 הציג בקונגרס וולטה ברומא מאמר על התנגדות בזורמים דחיסים.",
+   "source": "src12",
+   "quote": "His paper on resistance in compressible fluids presented at the Volta Congress in Rome in 1935",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "מהנדס התעופה דופק בכוח על הדלת הסגורה של התנועה העל-קולית.",
+   "source": "src5",
+   "quote": "the aeronautical engineer is pounding hard on the closed door leading into the field of supersonic motion,",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "המאמר עוסק בהתנגדות של גופים צרים במהירויות על-קוליות, ובמיוחד קליעים.",
+   "source": "src5",
+   "quote": "Resistance of slender bodies moving with supersonic velocities, with special reference to projectiles.",
+   "locator": "bibliography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "תאוריית הגופים הצרים נקראת על שם קרמן ומור.",
+   "source": "src5",
+   "quote": "set forth the Karman-Moore slender body theory for bodies of revolution",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "קלטק מייחסת לו את החישוב הראשון של הגרר על קליע על-קולי.",
+   "source": "src13",
+   "quote": "the first computation of drag for a supersonic projectile",
+   "locator": "von Kármán entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "מאמר שלו מתאר את חוק הדמיון של פון קרמן לזרימה טרנס-סונית.",
+   "source": "src5",
+   "quote": "the paper which describes the von Karman similarity law of transonic flow.",
+   "locator": "transonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "תיקון לדחיסות נקרא על שם פון קרמן וצ'יין.",
+   "source": "src6",
+   "quote": "von Kármán–Tsien compressibility correction",
+   "locator": "concepts named after him",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "צ'יין היה תלמידו, מהנדס מוכשר במיוחד משנגחאי.",
+   "source": "src2",
+   "quote": "One such student was Hsue-shen Tsien, an extraordinarily talented engineer from Shanghai",
+   "locator": "students",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "פון קרמן ותלמידיו בקלטק הניחו יסודות לתכנון אווירודינמי שהוביל לטיסה על-קולית.",
+   "source": "src2",
+   "quote": "At Caltech, Kármán and his students laid the foundations for aerodynamic design leading to supersonic flight",
+   "locator": "Caltech",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "הגשר שכונה גרטי הדוהרת קרס ב-7 בנובמבר 1940.",
+   "source": "src14",
+   "quote": "The collapse of Galloping Gertie on November 7, 1940",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "פון קרמן היה משוכנע שהסיבה היא אי-יציבות אווירודינמית ומונה לוועדת החקירה.",
+   "source": "src13",
+   "quote": "von Kármán, who was convinced that the accident resulted from aerodynamic instability, was appointed to a commission investigating the collapse",
+   "locator": "1940",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "בוועדה ישבו אמאן, פון קרמן ווודרוף.",
+   "source": "src14",
+   "quote": "Othmar Amman, Dr. Theodore Von Karmen, and Glen B. Woodruff.",
+   "locator": "report",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "לפי המילון, פון קרמן הראה שמערבולות קרמן גרמו לקריסה.",
+   "source": "src2",
+   "quote": "was later shown by Kármán to have been caused by Kàrmàn vortices",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "ניתוק מערבולות מתרחש במהירויות רוח נמוכות יחסית, כמו 25 עד 35 מייל לשעה.",
+   "source": "src14",
+   "quote": "vortex shedding occurs at relatively low wind speeds, like 25 to 35 mph",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "רפרוף הוא דפוס של רעידה הרמונית שמזינה את עצמה.",
+   "source": "src14",
+   "quote": "is a self-induced harmonic vibration pattern",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ניסויי הרקטות בקלטק התחילו ב-1935 עם פרנק מלינה.",
+   "source": "src7",
+   "quote": "Rocket experiments began at Caltech with graduate student Frank J. Malina in 1935.",
+   "locator": "rockets",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הוא הרשה לקבוצה שנודעה כמועדון ההתאבדות להמשיך בניסויים.",
+   "source": "src1",
+   "quote": "allowed what became known on campus as the \"Suicide Club\" to carry on experiments.",
+   "locator": "rockets",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "לפון קרמן ולמלינה היה תפקיד מרכזי בהקמת המעבדה להנעה סילונית ב-1944.",
+   "source": "src4",
+   "quote": "In 1944, von Kármán and Malina played a key role in the creation of Caltech's Jet Propulsion Laboratory (JPL).",
+   "locator": "JPL",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "הוא וארנולד נפגשו בלה גוארדיה ושוחחו במכונית המטה.",
+   "source": "src1",
+   "quote": "They met at LaGuardia Field, N.Y., conducting their talks in Arnold's staff car.",
+   "locator": "Arnold",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "הגנרל ארנולד ביקש ממנו להקים קבוצת ייעוץ מדעית ולעמוד בראשה.",
+   "source": "src5",
+   "quote": "General H. H. Arnold asked him to organize and chair a Scientific Advisory Group.",
+   "locator": "Air Force",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "הדוח הראשון הוגש ב-22 באוגוסט 1945.",
+   "source": "src1",
+   "quote": "The first, Where We Stand, was submitted on Aug. 22, 1945.",
+   "locator": "reports",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "בדצמבר אותה שנה הציגו פון קרמן והקבוצה את הדוח לקראת אופקים חדשים.",
+   "source": "src15",
+   "quote": "In December of that same year, von Kármán and his group presented their findings in a report entitled Toward New Horizons.",
+   "locator": "reports",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "לפי בוין, הדוח הראשון חזה בין השאר טיסה על-קולית.",
+   "source": "src1",
+   "quote": "It predicted, among other things, supersonic flight,",
+   "locator": "reports",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "הדוח מדצמבר 1945 דרש מנהרות רוח מתאימות למרכז לפיתוח כלי טיס על-קוליים ובלתי מאוישים.",
+   "source": "src15",
+   "quote": "The Center for Supersonic and Pilotless Aircraft Development should be equipped with adequate wind tunnel facilities.",
+   "locator": "quoted report",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "רעיונותיו התחילו את המחקר על האקס-1, המטוס הראשון ששבר את מחסום הקול.",
+   "source": "src10",
+   "quote": "His ideas started research on the Bell X-l, the first plane to break the sound barrier.",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "היה לו תפקיד חשוב בהחלטה לבנות את האקס-1 ואחר כך את האקס-15.",
+   "source": "src16",
+   "quote": "instrumental in the decision to build the famous Bell X-1 and later the X-15",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "מדליית גוגנהיים ניתנה לו על הובלה ארוכת שנים בתאוריה האווירודינמית וביישומה.",
+   "source": "src10",
+   "quote": "For long-continued leadership in the development of aerodynamic theory and its application to the practical problems of flight",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "הוא היה הראשון שקיבל את המדליה הלאומית למדע, מידי הנשיא קנדי, ב-18 בפברואר 1963.",
+   "source": "src10",
+   "quote": "He was the first recipient of the National Medal of Science, presented to him by President Kennedy on February 18, 1963.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "הוא אמר שלא צריך עזרה בירידה, אלא רק בעלייה.",
+   "source": "src17",
+   "quote": "one does not need help going down, only going up",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "הוא נפטר באאכן ב-7 במאי 1963 אחרי מחלה קצרה.",
+   "source": "src12",
+   "quote": "died after a brief illness in Aachen on May 7, 1963, a few days before his 82nd birthday.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "עבודתו זיכתה אותו בכינוי העממי אבי העידן העל-קולי.",
+   "source": "src12",
+   "quote": "earned for him the popular title of \"father of the supersonic age.\"",
+   "locator": "supersonic",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "מתקן לדינמיקת גזים נושא את שמו של פון קרמן.",
+   "source": "src15",
+   "quote": "the von Kármán Gas Dynamics Facility",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "מכתש על הירח נושא את שמו מאז 1970.",
+   "source": "src6",
+   "quote": "A crater on the Moon has carried his name since 1970.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "ב-1912 נעשה פרופסור לאווירונאוטיקה ולמכניקה באוניברסיטת אאכן.",
+   "source": "src10",
+   "quote": "In 1912 he became Professor of Aeronautics and Mechanics at the University of Aachen",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "אנציקלופדיה לביוגרפיה מתארכת את ניהול המעבדה להנעה סילונית ל-1942 עד 1945.",
+   "source": "src16",
+   "quote": "the Jet Propulsion Laboratory (1942-1945)",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "המעבדה להנעה סילונית הוקמה בנובמבר 1944 עם פון קרמן כמנהל.",
+   "source": "src3",
+   "quote": "In November 1944 the funding was used to set up the Jet Propulsion Laboratory at Caltech with Kármán as director.",
+   "locator": "JPL",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ההסבר העיקרי לקריסת הגשר מתואר כרפרוף פיתולי.",
+   "source": "src14",
+   "quote": "The primary explanation of Galloping Gertie's failure is described as \"torsional flutter.\"",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "גם ניתוק מערבולות תרם לתנועת הפיתול של הגשר.",
+   "source": "src14",
+   "quote": "Also contributing to the torsional motion of the bridge deck was \"vortex shedding.\"",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "הסיבה המדויקת לקריסת הגשר נשארה תעלומה.",
+   "source": "src14",
+   "quote": "The exact cause of the bridge's failure remains a mystery.",
+   "locator": "failure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "מאמרו של פון קרמן על השפעות הדחיסות באווירודינמיקה פורסם ב-1941.",
+   "source": "src5",
+   "quote": "Compressibility effects in aerodynamics. J. Aeron. Sci., 8:337-56.",
+   "locator": "bibliography, 1941",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "לפי ספר הזיכרון, פון קרמן ראה את הטיסה הראשונה שלו בפריז ב-1907.",
+   "source": "src5",
+   "quote": "In Paris in 1907 he went to Issy-les-Moulineaux, reportedly at 5 A.M., to see his first airplane flight",
+   "locator": "Paris",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "היחס הוא בין המרחק שבין שתי שורות המערבולות ובין אורך הגל שלהן.",
+   "source": "src9",
+   "quote": "where h is the distance between the two lines of periodic vortex with wavelength λ",
+   "locator": "vortex street",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "אחרי המלחמה חזר פון קרמן לאאכן.",
+   "source": "src2",
+   "quote": "When he returned to Aachen after the war, he became interested in helping the students design glider planes,",
+   "locator": "Aachen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "לפי הקרן, פון קרמן קיבל את המדליה הלאומית למדע ב-1962.",
+   "source": "src17",
+   "quote": "While accepting the first National Medal of Science in 1962, he politely declined President John Kennedy's aid.",
+   "locator": "biography",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "Air & Space Forces Magazine: Von Karman's Way, by Walter J. Boyne",
+   "url": "https://www.airandspaceforces.com/article/0104vonkarman/",
+   "kind": "news",
+   "date": "2004-01-01"
+  },
+  {
+   "id": "src2",
+   "label": "Encyclopedia: Complete Dictionary of Scientific Biography, Kármán, Theodore von, by Charles Süsskind",
+   "url": "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/karm",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "University of St Andrews, MacTutor: Theodore von Kármán",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Karman/",
+   "kind": "academic",
+   "date": "2003-10"
+  },
+  {
+   "id": "src4",
+   "label": "New Mexico Museum of Space History, International Space Hall of Fame: Theodore von Kármán",
+   "url": "https://www.nmspacemuseum.dca.nm.gov/inductee/theodore-von-karman/",
+   "kind": "museum"
+  },
+  {
+   "id": "src5",
+   "label": "National Academy of Sciences: Theodore von Karman, a Biographical Memoir, by Hugh L. Dryden",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/von-karman-theodore.pdf",
+   "kind": "academic",
+   "date": "1965"
+  },
+  {
+   "id": "src6",
+   "label": "Caltech Aerospace (GALCIT): Legends of GALCIT, Theodore von Kármán, page of the institution where he worked",
+   "url": "https://aerospace.caltech.edu/about/legends-of-galcit/theodore-von-k%C3%A1rm%C3%A1n",
+   "kind": "academic"
+  },
+  {
+   "id": "src7",
+   "label": "NASA Jet Propulsion Laboratory: Dr. Theodore von Kármán (1881-1963)",
+   "url": "https://www.jpl.nasa.gov/who-we-are/faces-of-leadership-the-directors-of-jpl/dr-theodore-von-karman-1881-1963/",
+   "kind": "official"
+  },
+  {
+   "id": "src8",
+   "label": "Comptes Rendus Mécanique, French Academy of Sciences: Henri Bénard: Thermal convection and vortex shedding, by José Eduardo Wesfreid",
+   "url": "https://comptes-rendus.academie-sciences.fr/mecanique/item/10.1016/j.crme.2017.06.006.pdf",
+   "kind": "academic",
+   "date": "2017"
+  },
+  {
+   "id": "src9",
+   "label": "arXiv: Henri Bénard: Thermal Convection and Vortex Shedding, author's version, by José Eduardo Wesfreid",
+   "url": "https://pdf.arxiv.org/pdf/1712.07039",
+   "kind": "academic",
+   "date": "2017"
+  },
+  {
+   "id": "src10",
+   "label": "AIAA, Daniel Guggenheim Medal: Medalist for 1955",
+   "url": "https://aiaa.org/wp-content/uploads/2024/12/medalist-for-1955.pdf",
+   "kind": "official"
+  },
+  {
+   "id": "src11",
+   "label": "Physics Today, American Institute of Physics: Theodore von Kármán",
+   "url": "https://physicstoday.aip.org/news/theodore-von-karman-1760320471017",
+   "kind": "academic",
+   "date": "2021-05-11"
+  },
+  {
+   "id": "src12",
+   "label": "Engineering and Science, Caltech: Theodore von Kármán obituary, by W. D. Rannie",
+   "url": "https://calteches.library.caltech.edu/2237/1/rannie.pdf",
+   "kind": "academic",
+   "date": "1963-06"
+  },
+  {
+   "id": "src13",
+   "label": "Caltech Aerospace (GALCIT): History, page of the institution where he worked",
+   "url": "https://aerospace.caltech.edu/about/history",
+   "kind": "academic"
+  },
+  {
+   "id": "src14",
+   "label": "Washington State Department of Transportation: Tacoma Narrows Bridge history, bridge failure",
+   "url": "https://wsdot.wa.gov/tnbhistory/bridges-failure.htm",
+   "kind": "official"
+  },
+  {
+   "id": "src15",
+   "label": "Arnold Air Force Base: Dr. Theodore von Kármán's vision continues to be realized at AEDC, by Bradley Hicks",
+   "url": "https://www.arnold.af.mil/News/Article-Display/Article/3386245/dr-theodore-von-krmns-vision-continues-to-be-realized-at-aedc/",
+   "kind": "official",
+   "date": "2023"
+  },
+  {
+   "id": "src16",
+   "label": "Encyclopedia of World Biography: Theodore von Kármán",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/theodore-von-karman",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src17",
+   "label": "National Science and Technology Medals Foundation: Theodore von Karman",
+   "url": "https://nationalmedals.org/laureate/theodore-von-karman/",
+   "kind": "official"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 85,
+   "w1_fixed": 9
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 9,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "theodore-von-karman-vortex-street-supersonic-flight",
+  "lead_id": "L0586",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "born to a middle-class Jewish family in Budapest on May 11, 1881.",
+   "url": "https://www.airandspaceforces.com/article/0104vonkarman/"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

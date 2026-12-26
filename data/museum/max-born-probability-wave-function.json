@@ -1,0 +1,1748 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "max-born-probability-wave-function",
+ "deed": "הפיזיקאי מקס בורן הסביר ב-1926 את פונקציית הגל כהסתברות, ועל כך במיוחד קיבל את פרס נובל לפיזיקה לשנת 1954.",
+ "canonical_type": "idea-that-changed",
+ "year": "1926",
+ "title": "מקס בורן, הפיזיקאי שהסביר שתורת הקוונטים נותנת סיכויים ולא ודאות",
+ "trailer": [
+  {
+   "text": "הפיזיקאי מקס בורן הסביר ב-1926 שהגלים של תורת הקוונטים נותנים סיכויים: הם קובעים את ההסתברות של תוצאות המדידה.",
+   "claims": [
+    "c34",
+    "c64"
+   ]
+  },
+  {
+   "text": "רעיון של איינשטיין נתן לו את הכיוון, ואיינשטיין עצמו כתב לו שאלוהים אינו מטיל קוביות.",
+   "claims": [
+    "c24",
+    "c44",
+    "c43"
+   ]
+  },
+  {
+   "text": "ב-1933 לקחו ממנו חוקים אנטישמיים את משרתו בגטינגן, והוא עזב את גרמניה.",
+   "claims": [
+    "c47",
+    "c48"
+   ]
+  },
+  {
+   "text": "באותה שנה הוענק פרס נובל לעוזרו לשעבר ורנר הייזנברג לבדו.",
+   "claims": [
+    "c54",
+    "c10"
+   ]
+  },
+  {
+   "text": "בורן קיבל את הפרס שלו רק ב-1954, ואיינשטיין כתב שהוא מגיע באיחור מוזר.",
+   "claims": [
+    "c61",
+    "c68"
+   ]
+  },
+  {
+   "text": "בקיץ 1925 יצא הייזנברג, שסבל מקדחת השחת, לטיפול ליד הים, ובידי בורן נשאר מאמר שלא יצא לו מהראש.",
+   "claims": [
+    "c12",
+    "c13",
+    "c11",
+    "c14"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "11 בדצמבר 1882, ברסלאו (היום ורוצלב), למשפחה יהודית",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "label": "הרעיון",
+   "value": "הפירוש הסטטיסטי של פונקציית הגל, 1926",
+   "claims": [
+    "c34"
+   ]
+  },
+  {
+   "label": "שותפים למכניקת המטריצות",
+   "value": "ורנר הייזנברג ופסקואל יורדאן, 1925",
+   "claims": [
+    "c20",
+    "c19"
+   ]
+  },
+  {
+   "label": "1933",
+   "value": "איבד את משרתו בגטינגן בגלל חוקים אנטישמיים",
+   "claims": [
+    "c47"
+   ]
+  },
+  {
+   "label": "הפרס",
+   "value": "נובל לפיזיקה 1954, במשותף עם ולטר בותה",
+   "claims": [
+    "c61",
+    "c63"
+   ]
+  },
+  {
+   "label": "מת",
+   "value": "5 בינואר 1970, גטינגן",
+   "claims": [
+    "c75"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "מברסלאו לגטינגן",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מקס בורן נולד ב-11 בדצמבר 1882 בברסלאו, אז בגרמניה והיום ורוצלב שבפולין.",
+      "claims": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "משפחתו הייתה יהודית.",
+      "claims": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "אביו, פרופסור גוסטב בורן, היה אנטומאי וחוקר עוברים, ואמו, מרגרטה לבית קאופמן, באה ממשפחת תעשיינים משלזיה.",
+      "claims": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בברסלאו לימד אותו המתמטיקאי רוזנס את יסודות חשבון המטריצות.",
+      "claims": [
+       "c6",
+       "c7"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1921 הגיע בורן לגטינגן כפרופסור.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "בין שותפיו לעבודה באותן שנים היו פיזיקאים שהתפרסמו מאוחר יותר, ובהם פאולי, הייזנברג, יורדאן, פרמי, דיראק ואופנהיימר.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1",
+    "m2"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "קדחת השחת של הייזנברג",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ביולי 1925 מסר ורנר הייזנברג, אז עוזרו של בורן, כתב יד לבורן.",
+      "claims": [
+       "c10",
+       "c11"
+      ]
+     },
+     {
+      "text": "הייזנברג סבל מקדחת השחת ויצא לחופשה לטיפול ליד הים.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "את המאמר השאיר לבורן לפרסום, אם בורן יחשוב שאפשר לעשות בו משהו.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כלל הכפל שבמאמר לא יצא לבורן מהראש.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "אחרי שבוע של מחשבה מאומצת וניסיונות הוא נזכר פתאום בתורה אלגברית.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "הוא למד אותה מרוזנס, מורו בברסלאו.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "הייזנברג למד אחר כך מבורן שהכלל שלו הוא חוק הכפל של מטריצות, שהמתמטיקאים כבר הכירו.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בורן צירף לעבודה את תלמידו פסקואל יורדאן.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "בתוך כמה ימים הראו השניים שהניחוש של בורן היה נכון.",
+      "claims": [
+       "c18",
+       "c17"
+      ]
+     },
+     {
+      "text": "ב-1925 פרסמו בורן ויורדאן מאמר המשך לעבודתו של הייזנברג.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "מכניקת המטריצות פותחה בידי הייזנברג, בורן ויורדאן.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1",
+    "m2"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "גל, חלקיק וגרגר חול",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ארווין שרדינגר חשב שתורת הגלים שלו מאפשרת לחזור לפיזיקה הקלאסית, שבה הכול נקבע מראש.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "הוא הציע לראות באלקטרונים צפיפות מרוחה ורציפה.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "לבורן ולחבריו בגטינגן הפירוש הזה נראה בלתי מתקבל על הדעת מול עובדות שבוססו בניסויים.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את הכיוון נתן לבורן רעיון של אלברט איינשטיין.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "איינשטיין ניסה להסביר איך האור הוא גם חלקיקים וגם גלים.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "הוא פירש את ריבוע המשרעת של גל האור, כלומר את ריבוע גובה הגל, כצפיפות ההסתברות להופעת פוטונים, חלקיקי האור.",
+      "claims": [
+       "c26",
+       "c25"
+      ]
+     },
+     {
+      "text": "בורן העביר את הרעיון לפונקציית הגל, שמסומנת באות פסי.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "לפי הפירוש שלו, ריבוע הפונקציה אמור לייצג את צפיפות ההסתברות לאלקטרונים או לחלקיקים אחרים.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בהרצאת הנובל שלו השווה בורן אלקטרון לגרגר חול.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "לגרגר חול יש בכל רגע מקום ומהירות מוגדרים, אמר, ולאלקטרון אין.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "נחיל של אלקטרונים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "קל היה לטעון שריבוע הפונקציה הוא הסתברות, סיפר בורן, אבל איך מוכיחים?",
+      "claims": [
+       "c30",
+       "c28"
+      ]
+     },
+     {
+      "text": "הוא פנה להתנגשויות בין חלקיקים בעולם האטומי.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "הוא תיאר נחיל אלקטרונים שמגיע ממרחק אינסופי כגל נכנס שעוצמתו ידועה.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "החישוב נתן את ההסתברות היחסית לפיזור בכל כיוון.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1926 פתח בורן בפירוש הסטטיסטי של פונקציית הגל של שרדינגר.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "הוא הציג אותו בשני מאמרים, והראשון היה תקציר של השני.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "בורן ראה מיד שהדבר סותר את הדטרמיניזם של הפיזיקה הקלאסית.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "הוא כתב שהוא נוטה לוותר בעולם האטומי על הקביעות מראש.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ספריית לינדה הול מסבירה זאת כך: אי אפשר לדעת בדיוק היכן חלקיק נמצא, אבל אפשר לדעת מה הסיכוי למצוא אותו במקום זה או אחר.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "לפי מאמר של ארנולד נוימאייר מ-2025, את הפירוש של ההסתברות למיקום השיג פאולי, מעט אחרי בורן.",
+      "claims": [
+       "c39",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "ונצל הצליח בתוך זמן קצר לגזור מהתורה של בורן את נוסחת רתרפורד המפורסמת לפיזור חלקיקי אלפא.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "הקוביות של איינשטיין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "שרדינגר התנגד בתוקף לפירוש של בורן.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "גם איינשטיין, שרעיון שלו נתן את הכיוון, לא קיבל אותו, ובורן התאכזב.",
+      "claims": [
+       "c42",
+       "c24"
+      ]
+     },
+     {
+      "text": "לבורן אמר איינשטיין לראשונה שאלוהים אינו משחק בקוביות.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "במכתב תשובה מחודש דצמבר כתב לו איינשטיין: \"אני משוכנע שהוא אינו מטיל קוביות\".",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "במכתב אחר לבורן כתב איינשטיין שעדיין אינו מאמין שהשיטות הסטטיסטיות של תורת הקוונטים הן המילה האחרונה.",
+      "claims": [
+       "c45"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "עשרים יום באביב 1933",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-25 באפריל 1933 הוצא בורן לחופשה, לפי תקנות שכוונו נגד עובדי מדינה יהודים.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "חוקי שירות המדינה האנטישמיים לקחו ממנו את משרתו בגטינגן.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "ב-15 במאי, עשרים יום אחרי שהוצא לחופשה, הוא עזב את גרמניה.",
+      "claims": [
+       "c48",
+       "c46"
+      ]
+     },
+     {
+      "text": "הוא נאלץ להגר בגלל מוצאו היהודי.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כמה חודשים שהה בוולקנשטיין שבדרום טירול.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "משם המשיך לקיימברידג', ולימד בה שלוש שנים.",
+      "claims": [
+       "c50",
+       "c51"
+      ]
+     },
+     {
+      "text": "ב-1936 מונה לפרופסור לפילוסופיה של הטבע באדינבורו, בקתדרה על שם טייט.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "רבים מתלמידיו ומשותפיו שם באו מחוץ לבריטניה, ובהם כמה פליטים מיבשת אירופה.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "המכתב של הייזנברג",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1933 הוענק פרס נובל לפיזיקה לשנת 1932, והייזנברג היה הזוכה היחיד.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "\"כל הפיזיקאים הטובים יודעים כמה גדולה הייתה תרומתך ותרומתו של יורדאן למבנה של מכניקת הקוונטים\", כתב הייזנברג לבורן ב-25 בנובמבר 1933.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "הזכייה בלי שותפיו מדכאת אותו, הוסיף הייזנברג, והוא כמעט אינו יודע מה לכתוב.",
+      "claims": [
+       "c56",
+       "c-fix-5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ג'ון היילברון וקרלו רובלי מציינים במאמר מ-2023 שלפרס של 1933 איש לא הציע את בורן או את יורדאן.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "ב-1928, כשחשב איינשטיין את מי להציע לפרס, הוא כתב שבורן ויורדאן עשו פחות מהייזנברג.",
+      "claims": [
+       "c59",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "בסופו של דבר, לפי היילברון ורובלי, הוא לא הציע איש.",
+      "claims": [
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "דרכיהם של השותפים נפרדו: בורן ברח מהנאצים, ויורדאן הצטרף אליהם.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "יום הולדת בסטוקהולם",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1954 קיבל בורן את פרס נובל לפיזיקה.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "הפרס ניתן על מחקריו היסודיים במכניקת הקוונטים, ובמיוחד על הפירוש הסטטיסטי של פונקציית הגל.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "עם בורן זכה ולטר בותה, על עבודה אחרת: שיטת הקואינצידנציה, שמזהה התנגשויות שקורות באותו רגע, והתגליות שהושגו בה.",
+      "claims": [
+       "c62",
+       "c63",
+       "c-fix-6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בטקס אמר פרופ' ואלר שבורן מצא שהגלים קובעים את ההסתברות של תוצאות המדידה.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "התפיסה של בורן, אמר, מקובלת עתה על הפיזיקאים בדרך כלל, למעט כמה יוצאים מן הכלל.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "דרך החשיבה החדשה, אמר בורן במשתה, לא נולדה מהשערות אלא נכפתה עלינו על ידי תכונות הטבע שנצפו.",
+      "claims": [
+       "c66"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את הרצאת הנובל נשא ב-11 בדצמבר 1954, יום הולדתו ה-72.",
+      "claims": [
+       "c67",
+       "c1"
+      ]
+     },
+     {
+      "text": "עבודתו, אמר, אינה גילוי של תופעת טבע חדשה אלא בסיס לדרך חשיבה חדשה.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "איינשטיין בירך אותו על הפרס וכתב שהוא מגיע באיחור מוזר.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "לפי היילברון ורובלי, בורן היה מאושר מאוד.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "השניים מותחים ביקורת על הנימוק: לדעתם הוועדה הייתה עושה טוב אילו הכירה בבורן ויורדאן כבר ב-1933, ואת התרומה מ-1926 הם מתארים כהצעה מהוססת בניסוח מעורפל.",
+      "claims": [
+       "c70",
+       "c71"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "המשוואה שרצה על המצבה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1954 חזרו בורן ואשתו לגרמניה, לעיירה באד פירמונט שליד גטינגן.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "עם חמישה עשר מעמיתיו הוא חתם על הצהרה שגינתה את פיתוח הנשק האטומי.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "בסופו של דבר חתמו עליה חמישים ואחד חתני פרס נובל.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הכלל שנולד מעבודתו נקרא כלל בורן.",
+      "claims": [
+       "c74",
+       "c35"
+      ]
+     },
+     {
+      "text": "לפי נוימאייר, השם הופיע ככל הנראה לראשונה ב-1934.",
+      "claims": [
+       "c74"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בורן מת בבית חולים בגטינגן ב-5 בינואר 1970, בן 87.",
+      "claims": [
+       "c75",
+       "c1"
+      ]
+     },
+     {
+      "text": "הוא נקבר בבית הקברות שטאדטפרידהוף בעיר.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "משוואה אחת הרשימה אותו כל כך עד שרצה שתיחרט על מצבתו.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "זו הייתה משוואה ממכניקת המטריצות של 1925, ולא כלל ההסתברות.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "על קברו עומדת מצבה פשוטה.",
+      "claims": [
+       "c76"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "האם בורן כבר דיבר ב-1926 על הסיכוי למצוא חלקיק במקום מסוים?",
+   "versions": [
+    {
+     "says": "לפי המילון לביוגרפיה מדעית, בורן ראה בפונקציית הגל גודל שמציין את ההסתברות לפגוש את החלקיק באזור מסוים במרחב.",
+     "claims": [
+      "c78"
+     ]
+    },
+    {
+     "says": "לפי מאמר של ארנולד נוימאייר מ-2025, בורן מצא הסתברויות למעברים בין מצבים של חלקיקים, אבל לא הסתברויות למיקומים.",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "איך איבד בורן את משרתו בגטינגן?",
+   "versions": [
+    {
+     "says": "לפי המילון הביוגרפי של אוקספורד, חוקים אנטישמיים לקחו ממנו את המשרה ב-1933.",
+     "claims": [
+      "c47"
+     ]
+    },
+    {
+     "says": "לפי ספריית לינדה הול, הוא התפטר והיגר.",
+     "claims": [
+      "c51"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "איך קיבל בורן את זה שהייזנברג זכה בלעדיו?",
+   "versions": [
+    {
+     "says": "לפי ספריית לינדה הול, בורן מעולם לא התלונן, אבל ודאי נפגע.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "לפי היילברון ורובלי, הוא היה מרוגז ומדוכא על שלא היה שותף לפרס על מכניקת המטריצות.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "כמה פעמים הוצע בורן לפרס נובל?",
+   "versions": [
+    {
+     "says": "לפי אוניברסיטת אדינבורו, הוא הוצע לפרס בקביעות מ-1928 ואילך.",
+     "claims": [
+      "c82"
+     ]
+    },
+    {
+     "says": "לפי היילברון ורובלי, לפני 1945 היו לו שלוש הצעות.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "מתי פרש בורן מאדינבורו?",
+   "versions": [
+    {
+     "says": "לפי אוניברסיטת אדינבורו, ב-1952.",
+     "claims": [
+      "c84"
+     ]
+    },
+    {
+     "says": "לפי המילון הביוגרפי של אוקספורד, ב-1953.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "האם איינשטיין הציע את בורן לפרס נובל?",
+   "versions": [
+    {
+     "says": "לפי ספריית לינדה הול ואוניברסיטת אדינבורו, כן.",
+     "claims": [
+      "c58",
+      "c-fix-4"
+     ]
+    },
+    {
+     "says": "לפי היילברון ורובלי, איינשטיין מעולם לא הציע את בורן.",
+     "claims": [
+      "c-fix-2"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "המקורות שקראנו אומרים שבורן רצה את המשוואה על מצבתו, אבל לא אם היא אכן נחרטה שם.",
+   "claims": [
+    "c77"
+   ]
+  },
+  {
+   "text": "לא מצאנו סיבה אחת מוכחת לכך שהפרס הגיע אליו רק ב-1954.",
+   "claims": [
+    "c68",
+    "c57"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "בורן נולד ב-11 בדצמבר 1882 בברסלאו.",
+   "source": "src1",
+   "quote": "was born on 11 December 1882 at Wallstrasse 8, Breslau, then part of Germany",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "בורן נולד בברסלאו, היום ורוצלב שבפולין, ומשפחתו הייתה יהודית.",
+   "source": "src2",
+   "quote": "Born was born in Breslau, Germany (now Wrocław, Poland); his family was Jewish.",
+   "locator": "sentence on birth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "בורן נולד למשפחה יהודית.",
+   "source": "src3",
+   "quote": "Max Born was born into a Jewish family.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו גוסטב בורן היה פרופסור, אנטומאי וחוקר עוברים.",
+   "source": "src4",
+   "quote": "to Professor Gustav Born, anatomist and embryologist",
+   "locator": "first paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "אמו מרגרטה לבית קאופמן באה ממשפחת תעשיינים משלזיה.",
+   "source": "src4",
+   "quote": "and his wife Margarete, née Kauffmann, who was a member of a Silesian family of industrialists.",
+   "locator": "first paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "המתמטיקאי רוזנס הכיר לבורן את חשבון המטריצות.",
+   "source": "src4",
+   "quote": "where the well-known mathematician Rosanes introduced him to matrix calculus",
+   "locator": "studies",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "בורן למד את התורה מפרופסור רוזנס בברסלאו.",
+   "source": "src5",
+   "quote": "from my teacher, Professor Rosanes, in Breslau.",
+   "locator": "p. 259",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "בורן הגיע לגטינגן כפרופסור ב-1921, באותו זמן עם ג'יימס פרנק.",
+   "source": "src4",
+   "quote": "Max Born went to Göttingen as Professor in 1921, at the same time as James Franck",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "רשימת שותפיו של בורן בגטינגן שהתפרסמו לימים.",
+   "source": "src4",
+   "quote": "Among his collaborators at this time were many physicists, later to become well-known ... such as Pauli, Heisenberg, Jordan, Fermi, Dirac, Hund, Hylleraas, Weisskopf, Oppenheimer",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הייזנברג היה אז עוזרו של בורן.",
+   "source": "src5",
+   "quote": "Heisenberg, who at that time was my assistant, brought this period to a sudden end",
+   "locator": "p. 258",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "כתב היד של הייזנברג נמסר לבורן ביולי 1925.",
+   "source": "src6",
+   "quote": "succeeded in cutting the Gordian knot in a manuscript he gave to Born in July 1925",
+   "locator": "1925",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הייזנברג סבל מקדחת השחת ויצא לטיפול ליד הים.",
+   "source": "src5",
+   "quote": "Heisenberg, plagued by hay fever took leave for a course of treatment by the sea",
+   "locator": "p. 259",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הייזנברג מסר לבורן את מאמרו לפרסום אם ימצא בו עניין.",
+   "source": "src5",
+   "quote": "gave me his paper for publication if I thought I could do something with it.",
+   "locator": "p. 259",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "כלל הכפל של הייזנברג לא יצא לבורן מהראש.",
+   "source": "src5",
+   "quote": "I could not take my mind off Heisenberg's multiplication rule",
+   "locator": "p. 259",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "אחרי שבוע של מחשבה נזכר בורן בתורה אלגברית.",
+   "source": "src5",
+   "quote": "after a week of intensive thought and trial I suddenly remembered an algebraic theory",
+   "locator": "p. 259",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הייזנברג למד מבורן שהכלל שלו הוא חוק הכפל של מטריצות.",
+   "source": "src7",
+   "quote": "Heisenberg will later learn from Born that this is the multiplication law for matrices, known to mathematicians.",
+   "locator": "1925",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "בורן נעזר בתלמידו פסקואל יורדאן.",
+   "source": "src5",
+   "quote": "For help in this problem I obtained the assistance and collaboration of my pupil Pascual Jordan",
+   "locator": "p. 260",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "בתוך כמה ימים הוכח שבורן ניחש נכון.",
+   "source": "src5",
+   "quote": "in a few days we were able to demonstrate that I had guessed correctly.",
+   "locator": "p. 260",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "בורן ויורדאן פרסמו ב-1925 מאמר המשך לעבודת הייזנברג.",
+   "source": "src6",
+   "quote": "Born and Jordan published “Zur Quantenme-chanik” (1925) as a sequel to Heisenberg’s work.",
+   "locator": "1925",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "מכניקת המטריצות פותחה בידי הייזנברג, בורן ויורדאן.",
+   "source": "src1",
+   "quote": "leading to the development of matrix mechanics by Heisenberg, Born, and Jordan",
+   "locator": "Goettingen",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "שרדינגר חשב שתורת הגלים שלו מחזירה את הפיזיקה הקלאסית הדטרמיניסטית.",
+   "source": "src5",
+   "quote": "Schrödinger thought that his wave theory made it possible to return to deterministic classical physics.",
+   "locator": "p. 261",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "שרדינגר הציע לראות באלקטרונים צפיפות רציפה.",
+   "source": "src5",
+   "quote": "to consider them as a continuous density distribution",
+   "locator": "p. 261",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "בגטינגן נראה הפירוש של שרדינגר בלתי מתקבל מול הניסויים.",
+   "source": "src5",
+   "quote": "To us in Göttingen this interpretation seemed unacceptable in face of well established experimental facts.",
+   "locator": "p. 261",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "רעיון של איינשטיין נתן לבורן את הכיוון.",
+   "source": "src5",
+   "quote": "Again an idea of Einstein's gave me the lead.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "איינשטיין ניסה להסביר את הכפילות של חלקיקים וגלים באור.",
+   "source": "src5",
+   "quote": "He had tried to make the duality of particles - light quanta or photons - and waves comprehensible",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "איינשטיין פירש את ריבוע משרעת גל האור כצפיפות הסתברות לפוטונים.",
+   "source": "src5",
+   "quote": "interpreting the square of the optical wave amplitudes as probability density for the occurrence of photons.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "בורן העביר את הרעיון לפונקציית פסי.",
+   "source": "src5",
+   "quote": "This concept could at once be carried over to the ψ-function",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "הריבוע אמור לייצג צפיפות הסתברות לאלקטרונים או לחלקיקים אחרים.",
+   "source": "src5",
+   "quote": "ought to represent the probability density for electrons (or other particles).",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "לגרגר חול יש מקום ומהירות מוגדרים בכל רגע, לאלקטרון לא.",
+   "source": "src5",
+   "quote": "At every instant a grain of sand has a definite position and velocity. ... This is not the case with an electron.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בורן שאל איך אפשר להוכיח את הטענה.",
+   "source": "src5",
+   "quote": "It was easy to assert this, but how could it be proved?",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "ההתנגשויות האטומיות הציעו את עצמן כדרך להוכחה.",
+   "source": "src5",
+   "quote": "The atomic collision processes suggested themselves at this point.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "נחיל אלקטרונים מתואר כגל נכנס בעוצמה ידועה.",
+   "source": "src5",
+   "quote": "A swarm of electrons coming from infinity, represented by an incident wave of known intensity",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "החישוב קובע את ההסתברות היחסית לפיזור לפי כיוון.",
+   "source": "src5",
+   "quote": "determines the relative probability of scattering as a function of direction.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "ב-1926 פתח בורן בפירוש הסטטיסטי של פונקציית הגל.",
+   "source": "src1",
+   "quote": "Then in 1926 Born initiated the statistical interpretation of Schrödinger's wave function",
+   "locator": "1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "שני מאמרים של בורן מ-1926 הציגו את הפירוש ההסתברותי.",
+   "source": "src8",
+   "quote": "The two 1926 papers by BORN [9, 10] (the first being a summary of the second) introduced the probabilistic interpretation.",
+   "locator": "section 2.1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "בורן ראה מיד סתירה לדטרמיניזם של הפיזיקה הקלאסית.",
+   "source": "src1",
+   "quote": "which he immediately saw to contradict the determinism of classical physics",
+   "locator": "1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "בורן כתב שהוא נוטה לוותר על הקביעות מראש בעולם האטומי.",
+   "source": "src9",
+   "quote": "I am inclined to give up determinateness [Determinierheit] in the atomic world.",
+   "locator": "section 2.2, quoting Born 1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "אי אפשר לדעת היכן בדיוק החלקיק, אפשר לדעת את הסיכויים.",
+   "source": "src2",
+   "quote": "You could not know exactly where a particle is, but you could know the odds of finding it in one place or another.",
+   "locator": "1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "לפי נוימאייר, פאולי כבר השיג את פירוש צפיפות ההסתברות למיקום.",
+   "source": "src8",
+   "quote": "Pauli had already obtained the position probability density interpretation",
+   "locator": "section 2.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ונצל גזר מהתורה של בורן את נוסחת רתרפורד.",
+   "source": "src5",
+   "quote": "Soon Wentzel18 succeeded in deriving Rutherford’s famous formula for the scattering of α-particles from my theory.",
+   "locator": "p. 262",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "שרדינגר התנגד בתוקף לפירוש של בורן.",
+   "source": "src8",
+   "quote": "Born's interpretation met with strong resistance by Schrödinger",
+   "locator": "section 2.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "בורן התאכזב מכך שאיינשטיין דחה את הרעיון.",
+   "source": "src2",
+   "quote": "Born was disappointed when Einstein would have none of it.",
+   "locator": "Einstein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "איינשטיין אמר לבורן לראשונה שאלוהים אינו משחק בקוביות.",
+   "source": "src1",
+   "quote": "it was to Born that Einstein first remarked that 'God doesn't play dice'",
+   "locator": "Einstein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "איינשטיין כתב לבורן שהוא משוכנע שאלוהים אינו מטיל קוביות.",
+   "source": "src2",
+   "quote": "In his December reply, Einstein declared a lack of faith that quantum mechanics describes physical reality. ... I am convinced that He does not roll dice.",
+   "locator": "Einstein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "איינשטיין לא האמין שהשיטות הסטטיסטיות הן המילה האחרונה והיה לבדו בדעתו.",
+   "source": "src9",
+   "quote": "I still do not believe that the statistical methods of quantum theory are the last word, ... but for the time being I am alone in my opinion.",
+   "locator": "section 2.2, quoting Einstein",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "ב-25 באפריל הוצא בורן לחופשה לפי תקנות נגד עובדי מדינה יהודים.",
+   "source": "src6",
+   "quote": "On 25 April he was placed on “leave of absence,” in conformity with stipulations ... which was directed against Jewish civil servants.",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "חוקים אנטישמיים לקחו מבורן את משרתו בגטינגן ב-1933.",
+   "source": "src1",
+   "quote": "In 1933 antisemitic civil service laws stripped Born of his post in Göttingen",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "בורן עזב את גרמניה ב-15 במאי ושהה כמה חודשים בוולקנשטיין.",
+   "source": "src6",
+   "quote": "He left Germany on 15 May and spent several months in Wolkenstein in the South",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "בורן נאלץ להגר מגרמניה ב-1933 בגלל מוצאו היהודי.",
+   "source": "src10",
+   "quote": "Because of his Jewish ancestry, Born was forced to emigrate from Germany in 1933.",
+   "locator": "body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "בורן לימד שלוש שנים בקיימברידג'.",
+   "source": "src4",
+   "quote": "where he taught for three years as Stokes Lecturer.",
+   "locator": "emigration",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "לפי ספריית לינדה הול, בורן התפטר והיגר לקיימברידג' ואחר כך לאדינבורו.",
+   "source": "src2",
+   "quote": "Born resigned from Göttingen and emigrated to Cambridge, and then to Edinburgh,",
+   "locator": "1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ב-1936 מונה בורן לפרופסור באדינבורו.",
+   "source": "src4",
+   "quote": "In 1936 he was appointed Tait Professor of Natural Philosophy in Edinburgh",
+   "locator": "Edinburgh",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "רבים מתלמידיו באדינבורו באו מחוץ לבריטניה, ובהם פליטים.",
+   "source": "src1",
+   "quote": "Many of his students and collaborators came from outside Britain, including a number of refugees from the continent.",
+   "locator": "Edinburgh",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הייזנברג היה הזוכה היחיד בפרס לשנת 1932, שהוענק ב-1933.",
+   "source": "src2",
+   "quote": "when the prize for 1932 was awarded (in 1933), the only recipient was Heisenberg.",
+   "locator": "Nobel",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "הייזנברג כתב לבורן שכל הפיזיקאים הטובים יודעים את גודל תרומתו ותרומת יורדאן.",
+   "source": "src9",
+   "quote": "All good physicists know how great was your and Jordan's contribution to the structure of quantum mechanics",
+   "locator": "section 2.3, letter of 25 November 1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "הייזנברג כתב שהדבר מדכא אותו.",
+   "source": "src9",
+   "quote": "depresses me and I hardly know what to write to you...",
+   "locator": "section 2.3, letter of 25 November 1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "איש לא הציע את בורן או את יורדאן לפרס של 1933.",
+   "source": "src9",
+   "quote": "no one nominated either Born or Jordan for the prize of 1933.",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "איינשטיין הציע את הייזנברג ואת בורן לפרס נובל.",
+   "source": "src2",
+   "quote": "Einstein nominated both Heisenberg and Born for the Nobel Prize for the foundation of quantum mechanics",
+   "locator": "Nobel",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "איינשטיין כתב שבורן ויורדאן עשו פחות מהייזנברג.",
+   "source": "src9",
+   "quote": "But Born and Jordan have done less than Heisenberg and this solution would consider only theoretical contributions,",
+   "locator": "section 2.3, quoting Einstein 1928",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "בורן ברח מהנאצים ויורדאן הצטרף אליהם.",
+   "source": "src9",
+   "quote": "Born had fled the Nazis and Jordan had joined them.",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "נימוק פרס נובל לבורן, במיוחד על הפירוש הסטטיסטי.",
+   "source": "src11",
+   "quote": "for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction",
+   "locator": "prize motivation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "בותה זכה על שיטת הקואינצידנציה והתגליות שהושגו בה.",
+   "source": "src11",
+   "quote": "for the coincidence method and his discoveries made therewith",
+   "locator": "prize motivation, Bothe",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "בורן אמר שהוא חולק את הפרס עם ולטר בותה.",
+   "source": "src12",
+   "quote": "It was Prof. Walther Bothe with whom I share the honour of the Physics Prize, ... who devised the most powerful method of experimenting in this field.",
+   "locator": "banquet, 10 December 1954",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "ואלר אמר שבורן מצא שהגלים קובעים את ההסתברות של תוצאות המדידה.",
+   "source": "src13",
+   "quote": "Born provided the solution to the problem. ... He found that the waves determine the probability of the measuring results.",
+   "locator": "on Born",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "ואלר אמר שהתפיסה של בורן מקובלת בדרך כלל על הפיזיקאים, למעט כמה.",
+   "source": "src13",
+   "quote": "Born’s conception is now generally accepted by physicists, with a few exceptions.",
+   "locator": "on Born",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "בורן אמר שהשינוי נכפה על ידי תכונות הטבע שנצפו.",
+   "source": "src12",
+   "quote": "it was not the result of speculation, but forced upon us by the observed properties of Nature.",
+   "locator": "banquet, 10 December 1954",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "בורן אמר שעבודתו היא בסיס לדרך חשיבה חדשה ולא גילוי תופעה.",
+   "source": "src5",
+   "quote": "contains no discovery of a fresh natural phenomenon, but rather the basis for a new mode of thought",
+   "locator": "p. 257",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "איינשטיין בירך את בורן על פרס שהגיע באיחור מוזר.",
+   "source": "src9",
+   "quote": "although strangely belatedly, for your fundamental contributions to the present quantum theory",
+   "locator": "section 2.3, quoting Einstein's letter",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "בורן היה מאושר מאוד מהפרס.",
+   "source": "src9",
+   "quote": "Born was ecstatic.",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "לפי היילברון ורובלי, ראוי היה להכיר בבורן ויורדאן ב-1933.",
+   "source": "src9",
+   "quote": "The Nobel Committee would have done well to recognize Born and Jordan in 1933,",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "היילברון ורובלי מתארים את התרומה מ-1926 כמהוססת ומעורפלת בניסוחה.",
+   "source": "src9",
+   "quote": "The prize Born ultimately received, for a tentatively proposed and obscurely phrased contribution,",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "ב-1954 חזרו בורן ואשתו לבאד פירמונט שליד גטינגן.",
+   "source": "src1",
+   "quote": "In 1954 Born and his wife returned to the small town of Bad Pyrmont near Göttingen.",
+   "locator": "return",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "בורן חתם על הצהרה נגד נשק אטומי, ובסוף חתמו עליה 51 חתני נובל.",
+   "source": "src6",
+   "quote": "he signed, along with fifteen of his colleagues, a statement condemning the development of atomic weapons. ... Eventually fifty-one Nobel laureates signed the statement.",
+   "locator": "late years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "השם כלל בורן הופיע ככל הנראה לראשונה ב-1934.",
+   "source": "src8",
+   "quote": "The term 'Born rule' appeared quite late, apparently first in 1934 by BAUER [7, p.302]",
+   "locator": "section 2.1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "בורן מת בגטינגן ב-5 בינואר 1970.",
+   "source": "src1",
+   "quote": "He died in a Göttingen hospital on 5 January 1970.",
+   "locator": "death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "בורן קבור בשטאדטפרידהוף בגטינגן תחת מצבה פשוטה.",
+   "source": "src2",
+   "quote": "Born died on Jan. 5, 1970, and was laid to rest in Stadtfriedhof Cemetery in Göttingen ... there is a simple headstone there",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "בורן רצה שהמשוואה תיחרט על מצבתו.",
+   "source": "src9",
+   "quote": "Born was so impressed by it that he wanted the equation carved on his gravestone.",
+   "locator": "section 2.2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "לפי המילון לביוגרפיה מדעית, הפונקציה מציינת הסתברות לפגוש חלקיק באזור במרחב.",
+   "source": "src6",
+   "quote": "as a quantity indicating the probability that the particle will be encountered in the region of space dV",
+   "locator": "1926",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "לפי נוימאייר, בורן מצא הסתברויות למעברי מצב ולא למיקומים.",
+   "source": "src8",
+   "quote": "Born found probabilities for state transitions of particles, but not probabilities for positions",
+   "locator": "section 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "לפי ספריית לינדה הול, בורן לא התלונן אבל ודאי נפגע.",
+   "source": "src2",
+   "quote": "Born never complained, but he must have been hurt by being left out.",
+   "locator": "Nobel",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לפי היילברון ורובלי, בורן היה מרוגז ומדוכא על שלא היה שותף לפרס.",
+   "source": "src9",
+   "quote": "he had been irritated and depressed that he had not shared the prize for MM.",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לפי אוניברסיטת אדינבורו, בורן הוצע לפרס בקביעות מ-1928.",
+   "source": "src14",
+   "quote": "Born was regularly nominated for a Nobel Prize from 1928 onwards",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "לפי היילברון ורובלי, בורן קיבל שלוש הצעות לפני 1945.",
+   "source": "src9",
+   "quote": "Born received three nominations before 1945.",
+   "locator": "section 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "לפי אוניברסיטת אדינבורו, בורן פרש ב-1952.",
+   "source": "src14",
+   "quote": "He chose to stay at Edinburgh until his retirement in 1952.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "לפי המילון של אוקספורד, בורן פרש ב-1953.",
+   "source": "src1",
+   "quote": "which he held from 1936 until his retirement in 1953",
+   "locator": "Edinburgh",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי היילברון ורובלי, בסופו של דבר איינשטיין לא הציע איש לפרס.",
+   "source": "src9",
+   "quote": "In the end, Einstein decided that choosing prize winners was more difficult than doing physics and nominated no one.",
+   "locator": "Einstein's September 1928 proposal for the 1929 prize",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי היילברון ורובלי, איינשטיין מעולם לא הציע את בורן לפרס.",
+   "source": "src9",
+   "quote": "Einstein, Heisenberg, Dirac, Schrödinger, and Pauli never nominated Born.",
+   "locator": "nominations",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "לפי נוימאייר, את ההסתברויות למיקומים השיג פאולי מעט אחרי בורן.",
+   "source": "src8",
+   "quote": "Born found probabilities for state transitions of particles, but not probabilities for positions and velocities of particles – this was done a little later by Pauli.",
+   "locator": "section 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי אוניברסיטת אדינבורו, איינשטיין היה הראשון שהציע את בורן לפרס.",
+   "source": "src14",
+   "quote": "he was first nominated by Einstein",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "הייזנברג כתב לבורן שהזכייה בלי שותפיו מדכאת אותו.",
+   "source": "src9",
+   "quote": "his designation without his collaborators",
+   "locator": "section 2.3, letter of 25 November 1933",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "שיטתו של בותה מזהה התנגשויות שנרשמות באותו רגע בשני מונים.",
+   "source": "src13",
+   "quote": "Bothe's idea was to use two counter tubes in such a manner that the two tubes would only register simultaneous collisions.",
+   "locator": "on Bothe",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "המילון הביוגרפי הלאומי של אוקספורד, הערך מקס בורן, עותק באתר מקטיוטר",
+   "url": "https://mathshistory.st-andrews.ac.uk/DNB/Born.html",
+   "kind": "encyclopedia",
+   "date": "2004"
+  },
+  {
+   "id": "src2",
+   "label": "ספריית לינדה הול, מקס בורן, מדען היום",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/max-born/",
+   "kind": "museum",
+   "date": "2023-12-11"
+  },
+  {
+   "id": "src3",
+   "label": "אוניברסיטת סנט אנדרוז, ארכיון מקטיוטר, הביוגרפיה של מקס בורן",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Born/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "קרן נובל, מקס בורן, ביוגרפיה",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/born/biographical/",
+   "kind": "official"
+  },
+  {
+   "id": "src5",
+   "label": "קרן נובל, הרצאת הנובל של מקס בורן, עותק באתר אינספייר",
+   "url": "https://inspirehep.net/files/8ede8bfbcc5e0244e41811546db9cb45",
+   "kind": "official",
+   "date": "1954-12-11"
+  },
+  {
+   "id": "src6",
+   "label": "המילון המלא לביוגרפיה מדעית, הערך מקס בורן, עותק באתר מקטיוטר",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Born.pdf",
+   "kind": "encyclopedia",
+   "date": "2008"
+  },
+  {
+   "id": "src7",
+   "label": "ארקייב, איוואן טודורוב, ורנר הייזנברג",
+   "url": "https://arxiv.org/pdf/physics/0503235",
+   "kind": "academic",
+   "date": "2005"
+  },
+  {
+   "id": "src8",
+   "label": "ארקייב, ארנולד נוימאייר, כלל בורן לפני מאה שנה והיום",
+   "url": "https://arxiv.org/html/2502.08545v3",
+   "kind": "academic",
+   "date": "2025-03-20"
+  },
+  {
+   "id": "src9",
+   "label": "ארקייב, היילברון ורובלי, מאמר על הנובל המאוחר של מקס בורן",
+   "url": "https://arxiv.org/pdf/2306.00842",
+   "kind": "academic",
+   "date": "2023"
+  },
+  {
+   "id": "src10",
+   "label": "פיזיקס טודיי, מקס בורן",
+   "url": "https://physicstoday.aip.org/news/max-born",
+   "kind": "news",
+   "date": "2018-12-11"
+  },
+  {
+   "id": "src11",
+   "label": "קרן נובל, פרס נובל לפיזיקה 1954, תקציר",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/summary/",
+   "kind": "official"
+  },
+  {
+   "id": "src12",
+   "label": "קרן נובל, נאום המשתה של מקס בורן",
+   "url": "https://nobelprize.org/prizes/physics/1954/born/speech",
+   "kind": "official",
+   "date": "1954-12-10"
+  },
+  {
+   "id": "src13",
+   "label": "קרן נובל, נאום טקס הענקת הפרס בפיזיקה 1954",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/ceremony-speech/",
+   "kind": "official",
+   "date": "1954-12-10"
+  },
+  {
+   "id": "src14",
+   "label": "אוניברסיטת אדינבורו, הלוחית לזכר מקס בורן",
+   "url": "https://www.ed.ac.uk/about/people/plaques/born",
+   "kind": "official"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=S-N8VEZDtnQ",
+   "youtube_id": "S-N8VEZDtnQ",
+   "source_page": "https://www.youtube.com/watch?v=S-N8VEZDtnQ",
+   "source_name": "Universität Göttingen",
+   "credit": "Universität Göttingen",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית של אוניברסיטת גטינגן: סטודנטים מספרים על פועלו של מקס בורן בגטינגן, לרגל שנת הקוונטים 2025.",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "spoken": "de",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BpW3RB4kdqU",
+   "youtube_id": "BpW3RB4kdqU",
+   "source_page": "https://www.youtube.com/watch?v=BpW3RB4kdqU",
+   "source_name": "Universität Göttingen",
+   "credit": "Universität Göttingen",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של אוניברסיטת גטינגן, עם כותרת באנגלית: סטודנטים מספרים על פועלו של מקס בורן בגטינגן, לרגל שנת הקוונטים 2025.",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "spoken": "unknown",
+   "role": "deed"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 91,
+   "w1_fixed": 5
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 5,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
+ },
+ "meta": {
+  "run": "max-born-probability-wave-function",
+  "lead_id": "L0535",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Born was born in Breslau, Germany (now Wrocław, Poland); his family was Jewish.",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/max-born/"
+  }
+ }
+}

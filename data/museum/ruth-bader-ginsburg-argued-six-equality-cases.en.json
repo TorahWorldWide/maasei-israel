@@ -159,7 +159,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -228,7 +231,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -292,7 +297,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -680,7 +687,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -749,7 +758,22 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1693,6 +1717,353 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RB%20Ginsburg%201977%20%C2%A9Lynn%20Gilbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RB_Ginsburg_1977_%C2%A9Lynn_Gilbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lynn Gilbert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1981-01-01",
+   "width": 576,
+   "height": 896,
+   "caption": "Ruth Bader Ginsburg, photographed in 1977."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RBG%20Columbia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RBG_Columbia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Columbia University",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1959-06-01",
+   "width": 588,
+   "height": 744,
+   "caption": "Ruth Bader Ginsburg in Columbia University academic regalia."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Ruth%20Bader%20Ginsburg%20and%20her%20husband%20Martin%20D.%20Ginsburg%20in%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Justice_Ruth_Bader_Ginsburg_and_her_husband_Martin_D._Ginsburg_in_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pete Souza",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2009",
+   "width": 773,
+   "height": 957,
+   "caption": "Ruth Bader Ginsburg and her husband Martin D. Ginsburg in 2009."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%20-%20Sibley%20Lecture%201981%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_-_Sibley_Lecture_1981(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "University of Georgia. School of Law",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1981",
+   "width": 3077,
+   "height": 3838,
+   "caption": "Ruth Bader Ginsburg, judge of the US Court of Appeals, in a 1981 portrait."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Carter%20with%20Ruth%20Bader%20Ginsburg%20at%20Reception%20for%20Women%20Federal%20Judges%2C%2010-3-1980%20-%20DPLA%20-%207131897a1e61b446b75f0e6b0b188368.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_Carter_with_Ruth_Bader_Ginsburg_at_Reception_for_Women_Federal_Judges,_10-3-1980_-_DPLA_-_7131897a1e61b446b75f0e6b0b188368.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "President (1977-1981 : Carter). White House Staff Photographers. 1/20/1977-1/20/1981",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1977-01-20",
+   "width": 1111,
+   "height": 680,
+   "caption": "President Carter with Ruth Bader Ginsburg at a reception for women federal judges."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Announcement%20of%20Ruth%20Bader%20Ginsburg%20as%20Nominee%20for%20Associate%20Supreme%20Court%20Justice%20at%20the%20White%20House%20-%20DPLA%20-%201e165987c20e554c35b03b7f57985534.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Announcement_of_Ruth_Bader_Ginsburg_as_Nominee_for_Associate_Supreme_Court_Justice_at_the_White_House_-_DPLA_-_1e165987c20e554c35b03b7f57985534.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "President (1993-2001 : Clinton). White House Photograph Office. 1/20/1993-1/20/2001",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1993",
+   "width": 4800,
+   "height": 3138,
+   "caption": "President Clinton announces Ruth Bader Ginsburg as his Supreme Court nominee, June 1993."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%20at%20her%20confirmation%20hearing%20%28a%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_at_her_confirmation_hearing_(a).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "R. Michael Jenkins",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1993-07-21",
+   "width": 947,
+   "height": 646,
+   "caption": "Ruth Bader Ginsburg speaks at her Senate confirmation hearing, July 1993."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chief%20Justice%20William%20Rehnquist%20Administers%20the%20Oath%20of%20Office%20to%20Judge%20Ruth%20Bader%20Ginsburg%20as%20Associate%20Supreme%20Court%20Justice%20at%20the%20White%20House%20-%20DPLA%20-%20e903c5a7711b2c247322b91d0247416f.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chief_Justice_William_Rehnquist_Administers_the_Oath_of_Office_to_Judge_Ruth_Bader_Ginsburg_as_Associate_Supreme_Court_Justice_at_the_White_House_-_DPLA_-_e903c5a7711b2c247322b91d0247416f.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "President (1993-2001 : Clinton). White House Photograph Office. 1/20/1993-1/20/2001",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1993",
+   "width": 4800,
+   "height": 3260,
+   "caption": "Chief Justice William Rehnquist administers the oath of office to Ruth Bader Ginsburg, 1993."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehnquist%20Court%20in%201993.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rehnquist_Court_in_1993.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Supreme Court",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1993-09-08",
+   "width": 2100,
+   "height": 1648,
+   "caption": "The justices of the US Supreme Court in 1993."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/O%27Connor%2C%20Sotomayor%2C%20Ginsburg%2C%20and%20Kagan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:O%27Connor,_Sotomayor,_Ginsburg,_and_Kagan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steve Petteway, photographer for the Supreme Court of the United States .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010",
+   "width": 4288,
+   "height": 2848,
+   "caption": "The four women who served on the US Supreme Court, Ginsburg among them, in 2010."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%2C%20SCOTUS%20photo%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg,_SCOTUS_photo_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Collection of the Supreme Court of the United States, Photographer: Steve Petteway",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2006",
+   "width": 856,
+   "height": 1118,
+   "caption": "Ruth Bader Ginsburg, justice of the US Supreme Court."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%202016%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_2016_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Supreme Court of the United States, Photographer: Steve Petteway [1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2016-01-05",
+   "width": 2400,
+   "height": 3000,
+   "caption": "Official portrait of Ruth Bader Ginsburg, 2016."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Simmie Knox, under commission of the United States Supreme Court",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2012-12-20",
+   "width": 2219,
+   "height": 2602,
+   "caption": "A painted portrait of Justice Ruth Bader Ginsburg."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginsburg%20and%20Symeonides%202008.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginsburg_and_Symeonides_2008.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "M.O. Stevens",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 1875,
+   "height": 1369,
+   "caption": "Ginsburg cuts a ribbon at the opening of the Oregon Civic Justice Center, 2008."
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginsburg%20speaks%20at%20naturalization%20ceremony%202018%20%2844580901170%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginsburg_speaks_at_naturalization_ceremony_2018_(44580901170).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. National Archives",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2018-12-14",
+   "width": 2000,
+   "height": 1333,
+   "caption": "Ginsburg speaks at a naturalization ceremony at the National Archives in Washington, 2018."
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S.%20Supreme%20Court%20Justice%20Ruth%20Bader%20Ginsburg%202020.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:U.S._Supreme_Court_Justice_Ruth_Bader_Ginsburg_2020.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jay Godwin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2020-01-30",
+   "width": 2000,
+   "height": 1456,
+   "caption": "Ruth Bader Ginsburg receives an award at the Library of Congress in Washington, January 2020."
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%20Memorial%20%2850401877182%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_Memorial_(50401877182).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Senate Democrats",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-09-25",
+   "width": 3635,
+   "height": 5452,
+   "caption": "Ruth Bader Ginsburg's casket at a ceremony in the US Capitol, September 2020."
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Justice%20Ruth%20Bader%20Ginsburg%20%28Camera%20Version%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Statue_of_Justice_Ruth_Bader_Ginsburg_(Camera_Version).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Justice Ruth Bader Ginsburg",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-09-22",
+   "width": 3060,
+   "height": 4080,
+   "caption": "A bronze statue of Ruth Bader Ginsburg in Downtown Brooklyn."
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth%20Bader%20Ginsburg%20display%20at%20ANU%20Museum%202021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruth_Bader_Ginsburg_display_at_ANU_Museum_2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoram Shoval",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-03",
+   "width": 4000,
+   "height": 4168,
+   "caption": "A display case with a lace collar and her book at ANU Museum, 2021."
   }
  ],
  "check": {

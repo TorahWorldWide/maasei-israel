@@ -170,7 +170,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -218,7 +220,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -286,7 +290,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -337,7 +342,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -477,7 +484,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -527,7 +539,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -576,7 +590,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -639,7 +657,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -1611,6 +1632,264 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Rose%20Schneiderman%2C%20labor%20activist%20and%20organizer%20for%20the%20ILGWU%2C%20the%20Women%27s%20Trade%20Union%20League%2C%20and%20member%20of%20the%20Cap%20Makers%20Union%20Executive%20Board.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rose_Schneiderman,_labor_activist_and_organizer_for_the_ILGWU,_the_Women%27s_Trade_Union_League,_and_member_of_the_Cap_Makers_Union_Executive_Board.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-09-29",
+   "width": 5465,
+   "height": 5495,
+   "caption": "רוז שניידרמן, פעילה ומארגנת עובדים, בערך 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose%20Schneiderman%20sews%20a%20long%20fabric%20strip%20on%20a%20machine%20with%20a%20mound%20of%20fabric%20behind%20her.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rose_Schneiderman_sews_a_long_fabric_strip_on_a_machine_with_a_mound_of_fabric_behind_her.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-01",
+   "width": 3256,
+   "height": 4643,
+   "caption": "רוז שניידרמן תופרת רצועת בד ארוכה במכונת תפירה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs.%20Rose%20Schneiderman%2C%20head-and-shoulders%20portrait%2C%20facing%20slightly%20right%20LCCN95502386.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mrs._Rose_Schneiderman,_head-and-shoulders_portrait,_facing_slightly_right_LCCN95502386.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 3292,
+   "height": 4096,
+   "caption": "רוז שניידרמן, דיוקן ראש וכתפיים, 1909"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20Women%27s%20Trade%20Union%20League%2C%201909.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Women%27s_Trade_Union_League,_1909.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1909-01-01",
+   "width": 1024,
+   "height": 683,
+   "caption": "ליגת האיגודים המקצועיים של הנשים בניו יורק, 1909, ובשורה הראשונה שניידרמן"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose-schneidermann-poster-pre-1920%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rose-schneidermann-poster-pre-1920_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Suffragettes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 713,
+   "height": 929,
+   "caption": "כרזה משנת 1912 להרצאה של רוז שניידרמן על שאלת האישה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose%20Schneiderman%20speaks%20at%20a%20banner-draped%20podium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rose_Schneiderman_speaks_at_a_banner-draped_podium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2005-06-14",
+   "width": 1760,
+   "height": 2124,
+   "caption": "רוז שניידרמן נואמת ליד דוכן נאומים מכוסה בשלט בד"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose%20Schneiderman%2C%20Advocate%20for%20working%20women%2C%201926.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rose_Schneiderman,_Advocate_for_working_women,_1926.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Climedimst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1926",
+   "width": 7296,
+   "height": 10584,
+   "caption": "רוז שניידרמן, פעילה למען נשים עובדות, 1926"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Dubinsky%2C%20Eleanor%20Roosevelt%2C%20and%20Rose%20Schneiderman%20talking%20at%20a%20production%20of%20the%20ILGWU%20%22Pins%20and%20Needles%2C%22%201938%20%285279592782%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Dubinsky,_Eleanor_Roosevelt,_and_Rose_Schneiderman_talking_at_a_production_of_the_ILGWU_%22Pins_and_Needles,%22_1938_(5279592782).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 2956,
+   "height": 2373,
+   "caption": "דוד דובינסקי, אלינור רוזוולט ורוז שניידרמן משוחחים בהצגה, 1938"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor%20Roosevelt%2C%20Isadore%20Lubin%2C%20and%20The%20Women%27s%20Trade%20Union%20League%20in%20New%20York%20City%20-%20NARA%20-%20195445.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt,_Isadore_Lubin,_and_The_Women%27s_Trade_Union_League_in_New_York_City_-_NARA_-_195445.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1958",
+   "width": 3000,
+   "height": 2413,
+   "caption": "אלינור רוזוולט ואיזדור לובין עם ליגת האיגודים של הנשים בניו יורק, 1958"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20City%2C%20New%20York%20-%20Women%27s%20Trade%20Union%20League%20%28Speech%20File%20329%29%20of%20June%208%2C%201929%20-%20DPLA%20-%20c2335b8d523f962feb2b8799f10bf547%20%28page%2013%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_City,_New_York_-_Women%27s_Trade_Union_League_(Speech_File_329)_of_June_8,_1929_-_DPLA_-_c2335b8d523f962feb2b8799f10bf547_(page_13).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roosevelt, Franklin D. (Franklin Delano), 1882-1945",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 1181,
+   "height": 1498,
+   "caption": "תוכנית חגיגת 25 שנה לליגת האיגודים של הנשים בבית רוזוולט, 1929"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firefighters%20spray%20water%20on%20the%20Asch%20Building%20trying%20to%20put%20out%20the%20Triangle%20factory%20fire%20blaze%2C%20March%2025%2C%201911%20%285279335917%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Firefighters_spray_water_on_the_Asch_Building_trying_to_put_out_the_Triangle_factory_fire_blaze,_March_25,_1911_(5279335917).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 3114,
+   "height": 4091,
+   "caption": "כבאים מתיזים מים על בניין אש בשריפת מפעל טריאנגל, 1911"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triangle%20Shirtwaist%20coffins.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_coffins.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3a35469 . This tag does not indic",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911-03-25",
+   "width": 1987,
+   "height": 1361,
+   "caption": "אנשי חירום מניחים בארונות את קורבנות שריפת מפעל טריאנגל, 1911"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Demonstration%20of%20Protest%20and%20Mourning%20for%20Triangle%20Shirtwaist%20Factory%20Fire%20of%20March%2025%2C%201911%2C%2004-05-1911%20%2811192161883%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Demonstration_of_Protest_and_Mourning_for_Triangle_Shirtwaist_Factory_Fire_of_March_25,_1911,_04-05-1911_(11192161883).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The U.S. National Archives",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1911-04-05",
+   "width": 2994,
+   "height": 2400,
+   "caption": "הפגנת מחאה ואבל על שריפת מפעל טריאנגל, אפריל 1911"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triangle%20Shirtwaist%20Factory%20fire%20building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-03-15",
+   "width": 1542,
+   "height": 2304,
+   "caption": "בניין בראון במנהטן, שבו פרצה שריפת מפעל טריאנגל ב1911"
   }
  ],
  "check": {

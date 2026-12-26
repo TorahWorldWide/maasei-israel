@@ -177,7 +177,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m5"
    ]
   },
   {
@@ -219,7 +222,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -618,7 +624,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +681,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1532,6 +1550,276 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%20and%20her%20mother.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt_and_her_mother.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1907",
+   "width": 1776,
+   "height": 2314,
+   "caption": "שרה ברנאר ואמה, איור מספר זיכרונותיה, 1907"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%2C%20par%20Nadar%2C%201864%2C%20sepia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt,_par_Nadar,_1864,_sepia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1864",
+   "width": 2968,
+   "height": 3932,
+   "caption": "שרה ברנאר בצילום של נאדאר, בערך 1864"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%20-%20Le%20Passant.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt_-_Le_Passant.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "W. & D. Downey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1850",
+   "width": 1591,
+   "height": 1024,
+   "caption": "שרה ברנאר בתפקיד הנער הטרובדור זנטו במחזה לה פסאן"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%20double%20vie%20sarah%20bernhardt%20136.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma_double_vie_sarah_bernhardt_136.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sarah Bernhardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1907",
+   "width": 740,
+   "height": 1194,
+   "caption": "איור מזיכרונותיה, 1907: הופעת הבכורה שלה בתיאטרון הצרפתי"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%20M%C3%A9landri%201872.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt_M%C3%A9landri_1872.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-de-sarah-bernhardt-1844-1923-comedienne-debout-de-face-dans-la",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 3096,
+   "height": 4890,
+   "caption": "שרה ברנאר בתפקיד מלכת ספרד במחזה רוי בלאס, 1872"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/073-Sarah%20Bernhardt%20som%20do%C3%B1a%20Sol.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:073-Sarah_Bernhardt_som_do%C3%B1a_Sol.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nils Personne (text), Unknown (image)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1878",
+   "width": 785,
+   "height": 1077,
+   "caption": "שרה ברנאר בתפקיד דוניה סול, 1878"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%20Vanity%20Fair.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt_Vanity_Fair.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Théobald Chartran",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1879",
+   "width": 513,
+   "height": 823,
+   "caption": "דיוקן צבעוני של שרה ברנאר בעיתון ואניטי פייר, 1879"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%27s%20coffin%201880.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt%27s_coffin_1880.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SiefkinDR",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1880",
+   "width": 1339,
+   "height": 1000,
+   "caption": "שרה ברנאר שוכבת בארון שבו למדה לפעמים תפקידים, 1880"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/After%20the%20Storm%20by%20Sarah%20Bernhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:After_the_Storm_by_Sarah_Bernhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sarah Bernhardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2023-11-08",
+   "width": 1872,
+   "height": 1678,
+   "caption": "אחרי הסערה, פסל שיצרה שרה ברנאר בשנת 1876"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20Mucha%20-%20Poster%20for%20Victorien%20Sardou%27s%20Gismonda%20starring%20Sarah%20Bernhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Poster_for_Victorien_Sardou%27s_Gismonda_starring_Sarah_Bernhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alphonse Mucha / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1894",
+   "width": 1447,
+   "height": 4094,
+   "caption": "כרזה של אלפונס מוכה להצגה גיסמונדה בכיכוב שרה ברנאר, 1894"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernhardt%20Hamlet2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bernhardt_Hamlet2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lafayette Photo, London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1899",
+   "width": 2471,
+   "height": 3600,
+   "caption": "שרה ברנאר בתפקיד המלט, 1899"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah-Bernhardt-Ashton-Stevens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah-Bernhardt-Ashton-Stevens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arnold Genthe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1906",
+   "width": 490,
+   "height": 396,
+   "caption": "שרה ברנאר סוקרת את חורבות סן פרנסיסקו אחרי רעידת האדמה, 1906"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Bernhardt%20Barnett.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarah_Bernhardt_Barnett.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Walter Barnett",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910",
+   "width": 607,
+   "height": 800,
+   "caption": "שרה ברנאר בצילום משנת 1910"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bemberg%20Fondation%20Toulouse%20-%20Sarah%20Bernhardt%20Autoportrait%201910%2C%20Inv2111.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bemberg_Fondation_Toulouse_-_Sarah_Bernhardt_Autoportrait_1910,_Inv2111.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Didier Descouens",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2018",
+   "width": 4393,
+   "height": 5962,
+   "caption": "דיוקן עצמי של שרה ברנאר, 1910"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernhardt%20later%20years%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bernhardt_later_years_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922-12-26",
+   "width": 640,
+   "height": 465,
+   "caption": "שרה ברנאר בשנותיה המאוחרות"
   }
  ],
  "check": {

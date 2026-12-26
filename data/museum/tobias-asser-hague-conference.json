@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -163,7 +165,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -233,7 +238,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -365,7 +372,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -419,7 +428,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -575,7 +587,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -630,7 +645,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -685,7 +703,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -721,7 +743,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1548,7 +1572,263 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Godsdiensten%2C%20religies%2C%20Jodendom%2C%20SFA008000015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Godsdiensten,_religies,_Jodendom,_SFA008000015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1880",
+   "width": 2570,
+   "height": 3370,
+   "caption": "דיוקן של טוביאס מיכאל אסר, לפני 1913"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobelprijswinnaars%2C%20Asser%2C%20SFA001008921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nobelprijswinnaars,_Asser,_SFA001008921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1900",
+   "width": 2983,
+   "height": 2128,
+   "caption": "טוביאס אסר ליד שולחנו; זכה עם אלפרד פריד בפרס נובל לשלום, 1911"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Internationaal%20Hof%20van%20Arbitrage%2C%20opgericht%20in%201899%20tijdens%20de%20Internationale%20Vredesconferentie%20in%2C%20SFA022825191.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Internationaal_Hof_van_Arbitrage,_opgericht_in_1899_tijdens_de_Internationale_Vredesconferentie_in,_SFA022825191.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 3545,
+   "height": 2830,
+   "caption": "הישיבה הראשונה של בית הדין לבוררות בארמון השלום, בראשות טוביאס אסר"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permanente%20Hof%20van%20Arbitrage%20in%20zaak%20tussen%20Mexico%20en%20de%20VS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Permanente_Hof_van_Arbitrage_in_zaak_tussen_Mexico_en_de_VS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1902",
+   "width": 910,
+   "height": 771,
+   "caption": "בית הדין הקבוע לבוררות בתיק מקסיקו נגד ארצות הברית, 1902, ובין הבוררים אסר"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TMCasser.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TMCasser.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1911",
+   "width": 280,
+   "height": 396,
+   "caption": "טוביאס מיכאל קרל אסר, 1911"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20professor%20T.C.%20Asser%2C%20RP-T-1912-27.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_professor_T.C._Asser,_RP-T-1912-27.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1898",
+   "width": 4566,
+   "height": 6346,
+   "caption": "דיוקן של פרופסור אסר בגיר שחור, מאת הנדריק הברמן, 1898"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johan%20Braakensiek%20%281858-1940%29%2C%20Afb%20010097014189.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johan_Braakensiek_(1858-1940),_Afb_010097014189.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johan Braakensiek (1858-1940)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1875",
+   "width": 2970,
+   "height": 4192,
+   "caption": "תחריט של טוביאס אסר (למטה משמאל) ויוהאן תאודור בויס, שני פרופסורים למשפטים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobias%20Michael%20Carel%20Asser.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tobias_Michael_Carel_Asser.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.asser.nl/institute/images/cms_institute_22_6_tmcasser.jpg http://www.asser.nl/institute/categorieen/intro.asp?sub_categorie=55",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 485,
+   "height": 600,
+   "caption": "טוביאס מיכאל קרל אסר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Tobias%20M.C.%20Asser%2C%20neef%20van%20de%20fotograaf%2C%20RP-F-AB12283.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Tobias_M.C._Asser,_neef_van_de_fotograaf,_RP-F-AB12283.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1849",
+   "width": 2892,
+   "height": 3296,
+   "caption": "דגרוטייפ של טוביאס אסר כילד, אחיין הצלם אדוארד אסר, 1849"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delegates%20of%20the%20First%20International%20Peace%20Conference%20at%20The%20Hague%2C%201899.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Delegates_of_the_First_International_Peace_Conference_at_The_Hague,_1899.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1899",
+   "width": 6145,
+   "height": 4148,
+   "caption": "צירי ועידת השלום הראשונה על מדרגות ארמון הויס טן בוס בהאג, 1899"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20First%20International%20Peace%20Conference%2C%20the%20Hague%2C%20May%20-%20June%201899%20HU67224.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_First_International_Peace_Conference,_the_Hague,_May_-_June_1899_HU67224.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1899",
+   "width": 2480,
+   "height": 1558,
+   "caption": "צירים בוועידת השלום הבינלאומית הראשונה בהאג, 1899"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peace%20Palace%20in%20the%20Hague%20in%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peace_Palace_in_the_Hague_in_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "[photographie de presse] / [Agence Rol] by Agence Rol. Agence photographique - 1922 - National Library of France, France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922-01-01",
+   "width": 7007,
+   "height": 5725,
+   "caption": "ארמון השלום בהאג, 1922"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peace%20Palace%20The%20Hague.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Iamthestig",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-19",
+   "width": 6337,
+   "height": 5224,
+   "caption": "ארמון השלום בהאג, מקום מושבו של בית הדין הבינלאומי לצדק"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20Tobias%20Asser.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_Tobias_Asser.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harvey Kneeslapper",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-16",
+   "width": 2992,
+   "height": 2992,
+   "caption": "קבר טוביאס אסר ואשתו יוהנה ארנסטינה בבית העלמין אוד אייק אן דוינן, האג"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

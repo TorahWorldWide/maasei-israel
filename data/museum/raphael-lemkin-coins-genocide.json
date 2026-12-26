@@ -288,7 +288,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -440,7 +442,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m4"
    ]
   },
   {
@@ -501,7 +506,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -716,7 +723,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1557,6 +1568,155 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Lemkin%2C%20Photograph%206%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raphael_Lemkin,_Photograph_6_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-08-24",
+   "width": 449,
+   "height": 458,
+   "caption": "רפאל למקין, תמונה מאוסף למקין"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Lemkin%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2011",
+   "width": 800,
+   "height": 582,
+   "caption": "רפאל למקין, תמונה מתוך צילום וידאו"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael%20Lemkin%20Axis%201944%20title.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_Axis_1944_title.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944",
+   "width": 1231,
+   "height": 1838,
+   "caption": "עמוד השער של ספרו של רפאל למקין \"שלטון הציר באירופה הכבושה\", 1944"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ICRC-Library%20RaphaelLemkin-DedicationTo%20MaxHuber.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ICRC-Library_RaphaelLemkin-DedicationTo_MaxHuber.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "RomanDeckert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1945-10-29",
+   "width": 4912,
+   "height": 3600,
+   "caption": "הקדשה בכתב ידו של למקין לנשיא הצלב האדום מקס הובר, לונדון 1945"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafal%20Lemkin%20plaque%20PISM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rafal_Lemkin_plaque_PISM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wuj Mat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2008-10-05",
+   "width": 800,
+   "height": 600,
+   "caption": "לוח זיכרון לרפאל למקין ברחוב קרדיטובה 6 בוורשה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gravestone%20of%20Raphael%20Lemkin%20-%20Father%20of%20Genocide%20Studies%20-%20Mount%20Hebron%20Cemetery%20-%20Queens%20-%20NY%20-%20USA%20-%2001%20%2852491841620%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gravestone_of_Raphael_Lemkin_-_Father_of_Genocide_Studies_-_Mount_Hebron_Cemetery_-_Queens_-_NY_-_USA_-_01_(52491841620).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-11-10",
+   "width": 5184,
+   "height": 3888,
+   "caption": "מצבתו של רפאל למקין בבית העלמין מאונט חברון בקווינס, ניו יורק"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Warszawa%20Ogr%C3%B3d%20Sprawiedliwych%2C%20Rafa%C5%82%20Lemkin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2023_Warszawa_Ogr%C3%B3d_Sprawiedliwych,_Rafa%C5%82_Lemkin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cybularny",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-05-18",
+   "width": 5354,
+   "height": 4016,
+   "caption": "אבן לזכר רפאל למקין בגן חסידי אומות העולם בוורשה, 2023"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20bust%20of%20Raphael%20Lemkin%2C%20Yerevan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_bust_of_Raphael_Lemkin,_Yerevan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MSyuzan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-02",
+   "width": 2448,
+   "height": 3264,
+   "caption": "פסל ראש של רפאל למקין בירוואן"
   }
  ],
  "check": {

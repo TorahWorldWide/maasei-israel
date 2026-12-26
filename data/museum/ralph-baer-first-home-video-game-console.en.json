@@ -551,7 +551,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4",
+    "m5"
    ]
   },
   {
@@ -639,7 +642,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -721,7 +731,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1641,6 +1661,340 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BrownBox.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BrownBox.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Hotelling",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005-07-14",
+   "width": 1800,
+   "height": 1200,
+   "caption": "The \"Brown Box\" prototype of the Magnavox Odyssey, autographed by Ralph Baer"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnavox-Odyssey-Console-Set.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Evan-Amos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2015-05-22",
+   "width": 5800,
+   "height": 2940,
+   "caption": "The Magnavox Odyssey, released in 1972"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RalphBaerBrownBox.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RalphBaerBrownBox.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rolenta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Ralph Baer working on a reproduction Brown Box in 2010"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20H.%20Baer%20%22Brown%20Box%22%20replica.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ralph_H._Baer_%22Brown_Box%22_replica.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WMrapids",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-06-14",
+   "width": 2865,
+   "height": 2844,
+   "caption": "Replica of the \"Brown Box\" built by Ralph H. Baer, at the National Video Game Museum"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnavox%20Odyssey%20%281972%29%20console%20and%20controllers%20-%20angled%20-%20Goodwill%20Computer%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox_Odyssey_(1972)_console_and_controllers_-_angled_-_Goodwill_Computer_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeff Keyzer from Austin, TX, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-01-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "A 1972 Magnavox Odyssey console and controllers on display at a computer museum"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnavox%20Odyssey%20and%20Additions%2C%20Medium%20View%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox_Odyssey_and_Additions,_Medium_View_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The History of How We Play",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-05-22",
+   "width": 4736,
+   "height": 2664,
+   "caption": "Contents of the original Magnavox Odyssey box: consoles, connectors, overlays and packaging"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overhead%20Shot%20of%20Magnavox%20Odyssey%20Console%20and%20Addons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Overhead_Shot_of_Magnavox_Odyssey_Console_and_Addons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The History of How We Play",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-05-22",
+   "width": 4736,
+   "height": 2664,
+   "caption": "Overhead view of the Magnavox Odyssey, its connectors and game add-ons in the packaging"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnavox%20Odyssey%20Console%20and%20UHF%20Connector.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox_Odyssey_Console_and_UHF_Connector.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The History of How We Play",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-05-22",
+   "width": 4736,
+   "height": 2664,
+   "caption": "A Magnavox Odyssey controller on a bundle of overlays, with its TV connector"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnavox%20Odyssey%20Information%2C%20Underside.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnavox_Odyssey_Information,_Underside.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The History of How We Play",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-05-22",
+   "width": 4736,
+   "height": 2664,
+   "caption": "Close view of the patent and manufacturing information on a Magnavox Odyssey"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph-Baer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ralph-Baer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael Schilling",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-06-24",
+   "width": 828,
+   "height": 1242,
+   "caption": "Ralph Baer arrives at the Lara Games Award 2009 in Cologne, Germany"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20Baer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ralph_Baer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 722,
+   "height": 480,
+   "caption": "Ralph Baer with President George W. Bush at the White House medal ceremony"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralphbaer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ralphbaer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eric Draper",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2006",
+   "width": 373,
+   "height": 335,
+   "caption": "President George W. Bush presents Ralph H. Baer with a National Medal of Technology, 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ralph%20Baer%20addresses%20a%20conference.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ralph_Baer_addresses_a_conference.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Electronic Engineering Times Liane Enkelis (Photography)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977-01-18",
+   "width": 5642,
+   "height": 4886,
+   "caption": "Ralph Baer addresses the first Gametronics Conference in San Francisco, January 1977"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gametronics%20Conference%20%281977%29%20-%20p12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gametronics_Conference_(1977)_-_p12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Electronic Engineering Times",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977",
+   "width": 4936,
+   "height": 6357,
+   "caption": "Ralph Baer receives a Pioneer in Electronics award at the Gametronics Conference, 1977"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gametronics%20Conference%20%281977%29%20-%20p10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gametronics_Conference_(1977)_-_p10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Electronic Engineering Times",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1977",
+   "width": 6397,
+   "height": 4945,
+   "caption": "Ralph Baer fills in NBC newscaster Jack Bates on the development of TV games, 1977"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allan%20Alcorn%20and%20Ralph%20Baer%20-%20GDC%202008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Allan_Alcorn_and_Ralph_Baer_-_GDC_2008.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alex Handy",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-02-20",
+   "width": 2256,
+   "height": 1496,
+   "caption": "Allan Alcorn and Ralph Baer at the Game Developers Conference in 2008"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BaerWorkshop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BaerWorkshop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Smithsonian Institute",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2014",
+   "width": 5992,
+   "height": 4408,
+   "caption": "Ralph Baer's workshop on display at the Smithsonian's Museum of American History, 2014"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20stones%20at%20Ralph%20Baer%20memorial%20including%20the%20stone%20with%20the%20binary%20inscription%2C%20high%20resolution.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_stones_at_Ralph_Baer_memorial_including_the_stone_with_the_binary_inscription,_high_resolution.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ThSt71",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-04-17",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Inscribed paving stones at the Ralph Baer Memorial, including one in binary"
   }
  ],
  "check": {

@@ -134,7 +134,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -180,7 +182,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -242,7 +246,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s4",
@@ -328,7 +336,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s6",
@@ -416,7 +429,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m11"
    ]
   },
   {
@@ -506,7 +520,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -719,7 +735,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1694,6 +1717,339 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20Passport%20Photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_Passport_Photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "administration of Prague",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 800,
+   "height": 995,
+   "caption": "תמונת הדרכון של פרידל דיקר ברנדייס, 1937"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/I%20dipinti%20di%20Terezin-%20Doris%20Weiserov%C3%A0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:I_dipinti_di_Terezin-_Doris_Weiserov%C3%A0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Weiserovà; F.Cellura",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2016-05-30",
+   "width": 2560,
+   "height": 1536,
+   "caption": "ציור של דוריס וייזרובה, תלמידתה של פרידל דיקר ברנדייס, בתערוכה בפיזה"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague%20Praha%202014%20Holmstad%20ok%20Pinkas%20synagogue%20pinkassynagogen%20drawing%20children%20Terezin%20tegning%20barn%207.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_ok_Pinkas_synagogue_pinkassynagogen_drawing_children_Terezin_tegning_barn_7.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Øyvind Holmstad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-30",
+   "width": 5184,
+   "height": 3456,
+   "caption": "ציור של ילד מטרזין, מוצג בבית הכנסת פינקס בפראג"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague%20Praha%202014%20Holmstad%20flott%20Pinkas%20synagogue%20pinkassynagogen%20drawing%20children%20Terezin%20tegning%20barn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_flott_Pinkas_synagogue_pinkassynagogen_drawing_children_Terezin_tegning_barn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Øyvind Holmstad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-30",
+   "width": 5184,
+   "height": 3456,
+   "caption": "ציור של ילד מטרזין בבית הכנסת פינקס בפראג"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague%20Praha%202014%20Holmstad%20ok%20Pinkas%20synagogue%20pinkassynagogen%20drawing%20children%20Terezin%20tegning%20barn%205.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_ok_Pinkas_synagogue_pinkassynagogen_drawing_children_Terezin_tegning_barn_5.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Øyvind Holmstad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-30",
+   "width": 5184,
+   "height": 3456,
+   "caption": "ציור ילדים מטרזין, מוצג בבית הכנסת פינקס בפראג"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague%20Praha%202014%20Holmstad%20ok%20Pinkas%20synagogue%20pinkassynagogen%20drawing%20children%20Terezin%20tegning%20barn%203.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_ok_Pinkas_synagogue_pinkassynagogen_drawing_children_Terezin_tegning_barn_3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Øyvind Holmstad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-30",
+   "width": 5184,
+   "height": 3456,
+   "caption": "ציור ילדים מטרזין בבית הכנסת פינקס בפראג"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prague%20Praha%202014%20Holmstad%20ok%20Pinkas%20synagogue%20pinkassynagogen%20drawing%20children%20Terezin%20tegning%20barn%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_ok_Pinkas_synagogue_pinkassynagogen_drawing_children_Terezin_tegning_barn_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Øyvind Holmstad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-30",
+   "width": 5184,
+   "height": 3456,
+   "caption": "רישום של ילד מטרזין בבית הכנסת פינקס בפראג"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Praha%20-%20Jewish%20Museum%20-%20Children%27s%20drawings%20from%20Theresienstadt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Praha_-_Jewish_Museum_-_Children%27s_drawings_from_Theresienstadt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2003-01-02",
+   "width": 1600,
+   "height": 1200,
+   "caption": "ציורי ילדים מטרזין במוזיאון היהודי בפראג"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terezin%20CZ%20Ghetto%20Museum%20Ater6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Terezin_CZ_Ghetto_Museum_Ater6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Weingartz= Leonce49",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "2006",
+   "width": 1280,
+   "height": 946,
+   "caption": "מוזיאון הגטו בטרזין, בבניין בית ספר לשעבר ליד הכיכר המרכזית"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20-%20Vyslech%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_-_Vyslech_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker-Brandeis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 431,
+   "height": 653,
+   "caption": "חקירה, ציור של פרידל דיקר ברנדייס"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20-%20N%C3%A1dra%C5%BE%C3%AD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_-_N%C3%A1dra%C5%BE%C3%AD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker-Brandeis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 1030,
+   "height": 765,
+   "caption": "תחנת רכבת, ציור של פרידל דיקר ברנדייס"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20-%20Podobizna%20mlad%C3%A9%20%C5%BEeny%20s%20krajkov%C3%BDm%20l%C3%ADmcem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_-_Podobizna_mlad%C3%A9_%C5%BEeny_s_krajkov%C3%BDm_l%C3%ADmcem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker-Brandeis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1942",
+   "width": 503,
+   "height": 731,
+   "caption": "דיוקן אישה צעירה עם צווארון תחרה, ציור של פרידל דיקר ברנדייס"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20-%20%C5%BDena%20u%20stolu.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_-_%C5%BDena_u_stolu.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker-Brandeis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 523,
+   "height": 727,
+   "caption": "אישה ליד שולחן, ציור של פרידל דיקר ברנדייס"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MAK%20H-3004%202%20Armlehnstuhl%20Atelier%20Singer-Dicker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MAK_H-3004_2_Armlehnstuhl_Atelier_Singer-Dicker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker , Franz Singer (Atelier Singer-Dicker)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1927",
+   "width": 934,
+   "height": 1400,
+   "caption": "כורסה מסטודיו זינגר ודיקר, בערך 1927"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20Comedian%20Harmonists%20ca%201928-1929.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_Comedian_Harmonists_ca_1928-1929.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedl Dicker-Brandeis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1928",
+   "width": 1611,
+   "height": 1200,
+   "caption": "כרזה של פרידל דיקר ברנדייס ללהקת קומדיאן הרמוניסטס, 1928 עד 1929"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20Passport%20Application%201%20of%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_Passport_Application_1_of_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "administration of Prague",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 753,
+   "height": 1200,
+   "caption": "בקשת הדרכון של פרידל דיקר ברנדייס בפראג, 1937, עמוד ראשון"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%20Dicker-Brandeis%20Residence%20Permit%20Application%201935%202%20of%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedl_Dicker-Brandeis_Residence_Permit_Application_1935_2_of_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "administration of Prague",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1935",
+   "width": 800,
+   "height": 1134,
+   "caption": "בקשה לרישיון שהייה של פרידל דיקר ברנדייס, 1935, עמוד שני"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wohnhausanlage%20Friedl-Dicker-Brandeis-Hof%2C%20Vienna.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wohnhausanlage_Friedl-Dicker-Brandeis-Hof,_Vienna.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Ledl",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-08-16",
+   "width": 6939,
+   "height": 4666,
+   "caption": "מבנה המגורים על שם פרידל דיקר ברנדייס בווינה"
   }
  ],
  "check": {

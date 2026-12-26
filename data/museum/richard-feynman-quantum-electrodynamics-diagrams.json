@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -204,7 +206,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -404,7 +411,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m8"
    ]
   },
   {
@@ -581,7 +590,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -684,7 +697,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -726,7 +742,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [],
@@ -1524,6 +1545,298 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamb%20Pais%20Wheeler%20Feynman%20Feshback%20and%20Schwinger%20at%20Shelter%20Island%20Conference.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lamb_Pais_Wheeler_Feynman_Feshback_and_Schwinger_at_Shelter_Island_Conference.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Credit Line: AIP Emilio Segrè Visual Archives, gift of Abraham Pais",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1947-06-02",
+   "width": 2993,
+   "height": 2398,
+   "caption": "לאמב, פייס, וילר, פיינמן, פשבך ושווינגר בכנס שלטר איילנד, 1947"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Feynman%201959.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1959.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1959",
+   "width": 1364,
+   "height": 1366,
+   "caption": "ריצ'רד פיינמן, 1959"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Feynman%201939%20MIT%20yearbook%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1939_MIT_yearbook_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1939",
+   "width": 873,
+   "height": 1280,
+   "caption": "ריצ'רד פיינמן בתמונת ספר המחזור של אם איי טי, 1939"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20P.%20Feynman%20Los%20Alamos%20ID%20badge%20photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_P._Feynman_Los_Alamos_ID_badge_photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1943",
+   "width": 1565,
+   "height": 2135,
+   "caption": "תמונת התג של ריצ'רד פיינמן במעבדת לוס אלמוס, החטיבה התאורטית"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feynman%20and%20Oppenheimer%20at%20Los%20Alamos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Feynman_and_Oppenheimer_at_Los_Alamos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1943",
+   "width": 3000,
+   "height": 2418,
+   "caption": "ריצ'רד פיינמן (במרכז) ורוברט אופנהיימר בלוס אלמוס, בפרויקט מנהטן"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Los%20Alamos%20colloquium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_colloquium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos National Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1946",
+   "width": 3000,
+   "height": 2331,
+   "caption": "הכנס על הפצצה התרמוגרעינית בלוס אלמוס, 1946, ובין המשתתפים פיינמן"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Engineering%20and%20Science%2C%20Volume%2023-5%20-%20Cover.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Engineering_and_Science,_Volume_23-5_-_Cover.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Editor Edward Hutchings, Jr. Photo Credits Cover—Graphic Arts",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1960",
+   "width": 724,
+   "height": 802,
+   "caption": "ריצ'רד פיינמן על שער כתב העת אנג'ינירינג אנד סיינס, פברואר 1960"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HD.3F.062%20%2811841902564%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HD.3F.062_(11841902564).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1962",
+   "width": 3200,
+   "height": 2559,
+   "caption": "טקס פרס לורנס, 1962, ובין המקבלים ד\"ר פיינמן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Dirac%20and%20Richard%20Feynman%20at%20Jab%C5%82onna%201962.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dirac_and_Richard_Feynman_at_Jab%C5%82onna_1962.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marek Holzman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 738,
+   "height": 937,
+   "caption": "פול דיראק וריצ'רד פיינמן בכנס על תורת היחסות ליד ורשה, 1962"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Chapline%20Jr.%20%26%20Richard%20Feynman%2C%201963.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Chapline_Jr._%26_Richard_Feynman,_1963.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George F. Chapline",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1963",
+   "width": 660,
+   "height": 882,
+   "caption": "ג'ורג' צ'פליין הבן וריצ'רד פיינמן, 1963"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Feynman%20undated.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_undated.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1986",
+   "width": 1990,
+   "height": 1599,
+   "caption": "פרופסור ריצ'רד פיינמן מהמכון הטכנולוגי של קליפורניה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Feynman%201974.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1974.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1974",
+   "width": 853,
+   "height": 1019,
+   "caption": "ריצ'רד פיינמן נואם בטקס הסיום של קאלטק, 1974"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20Feynman%201988.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1988.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1986",
+   "width": 1560,
+   "height": 2152,
+   "caption": "פרופסור ריצ'רד פיינמן מקאלטק, 1986"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RichardFeynman-PaineMansionWoods1984%20copyrightTamikoThiel%20bw.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RichardFeynman-PaineMansionWoods1984_copyrightTamikoThiel_bw.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Copyright Tamiko Thiel 1984",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1984",
+   "width": 470,
+   "height": 541,
+   "caption": "ריצ'רד פיינמן ביער בוולתהם, מסצ'וסטס, 1984"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard-Feynman-bust-NTHU-campus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard-Feynman-bust-NTHU-campus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oxir",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-03",
+   "width": 3456,
+   "height": 3456,
+   "caption": "פסל ראש של ריצ'רד פיינמן בקמפוס אוניברסיטת צ'ינג חואה בטייוואן"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20P.%20Feynman%E2%80%99s%20Grave.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_P._Feynman%E2%80%99s_Grave.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CSRedPanda",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-02-10",
+   "width": 4032,
+   "height": 3024,
+   "caption": "קברם של ריצ'רד וגוונת' פיינמן"
   }
  ],
  "check": {

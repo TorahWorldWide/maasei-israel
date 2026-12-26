@@ -1,0 +1,1689 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "osiris-gives-malmaison-to-france",
+ "deed": "איש הכספים היהודי דניאל איפלה אוזיריס קנה ב-1896 את ארמון מלמזון, ביתה של הקיסרית ז'וזפין, שיפץ אותו ונתן אותו במתנה למדינה הצרפתית.",
+ "canonical_type": "historical-figure",
+ "year": "1903",
+ "title": "איש הכספים היהודי דניאל איפלה אוזיריס קנה את ארמון מלמזון, ביתה של ז'וזפין אשת נפוליאון, ונתן אותו לצרפת",
+ "trailer": [
+  {
+   "text": "איש הכספים היהודי דניאל איפלה אוזיריס קנה ב-1896 את ארמון מלמזון, ביתה של הקיסרית ז'וזפין, אשת נפוליאון, ואחר כך נתן אותו במתנה למדינה הצרפתית.",
+   "claims": [
+    "c4",
+    "c8",
+    "c30",
+    "c33",
+    "c36",
+    "c-fix-1"
+   ]
+  },
+  {
+   "text": "לפי קרן נפוליאון, הוא הציל את הבית מהרס שהיה צפוי לו.",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "text": "לפני שנתן את הארמון הוא שיפץ את כולו.",
+   "claims": [
+    "c33"
+   ]
+  },
+  {
+   "text": "המדינה קיבלה את המתנה 42 ימים אחרי תאריך שטר המתנה.",
+   "claims": [
+    "c34",
+    "c35"
+   ]
+  },
+  {
+   "text": "בבורדו, עיר הולדתו, הוא פתח סירת מרק לעניי הנמל.",
+   "claims": [
+    "c4",
+    "c49"
+   ]
+  },
+  {
+   "text": "כשמת ב-1907 הוא השאיר למכון פסטר, לפי המכון, 36 מיליון פרנק זהב.",
+   "claims": [
+    "c67",
+    "c68"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "בורדו, 23 ביולי 1825",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "label": "קנה את מלמזון",
+   "value": "1896",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "label": "שטר המתנה",
+   "value": "14 בדצמבר 1903",
+   "claims": [
+    "c34"
+   ]
+  },
+  {
+   "label": "המדינה קיבלה את המתנה",
+   "value": "25 בינואר 1904",
+   "claims": [
+    "c35"
+   ]
+  },
+  {
+   "label": "העיזבון למכון פסטר",
+   "value": "36 מיליון פרנק זהב, לפי המכון",
+   "claims": [
+    "c68"
+   ]
+  },
+  {
+   "label": "קבור",
+   "value": "בית הקברות מונמארטר",
+   "claims": [
+    "c76"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "הילד מבורדו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "דניאל איפלה, שנודע בשם אוזיריס, נולד בבורדו ב-23 ביולי 1825.",
+      "claims": [
+       "c1",
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "מכון פסטר כותב שהוא בא ממשפחה יהודית ותיקה בעיר.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה יודאיקה מציינת שזו הייתה משפחה ספרדית.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "כתבה מ-2022 מתארת אותה כמשפחה צנועה.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "איפלה עבר לפריז צעיר למדי.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "התחלתו הייתה צנועה, ומכון פסטר כותב שהוא התגלה כאיש כספים מוכשר מאוד.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "הוא השתתף בעסקים הגדולים של הקיסרות השנייה וצבר בהם הון עצום.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "לפי הכתבה מ-2022, הוא התעשר בבורסה.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "תחת השם הבדוי אוזיריס הוא הקדיש את הונו לנדבנות.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "החוקר דומיניק ז'ראסה כותב שאוזיריס נולד בלי ירושה ומת בלי יורש.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "לדבריו, אוזיריס דאג להעביר את שמו הלאה דרך מפעליו.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "ז'ראסה מזכיר גם ערכים הומניסטיים בהשראת היהדות ואהבה לצרפת.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "הבית של ז'וזפין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ז'וזפין, אשת נפוליאון, רכשה את ארמון מלמזון ב-1799.",
+      "claims": [
+       "c13",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "ב-1800 עיצבו האדריכלים פרסייה ופונטן את כולו מחדש בסגנון העת העתיקה.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "בשנים 1800 עד 1802 היה הארמון, יחד עם ארמון הטווילרי, מושב ממשלת צרפת.",
+      "claims": [
+       "c13",
+       "c15"
+      ]
+     },
+     {
+      "text": "אחרי גירושיה ב-1809 פרשה ז'וזפין למלמזון לתמיד.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "היא מתה שם ב-29 במאי 1814.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "כשחזר נפוליאון מהאי אלבה הוא בא למלמזון כעולה לרגל, וממש לפני הגלייתו לסנט הלנה שהה שם כמה ימים.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אלכסנדר הראשון, שליט רוסיה, שילם 940,000 פרנק, סכום עצום לאותם ימים, על ציורים ממלמזון שהיו פעם של הנסיך הבוחר מהסן קאסל.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "הנסיך אז'ן, בנה של ז'וזפין, לקח איתו יצירות רבות למינכן.",
+      "claims": [
+       "c19",
+       "c20"
+      ]
+     },
+     {
+      "text": "ב-24 במרץ 1819 נערכה במלמזון מכירה נוספת.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "מיד ליד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "עד 1827 היה הבית בידי ז'וזפין, בנה אז'ן ואלמנתו.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "אחריהם החזיק בו יונאס הגרמן, עד 1842.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "מ-1842 עד 1861 הוא היה שייך למריה כריסטינה, העוצרת של ספרד ואחר כך המלכה האלמנה.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "הבעלים הבא היה הקיסר נפוליאון השלישי, מ-1861 עד 1870.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "ב-1861 הוא הקים שם את המוזיאון הראשון של תקופת הקונסולט והקיסרות, שנסגר ב-1870.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "עלון עיריית רואיי מלמזון מספר שהפרוסים גרמו נזקים רבים בתוך הארמון.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "מ-1870 עד 1877 היה הבית בידי המדינה הצרפתית.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "בין 1877 ל-1896 הוא עבר בין שלוש משפחות, גוטייה, קרפינה מאהו וד'אלבופרה.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "האחוזה עצמה פוצלה במידה ניכרת.",
+      "claims": [
+       "c29"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "אוזיריס קונה את מלמזון",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1896 קנה אוזיריס את הבית.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "קרן נפוליאון כותבת שבאותה שנה הוא הציל את הארמון מהרס שהיה צפוי לו.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "גם אמורי לפבור אמר בריאיון לעלון העירייה שהבית ניצל מחורבן הודות לאוזיריס.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "אוזיריס שיפץ את הארמון כולו.",
+      "claims": [
+       "c33"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "42 ימים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "שטר המתנה למדינה הצרפתית נושא את התאריך 14 בדצמבר 1903.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "המדינה קיבלה את המתנה ב-25 בינואר 1904.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "בין שני התאריכים עברו 42 ימים.",
+      "claims": [
+       "c34",
+       "c35"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה היהודית רושמת את המתנה בשנת 1903, ומכון פסטר בשנת 1904.",
+      "claims": [
+       "c36",
+       "c33"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי קרן נפוליאון, אוזיריס נתן למדינה את הארמון יחד עם האחוזה.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "הבית נמסר משופץ, כדי שיהיה למוזיאון לאומי.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "המוזיאון נפתח",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "המקורות נותנים שתי שנים לפתיחת המוזיאון אחרי המתנה, 1905 ו-1906.",
+      "claims": [
+       "c38",
+       "c39"
+      ]
+     },
+     {
+      "text": "ונסן אדו, אוצר במוזיאון מלמזון, קורא למתנה של אוזיריס יוצאת דופן.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "הראשון ברשימת מנהלי המוזיאון הוא פאלו דה לה באריר, מ-1905 עד 1907.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "ב-1913 הציבה הקיסרית אז'ני במלמזון מאוזוליאום לזכר בנה.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "עיתון ניו זילנדי תיאר ב-1914 את חדר השינה של ז'וזפין, שלם, עם הספה, האמבט ושולחן הטואלט שלה.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "המבקרים נכנסים דרך ורנדה בצורת אוהל צבאי.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "גם חדר המועצה עוצב כך שייראה כמו אוהל צבאי.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "בספרייה נשמר העיטור המקורי.",
+      "claims": [
+       "c45"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "תערוכה על תורמי המוזיאון, שעליה נכתב ב-2024, פתחה את הסיפור ב-1903, השנה שבה נתן אוזיריס את הארמון למדינה.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "היא הציגה פריטים מרכזיים של 700 תורמים שהשתתפו ביצירת האוספים ובפיתוחם.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "סירת מרק ובתי כנסת",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בבורדו פתח אוזיריס סירת מרק לעניי הנמל.",
+      "claims": [
+       "c48",
+       "c49"
+      ]
+     },
+     {
+      "text": "הוא נתן לעיר הולדתו גם ברזיות ציבוריות.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא סייע בבניית כמה בתי כנסת, בין השאר בפריז, בנאנסי, בארקשון ובתוניס.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "במקום שבו עומד בית הכנסת ברחוב ביפו בפריז היה מ-1857 אולם ריקודים עם קשתות מאוריות.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "בית הכנסת נבנה ברחוב הזה בזכות מאמציו של אוזיריס, ונחנך ב-3 בספטמבר 1877.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בארקשון, שם היה בית הקיץ שלו, הוא בנה בית כנסת נוסף.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "שטחו 78 מטרים רבועים, והוא נבנה בלי שום אישור מראש.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "לפי הכתבה מ-2022, הוא נבנה לחתונת אחייניתו עם הבנקאי סיגיסמון ברדאק, ב-21 בדצמבר 1879.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "אותה כתבה מספרת שהוא היה בסכסוך עם הקונסיסטוריה של בורדו בעניין אחוזת הקבר שלו.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "פסלים, שדה קרב ופרסים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לעיר נאנסי נתן אוזיריס פסל של ז'אן ד'ארק מאת פרמייה.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "העיר העניקה לו בתמורה אזרחות כבוד.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "שווייץ קיבלה ממנו פסל של וילהלם טל, שהוצב בלוזאן.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "ההקדשה מודה לשווייץ על האירוח שנתנה לצבא הצרפתי ב-1870.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "הוא גם הזמין העתק ברונזה של פסל משה הענק של מיכלאנג'לו.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אוזיריס קנה את החלק של שדה הקרב בווטרלו שבו נפלו אחרוני הגרנדירים של המשמר הישן.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה יודאיקה, גם חלק משדה ווטרלו ניתן במתנה לעם הצרפתי.",
+      "claims": [
+       "c63"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא ייסד פרס של 100,000 פרנק, שנועד להינתן אחת לשלוש שנים בידי מכון צרפת.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "הפרס ניתן לראשונה ב-1903, לדוקטור רו ממכון פסטר.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "פרס אחר שלו התחלק בין מארי קירי, שקיבלה 60,000 פרנק על גילוי הרדיום, לבין ברנלי, שקיבל 40,000 פרנק על תרומתו לטלגרפיה האלחוטית.",
+      "claims": [
+       "c66"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הצוואה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אוזיריס מת ב-1907.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "לפי מכון פסטר, נכון ל-2018, העיזבון שלו היה הגדול ביותר שקיבל המכון אי פעם.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "המכון מעמיד אותו על 36 מיליון פרנק זהב.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "בצוואתו כתב אוזיריס שתמיד רצה מאוד לקדם תגליות מדעיות שיוכלו להקל על סבלם של אחרים.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "אמיל לובה, נשיא צרפת לשעבר, היה אחד ממוציאי הצוואה לפועל.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "הכסף אפשר למכון פסטר לקנות קרקעות חדשות ברחוב דיטו.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "גם מכון הרדיום הוקם הודות לעיזבון הזה.",
+      "claims": [
+       "c72"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בצוואה הוא ביקש גם שיוקם ליד ארמון מלמזון בניין לכמה מיצירות האמנות שרכש במשך חייו.",
+      "claims": [
+       "c73",
+       "c74"
+      ]
+     },
+     {
+      "text": "מכון פסטר כותב שמוזיאון אוזיריס נפתח לבסוף רק במאי 2011.",
+      "claims": [
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אוזיריס קבור בבית הקברות מונמארטר.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "ב-27 ביוני 2018 נחנכה בפריז כיכר על שמו.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי נפתח המוזיאון במלמזון אחרי המתנה?",
+   "versions": [
+    {
+     "says": "דף האתר של קרן נפוליאון על המוזיאון אומר שהוא נפתח מחדש ב-1906.",
+     "claims": [
+      "c38"
+     ]
+    },
+    {
+     "says": "ונסן אדו, אוצר במוזיאון, כותב שהוא נפתח ב-1905.",
+     "claims": [
+      "c39"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "כמה בתי כנסת מימן אוזיריס?",
+   "versions": [
+    {
+     "says": "דומיניק ז'ראסה כותב על שבעה.",
+     "claims": [
+      "c78"
+     ]
+    },
+    {
+     "says": "הצגת הספר עליו באתר קרן נפוליאון מונה כשמונה, מפריז עד תוניס.",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "מה עלה בגורל אוסף האמנות שלו?",
+   "versions": [
+    {
+     "says": "קרן נפוליאון כותבת, בידיעה על ביתן אוזיריס במלמזון, שהוא תרם את אוסף האמנות הפרטי שלו, ציורים, רישומים וחפצי אמנות.",
+     "claims": [
+      "c80",
+      "c81"
+     ]
+    },
+    {
+     "says": "מכון פסטר כותב שהוא ביקש בצוואתו בניין ליד הארמון, לכמה מהיצירות שרכש.",
+     "claims": [
+      "c73",
+      "c74"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה יודאיקה כותבת שהוא הוריש את האוסף ללובר.",
+     "claims": [
+      "c82"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "האם ביתן אוזיריס נפתח ב-2011 או נפתח מחדש?",
+   "versions": [
+    {
+     "says": "מכון פסטר כותב שמוזיאון אוזיריס נפתח רק במאי 2011.",
+     "claims": [
+      "c75"
+     ]
+    },
+    {
+     "says": "קרן נפוליאון הודיעה שהביתן ייפתח מחדש לביקורים ב-4 במאי 2011.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "באיזו שנה נולד?",
+   "versions": [
+    {
+     "says": "האנציקלופדיה היהודית כותבת 23 ביולי 1825, ומכון פסטר כותב 1825.",
+     "claims": [
+      "c1",
+      "c4"
+     ]
+    },
+    {
+     "says": "רישום של דיוקנו במאגר משרד התרבות הצרפתי נותן 1824.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "באיזו שנה מת?",
+   "versions": [
+    {
+     "says": "מכון פסטר, שקיבל את העיזבון, כותב 1907.",
+     "claims": [
+      "c7",
+      "c67"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה יודאיקה כותבת 1908.",
+     "claims": [
+      "c-fix-2"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "המקורות שקראנו לא אומרים למה בחר בשם אוזיריס.",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "text": "לא מצאנו כמה שילם על מלמזון ב-1896.",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "text": "לא מצאנו כמה עלה השיפוץ ומי היה האדריכל.",
+   "claims": [
+    "c33"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "הוא נולד בבורדו ב-23 ביולי 1825.",
+   "source": "src1",
+   "quote": "French philanthropist and art patron; born at Bordeaux July 23, 1825.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "כתבה מ-2022 נותנת אותו תאריך לידה, 23 ביולי 1825.",
+   "source": "src2",
+   "quote": "est né à Bordeaux, le 23 juillet 1825.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "תחת השם הבדוי אוזיריס הקדיש את הונו לנדבנות.",
+   "source": "src3",
+   "quote": "Sous le pseudonyme romanesque d’Osiris, il consacre sa fortune au mécénat",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אוזיריס נולד בבורדו ב-1825 למשפחה יהודית ותיקה בעיר.",
+   "source": "src3",
+   "quote": "Il était né à Bordeaux en 1825 d’une vieille famille juive bordelaise",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "הוא היה בן למשפחה ספרדית מבורדו.",
+   "source": "src4",
+   "quote": "member of a Sephardi family of Bordeaux.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "הוא בא ממשפחה צנועה.",
+   "source": "src2",
+   "quote": "issu d'une modeste famille originaire",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "הוא עבר לפריז צעיר למדי.",
+   "source": "src3",
+   "quote": "Daniel Iffla (1825-1907) s’installe à Paris assez jeune.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "אחרי התחלה צנועה התגלה כאיש כספים מוכשר מאוד.",
+   "source": "src3",
+   "quote": "Après des débuts modestes, il se révèle un financier de grand talent.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הוא השתתף בעסקים הגדולים של הקיסרות השנייה וצבר הון עצום.",
+   "source": "src3",
+   "quote": "Il participe à toutes les grandes affaires du Second Empire et y amasse une immense fortune.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא התעשר בבורסה.",
+   "source": "src2",
+   "quote": "Ayant fait fortune dans la bourse",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "ז'ראסה: נולד בלי ירושה, מת בלי יורש ודאג להעביר את שמו דרך מפעליו.",
+   "source": "src5",
+   "quote": "Born without inheritance and dead without heir he took care to pass on his name through his works",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ז'ראסה מזכיר ערכים הומניסטיים בהשראת היהדות ואהבה לצרפת.",
+   "source": "src5",
+   "quote": "his humanistic values inspired by Judaism and his love for France.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ז'וזפין רכשה את מלמזון ב-1799, והוא היה עם הטווילרי מושב הממשלה.",
+   "source": "src6",
+   "quote": "Acquis en 1799 par Joséphine, le château de Malmaison fut, avec les Tuileries, le siège du gouvernement français",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "פרסייה ופונטן עיצבו את הארמון מחדש ב-1800.",
+   "source": "src6",
+   "quote": "Entièrement redécoré à l'antique par les architectes Percier et Fontaine en 1800.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "הארמון היה מושב הממשלה מ-1800 עד 1802.",
+   "source": "src7",
+   "quote": "the French government's headquarters from 1800 to 1802",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "ז'וזפין פרשה לשם אחרי גירושיה ב-1809 ומתה שם ב-29 במאי 1814.",
+   "source": "src6",
+   "quote": "Elle s'y retira définitivement après son divorce en 1809 et y mourut le 29 mai 1814.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "נפוליאון בא למלמזון כעולה לרגל אחרי שובו מאלבה, ושהה שם כמה ימים ממש לפני הגלייתו לסנט הלנה.",
+   "source": "src6",
+   "quote": "Napoléon se rendit en pèlerinage à Malmaison au retour de l'Ile d'Elbe et y demeura quelques jours juste avant l'exil à Sainte-Hélène.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "אלכסנדר הראשון שילם 940,000 פרנק על ציורים ממלמזון.",
+   "source": "src8",
+   "quote": "Alexander I of Russia paid what for those times was the enormous sum of 940,000 francs for the paintings at Malmaison",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "אז'ן לקח יצירות רבות למינכן.",
+   "source": "src8",
+   "quote": "Eugène took many works with him to Munich",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "ז'וזפין, בנה אז'ן ואלמנתו החזיקו בבית עד 1827.",
+   "source": "src9",
+   "quote": "l'impératrice Joséphine, son fils le prince Eugène et sa veuve ( 1799-1827)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "מכירה נוספת נערכה במלמזון ב-24 במרץ 1819.",
+   "source": "src8",
+   "quote": "A further sale, the catalogue of which may be seen in the British Museum, took place at Malmaison on 24 March 1819.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "יונאס הגרמן החזיק בבית מ-1827 עד 1842.",
+   "source": "src9",
+   "quote": "Jonas Hagerman ( société puis personnel) ( 1827-1842)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "מריה כריסטינה מספרד החזיקה בבית מ-1842 עד 1861.",
+   "source": "src9",
+   "quote": "la reine régente puis reine douairière d'Espagne, Marie-Christine- Fernande de Bourbon-Siciles ( 1842-1861)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "נפוליאון השלישי החזיק בבית מ-1861 עד 1870.",
+   "source": "src9",
+   "quote": "l'empereur Napoléon III ( 1861-1870)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "נפוליאון השלישי הקים במקום מוזיאון ב-1861, והוא נסגר ב-1870.",
+   "source": "src6",
+   "quote": "En 1861, Napoléon III y installa le premier musée du Consulat et de l'Empire qui ferma en 1870.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "הפרוסים גרמו נזקים רבים בתוך הארמון.",
+   "source": "src10",
+   "quote": "les Prussiens causent de nombreux dégâts à l'intérieur du château.",
+   "locator": "section on the first battle of Buzenval, 1870",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "המדינה הצרפתית החזיקה בבית מ-1870 עד 1877.",
+   "source": "src9",
+   "quote": "l'état français ( 1870-1877)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "שלוש משפחות החזיקו בבית בין 1877 ל-1896.",
+   "source": "src9",
+   "quote": "3 familles différentes : Gautier / Crépinet-Maheu/ les d'Albuféra ( 1877-1896)",
+   "locator": "page 2, list of owners",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "האחוזה חולקה במידה ניכרת.",
+   "source": "src6",
+   "quote": "Après maintes vicissitudes et en dépit d'un important morcellement du domaine, le château fut légué à l'État en 1904",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "אוזיריס קנה את הבית ב-1896.",
+   "source": "src9",
+   "quote": "date de la donation à l'état français par Daniel Iffla dit Osiris, acquéreur de la demeure en 1896",
+   "locator": "page 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "קרן נפוליאון: הוא הציל את הארמון מהרס צפוי ב-1896 ונתן אותו עם האחוזה למדינה ב-1903.",
+   "source": "src11",
+   "quote": "qui sauva d'une destruction probable, en 1896, le château de Malmaison avant de l'offrir, avec le domaine, à l'Etat en 1903.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "הבית ניצל מחורבן הודות לאוזיריס, שנתן אותו למדינה.",
+   "source": "src10",
+   "quote": "préservé de la ruine grâce à l'entremise d'Osiris, qui en fit don à l'État.",
+   "locator": "page 10, interview with Amaury Lefébure",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "הוא שיפץ את הארמון כולו ונתן אותו למדינה ב-1904.",
+   "source": "src3",
+   "quote": "il rachète le château de la Malmaison et après l’avoir entièrement restauré, en fait don à l’État en 1904",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "שטר המתנה מתוארך ל-14 בדצמבר 1903.",
+   "source": "src9",
+   "quote": "depuis les 14 décembre 1903, date de la donation à l'état français par Daniel Iffla dit Osiris",
+   "locator": "page 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "המדינה קיבלה את המתנה ב-25 בינואר 1904.",
+   "source": "src9",
+   "quote": "25 janvier 1904, date de l'acceptation de cette donation par l'état.",
+   "locator": "page 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "האנציקלופדיה היהודית: ב-1903 נתן למדינה את מלמזון, ביתה של הקיסרית ז'וזפין.",
+   "source": "src1",
+   "quote": "In 1903 he presented to the state the famous château of Malmaison, the residence of the empress Josephine.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "הארמון ניתן משופץ כדי להיות מוזיאון לאומי.",
+   "source": "src12",
+   "quote": "offrir à l’Etat le château de Malmaison restauré (en 1904, pour en faire un musée national)",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "המוזיאון נפתח מחדש ב-1906.",
+   "source": "src7",
+   "quote": "the museum re-opened in 1906.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "ונסן אדו: המוזיאון נפתח ב-1905 אחרי המתנה יוצאת הדופן של אוזיריס.",
+   "source": "src13",
+   "quote": "ouvert en 1905 après l'extraordinaire don du château par le mécène bordelais Daniel Iffla-Osiris",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "המנהל הראשון ברשימה הוא פאלו דה לה באריר, 1905 עד 1907.",
+   "source": "src9",
+   "quote": "Pallu de La Barrière (1905-1907), Ajalbert (1907-1917), Bourguignon (1917-1947)",
+   "locator": "page 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "הקיסרית אז'ני הציבה ב-1913 מאוזוליאום לזכר בנה.",
+   "source": "src13",
+   "quote": "Impératrice Eugénie, donatrice-pionnière, en y installant en 1913 le mausolée à la mémoire de son fils",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "עיתון מ-1914 תיאר את חדר השינה של ז'וזפין.",
+   "source": "src14",
+   "quote": "Here is Josephine's bedroom, all complete, her em.pire couch, her bath, her toilet table",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "המבקרים נכנסים דרך מרפסת בצורת אוהל צבאי.",
+   "source": "src6",
+   "quote": "Le visiteur est accueilli dans une véranda en forme de tente militaire s'ouvrant sur le vestibule d'honneur.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "חדר המועצה נראה כמו אוהל צבאי.",
+   "source": "src7",
+   "quote": "is made to look like a military tent",
+   "locator": "visit description, council room",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "העיטור המקורי של הספרייה נשמר.",
+   "source": "src7",
+   "quote": "whose magnificent original decoration has been preserved",
+   "locator": "visit description, library",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "התערוכה על התורמים מתחילה ב-1903, במתנה של אוזיריס.",
+   "source": "src15",
+   "quote": "Ledit portrait débute en 1903, date à laquelle le château a été donné à l'État par Daniel Iffla-Osiris",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "התערוכה הציגה פריטים מרכזיים של 700 תורמים.",
+   "source": "src15",
+   "quote": "les principales pièces des 700 donateurs participant à la création et au développement des collections du musée",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "הוא פתח סירת מרק בבורדו.",
+   "source": "src3",
+   "quote": "Bien avant les « Restos du cœur », il ouvre un « bateau-soupe » à Bordeaux.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "סירת המרק נועדה לעניי נמל בורדו.",
+   "source": "src12",
+   "quote": "ouvrir pour les déshérités du port de Bordeaux un « bateau-soupe »",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הוא נתן לבורדו ברזיות ציבוריות.",
+   "source": "src1",
+   "quote": "He presented his native city with public fountains,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "הוא סייע בבניית בתי כנסת בפריז, בנאנסי, בארקשון ובתוניס.",
+   "source": "src3",
+   "quote": "Il contribue aussi à la construction de plusieurs synagogues notamment à Paris, Nancy, Arcachon et Tunis.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "במקום היה מ-1857 אולם ריקודים עם קשתות מאוריות.",
+   "source": "src16",
+   "quote": "Ici s'élevait depuis 1857 une salle de danse ornée d'arcades mauresques et de mosaïques orientalisantes.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "בית הכנסת ברחוב ביפו נבנה בזכותו ונחנך ב-3 בספטמבר 1877.",
+   "source": "src1",
+   "quote": "Owing to Osiris' efforts a synagogue was built in the Rue Buffault in Paris, which was dedicated Sept. 3, 1877,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הוא בנה בית כנסת בארקשון, שם היה בית הקיץ שלו.",
+   "source": "src1",
+   "quote": "at Arcachon in the Gironde, where his summer residence is, he built a magnificent synagogue.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "בית הכנסת בארקשון, 78 מטרים רבועים, נבנה בלי אישור מראש.",
+   "source": "src2",
+   "quote": "Cette petite synagogue de 78 m2, construite sans aucune autorisation préalable",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "בית הכנסת נבנה לחתונת אחייניתו עם סיגיסמון ברדאק ב-21 בדצמבר 1879.",
+   "source": "src2",
+   "quote": "pour le mariage de sa nièce le 21 décembre 1879 avec le banquier Sigismond Bardac",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "הוא היה בסכסוך עם הקונסיסטוריה של בורדו בעניין אחוזת הקבר שלו.",
+   "source": "src2",
+   "quote": "était en conflit avec le Consistoire de Bordeaux à propos de son caveau",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הוא נתן לנאנסי פסל של ז'אן ד'ארק וקיבל אזרחות כבוד.",
+   "source": "src1",
+   "quote": "He erected a statue of Joan of Arc (by Frémiet) at Nancy, which in return bestowed on him the freedom of the city;",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הוא נתן לשווייץ פסל של וילהלם טל, שהוצב בלוזאן.",
+   "source": "src1",
+   "quote": "while Switzerland received from him a statue of William Tell, set up at Lausanne,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ההקדשה מודה לשווייץ על אירוח הצבא הצרפתי ב-1870.",
+   "source": "src1",
+   "quote": "A la Suisse, en reconnaissance de l'hospitalité donnée à l'armée française 1870.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "הוא הזמין העתק ברונזה של פסל משה של מיכלאנג'לו.",
+   "source": "src1",
+   "quote": "Osiris has had reproduced in bronze the colossal statue of \"Moses\" by Michelangelo;",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "הוא קנה את החלק בשדה ווטרלו שבו נפלו אחרוני הגרנדירים של המשמר הישן.",
+   "source": "src1",
+   "quote": "He has also purchased that part of the field of Waterloo where the last grenadiers of the Old Guard fell,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "האנציקלופדיה יודאיקה: הוא נתן לעם הצרפתי את מלמזון וחלק משדה ווטרלו.",
+   "source": "src4",
+   "quote": "He bought La Malmaison and part of the field of Waterloo and gave them to the French nation.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "הוא ייסד פרס של 100,000 פרנק, אחת לשלוש שנים.",
+   "source": "src1",
+   "quote": "A third prize of 100,000 francs, to be awarded triennially by the Institut de France",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "הפרס ניתן לראשונה ב-1903 לדוקטור רו.",
+   "source": "src1",
+   "quote": "was awarded for the first time in 1903, the recipient being Dr. Roux, of the Pasteur Institute.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "פרס נוסף התחלק בין מארי קירי לברנלי.",
+   "source": "src1",
+   "quote": "which was divided four years later between Mme. Curie (60,000 francs), for her discovery of radium, ... and M. Branly (40,000 francs), for his contributions to wireless telegraphy.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "הוא מת ב-1907 והשאיר למכון פסטר את העיזבון הגדול בתולדותיו.",
+   "source": "src3",
+   "quote": "En 1907, à son décès, il est à l’origine du legs le plus important jamais reçu par l’Institut Pasteur.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "העיזבון היה 36 מיליון פרנק זהב.",
+   "source": "src3",
+   "quote": "le plus important jamais reçu par l’Institut Pasteur puisqu’il représente 36 millions de francs-or,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "בצוואתו כתב על רצונו לקדם תגליות מדעיות שיקלו על סבלם של אחרים.",
+   "source": "src17",
+   "quote": "I have always had a keen desire to promote scientific discoveries that might help alleviate the suffering of others.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "הנשיא לשעבר אמיל לובה היה ממוציאי הצוואה לפועל.",
+   "source": "src3",
+   "quote": "sous la responsabilité des exécuteurs testamentaires, dont Émile Loubet, ancien Président de la République.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "העיזבון אפשר למכון פסטר לקנות קרקעות ברחוב דיטו.",
+   "source": "src3",
+   "quote": "Cet apport permet à l’Institut Pasteur l’acquisition de nouveaux terrains rue Dutot",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "מכון הרדיום הוקם הודות לעיזבון.",
+   "source": "src3",
+   "quote": "C’est aussi grâce à ce legs qu’est créé l’Institut du Radium.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "בצוואתו ביקש בניין ליד הארמון.",
+   "source": "src3",
+   "quote": "en demandant dans son testament que soit édifié à proximité du château un bâtiment",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "הבניין נועד לכמה מיצירות האמנות שרכש.",
+   "source": "src3",
+   "quote": "où seraient rassemblées un certain nombre des œuvres d’art acquises au long de sa vie.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "מכון פסטר: מוזיאון אוזיריס נפתח רק במאי 2011.",
+   "source": "src3",
+   "quote": "Le Musée Osiris n’ouvrira finalement qu’en… mai 2011.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "הוא קבור בבית הקברות מונמארטר.",
+   "source": "src3",
+   "quote": "Tombe de Daniel Iffla dit \"Osiris\" au cimetière de Montmartre.",
+   "locator": "photo caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "כיכר על שמו נחנכה בפריז ב-27 ביוני 2018.",
+   "source": "src3",
+   "quote": "La place Daniel Iffla-Osiris a été inaugurée, le 27 juin 2018, à Paris,",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "ז'ראסה: הוא הציל את מלמזון ובנה שבעה בתי כנסת.",
+   "source": "src5",
+   "quote": "saved Malmaison Castle, had seven synagogues and many monuments built.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "הצגת הספר מונה כשמונה בתי כנסת.",
+   "source": "src12",
+   "quote": "financer une huitaine de synagogues, de Paris à Tunis",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "קרן נפוליאון: הוא תרם את אוסף האמנות הפרטי שלו.",
+   "source": "src11",
+   "quote": "il fit don de sa collection personnelle d'oeuvres d'art (peintures, dessins, objets d'art)",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "ביתן אוזיריס עמד להיפתח מחדש ב-4 במאי 2011.",
+   "source": "src11",
+   "quote": "Le 4 mai 2011, sera rouvert à la visite le pavillon Osiris à la Malmaison",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "האנציקלופדיה יודאיקה: הוא הוריש את אוסף האמנות ללובר.",
+   "source": "src4",
+   "quote": "bequeathed his valuable art collection to the Louvre.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "רישום הדיוקן במאגר משרד התרבות נותן שנת לידה 1824.",
+   "source": "src18",
+   "quote": "Daniel Iffla, dit Osiris (1824-1907)",
+   "locator": "title, author, date and dimensions fields",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ז'וזפין הייתה אשתו של נפוליאון. הם נישאו ב-9 במרץ 1796.",
+   "source": "src-fix-1",
+   "quote": "They were married in a civil ceremony on 9 March, 1796; Napoleon arrived two hours late.",
+   "locator": "main text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "האנציקלופדיה יודאיקה נותנת את שנות חייו 1825 עד 1908.",
+   "source": "src4",
+   "quote": "OSIRIS, DANIEL ILLFA (1825–1908)",
+   "locator": "heading of the entry",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "האנציקלופדיה היהודית, הערך אוזיריס, דניאל",
+   "url": "https://www.jewishencyclopedia.com/articles/11786",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src2",
+   "label": "בית הכנסת של ארקשון, כתבת עיתון מ-28 באפריל 2022",
+   "url": "https://synagogue-arcachon.com/wp-content/uploads/2024/04/actuj280422.pdf",
+   "kind": "news",
+   "date": "2022-04-28"
+  },
+  {
+   "id": "src3",
+   "label": "מכון פסטר, דניאל איפלה אוזיריס, הנדבן הגדול של המאה ה-19 ושל מכון פסטר (בצרפתית)",
+   "url": "https://www.pasteur.fr/fr/journal-recherche/actualites/daniel-iffla-osiris-plus-grand-mecene-du-xixe-siecle-institut-pasteur",
+   "kind": "official",
+   "date": "2018-07-02"
+  },
+  {
+   "id": "src4",
+   "label": "הספרייה היהודית הווירטואלית, הערך אוזיריס מתוך אנציקלופדיה יודאיקה",
+   "url": "https://www.jewishvirtuallibrary.org/osiris-daniel-illfa",
+   "kind": "encyclopedia",
+   "date": "2007"
+  },
+  {
+   "id": "src5",
+   "label": "הכנס הבינלאומי לגנאלוגיה יהודית, פריז 2012, תקציר הרצאה של דומיניק ז'ראסה",
+   "url": "https://www.iajgs.org/conferencearchive/2012Paris/events/daniel-iffla-osiris-patronage-as-transmission-of-the-name.html",
+   "kind": "academic",
+   "date": "2012-07-15"
+  },
+  {
+   "id": "src6",
+   "label": "קרן נפוליאון, המוזיאון הלאומי של ארמון מלמזון (בצרפתית)",
+   "url": "https://www.napoleon.org/magazine/lieux/musee-national-du-chateau-de-malmaison/",
+   "kind": "academic"
+  },
+  {
+   "id": "src7",
+   "label": "קרן נפוליאון, המוזיאון הלאומי של ארמון מלמזון (באנגלית)",
+   "url": "https://www.napoleon.org/en/magazine/places/national-museum-of-the-chateau-de-malmaison/",
+   "kind": "academic"
+  },
+  {
+   "id": "src8",
+   "label": "ארנסט ג'ון נפטון, הקיסרית ז'וזפין, פרק 19, הוצאת אוניברסיטת הרווארד",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Josephine/KNAEJO/19*.html",
+   "kind": "academic",
+   "date": "1963"
+  },
+  {
+   "id": "src9",
+   "label": "משרד התרבות הצרפתי, אליזבת קוד, ארכיוני ארמון מלמזון",
+   "url": "https://www.culture.gouv.fr/Media/Medias-creation-rapide/recmn_20121025_caude.pdf",
+   "kind": "academic",
+   "date": "2013-07"
+  },
+  {
+   "id": "src10",
+   "label": "עיריית רואיי מלמזון, גיליון מיוחד של עלון העירייה, תולדות רואיי",
+   "url": "https://www.villederueil.fr/sites/default/files/media/files/RueilInfo_HS1902.pdf",
+   "kind": "official",
+   "date": "2019-02"
+  },
+  {
+   "id": "src11",
+   "label": "קרן נפוליאון, ידיעה: פתיחה מחדש קרובה של ביתן אוזיריס במלמזון",
+   "url": "https://www.napoleon.org/magazine/revues-de-presse/actualite-musee-reouverture-prochaine-du-pavillon-osiris-a-malmaison/",
+   "kind": "news",
+   "date": "2011-04"
+  },
+  {
+   "id": "src12",
+   "label": "קרן נפוליאון, הצגת הספר של דומיניק ז'ראסה: אוזיריס, נדבן יהודי, לאומי צרפתי",
+   "url": "https://www.napoleon.org/magazine/livres/osiris-mecene-juif-nationaliste-francais-daniel-iffla-1825-1907/",
+   "kind": "academic"
+  },
+  {
+   "id": "src13",
+   "label": "קרן נפוליאון, ונסן אדו, המתנות והתרומות למוזיאון מלמזון",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/articles/une-chronique-de-vincent-hadot-les-dons-et-donations-au-musee-de-malmaison-revelent-une-histoire-sensible-du-musee-a-travers-lapport-de-la-generosite-privee",
+   "kind": "museum",
+   "date": "2024-06"
+  },
+  {
+   "id": "src14",
+   "label": "העיתון טאראנאקי דיילי ניוז, 1914, במאגר העיתונות של הספרייה הלאומית של ניו זילנד",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/TDN19140915.2.35",
+   "kind": "news",
+   "date": "1914-09-15"
+  },
+  {
+   "id": "src15",
+   "label": "אקטו ז'ורידיק, מחווה לתורמים בתערוכת ארמון מלמזון",
+   "url": "https://www.actu-juridique.fr/culture/un-hommage-aux-donateurs-via-lexposition-du-chateau-de-malmaison/",
+   "kind": "news",
+   "date": "2024-06-25"
+  },
+  {
+   "id": "src16",
+   "label": "מאגר השלטים ההיסטוריים, שלט ברחוב ביפו בפריז",
+   "url": "https://www.hmdb.org/m.asp?m=240281",
+   "kind": "other",
+   "date": "2024-02-01"
+  },
+  {
+   "id": "src17",
+   "label": "מכון פסטר, דניאל איפלה אוזיריס, נדבן גדול במאה ה-19 (באנגלית)",
+   "url": "https://www.pasteur.fr/en/research-journal/news/daniel-iffla-osiris-great-19th-century-philanthropist-and-institut-pasteur-s-most-generous-donor?language=fr",
+   "kind": "official"
+  },
+  {
+   "id": "src18",
+   "label": "משרד התרבות הצרפתי, מאגר ז'וקונד, רישום הדיוקן דניאל איפלה, המכונה אוזיריס",
+   "url": "https://pop.culture.gouv.fr/notice/joconde/50160000055",
+   "kind": "museum",
+   "date": "2026-02-23"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "קרן נפוליאון, ביוגרפיה של ז'וזפין (באנגלית)",
+   "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/josephine-marie-joseph-rose-de-tascher-de-la-pagerie/",
+   "kind": "academic"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 85,
+   "w1_fixed": 4
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 4,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "osiris-gives-malmaison-to-france",
+  "lead_id": "L0389",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Il était né à Bordeaux en 1825 d’une vieille famille juive bordelaise",
+   "url": "https://www.pasteur.fr/fr/journal-recherche/actualites/daniel-iffla-osiris-plus-grand-mecene-du-xixe-siecle-institut-pasteur"
+  }
+ }
+}

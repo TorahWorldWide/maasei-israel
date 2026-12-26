@@ -1,0 +1,1682 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "weizac-weizmann-institute-first-computer",
+ "deed": "צוות של מכון ויצמן ברחובות, בחזונו המדעי של חיים לייב פקריס ובהובלתו ההנדסית של ג'רלד אסטרין, בנה בשנים 1954-1955 את ויצאק, המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון.",
+ "canonical_type": "team-invention",
+ "year": "1955",
+ "title": "מכון ויצמן בנה את ויצאק, המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון",
+ "trailer": [
+  {
+   "text": "מכון ויצמן ברחובות בנה בשנים 1954-1955 את ויצאק, המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון, בחזונו המדעי של חיים פקריס ובהובלתו ההנדסית של ג'רלד אסטרין.",
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "text": "אלברט איינשטיין היה ספקן, ואסטרין התרשם שהמדענים המובילים שפגש במכון, חוץ מפקריס, חשבו שמגוחך לבנות מחשב בישראל.",
+   "claims": [
+    "c19",
+    "c33",
+    "c-fix-3"
+   ]
+  },
+  {
+   "text": "רצועות נחושת דקות למחשב הגיעו מחנות מקומית קטנה לחלקי אופניים.",
+   "claims": [
+    "c44"
+   ]
+  },
+  {
+   "text": "באוקטובר 1955 ביצע ויצאק את החישוב הראשון שלו.",
+   "claims": [
+    "c51"
+   ]
+  },
+  {
+   "text": "אחרי מאות שעות של חישובים חזו חוקרי המכון היכן נמצאת נקודה שבה לעולם אין גאות ואין שפל.",
+   "claims": [
+    "c57",
+    "c58",
+    "c59"
+   ]
+  },
+  {
+   "text": "אחר כך באו המדידות.",
+   "claims": [
+    "c60"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "המחשב",
+   "value": "ויצאק, קיצור באנגלית של \"המחשב האוטומטי של ויצמן\"",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "נבנה",
+   "value": "1954-1955, מכון ויצמן למדע, רחובות",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "מי הוביל",
+   "value": "חיים פקריס בחזון המדעי, ג'רלד אסטרין בהנדסה",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "label": "חישוב ראשון",
+   "value": "אוקטובר 1955",
+   "claims": [
+    "c51"
+   ]
+  },
+  {
+   "label": "זיכרון",
+   "value": "4,096 מילים, 40 סיביות בכל מילה",
+   "claims": [
+    "c50"
+   ]
+  },
+  {
+   "label": "פעל עד",
+   "value": "1963",
+   "claims": [
+    "c62"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "התנאי של פקריס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מכון ויצמן למדע, מוסד ישראלי ברחובות, בנה את ויצאק בשנים 1954-1955.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "השם הוא קיצור באנגלית של \"המחשב האוטומטי של ויצמן\".",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "לפי ארגון המהנדסים איי-טריפל-אי, זה היה המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "הארגון מזכיר את חזונו המדעי של חיים פקריס ואת הובלתו ההנדסית של ג'רלד אסטרין.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "חיים לייב פקריס נולד באליטוס שבליטא ב-15 ביוני 1908.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "דף הזיכרון של מכון ויצמן מתאר אותו כיהודי ליטאי.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "בצעירותו עודדו אותו מאוד להיות תלמיד חכם ורב, אבל הוא והוריו סירבו.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "מכון ויצמן ביקש ממנו להקים מחלקה למתמטיקה שימושית.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "בנובמבר 1947 הוא מונה רשמית לראש המחלקה.",
+      "claims": [
+       "c8",
+       "c7"
+      ]
+     },
+     {
+      "text": "לפי מאמר של המכון, היה לו תנאי אחד: שייבנה במכון מחשב, דומה לזה שעבד עליו בפרינסטון.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "גם בבלוג של גוגל נכתב שזה היה תנאי לכך שיקבל את המשרה במכון, שהיה אז בתחילת דרכו.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "ההיסטוריונים רעיה לויתן וליאו קורי מכנים אותו הכוח המניע מאחורי הפרויקט.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "בשביל מה צריך מחשב",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי ביוגרפיה שפרסמה האקדמיה הלאומית למדעים של ארצות הברית, הסיבה העיקרית המוצהרת לבניית ויצאק הייתה הגאות והשפל.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "המטרה הייתה לפתור את משוואות הגאות של לפלס לאוקיינוסים של כדור הארץ, בגבולות גאוגרפיים מציאותיים.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "עבודות קודמות הניחו לאוקיינוסים גבולות לא מציאותיים, כמו קווי אורך וקווי רוחב.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "אלה היו חישובים מורכבים, שלא היה סביר לבצע ביד.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי לויתן וקורי, פקריס רצה לקדם פיתוח כלכלי ומודרניזציה במדינה היהודית החדשה.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "בחברה ענייה ושרויה בקשיים, הם כותבים, זה נשמע בין השאר כמו רעיון טיפשי.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "הם כותבים גם שהפרויקט תרם ליצירת קהילת משתמשים שמבינה במחשבים, בקרב אנשי המדע והתעשייה בישראל.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "הספק של איינשטיין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "כדי לדון בבקשה של פקריס הוקמה ועדה של אנשי שם.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "בבלוג של גוגל נכתב שאלברט איינשטיין היה ספקן, ושנדרש שכנוע רב מצד חבר אחר בוועדה, המתמטיקאי ג'ון פון נוימן, עד שהפרויקט אושר.",
+      "claims": [
+       "c19",
+       "c20"
+      ]
+     },
+     {
+      "text": "לפי המאמר של מכון ויצמן, איינשטיין טען שהמחשבים עדיין בשלב הניסיוני ויקרים מאוד.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "לבסוף הוא השתכנע ונתן את אישורו.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "המאמר מספר על 50,000 דולר לבניית מחשב, חמישית מתקציב המכון.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "אונייה לחיפה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "כמה ניסיונות למשוך הנהגה הנדסית בעלת ידע נכשלו.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "המהנדס הראשי של הפרויקט היה בסופו של דבר ג'רלד אסטרין.",
+      "claims": [
+       "c25",
+       "c24"
+      ]
+     },
+     {
+      "text": "אסטרין היה מהנדס מחקר בקבוצה של פון נוימן, במכון למחקר מתקדם בפרינסטון.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-26 בדצמבר 1953 הגיעו אסטרין ואשתו תלמה לחיפה.",
+      "claims": [
+       "c28",
+       "c29"
+      ]
+     },
+     {
+      "text": "הם באו באונייה שהביאה עולים מצפון אפריקה.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "גם תלמה אסטרין הייתה מהנדסת חשמל, והיא הצטרפה לפרויקט.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "ב-1954 היא עזרה לתכנן את ויצאק.",
+      "claims": [
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ג'רלד אסטרין הביא איתו שרטוטים שהתבססו על המחשב של המכון למחקר מתקדם.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "לפי לויתן וקורי, ויצאק נבנה לפי הדגם של המכונה המפורסמת ההיא.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "שלושה חדרים במרתף",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אסטרין סיפר על פגישותיו עם מדענים ישראלים מובילים במכון ויצמן: \"ההתרשמות שלי הייתה שחוץ מפקריס הם חשבו שמגוחך לבנות מחשב בישראל\".",
+      "claims": [
+       "c33",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "הוא זכר שלא היו מהנדסי אלקטרוניקה ספרתית, לא מתכנתים ולא אנשי תמיכה.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "המשוכה הגדולה הבאה שלו הייתה לגייס עובדים ולהכשיר אותם.",
+      "claims": [
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "צבי ריזל סיפר שראה מודעה בעיתון: המכון מחפש אנשים לבנות מחשב אלקטרוני.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "אחרי הפרסום הורכב צוות קטן של מהנדסים וטכנאים, ביניהם אביעזרי פרנקל.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "מיכה קדם, מהנדס חשמל ישראלי, הצטרף לפקריס.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "על הנס ירוש הוטל לכתוב תוכניות יישום.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "פיליפ רבינוביץ כבר עבד לפני כן על פרויקט המחשב וירלווינד.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "את מנהל הפרויקט שיכנו בשלושה חדרים במרתף של בניין זיסקינד.",
+      "claims": [
+       "c41"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "חנות של מאווררים ואופניים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אנשי הפרויקט שוטטו ברחובות תל אביב וחיפשו חלקים לבניית מכשיר לבדיקת שפופרות.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "במאמר של מכון ויצמן מוזכרת חנות של עולים חדשים מבולגריה, שייצרה מאווררים וחלקי אופניים.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "לפי הבלוג של גוגל, רצועות נחושת דקות הגיעו מחנות מקומית קטנה לחלקי אופניים.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ברכש הייתה מעורבת חברת יבוא ויצוא בשם לנדסיז, שלה משרדים בניו יורק ובתל אביב.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "ביוני 1954 החל הציוד להגיע לנמלי חיפה ותל אביב.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את השפופרות המקוריות של התכנון מפרינסטון החליפו רכיבים אמינים יותר.",
+      "claims": [
+       "c47",
+       "c27"
+      ]
+     },
+     {
+      "text": "הפרויקט רכש גם את אחד מזיכרונות ליבות הפריט המסחריים המוקדמים ביותר.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "לפי לויתן וקורי, היו אז בעולם כולו רק זיכרונות ספורים כאלה.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "הזיכרון של ויצאק הכיל 4,096 מילים, 40 סיביות בכל מילה.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "לפי מאמר מ-2010, פעולת כפל אחת בנקודה קבועה ארכה בו אלפית שנייה.",
+      "claims": [
+       "c-fix-1"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "החישוב הראשון",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "באוקטובר 1955 ביצע ויצאק את החישוב הראשון שלו.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "גם לפי ארגון המהנדסים, המחשב הופעל באותו חודש.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "לפי טור דעה בעיתון ישראל היום, טקס ההפעלה של המחשב התקיים במחלקה למתמטיקה שימושית במכון.",
+      "claims": [
+       "c53",
+       "c-fix-7"
+      ]
+     },
+     {
+      "text": "להפעלה מלאה הגיע ויצאק עד תחילת 1958, לפי המאמר של מכון ויצמן.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "עד מהרה היה המחשב מבוקש מאוד בקרב מדענים ישראלים.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "פקריס עמד על כך שלכל הקהילה המדעית בישראל, כולל משרד הביטחון, תהיה גישה אליו.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "נקודה בלי גאות ושפל",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "חישובי הגאות והשפל בוויצאק נמשכו מאות שעות מחשב.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "בעקבותיהם חזו חוקרי מכון ויצמן את מיקומה המדויק של נקודה אמפידרומית.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "זו נקודה שבה לעולם אין גאות ואין שפל, מסביר ארגון המהנדסים.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "לפי הארגון, מדידות שנעשו בעקבות הגילוי אישרו שהנקודה קיימת ושזה מיקומה.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם הביוגרפיה של האקדמיה האמריקנית מספרת על חישובי הגאות של פקריס, בלי לציין באיזה מחשב נעשו. בתחילה היו בעיות: כמה מהנקודות האמפידרומיות \"הלכו בכיוון הלא נכון\".",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "השימוש בתנאי גבול שנלקחו מתצפיות הביא לתוצאה מוצלחת יותר.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ויצאק עצמו פעל עד 1963.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "לפי הביוגרפיה, פקריס היה הראשון שפתר את המשוואות באופן מספרי לאוקיינוסי העולם, ב-1969.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "מאמר מאותה שנה פתר אותן לגאות הירח העיקרית, בדגם מציאותי של אוקיינוסי העולם.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "כשהובא בחשבון גם החיכוך בקרקעית, גובהי הגאות שחושבו בו התאימו במידה סבירה לערכים שנצפו.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "אטומים ורעידות אדמה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1958 חישבו פקריס והמתכנת יגאל אכד בוויצאק את מצבי היסוד של אטומים בעלי שני אלקטרונים.",
+      "claims": [
+       "c-fix-5",
+       "c-fix-6"
+      ]
+     },
+     {
+      "text": "המשימה העסיקה את המחשב מסביב לשעון במשך חודשים.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "ב-2010 כתבו כריסטוף קוטשאן ודורון ציילברגר שאפשר לחשב את הערכים בתוך שניות, בחומרה ובתוכנה של אותו זמן.",
+      "claims": [
+       "c67"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם חישובים של גלי רעידות אדמה נעשו בוויצאק, ואחר כך במחשב חזק יותר בשם גולם.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "רעידת האדמה הגדולה בצ'ילה, ב-22 במאי 1960, סיפקה לפקריס ולעמיתיו נתונים אמיתיים.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "לפי ארגון המהנדסים, ויצאק נעשה משאב חישוב חיוני למדענים ולמהנדסים רבים בעולם.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "פרישה ולידה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1963 חזרו בני הזוג אסטרין לביקור קצר בישראל.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "ויצאק עמד לצאת לגמלאות, ומחשב מדור חדש, גולם, עמד להתחיל לפעול.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "שני יורשים היו לוויצאק: גולם 1 מ-1964 וגולם 2 מ-1972.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פקריס עצמו קיבל ב-1974 את פרס וטלסן של אוניברסיטת קולומביה, ומדינת ישראל העניקה לו את פרס ישראל.",
+      "claims": [
+       "c74",
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-5 בדצמבר 2006 נחנכה ברחובות אבן הדרך של ארגון המהנדסים לכבוד ויצאק.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "הלוח מוצג בלובי של מכון ויצמן.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "גוגל תמכה בהפקת סרט קצר, בסדרה שלה על מורשת המחשוב, שמביא את סיפורו של פרנקל מהעבודה על ויצאק.",
+      "claims": [
+       "c78",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "נכון ל-2013 עמד המחשב בבניין זיסקינד, אותו בניין שבמרתפו שיכנו פעם את מנהל הפרויקט.",
+      "claims": [
+       "c79",
+       "c41"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי נבנה ויצאק?",
+   "versions": [
+    {
+     "says": "בשנים 1954-1955, לפי ארגון המהנדסים איי-טריפל-אי.",
+     "claims": [
+      "c1"
+     ]
+    },
+    {
+     "says": "ב-1954, לפי דף באתר של מכון ויצמן.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "הבנייה החלה כבר בסוף 1953, לפי הבלוג של גוגל.",
+     "claims": [
+      "c-fix-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "כמה זמן עבד ויצאק באופן מלא?",
+   "versions": [
+    {
+     "says": "כמעט עשור, לפי לויתן וקורי.",
+     "claims": [
+      "c81"
+     ]
+    },
+    {
+     "says": "להפעלה מלאה הוא הגיע רק עד תחילת 1958, לפי מאמר של מכון ויצמן, והוא פעל עד 1963, לפי ארגון המהנדסים.",
+     "claims": [
+      "c54",
+      "c62"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "מתי הגיע פקריס לרחובות?",
+   "versions": [
+    {
+     "says": "הוא עלה ב-1948 והביא איתו לרחובות את רעיון המחשב, לפי לויתן וקורי.",
+     "claims": [
+      "c82"
+     ]
+    },
+    {
+     "says": "הוא עבר לרחובות ב-1950, לפי הביוגרפיה של האקדמיה הלאומית למדעים של ארצות הברית.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "במקורות שקראנו נמצא רק הסכום של 50,000 דולר, ולא העלות הסופית של המחשב.",
+   "claims": [
+    "c23"
+   ]
+  },
+  {
+   "text": "לא מצאנו באיזה מחשב הופקו תוצאות הגאות של 1969.",
+   "claims": [
+    "c63"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "מכון ויצמן למדע ברחובות בנה את ויצאק בשנים 1954-1955.",
+   "source": "src1",
+   "quote": "The Weizmann Institute of Science in Rehovot, Israel, built the Weizmann Automatic Computer (WEIZAC) during 1954-1955",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "ויצאק היה המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון.",
+   "source": "src1",
+   "quote": "The machine was the first digital electronic computer constructed in the Middle East",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "נוסח אבן הדרך מזכיר את חזונו המדעי של פקריס ואת הובלתו ההנדסית של אסטרין.",
+   "source": "src2",
+   "quote": "with the scientific vision of Chaim Pekeris and the engineering leadership of Gerald Estrin.",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "פקריס נולד באליטוס שבליטא ב-15 ביוני 1908.",
+   "source": "src3",
+   "quote": "Chaim Leib Pekeris was born in Alytus A, Lithuania on June 15, 1908.",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "דף הזיכרון מתאר את פקריס כיהודי ליטאי.",
+   "source": "src3",
+   "quote": "a Lithuanian Jew",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "עודדו את פקריס מאוד להיות תלמיד חכם ורב, אבל הוא והוריו סירבו.",
+   "source": "src4",
+   "quote": "He was strongly encouraged to become a Talmudic scholar and a rabbi, but both he and his parents refused.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "מכון ויצמן ביקש מפקריס להקים מחלקה למתמטיקה שימושית.",
+   "source": "src3",
+   "quote": "asked by the Weizmann Institute to establish a Department of Applied Mathematics.",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "פקריס מונה רשמית לראש המחלקה בנובמבר 1947.",
+   "source": "src5",
+   "quote": "On November 1947, Pekeris was formally appointed head",
+   "locator": "about p. 32",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "התנאי היחיד של פקריס היה בניית מחשב במכון, דומה לזה שעבד עליו בפרינסטון.",
+   "source": "src6",
+   "quote": "Pekeris' one condition: the building of a computer at the Institute, similar to the one he'd worked on at Princeton.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "לפי גוגל, בניית המחשב הייתה תנאי לקבלת המשרה.",
+   "source": "src7",
+   "quote": "made it a condition of accepting a job at the then-fledgling Weizmann Institute",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "פקריס היה הכוח המניע מאחורי הפרויקט.",
+   "source": "src8",
+   "quote": "The driving force behind the WEIZAC project was Chaim Leib Pekeris (1908–1993)",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הסיבה העיקרית המוצהרת לבניית ויצאק הייתה פתרון משוואות הגאות של לפלס.",
+   "source": "src9",
+   "quote": "The primary ostensible reason to build WEIZAC was to solve Laplace's tidal equations for Earth's oceans with realistic geographical boundaries.",
+   "locator": "WEIZAC passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "עבודות קודמות השתמשו בגבולות לא מציאותיים.",
+   "source": "src9",
+   "quote": "Prior work had used unrealistic boundaries, such as meridians and parallels.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "נדרשו חישובים מורכבים שלא היה סביר לבצע ביד.",
+   "source": "src1",
+   "quote": "complex calculations which could not reasonably be performed manually.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "המטרה הייתה לקדם פיתוח כלכלי ומודרניזציה במדינה היהודית החדשה.",
+   "source": "src8",
+   "quote": "promoting economic development and modernization in the new Jewish state.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הרעיון נשמע בין השאר טיפשי בחברה ענייה ושרויה בקשיים.",
+   "source": "src8",
+   "quote": "sounded not only as a foolish idea in the context of an impoverished and troubled society",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הפרויקט תרם ליצירת קהילת משתמשים שמבינה במחשבים בישראל.",
+   "source": "src8",
+   "quote": "its immediate contribution to creating a computer-savvy community of users within the scientific and industrial realms in Israel",
+   "locator": "p. 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "הוקמה ועדה של אנשי שם לדון בבקשת פקריס.",
+   "source": "src7",
+   "quote": "An illustrious committee was set up to consider Pekeris's request",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "אלברט איינשטיין היה ספקן.",
+   "source": "src7",
+   "quote": "Albert Einstein was skeptical",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "נדרש שכנוע רב מצד חבר אחר בוועדה, ג'ון פון נוימן, עד שהפרויקט אושר.",
+   "source": "src7",
+   "quote": "It took much convincing by another committee member, mathematician and computing luminary John Von Neumann, before the project got the go-ahead.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "איינשטיין טען שהמחשבים בשלב ניסיוני ויקרים מאוד.",
+   "source": "src6",
+   "quote": "Einstein raised a skeptical brow; computers were in their experimental stage and very expensive, he argued.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "איינשטיין השתכנע לבסוף לאשר.",
+   "source": "src6",
+   "quote": "Einstein was finally persuaded to give a seal of approval",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "הסכום לבניית מחשב היה 50,000 דולר, חמישית מתקציב המכון.",
+   "source": "src6",
+   "quote": "engage $50,000, or one-fifth of the Institute's budget, to build a computer.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "כמה ניסיונות למשוך הנהגה הנדסית נכשלו.",
+   "source": "src1",
+   "quote": "After some failed attempts to attract knowledgeable engineering leadership",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "ג'רלד אסטרין היה המהנדס הראשי של הפרויקט.",
+   "source": "src8",
+   "quote": "the chief engineer of the project was Gerald Estrin (1921–2012)",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "אסטרין היה מהנדס מחקר בקבוצת פון נוימן במכון למחקר מתקדם.",
+   "source": "src10",
+   "quote": "research engineer in the von Neumann group at IAS from 1950-1956.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "לויתן וקורי כותבים שהמחשב נבנה לפי דגם המכונה של המכון למחקר מתקדם בפרינסטון.",
+   "source": "src8",
+   "quote": "was modeled after the famous machine of the Institute for Advanced Study (IAS) in Princeton",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "בני הזוג אסטרין הגיעו לחיפה ב-26 בדצמבר 1953.",
+   "source": "src1",
+   "quote": "They arrived in Haifa on 26 December 1953",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "תלמה אסטרין, גם היא מהנדסת חשמל, הצטרפה עם בעלה.",
+   "source": "src6",
+   "quote": "Estrin and his wife, Thelma, also an electrical engineer, came on board, literally.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "הם הגיעו באונייה שנשאה עולים מצפון אפריקה.",
+   "source": "src6",
+   "quote": "They arrived on a ship carrying immigrants from North Africa.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "תלמה אסטרין עזרה לתכנן את ויצאק ב-1954.",
+   "source": "src11",
+   "quote": "help design Israel's first computer, the WEIZAC, in 1954.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "אסטרין הביא שרטוטים שהתבססו על המחשב של המכון למחקר מתקדם.",
+   "source": "src7",
+   "quote": "arrived in Israel armed with design drawings based on the computer at the Institute of Advanced Study",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "אסטרין התרשם שחוץ מפקריס חשבו שמגוחך לבנות מחשב בישראל.",
+   "source": "src3",
+   "quote": "My impression was that except for Pekeris, they thought it ridiculous to build a computer in Israel.",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "לא היו מהנדסי אלקטרוניקה ספרתית, מתכנתים או אנשי תמיכה.",
+   "source": "src3",
+   "quote": "No electronic digital engineers. No programmers and no support personnel",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "המשוכה הבאה של אסטרין הייתה גיוס והכשרת עובדים.",
+   "source": "src1",
+   "quote": "Estrin's next major hurdle was the hiring and training of staff for the project.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "ריזל ראה בעיתון מודעה שמחפשת אנשים לבנות מחשב אלקטרוני.",
+   "source": "src3",
+   "quote": "I saw an advertisement in the newspaper saying the Institute is looking for people to build an electronic computer.",
+   "locator": "Riesel recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "אחרי הפרסום הורכב צוות קטן של מהנדסים וטכנאים, ביניהם אביעזרי פרנקל.",
+   "source": "src7",
+   "quote": "After advertising for recruits, a small team of engineers and technicians was assembled, among them Aviezri Fraenkel.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "מיכה קדם, מהנדס חשמל ישראלי, הצטרף לפקריס.",
+   "source": "src3",
+   "quote": "Pekeris was joined by Micha Kedem, an Israeli electrical engineer.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "על הנס ירוש הוטל לכתוב תוכניות יישום.",
+   "source": "src3",
+   "quote": "He was assigned the writing of application programs.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "פיליפ רבינוביץ עבד על פרויקט וירלווינד.",
+   "source": "src6",
+   "quote": "who'd worked on the Whirlwind Computer project",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "את מנהל הפרויקט שיכנו בשלושה חדרים במרתף בניין זיסקינד.",
+   "source": "src6",
+   "quote": "And where do you put the director of an important project that will later revolutionize the world? In three rooms of the basement of the Ziskind Building.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "אנשי הפרויקט חיפשו בתל אביב חלקים לבודק שפופרות.",
+   "source": "src3",
+   "quote": "Together they roamed the streets of Tel Aviv in search of the parts needed to construct a tube tester.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "חנות של עולים מבולגריה ייצרה מאווררים וחלקי אופניים.",
+   "source": "src6",
+   "quote": "the shop which produced fans and bicycle parts, owned by recent immigrants from Bulgaria.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "רצועות נחושת הגיעו מחנות קטנה לחלקי אופניים.",
+   "source": "src7",
+   "quote": "the thin copper strips that came from a small local bicycle-part shop.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "לחברת לנדסיז היו משרדים בניו יורק ובתל אביב.",
+   "source": "src1",
+   "quote": "a company called Landseas Import-Export with offices in New York and Tel Aviv.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "הציוד החל להגיע לנמלי חיפה ותל אביב ביוני 1954.",
+   "source": "src1",
+   "quote": "equipment began arriving to Israel's two major ports, Haifa and Tel Aviv in June 1954.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "השפופרות המקוריות הוחלפו ברכיבים אמינים יותר.",
+   "source": "src1",
+   "quote": "replacement of the original IAS vacuum tubes by more reliable elements.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "נרכש אחד מזיכרונות ליבות הפריט המסחריים המוקדמים.",
+   "source": "src1",
+   "quote": "acquisition of one of the earliest commercial ferrite core memories",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "בעולם כולו היו אז זיכרונות ספורים כאלה.",
+   "source": "src8",
+   "quote": "the crucial component of which at the time existed only a handful in the entire world",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הזיכרון הכיל 4,096 מילים בנות 40 סיביות.",
+   "source": "src12",
+   "quote": "the capacity of its memory was 4096 words (40 bits per word)",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ויצאק ביצע את החישוב הראשון באוקטובר 1955.",
+   "source": "src6",
+   "quote": "WEIZAC performed its first calculation, in October 1955.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ויצאק הופעל באוקטובר 1955.",
+   "source": "src1",
+   "quote": "in October 1955 the WEIZAC was put into operation.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "הטקס התקיים במחלקה למתמטיקה שימושית במכון ויצמן.",
+   "source": "src13",
+   "quote": "הטקס התקיים במחלקה למתמטיקה שימושית במכון ויצמן",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "ויצאק הגיע להפעלה מלאה עד תחילת 1958.",
+   "source": "src6",
+   "quote": "By early 1958, WEIZAC was put into full operation.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "המחשב היה עד מהרה מבוקש מאוד בקרב מדענים ישראלים.",
+   "source": "src7",
+   "quote": "was soon much in demand by Israeli scientists",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "פקריס דרש גישה לכל הקהילה המדעית בישראל, כולל משרד הביטחון.",
+   "source": "src9",
+   "quote": "insisted, however, that the entire scientific community of Israel, including the Defense Ministry, should have access to the WEIZAC.",
+   "locator": "WEIZAC passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "חישובי הגאות נמשכו מאות שעות מחשב.",
+   "source": "src1",
+   "quote": "The calculations carried out using WEIZAC took hundreds of computer hours.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "חוקרי ויצמן חזו את מיקומה המדויק של נקודה אמפידרומית.",
+   "source": "src1",
+   "quote": "As a result, the Weizmann researchers predicted the precise location of an amphidromic point",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "בנקודה כזאת לעולם אין גאות ואין שפל.",
+   "source": "src1",
+   "quote": "at which high and low tides never occur.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "מדידות אישרו את קיומה ואת מיקומה של הנקודה.",
+   "source": "src1",
+   "quote": "Measurements performed in the wake of the discovery confirmed the existence and location of this point.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "בתחילה היו בעיות עם כמה מהנקודות האמפידרומיות, ותנאי גבול מתצפיות הביאו לתוצאה מוצלחת יותר.",
+   "source": "src4",
+   "quote": "There were initial problems with some of the amphidromes (they went the wrong way), but the use of observed boundary conditions led to a more successful result.",
+   "locator": "p. 12",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ויצאק פעל עד 1963.",
+   "source": "src1",
+   "quote": "It operated until 1963.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "פקריס היה הראשון שפתר מספרית את המשוואות לאוקיינוסי העולם, ב-1969.",
+   "source": "src9",
+   "quote": "was the first to solve, numerically, these equations for the world's oceans (1969).",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "המשוואות נפתרו לגאות הירח העיקרית בדגם מציאותי של האוקיינוסים.",
+   "source": "src14",
+   "quote": "Laplace's tidal equations were solved for the M 2 tide in a realistic model of the world oceans",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "כשהובא בחשבון החיכוך, הגבהים שחושבו התאימו במידה סבירה לערכים שנצפו.",
+   "source": "src14",
+   "quote": "A solution was also carried out with friction included, on the assumption of a bottom frictional force proportional to the first power of the velocity. For a coefficient of friction appropriate to tidal currents in shallow waters, the theoretical tidal heights came out in fair agreement with the observed values.",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "חישוב האטומים העסיק את ויצאק מסביב לשעון במשך חודשים.",
+   "source": "src12",
+   "quote": "a task that kept WEIZAC busy round-the-clock for months",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "ב-2010 אפשר היה לחשב את הערכים בתוך שניות.",
+   "source": "src12",
+   "quote": "we can compute the eigenvalues within seconds with today's hardware and software",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "חישובי הגלים נעשו בוויצאק ואחר כך בגולם.",
+   "source": "src9",
+   "quote": "the use of WEIZAC, and subsequently the more powerful GOLEM.",
+   "locator": "seismology passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "רעידת האדמה בצ'ילה ב-22 במאי 1960 סיפקה נתונים אמיתיים.",
+   "source": "src4",
+   "quote": "The great earthquake in Chile on May 22, 1960, soon gave Pekeris and his colleagues real data",
+   "locator": "p. 10",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "ויצאק נעשה משאב חישוב חיוני למדענים ולמהנדסים רבים בעולם.",
+   "source": "src2",
+   "quote": "and it became an indispensable scientific computing resource for many scientists and engineers worldwide.",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "בני הזוג אסטרין חזרו לביקור קצר ב-1963.",
+   "source": "src6",
+   "quote": "In 1963, the Estrins came back for a brief visit to Israel,",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "ויצאק עמד לצאת לגמלאות וגולם עמד להתחיל לפעול.",
+   "source": "src6",
+   "quote": "WEIZAC was being put out to pasture as a new generation of computer, the GOLEM, was about to be launched.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "יורשיו של ויצאק היו גולם 1 (1964) וגולם 2 (1972).",
+   "source": "src15",
+   "quote": "Two successors to WEIZAC - GOLEM I (1964) and GOLEM II (1972)",
+   "locator": "GOLEM paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "פקריס קיבל את פרס וטלסן ב-1974.",
+   "source": "src9",
+   "quote": "he received the Vetlesen Prize of Columbia University in 1974",
+   "locator": "honours passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "מדינת ישראל העניקה לפקריס את פרס ישראל.",
+   "source": "src4",
+   "quote": "the State of Israel granted him the Israel Prize",
+   "locator": "p. 13",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "אבן הדרך נחנכה ברחובות ב-5 בדצמבר 2006.",
+   "source": "src2",
+   "quote": "Rehovot, Israel, Dedicated 5 December 2006 - IEEE Israel Section",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "הלוח מוצג בלובי של מכון ויצמן.",
+   "source": "src1",
+   "quote": "The plaque can be viewed in the lobby of the Weizmann Institute of Science, in Rehovot, Israel.",
+   "locator": "plaque section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "גוגל תמכה בהפקת הסרט הקצר, בסדרה שלה על מורשת המחשוב.",
+   "source": "src7",
+   "quote": "Short film produced with support from Google as part of our ongoing computing heritage series",
+   "locator": "film caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "המחשב עומד בבניין זיסקינד, נכון ל-2013.",
+   "source": "src7",
+   "quote": "Nowadays it resides in the Weizmann Institute's Ziskind Building",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "דף של מכון ויצמן מציין שהמחשב תוכנן ונבנה ב-1954.",
+   "source": "src15",
+   "quote": "designed and constructed at the Weizmann Institute in 1954",
+   "locator": "WEIZAC paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לויתן וקורי כותבים שוויצאק עבד באופן מלא כמעט עשור.",
+   "source": "src8",
+   "quote": "WEIZAC was built in the years 1954–55 and worked in full capacity for almost a decade.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לויתן וקורי כותבים שפקריס עלה ב-1948 והביא איתו את רעיון המחשב.",
+   "source": "src5",
+   "quote": "Pekeris immigrated in 1948 and brought with him to Rehovot the idea of building an automatic computing machine.",
+   "locator": "p. 25",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "הביוגרפיה של האקדמיה כותבת שפקריס עבר לרחובות ב-1950.",
+   "source": "src4",
+   "quote": "moved to Rehovot in 1950",
+   "locator": "p. 8",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "פעולת כפל אחת בנקודה קבועה ארכה בוויצאק אלפית שנייה.",
+   "source": "src12",
+   "quote": "a fixed-point multiplication took 1 millisecond on this early computer",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "גוגל הציגה סרט קצר על סיפורו של אביעזרי פרנקל מהעבודה על ויצאק.",
+   "source": "src7",
+   "quote": "Today, in honour of the 84th birthday of Professor Aviezri Fraenkel, we’re delighted to share a short film sharing his story of working on the WEIZAC, Israel’s first computer.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "אסטרין נפגש עם מדענים ישראלים מובילים במכון ויצמן.",
+   "source": "src3",
+   "quote": "Estrin recalls that after meeting with leading Israeli scientists at Weizmann",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי הבלוג של גוגל, הבנייה החלה בסוף 1953.",
+   "source": "src7",
+   "quote": "Construction of the WEIZAC (“Weizmann Automatic Calculator”) got underway in late 1953 under the leadership of Professor Pekeris and Jerry Estrin.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "החישוב של 1958 היה שיתוף פעולה של פקריס, אכד וויצאק.",
+   "source": "src12",
+   "quote": "THE 1958 PEKERIS-ACCAD-WEIZAC GROUND-BREAKING COLLABORATION THAT COMPUTED GROUND STATES OF TWO-ELECTRON ATOMS",
+   "locator": "title",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "אכד כתב את התוכניות בשפת מכונה לחישוב.",
+   "source": "src12",
+   "quote": "Indeed Accad was the perfect person to tame Pekeris's monster recurrence, to write (machine-language) programs to generate the truncated matrices, and to implement the iterative algorithm for estimating the largest eigenvalue.",
+   "locator": "Accad passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "בטקס הורם מתג ההפעלה של המחשב.",
+   "source": "src13",
+   "quote": "נדרש להרים את מתג ההפעלה",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "ארגון המהנדסים IEEE, ויקי ההיסטוריה של ההנדסה והטכנולוגיה: אבן הדרך של ויצאק",
+   "url": "https://ethw.org/Milestones:WEIZAC_Computer,_1955",
+   "kind": "official"
+  },
+  {
+   "id": "src2",
+   "label": "ארגון המהנדסים IEEE, ויקי ההיסטוריה של ההנדסה והטכנולוגיה: רשימת אבני הדרך",
+   "url": "https://ethw.org/Milestones:List_of_IEEE_Milestones",
+   "kind": "official"
+  },
+  {
+   "id": "src3",
+   "label": "מכון ויצמן למדע, הפקולטה למתמטיקה: דף זיכרון לחיים לייב פקריס",
+   "url": "https://weizmann.ac.il/math/in-memoriam",
+   "kind": "official"
+  },
+  {
+   "id": "src4",
+   "label": "האקדמיה הלאומית למדעים של ארצות הברית, פרימן גילברט: ביוגרפיה של פקריס (קובץ)",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/pekeris-chaim.pdf",
+   "kind": "academic",
+   "date": "2004"
+  },
+  {
+   "id": "src5",
+   "label": "ספרינגר, ליאו קורי ורעיה לויתן: ספר על ויצאק",
+   "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/WEIZAC.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src6",
+   "label": "מכון ויצמן למדע, אתר המגזין של המכון: ימי ויצאק",
+   "url": "https://wis-wander.weizmann.ac.il/node/1983",
+   "kind": "official",
+   "date": "1998-05-01"
+  },
+  {
+   "id": "src7",
+   "label": "הבלוג של גוגל, יוסי מטיאס: לזכור את ויצאק",
+   "url": "https://blog.google/topics/innovation-technology/remembering-weizac-beginning-of/",
+   "kind": "blog",
+   "date": "2013-06-08"
+  },
+  {
+   "id": "src8",
+   "label": "אוניברסיטת תל אביב, רעיה לויתן וליאו קורי: מבוא לספר על ויצאק",
+   "url": "https://www.tau.ac.il/~corry/publications/books/pdf/WEIZAC-Int.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src9",
+   "label": "הוצאת האקדמיות הלאומיות של ארצות הברית, פרימן גילברט: ביוגרפיה של פקריס, פרק 14",
+   "url": "https://books.nap.edu/read/11172/chapter/14",
+   "kind": "academic",
+   "date": "2004"
+  },
+  {
+   "id": "src10",
+   "label": "ויקי ההיסטוריה של ההנדסה והטכנולוגיה: ג'רלד אסטרין",
+   "url": "https://ethw.org/Gerald_Estrin",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src11",
+   "label": "ויקי ההיסטוריה של ההנדסה והטכנולוגיה: תלמה אסטרין",
+   "url": "https://ethw.org/Thelma_Estrin",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src12",
+   "label": "ארקייב, כריסטוף קוטשאן ודורון ציילברגר: מאמר על חישוב האטומים בוויצאק ב-1958",
+   "url": "https://arxiv.org/pdf/1006.0200",
+   "kind": "academic",
+   "date": "2010"
+  },
+  {
+   "id": "src13",
+   "label": "ישראל היום, יעקב איציקוביץ: טור דעה על המחשב הראשון בישראל",
+   "url": "https://www.israelhayom.co.il/opinion/650383?amp=1",
+   "kind": "news",
+   "date": "2019-04-15"
+  },
+  {
+   "id": "src14",
+   "label": "כתב העת של החברה המלכותית (רשומה בסיליט): פתרון משוואות לפלס לגאות באוקיינוסי העולם",
+   "url": "https://scilit.com/publications/bdb3cabf9bb26239eb69ee3b78ab0497",
+   "kind": "academic",
+   "date": "1969-12-18"
+  },
+  {
+   "id": "src15",
+   "label": "מכון ויצמן למדע, אתר המגזין של המכון: לימודי מחשב",
+   "url": "https://wis-wander.weizmann.ac.il/content/computer-studies",
+   "kind": "official"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=I9QVx_fc4OY",
+   "youtube_id": "I9QVx_fc4OY",
+   "source_page": "https://www.youtube.com/watch?v=I9QVx_fc4OY",
+   "source_name": "computingheritage",
+   "credit": "computingheritage",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על ויצאק, שמוצג בכותרתו כמחשב הראשון של ישראל, מערוץ ששמו באנגלית פירושו מורשת המחשוב.",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": "unknown",
+   "role": "deed"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 90,
+   "w1_fixed": 13
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 13,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "weizac-weizmann-institute-first-computer",
+  "lead_id": "L0675",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "The Weizmann Institute of Science in Rehovot, Israel, built the Weizmann Automatic Computer (WEIZAC) during 1954-1955",
+   "url": "https://ethw.org/Milestones:WEIZAC_Computer,_1955"
+  }
+ }
+}

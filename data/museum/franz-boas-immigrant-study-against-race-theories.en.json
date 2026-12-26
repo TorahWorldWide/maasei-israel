@@ -154,7 +154,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -212,7 +214,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -294,7 +299,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m11"
    ]
   },
   {
@@ -398,7 +404,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -534,7 +542,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -602,7 +611,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -657,7 +668,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +732,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1692,6 +1708,186 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Boas%20%281858-1942%29%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franz_Boas_(1858-1942)_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1910",
+   "width": 1386,
+   "height": 2048,
+   "caption": "Franz Boas, around 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V72%20D292%20Franz%20Boas.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V72_D292_Franz_Boas.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1908",
+   "width": 781,
+   "height": 1114,
+   "caption": "Franz Boas in a photograph published in 1908"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FranzBoas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FranzBoas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.historymuseum.ca/cmc/exhibitions/tresors/barbeau/mb0588be.html",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 442,
+   "height": 554,
+   "caption": "Franz Boas, around 1915"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Boas%2C%20asset%20v2BRN79onBBtjmkUkVPONwFB.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franz_Boas,_asset_v2BRN79onBBtjmkUkVPONwFB.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://dams.antwerpen.be/asset/v2BRN79onBBtjmkUkVPONwFB",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1380,
+   "height": 1736,
+   "caption": "Portrait of Franz Boas from the Letterenhuis archive"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minden%20Umgebung%202010%20015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Minden_Umgebung_2010_015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Klaus Graf",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 1536,
+   "height": 2048,
+   "caption": "Memorial plaque for Franz Boas in Minden"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boas1881.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boas1881.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Boas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1881",
+   "width": 650,
+   "height": 995,
+   "caption": "Franz Boas's doctoral dissertation on the colour of water, Kiel, 1881"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20Boas%20map.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franz_Boas_map.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Boas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1885-02-27",
+   "width": 372,
+   "height": 484,
+   "caption": "A speculative map of Ellesmere Island drawn by Franz Boas, 1885"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter%20Suit%20Eskimo%20Inuit%201901%20Franz%20Boas.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Winter_Suit_Eskimo_Inuit_1901_Franz_Boas.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Boas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1901",
+   "width": 270,
+   "height": 593,
+   "caption": "An Inuit figure in a winter suit, from Boas's 1901 book on the Eskimo of Baffin Land"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V63%20D575%20Columbia%20university%20library.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V63_D575_Columbia_university_library.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1903",
+   "width": 1596,
+   "height": 830,
+   "caption": "Columbia University Library, 1903"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W.E.B.%20Du%20Bois%20by%20James%20E.%20Purdy%2C%201907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:W.E.B._Du_Bois_by_James_E._Purdy,_1907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James E. Purdy / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1907",
+   "width": 3528,
+   "height": 5092,
+   "caption": "W. E. B. Du Bois, photographed by James E. Purdy, 1907"
   }
  ],
  "check": {

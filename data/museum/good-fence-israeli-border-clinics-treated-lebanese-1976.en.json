@@ -248,7 +248,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -380,7 +381,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -450,7 +453,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -499,7 +504,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -593,7 +600,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -661,7 +672,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -737,7 +752,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1644,6 +1661,234 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Defence%20minister%20Shimon%20Peres%20visited%20the%20Good%20Fence%20on%20the%20Lebanese%20border%20to%20check%20on%20the%20medical%20aid%20given%20to%20the%20southern%20Lebanon%20residents%20%28FL45788094%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Defence_minister_Shimon_Peres_visited_the_Good_Fence_on_the_Lebanese_border_to_check_on_the_medical_aid_given_to_the_southern_Lebanon_residents_(FL45788094).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1976",
+   "width": 3328,
+   "height": 2023,
+   "caption": "An Israeli army medical tent at the Good Fence on the Lebanese border, 18 July 1976"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Defence%20minister%20Shimon%20Peres%20visited%20the%20Good%20Fence%20on%20the%20Lebanese%20border%20to%20check%20on%20the%20medical%20aid%20given%20to%20the%20southern%20Lebanon%20residents%20%28FL45788140%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Defence_minister_Shimon_Peres_visited_the_Good_Fence_on_the_Lebanese_border_to_check_on_the_medical_aid_given_to_the_southern_Lebanon_residents_(FL45788140).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1976",
+   "width": 2023,
+   "height": 3328,
+   "caption": "A patient waiting with her sick child at the Good Fence, 18 July 1976"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Defence%20minister%20Shimon%20Peres%20visited%20the%20Good%20Fence%20on%20the%20Lebanese%20border%20to%20check%20on%20the%20medical%20aid%20given%20to%20the%20southern%20Lebanon%20residents%20%28FL45787998%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Defence_minister_Shimon_Peres_visited_the_Good_Fence_on_the_Lebanese_border_to_check_on_the_medical_aid_given_to_the_southern_Lebanon_residents_(FL45787998).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1976",
+   "width": 3319,
+   "height": 2056,
+   "caption": "People waiting at the Israeli army medical tent at the Good Fence, 18 July 1976"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Defence%20minister%20Shimon%20Peres%20visited%20the%20Good%20Fence%20on%20the%20Lebanese%20border%20to%20check%20on%20the%20medical%20aid%20given%20to%20the%20southern%20Lebanon%20residents%20%28FL62526546%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Defence_minister_Shimon_Peres_visited_the_Good_Fence_on_the_Lebanese_border_to_check_on_the_medical_aid_given_to_the_southern_Lebanon_residents_(FL62526546).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1976",
+   "width": 2088,
+   "height": 3344,
+   "caption": "Defence Minister Shimon Peres visits the Good Fence to check the medical aid, 1976"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20good%20work%20at%20the%20Good%20Fence%20continues%20%28FL45774517%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_good_work_at_the_Good_Fence_continues_(FL45774517).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beate Hamizrachi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3177,
+   "height": 1999,
+   "caption": "Israeli soldiers help a sick Lebanese woman on her way to an Israeli hospital, January 1977"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL45796391%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL45796391).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yosi Elmakis",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3375,
+   "height": 2243,
+   "caption": "Lebanese residents pass the new Good Fence at Mt. Dov to receive medical treatment, 1977"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL45796284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL45796284).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yosi Elmakis",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3411,
+   "height": 2202,
+   "caption": "The new Good Fence at Mt. Dov, 21 July 1977"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL45796335%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL45796335).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yosi Elmakis",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3423,
+   "height": 2232,
+   "caption": "A soldier near the gate of the new Good Fence at Mt. Dov, 21 July 1977"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL62656255%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL62656255).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3423,
+   "height": 2272,
+   "caption": "People at a gate of the Good Fence on the Lebanese border, 1977"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL62656274%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL62656274).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3415,
+   "height": 2272,
+   "caption": "A meeting at a gate of the Good Fence on the Lebanese border, 1977"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Southern%20Lebanese%20population%20asked%20to%20open%20another%20Good%20Fence%20at%20the%20border%20between%20the%20two%20countries%20%28FL62656229%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Southern_Lebanese_population_asked_to_open_another_Good_Fence_at_the_border_between_the_two_countries_(FL62656229).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IPPA photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 3423,
+   "height": 2272,
+   "caption": "An armoured carrier near a gate of the Good Fence on the Lebanese border, 1977"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20and%20Lebanese%20flags%20at%20the%20Good%20Fence%20Memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_and_Lebanese_flags_at_the_Good_Fence_Memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Danielrosehill",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023",
+   "width": 4080,
+   "height": 3072,
+   "caption": "The flags of Israel and Lebanon at the Good Fence memorial in Metula, 2023"
   }
  ],
  "check": {

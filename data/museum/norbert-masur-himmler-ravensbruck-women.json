@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -234,7 +236,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -627,7 +633,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -1592,7 +1600,82 @@
    "date": "2019-04-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Kersten%201940s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Kersten_1940s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1940",
+   "width": 664,
+   "height": 822,
+   "caption": "פליקס קרסטן בשנות הארבעים"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix-Kersten-1920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix-Kersten-1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 1920,
+   "height": 2410,
+   "caption": "פליקס קרסטן, בערך 1920"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Kersten%20%281948%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Kersten_(1948).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1948",
+   "width": 1509,
+   "height": 1692,
+   "caption": "ד״ר פליקס קרסטן לפני ועדת החקירה בהאג, 15 בספטמבר 1948"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Folke%20Bernadotte%2C%20Count%20of%20Wisborg.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Folke_Bernadotte,_Count_of_Wisborg.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1942-07-09",
+   "width": 678,
+   "height": 800,
+   "caption": "פולקה ברנדוט, רוזן ויסבורג, 1942"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

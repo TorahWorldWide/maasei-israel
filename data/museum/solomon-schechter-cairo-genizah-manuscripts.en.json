@@ -153,7 +153,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -304,7 +306,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s4",
@@ -445,7 +452,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -567,7 +577,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -623,7 +634,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -698,7 +712,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1717,6 +1735,241 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solomon%20Schechter%20studying%20the%20fragments%20of%20the%20Cairo%20Genizah%2C%20c.%201898.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solomon_Schechter_studying_the_fragments_of_the_Cairo_Genizah,_c._1898.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://smarthistory.org/ben-ezra-synagogue-fustat-egypt/",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1898",
+   "width": 5665,
+   "height": 5000,
+   "caption": "Solomon Schechter at work among the Taylor-Schechter Genizah fragments, around 1898"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SolomonSchechter3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SolomonSchechter3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israel Mandelkern (1861-1947)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1915",
+   "width": 621,
+   "height": 943,
+   "caption": "A photograph of Solomon Schechter, published in a 1916 biography"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2098%201%2019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_98_1_19.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1912",
+   "width": 2657,
+   "height": 3359,
+   "caption": "Solomon Schechter in an etching by Hermann Struck, 1912 to 1913"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solomon%20Schechter%20%281915%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solomon_Schechter_(1915).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 489,
+   "height": 629,
+   "caption": "Portrait of Solomon Schechter, 1915"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20David%20Philipson%2C%20Dr.%20Solomon%20Schechter%2C%20Dr.%20Cyrus%20Alder%2C%20Dr.%20Sam%27l%20Schulman%20LCCN2014694542.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._David_Philipson,_Dr._Solomon_Schechter,_Dr._Cyrus_Alder,_Dr._Sam%27l_Schulman_LCCN2014694542.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1900",
+   "width": 5791,
+   "height": 4216,
+   "caption": "Solomon Schechter with David Philipson, Cyrus Adler and Samuel Schulman"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragment%20of%20the%20Cairo%20Genizah%20-%20Legal%20document%20T-S%208J5.5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Cairo_Genizah_-_Legal_document_T-S_8J5.5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "scribe: Ḥalfon b. Manasseh; translation: S.D. Goitein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 1367,
+   "height": 2024,
+   "caption": "Cairo Genizah fragment: a legal document in the hand of Halfon ben Manasseh, 1104"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragment%20of%20the%20Cairo%20Genizah%20-%20Legal%20document.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Cairo_Genizah_-_Legal_document.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "scribe: Ḥalfon b. Manasseh; translation: S.D. Goitein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 1224,
+   "height": 1633,
+   "caption": "Cairo Genizah fragment: a legal document dated 1135"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragment%20of%20the%20Cairo%20Genizah%20-%20The%20Passover%20Haggadah%2C%20pages%201%262%20plus%20ruler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Cairo_Genizah_-_The_Passover_Haggadah,_pages_1%262_plus_ruler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Younes and Soraya Nazarian Library, University of Haifa & The Friedberg Genizah Project",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2484,
+   "height": 1383,
+   "caption": "Two pages of a Passover Haggadah from the Cairo Genizah, University of Haifa library"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20Geniza%20-%20Obadiah%20Scroll%2C%20Document%20II%20%28Kaufmann%20Genizah%20Collection%2C%20MS%2024%2C%20f.%201r%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cairo_Geniza_-_Obadiah_Scroll,_Document_II_(Kaufmann_Genizah_Collection,_MS_24,_f._1r).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Obadiah the Proselyte",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 468,
+   "height": 684,
+   "caption": "The Obadiah Scroll from the Cairo Genizah, 12th century, Kaufmann Collection"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20-%20Coptic%20area%20-%20Ben%20Ezra%20Synagogue.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cairo_-_Coptic_area_-_Ben_Ezra_Synagogue.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "herr müller",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008",
+   "width": 3001,
+   "height": 2234,
+   "caption": "The Ben Ezra Synagogue in Cairo, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20of%20the%20Ben%20Ezra%20Synagogue%2C%20Old%20Cairo%2C%202020.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Ben_Ezra_Synagogue,_Old_Cairo,_2020.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Middle East Minorities",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2020",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Interior of the Ben Ezra Synagogue in Old Cairo, with the ark, 2020"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Ezra%20Synagogue-3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue-3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faris knight",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-10",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The entrance gate of the Ben Ezra Synagogue, Cairo"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20of%20the%20Ben%20Ezra%20Synagogue%2C%20Old%20Cairo%2C%202020.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_of_the_Ben_Ezra_Synagogue,_Old_Cairo,_2020.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Middle East Minorities",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2020",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Plaque of the Ben Ezra Synagogue, property of the Jewish Community of Cairo, 2020"
   }
  ],
  "check": {

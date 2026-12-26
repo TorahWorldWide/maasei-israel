@@ -161,7 +161,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -732,7 +734,16 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1724,6 +1735,195 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eyal Bartov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-08-17",
+   "width": 3246,
+   "height": 2255,
+   "caption": "זכר של יחמור פרסי בשמורת הכרמל, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%20Does.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_Does.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eyal Bartov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 800,
+   "height": 533,
+   "caption": "עדר נקבות של יחמור פרסי בצפון ישראל, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dama%20mesopotamica%20history%20distribution%20in%20the%2019%20century.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dama_mesopotamica_history_distribution_in_the_19_century.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fiver, der Hellseher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-05-16",
+   "width": 800,
+   "height": 406,
+   "caption": "מפת תפוצת היחמור הפרסי בתחילת המאה ה־19"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallow%20deer%20israel.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallow_deer_israel.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tamar Assaf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008-09-15",
+   "width": 2496,
+   "height": 1664,
+   "caption": "יחמור פרסי בהר הכרמל, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian-Fallow-Deer%20Hai-Bar-Carmel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian-Fallow-Deer_Hai-Bar-Carmel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prokurator11",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-06-27",
+   "width": 3456,
+   "height": 2592,
+   "caption": "יחמור פרסי בשמורת חי בר כרמל ליד חיפה, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20-%20Dama%20dama%20mesopotamica%20%284%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_-_Dama_dama_mesopotamica_(4).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "יחמורים פרסיים באזור הרבייה שלהם בחי בר כרמל, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SuperJew",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-31",
+   "width": 4288,
+   "height": 3216,
+   "caption": "יחמור פרסי בגן החיות התנ״כי בירושלים, 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%20fawn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_fawn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SuperJew",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-07-12",
+   "width": 2048,
+   "height": 1536,
+   "caption": "עופר של יחמור פרסי בגן החיות התנ״כי בירושלים, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%20feeding%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_feeding_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SuperJew",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-31",
+   "width": 4288,
+   "height": 3216,
+   "caption": "זכר של יחמור פרסי אוכל בגן החיות התנ״כי בירושלים, 2013"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian%20Fallow%20Deer%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Persian_Fallow_Deer_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SuperJew",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-26",
+   "width": 4288,
+   "height": 3216,
+   "caption": "יחמור פרסי רובץ בגן החיות התנ״כי בירושלים, 2017"
   }
  ],
  "check": {

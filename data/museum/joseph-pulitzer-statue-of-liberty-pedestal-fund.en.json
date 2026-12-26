@@ -193,7 +193,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m12"
    ]
   },
   {
@@ -256,7 +257,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7"
    ]
   },
   {
@@ -324,7 +326,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -559,7 +565,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -660,7 +670,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -710,7 +722,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1679,6 +1694,224 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Construction%20of%20the%20pedestal%20of%20the%20Statue%20of%20Liberty%20%281885%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Construction_of_the_pedestal_of_the_Statue_of_Liberty_(1885).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1885",
+   "width": 5674,
+   "height": 4463,
+   "caption": "Building the concrete lower part of the Statue of Liberty's pedestal, 1885"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Profile%20portrait%20of%20Joseph%20Pulitzer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Profile_portrait_of_Joseph_Pulitzer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benjamin Joseph Falk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1884",
+   "width": 1532,
+   "height": 2155,
+   "caption": "Profile portrait of Joseph Pulitzer, about 1884"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edward Moran",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1886",
+   "width": 1260,
+   "height": 1600,
+   "caption": "Edward Moran's painting of the Statue of Liberty unveiling, 28 October 1886"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PulitzerGlass.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PulitzerGlass.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otto Heinigke and Owen Bowen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1908-01-01",
+   "width": 400,
+   "height": 571,
+   "caption": "Liberty Enlightening the World stained glass window, once in the New York World Building"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Pulitzer%20age%2023.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Pulitzer_age_23.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1870",
+   "width": 1720,
+   "height": 2420,
+   "caption": "Joseph Pulitzer at the age of twenty-three"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pulitzer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pulitzer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1904",
+   "width": 1257,
+   "height": 1536,
+   "caption": "Joseph Pulitzer over front pages of his newspapers, chromolithograph, about 1904"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Pulitzer%2C%20Pres.%20Press%20Publishing%20Co.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Pulitzer,_Pres._Press_Publishing_Co.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moses King",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1899",
+   "width": 2262,
+   "height": 2888,
+   "caption": "Joseph Pulitzer, president of the Press Publishing Company, 1899"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20R.%20Miller%20-%20Joseph%20Pulitzer%20-%20Albert%20Pulitzer%20-%20The%20Hon.%20Proctor%20Knott%20-%20The%20Rev.%20E.F.%20Hatfield%2C%20D.D.%20-%20Alexander%20Sullivan%20LCCN2018645906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charles_R._Miller_-_Joseph_Pulitzer_-_Albert_Pulitzer_-_The_Hon._Proctor_Knott_-_The_Rev._E.F._Hatfield,_D.D._-_Alexander_Sullivan_LCCN2018645906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1883",
+   "width": 6337,
+   "height": 8736,
+   "caption": "1883 wood engraving page of portraits, among them Joseph and Albert Pulitzer"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Pulitzer%20AP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Pulitzer_AP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1900",
+   "width": 2087,
+   "height": 3000,
+   "caption": "Joseph Pulitzer, about 1900"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Liberty%20--%20Liberty%20Island%20New%20York%20Harbor%20%28NY%29%20April%202016%20%2826714239775%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_--_Liberty_Island_New_York_Harbor_(NY)_April_2016_(26714239775).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ron Cogswell from Arlington, Virginia, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016",
+   "width": 2314,
+   "height": 3784,
+   "caption": "The Statue of Liberty on Liberty Island, New York Harbor, 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20to%20Pedestal%2C%20Statue%20of%20Liberty%20National%20Monument%2C%20New%20York%2C%20New%20York%20%2833627378858%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Pedestal,_Statue_of_Liberty_National_Monument,_New_York,_New_York_(33627378858).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ken Lund from Reno, Nevada, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-03-30",
+   "width": 4323,
+   "height": 3319,
+   "caption": "Entrance to the pedestal of the Statue of Liberty, 2019"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Pulitzer%203c%201947%20issue%20U.S.%20stamp.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Pulitzer_3c_1947_issue_U.S._stamp.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bureau of Engraving and Printing.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947-04-10",
+   "width": 1960,
+   "height": 1270,
+   "caption": "1947 US 3-cent stamp marking 100 years since Joseph Pulitzer's birth"
   }
  ],
  "check": {

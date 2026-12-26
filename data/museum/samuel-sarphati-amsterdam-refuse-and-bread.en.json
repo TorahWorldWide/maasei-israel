@@ -143,7 +143,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -207,7 +208,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -338,7 +341,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -405,7 +410,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -713,7 +720,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1647,6 +1659,152 @@
    ],
    "spoken": "nl",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SamuelSarphati.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SamuelSarphati.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sybrand Altmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1860",
+   "width": 3001,
+   "height": 3837,
+   "caption": "Samuel Sarphati, Dutch physician and city planner, in a portrait from 1860"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wegner%20en%20Mottu%2C%20Afb%20OSIM00002002900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wegner_en_Mottu,_Afb_OSIM00002002900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wegner en Mottu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1860",
+   "width": 866,
+   "height": 1330,
+   "caption": "Studio photograph of Samuel Sarphati, around 1860"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Sarphati.%20Lithograph%20by%20H.%20Wolff.%20Wellcome%20V0005216.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_Sarphati._Lithograph_by_H._Wolff._Wellcome_V0005216.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/image/V0005216.html Wellcome Collection gallery (2018-04-02): https://wellcomecollection.org/works/fcrn842x CC-BY-4.0",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "width": 2500,
+   "height": 2865,
+   "caption": "Samuel Sarphati in a lithograph by H. Wolff"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Samuel%20Sarphati%2C%20RP-P-1937-1481.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Samuel_Sarphati,_RP-P-1937-1481.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1865",
+   "width": 4068,
+   "height": 5366,
+   "caption": "Printed portrait of Samuel Sarphati, made between 1865 and 1866"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20monument%20voor%20Samuel%20Sarphati%20in%20het%20Sarphatipark%2C%20onthuld%20in%201886.%20Foto%20oorspronkelijk%20uitgegeven%20door%20A.%20Jager.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_monument_voor_Samuel_Sarphati_in_het_Sarphatipark,_onthuld_in_1886._Foto_oorspronkelijk_uitgegeven_door_A._Jager.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andries Jager",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1886",
+   "width": 5038,
+   "height": 6832,
+   "caption": "The monument to Samuel Sarphati in Sarphatipark, Amsterdam, in 1886, the year it was unveiled"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20monument%20voor%20Samuel%20Sarphati%20in%20het%20Sarphatipark%2C%20onthuld%20in%201886%2C%20Afb%20ANWZ00455000001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_monument_voor_Samuel_Sarphati_in_het_Sarphatipark,_onthuld_in_1886,_Afb_ANWZ00455000001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heynert, A.C.B. (1853-1942)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1900",
+   "width": 1249,
+   "height": 1600,
+   "caption": "The Sarphati monument in Sarphatipark, Amsterdam, around 1900"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20monument%20samuel%20sarphati.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_monument_samuel_sarphati.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikifrits",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-05-10",
+   "width": 1166,
+   "height": 1800,
+   "caption": "The monument to Samuel Sarphati in Sarphatipark, Amsterdam, in 2025"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarphati%20monument.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarphati_monument.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "SanderK",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 2288,
+   "height": 1712,
+   "caption": "The Samuel Sarphati monument and its fountains in Sarphatipark, Amsterdam, 2005"
   }
  ],
  "check": {

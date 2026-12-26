@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -211,7 +213,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -549,7 +554,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -590,7 +597,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -715,7 +730,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1701,7 +1720,244 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garcia%20de%20Orta%20%28c.%201906%29%20-%20Veloso%20Salgado.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garcia_de_Orta_(c._1906)_-_Veloso_Salgado.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Veloso Salgado",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1906",
+   "width": 1214,
+   "height": 1909,
+   "caption": "גרסיה דה אורטה בציור הרפואה הפורטוגלית של ולוזו סלגדו, בערך 1906"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garcia%20de%20Orta%20Coloquios%201563%20tp%20Torre%20do%20Tombo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garcia_de_Orta_Coloquios_1563_tp_Torre_do_Tombo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Garcia de Orta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1563",
+   "width": 404,
+   "height": 581,
+   "caption": "דף השער של ספרו של אורטה על הצמחים והתרופות של הודו, נדפס בגואה, 1563"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orta%20Clusius%20tp.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orta_Clusius_tp.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carolus Clusius; Plantin publishing house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 515,
+   "height": 759,
+   "caption": "דף השער של התרגום הלטיני של קלוזיוס לספרו של אורטה, 1567"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%20102%29%20BHL7331352.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_102)_BHL7331352.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1367,
+   "height": 2164,
+   "caption": "חיתוך עץ של ציפורן מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%20107%29%20BHL7331357.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_107)_BHL7331357.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1246,
+   "height": 2164,
+   "caption": "חיתוך עץ של אשכול פלפל מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%2072%29%20BHL7331322.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_72)_BHL7331322.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1200,
+   "height": 2133,
+   "caption": "חיתוך עץ של עלה ומקל קינמון מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%20119%29%20BHL7331369.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_119)_BHL7331369.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1224,
+   "height": 2164,
+   "caption": "חיתוך עץ של אגוז האראקה מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%2040%29%20BHL7331290.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_40)_BHL7331290.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1253,
+   "height": 2133,
+   "caption": "חיתוך עץ של לכה על ענפיה מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aromatum%2C%20et%20simplicium%20aliquot%20medicamentorum%20apud%20Indos%20nascentium%20historia%20%28Page%20159%29%20BHL7331409.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aromatum,_et_simplicium_aliquot_medicamentorum_apud_Indos_nascentium_historia_(Page_159)_BHL7331409.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clusius, Carolus; Orta, Garcia de; Plantin, Christophe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1567",
+   "width": 1336,
+   "height": 2164,
+   "caption": "חיתוך עץ של קוסטוס הודי מהמהדורה הלטינית של קלוזיוס, 1567"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garcia%20de%20Orta%20e%20os%20m%C3%A9dicos%20portugueses%20%281905%29%2C%20estudo%20-%20Veloso%20Salgado.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garcia_de_Orta_e_os_m%C3%A9dicos_portugueses_(1905),_estudo_-_Veloso_Salgado.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Veloso Salgado",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1905",
+   "width": 781,
+   "height": 613,
+   "caption": "גרסיה דה אורטה והרופאים הפורטוגלים, סקיצה של ולוזו סלגדו, 1905"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martins%20Correia%20Monumento%20a%20Garcia%20de%20Orta%207676.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Martins_Correia_Monumento_a_Garcia_de_Orta_7676.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manuelvbotelho",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-06-12",
+   "width": 667,
+   "height": 1000,
+   "caption": "האנדרטה לגרסיה דה אורטה מאת מרטינש קוריאה, המכון לרפואה טרופית, ליסבון"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garcia%20de%20Orta%20-%20estatua.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garcia_de_Orta_-_estatua.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JotaCartas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-02",
+   "width": 2880,
+   "height": 3840,
+   "caption": "פסל של גרסיה דה אורטה מאת אירנה וילאר, 1971"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PRT-200e1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PRT-200e1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Impresa Nacional - Casa da Moeda (coin), Mvllez (photograph)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1998",
+   "width": 546,
+   "height": 274,
+   "caption": "מטבע פורטוגלי של 200 אסקודו ועליו גרסיה דה אורטה, 1998"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

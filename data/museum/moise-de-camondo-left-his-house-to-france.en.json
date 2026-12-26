@@ -177,7 +177,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -240,7 +244,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m21"
+   ]
   },
   {
    "id": "s3",
@@ -310,7 +321,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -350,7 +363,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -480,7 +495,14 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m18",
+    "m19"
    ]
   },
   {
@@ -546,7 +568,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -688,7 +711,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5"
    ]
   }
  ],
@@ -1644,6 +1668,358 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moise%20de%20camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moise_de_camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 260,
+   "height": 361,
+   "caption": "Moïse de Camondo"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20lieutenant%20pilote%20aviateur%20Nissim%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_lieutenant_pilote_aviateur_Nissim_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "divers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1917",
+   "width": 1758,
+   "height": 2448,
+   "caption": "Lieutenant pilot Nissim de Camondo, 1917"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim-de-Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim-de-Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moonik",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-19",
+   "width": 2848,
+   "height": 4288,
+   "caption": "Entrance of the Nissim de Camondo Museum, in Moïse de Camondo's house in Paris, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20%2875008%29%20H%C3%B4tel%20Mo%C3%AFse%20de%20Camondo%2005.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_(75008)_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GO69",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-08",
+   "width": 2381,
+   "height": 1786,
+   "caption": "The Hôtel Moïse de Camondo in Paris, seen from its courtyard, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20-%20Grand%20Salon.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_-_Grand_Salon.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2008-02-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The Grand Salon of the Nissim de Camondo Museum, Paris"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20-%20Grand%20Bureau.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_-_Grand_Bureau.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2008-02-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The Grand Bureau, the study, in the Nissim de Camondo Museum, Paris"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20-%20Library.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_-_Library.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2008-02-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The library of the Nissim de Camondo Museum, Paris"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20-%20Dining%20Room.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_-_Dining_Room.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2008-02-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The dining room of the Nissim de Camondo Museum, Paris"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20-%20silver%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_-_silver_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2008-02-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Silver from the Orloff service commissioned by Catherine II, 1770, in the museum"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camondo%20Cour.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camondo_Cour.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomon",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-28",
+   "width": 3456,
+   "height": 4608,
+   "caption": "The courtyard of the Hôtel Camondo in Paris, seen from above"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20jardin%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_jardin_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chatsam",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-02-05",
+   "width": 4000,
+   "height": 6000,
+   "caption": "The garden of the Hôtel Moïse de Camondo in Paris, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1060426%20Paris%20VIII%20rue%20de%20Monceau%20n%C2%B063%20mus%C3%A9e%20Nissim%20de%20Camondo%20rwk.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1060426_Paris_VIII_rue_de_Monceau_n%C2%B063_mus%C3%A9e_Nissim_de_Camondo_rwk.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mbzt",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-31",
+   "width": 2000,
+   "height": 1580,
+   "caption": "Rue de Monceau in Paris, with the Nissim de Camondo Museum at number 63"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20%2875008%29%20H%C3%B4tel%20Mo%C3%AFse%20de%20Camondo%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_(75008)_H%C3%B4tel_Mo%C3%AFse_de_Camondo_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GO69",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-08",
+   "width": 2381,
+   "height": 1228,
+   "caption": "The courtyard and gateway of the Hôtel Moïse de Camondo in Paris, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moise%20de%20Camondo%20par%20SEM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moise_de_Camondo_par_SEM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sem",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 1476,
+   "height": 2573,
+   "caption": "Moïse de Camondo drawn by the caricaturist Sem, circa 1920"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mo%C3%AFse%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mo%C3%AFse_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "divers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1870",
+   "width": 306,
+   "height": 400,
+   "caption": "Moïse de Camondo, a portrait from about 1870"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20%2875008%29%20Mus%C3%A9e%20Nissim%20de%20Camondo%20Cuisine%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_(75008)_Mus%C3%A9e_Nissim_de_Camondo_Cuisine_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GO69",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-03-08",
+   "width": 1786,
+   "height": 2381,
+   "caption": "The kitchen of the Hôtel Moïse de Camondo, now part of the museum"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20%2875008%29%20Mus%C3%A9e%20Nissim%20de%20Camondo%20Cuisine%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_(75008)_Mus%C3%A9e_Nissim_de_Camondo_Cuisine_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GO69",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-03-08",
+   "width": 1786,
+   "height": 2381,
+   "caption": "Copper pans on the kitchen shelves of the Hôtel Moïse de Camondo"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20de-CAMONDO%20M%20CIM-Paris-Montmartre%2803%29%202015-04.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HC_de-CAMONDO_M_CIM-Paris-Montmartre(03)_2015-04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ederolland EdR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-28",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The Camondo family chapel in Montmartre Cemetery, Paris"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camondo%20Fa%C3%A7ade%20Jardin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camondo_Fa%C3%A7ade_Jardin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomon",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-06",
+   "width": 3456,
+   "height": 4608,
+   "caption": "Detail of the garden façade of the Hôtel Camondo"
   }
  ],
  "check": {

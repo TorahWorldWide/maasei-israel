@@ -143,7 +143,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -520,7 +522,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -619,7 +624,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m9"
    ]
   },
   {
@@ -698,7 +705,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m7"
    ]
   }
  ],
@@ -1615,6 +1624,138 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Hahn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kurt_Hahn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ryswyles",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-12-12",
+   "width": 512,
+   "height": 368,
+   "caption": "Kurt Hahn seated at a desk."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurt%20Hahn%20-%20Plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kurt_Hahn_-_Plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dotx3",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-06-07",
+   "width": 2923,
+   "height": 1949,
+   "caption": "Plaque at Atlantic College listing initiatives Hahn helped found, including Outward Bound 1941."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landing%20stage-pier%20at%20Aberdovey-Aberdyfi%20-%20geograph.org.uk%20-%205148687.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landing_stage-pier_at_Aberdovey-Aberdyfi_-_geograph.org.uk_-_5148687.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mike Dodman",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-08-17",
+   "width": 800,
+   "height": 533,
+   "caption": "The landing stage pier at Aberdovey, Wales, 2015."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aberdyfi%20pier%20from%20the%20west%20-%20geograph.org.uk%20-%201499638.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aberdyfi_pier_from_the_west_-_geograph.org.uk_-_1499638.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nigel Brown",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-09-21",
+   "width": 640,
+   "height": 467,
+   "caption": "Aberdyfi pier seen from the west, 2009."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Hahn%20Kurt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Hahn_Kurt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georg Longino",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-02-08",
+   "width": 3372,
+   "height": 2660,
+   "caption": "Kurt Hahn's grave in the Stefansfeld cemetery in Salem."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reinhold%20Lepsius%201892%20in%20seinem%20M%C3%BCnchner%20Atelier.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reinhold_Lepsius_1892_in_seinem_M%C3%BCnchner_Atelier.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Teufel (1845-1912)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1892",
+   "width": 6135,
+   "height": 4444,
+   "caption": "Reinhold Lepsius's Munich studio, 1892, with a portrait of Charlotte Hahn, Kurt's mother."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KurtHahn2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KurtHahn2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meelar",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-07-05",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Sign for the Kurt Hahn Expeditionary Learning School, on a school campus, 2025."
   }
  ],
  "check": {

@@ -39,7 +39,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולדה ונפטרה",
@@ -150,7 +152,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -493,7 +498,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -529,7 +538,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1119,7 +1131,139 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9cile%20Charlotte%20Furtado-Heine%20%281821-1896%29%2C%20by%20Hermann%20Fidel%20Winterhalter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A9cile_Charlotte_Furtado-Heine_(1821-1896),_by_Hermann_Fidel_Winterhalter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Winterhalter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1850",
+   "width": 2208,
+   "height": 3200,
+   "caption": "ססיל פורטדו היינה בציור שמן של הרמן וינטרהלטר."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9cile%20Furtado-Heine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A9cile_Furtado-Heine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonyme ou inconnu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013-02-23",
+   "width": 1408,
+   "height": 1898,
+   "caption": "תחריט של ססיל פורטדו היינה."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Furtado-Heine%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Furtado-Heine_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miniwark",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-25",
+   "width": 4000,
+   "height": 3000,
+   "caption": "הכתובת מעל הכניסה לווילה פורטדו היינה בניס: וילת הקצינים."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Furtado-Heine%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Furtado-Heine_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miniwark",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-25",
+   "width": 4000,
+   "height": 3000,
+   "caption": "וילה פורטדו היינה בניס, 2011."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Furtado-Heine%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Furtado-Heine_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miniwark",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-25",
+   "width": 4000,
+   "height": 3000,
+   "caption": "מבט נוסף על וילה פורטדו היינה בניס, 2011."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Rue%20C%C3%A9cile%20Furtado%20Heine%20-%20Paris%20XIV%20%28FR75%29%20-%202023-05-29%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Rue_C%C3%A9cile_Furtado_Heine_-_Paris_XIV_(FR75)_-_2023-05-29_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-05-29",
+   "width": 3343,
+   "height": 2808,
+   "caption": "שלט הרחוב בפריז הנושא את שמה: מייסדת מפעלי צדקה."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1250116%20Paris%20XIV%20rue%20Furtado-Heine%20rwk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1250116_Paris_XIV_rue_Furtado-Heine_rwk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mbzt",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-12",
+   "width": 2000,
+   "height": 1491,
+   "caption": "רחוב פורטדו היינה ברובע ה־14 של פריז, 2014."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Role",
@@ -227,7 +229,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -312,7 +318,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -436,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -701,7 +714,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1632,7 +1649,214 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie%20Hore.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leslie_Hore.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bassano Ltd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1935",
+   "width": 599,
+   "height": 800,
+   "caption": "Portrait of Leslie Hore-Belisha, 1935."
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20London%2C%20a%20Belisha%20beacon%20and%20cathedral%20clock%20-%20geograph.org.uk%20-%203682323.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:City_of_London,_a_Belisha_beacon_and_cathedral_clock_-_geograph.org.uk_-_3682323.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chris Downer",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-09-28",
+   "width": 479,
+   "height": 640,
+   "caption": "A Belisha beacon in the City of London, with a church clock behind it."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Belisha%20Beacon%20-%20geograph.org.uk%20-%204109573.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Belisha_Beacon_-_geograph.org.uk_-_4109573.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Clark",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-08-07",
+   "width": 2323,
+   "height": 1920,
+   "caption": "A Belisha beacon beside a pedestrian crossing."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belisha%20beacon%20in%20Fetter%20Lane%20-%20geograph.org.uk%20-%201802863.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belisha_beacon_in_Fetter_Lane_-_geograph.org.uk_-_1802863.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Basher Eyre",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-04-08",
+   "width": 480,
+   "height": 640,
+   "caption": "A Belisha beacon in Fetter Lane, London, 2010."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victorian%20pillar%20box%20and%20Belisha%20beacons%2C%20St%20Pancras%20Way%20-%20geograph.org.uk%20-%201712548.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Victorian_pillar_box_and_Belisha_beacons,_St_Pancras_Way_-_geograph.org.uk_-_1712548.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "kim traynor",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-02-13",
+   "width": 480,
+   "height": 640,
+   "caption": "Belisha beacons beside a Victorian pillar box on St Pancras Way, London, 2010."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orange%20street%20lighting%20and%20Belisha%20beacons%20-%20geograph.org.uk%20-%20959678.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orange_street_lighting_and_Belisha_beacons_-_geograph.org.uk_-_959678.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Camilla Comeau",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2003-09-20",
+   "width": 640,
+   "height": 480,
+   "caption": "Belisha beacons at a crossing at night, under orange street lighting, 2003."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Belisha%22%20beacon%2C%20Antrim%20-%20geograph.org.uk%20-%202742348.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Belisha%22_beacon,_Antrim_-_geograph.org.uk_-_2742348.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Bridge",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-12-27",
+   "width": 638,
+   "height": 640,
+   "caption": "A Belisha beacon in Antrim, 2011."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20Belisha%20Beacon.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Victoria_Belisha_Beacon.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "TeWeBs",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-05",
+   "width": 3264,
+   "height": 4352,
+   "caption": "A Belisha beacon on a black and white pole in Victoria, Gozo, 2019."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zebrite%20Belisha%20Beacon%20-%20geograph.org.uk%20-%201742928.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zebrite_Belisha_Beacon_-_geograph.org.uk_-_1742928.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerald England",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-03-08",
+   "width": 640,
+   "height": 480,
+   "caption": "A newer Zebrite Belisha beacon with a ring of flashing lights, 2010."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leslie%20Hore-Belisha%201951.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leslie_Hore-Belisha_1951.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Cohen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1951-03-26",
+   "width": 366,
+   "height": 572,
+   "caption": "Leslie Hore-Belisha in the Knesset, 26 March 1951."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wwwm1027.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wwwm1027.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Cohen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1951-03-26",
+   "width": 3066,
+   "height": 2052,
+   "caption": "Leslie Hore-Belisha in the Knesset with Yosef Sprinzak and Moshe Sharett, 1951."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

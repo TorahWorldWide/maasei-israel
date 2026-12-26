@@ -184,7 +184,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -438,7 +445,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m8"
    ]
   },
   {
@@ -503,7 +511,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   },
   {
@@ -565,7 +574,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   },
   {
@@ -731,7 +741,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m7",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1725,6 +1740,177 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Rabbi%20Henry%20Cohen%2C%201951%2C%20photograph%20in%20sepia%20tones%2C%20Rosenberg%20Library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rabbi_Henry_Cohen,_1951,_photograph_in_sepia_tones,_Rosenberg_Library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "date": "1951",
+   "width": 488,
+   "height": 640,
+   "caption": "Portrait of Rabbi Henry Cohen, a sepia photograph from 1951"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Rabbi%20Henry%20Cohen%20by%20Elias%20B.%20Harris%2C%20oil%20on%20canvas%2C%20Rosenberg%20Library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rabbi_Henry_Cohen_by_Elias_B._Harris,_oil_on_canvas,_Rosenberg_Library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elias B. Harris",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1950",
+   "width": 389,
+   "height": 494,
+   "caption": "Portrait of Rabbi Henry Cohen, oil on canvas by Elias B. Harris"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Rabbi%20Henry%20Cohen%2C%20oil%20on%20photograph%2C%20Rosenberg%20Library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Rabbi_Henry_Cohen,_oil_on_photograph,_Rosenberg_Library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Verkin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1950",
+   "width": 383,
+   "height": 451,
+   "caption": "Portrait of Rabbi Henry Cohen by Paul Verkin, oil on a photograph, circa 1950"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PRINCIPAL%20SIDE%20-%20B%27nai%20Israel%20Synagogue%2C%20707%20Twenty-second%20Street%2C%20Galveston%2C%20Galveston%20County%2C%20TX%20HABS%20TEX%2C84-GALV%2C16-1.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PRINCIPAL_SIDE_-_B%27nai_Israel_Synagogue,_707_Twenty-second_Street,_Galveston,_Galveston_County,_TX_HABS_TEX,84-GALV,16-1.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/pictures/item/tx0068.photos.157223p",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1933",
+   "width": 3624,
+   "height": 5000,
+   "caption": "B'nai Israel Synagogue on Twenty-second Street, Galveston, a historic survey photograph"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20Israel%20Synagogue%20%26%20Community%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_Israel_Synagogue_%26_Community_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "i_am_jim",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-08",
+   "width": 2957,
+   "height": 2460,
+   "caption": "B'nai Israel Synagogue in Galveston and the Community House named for Henry Cohen, 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20Israel%20-%20Galveston%2C%20Texas%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_Israel_-_Galveston,_Texas_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farragutful",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 3798,
+   "height": 5404,
+   "caption": "Texas historical marker titled The Galveston Movement, at B'nai Israel Synagogue, Galveston"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20Israel%20-%20Galveston%2C%20Texas%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_Israel_-_Galveston,_Texas_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farragutful",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 3943,
+   "height": 3713,
+   "caption": "Congregation B'nai Israel Synagogue in Galveston, Texas, in 2023"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20Israel%20-%20Galveston%2C%20Texas%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_Israel_-_Galveston,_Texas_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farragutful",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 5617,
+   "height": 3864,
+   "caption": "The Henry Cohen Community House beside the former B'nai Israel Synagogue, Galveston, 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mogen%20david.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mogen_david.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nsaum75 at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007",
+   "width": 500,
+   "height": 491,
+   "caption": "A Star of David between the Community House and the old synagogue in Galveston"
   }
  ],
  "check": {

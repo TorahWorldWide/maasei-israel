@@ -1,0 +1,1364 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "mozelle-ezra-calcutta-hospital",
+ "deed": "מוזל עזרא הקימה בכלכותה ב-1887 את בית החולים עזרא, שהיה פתוח לבני כל העדות.",
+ "canonical_type": "historical-figure",
+ "year": "1887",
+ "title": "מוזל עזרא הקימה בכלכותה שבהודו בית חולים לבני כל הקהילות, לא רק ליהודים, לזכר בעלה",
+ "trailer": [
+  {
+   "text": "מוזל עזרא, אלמנה יהודייה מכלכותה שבהודו, הקימה ב-1887 את בית החולים עזרא לזכר בעלה.",
+   "claims": [
+    "c24",
+    "c4",
+    "c65"
+   ]
+  },
+  {
+   "text": "בית החולים היה פתוח לבני כל הקהילות, יהודים ולא יהודים, והיו בו סידורים מיוחדים ליהודים.",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "text": "לפי האנציקלופדיה היהודית, הוא עלה 125,000 רופי, והמייסדת שילמה את כל ההוצאות חוץ מאלה של הרופאים.",
+   "claims": [
+    "c29"
+   ]
+  },
+  {
+   "text": "לפי בלוג של תלמיד לשעבר במכללה לרפואה בעיר, הייתה שם מחלקה ששמורה ליהודים, והכותב ראה אותה בשימוש רק פעם אחת בימי לימודיו.",
+   "claims": [
+    "c50",
+    "c45"
+   ]
+  },
+  {
+   "text": "המטופלת הייתה נערה יהודייה צעירה, והיא סיפרה לאן היא עומדת לנסוע.",
+   "claims": [
+    "c45",
+    "c51"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "המייסדת",
+   "value": "מוזל עזרא (1853-1922)",
+   "claims": [
+    "c3",
+    "c24"
+   ]
+  },
+  {
+   "label": "המקום",
+   "value": "כלכותה, היום קולקטה, הודו",
+   "claims": [
+    "c3",
+    "c65"
+   ]
+  },
+  {
+   "label": "שנת הייסוד",
+   "value": "1887",
+   "claims": [
+    "c25",
+    "c24"
+   ]
+  },
+  {
+   "label": "המטופלים הראשונים",
+   "value": "9 באפריל 1888",
+   "claims": [
+    "c27"
+   ]
+  },
+  {
+   "label": "למי נפתח",
+   "value": "לבני כל הקהילות, יהודים ולא יהודים, עם סידורים מיוחדים ליהודים",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "label": "העלות",
+   "value": "125,000 רופי",
+   "claims": [
+    "c29"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "בת למשפחת ששון, אישה ממשפחת עזרא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מוזל עזרא נולדה ב-1853.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "אביה היה סר אלברט ששון, איש עסקים ונדבן בגדאדי, ואמה הייתה חנה מאיר ששון.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "הבגדאדים בהודו היו יהודים שמוצאם בבגדאד, בבצרה, בחאלב ובאזורים אחרים דוברי ערבית באימפריה העות'מאנית.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "ארכיון הנשים היהודיות מציג את מוזל בערך על נשים יהודיות בגדאדיות בהודו.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "גם בלוג זיכרונות מכלכותה קורא לה \"גברת יהודייה\".",
+      "claims": [
+       "c4"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "משפחת ששון הייתה אחת ממשפחות הסוחרים המובילות בקהילה.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "מוזל נישאה לאליאס עזרא, מנהיג קהילה ונדבן.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "משפחת עזרא הייתה המשפחה הדומיננטית בקהילה הבגדאדית במשך חלק גדול מתולדותיה.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "המשפחות המובילות התחתנו זו בזו לאורך הדורות, ונישואיה של מוזל היו אחד הקשרים האלה.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "המשפחות האלה צברו עושר עצום, העסיקו רבים מבני הקהילה וניהלו מוסדות דת וצדקה.",
+      "claims": [
+       "c8"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "הסוחר שרכב על הפיל של הראג'ה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "יהודים בגדאדים הגיעו להודו בסוף המאה ה-18, והקימו קהילות חשובות בכלכותה, בבומביי ובפונה.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "הסוחר היהודי הראשון שהתיישב בכלכותה היה שלום הכהן, שמוצאו מחאלב.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "הוא הגיע לעיר ב-1798, אחרי תקופה מוצלחת בסוראט.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "בכלכותה הוא פיתח מסחר רווחי בתכשיטים ובאבנים יקרות.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה היהודית, הראג'ה של לקנאו חיבב אותו מאוד, והוא אף זכה לרכוב איתו על הפיל שלו.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא והמתיישבים היהודים הראשונים האחרים סחרו באינדיגו, בשנהב, בכותנה, במשי ובקפה, ומאוחר יותר גם באופיום.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "לפי מאמר אקדמי מ-2023, האליטה של היהודים הבגדאדים עשתה את הונה כמתווכת של הבריטים בסחר האופיום.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "המאמר מונה בין המשפחות המתווכות את בני ששון מבומביי ואת בני עזרא מכלכותה.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "רוב בני האליטה עברו אחר כך לתחומים אחרים, כמו תעשייה, תה ונדל\"ן.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "הבניינים של משפחת עזרא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "יוסף עזרא הגיע לכלכותה לתקופה קצרה.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "בנו דוד חזר לעיר והתחיל לבנות את האימפריה של משפחת עזרא.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "דוד השקיע בנדל\"ן.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "הוא הבין שמחירם של הרחובות העלובים והמפוקפקים של כלכותה, בירת הודו הבריטית, יהיה בקרוב גבוה.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם בעלה של מוזל, אליאס דוד יוסף עזרא, היה איל נדל\"ן.",
+      "claims": [
+       "c18",
+       "c19"
+      ]
+     },
+     {
+      "text": "אחד הבניינים שהקים הוא צ'ורינגי מנשן, קרוב למיידאן.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "בלוג הזיכרונות מכלכותה מכנה אותו \"מלך הנדל\"ן\" של העיר באמצע המאה ה-19.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "רחוב עזרא בקולקטה, שמה של העיר היום, קרוי על שם המשפחה.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אליאס גם ייסד את בית הכנסת מגן דוד.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "בית הכנסת נבנה לזכר אביו, דוד יוסף עזרא, שמת ב-1882. לפי אנציקלופדיה יודאיקה הוא נבנה ב-1884, ולפי אתר לייב היסטורי אינדיה ב-1885.",
+      "claims": [
+       "c22",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "אליאס פיצה בית כנסת אחר, נווה שלום, בהכנסה קבועה מקרן נאמנות.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה היהודית כתבה בתחילת המאה ה-20 שמגן דוד הוא בית הכנסת המפואר ביותר בכלכותה.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "בית החולים לזכר אליאס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1887 הקימה מוזל את בית החולים עזרא לזכר בעלה המנוח.",
+      "claims": [
+       "c24",
+       "c25"
+      ]
+     },
+     {
+      "text": "הוא היה פתוח לבני כל הקהילות, יהודים ולא יהודים, והיו בו סידורים מיוחדים ליהודים.",
+      "claims": [
+       "c26",
+       "c25"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה היהודית תיארה אותו כמוסד היהודי היחיד מסוגו בכלכותה.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "המטופלים הראשונים התקבלו ב-9 באפריל 1888.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "גם בלוג הזיכרונות כותב שבית החולים נפתח ב-1887, ומוסיף שלפי מקור אחד התקבלו בו מטופלים רק בשנה שאחריה.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי האנציקלופדיה היהודית, בית החולים עלה 125,000 רופי.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה, שיצאה לאור בתחילת המאה ה-20, כתבה שהמייסדת משלמת את כל ההוצאות חוץ מאלה של הרופאים.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "לפי הבלוג, בית החולים עמד ליד דרך קולוטולה, סמוך למתחם של אוניברסיטת כלכותה.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "תרומות בכלכותה, בירושלים ובעיראק",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מוזל עזרה להקל את העוני בקהילה היהודית בכלכותה.",
+      "claims": [
+       "c31",
+       "c3"
+      ]
+     },
+     {
+      "text": "היא תרמה ביד רחבה לבתי כנסת ולבתי ספר.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "בירושלים היא תמכה בנשים, בילדים, בתלמידים ובמטרות נוספות.",
+      "claims": [
+       "c32",
+       "c33"
+      ]
+     },
+     {
+      "text": "היא תרמה גם לאחזקת קבר עזרא בעיראק.",
+      "claims": [
+       "c32",
+       "c33"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם הנשים בקהילה הבגדאדית עסקו בנדבנות.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "נשים אמידות למדי בכלכותה ובבומביי פעלו כעובדות סוציאליות לא רשמיות בקרב העניים.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "לפי אנציקלופדיה יודאיקה, בקהילה בכלכותה הוקמו בתי חולים, בתי כנסת, בתי ספר לבנים ולבנות ומוסדות חינוך וצדקה אחרים.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "העשירים בצ'ורינגי והרוכלים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי ארכיון הנשים היהודיות, בימי חייה של מוזל מנתה הקהילה כ-1,800 נפש.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "האנציקלופדיה היהודית מנתה בתחילת המאה ה-20 כ-2,150 יהודים בכלכותה.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "150 מהם היו אירופים, והשאר ילידי טורקיה האסייתית, פרס ודרום ערב.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אותה אנציקלופדיה סיפרה שהיהודים העשירים גרים בצ'ורינגי, החלק הטוב ביותר של העיר.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "הרגליהם ולבושם היו אירופיים לכל דבר, אבל שפת הדיבור שלהם הייתה ערבית.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "בני המעמד הבינוני עבדו בין השאר כמתווכים.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "העניים החזיקו חנויות והתפרנסו מרוכלות.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "לשני בתי המסחר הגדולים של ששון, דוד ששון ושות' ו-א. א. ד. ששון ושות', היו סניפים בכלכותה.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הדורות הראשונים של יהודי כלכותה דיברו בבית ערבית יהודית.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "בשנות ה-90 של המאה ה-19 האנגלית כבר הייתה נפוצה ביניהם.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "הקהילה הייתה חלק מהאליטה הקולוניאלית, ובעיר הוקמו שני מועדונים יהודיים, ג'ודיאן ומכבי.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "הנערה במחלקה היהודית",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-2009 תיאר תלמיד לשעבר של המכללה לרפואה בכלכותה את בית החולים עזרא בבלוג אישי.",
+      "claims": [
+       "c30",
+       "c45",
+       "c46"
+      ]
+     },
+     {
+      "text": "לפי הבלוג, בימי הלימודים ההם פעלו בבניין מחלקת אף אוזן גרון ומחלקת החזה.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "הייתה בו גם מחלקה לסטודנטים.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "חלק מהמטופלים עברו ניתוח באזור האוזן או כריתת שקדים, ואחרים שהו זמן רב במחלקת השחפת.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "בניין עזרא היה ידוע בשקט שלו, בלי ההמולה הרגילה של שאר מחלקות המכללה לרפואה.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי הבלוג, הייתה שם גם מחלקה ששמורה ליהודים.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "הכותב ראה אותה בשימוש רק פעם אחת בימי לימודיו במכללה.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "אושפזה בה נערה יהודייה צעירה לניתוח להסרת התוספתן.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "לפי הבלוג, היא הייתה כנראה אחת האחרונות בכלכותה.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "היא סיפרה שבעוד כמה חודשים היא עוזבת לקנדה.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "הבלוג מציין שלמחלקת עזרא הייתה חשיבות היסטורית.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "הבן, הכלה והמדליה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מוזל עזרא מתה ב-1922.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "בנה, סר דוד עזרא (1871-1947), תפס את מקומו של אביו בקהילה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "הוא היה השריף של כלכותה ודירקטור בבנק המרכזי של הודו, והקים גן חיות פרטי.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "אשתו, ליידי רחל עזרא (1877-1952), המשיכה במסורת של אמה ושל חמותה.",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "בני הזוג נודעו בפעילותם הנדבנית.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "במשך עשרות שנים הם מילאו תפקיד מרכזי בהתפתחות החיים היהודיים בעיר, לצד מנהיגים ומשפחות אחרים.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "משפחת עזרא גם הובילה את הקליטה והשיקום של פליטים יהודים מאירופה, שהתחילו להגיע ב-1939.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "ב-1947 העניקה ממשלת בריטניה לליידי רחל עזרא את מדליית הזהב קייסר-אי-הינד.",
+      "claims": [
+       "c60",
+       "c56"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפני מלחמת העולם השנייה חיו בכלכותה כ-5,000 יהודים.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "ב-2010 נותרו בה פחות משלושה תריסרים.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "נכון ל-2014, לפי אל-ג'זירה, רוב התלמידות בבית הספר היהודי לבנות היו מוסלמיות.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "לפי דף של ארכיון הנשים היהודיות, כפי שנצפה ב-2024, בית החולים עזרא עדיין קיים, כחלק מהמכללה לרפואה בקולקטה.",
+      "claims": [
+       "c64"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "כמה יהודים חיו בכלכותה בימיה של מוזל עזרא?",
+   "versions": [
+    {
+     "says": "ארכיון הנשים היהודיות: כ-1,800 נפש בימי חייה.",
+     "claims": [
+      "c37"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה היהודית: כ-2,150 יהודים בתחילת המאה ה-20.",
+     "claims": [
+      "c38"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "לא מצאנו כמה מיטות היו בבית החולים וכמה מטופלים התקבלו בו בשנה.",
+   "claims": [
+    "c27"
+   ]
+  },
+  {
+   "text": "לא מצאנו פירוט של הסידורים המיוחדים ליהודים.",
+   "claims": [
+    "c26"
+   ]
+  },
+  {
+   "text": "לפי בלוג הזיכרונות מכלכותה, בית החולים היה מתנה של מוזל. לא מצאנו פירוט נוסף על מקור הכסף להקמתו.",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "text": "לא מצאנו דברים של מוזל עצמה על הסיבה שבגללה הקימה את בית החולים.",
+   "claims": [
+    "c24"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "מוזל עזרא נולדה ב-1853 לסר אלברט ששון ולחנה מאיר ששון.",
+   "source": "src1",
+   "quote": "Mozelle Ezra, born 1853, was the daughter of Sir Albert Sassoon, a Baghdadi businessman and philanthropist, and Hannah Meyer Sassoon.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "יהודים בגדאדים, מבגדאד, בצרה, חאלב ואזורים אחרים דוברי ערבית, הגיעו להודו בסוף המאה ה-18.",
+   "source": "src2",
+   "quote": "Baghdadi Jews, originating from Baghdad, Basra, Aleppo, and other Arabic-speaking parts of the Ottoman Empire, came to India in the late eighteenth century and forged important communities in Calcutta, Bombay, and Poona.",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "מוזל עזרא (1853-1922) מכלכותה, בתו של סר אלברט ששון ואשתו של אליאס עזרא, הקלה את עוני הקהילה היהודית ותרמה לבתי כנסת ולבתי ספר.",
+   "source": "src2",
+   "quote": "In Calcutta, Mozelle Ezra (1853–1922), the daughter of Sir Albert Sassoon and the wife of community leader and philanthropist Elia Ezra, eased the poverty of the Jewish community and donated generously to synagogues and schools.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "לפי הבלוג, בית החולים היה מתנה של גברת יהודייה, מוזל עזרא, לזכר בעלה, \"מלך הנדל\"ן\" של כלכותה.",
+   "source": "src3",
+   "quote": "It was the gift of a Jewish lady Mrs. Mozelle E. D. J. Ezra in memory of her husband who was the king of real estate in the Calcutta of the mid nineteenth century.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "משפחת ששון הייתה אחת ממשפחות הסוחרים המובילות בקהילה.",
+   "source": "src1",
+   "quote": "The Sassoon family, into which Mozelle was born, was one of the leading mercantile families of the community.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "היא הייתה אשתו של אליאס עזרא, מנהיג קהילה ונדבן.",
+   "source": "src1",
+   "quote": "She was the wife of community leader and philanthropist Elias Ezra.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "המשפחות המובילות התחתנו זו בזו, ומשפחת עזרא הייתה הדומיננטית בקהילה הבגדאדית במשך חלק גדול מתולדותיה.",
+   "source": "src1",
+   "quote": "The families intermarried over the generations, including Mozelle's marriage into the Ezra family, the dominant family in the Baghdadi community for much of its history.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "המשפחות המובילות צברו עושר עצום, העסיקו רבים מבני הקהילה וניהלו מוסדות דת וצדקה.",
+   "source": "src1",
+   "quote": "These leading families formed an elite and amassed tremendous wealth, employed many of the members of the Baghdadi Jewish community, and ran religious and charitable institutions.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הסוחר היהודי הראשון שהתיישב בכלכותה היה שלום הכהן, במקור מחאלב, שהגיע ב-1798.",
+   "source": "src4",
+   "quote": "The first Jewish merchant to settle there was Shalom b. Obadiah ha-Cohen (d. 1836), originally from Aleppo, who, after a successful stay in Surat, arrived in Calcutta in 1798",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא פיתח בכלכותה מסחר רווחי בתכשיטים ובאבנים יקרות.",
+   "source": "src4",
+   "quote": "and developed a profitable trade there in jewels and precious stones.",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הראג'ה של לקנאו חיבב אותו, והוא רכב איתו על הפיל שלו.",
+   "source": "src5",
+   "quote": "He became a favorite of the raja of Lucknow, and even had the honor of riding with him on his elephant.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "המתיישבים היהודים הראשונים סחרו באינדיגו, בשנהב, בכותנה, במשי ובסחורות נוספות, ומאוחר יותר באופיום.",
+   "source": "src6",
+   "quote": "Shalom and the other early Jewish settlers traded in indigo, ivory, cotton, yarn, gold leaf, silk, Veniceware, precious stones, coffee, and cash crops like sesame oil, jute, sugar, spices, indigo and later, opium.",
+   "locator": "chapter summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "האליטה של היהודים הבגדאדים עשתה את הונה כמתווכת של הבריטים בסחר האופיום.",
+   "source": "src7",
+   "quote": "The elite Baghdadi Jews made their fortunes by acting as intermediaries for the British in the opium trade",
+   "locator": "p. 17",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "בני ששון מבומביי ובני עזרא מכלכותה נמנים עם המשפחות הבגדאדיות שפעלו כמתווכות.",
+   "source": "src7",
+   "quote": "Many Baghdadi families such as the Sassoons of Bombay and Ezras of Calcutta, acted as intermediaries",
+   "locator": "p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "רוב בני האליטה עברו לתחומים אחרים, כמו תעשייה, תה ונדל\"ן.",
+   "source": "src7",
+   "quote": "Most among them shifted towards other fields such as industry, tea, and real estate",
+   "locator": "p. 17",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "יוסף עזרא הגיע לתקופה קצרה, ובנו דוד חזר והתחיל לבנות את האימפריה של המשפחה.",
+   "source": "src6",
+   "quote": "Around this time also arrived, for a brief period, Joseph Ezra whose son David Ezra, was soon to return to Calcutta and begin to create the Ezra empire.",
+   "locator": "chapter summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "דוד עזרא השקיע בנדל\"ן כי הבין שמחירי הרחובות בכלכותה יעלו.",
+   "source": "src6",
+   "quote": "With uncanny foresight, David invested in real estate, realizing that the dingy and disreputable streets of Calcutta would soon be commanding a high price as the capital of British India.",
+   "locator": "chapter summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "אליאס דוד יוסף עזרא, איל נדל\"ן, בנה בין השאר את צ'ורינגי מנשן ליד המיידאן.",
+   "source": "src8",
+   "quote": "Other buildings built by this real estate baron include Chowringhee Mansion close to the Maidan.",
+   "locator": "buildings paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "האנציקלופדיה היהודית: גברת מוזל א. ד. י. עזרא הקימה לזכר בעלה את המוסד היהודי היחיד מסוגו בכלכותה.",
+   "source": "src5",
+   "quote": "The Ezra Hospital, the only Jewish institution of its kind in Calcutta, was erected by Mrs. Mozelle E. D. J. Ezra in memory of her husband.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "רחוב עזרא בקולקטה קרוי על שם משפחת עזרא.",
+   "source": "src8",
+   "quote": "Ezra Street in Kolkata is named after this family of prominent Baghdadi Jews, the Ezras.",
+   "locator": "Ezra Street paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "אליאס דוד יוסף עזרא ייסד את מגן דוד ופיצה את נווה שלום בהכנסה קבועה מקרן נאמנות.",
+   "source": "src5",
+   "quote": "This compound is now occupied by the Magen David synagogue, whose founder, Elias David Joseph Ezra, compensated the Naveh Shalome by a permanent income from a trust fund.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "בית הכנסת מגן דוד נבנה ב-1884 לזכר דוד יוסף עזרא, שמת ב-1882.",
+   "source": "src4",
+   "quote": "It was followed by the Beth El in 1856 and then by Magen David, built in 1884 in memory of David Joseph Ezra (d. 1882).",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "האנציקלופדיה היהודית מתארת את מגן דוד כבית הכנסת המפואר ביותר בכלכותה.",
+   "source": "src5",
+   "quote": "The finest synagogue in Calcutta is the Magen David.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ב-1887 הקימה מוזל עזרא את בית החולים עזרא לזכר בעלה המנוח.",
+   "source": "src1",
+   "quote": "In 1887, Mozelle Ezra established the Ezra Hospital in memory of her late husband.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "ב-1887 היא הקימה לכבוד בעלה המנוח את בית החולים עזרא, שהיה פתוח לבני כל הקהילות עם סידורים מיוחדים ליהודים.",
+   "source": "src2",
+   "quote": "In 1887, she established the Ezra Hospital—open to all communities but with special provisions for Jews—in honor of her late husband.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "בית החולים היה פתוח לבני כל הקהילות, עם סידורים מיוחדים ליהודים.",
+   "source": "src1",
+   "quote": "It was open to all communities but had special provisions for Jews.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "המטופלים הראשונים התקבלו ב-9 באפריל 1888.",
+   "source": "src1",
+   "quote": "Ezra Hospital, a hospital in Kolkata established by Mozelle Ezra, admitted its first patients on April 9, 1888.",
+   "locator": "first sentence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "לפי הבלוג, בית החולים נפתח ב-1887, ומקור אחד טוען שמטופלים התקבלו רק בשנה שאחריה.",
+   "source": "src3",
+   "quote": "It was opened in 1887, though one source claims that patients were not admitted in it till the following year.",
+   "locator": "paragraph on the Ezra Ward",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "בית החולים עלה 125,000 רופי, והמייסדת שילמה את כל ההוצאות חוץ מאלה של הרופאים.",
+   "source": "src5",
+   "quote": "It cost 125,000 rupees; and all expenses, save those of doctors, are defrayed by the founder.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בית החולים עמד ליד דרך קולוטולה, סמוך למתחם אוניברסיטת כלכותה.",
+   "source": "src3",
+   "quote": "The Ezra Hospital was tucked away along the Colootola road adjacent to the Calcutta University complex.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "היא עזרה להקל את העוני בקהילה היהודית בכלכותה.",
+   "source": "src1",
+   "quote": "She helped ease the poverty of the Jewish community in Calcutta and donated generously to synagogues in schools.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "היא תמכה בנשים, בילדים, בתלמידים ובמטרות נוספות בירושלים, ובאחזקת קבר עזרא בעיראק.",
+   "source": "src2",
+   "quote": "She also contributed to supporting women, children, students, and other causes in Jerusalem, as well as to the maintenance of the tomb of Ezra in Iraq.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "גם הדף על בית החולים מזכיר את תמיכתה במטרות בירושלים ובקבר עזרא בעיראק.",
+   "source": "src1",
+   "quote": "She also helped to support women, children, students, and other causes in Jerusalem, as well as contributing to the maintenance of the tomb of Ezra in Iraq.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "גם נשות הקהילה עסקו בנדבנות.",
+   "source": "src2",
+   "quote": "The women, too, were involved in philanthropy.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "נשים אמידות למדי בכלכותה ובבומביי פעלו כעובדות סוציאליות לא רשמיות בקרב העניים.",
+   "source": "src2",
+   "quote": "Fairly well-off women in both Calcutta and Bombay served as informal social workers among the poor.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "הוקמו בתי חולים, בתי כנסת, בתי ספר ומוסדות חינוך וצדקה אחרים.",
+   "source": "src4",
+   "quote": "Hospitals, synagogues, boys' and girls' schools, and other educational and charitable institutions were established.",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "בימי חייה של מוזל עזרא מנתה הקהילה כ-1,800 נפש.",
+   "source": "src1",
+   "quote": "During Mozelle Ezra's lifetime, the community numbered some 1,800 people.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "בתחילת המאה ה-20 נמנו בכלכותה כ-2,150 יהודים, 150 מהם אירופים.",
+   "source": "src5",
+   "quote": "The Jews of Calcutta now number about 2,150, of whom 150 are European and the remainder natives of Asiatic Turkey, Persia, and southern Arabia.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "העשירים גרו בצ'ורינגי, חיו כאירופים ודיברו ערבית.",
+   "source": "src5",
+   "quote": "The rich Jews live in the best part of the town, the Chowrunghee, their habits and costumes being European in every respect, though their vernacular is Arabic.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "בני המעמד הבינוני עסקו בספקולציה ועבדו כמתווכים.",
+   "source": "src5",
+   "quote": "The middle-class Jews speculate in opium and stocks, and act as brokers.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "העניים החזיקו חנויות והתפרנסו מרוכלות.",
+   "source": "src5",
+   "quote": "The poor keep shops and earn a livelihood as hawkers.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "לשני בתי המסחר הגדולים של ששון היו סניפים בכלכותה.",
+   "source": "src5",
+   "quote": "The great houses David Sassoon & Co. and E. A. D. Sassoon & Co. have branch offices in Calcutta.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "הדורות הראשונים דיברו בבית ערבית יהודית, ובשנות ה-90 של המאה ה-19 האנגלית הייתה נפוצה.",
+   "source": "src6",
+   "quote": "Though the first generations of Calcutta Jews spoke Judeo–Arabic at home, by the 1890s English was widely spoken.",
+   "locator": "chapter summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "הקהילה הייתה חלק מהאליטה הקולוניאלית, ובעיר הוקמו המועדונים ג'ודיאן ומכבי.",
+   "source": "src6",
+   "quote": "The Jewish community of Kolkata was part of the colonial elite and two Jewish clubs were established in the city, the Judean and Maccabi clubs",
+   "locator": "chapter summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הכותב ראה את המחלקה היהודית בשימוש רק פעם אחת, כשאושפזה בה נערה יהודייה לניתוח תוספתן.",
+   "source": "src3",
+   "quote": "I have seen it in use only once in my days at the College when a young Jewish girl, probably one of the last in Calcutta was admitted for appendicectomy.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "בניין עזרא היה ידוע בשקט שלו לעומת שאר מחלקות המכללה לרפואה.",
+   "source": "src3",
+   "quote": "the Ezra Block was known for its quietness and lack of the usual hustle and bustle that was the usual scene in all other wards of the Medical College.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "בימי הלימודים של הכותב פעלו בבניין מחלקת אף אוזן גרון ומחלקת החזה.",
+   "source": "src3",
+   "quote": "it housed the ENT Department and the Chest Department",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "הייתה בו גם מחלקה לסטודנטים.",
+   "source": "src3",
+   "quote": "However it housed the Students’ Ward as well",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "המטופלים היו אחרי ניתוח באזור האוזן או כריתת שקדים, או שהו זמן רב במחלקת השחפת.",
+   "source": "src3",
+   "quote": "The patients either had had a mastoidectomy or a tonsillectomy and did not need much looking after, or were long term inhabitants of the TB ward.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לפי הבלוג, הייתה בו מחלקה שמורה ליהודים.",
+   "source": "src3",
+   "quote": "There used to be a Jewish ward in those days, reserved for Jews",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "הנערה סיפרה שהיא עוזבת לקנדה בעוד כמה חודשים.",
+   "source": "src3",
+   "quote": "She told me that she was leaving for Canada in a few months time.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "לפי הבלוג, למחלקת עזרא הייתה חשיבות היסטורית.",
+   "source": "src3",
+   "quote": "The Ezra Ward was however of historical importance.",
+   "locator": "paragraph on the hospital",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "מוזל עזרא מתה ב-1922.",
+   "source": "src1",
+   "quote": "Mozelle Ezra died in 1922.",
+   "locator": "end of article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "בנה סר דוד עזרא (1871-1947) תפס את מקום אביו בקהילה.",
+   "source": "src2",
+   "quote": "Her son, Sir David Ezra (1871–1947), assumed his father's position in the community.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "סר דוד היה השריף של כלכותה ודירקטור בבנק המרכזי של הודו, והקים גן חיות פרטי.",
+   "source": "src9",
+   "quote": "Sir David created a private zoo and was Sheriff of Calcutta and director of the Reserve Bank of India.",
+   "locator": "entry on Sir David Elias Ezra",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "ליידי רחל עזרא, אשתו של דוד, המשיכה במסורת של אמה ושל חמותה.",
+   "source": "src2",
+   "quote": "Lady Rachel Ezra (l877–1952), David Ezra's wife and Flora Sasson's daughter, continued in the tradition of her mother and mother-in-law.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "סר דוד עזרא ורחל אשתו נודעו שניהם בפעילות נדבנית.",
+   "source": "src9",
+   "quote": "He married Rachel, daughter of Solomon David Sassoon and were both famous for their philanthropic work.",
+   "locator": "entry on Sir David Elias Ezra",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "סר דוד וליידי עזרא מילאו במשך עשרות שנים תפקיד מרכזי בחיים היהודיים בכלכותה.",
+   "source": "src4",
+   "quote": "A central role in the development of Jewish life was played for many decades by Sir David and Lady Ezra",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "משפחת עזרא הובילה את קליטת הפליטים היהודים מאירופה, שהתחילו להגיע ב-1939.",
+   "source": "src2",
+   "quote": "The Ezras also took the lead in welcoming and rehabilitating European Jewish refugees, who started arriving in 1939.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ב-1947 העניקה ממשלת בריטניה לליידי רחל עזרא את מדליית הזהב קייסר-אי-הינד.",
+   "source": "src2",
+   "quote": "In 1947, the British government awarded her the Kaiser-I-Hind Gold Medal.",
+   "locator": "philanthropy section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "לפני מלחמת העולם השנייה חיו בכלכותה כ-5,000 יהודים.",
+   "source": "src4",
+   "quote": "Prior to World War II, the Jews of Calcutta numbered around 5,000.",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-2010 חיו בכלכותה פחות משלושה תריסרי יהודים.",
+   "source": "src4",
+   "quote": "The trend never reversed and in 2010 fewer than three dozen of Calcutta's over 12 million residents were Jewish.",
+   "locator": "entry body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "רוב התלמידות בבית הספר היהודי לבנות הן מוסלמיות (2014).",
+   "source": "src10",
+   "quote": "It is no wonder then that the Jewish Girls' School's students are mostly Muslim.",
+   "locator": "school paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "בית החולים עזרא עדיין קיים כחלק מהמכללה לרפואה בקולקטה.",
+   "source": "src1",
+   "quote": "The Ezra Hospital still exists today as part of the Medical College, Kolkata.",
+   "locator": "end of article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "כיתוב התמונה: בית החולים עזרא בקולקטה, הודו.",
+   "source": "src1",
+   "quote": "Ezra Hospital in Kolkata, India. From the Medical College, Kolkata.",
+   "locator": "image caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "בית הכנסת מגן דוד נבנה ב-1885 בידי אליאס דוד יוסף עזרא, לזכר אביו דוד יוסף עזרא.",
+   "source": "src8",
+   "quote": "it was built in 1885 by the real estate baron mentioned earlier, Elias David Joseph Ezra, in memory of his father David Joseph Ezra.",
+   "locator": "Magen David paragraph",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "ארכיון הנשים היהודיות, המטופלים הראשונים בבית החולים עזרא בקולקטה",
+   "url": "https://cdn.jwa.org/thisweek/apr/09/1888/first-patients-admitted-kolkatas-ezra-hospital",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src2",
+   "label": "ארכיון הנשים היהודיות, נשים יהודיות בגדאדיות בהודו",
+   "url": "https://jwa.org/comment/2756",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "בלוג אישי, Reflections, יהודי כלכותה",
+   "url": "https://akdcts.blogspot.com/2009/08/jews-of-calcutta.html",
+   "kind": "blog",
+   "date": "2009-08-12"
+  },
+  {
+   "id": "src4",
+   "label": "אנציקלופדיה יודאיקה בספרייה היהודית הווירטואלית, הערך כלכותה",
+   "url": "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0004_0_03845.html",
+   "kind": "encyclopedia",
+   "date": "2008"
+  },
+  {
+   "id": "src5",
+   "label": "האנציקלופדיה היהודית (1901-1906), הערך כלכותה",
+   "url": "https://www.jewishencyclopedia.com/articles/3917-calcutta.html",
+   "kind": "encyclopedia",
+   "date": "1901-1906"
+  },
+  {
+   "id": "src6",
+   "label": "הוצאת אנתם באתר קיימברידג', יהודי כלכותה: ריאיון עם מייקל עזרא, תקציר הפרק",
+   "url": "https://cambridge.org/core/product/identifier/CBO9781843318057A010/type/BOOK_PART",
+   "kind": "academic",
+   "date": "2009"
+  },
+  {
+   "id": "src7",
+   "label": "כתב העת Women in Judaism, מאמר על יהודים בגדאדים מהודו בספרות",
+   "url": "https://releve.erudit.org/fr/revues/wij/2023-v20-n2-wij09931/1117000ar.pdf",
+   "kind": "academic",
+   "date": "2023"
+  },
+  {
+   "id": "src8",
+   "label": "לייב היסטורי אינדיה, המורשת היהודית של קולקטה",
+   "url": "https://livehistoryindia.com/story/living-culture/kolkatas-jewish-legacy",
+   "kind": "news",
+   "date": "2019-08-29"
+  },
+  {
+   "id": "src9",
+   "label": "כתב העת The Scribe (דנגור), יהודים בולטים מעיראק בעת החדשה",
+   "url": "http://www.dangoor.com/issue76/articles/76060.htm",
+   "kind": "other",
+   "date": "2003"
+  },
+  {
+   "id": "src10",
+   "label": "אל-ג'זירה, משפחות מוסלמיות שומרות על בתי הכנסת של קולקטה",
+   "url": "http://www.aljazeera.com/indepth/features/2014/10/muslim-india-look-jews-kolkata-synagogues-2014101372153836885.html",
+   "kind": "news",
+   "date": "2014-10"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 66,
+   "w1_fixed": 4
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 4,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "mozelle-ezra-calcutta-hospital",
+  "lead_id": "L1000",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "In Calcutta, Mozelle Ezra (1853–1922), the daughter of Sir Albert Sassoon and the wife of community leader",
+   "url": "https://jwa.org/comment/2756"
+  }
+ }
+}

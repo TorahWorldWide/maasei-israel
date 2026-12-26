@@ -1,0 +1,1598 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "jacques-hadamard-proves-prime-number-theorem",
+ "deed": "המתמטיקאי הצרפתי ז'אק אדמר הוכיח ב-1896 את משפט המספרים הראשוניים, באותה שנה שבה הוכיח אותו שארל דה לה ואלה פוסן באופן בלתי תלוי.",
+ "canonical_type": "scientific-discovery",
+ "year": "1896",
+ "title": "המתמטיקאי הצרפתי ז'אק אדמר הוכיח באיזה קצב המספרים הראשוניים מתמעטים",
+ "trailer": [
+  {
+   "text": "ב-1896 הוכיח המתמטיקאי הצרפתי ז'אק אדמר את משפט המספרים הראשוניים, שאומר באיזה קצב הראשוניים מתמעטים ככל שהמספרים גדלים.",
+   "claims": [
+    "c19",
+    "c20",
+    "c14"
+   ]
+  },
+  {
+   "text": "כילד הוא היה האחרון או כמעט האחרון בחשבון.",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "text": "במצור על פריז אכלה משפחתו בשר פיל כדי לשרוד.",
+   "claims": [
+    "c4",
+    "c6"
+   ]
+  },
+  {
+   "text": "הוא עוד תיקן את ההגהות של המאמר כשנודע לו שגם שארל דה לה ואלה פוסן עובד על אותו נושא.",
+   "claims": [
+    "c35"
+   ]
+  },
+  {
+   "text": "השניים הוכיחו את המשפט באותה שנה, בלי תלות זה בזה.",
+   "claims": [
+    "c38"
+   ]
+  },
+  {
+   "text": "אחר כך ניסה אדמר במשך כמעט שעה לשכנע ידיד שאלפרד דרייפוס, שנידון למאסר עולם, חף מפשע.",
+   "claims": [
+    "c50",
+    "c49",
+    "c42"
+   ]
+  },
+  {
+   "text": "במסמך בתיק הסודי של פרשת דרייפוס יוחס לו ההפך: שיש הוכחה לבגידה של דרייפוס.",
+   "claims": [
+    "c43",
+    "c53",
+    "c49"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "ורסאי, 8 בדצמבר 1865",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "מה הוכיח",
+   "value": "את משפט המספרים הראשוניים, 1896",
+   "claims": [
+    "c19",
+    "c20"
+   ]
+  },
+  {
+   "label": "הוכיח באותה שנה, בנפרד",
+   "value": "שארל דה לה ואלה פוסן",
+   "claims": [
+    "c38"
+   ]
+  },
+  {
+   "label": "איפה עבד אז",
+   "value": "הפקולטה למדעים בבורדו",
+   "claims": [
+    "c29"
+   ]
+  },
+  {
+   "label": "נבחר לאקדמיה למדעים",
+   "value": "1912",
+   "claims": [
+    "c60"
+   ]
+  },
+  {
+   "label": "מת",
+   "value": "17 באוקטובר 1963, בן 97",
+   "claims": [
+    "c78",
+    "c1"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "ילדות בפריז הנצורה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ז'אק אדמר נולד בוורסאי ב-8 בדצמבר 1865.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "רוב אבותיו משני הצדדים היו אנשי רוח ממוצא יהודי, שישבו בפריז מאז 1808.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "אביו אמדה, מורה מרקע יהודי, לימד לטינית בתיכון לואי לה גראן.",
+      "claims": [
+       "c3",
+       "c1"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-19 בספטמבר 1870, כשז'אק היה בן ארבע, הטילו הפרוסים מצור על פריז.",
+      "claims": [
+       "c4",
+       "c1"
+      ]
+     },
+     {
+      "text": "תושבי העיר הרגו למאכל סוסים, חתולים וכלבים, ומשפחת אדמר, כמו רבות אחרות, אכלה בשר פיל כדי לשרוד.",
+      "claims": [
+       "c5",
+       "c6"
+      ]
+     },
+     {
+      "text": "ב-1871, בסוף ימי הקומונה של פריז, חזרה המשפחה מגלות ומצאה שביתה נשרף.",
+      "claims": [
+       "c7"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "האחרון בחשבון, הראשון בבחינות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בבית הספר הצטיין אדמר בכל המקצועות חוץ ממתמטיקה, שאותה לא חיבב.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "ב-1936 כתב שבחשבון היה האחרון או כמעט האחרון, עד הכיתה החמישית.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "ב-1884, בגיל 18, הגיע למקום הראשון בכל צרפת בבחינות הכניסה של האקול פוליטכניק ושל האקול נורמל סופרייר.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "לפי ההספד של החברה המלכותית של אדינבורו, הוא היה הראשון אי פעם שקיבל ציון מלא בבחינת הכניסה לאקול פוליטכניק.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא בחר באקול נורמל ולמד בה מ-1884 עד 1888.",
+      "claims": [
+       "c10",
+       "c12"
+      ]
+     },
+     {
+      "text": "מ-1890 עד 1893 לימד בתיכון בופון בפריז.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "מוריס פרשה, שהיה תלמיד שם, סיפר בהספד על אדמר שמורו חשב שהוא מבחין בו, כשעוד היה צעיר מאוד, בנטייה חזקה למתמטיקה.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "המספרים שהולכים ומתמעטים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מספר ראשוני הוא מספר שלם גדול מ-1 שמתחלק בלי שארית רק ב-1 ובעצמו, כמו 7 או 13.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "המתמטיקאי גאוס הבחין עוד בנעוריו שככל שמגיעים למספרים גדולים יותר, הראשוניים מידלדלים.",
+      "claims": [
+       "c14",
+       "c15"
+      ]
+     },
+     {
+      "text": "הוא ספר אותם בגושים של אלף, וניצל לכך רבעי שעה פנויים.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "עד מיליון יש 78,498 ראשוניים, בערך אחד מכל 13 מספרים, ועד מיליארד יש 50,847,534, בערך אחד מכל 20.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גאוס שיער שהסיכוי של מספר כלשהו להיות ראשוני הוא 1 חלקי הלוגריתם הטבעי שלו.",
+      "claims": [
+       "c18",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "הלוגריתם הטבעי הוא גודל שעולה לאט: בכל פעם שמכפילים את המספר בעשר, הוא גדל רק בכ-2.3.",
+      "claims": [
+       "c18",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "משפט המספרים הראשוניים אומר כמה ראשוניים יש עד מספר גדול כלשהו: בערך המספר הזה חלקי הלוגריתם הטבעי שלו.",
+      "claims": [
+       "c19",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "התוצאה היא הערכה ולא ספירה מדויקת, והיחס בינה לבין הכמות האמיתית מתקרב ל-1 ככל שהמספרים גדלים.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "את המשפט שיערו במאה ה-18, אבל הוא לא הוכח עד 1896.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "מה שרימן השאיר פתוח",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1859 פרסם רימן, פרופסור בגטינגן, מאמר שמחברי סקירה מ-2018 רואים בו את החשוב ביותר שנכתב אי פעם בתורת המספרים האנליטית, הענף שחוקר מספרים שלמים בכלים של חשבון אינפיניטסימלי.",
+      "claims": [
+       "c21",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "רימן שרטט את קווי ההוכחה של משפט המספרים הראשוניים, אבל הכלים הדרושים לה עוד לא פותחו.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פונקציה, כמו פונקציית זטא שבה עסק רימן, היא כלל שמקבל מספר ומחזיר מספר, ו\"אפס\" שלה הוא מספר שעבורו היא מחזירה 0.",
+      "claims": [
+       "c23",
+       "c24"
+      ]
+     },
+     {
+      "text": "השלמת הפערים בעבודה של רימן על פונקציות זטא נבחרה לנושא של פרס, לפי הצעה של המתמטיקאי הרמיט.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "הרמיט חשב על ידידו סטילטיס, שטען ב-1885 שהוכיח את השערת רימן אבל מעולם לא פרסם את ההוכחה.",
+      "claims": [
+       "c23",
+       "c25"
+      ]
+     },
+     {
+      "text": "ב-1892 קיבל אדמר את הפרס הגדול של האקדמיה למדעים על חיבור על פונקציית זטא של רימן.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     },
+     {
+      "text": "ביוני של אותה שנה התחתן עם לואיז-אנה טרנל, שהכיר מילדות ושבאה גם היא מרקע יהודי.",
+      "claims": [
+       "c28",
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "קו אחד בלי אפסים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "מ-1893 עד 1897 היה אדמר מרצה בפקולטה למדעים בבורדו, ובארבע השנים האלה פרסם 29 מאמרים.",
+      "claims": [
+       "c29",
+       "c30"
+      ]
+     },
+     {
+      "text": "ב-1896 יצא בעלון של החברה המתמטית של צרפת מאמרו על האפסים של פונקציית זטא ועל מה שנובע מהם לגבי המספרים.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "הוא כתב שם שעוד לא הוכח אפילו שלפונקציה אין אפסים על קו אחד מסוים.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "\"את המסקנה האחרונה הזאת אני מתכוון להוכיח\", הודיע.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם בסקירה מ-2018 כתוב שכדי להוכיח את משפט המספרים הראשוניים, די להראות שאין אפסים על הקו הזה.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "במאמר מופיעה הטענה שהיחס בין סכום הלוגריתמים של כל הראשוניים שקטנים ממספר נתון לבין המספר עצמו מתקרב ל-1 ככל שהמספר גדל.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "המתמטיקאי שולם מנדלברויט הסביר שאדמר הוכיח את משפט המספרים הראשוניים בצורה מפורשת פחות מהנוסחה של מספר חלקי הלוגריתם שלו, אבל כזאת שקל להעביר אליה.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "את השערת רימן, שהיא טענה אחרת, אדמר לא הוכיח.",
+      "claims": [
+       "c25",
+       "c24",
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "ההערה בסוף המאמר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אדמר עוד תיקן את ההגהות של המאמר כשהגיעה אליו ידיעה.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "שארל דה לה ואלה פוסן הקדיש לאותו נושא מחקרים, בכתב העת של החברה המדעית של בריסל.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "אדמר הוסיף הערה בסוף המאמר, וכתב בה שהטיעונים של שניהם נמצאו באופן בלתי תלוי ושיש להם כמה נקודות משותפות.",
+      "claims": [
+       "c35",
+       "c36"
+      ]
+     },
+     {
+      "text": "את ההערה סיים במילים: \"אני מאמין שלא ישללו מהשיטה שלי את יתרון הפשטות\".",
+      "claims": [
+       "c37"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "שני המתמטיקאים הוכיחו את המשפט ב-1896, בלי תלות זה בזה.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "שניהם השתמשו באנליזה מרוכבת, חקר של פונקציות על מספרים שכוללים גם את השורש של מינוס אחת.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "מנדלברויט הגדיר את המשפט כתוצאה החשובה ביותר שהושגה אי פעם בתורת המספרים.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "מתמטיקאים חיפשו גם הוכחות לתוצאות על ראשוניים בלי אנליזה מרוכבת, ואת המפורסמות ביותר השיגו סלברג, ופחות או יותר באופן עצמאי גם ארדש.",
+      "claims": [
+       "c41"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "שיחה על דרייפוס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אלפרד דרייפוס, איש צבא ממוצא יהודי, הואשם בבגידה ונידון למאסר עולם.",
+      "claims": [
+       "c42",
+       "c43"
+      ]
+     },
+     {
+      "text": "אדמר סיפר שהיה קרוב משפחה רחוק של חותנו של דרייפוס, דויד אדמר.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "אחרי שעבר לפריז ב-1897 התחיל לגלות איך זויפו ראיות נגד דרייפוס, ונעשה אחד המובילים בקבוצה שניסתה לתקן את העוול.",
+      "claims": [
+       "c45",
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי מישל אודן מאוניברסיטת שטרסבורג, אדמר היה, כיהודי, קורבן של האווירה האנטישמית של התקופה.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "ידידו פול פנלווה העיד שמועמדות אפשרית שלו למשרת מתרגל באקול פוליטכניק נתקלה בקשיים חמורים.",
+      "claims": [
+       "c48",
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "פנלווה סיפר שבמשך כמעט שעה ניסה אדמר לשכנע אותו שדרייפוס חף מפשע.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "בעדותו ציטט את דבריו של אדמר: \"זה לא צודק על אחת כמה וכמה, משום שדרייפוס חף מפשע\".",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "אחר כך, כתב פנלווה, חיבר הגנרל גונס פתק מאחורי גבו ובלי להזהיר אותו.",
+      "claims": [
+       "c52",
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "בפתק שיוחס לגונס התהפכו הדברים: פנלווה מספר בו, כביכול, שאדמר אמר לו שבידי משפחת דרייפוס יש עכשיו הוכחה לבגידתו.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "אדמר סיפר לימים שדברי השקר האלה הופיעו בתיק הסודי, במסמך 96, בלי התיקון הרשמי שפנלווה מסר.",
+      "claims": [
+       "c53",
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אדמר נכח בישיבת הייסוד של הליגה לזכויות האדם, והיה חבר בוועד המרכזי שלה 60 שנה.",
+      "claims": [
+       "c54",
+       "c55"
+      ]
+     },
+     {
+      "text": "ב-22 ביולי 1906 טוהר שמו של דרייפוס והוא הוחזר לשירות.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "תזמורת, שרכים וסמינר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ללואיז ולז'אק נולדו חמישה ילדים: פייר ב-1894, אטיין ב-1897, מתיו ב-1899, ססיל ב-1901 וז'קלין ב-1902.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "אדמר ניהל תזמורת חובבים וניגן ברביעיית מיתרים.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "הוא התעניין גם בצמחים, ובוטנאים באו להתייעץ איתו על שרכים.",
+      "claims": [
+       "c59"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1912 נבחר לאקדמיה למדעים.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "הסמינר שניהל התפרסם עד שמתמטיקאים מכל העולם באו להשתתף בו.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "פייר ואטיין",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פייר, הבכור, בדיוק התקבל לאקול פוליטכניק כשהגיעה מלחמת העולם הראשונה, והוא ואטיין נעשו בה קצינים.",
+      "claims": [
+       "c62",
+       "c63",
+       "c57"
+      ]
+     },
+     {
+      "text": "אדמר הרצה ברומא כשפייר נהרג.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "הוא יצא מרומא לפני שהידיעה הגיעה אליו, וגילה אותה רק כשחזר לפריז.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "כחודשיים אחר כך נהרג אטיין ליד ורדן.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "כדי להרחיק את הכאב השליך אדמר את עצמו אל המתמטיקה ביתר כוח.",
+      "claims": [
+       "c66"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "אמריקה, אנגליה ושוב פריז",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי האנציקלופדיה יודאיקה, אדמר הבין מוקדם את הסכנה שבהיטלר ופעל להקל את מצוקתם של יהודי גרמניה.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "הוא היה גם חבר בוועד המנהל של האוניברסיטה העברית בירושלים.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "ב-1940 ברח לדרום צרפת, וב-1941 התירה לו ממשלת וישי לצאת לארצות הברית.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "בניו יורק קיבל משרת אורח באוניברסיטת קולומביה, אבל משרה קבועה באמריקה לא מצא.",
+      "claims": [
+       "c69",
+       "c70"
+      ]
+     },
+     {
+      "text": "ב-1944 הגיעה אליו הידיעה שגם בנו השלישי, מתיו, נהרג במלחמה.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "הוא עבר לאנגליה, עסק שם בחקר ביצועים עם חיל האוויר המלכותי, ואחרי שנה חזר לפריז.",
+      "claims": [
+       "c72",
+       "c73"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1945 יצא ספרו על הפסיכולוגיה של ההמצאה בתחום המתמטיקה, שנכתב לקהל רחב.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה יודאיקה, הוא היה הראשון שקיבל את פרס פלטרינלי, שנוסד באיטליה ב-1955.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "במלאת חמישים שנה לבחירתו לאקדמיה הוענקה לו מדליית זהב שהוטבעה במיוחד.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "ב-1962, כשהיה בן 96, נהרג נכדו אטיין בתאונת טיפוס הרים.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "אדמר מת ב-17 באוקטובר 1963, בן 97.",
+      "claims": [
+       "c78",
+       "c1"
+      ]
+     },
+     {
+      "text": "ב-1996, מאה שנה אחרי ההוכחה, תיאר מאמר בכתב עת מתמטי של קיימברידג' את המשפט כפסגה שבנו שני אנשים שעבדו בלי שום תלות זה בזה.",
+      "claims": [
+       "c79"
+      ]
+     },
+     {
+      "text": "המספרים הראשוניים, \"חיות פרא\" מוכרות של המתמטיקה, אולפו אז במובן אחד, נכתב שם.",
+      "claims": [
+       "c80"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מתי הבחין גאוס שהראשוניים מתמעטים?",
+   "versions": [
+    {
+     "says": "לפי סקירה מ-2018, ב-1791, כשהיה בן 14.",
+     "claims": [
+      "c14"
+     ]
+    },
+    {
+     "says": "גאוס עצמו תיארך את הספירות שלו ל-1792 או ל-1793, כשהיה בן 15 או 16.",
+     "claims": [
+      "c15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "מה הייתה הקרבה המשפחתית בין אדמר לדרייפוס?",
+   "versions": [
+    {
+     "says": "אדמר עצמו אמר שהוא קרוב משפחה רחוק של חותנו של דרייפוס, דויד אדמר.",
+     "claims": [
+      "c44"
+     ]
+    },
+    {
+     "says": "לפי האנציקלופדיה יודאיקה, הוא היה גיסו של דרייפוס.",
+     "claims": [
+      "c-fix-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "מתי שרטט רימן את קווי ההוכחה?",
+   "versions": [
+    {
+     "says": "לפי סקירה מ-2018, המאמר שלו יצא ב-1859.",
+     "claims": [
+      "c-fix-3"
+     ]
+    },
+    {
+     "says": "לפי ארכיון תולדות המתמטיקה של אוניברסיטת סנט אנדרוז, הוא שרטט את ההוכחה ב-1851.",
+     "claims": [
+      "c22"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "בדפים שנבדקו לא נמצאו התאריכים המדויקים שבהם נהרגו פייר ואטיין.",
+   "claims": [
+    "c64",
+    "c65"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "אדמר נולד בוורסאי ב-8 בדצמבר 1865, ואביו לימד לטינית בתיכון לואי לה גראן.",
+   "source": "src1",
+   "quote": "Jacques Hadamard est né le 8 Décembre 1865 à Versailles; son père était professeur de latin au Lycée Louis Le Grand.",
+   "locator": "p. 76-77",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "רוב אבותיו של אדמר משני הצדדים היו אנשי רוח ממוצא יהודי, בפריז מאז 1808.",
+   "source": "src2",
+   "quote": "Most of his forebears on both sides were intellectuals of Jewish extraction, and had been based in Paris since 1808.",
+   "locator": "p. 131",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו אמדה היה מורה מרקע יהודי.",
+   "source": "src3",
+   "quote": "Amédée Hadamard, who was of a Jewish background, was a teacher",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "המצור הפרוסי על פריז התחיל ב-19 בספטמבר 1870.",
+   "source": "src4",
+   "quote": "on 19 September 1870 the Prussians began a siege of Paris",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "תושבי פריז הרגו סוסים, חתולים וכלבים למאכל.",
+   "source": "src3",
+   "quote": "killed their horses, cats and dogs for food",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "משפחת אדמר אכלה בשר פיל כדי לשרוד.",
+   "source": "src3",
+   "quote": "ate elephant meat to survive",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "המשפחה חזרה מגלות בסוף הקומונה ומצאה שביתה נשרף.",
+   "source": "src2",
+   "quote": "returning from exile at the end of the Paris Commune, they found that their house had been burned down",
+   "locator": "p. 131",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "בבית הספר הצטיין בכל המקצועות חוץ ממתמטיקה.",
+   "source": "src2",
+   "quote": "he shone in every subject except mathematics, which he did not care for",
+   "locator": "p. 131",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "אדמר כתב שהיה האחרון או כמעט האחרון בחשבון עד הכיתה החמישית.",
+   "source": "src3",
+   "quote": "in arithmetic, until the fifth grade, I was last or nearly last",
+   "locator": "childhood",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "ב-1884, בגיל 18, הגיע ראשון בכל צרפת בשתי בחינות הכניסה.",
+   "source": "src2",
+   "quote": "In 1884, at the age of 18, Hadamard came first, in the whole of France, in both examinations.",
+   "locator": "p. 131",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הוא היה הראשון שקיבל ציון מלא בבחינת הכניסה לאקול פוליטכניק.",
+   "source": "src5",
+   "quote": "he had the distinction of being the first person ever to gain full marks in the entrance examination",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הוא למד באקול נורמל סופרייר מ-1884 עד 1888 ואחר כך לימד בתיכון בופון.",
+   "source": "src6",
+   "quote": "After studying at the École Normale Supérieure from 1884 to 1888",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "פרשה סיפר שאדמר הבחין בו בצעירותו בנטייה למתמטיקה.",
+   "source": "src1",
+   "quote": "Il avait cru remarquer en moi, tout jeune encore, un goût prononcé pour les mathématiques",
+   "locator": "p. 89",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "גאוס הבחין שהמספרים הראשוניים מידלדלים ככל שהמספרים גדלים.",
+   "source": "src7",
+   "quote": "he noticed that as one gets to larger and larger numbers the primes thin out",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "גאוס תיארך את ספירת הראשוניים שלו ל-1792 או ל-1793.",
+   "source": "src8",
+   "quote": "in 1792 or 1793 [when Gauss was 15 or 16]",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "גאוס ניצל רבעי שעה פנויים כדי לספור עוד גוש של מספרים.",
+   "source": "src7",
+   "quote": "he would use an idle quarter of hour here and there to deal with a further block",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "יש 78,498 ראשוניים עד מיליון ו-50,847,534 עד מיליארד.",
+   "source": "src8",
+   "quote": "78,498 ... 50,847,534",
+   "locator": "Table 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "גאוס שיער שהסיכוי של מספר להיות ראשוני הוא 1 חלקי הלוגריתם הטבעי שלו.",
+   "source": "src7",
+   "quote": "probability that an arbitrary integer n is actually a prime number should equal 1/ log n",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "מספר הראשוניים עד מספר גדול שווה אסימפטוטית למספר חלקי הלוגריתם הטבעי שלו.",
+   "source": "src6",
+   "quote": "is asymptotically equal to x/log x",
+   "locator": "prime numbers",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "המשפט שוער במאה ה-18 ולא הוכח עד 1896.",
+   "source": "src3",
+   "quote": "This theorem was conjectured in the 18th century, but it was not proved until 1896, when Hadamard and (independently) Charles de la Vallée Poussin, used complex analysis.",
+   "locator": "prime number theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "מחברי הסקירה רואים במאמר של רימן את החשוב ביותר בתורת המספרים האנליטית.",
+   "source": "src7",
+   "quote": "This paper is without doubt the most important paper ever written in analytic number theory",
+   "locator": "Riemann section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "רימן שרטט את קווי ההוכחה.",
+   "source": "src3",
+   "quote": "The proof had been outlined by Riemann in 1851, but the necessary tools had not been developed at that time.",
+   "locator": "prime number theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "נושא הפרס היה השלמת פערים בעבודת רימן על פונקציות זטא.",
+   "source": "src3",
+   "quote": "concerning filling gaps in Riemann's work on zeta functions",
+   "locator": "Grand Prix",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "אדמר כתב שעוד לא הוכח שלפונקציית זטא אין אפסים על קו מסוים.",
+   "source": "src9",
+   "quote": "il n'a même pas été établi que la fonction ζ n'ait pas de zéros sur la droite",
+   "locator": "p. 199-200",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "סטילטיס טען ב-1885 שהוכיח את השערת רימן ולא פרסם את ההוכחה.",
+   "source": "src3",
+   "quote": "had claimed in 1885 to have proved the Riemann hypothesis but had never published his 'proof'",
+   "locator": "Grand Prix",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "עבודתו של אדמר קיבלה את הפרס הגדול של האקדמיה למדעים.",
+   "source": "src6",
+   "quote": "This work (which received the Grand Prix of the Académie des Sciences)",
+   "locator": "entire functions",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "הפרס ניתן על חיבור על פונקציית זטא של רימן.",
+   "source": "src4",
+   "quote": "awarded the Grand Prix des Sciences Mathématiques for his essay on the Riemann zeta function",
+   "locator": "1892",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ביוני 1892 התחתן עם לואיז-אנה טרנל.",
+   "source": "src3",
+   "quote": "In June of that year he married Louise-Anna Trénel who was, like Hadamard, of a Jewish background.",
+   "locator": "marriage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "אדמר היה מרצה בבורדו מ-1893 עד 1897.",
+   "source": "src6",
+   "quote": "a lecturer at the Faculté des Sciences of Bordeaux from 1893 to 1897",
+   "locator": "posts",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "הוא פרסם 29 מאמרים בארבע השנים האלה.",
+   "source": "src3",
+   "quote": "He published 29 papers during these four years",
+   "locator": "Bordeaux",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "מאמרו של אדמר מ-1896 פותח בהגדרה של פונקציית זטא של רימן.",
+   "source": "src9",
+   "quote": "La fonction ζ(s) de Riemann est définie, lorsque la partie réelle de s est plus grande que 1, par l'équation",
+   "locator": "p. 199, first words of the paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "אדמר הודיע שאת המסקנה הזאת הוא מתכוון להוכיח.",
+   "source": "src9",
+   "quote": "C'est cette dernière conclusion que je me propose de démontrer.",
+   "locator": "p. 200",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "די להראות שאין אפסים על הקו כדי להוכיח את משפט המספרים הראשוניים.",
+   "source": "src7",
+   "quote": "it is enough to show that there are no zeros on the line",
+   "locator": "zeta section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "סכום הלוגריתמים הטבעיים של הראשוניים שקטנים ממספר נתון שווה אסימפטוטית למספר עצמו.",
+   "source": "src9",
+   "quote": "la somme des logarithmes des nombres premiers inférieurs à x est asymptotique à x",
+   "locator": "p. 217 (section 18)",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "בזמן ההגהות נודע לאדמר על מחקריו של דה לה ואלה פוסן באותו נושא.",
+   "source": "src9",
+   "quote": "Pendant la correction des épreuves, je reçois communication des recherches que M. de la Vallée-Poussin consacre au même sujet dans les Annales de la Société scientifique de Bruxelles",
+   "locator": "p. 220, closing note",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "אדמר כתב שהטיעונים נמצאו באופן בלתי תלוי ושיש להם נקודות משותפות.",
+   "source": "src9",
+   "quote": "Nos raisonnements, trouvés d'une façon indépendante, ont quelques points communs",
+   "locator": "p. 220, closing note",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "אדמר כתב שלא ישללו מהשיטה שלו את יתרון הפשטות.",
+   "source": "src9",
+   "quote": "je crois qu'on ne refusera pas à ma méthode l'avantage de la simplicité",
+   "locator": "p. 220, last sentence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "השניים הוכיחו את המשפט ב-1896 באופן בלתי תלוי.",
+   "source": "src10",
+   "quote": "Unabhängig voneinander bewiesen sie 1896 den sog. Primzahlsatz.",
+   "locator": "prime number theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "שניהם השתמשו באנליזה מרוכבת.",
+   "source": "src3",
+   "quote": "Hadamard and (independently) Charles de la Vallée Poussin, used complex analysis",
+   "locator": "prime number theorem",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "מנדלברויט ראה במשפט את התוצאה החשובה ביותר בתורת המספרים.",
+   "source": "src6",
+   "quote": "the most important result ever obtained in number theory",
+   "locator": "prime numbers",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "סלברג וארדש השיגו את התוצאות המפורסמות ביותר בלי אנליזה מרוכבת.",
+   "source": "src7",
+   "quote": "The most celebrated results were obtained by Selberg (and, more or less, independently) by Erdős.",
+   "locator": "elementary methods",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "דרייפוס נידון למאסר עולם.",
+   "source": "src3",
+   "quote": "he was sentenced to life imprisonment",
+   "locator": "Dreyfus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "הגרסה שיוחסה לגונס טענה שלמשפחת דרייפוס יש הוכחה לבגידתו.",
+   "source": "src11",
+   "quote": "Hadamard m’avait dit que la famille Dreyfus avait maintenant la preuve de la trahison de Deyfus",
+   "locator": "p. 12, version attributed by Gonse",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "אדמר אמר שהוא קרוב רחוק של דויד אדמר, חותנו של דרייפוס.",
+   "source": "src11",
+   "quote": "Je suis un arrière-petit-cousin de son beau-père, David Hadamard",
+   "locator": "p. 18, Hadamard's own words in a 1956 interview with Pierre Bonnoure (La Pensée)",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "אדמר התחיל לגלות איך זויפו ראיות נגד דרייפוס.",
+   "source": "src3",
+   "quote": "he began to discover how evidence against Dreyfus had been forged",
+   "locator": "Dreyfus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "הוא נעשה אחד המובילים בקבוצה שניסתה לתקן את העוול.",
+   "source": "src3",
+   "quote": "He became a leading member of those trying to correct the injustice.",
+   "locator": "Dreyfus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "אודן כותבת שאדמר היה, כיהודי, קורבן של האווירה האנטישמית של התקופה.",
+   "source": "src11",
+   "quote": "en tant que juif, il a été victime de la délétère atmosphère antisémite de l’époque",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "מועמדות אפשרית של אדמר למשרת מתרגל באקול פוליטכניק נתקלה בקשיים חמורים.",
+   "source": "src11",
+   "quote": "sa candidature éventuelle à une place de répétiteur à l’École Polytechnique rencontrait de graves difficultés",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "אדמר אמר שדברי שקר הושמו בפיו של ידידו פנלווה.",
+   "source": "src11",
+   "quote": "Ces propos mensongers étaient mis dans la bouche de mon camarade et ami Paul Painlevé",
+   "locator": "p. 22, Hadamard's own words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "במשך כמעט שעה ניסה אדמר לשכנע את פנלווה בחפותו של דרייפוס.",
+   "source": "src11",
+   "quote": "pendant près d’une heure, il essaya de me convaincre de l’innocence de Dreyfus",
+   "locator": "p. 12, Painlevé's account",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "פנלווה ציטט את אדמר אומר שדרייפוס חף מפשע.",
+   "source": "src11",
+   "quote": "C’est d’autant plus injuste que Dreyfus est innocent.",
+   "locator": "p. 5, Painlevé quoting Hadamard, Rennes testimony",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "פנלווה כתב שהפתק נרשם מאחורי גבו ובלי להזהיר אותו.",
+   "source": "src11",
+   "quote": "Puis, derrière mon dos, sans me prévenir, il rédigea une note",
+   "locator": "p. 13, Painlevé on Gonse",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "במסמך 96 בתיק הסודי לא הופיע התיקון הרשמי של פנלווה.",
+   "source": "src11",
+   "quote": "dans une pièce du dossier secret — la pièce 96 — figurait non pas la rectification formelle qu’il avait apportée",
+   "locator": "p. 22, Hadamard interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "אדמר נכח בישיבת הייסוד של הליגה לזכויות האדם.",
+   "source": "src11",
+   "quote": "la séance constitutive de la Ligue des Droits de l’homme, à laquelle j’ai eu le grand honneur d’assister",
+   "locator": "p. 21, Hadamard's own words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "הוא היה חבר בוועד המרכזי של הליגה 60 שנה.",
+   "source": "src12",
+   "quote": "for 60 years was a member of the central committee of the Ligue des Droits de l'Homme",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "דרייפוס הוחזר לשירות ב-22 ביולי 1906.",
+   "source": "src3",
+   "quote": "finally happened on 22 July 1906, when Dreyfus was reinstated",
+   "locator": "Dreyfus",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "לזוג נולדו חמישה ילדים, ובהם פייר, אטיין ומתיו.",
+   "source": "src2",
+   "quote": "They had five children: Pierre in 1894, Etienne in 1897, Mathieu in 1899",
+   "locator": "p. 132",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הוא ניהל תזמורת חובבים וניגן ברביעיית מיתרים.",
+   "source": "src5",
+   "quote": "He was an ardent music lover and ran an amateur orchestra as well as playing in a string quartet.",
+   "locator": "interests",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "בוטנאים באו להתייעץ איתו על שרכים.",
+   "source": "src1",
+   "quote": "même des botanistes venaient le consulter sur les Fougères",
+   "locator": "p. 78",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "הוא נבחר לאקדמיה למדעים ב-1912.",
+   "source": "src6",
+   "quote": "Elected a member of the Académie des Sciences in 1912",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "מתמטיקאים מכל העולם באו להשתתף בסמינר שלו.",
+   "source": "src5",
+   "quote": "These seminars became so well-known that mathematicians came from all over the world to participate.",
+   "locator": "teaching",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "פייר בדיוק התקבל לאקול פוליטכניק כשהגיעה המלחמה.",
+   "source": "src2",
+   "quote": "Pierre, the eldest, had just been accepted for the École Polytechnique when the war came",
+   "locator": "p. 132",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "שני הבנים הגדולים היו קצינים ונהרגו במלחמת העולם הראשונה.",
+   "source": "src1",
+   "quote": "les deux aînés, qui donnaient les plus belles espérances, devenus officiers dans la première guerre, y ont été tués",
+   "locator": "p. 77",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "אדמר הרצה ברומא כשפייר נהרג.",
+   "source": "src3",
+   "quote": "Hadamard was lecturing in Rome when Pierre was killed.",
+   "locator": "First World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "אטיין נהרג ליד ורדן כחודשיים אחר כך.",
+   "source": "src3",
+   "quote": "Étienne was killed near Verdun about two months later.",
+   "locator": "First World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "אדמר השליך את עצמו אל המתמטיקה ביתר כוח.",
+   "source": "src3",
+   "quote": "throw himself even more vigorously into mathematics",
+   "locator": "First World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "אדמר פעל להקל את מצוקתם של יהודי גרמניה.",
+   "source": "src12",
+   "quote": "worked to alleviate the plight of German Jewry",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הוא היה חבר בוועד המנהל של האוניברסיטה העברית בירושלים.",
+   "source": "src12",
+   "quote": "He was a member of the French Palestine Committee and of the administrative board of the Hebrew University of Jerusalem.",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "ממשלת וישי התירה לו לצאת לארצות הברית ב-1941.",
+   "source": "src4",
+   "quote": "The Vichy government permitted him to leave for the United States in 1941 and he obtained a visiting position at Columbia University in New York.",
+   "locator": "Second World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "הוא קיבל משרת אורח באוניברסיטת קולומביה.",
+   "source": "src3",
+   "quote": "he was appointed to a visiting position at Columbia University",
+   "locator": "Second World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "ב-1944 נודע לו שבנו השלישי מתיו נהרג במלחמה.",
+   "source": "src3",
+   "quote": "in 1944 received the terrible news that his third son Mathieu had been killed in the war",
+   "locator": "Second World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "באנגליה עסק בחקר ביצועים עם חיל האוויר המלכותי.",
+   "source": "src12",
+   "quote": "to engage in operational research with the Royal Air Force",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "הוא שהה שנה באנגליה וחזר לפריז.",
+   "source": "src3",
+   "quote": "spent a year in England before returning to Paris",
+   "locator": "Second World War",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "אדמר כתב ספר על הפסיכולוגיה של ההמצאה במתמטיקה.",
+   "source": "src3",
+   "quote": "The psychology of invention in the mathematical field",
+   "locator": "books",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "הוא היה הראשון שקיבל את פרס פלטרינלי.",
+   "source": "src12",
+   "quote": "was the first to be awarded the Feltrinelli Prize founded by the Italians in 1955",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "מדליית זהב הוטבעה לציון חמישים שנה לבחירתו לאקדמיה.",
+   "source": "src3",
+   "quote": "a gold medal specially struck to commemorate the fiftieth anniversary of his election",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "ב-1962 נהרג נכדו אטיין בתאונת טיפוס הרים.",
+   "source": "src3",
+   "quote": "In 1962, when he was 96 years old, his grandson Étienne was killed in a mountaineering accident.",
+   "locator": "last years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "אדמר מת ב-17 באוקטובר 1963.",
+   "source": "src5",
+   "quote": "Hadamard himself died on October 17, 1963, acclaimed the greatest mathematician of the time.",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "מאמר מ-1996 כתב שהמשפט נבנה ב-1896 בידי שני אנשים שעבדו באופן בלתי תלוי.",
+   "source": "src13",
+   "quote": "constructed in 1896 by two men working totally independently of each other",
+   "locator": "first page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "אותו מאמר כתב שהראשוניים אולפו במובן אחד.",
+   "source": "src13",
+   "quote": "the prime numbers, those familiar yet raw beasts of mathematics, in one sense had been tamed",
+   "locator": "first page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "בנוסחה של משפט המספרים הראשוניים הלוגריתם הוא הלוגריתם הטבעי.",
+   "source": "src3",
+   "quote": "This states that the number of primes less than n tends to infinity as fast as n/log_e n.",
+   "locator": "summary (the formula is printed as a fraction)",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי האנציקלופדיה יודאיקה, אדמר היה גיסו של דרייפוס.",
+   "source": "src12",
+   "quote": "A brother-in-law of Alfred Dreyfus, Hadamard took an active interest in the Dreyfus case",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "רימן פרסם את מאמרו ב-1859.",
+   "source": "src7",
+   "quote": "In 1859 a renowned Göttingen professor, Riemann, published",
+   "locator": "Riemann section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "פנלווה כתב שהמסמך השקרי נכתב בידו של הגנרל גונס.",
+   "source": "src11",
+   "quote": "La chose vraiment intéressante à constater, c'est l'existence d'une pièce fausse, écrite de la main du général Gonse.",
+   "locator": "p. 17, Painlevé",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "האקדמיה הצרפתית למדעים, מוריס פרשה: הספד על ז'אק אדמר",
+   "url": "https://www.academie-sciences.fr/pdf/eloges/hadamard_notice.pdf",
+   "kind": "official",
+   "date": "1963-12-23"
+  },
+  {
+   "id": "src2",
+   "label": "הוצאת אוניברסיטת ג'ונס הופקינס, מייקל פיצג'רלד ויואן ג'יימס: המוח של המתמטיקאי, פרק 7 (קטע)",
+   "url": "https://muse.jhu.edu/books/9780801896897/9780801896897-12.pdf",
+   "kind": "academic",
+   "date": "2007"
+  },
+  {
+   "id": "src3",
+   "label": "אוניברסיטת סנט אנדרוז, ארכיון תולדות המתמטיקה: ז'אק אדמר",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hadamard/",
+   "kind": "encyclopedia",
+   "date": "2003-10"
+  },
+  {
+   "id": "src4",
+   "label": "אוניברסיטת סנט אנדרוז: ז'אק אדמר ותיאור המחשבה המתמטית",
+   "url": "https://mathshistory.st-andrews.ac.uk/SH/hadamard_sh.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src5",
+   "label": "החברה המלכותית של אדינבורו: הספד על ז'אק אדמר",
+   "url": "https://mathshistory.st-andrews.ac.uk/Obituaries/Hadamard_RSE_Obituary/",
+   "kind": "academic",
+   "date": "1965"
+  },
+  {
+   "id": "src6",
+   "label": "המילון המלא לביוגרפיה מדעית, שולם מנדלברויט: אדמר",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hadamard.pdf",
+   "kind": "encyclopedia",
+   "date": "2008"
+  },
+  {
+   "id": "src7",
+   "label": "מורה, פטריקייביץ' וסדונובה, מאגר מאמרים מדעיים: היסטוריה חישובית של הראשוניים ואפסי רימן",
+   "url": "https://arxiv.org/pdf/1810.05244",
+   "kind": "academic",
+   "date": "2018-10-11"
+  },
+  {
+   "id": "src8",
+   "label": "אנדרו גרנוויל, מאגר מאמרים מדעיים: מהי הדרך הטובה ביותר לספור ראשוניים?",
+   "url": "https://ar5iv.labs.arxiv.org/html/1406.3754",
+   "kind": "academic",
+   "date": "2014"
+  },
+  {
+   "id": "src9",
+   "label": "עלון החברה המתמטית של צרפת: המאמר של אדמר מ-1896",
+   "url": "https://www.numdam.org/item/10.24033/bsmf.545.pdf",
+   "kind": "academic",
+   "date": "1896"
+  },
+  {
+   "id": "src10",
+   "label": "היינץ קלאוס שטריק, אתר אוניברסיטת סנט אנדרוז: ז'אק אדמר (בגרמנית)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Strick/German/hadamard_ger.pdf",
+   "kind": "academic",
+   "date": "2019-10"
+  },
+  {
+   "id": "src11",
+   "label": "מישל אודן, אוניברסיטת שטרסבורג: מתמטיקה ופוליטיקה 1870 עד 1940",
+   "url": "https://audin.pages.math.unistra.fr/histoire/politique.pdf",
+   "kind": "academic",
+   "date": "2009-02-08"
+  },
+  {
+   "id": "src12",
+   "label": "אנציקלופדיה יודאיקה: ז'אק סלומון אדמר",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hadamard-jacques-salomon",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src13",
+   "label": "כתב העת המתמטי של קיימברידג', קולין פלטשר: שני ציוני מאה שנה (תקציר)",
+   "url": "https://www.cambridge.org/core/journals/mathematical-gazette/article/abs/two-prime-centenaries-a-number-theorem-and-a-miscarriage-of-justice/3183F79F200F5AA44EAADA33CF3F08D5",
+   "kind": "academic",
+   "date": "1996-11"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 84,
+   "w1_fixed": 9
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 9,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "jacques-hadamard-proves-prime-number-theorem",
+  "lead_id": "L0463",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Most of his forebears on both sides were intellectuals of Jewish extraction, and had been based in Paris since 1808.",
+   "url": "https://muse.jhu.edu/books/9780801896897/9780801896897-12.pdf"
+  }
+ }
+}

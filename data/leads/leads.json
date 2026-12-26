@@ -6000,7 +6000,7 @@
    "deed_en": "The Sea Turtle Rescue Center in Mikhmoret, run by the Nature and Parks Authority, heals injured sea turtles; 17 went back to the sea in July 2022.",
    "source": "https://www.timesofisrael.com/rescued-sea-turtles-released-back-into-the-wild/",
    "found_in": "hunt-I (Israel helping), 2026-12-25",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 25.12.2026).",
    "closest": "",
    "found": "2026-12-25",
@@ -6008,6 +6008,10 @@
     {
      "at": "2026-12-26T01:10:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T03:29:36Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -6017,7 +6021,8 @@
     "green turtles",
     "releases on the beach",
     "Mikhmoret"
-   ]
+   ],
+   "slug": "israeli-sea-turtle-rescue-center-returns-injured-turtles"
   },
   {
    "id": "L0550",
@@ -6055,7 +6060,7 @@
    "deed_en": "Mathematician Felix Hausdorff published in 1914 the book that created the theory of topological spaces.",
    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Hausdorff/",
    "found_in": "hunt-S (medicine, science and invention)",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 25.12.2026).",
    "closest": "",
    "found": "2026-12-25",
@@ -6063,6 +6068,10 @@
     {
      "at": "2026-12-26T01:10:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T03:29:36Z",
+     "status": "researched"
     }
    ],
    "images": "some",
@@ -6073,7 +6082,8 @@
     "grave in Bonn",
     "Grundzuege der Mengenlehre title page",
     "fractals with Hausdorff dimension"
-   ]
+   ],
+   "slug": "felix-hausdorff-topological-spaces-book"
   },
   {
    "id": "L0552",
@@ -6456,11 +6466,16 @@
    "deed_en": "Vienna's finance councillor Hugo Breitner introduced an earmarked housing tax in 1923 that launched a municipal building programme of more than 63,000 homes.",
    "source": "https://www.geschichtewiki.wien.gv.at/Hugo_Breitner",
    "found_in": "hunt2-R 25.12.2026",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T03:30:02Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Hugo-Breitner-Hof",
@@ -6565,11 +6580,16 @@
    "deed_en": "Henri Polak led the Dutch diamond workers' union, which won its members an eight-hour working day and a yearly week of vacation.",
    "source": "https://dutchjewry.org/drieluik/henri_polak/henri_polak.shtml",
    "found_in": "hunt2-R 25.12.2026",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T03:30:02Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "De Burcht, the union building by Berlage",
@@ -6609,11 +6629,16 @@
    "deed_en": "Annie Nathan Meyer founded Barnard College, New York City's first liberal arts college for women.",
    "source": "https://jwa.org/encyclopedia/article/meyer-annie-nathan",
    "found_in": "hunt2-R 25.12.2026",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T03:30:02Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Milbank Hall",
@@ -8014,6 +8039,220 @@
     "Museum of Industry and Agriculture, Warsaw",
     "portraits of Wawelberg",
     "Wawelberg bank building, St. Petersburg"
+   ]
+  },
+  {
+   "id": "L0637",
+   "name_he": "אמיל רתנאו",
+   "name_en": "Emil Rathenau",
+   "deed": "המהנדס והתעשיין אמיל רתנאו ייסד ב-1883 את חברת אדיסון הגרמנית, שהפכה לאאג, מחברות החשמל הגדולות בגרמניה.",
+   "deed_en": "Engineer and industrialist Emil Rathenau founded the German Edison company in 1883, which became AEG, one of Germany's largest electrical companies.",
+   "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rathenau-emil-moritz",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits of Rathenau",
+    "AEG turbine hall in Berlin",
+    "AEG factory gate and Humboldthain buildings",
+    "early AEG lamps and motors",
+    "grave in Oberschöneweide"
+   ]
+  },
+  {
+   "id": "L0638",
+   "name_he": "אדוארד זיס וצינור מי המעיינות של וינה",
+   "name_en": "Eduard Suess and Vienna's spring water pipeline",
+   "deed": "הגאולוג אדוארד זיס קידם את צינור מי המעיינות הראשון של וינה, שבנייתו החלה ב-1870 והביא לעיר מים מהאלפים.",
+   "deed_en": "Geologist Eduard Suess promoted Vienna's first high-level spring water pipeline, begun in 1870, which brought the city water from the Limestone Alps.",
+   "source": "https://geschichte.univie.ac.at/en/node/33743",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "aqueducts of the first pipeline (Baden, Mödling, Liesing)",
+    "Hochstrahlbrunnen fountain",
+    "Kaiserbrunn spring",
+    "Suess monument in Vienna",
+    "portraits"
+   ]
+  },
+  {
+   "id": "L0639",
+   "name_he": "אדוארד זיס ופני הארץ",
+   "name_en": "Eduard Suess and The Face of the Earth",
+   "deed": "הגאולוג אדוארד זיס כתב בשנים 1883-1909 את ארבעת כרכי פני הארץ, תיאור כולל של מבנה כדור הארץ.",
+   "deed_en": "Between 1883 and 1909 geologist Eduard Suess wrote the four-volume The Face of the Earth, an overall account of the planet's structure.",
+   "source": "https://geschichte.univie.ac.at/en/node/33743",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "some",
+   "image_subjects": [
+    "portraits of Suess",
+    "title pages and maps of the book",
+    "Alpine rock folds",
+    "busts and plaques in Vienna"
+   ]
+  },
+  {
+   "id": "L0640",
+   "name_he": "יוזף גנץ",
+   "name_en": "Josef Ganz",
+   "deed": "המהנדס והעיתונאי יוזף גנץ קידם בראשית שנות השלושים מכונית עממית קטנה וזולה וייעץ בבניית אבות טיפוס שלה.",
+   "deed_en": "In the early 1930s engineer and journalist Josef Ganz campaigned for a small affordable people's car and advised on prototypes such as the Maikäfer and the Standard Superior.",
+   "source": "https://www.timesofisrael.com/the-unknown-jewish-engineer-behind-hitlers-vaunted-volkswagen-beetle/",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "some",
+   "image_subjects": [
+    "Standard Superior car",
+    "Swiss Rapid car",
+    "Adler cars",
+    "portraits"
+   ]
+  },
+  {
+   "id": "L0641",
+   "name_he": "הרמן ארון",
+   "name_en": "Hermann Aron",
+   "deed": "הפיזיקאי הרמן ארון המציא מונה חשמל מדויק מבוסס מטוטלות, שזכה להכרת המומחים, וייסד מפעל לייצורו.",
+   "deed_en": "Physicist Hermann Aron invented an accurate pendulum-based electricity meter that won experts' approval and built a company to make it.",
+   "source": "https://mpiwg-berlin.mpg.de/sites/default/files/migrated/p370.pdf",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "some",
+   "image_subjects": [
+    "Aron pendulum meters in museums",
+    "portrait",
+    "factory in Berlin-Charlottenburg",
+    "Aron electric clocks"
+   ]
+  },
+  {
+   "id": "L0642",
+   "name_he": "פרנק אופנהיימר",
+   "name_en": "Frank Oppenheimer",
+   "deed": "הפיזיקאי פרנק אופנהיימר ייסד ב-1969 בסן פרנסיסקו את האקספלורטוריום, מוזאון מדע שבו המבקרים מנסים בעצמם.",
+   "deed_en": "Physicist Frank Oppenheimer founded San Francisco's Exploratorium, a hands-on science museum, in 1969 and directed it until his death.",
+   "source": "https://prabook.com/web/person-view.html?profileId=274044",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Exploratorium at the Palace of Fine Arts",
+    "Exploratorium at Pier 15",
+    "hands-on exhibits",
+    "portraits of Oppenheimer"
+   ]
+  },
+  {
+   "id": "L0643",
+   "name_he": "פנחס רוטנברג",
+   "name_en": "Pinchas Rutenberg",
+   "deed": "המהנדס פנחס רוטנברג ייסד ב-1923 את חברת החשמל והקים את תחנת הכוח ההידרואלקטרית בנהריים.",
+   "deed_en": "Engineer Pinchas Rutenberg founded the Palestine Electric Corporation in 1923 and built the first power station at Naharayim on the Jordan.",
+   "source": "https://www.jewishvirtuallibrary.org/pinchas-rutenberg",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Naharayim power station",
+    "first power house in Tel Aviv",
+    "Haifa power station",
+    "Rutenberg House in Haifa",
+    "portraits"
+   ]
+  },
+  {
+   "id": "L0644",
+   "name_he": "הוגו גרנסבק",
+   "name_en": "Hugo Gernsback",
+   "deed": "הממציא והמוציא לאור הוגו גרנסבק ייצר ציוד רדיו במחיר עממי והפיץ ידע טכני לציבור בכתבי העת שלו.",
+   "deed_en": "Inventor and publisher Hugo Gernsback made radio equipment ordinary people could afford and spread technical knowledge through his magazines.",
+   "source": "https://reformjudaism.org/blog/how-father-science-fiction-helped-invent-future",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Electrical Experimenter covers",
+    "Amazing Stories covers",
+    "Telimco radio set",
+    "portraits, including the Isolator helmet"
+   ]
+  },
+  {
+   "id": "L0645",
+   "name_he": "אברם יופה",
+   "name_en": "Abram Ioffe",
+   "deed": "הפיזיקאי אברם יופה הקים בברית המועצות מעבדות מחקר ועמד בראש מעבדה שהפכה ב-1954 למכון למוליכים למחצה.",
+   "deed_en": "Physicist Abram Ioffe set up Soviet research laboratories and headed the laboratory that became the Institute of Semiconductors in 1954.",
+   "source": "https://www.jewage.org/wiki/en/Article:Abram_Ioffe_-_biography",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Ioffe Institute building in St Petersburg",
+    "monument to Ioffe",
+    "Soviet stamp",
+    "research ship Akademik Ioffe",
+    "portraits"
+   ]
+  },
+  {
+   "id": "L0646",
+   "name_he": "אדולף רוזנברגר",
+   "name_en": "Adolf Rosenberger",
+   "deed": "איש העסקים ונהג המרוצים אדולף רוזנברגר היה ממייסדי משרד התכנון של פורשה והניח את הבסיס העסקי שלו.",
+   "deed_en": "Businessman Adolf Rosenberger co-founded the Porsche company and built the business foundation that got it started.",
+   "source": "https://www.auto.co.il/articles/car-news/local-news/top-10-jewish-people-in-automotive-history/",
+   "found_in": "hunt4-T (science and engineering), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "some",
+   "image_subjects": [
+    "Rosenberger in racing cars",
+    "Benz Tropfenwagen",
+    "early Porsche office projects",
+    "Porsche Museum"
    ]
   }
  ]

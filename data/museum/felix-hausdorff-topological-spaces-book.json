@@ -1,0 +1,1638 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "felix-hausdorff-topological-spaces-book",
+ "deed": "המתמטיקאי פליקס האוסדורף פרסם ב-1914 ספר על תורת הקבוצות, ובו אקסיומות של סביבות שמתארות מרחבים טופולוגיים.",
+ "canonical_type": "scientific-discovery",
+ "year": "1914",
+ "title": "פליקס האוסדורף, המתמטיקאי שספרו מ-1914 עזר לייסד את הטופולוגיה הכללית",
+ "trailer": [
+  {
+   "text": "המתמטיקאי פליקס האוסדורף פרסם ב-1914 ספר שעזר לייסד תחום במתמטיקה, הטופולוגיה הכללית.",
+   "claims": [
+    "c28",
+    "c79",
+    "c81"
+   ]
+  },
+  {
+   "text": "הוא רצה להיות מלחין, ובשם עט כתב מחזה שהועלה יותר מ-300 פעם.",
+   "claims": [
+    "c6",
+    "c9",
+    "c11"
+   ]
+  },
+  {
+   "text": "כשהרצה בלייפציג על תורת הקבוצות, בקיץ 1901, היו לו שלושה שומעים.",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "text": "באותה שנה אישרה הפקולטה את מינויו לפרופסור ברוב של 22 נגד 7, והמיעוט הצביע נגד משום שהיה יהודי.",
+   "claims": [
+    "c15",
+    "c16"
+   ]
+  },
+  {
+   "text": "ספרו הופיע עם תחילתה של מלחמת העולם הראשונה, והשפעתו באה רק אחריה.",
+   "claims": [
+    "c44",
+    "c45"
+   ]
+  },
+  {
+   "text": "ב-1929, כשספרו כבר השפיע בפולין ובברית המועצות, הוא הצהיר שהכוכב שלו אכן עולה במזרח.",
+   "claims": [
+    "c46",
+    "c48",
+    "c59",
+    "c60"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "מי",
+   "value": "פליקס האוסדורף, מתמטיקאי, נולד ב-1868 בברסלאו",
+   "claims": [
+    "c78"
+   ]
+  },
+  {
+   "label": "משפחה",
+   "value": "שני הוריו היו יהודים",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "label": "הספר",
+   "value": "יצא בלייפציג ב-1914, עם 53 איורים",
+   "claims": [
+    "c28",
+    "c29"
+   ]
+  },
+  {
+   "label": "הרעיון",
+   "value": "ארבע אקסיומות של סביבות, בלי מרחק",
+   "claims": [
+    "c24"
+   ]
+  },
+  {
+   "label": "לפניו",
+   "value": "מוריס פרשה ופריג'ש ריס",
+   "claims": [
+    "c19",
+    "c20"
+   ]
+  },
+  {
+   "label": "על שמו",
+   "value": "מרחב האוסדורף, מידת האוסדורף, ממד האוסדורף",
+   "claims": [
+    "c74"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "בן של סוחר בלייפציג",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פליקס האוסדורף נולד ב-8 בנובמבר 1868 בברסלאו, בנו של סוחר יהודי.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "שני הוריו היו יהודים, ושם אמו היה הדוויג טיץ.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "אביו, לואי, היה סיטונאי טקסטיל בלייפציג.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "המשפחה גרה בלייפציג מ-1870, ושם סיים האוסדורף את בית הספר ולמד את רוב לימודיו.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "האוסדורף עצמו הפסיק לקיים את מצוות הדת היהודית והיה אגנוסטיקן.",
+      "claims": [
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא רצה להיות מלחין.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "ביוזמת אביו החליט ללמוד מתמטיקה ומדעי הטבע.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "ביולי 1891 קיבל דוקטורט בלייפציג על עבודה בתורת השבירה האסטרונומית של האור.",
+      "claims": [
+       "c8"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "המחזאי פול מונגרה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בשם העט פול מונגרה כתב האוסדורף פתגמים, שירים ומחזה.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "השם רמז לצירוף הצרפתי שפירושו \"לפי טעמי\".",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "המחזה הועלה יותר מ-300 פעם ב-31 ערים, והיה ההצלחה הספרותית הגדולה ביותר שלו.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "שלושה שומעים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בקיץ 1901 הרצה האוסדורף בלייפציג על תורת הקבוצות.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "היו לו שלושה שומעים.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "זה היה אחד מקורסי ההרצאות הראשונים בנושא.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "הנס-יואכים גירליך, שכתב על שנות לייפציג של האוסדורף, מציין שהקשר שלו עם המתמטיקאי גאורג קנטור היה מכריע.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באותה שנה הצביעה הפקולטה בלייפציג על מינויו לפרופסור חבר שלא מן התקן.",
+      "claims": [
+       "c15",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "המינוי התקבל ברוב של 22 קולות נגד 7.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "במכתב הפקולטה נכתבה הסיבה: המיעוט הצביע נגד משום שד\"ר האוסדורף הוא בן דת משה.",
+      "claims": [
+       "c16"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "מה כבר היה ידוע",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1906 הציג המתמטיקאי הצרפתי מוריס פרשה בעבודת הדוקטור שלו את המושג של מרחב מטרי.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "השם \"מרחב מטרי\" עצמו הוא של האוסדורף.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "המתמטיקאי פריג'ש ריס ויתר לגמרי על המטריקה, כלומר על מדידת מרחק, והציע גישה חדשה לטופולוגיה שמבוססת על אקסיומות.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "כבר ניתנו הגדרות שונות למרחבים טופולוגיים, בעיקר בידי פרשה.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "אקסיומות בבון",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1910 מונה האוסדורף לפרופסור חבר בבון.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "הוא לימד שם מיד קורס בתורת הקבוצות.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "בתחילת 1912 מצא דרך לתאר מרחבים טופולוגיים בעזרת אקסיומות על מערכות של סביבות.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "בקיץ 1912 הוא חזר על הקורס בגרסה מתוקנת ומורחבת.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "הוא שילב בעבודה גם את \"יסודות הגאומטריה\" של דוויד הילברט.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באותו קיץ התחיל האוסדורף לכתוב את ספרו הגדול על תורת הקבוצות.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "ב-1913 הוא נקרא לכהן כפרופסור מן המניין בגרייפסוולד, ורק אחר כך סיים את הספר.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "הקדשה לגאורג קנטור",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הספר יצא בלייפציג, בהוצאת פייט ושות', ובשער נכתב שיש בו 53 איורים.",
+      "claims": [
+       "c28",
+       "c29"
+      ]
+     },
+     {
+      "text": "שמו בגרמנית הוא \"גרונדציגה דר מנגנלרה\", קווי יסוד של תורת הקבוצות.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "בעמוד ההקדשה נכתב: ליוצר תורת הקבוצות, מר גאורג קנטור, בהערצה אסירת תודה.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "ההקדמה חתומה בגרייפסוולד, 15 במרץ 1914.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "באפריל 1914 הופיע הספר בדפוס.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בהקדמה כתב האוסדורף שהספר רוצה להיות ספר לימוד ולא דו\"ח.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "את תורת הקבוצות הוא תיאר כתחום שבו שום דבר אינו מובן מאליו, הנכון הוא לעתים קרובות פרדוקסלי, והמתקבל על הדעת שגוי.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "הוא הודה לי' או' מילר מבון, שטרח במסירות וקרא הגהה של הספר.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "את רוב האיורים צייר ו' בלשקה מפראג.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "מה היה בספר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בחלק השני פרסם האוסדורף את אקסיומות הסביבה שמצא שנתיים קודם לכן.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "אלה היו ארבע אקסיומות שמגדירות את הסביבות, בלי שום שימוש במרחק.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "הרביעית היא אקסיומת ההפרדה, שנקראת היום על שמו: לכל שתי נקודות שונות יש סביבות שאין להן אף נקודה משותפת.",
+      "claims": [
+       "c38",
+       "c-fix-1"
+      ]
+     },
+     {
+      "text": "הספר כלל גם את הטיפול המקיף הראשון בתורת המרחבים המטריים, שפרשה פתח ב-1906.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "האוסדורף הצליח לבנות תורה של מרחבים טופולוגיים ומטריים שהתוצאות הקודמות השתלבו בה היטב.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי ולטר פורקרט, זה היה ספר הלימוד הראשון שעסק באופן שיטתי בכל היבטי תורת הקבוצות בהיקף כזה.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "לפי גירליך, הספר סיפק לראשונה בסיס לטופולוגיה שנשענת על תורת הקבוצות.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "אתר תולדות המתמטיקה של אוניברסיטת סנט אנדרוז מייחס את האפשרות להגדיר מרחבים טופולוגיים מופשטים לעבודתם של ריס ושל האוסדורף גם יחד.",
+      "claims": [
+       "c43"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "הכוכב עולה במזרח",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הספר הופיע עם תחילתה של מלחמת העולם הראשונה, והשפעתו באה רק אחריה.",
+      "claims": [
+       "c44",
+       "c45"
+      ]
+     },
+     {
+      "text": "ההשפעה הייתה חזקה במיוחד בפולין, סביב כתב העת \"פונדמנטה מתמטיקה\".",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "בעשרים הכרכים הראשונים שלו, מ-1920 עד 1933, הופיעו 558 מאמרים שלא האוסדורף כתב.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "לא פחות מ-88 מהם הזכירו את הספר.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "בברית המועצות השפיע הספר בעיקר על תלמידיו של ניקולאי לוזין, סביב פאבל אלכסנדרוב.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "ב-1921 פרסם המתמטיקאי האמריקאי הנרי בלומברג ביקורת על הספר.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "הוא כתב שקשה יהיה למצוא בתחום כלשהו של המתמטיקה כרך שעולה עליו בבהירות ובדיוק.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1919 הציג האוסדורף את המושג שנקרא היום ממד האוסדורף, הכללה של מושג שהציג המתמטיקאי קרתיאודורי חמש שנים קודם לכן.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "המושג של האוסדורף איפשר להצמיד ממד גם לצורות פרקטליות.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "ב-1921 חזר האוסדורף לבון כפרופסור מן המניין.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "בקיץ 1924 ביקרו אלכסנדרוב ופאבל אוריסון אצל האוסדורף בבון.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "האוסדורף הוקסם לשמוע על הכיוונים החדשים שלהם בטופולוגיה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "לפי אתר סנט אנדרוז, השניים שחו בכל יום לרוחב הריין, והאוסדורף לא היה מרוצה, כי זה היה רחוק מלהיות בטוח.",
+      "claims": [
+       "c55",
+       "c56"
+      ]
+     },
+     {
+      "text": "בעבודה שבה הציג את תורת הממד שלו ציטט אוריסון את הספר לא פחות משישים פעם.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "המהדורה השנייה של ספרו, מ-1927, הייתה בעצם ספר חדש.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "האסכולה של מוסקבה סביב אלכסנדרוב בחרה בהאוסדורף לחבר כבוד באגודה הטופולוגית שלה.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "ב-4 בינואר 1929 הצהיר האוסדורף שהכוכב שלו אכן עולה במזרח.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הספרייה שנסגרה בפניו",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אחרי עליית הנאצים לשלטון נאלץ האוסדורף להפסיק את סדרת ההרצאות האחרונה שלו בבון, ב-20 בנובמבר 1934.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "ב-31 במרץ 1935 הוא יצא לגמלאות, ולא הורשה עוד להיכנס לספריית המכון.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "לפי הודעה לעיתונות של אוניברסיטת בון, הפרישה נכפתה עליו משום שהיה יהודי.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "על ארבעים שנות עבודה בהשכלה הגבוהה בגרמניה הוא לא קיבל מהרשויות האחראיות אז אף מילת תודה.",
+      "claims": [
+       "c64"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "האוסדורף המשיך לעבוד במתמטיקה.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "עמיתו אריך בסל-הגן הביא לו ספרים וכתבי עת מספריית המתמטיקה.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "כדי לפרסם את עבודותיו הוא נאלץ לפנות לכתבי עת פולניים.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "ב-1939 ניסה לשווא להשיג מלגת מחקר שתאפשר לו להגר לארצות הברית.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "האוסדורף מת בבון ב-26 בינואר 1942, כשאיים עליו גירוש למחנה ריכוז.",
+      "claims": [
+       "c68",
+       "c69"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "25,978 דפים",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הניירות המדעיים של האוסדורף נמסרו לידיד מקומי.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "25,978 דפים מהם שרדו וסודרו בעבודה עצומה.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "הספר מ-1914 נדפס שוב שלוש פעמים בהוצאת צ'לסי, בהן ב-1949 וב-1965.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "לפי אוניברסיטת בון, הוא נחשב עד היום לעבודתו המתמטית החשובה ביותר, והאוסדורף עצמו נחשב לאחד ממייסדי הטופולוגיה הכללית, תחום במתמטיקה.",
+      "claims": [
+       "c73",
+       "c81",
+       "c79"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "על שמו של האוסדורף נקראים מרחב האוסדורף, מידת האוסדורף וממד האוסדורף.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "ב-2006 הוקם \"מרכז האוסדורף למתמטיקה\".",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "לפי אתר הוויקי העירוני של בון, רחוב בעיר נקרא על שמו מאז 1949.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "לפני ביתו ברחוב הזה, במספר 61, יש שלוש אבני זיכרון, לו, לאשתו ולגיסתו.",
+      "claims": [
+       "c77"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "האם האוסדורף ייסד את הטופולוגיה הכללית?",
+   "versions": [
+    {
+     "says": "מרכז האוסדורף באוניברסיטת בון כותב שהאוסדורף ביסס את הטופולוגיה כתחום עצמאי במתמטיקה.",
+     "claims": [
+      "c79"
+     ]
+    },
+    {
+     "says": "קטיטוב כותב שאפשר בצדק לראות בהאוסדורף את מייסד הטופולוגיה הכללית ואת מייסד התורה הכללית של המרחבים המטריים.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "אתר 200 השנים של אוניברסיטת בון כותב שהוא נחשב לאחד ממייסדי הטופולוגיה הכללית.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "האם הקורס של 1901 היה רק השני בתורת הקבוצות שניתן באוניברסיטאות?",
+   "versions": [
+    {
+     "says": "ארהרד שולץ כותב שזה היה אחד מקורסי ההרצאות הראשונים בנושא.",
+     "claims": [
+      "c13"
+     ]
+    },
+    {
+     "says": "היינץ קלאוס שטריק כותב שההרצאות היו רק השניות בנושא.",
+     "claims": [
+      "c82"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "האם הפרישה ב-1935 נכפתה עליו?",
+   "versions": [
+    {
+     "says": "הודעה לעיתונות של אוניברסיטת בון אומרת שהוא הוצא לגמלאות בכפייה משום שהיה יהודי.",
+     "claims": [
+      "c63"
+     ]
+    },
+    {
+     "says": "שולץ כותב שבתחילת 1935 הוא עוד יצא לגמלאות באופן רגיל.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "כמה נפגעו הניירות שלו?",
+   "versions": [
+    {
+     "says": "שולץ כותב שהם שרדו את סוף המלחמה עם נזק קל בלבד.",
+     "claims": [
+      "c84"
+     ]
+    },
+    {
+     "says": "פורקרט כותב שהיו אבדות, ושהדפים שנשארו התערבבו יותר מאי פעם.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "לא מצאנו באיזו שנה נבחר האוסדורף לחבר כבוד באגודה הטופולוגית של מוסקבה.",
+   "claims": [
+    "c59"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פליקס האוסדורף נולד ב-8 בנובמבר 1868 בברסלאו, בנו של סוחר יהודי.",
+   "source": "src1",
+   "quote": "He was born on 8 November 1868 in Breslau as the son of a Jewish merchant.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "שני הוריו היו יהודים, ושם אמו היה הדוויג טיץ.",
+   "source": "src2",
+   "quote": "his mother was Hedwig Tietz; both were Jewish.",
+   "locator": "parents",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו, לואי, היה סיטונאי טקסטיל בלייפציג.",
+   "source": "src3",
+   "quote": "V Louis, Textilgrossist in Leipzig;",
+   "locator": "genealogy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "המשפחה גרה בלייפציג מ-1870, ושם סיים האוסדורף את בית הספר ולמד את רוב לימודיו.",
+   "source": "src1",
+   "quote": "From 1870 the family lived in Leipzig, where Hausdorff completed his schooling and the major part of his studies.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "האוסדורף עצמו הפסיק לקיים את מצוות הדת היהודית והיה אגנוסטיקן.",
+   "source": "src4",
+   "quote": "Hausdorff gave up practicing the Jewish faith. He was an agnostic",
+   "locator": "section on Leipzig years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "הוא רצה להיות מלחין.",
+   "source": "src2",
+   "quote": "he wanted to pursue a career in music as a composer",
+   "locator": "early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "ביוזמת אביו החליט ללמוד מתמטיקה ומדעי הטבע.",
+   "source": "src5",
+   "quote": "decided at the father's instigation to study mathematics and the natural sciences",
+   "locator": "p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "ביולי 1891 קיבל דוקטורט בלייפציג על עבודה בתורת השבירה האסטרונומית של האור.",
+   "source": "src6",
+   "quote": "Mit einer Dissertation zur Theorie der astronomischen Strahlenbrechung ... promovierte er hier im Juli 1891.",
+   "locator": "studies",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "בשם העט פול מונגרה כתב האוסדורף פתגמים, שירים ומחזה.",
+   "source": "src7",
+   "quote": "Unter dem Pseudonym „Paul Mongré“ schrieb er Aphorismen, Gedichte und ein Drama.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "השם רמז לצירוף הצרפתי שפירושו \"לפי טעמי\".",
+   "source": "src4",
+   "quote": "suggested the author's orientation: à mon gré  after my own taste.",
+   "locator": "section on Mongré",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "המחזה הועלה יותר מ-300 פעם ב-31 ערים, והיה ההצלחה הספרותית הגדולה ביותר שלו.",
+   "source": "src1",
+   "quote": "The play was Hausdorff's greatest literary success, as it was performed over 300 times in 31 cities.",
+   "locator": "section on Paul Mongré",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "בקיץ 1901 הרצה האוסדורף על תורת הקבוצות לפני שלושה שומעים.",
+   "source": "src6",
+   "quote": "Im SS 1901 hielt nun Hausdorff vor 3 Hörern die Vorlesung Mengenlehre",
+   "locator": "set theory section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "זה היה אחד מקורסי ההרצאות הראשונים בנושא.",
+   "source": "src8",
+   "quote": "He gave one of the first lecture courses on this topic in summer 1901",
+   "locator": "p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הנס-יואכים גירליך, שכתב על שנות לייפציג של האוסדורף, מציין שהקשר שלו עם המתמטיקאי גאורג קנטור היה מכריע.",
+   "source": "src6",
+   "quote": "Entscheidend wurde die Verbindung zu Georg Cantor (1845-1918),",
+   "locator": "set theory section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "המינוי של האוסדורף בלייפציג התקבל ב-22 קולות נגד 7.",
+   "source": "src6",
+   "quote": "22 gegen 7 Stimmen angenommen wurde",
+   "locator": "faculty letter of 5 November 1901",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "המיעוט בפקולטה הצביע נגד האוסדורף משום שהיה בן דת משה.",
+   "source": "src6",
+   "quote": "Die Minorität stimmte deshalb dagegen, weil Dr. Hausdorff mosaischen Glaubens ist.",
+   "locator": "faculty letter quoted in the paper",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "ב-1906 הציג המתמטיקאי הצרפתי מוריס פרשה בעבודת הדוקטור שלו את המושג של מרחב מטרי.",
+   "source": "src9",
+   "quote": "In it he introduced the concept of a metric space",
+   "locator": "1906 thesis",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "השם \"מרחב מטרי\" עצמו הוא של האוסדורף.",
+   "source": "src9",
+   "quote": "he did not invent the name 'metric space' which is due to Hausdorff.",
+   "locator": "1906 thesis",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "המתמטיקאי פריג'ש ריס ויתר לגמרי על המטריקה, כלומר על מדידת מרחק, והציע גישה חדשה לטופולוגיה שמבוססת על אקסיומות.",
+   "source": "src10",
+   "quote": "disposed of the metric completely and proposed a new axiomatic approach to topology.",
+   "locator": "Riesz paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "הגדרות שונות למרחבים טופולוגיים כבר ניתנו קודם, בעיקר בידי מוריס פרשה.",
+   "source": "src11",
+   "quote": "Various definitions of topological spaces and related concepts had been given, mainly by Maurice Fréchet,",
+   "locator": "Katetov article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ב-1910 מונה האוסדורף לפרופסור חבר בבון.",
+   "source": "src1",
+   "quote": "He was appointed associate professor in Bonn in 1910",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "האוסדורף לימד בבון קורס בתורת הקבוצות וחזר עליו בקיץ 1912 בגרסה מתוקנת ומורחבת.",
+   "source": "src4",
+   "quote": "he immediately gave a course on set theory, which he repeated in the summer semester of 1912, though in a revised and expanded form.",
+   "locator": "Bonn section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "בתחילת 1912 מצא דרך לתאר מרחבים טופולוגיים בעזרת אקסיומות על מערכות של סביבות.",
+   "source": "src8",
+   "quote": "In early 1912 he found an axiomatic characterization of topological spaces by neighborhood systems",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "ב-1914 הגדיר האוסדורף את הסביבות בארבע אקסיומות, בלי שום שימוש במרחק.",
+   "source": "src10",
+   "quote": "Hausdorff defined neighbourhoods by four axioms so again there were no metric considerations.",
+   "locator": "Hausdorff paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "הוא שילב בעבודה גם את \"יסודות הגאומטריה\" של דוויד הילברט.",
+   "source": "src6",
+   "quote": "von David Hilbert (1862-1943) Grundlagen der Geometrie (2. Auflage) einfließen ließ",
+   "locator": "Bonn section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "בקיץ 1912 התחיל האוסדורף לעבוד על ספרו הגדול, קווי יסוד של תורת הקבוצות.",
+   "source": "src4",
+   "quote": "It was during that summer that he began work on his magnum opus, Grundzüge der Mengenlehre.",
+   "locator": "Bonn section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "האוסדורף סיים את הספר אחרי שנקרא לגרייפסוולד ב-1913.",
+   "source": "src8",
+   "quote": "It was finished two years later (1914b), after he was called in 1913 to a full professorship at the University of Greifswald.",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "הספר יצא בלייפציג בהוצאת פייט ושות' ב-1914.",
+   "source": "src12",
+   "quote": "LEIPZIG ... VERLAG VON VEIT & COMP. ... 1914",
+   "locator": "title page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "בשער הספר נכתב שיש בו 53 איורים.",
+   "source": "src12",
+   "quote": "MIT 53 FIGUREN IM TEXT",
+   "locator": "title page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "בעמוד ההקדשה נכתב: ליוצר תורת הקבוצות, מר גאורג קנטור, בהערצה אסירת תודה.",
+   "source": "src12",
+   "quote": "DEM SCHÖPFER DER MENGENLEHRE HERRN GEORG CANTOR IN DANKBARER VEREHRUNG GEWIDMET",
+   "locator": "dedication page",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "ההקדמה חתומה בגרייפסוולד, 15 במרץ 1914.",
+   "source": "src12",
+   "quote": "Greifswald, 15. März 1914.",
+   "locator": "preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "באפריל 1914 הופיע הספר בדפוס.",
+   "source": "src4",
+   "quote": "his book appeared in print in April 1914.",
+   "locator": "section on the Grundzüge",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "בהקדמה כתב האוסדורף שהספר רוצה להיות ספר לימוד ולא דו\"ח.",
+   "source": "src12",
+   "quote": "Das vorliegende Werk will ein Lehrbuch und kein Bericht sein:",
+   "locator": "preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "את תורת הקבוצות הוא תיאר כתחום שבו שום דבר אינו מובן מאליו, הנכון הוא לעתים קרובות פרדוקסלי, והמתקבל על הדעת שגוי.",
+   "source": "src12",
+   "quote": "in einem Gebiet, wo schlechthin nichts selbstverständlich und das Richtige häufig paradox, das Plausible falsch ist,",
+   "locator": "preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "הוא הודה לי' או' מילר מבון, שטרח במסירות וקרא הגהה של הספר.",
+   "source": "src12",
+   "quote": "Herr J. O. Müller (Bonn) hat sich der aufopferungsvollen Mühe unterzogen, eine Korrektur des Buches mitzulesen,",
+   "locator": "preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "את רוב האיורים צייר ו' בלשקה מפראג.",
+   "source": "src12",
+   "quote": "und Herr W. Blaschke (Prag) den größten Teil der Figuren gezeichnet;",
+   "locator": "preface",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "בחלק השני פרסם האוסדורף את אקסיומות הסביבה שמצא שנתיים קודם לכן.",
+   "source": "src8",
+   "quote": "In part two Hausdorff published his neighborhood axioms found two years earlier,",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "האוסדורף הוסיף לתורה של המרחבים הטופולוגיים את אקסיומת ההפרדה, שנקראת היום על שמו.",
+   "source": "src4",
+   "quote": "a systematic theory of topological spaces, to which he added the separation axiom known today by his name.",
+   "locator": "section on the Grundzüge",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "הספר כלל גם את הטיפול המקיף הראשון בתורת המרחבים המטריים, שפרשה פתח ב-1906.",
+   "source": "src11",
+   "quote": "the first comprehensive treatment of the theory of metric spaces, initiated by Maurice-René Fréchet in 1906.",
+   "locator": "Scholz article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "האוסדורף הצליח לבנות תורה של מרחבים טופולוגיים ומטריים שהתוצאות הקודמות השתלבו בה היטב.",
+   "source": "src11",
+   "quote": "He succeeded in creating a theory of topological and metric spaces into which the previous results fitted well.",
+   "locator": "Katetov article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "לפי ולטר פורקרט, זה היה ספר הלימוד הראשון שעסק באופן שיטתי בכל היבטי תורת הקבוצות בהיקף כזה.",
+   "source": "src4",
+   "quote": "the first textbook that dealt systematically with all aspects of set theory in this comprehensive sense",
+   "locator": "section on the Grundzüge",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "לפי גירליך, הספר סיפק לראשונה בסיס לטופולוגיה שנשענת על תורת הקבוצות.",
+   "source": "src6",
+   "quote": "liefert erstmalig eine Grundlage für eine mengentheoretische Topologie.",
+   "locator": "Bonn section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "אתר תולדות המתמטיקה של אוניברסיטת סנט אנדרוז מייחס את האפשרות להגדיר מרחבים טופולוגיים מופשטים לעבודתם של ריס ושל האוסדורף גם יחד.",
+   "source": "src10",
+   "quote": "This work of Riesz and Hausdorff really allows the definition of abstract topological spaces.",
+   "locator": "Hausdorff paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "הספר הופיע עם תחילתה של מלחמת העולם הראשונה.",
+   "source": "src4",
+   "quote": "The Grundzüge der Mengenlehre appeared at the dawning of the First World War.",
+   "locator": "section on the Grundzüge",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "הספר נעשה משפיע רק אחרי מלחמת העולם הראשונה.",
+   "source": "src8",
+   "quote": "The Grundzüge became influential only after World War I",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "ההשפעה הייתה חזקה במיוחד בפולין, סביב כתב העת \"פונדמנטה מתמטיקה\".",
+   "source": "src8",
+   "quote": "most strongly in the rising schools of modern mathematics in Poland, around the journal Fundamenta Mathematicae",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "88 מתוך 558 מאמרים של אחרים בעשרים הכרכים הראשונים של כתב העת הפולני הזכירו את הספר.",
+   "source": "src4",
+   "quote": "In the 558 papers (excluding the three written by Hausdorff himself) that appeared in the first twenty volumes ... between 1920 and 1933, no fewer than 88 referred to the Grundzüge.",
+   "locator": "section on influence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "בברית המועצות השפיע הספר בעיקר על תלמידיו של ניקולאי לוזין, סביב פאבל אלכסנדרוב.",
+   "source": "src8",
+   "quote": "in the Soviet Union mainly among Nikolai N. Luzin’s students around Pavel Alexandrov.",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "ב-1921 פרסם המתמטיקאי האמריקאי הנרי בלומברג ביקורת על הספר.",
+   "source": "src4",
+   "quote": "In a review of Hausdorff's principal work, Grundzüge der Mengenlehre (1914), published in 1921 by the American mathematician Henry Blumberg, one reads",
+   "locator": "section on influence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הוא כתב שקשה יהיה למצוא בתחום כלשהו של המתמטיקה כרך שעולה עליו בבהירות ובדיוק.",
+   "source": "src4",
+   "quote": "It would be difficult to name a volume in any field of mathematics, even in the unclouded domain of number theory, that surpasses the Grundzüge in clearness and precision.",
+   "locator": "section on influence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ב-1919 הציג האוסדורף את המושג שנקרא היום ממד האוסדורף, הכללה של מושג שהציג קרתיאודורי חמש שנים קודם לכן.",
+   "source": "src2",
+   "quote": "In 1919 he introduced the notion of Hausdorff dimension in the seminal paper Dimension und äusseres Mass ... a generalisation of one which had been introduced five years earlier by Carathéodory",
+   "locator": "1919",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "המושג איפשר להצמיד ממד גם לצורות פרקטליות.",
+   "source": "src5",
+   "quote": "made it possible to assign a so-called HAUSDORFF dimension to fractal formations",
+   "locator": "dimension paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "ב-1921 חזר האוסדורף לבון כפרופסור מן המניין.",
+   "source": "src7",
+   "quote": "wechselte 1913 nach Greifswald und kehrte 1921 als ordentlicher Professor an den Rhein zurück.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "אלכסנדרוב ואוריסון ביקרו אצל האוסדורף בבון בקיץ 1924, והוא הוקסם מהכיוונים החדשים שלהם.",
+   "source": "src13",
+   "quote": "In the summer of 1924 they also visited Hausdorff in Bonn and he was fascinated ... to hear the major new directions that the two were taking in topology",
+   "locator": "1924",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "אלכסנדרוב ואוריסון שחו בכל יום לרוחב הריין.",
+   "source": "src13",
+   "quote": "Every day Aleksandrov and Urysohn swam across the Rhine",
+   "locator": "1924",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "האוסדורף לא היה מרוצה מהשחייה בריין, שהייתה רחוקה מלהיות בטוחה.",
+   "source": "src13",
+   "quote": "a feat that was far from being safe and provoked Hausdorff's displeasure",
+   "locator": "1924",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "בעבודה שבה הציג את תורת הממד שלו ציטט אוריסון את הספר לא פחות משישים פעם.",
+   "source": "src4",
+   "quote": "in which Urysohn set forth his theory of dimension, citing the Grundzüge no less than sixty times.",
+   "locator": "section on influence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "המהדורה השנייה של ספרו, מ-1927, הייתה בעצם ספר חדש.",
+   "source": "src11",
+   "quote": "he omitted these parts for the so-called second edition, which became essentially a new book (1927).",
+   "locator": "Scholz article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "האסכולה של מוסקבה סביב אלכסנדרוב בחרה בהאוסדורף לחבר כבוד באגודה הטופולוגית שלה.",
+   "source": "src6",
+   "quote": "sowie die Moskauer Schule um Paul Alexandroff, die Hausdorff zum Ehrenmitglied ... des topologischen Vereins gewählt hatte,",
+   "locator": "section on reception",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "ב-4 בינואר 1929 הצהיר האוסדורף שהכוכב שלו אכן עולה במזרח.",
+   "source": "src6",
+   "quote": "brachten ihn zu der Erklärung (vom 4.1.1929): ... Mein Stern geht tatsächlich im Osten … auf.",
+   "locator": "section on reception",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "אחרי עליית הנאצים לשלטון נאלץ האוסדורף להפסיק את סדרת ההרצאות האחרונה שלו בבון, ב-20 בנובמבר 1934.",
+   "source": "src7",
+   "quote": "Nach dem Sieg der Nazis musste er seine letzte Bonner Vorlesungsreihe am 20. November 1934 abbrechen",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-31 במרץ 1935 הוא יצא לגמלאות, ולא הורשה עוד להיכנס לספריית המכון.",
+   "source": "src7",
+   "quote": "wurde zum 31. März 1935 emeritiert; die Bibliothek des Instituts durfte er nicht mehr betreten.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הודעה של אוניברסיטת בון אומרת שהאוסדורף הוצא לגמלאות בכפייה משום שהיה יהודי, והמשיך לעבוד במתמטיקה.",
+   "source": "src14",
+   "quote": "Weil er Jude war, wurde er 1935 zwangsemeritiert, arbeitete aber danach weiter mathematisch",
+   "locator": "background",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "על ארבעים שנות עבודה בהשכלה הגבוהה בגרמניה הוא לא קיבל מהרשויות האחראיות אז אף מילת תודה.",
+   "source": "src4",
+   "quote": "For his forty years of successful labor in German higher education he received not a word of thanks from the then responsible authorities.",
+   "locator": "section on 1933-1942",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "עמיתו אריך בסל-הגן הביא לו ספרים וכתבי עת מספריית המתמטיקה.",
+   "source": "src4",
+   "quote": "Bessel-Hagen brought books and journals from the mathematis library",
+   "locator": "section on 1933-1942",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "כדי לפרסם את עבודותיו הוא נאלץ לפנות לכתבי עת פולניים.",
+   "source": "src5",
+   "quote": "For his own publications, he had to switch to Polish journals",
+   "locator": "Nazi years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "ב-1939 ניסה לשווא להשיג מלגת מחקר שתאפשר לו להגר לארצות הברית.",
+   "source": "src5",
+   "quote": "In 1939 he tried in vain to obtain a ... research fellowship ... to be allowed to emigrate to the USA.",
+   "locator": "Nazi years",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "האוסדורף מת בבון ב-26 בינואר 1942.",
+   "source": "src8",
+   "quote": "(b. Breslau, Germany, 8 November 1868; d. Bonn, Germany, 26 January 1942)",
+   "locator": "header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "בתחילת 1942 איים על האוסדורף ועל משפחתו גירוש למחנה ריכוז.",
+   "source": "src14",
+   "quote": "Als ihnen Anfang 1942 die Deportation in ein Konzentrationslager drohte,",
+   "locator": "background",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "הניירות המדעיים של האוסדורף נמסרו לידיד מקומי.",
+   "source": "src8",
+   "quote": "His scientific Nachlass was handed over to a local friend.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "25,978 דפים מהם שרדו וסודרו בעבודה עצומה.",
+   "source": "src4",
+   "quote": "carefully ordering the surviving 25,978 pages of the Hausdorff Nachlass, an enormous effort",
+   "locator": "section on the Nachlass",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "הספר מ-1914 נדפס שוב שלוש פעמים בהוצאת צ'לסי, בהן ב-1949 וב-1965.",
+   "source": "src4",
+   "quote": "The demand for Hausdorff's book continued until well after the Second World War, as attested by the three Chelsea reprints that appeared in 1949, 1965, and 1978.",
+   "locator": "section on influence",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "לפי אוניברסיטת בון, הוא נחשב עד היום לעבודתו המתמטית החשובה ביותר.",
+   "source": "src7",
+   "quote": "Seine „Grundzüge der Mengenlehre“ (1914) gelten bis heute als sein bedeutendstes mathematisches Werk.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "על שמו של האוסדורף נקראים מרחב האוסדורף, מידת האוסדורף וממד האוסדורף.",
+   "source": "src15",
+   "quote": "Mit seinem Namen sind auch die Begriffe wie Hausdorff-Raum, Hausdorff-Maß und Hausdorff-Dimension verbunden.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "ב-2006 הוקם \"מרכז האוסדורף למתמטיקה\".",
+   "source": "src7",
+   "quote": "das 2006 eingerichtete „Hausdorff Center for Mathematics“",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "לפי אתר הוויקי העירוני של בון, רחוב בעיר נקרא על שמו מאז 1949.",
+   "source": "src16",
+   "quote": "In Bonn ist nach Felix Hausdorff seit 1949 die Hausdorffstraße benannt.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "לפני ביתו ברחוב הזה, במספר 61, יש שלוש אבני זיכרון, לו, לאשתו ולגיסתו.",
+   "source": "src16",
+   "quote": "Vor seinem Wohnhaus in der nach ihm benannten Hausdorffstraße 61 (damals Hindenburgstraße) ... erinnern drei Stolperstein an den Mathematiker, seine Ehefrau und die Schwägerin.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "הביוגרפיה הגרמנית החדשה רושמת את האוסדורף כמתמטיקאי בן הדת היהודית, יליד ברסלאו, 1868.",
+   "source": "src3",
+   "quote": "Mathematiker, * (geboren) 8.11.1868 Breslau, † (gestorben) 26.1.1942 Bonn. (israelitisch)",
+   "locator": "header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "מרכז האוסדורף באוניברסיטת בון כותב שהאוסדורף ביסס בספרו מ-1914 את הטופולוגיה כתחום עצמאי במתמטיקה.",
+   "source": "src1",
+   "quote": "With his masterpiece Grundzüge der Mengenlehre (1914), Hausdorff established topology as an independent discipline in mathematics.",
+   "locator": "mathematics section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "קטיטוב כותב שאפשר בצדק לראות בהאוסדורף את מייסד הטופולוגיה הכללית ואת מייסד התורה הכללית של המרחבים המטריים.",
+   "source": "src11",
+   "quote": "Thus, Hausdorff can rightly be considered the founder of general topology and of the general theory of metric spaces.",
+   "locator": "Katetov article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "אתר 200 השנים של אוניברסיטת בון כותב שהוא נחשב לאחד ממייסדי הטופולוגיה הכללית.",
+   "source": "src7",
+   "quote": "auch gilt er als Mitbegründer der allgemeinen Topologie.",
+   "locator": "text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "היינץ קלאוס שטריק כותב שההרצאות היו רק השניות בנושא שניתנו באוניברסיטאות.",
+   "source": "src5",
+   "quote": "His lectures on set theory in the summer semester of 1901 were only the second on this topic that were given at universities",
+   "locator": "p. 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "שולץ כותב שבתחילת 1935 הוא עוד יצא לגמלאות באופן רגיל.",
+   "source": "src8",
+   "quote": "While he was still regularly emeritated in early 1935",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "שולץ כותב שהם שרדו את סוף המלחמה עם נזק קל בלבד.",
+   "source": "src8",
+   "quote": "It survived the end of the war with only minor damage.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "פורקרט כותב שהיו אבדות, ושהדפים שנשארו התערבבו יותר מאי פעם.",
+   "source": "src4",
+   "quote": "Nevertheless, they suffered losses and the remaining scattered pages were mixed together more than ever.",
+   "locator": "section on the Nachlass",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "האקסיומה הרביעית בספר מ-1914 אומרת שלכל שתי נקודות שונות יש סביבות שאין להן אף נקודה משותפת.",
+   "source": "src-fix-1",
+   "quote": "For two different points x, y, there are two neighborhoods Ux, Uy without any points in common",
+   "locator": "axiom (D), Hausdorff 1914, pp. 213-214, translated by David Pengelley",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "האוסדורף מונה בלייפציג ב-1901 לפרופסור חבר שלא מן התקן.",
+   "source": "src4",
+   "quote": "appointed as an unofficial associate professor (außerplanmäßiger Extraordinarius) at Leipzig University",
+   "locator": "section on Leipzig years",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "מרכז האוסדורף למתמטיקה, אוניברסיטת בון: על פליקס האוסדורף",
+   "url": "https://mathematics.uni-bonn.de/hcm/felix-hausdorff/about-felix-hausdorff",
+   "kind": "academic"
+  },
+  {
+   "id": "src2",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: פליקס האוסדורף",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hausdorff/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "הביוגרפיה הגרמנית החדשה: האוסדורף, מאת וולפגנג קרול",
+   "url": "https://www.deutsche-biographie.de/sfz28307.html",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "מרכז האוסדורף למתמטיקה, אוניברסיטת בון: פליקס האוסדורף, פול מונגרה, מאת ולטר פורקרט",
+   "url": "https://mathematics.uni-bonn.de/hcm/assets/felix-hausdorff-paul-mongre_en.pdf/@@download/file/Felix-Hausdorff-Paul%20Mongr%C3%A9_en.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src5",
+   "label": "היינץ קלאוס שטריק, שפקטרום, בתרגום אתר סנט אנדרוז: פליקס האוסדורף",
+   "url": "https://mathshistory.st-andrews.ac.uk/Strick/hausdorff.pdf",
+   "kind": "other",
+   "date": "2018, translated 2020"
+  },
+  {
+   "id": "src6",
+   "label": "המכון למתמטיקה, אוניברסיטת לייפציג: שנות לייפציג של האוסדורף ותורת הקבוצות, מאת הנס-יואכים גירליך",
+   "url": "https://www.math.uni-leipzig.de/preprints/p1502.0010.pdf",
+   "kind": "academic",
+   "date": "unknown (talk of 26 November 2014)"
+  },
+  {
+   "id": "src7",
+   "label": "אוניברסיטת בון, אתר 200 השנים: פליקס האוסדורף, מתמטיקאי",
+   "url": "https://www.200jahre.uni-bonn.de/de/geschichte/felix-hausdorff-mathematiker",
+   "kind": "academic"
+  },
+  {
+   "id": "src8",
+   "label": "מילון הביוגרפיות המדעיות: האוסדורף, מאת ארהרד שולץ",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hausdorff.pdf",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src9",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: מוריס פרשה",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Frechet/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src10",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: תולדות הטופולוגיה",
+   "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/",
+   "kind": "encyclopedia",
+   "date": "May 1996"
+  },
+  {
+   "id": "src11",
+   "label": "אנציקלופדיה דוט קום: פליקס האוסדורף, מאמרים של קטיטוב ושל שולץ",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/mathematics-biographies/felix-hausdorff",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src12",
+   "label": "ארכיון האינטרנט: הטקסט המלא של ספרו של האוסדורף, לייפציג 1914",
+   "url": "https://archive.org/stream/grundzgedermen00hausuoft/grundzgedermen00hausuoft_djvu.txt",
+   "kind": "archive",
+   "date": "1914"
+  },
+  {
+   "id": "src13",
+   "label": "אוניברסיטת סנט אנדרוז, אתר תולדות המתמטיקה: פאבל אלכסנדרוב",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aleksandrov/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src14",
+   "label": "אוניברסיטת בון, הודעה לעיתונות: סטודנטים מנקים את קברו של פליקס האוסדורף",
+   "url": "https://www.uni-bonn.de/de/universitaet/presse-kommunikation/presseservice/archiv-pressemitteilungen/2015/021-2015",
+   "kind": "press-release",
+   "date": "27 January 2015"
+  },
+  {
+   "id": "src15",
+   "label": "איגוד המתמטיקאים הגרמני, בלוג: פליקס האוסדורף",
+   "url": "https://www.mathematik.de/dmv-blog/627-zum-75-todestag-von-felix-hausdorff",
+   "kind": "blog",
+   "date": "6 February 2017"
+  },
+  {
+   "id": "src16",
+   "label": "ויקי בון, אתר ויקי פתוח: פליקס האוסדורף",
+   "url": "https://bonn.wiki/wiki/Felix_Hausdorff",
+   "kind": "other"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "אורסינוס קולג', יחידת לימוד מאת ניקולס סקוויל: ממרחבים מטריים למרחבים טופולוגיים, עם תרגום האקסיומות של האוסדורף",
+   "url": "https://digitalcommons.ursinus.edu/cgi/viewcontent.cgi?params=%2Fcontext%2Ftriumphs_topology%2Farticle%2F1006%2F&path_info=M22_Sets_MetricSpaces_TopSpaces_2021_11_22.pdf",
+   "kind": "academic"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 87,
+   "w1_fixed": 9
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 9,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "felix-hausdorff-topological-spaces-book",
+  "lead_id": "L0551",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "his mother was Hedwig Tietz; both were Jewish.",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hausdorff/"
+  }
+ }
+}

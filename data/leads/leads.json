@@ -8016,8 +8016,8 @@
    "id": "L0478",
    "name_he": "אירמה שטרן",
    "name_en": "Irma Stern",
-   "deed": "הציירת אירמה שטרן מדרום אפריקה זכתה להכרה מחוץ לגבולות ארצה.",
-   "deed_en": "Painter Irma Stern of South Africa won recognition beyond her own country.",
+   "deed": "הציירת אירמה שטרן הייתה מחלוצות הציור המודרני בדרום אפריקה, ורכושה עבר לקרן שממנה נוסד מוזיאון בביתה.",
+   "deed_en": "Painter Irma Stern was a pioneer of modern painting in South Africa and left her estate to a trust from which a museum was founded in her house.",
    "source": "https://jwa.org/encyclopedia/article/south-africa",
    "found_in": "web",
    "status": "in-research",
@@ -8175,10 +8175,16 @@
    "deed_en": "Barnett Levey opened the Theatre Royal in Sydney, the first real theatre in Australia.",
    "source": "https://adb.anu.edu.au/biography/levey-barnett-2352",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Barnett Levey was the first free Jewish settler in the colony. | https://adb.anu.edu.au/biography/levey-barnett-2352",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T16:20:34Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0487",
@@ -9809,7 +9815,7 @@
    "deed_en": "Young forger Adolfo Kaminsky made false papers in occupied France that saved thousands of Jews, most of them children, from deportation.",
    "source": "https://www.nationalww2museum.org/about-us/notes-museum/adolfo-kaminsky",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: his parents, Salomon and Anna Kaminsky, were Russian Jews who had once been part of the Bund | https://www.nationalww2museum.org/about-us/notes-museum/adolfo-kaminsky",
    "closest": "",
    "found": "2026-12-26",
@@ -9817,8 +9823,13 @@
     {
      "at": "2026-12-26T14:36:09Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T16:20:31Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "adolfo-kaminsky-false-papers"
   },
   {
    "id": "L1088",
@@ -9828,7 +9839,7 @@
    "deed_en": "Banker Angelo Donati worked in Nice with Father Marie-Benoît on a plan to rescue some 30,000 Jews in the Italian-occupied zone.",
    "source": "https://www.jewishvirtuallibrary.org/donati-angelo",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Donati was born into a well-known Jewish family in Modena, Italy. | https://www.jewishvirtuallibrary.org/donati-angelo",
    "closest": "",
    "found": "2026-12-26",
@@ -9836,8 +9847,13 @@
     {
      "at": "2026-12-26T14:36:09Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T16:20:31Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "angelo-donati-protecting-jews-italian-occupied-nice"
   },
   {
    "id": "L1089",
@@ -9903,7 +9919,7 @@
    "deed_en": "Prague social worker Marie Schmolka initiated and directed from 1933 the committee assisting Jewish refugees from Germany and led relief for Nazi victims, Jews and non-Jews.",
    "source": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/schmolka-marie",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Czech leader of the Jewish women's movement and social worker. | https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/schmolka-marie",
    "closest": "",
    "found": "2026-12-26",
@@ -9911,8 +9927,13 @@
     {
      "at": "2026-12-26T14:36:09Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T16:20:31Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "marie-schmolka-prague-refugee-aid"
   },
   {
    "id": "L1093",
@@ -9937,8 +9958,8 @@
    "id": "L1094",
    "name_he": "לובה ביליצקה-בלום",
    "name_en": "Luba Bielicka-Blum",
-   "deed": "האחות לובה ביליצקה-בלום, מנהלת בית הספר לאחיות בגטו ורשה, הבריחה באמבולנס ילדים מן האומשלגפלץ לפני הגירוש.",
-   "deed_en": "Nurse Luba Bielicka-Blum, head of the Warsaw ghetto nursing school, smuggled children away from the Umschlagplatz in an ambulance before deportation.",
+   "deed": "האחות לובה ביליצקה-בלום ניהלה את בית הספר היהודי לאחיות בוורשה והמשיכה להכשיר בו אחיות גם בתוך הגטו, תחת שלטון הנאצים.",
+   "deed_en": "Nurse Luba Bielicka-Blum headed the Jewish nursing school in Warsaw and went on training nurses there inside the ghetto, under Nazi rule.",
    "source": "https://yadvashem.org/blog/female-jewish-rescuers-during-the-holocaust",
    "found_in": "web",
    "status": "in-research",
@@ -9960,10 +9981,16 @@
    "deed_en": "Mila Racine led convoys of Jewish children from France to Switzerland until she was caught escorting one of them.",
    "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Jews Who Rescued Jews During the Holocaust (booklet title; named there as one of the rescuers) | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T16:20:34Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L1096",
@@ -9973,10 +10000,16 @@
    "deed_en": "David Gur ran the forgery workshop of the Zionist youth underground in Budapest, which produced life-saving papers.",
    "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Jews Who Rescued Jews During the Holocaust (booklet title; named there as one of the rescuers) | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T16:20:34Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L1097",
@@ -10064,10 +10097,16 @@
    "deed_en": "Max \"Nico\" Leons and his partner Arnold Douwes found hiding places for Jews around Nieuwlande in the Netherlands.",
    "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Jews Who Rescued Jews During the Holocaust (booklet title; named there as one of the rescuers) | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T16:20:34Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L1104",

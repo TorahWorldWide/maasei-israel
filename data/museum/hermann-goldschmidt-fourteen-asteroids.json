@@ -1,0 +1,1452 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "hermann-goldschmidt-fourteen-asteroids",
+ "deed": "הצייר הרמן גולדשמידט גילה 14 אסטרואידים בין 1852 ל-1861, מחלונות דירתו בפריז.",
+ "canonical_type": "scientific-discovery",
+ "year": "1852",
+ "title": "הצייר הרמן גולדשמידט גילה 14 אסטרואידים מחלונות דירתו בפריז",
+ "trailer": [
+  {
+   "text": "הצייר הרמן גולדשמידט, בנו של סוחר יהודי מפרנקפורט, גילה 14 אסטרואידים מחלונות דירתו בפריז.",
+   "claims": [
+    "c70",
+    "c32",
+    "c35",
+    "c2",
+    "c6"
+   ]
+  },
+  {
+   "text": "אסטרואידים הם גרמי שמיים קטנים, ואלה שהוא מצא נמצאים בין מאדים לצדק.",
+   "claims": [
+    "c37",
+    "c36"
+   ]
+  },
+  {
+   "text": "הטלסקופ הראשון שלו היה קטן, והחלונות הראו לו רק חלק מצומצם מאוד מן השמיים.",
+   "claims": [
+    "c30",
+    "c31"
+   ]
+  },
+  {
+   "text": "פעם אחת הוא גילה שני אסטרואידים באותו לילה.",
+   "claims": [
+    "c47",
+    "c52"
+   ]
+  },
+  {
+   "text": "בשנת 1860, בספרד, עמדו לרשותו שתיים וחצי דקות לצפות בליקוי חמה מלא, והאסטרונום מדלר כתב מה הוא הספיק בהן.",
+   "claims": [
+    "c55",
+    "c56"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "מי",
+   "value": "צייר ואסטרונום, יליד פרנקפורט, 1802",
+   "claims": [
+    "c70",
+    "c1"
+   ]
+  },
+  {
+   "label": "התגלית",
+   "value": "14 אסטרואידים, 1852 עד 1861",
+   "claims": [
+    "c52"
+   ]
+  },
+  {
+   "label": "הראשון",
+   "value": "לוטטיה, 15 בנובמבר 1852",
+   "claims": [
+    "c33"
+   ]
+  },
+  {
+   "label": "מקום התצפית",
+   "value": "סטודיו בקומה השישית בלב פריז",
+   "claims": [
+    "c29"
+   ]
+  },
+  {
+   "label": "הטלסקופ הראשון",
+   "value": "שני אינץ'",
+   "claims": [
+    "c30"
+   ]
+  },
+  {
+   "label": "הכרה",
+   "value": "מדליית הזהב של החברה האסטרונומית המלכותית בלונדון, 1861",
+   "claims": [
+    "c64"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "המחסן של אבא",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "הרמן גולדשמידט נולד בפרנקפורט ב-17 ביוני 1802.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "אנציקלופדיה בריטניקה משנת 1911 כותבת שהוא היה בנו של סוחר יהודי.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "אנציקלופדיה יודאיקה כוללת אותו בפרק על יהודים באסטרונומיה המודרנית.",
+      "claims": [
+       "c3",
+       "c4"
+      ]
+     },
+     {
+      "text": "אביו, מאיר סלומון, סחר בפרנקפורט בסחורות מן המושבות ובתוצרת חקלאית.",
+      "claims": [
+       "c5",
+       "c6"
+      ]
+     },
+     {
+      "text": "שם אמו היה הלנה.",
+      "claims": [
+       "c7"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גולדשמידט נועד תחילה לקריירה במסחר.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "לפי האנציקלופדיה היהודית, הוא בילה כתריסר שנים במחסן של אביו.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "את שעות הפנאי שלו הוא הקדיש לציור.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "ממינכן לפריז",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "פנקס האקדמיה לאמנות במינכן רושם את כניסתו ב-31 במאי 1826, בגיל 23.",
+      "claims": [
+       "c10",
+       "c-fix-8"
+      ]
+     },
+     {
+      "text": "בטור של תחום הלימודים כתוב שם ציור היסטורי.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "על הוריו נרשם שהאב סוחר.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "במינכן הוא למד אצל הציירים קורנליוס ושנור פון קרולספלד.",
+      "claims": [
+       "c13",
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "באמצע שנות השלושים של המאה ה-19 הוא עבר לפריז.",
+      "claims": [
+       "c15",
+       "c16"
+      ]
+     },
+     {
+      "text": "מאמר משנת 1988 על אסטרונומים חובבים בצרפת מספר שבריאותו הייתה רופפת, ושהוא ביקש את מזלו בפריז כצייר.",
+      "claims": [
+       "c17",
+       "c18"
+      ]
+     },
+     {
+      "text": "הוא התפרסם שם כצייר היסטורי.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "לפי הביוגרפיה הלאומית הגרמנית, היה לו ביקוש בפריז, והוא בלט בתערוכות הציור בעיר.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "יודאיקה מזכירה את ציורי האירועים ההיסטוריים ואת הדיוקנאות שלו.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בין ציוריו נמנים \"הסיבילה מקומיי\" משנת 1844 ו\"מנחה לוונוס\" משנת 1845.",
+      "claims": [
+       "c21",
+       "c22"
+      ]
+     },
+     {
+      "text": "הוא צייר גם את \"שוק הדגים ברומא\".",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "הרצאות בסורבון",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "בשנת 1847 התחיל גולדשמידט להתעניין באסטרונומיה.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "לפי המאמר משנת 1988, הוא נעשה אסטרונום במקרה, אחרי ששמע בסורבון סדרת הרצאות של לה ורייה.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "הביוגרפיה הלאומית הגרמנית כותבת שכנראה עוררו אותו הרצאות פופולריות של אסטרונומים מפריז, ארגו ולה ורייה.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "היא מוסיפה שהוא הלך בעקבות אסטרונום חובב גרמני, מנהל הדואר קרל לודוויג הנקה.",
+      "claims": [
+       "c26"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בהתחלה הייתה האסטרונומיה עיסוק צדדי.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "יודאיקה כותבת שהיא נעשתה לתחביב שלו ולאהבה שלו, אף שהיה עסוק מאוד באמנות.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "החלון בקומה השישית",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "גולדשמידט עבד בסטודיו צנוע בקומה השישית של בית ישן בלב פריז.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "הוא השיג טלסקופ קטן של שני אינץ'.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "מחלונות עליית הגג שלו נראה רק חלק מצומצם מאוד מן השמיים.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "מן החלונות האלה הוא סרק את השמיים.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-15 בנובמבר 1852, בגיל 50, הוא גילה את האסטרואיד הראשון שלו.",
+      "claims": [
+       "c33",
+       "c1"
+      ]
+     },
+     {
+      "text": "זה היה האסטרואיד ה-21 במספר.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "ארגו נתן לו את השם לוטטיה.",
+      "claims": [
+       "c33",
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "אסטרואיד הוא גרם שמיים קטן, ובאותם ימים קראו לאסטרואידים כוכבי לכת קטנים.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "האסטרואידים שגילה גולדשמידט נמצאים בין מאדים לצדק.",
+      "claims": [
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "העין של הצייר",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לפי האנציקלופדיה היהודית, בטלסקופ מעט גדול יותר, של שני אינץ' ושני שלישים, הוא מצא עוד ארבעה אסטרואידים.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "שמותיהם הם פומונה, אטלנטה, הרמוניה ודפנה.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "את פומונה הוא מצא ב-1854, את אטלנטה ב-1855, ואת הרמוניה ודפנה ב-1856.",
+      "claims": [
+       "c40"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הוא עבד במכשירים פשוטים ובציוד אופטי צנוע.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "הביוגרפיה הלאומית הגרמנית תולה את הצלחתו ב\"וירטואוזיות נדירה של העין\".",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "היא מזכירה גם את המהירות והביטחון שבהם קלט את מה שראה.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "יצא לו שם של מי שמזהה במבט בלבד אילו כוכבים, בקצה גבול הראייה של הטלסקופ שלו, הם אסטרואידים.",
+      "claims": [
+       "c42",
+       "c43"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "שניים בלילה אחד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אחר כך השיג גולדשמידט טלסקופ של ארבעה אינץ'.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "בעזרתו הוא מצא עוד תשעה אסטרואידים.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "חמישה מהם התגלו בשנת 1857: ניסה, אוגניה, מלטה, דוריס ופאלס.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "את דוריס ואת פאלס הוא גילה באותו לילה.",
+      "claims": [
+       "c47"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "גם הציור שלו \"מות רומיאו ויוליה\" הוא משנת 1857.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "באותה שנה הוא קיבל את צלב לגיון הכבוד.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "העיטור ניתן לו מן הקיסר על גילוי האסטרואידים.",
+      "claims": [
+       "c50"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-1858 הוא מצא את אירופה ואת אלכסנדרה, ב-1860 את דנאה וב-1861 את פנופיאה.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "כך הגיע המספר ל-14.",
+      "claims": [
+       "c51",
+       "c52"
+      ]
+     },
+     {
+      "text": "כל 14 הגילויים נעשו בתוך תשע שנים, בלי שום מכשיר גדול יותר מטלסקופ קטן.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "שתיים וחצי דקות בספרד",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "גולדשמידט היה אחד הצופים שנסעו לספרד בשנת 1860 כדי לראות ליקוי חמה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "ב-18 ביולי הוא צפה בליקוי המלא בוויטוריה.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "עמדו לרשותם שם רק שתיים וחצי דקות.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "האסטרונום מדלר, שהיה בין הצופים, כתב שגולדשמידט לבדו \"ראה, רשם ותיאר יותר מאשר אנחנו, שלושה עשר האחרים, יחד\".",
+      "claims": [
+       "c56"
+      ]
+     },
+     {
+      "text": "מדלר מנה את קווי המתאר של הירח, את התפתחות הלשונות שבשולי השמש ואת הצבעים והמבנה של הכרומוספרה והקורונה.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לדוח שלו על הליקוי צירף גולדשמידט שלושה ציורי שמן.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "ארבעים פרסומים ומדליית זהב",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "גולדשמידט עבד עם האסטרונומים המקצועיים הידועים ביותר בצרפת ובגרמניה של זמנו.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "הם היו שותפים לבדיקת התצפיות שלו, לקביעת מיקומים ולמתן שמות לתגליות החדשות.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "הוא צפה גם בכוכבים משתנים, בכוכבים כפולים, בכוכבי שביט ובערפיליות.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "את בהירותם של הכוכבים המשתנים הוא העריך בשיטה הדומה לשיטת המדרגות של הרשל.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "בין 1853 ל-1867 הופיעו כ-40 פרסומים שלו בכתב העת הגרמני \"אסטרונומישה נאכריכטן\".",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "מדלר כתב שכל האסטרונומים מכירים אותו כמגלה כוכבי הלכת בר המזל ביותר.",
+      "claims": [
+       "c62"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי האנציקלופדיה היהודית, האקדמיה למדעים העניקה לו שמונה פעמים את פרס לאלאנד לאסטרונומיה.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "ב-1861 העניקה לו החברה האסטרונומית המלכותית בלונדון את מדליית הזהב שלה.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "באותה שנה הוא נישא בפריז לאדלאיד פיירט מורו.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "ב-1862 קבעה לו ממשלת צרפת קצבה של 1,500 פרנק.",
+      "claims": [
+       "c66"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בשנות חייו האחרונות הוא היה חולה, ועבר לזמן מה לפונטנבלו כדי לחזק את עיניו.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "הוא מת בפונטנבלו ב-10 בספטמבר 1866, בגיל 64.",
+      "claims": [
+       "c68",
+       "c69"
+      ]
+     },
+     {
+      "text": "הוא השאיר אחריו אלמנה ובת.",
+      "claims": [
+       "c69"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "באיזו שנה עבר גולדשמידט לפריז?",
+   "versions": [
+    {
+     "says": "שתי הביוגרפיות הלאומיות הגרמניות, מ-1879 ומ-1964, כותבות 1834.",
+     "claims": [
+      "c16",
+      "c71"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה היהודית ואנציקלופדיה יודאיקה כותבות 1836.",
+     "claims": [
+      "c15",
+      "c20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "כמה שנים הוא עבד בעסק של אביו?",
+   "versions": [
+    {
+     "says": "האנציקלופדיה היהודית כותבת תריסר שנים.",
+     "claims": [
+      "c8"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה בריטניקה משנת 1911 כותבת עשר שנים.",
+     "claims": [
+      "c-fix-7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "באיזה יום מת גולדשמידט?",
+   "versions": [
+    {
+     "says": "האנציקלופדיה היהודית ושתי הביוגרפיות הלאומיות הגרמניות כותבות 10 בספטמבר 1866.",
+     "claims": [
+      "c68",
+      "c-fix-1",
+      "c-fix-2"
+     ]
+    },
+    {
+     "says": "מאגר הפנקס של האקדמיה במינכן מביא, לפי ספרות משנית, 11 בספטמבר 1866.",
+     "claims": [
+      "c-fix-3"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה בריטניקה משנת 1911 כותבת 26 באוגוסט 1866.",
+     "claims": [
+      "c-fix-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "מתי התחיל גולדשמידט ללמוד ציור במינכן?",
+   "versions": [
+    {
+     "says": "פנקס האקדמיה לאמנות במינכן רושם את כניסתו ב-31 במאי 1826.",
+     "claims": [
+      "c10"
+     ]
+    },
+    {
+     "says": "אנציקלופדיה בריטניקה משנת 1911 כותבת 1832.",
+     "claims": [
+      "c-fix-6"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "הביוגרפיה הלאומית הגרמנית משנת 1964 רושמת את דתו של גולדשמידט בסימן שאלה: \"יהודי?\". הקביעה שאביו היה סוחר יהודי באה מבריטניקה.",
+   "claims": [
+    "c-fix-5",
+    "c2"
+   ]
+  },
+  {
+   "text": "במקורות שנקראו לא נמצא איך הוא שילם על הטלסקופים.",
+   "claims": [
+    "c30",
+    "c44"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "הוא נולד בפרנקפורט ב-17 ביוני 1802.",
+   "source": "src1",
+   "quote": "born at Frankfort-on-the-Main June 17, 1802",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "גולדשמידט היה בנו של סוחר יהודי.",
+   "source": "src2",
+   "quote": "was the son of a Jewish merchant",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "יודאיקה מקדישה פרק ליהודים באסטרונומיה המודרנית.",
+   "source": "src3",
+   "quote": "Jews in Modern Astronomy",
+   "locator": "section heading, Jews in Modern Astronomy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "יודאיקה מציינת את גולדשמידט על גילוי 14 אסטרואידים חדשים בין 1852 ל-1861.",
+   "source": "src3",
+   "quote": "Hermann Goldschmidt is especially noted for his work from 1852 to 1861 in discovering 14 new asteroids",
+   "locator": "section Jews in Modern Astronomy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "אביו מאיר סלומון היה סוחר.",
+   "source": "src4",
+   "quote": "V Mayer Salomon (1775–1854), Kaufm.",
+   "locator": "Genealogie",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "אביו סחר בפרנקפורט בסחורות מן המושבות ובתוצרת חקלאית.",
+   "source": "src4",
+   "quote": "Kaufm. (Kolonialwaren u. Landesprodukte) in Frankfurt",
+   "locator": "Genealogie",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "שם אמו היה הלנה.",
+   "source": "src4",
+   "quote": "M Helene (1769–1827)",
+   "locator": "Genealogie",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "הוא נועד למסחר ובילה כתריסר שנים במחסן של אביו.",
+   "source": "src1",
+   "quote": "Destined originally for a commercial career, he spent a dozen years in his father's warehouse",
+   "locator": "para 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "את הפנאי שלו הוא הקדיש לציור.",
+   "source": "src1",
+   "quote": "devoting, however, his leisure to painting",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "הוא נרשם לאקדמיה לאמנות במינכן ב-31 במאי 1826.",
+   "source": "src5",
+   "quote": "Eintrittsdatum 31.05.1826",
+   "locator": "Eintrittsdatum",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "תחום הלימודים שנרשם הוא ציור היסטורי.",
+   "source": "src5",
+   "quote": "Historienmalerey",
+   "locator": "Fach bei Einschreibung",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "בפנקס האקדמיה נרשם שאביו סוחר.",
+   "source": "src5",
+   "quote": "dessen Vater Kaufmann",
+   "locator": "Stand der Eltern",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "הוא למד במינכן אצל קורנליוס ושנור.",
+   "source": "src1",
+   "quote": "At length he repaired to Munich, where he studied under Cornelius and Schnorr.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "הוא הוכשר כצייר במינכן אצל שנור פון קרולספלד וקורנליוס.",
+   "source": "src4",
+   "quote": "Als Kunstmaler erhielt G. seine Ausbildung in München unter Schnorr von Carolsfeld und P. Cornelius.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "לפי האנציקלופדיה היהודית הוא התיישב בפריז ב-1836.",
+   "source": "src1",
+   "quote": "In 1836 he settled in Paris",
+   "locator": "para 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "לפי הביוגרפיה הלאומית הגרמנית הוא עבר לפריז ב-1834, היה מבוקש כצייר היסטורי ובלט בתערוכות הציור בעיר.",
+   "source": "src4",
+   "quote": "1834 siedelte er nach Paris über, wo er als Historienmaler gesucht war und in Pariser Gemäldeausstellungen hervortrat.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "בריאותו הייתה רופפת.",
+   "source": "src6",
+   "quote": "had poor health",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "הוא נעשה צייר וביקש את מזלו בפריז.",
+   "source": "src6",
+   "quote": "became a painter and sought his fortune in Paris",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "הוא התפרסם כצייר היסטורי.",
+   "source": "src1",
+   "quote": "became famous as a historical painter",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "יודאיקה מתארת אותו כצייר של אירועים היסטוריים ודיוקנאות, שהתיישב בפריז ב-1836.",
+   "source": "src7",
+   "quote": "eminent as a vivid painter of historical events and portraits",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "בין ציוריו \"הסיבילה מקומיי\" משנת 1844.",
+   "source": "src2",
+   "quote": "the \"Cumaean Sibyl\" (1844)",
+   "locator": "list of works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "בין ציוריו \"מנחה לוונוס\" משנת 1845.",
+   "source": "src2",
+   "quote": "an \"Offering to Venus\" (1845)",
+   "locator": "list of works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "בין ציוריו \"שוק הדגים ברומא\".",
+   "source": "src8",
+   "quote": "Der Fischmarkt in Rom",
+   "locator": "list of works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "הוא התחיל להתעניין באסטרונומיה ב-1847.",
+   "source": "src1",
+   "quote": "In 1847 Goldschmidt became interested in astronomy.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "הוא נעשה אסטרונום במקרה אחרי הרצאות של לה ורייה בסורבון.",
+   "source": "src6",
+   "quote": "He became an astronomer by accident after following a course of lectures at the Sorbonne given by Le Verrier.",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "כנראה עוררו אותו ב-1847 הרצאות פופולריות של אסטרונומים מפריז, והוא הלך בעקבות האסטרונום החובב הגרמני קרל לודוויג הנקה, מנהל דואר.",
+   "source": "src4",
+   "quote": "Vermutlich 1847 durch populäre Vorträge von Pariser Astronomen (Aragon, Leverrier) angeregt, folgte er dem Beispiel des deutschen Amateurastronomen Postmeister Karl Ludwig Hencke in Driesen",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "מ-1847 הוא עסק באסטרונומיה כעיסוק צדדי.",
+   "source": "src8",
+   "quote": "Seit 1847 begann er nebenbei sich mit Astronomie zu beschäftigen",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "האסטרונומיה נעשתה לתחביב שלו ולאהבה שלו.",
+   "source": "src7",
+   "quote": "astronomy became his hobby and love",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "הוא צפה מסטודיו צנוע בקומה השישית של בית ישן בלב פריז.",
+   "source": "src6",
+   "quote": "From a modest studio on the 6th floor of an old house in the heart of Paris",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "הוא השיג טלסקופ קטן של שני אינץ'.",
+   "source": "src1",
+   "quote": "He procured a little two-inch telescope",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "מחלונות עליית הגג שלו נראה חלק מצומצם מאוד מן השמיים.",
+   "source": "src1",
+   "quote": "from the windows of his garret, which necessarily afforded a very limited view of the heavens",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "הוא סרק את השמיים מחלונות דירתו בטלסקופ לא גדול במיוחד.",
+   "source": "src8",
+   "quote": "mit einem nicht sehr großen Fernrohr durchmusterte er aus den Fenstern seiner Wohnung den Himmel",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ב-15 בנובמבר 1852 הוא גילה את לוטטיה, וארגו נתן לה את שמה.",
+   "source": "src1",
+   "quote": "discovered (Nov. 15, 1852) a minor planet named \"Lutetia\" by Arago",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "לוטטיה היא האסטרואיד ה-21 במספר.",
+   "source": "src8",
+   "quote": "am 15. November 1852 den 21. der Planetoiden, welcher den Namen Lutetia erhielt, zu entdecken",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "הוא גילה 14 אסטרואידים בין 1852 ל-1861, והראשון נקרא לוטטיה.",
+   "source": "src6",
+   "quote": "he discovered 14 minor planets between 1852 and 1861, the first being called Lutetia by Arago",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "אסטרואידים נקראו אז כוכבי לכת קטנים.",
+   "source": "src7",
+   "quote": "(or minor planets as these were then called)",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "האסטרואידים שגילה נמצאים בין מאדים לצדק.",
+   "source": "src2",
+   "quote": "fourteen asteroids between Mars and Jupiter",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "בטלסקופ של שני אינץ' ושני שלישים הוא גילה עוד ארבעה.",
+   "source": "src1",
+   "quote": "With a two and two-third inch telescope he discovered four more planets",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "הארבעה הם פומונה, אטלנטה, הרמוניה ודפנה.",
+   "source": "src1",
+   "quote": "Pomona, Atalanta, Harmonia, and Daphne",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "פומונה התגלתה ב-1854, אטלנטה ב-1855, הרמוניה ודפנה ב-1856.",
+   "source": "src8",
+   "quote": "1854 die Pomona, 1855 die Atalante, 1856 die Harenonia und Daphne",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "הוא עבד במכשירים פשוטים ובציוד אופטי צנוע.",
+   "source": "src7",
+   "quote": "worked with simple devices and modest optical instruments",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "הביוגרפיה הלאומית הגרמנית תולה את הצלחתו בווירטואוזיות נדירה של העין.",
+   "source": "src4",
+   "quote": "Diese Erfolge beruhten auf einer „seltenen Virtuosität des Auges“",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "היא תולה את הצלחתו גם במהירות ובביטחון של הקליטה, וכותבת שיצא לו שם של מי שמזהה אסטרואידים במבט בלבד.",
+   "source": "src4",
+   "quote": "„einzig dastehender Schnelligkeit und Sicherheit der Auffassung“, mit denen er sich den Ruf erwarb, durch den bloßen Anblick allein Sterne an der Sichtbarkeitsgrenze seines Instrumentes (11. bis 12. Größe) als Planetoiden zu erkennen.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "אחר כך הוא השיג טלסקופ של ארבעה אינץ'.",
+   "source": "src1",
+   "quote": "Next Goldschmidt procured a four-inch telescope",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "בטלסקופ של ארבעה אינץ' הוא מצא עוד תשעה אסטרואידים.",
+   "source": "src1",
+   "quote": "with which he found nine more planets",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "ב-1857 הוא מצא חמישה אסטרואידים.",
+   "source": "src8",
+   "quote": "1857 Nysa, Eugenia, Melete, Doris und Pales",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "דוריס ופאלס התגלו באותו לילה.",
+   "source": "src1",
+   "quote": "Doris, and Pales (discovered in the same night)",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "הציור \"מות רומיאו ויוליה\" הוא משנת 1857.",
+   "source": "src1",
+   "quote": "One of his later works was the \"Death of Romeo and Juliet\" (1857).",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "הוא קיבל את צלב לגיון הכבוד ב-1857.",
+   "source": "src1",
+   "quote": "he received the cross of the Legion of Honor in 1857",
+   "locator": "para 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הקיסר נפוליאון העניק לו את עיטור לגיון הכבוד על גילוי האסטרואידים.",
+   "source": "src8",
+   "quote": "erhielt für seine Planetenentdeckungen vom Kaiser Napoleon den Orden der Ehrenlegion",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "אירופה ואלכסנדרה התגלו ב-1858, דנאה ב-1860 ופנופיאה ב-1861.",
+   "source": "src8",
+   "quote": "1858 Europa und Alexandra, 1860 Danaë, 1861 Panopäa",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "הוא גילה בסך הכול 14 אסטרואידים בין 1852 ל-1861.",
+   "source": "src4",
+   "quote": "entdeckte zwischen 1852 und 1861 insgesamt 14 Planetoiden",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "14 הגילויים נעשו בתוך תשע שנים בטלסקופ קטן לכל היותר.",
+   "source": "src1",
+   "quote": "Thus within nine years Goldschmidt discovered fourteen minor planets with nothing larger than a small telescope",
+   "locator": "para 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "הוא היה אחד הצופים שנסעו לספרד לליקוי החמה של 1860.",
+   "source": "src1",
+   "quote": "one of the observers who journeyed to Spain to watch the solar eclipse of 1860",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "הליקוי המלא נצפה בוויטוריה ב-18 ביולי 1860, ועמדו שם לרשות הצופים רק שתיים וחצי דקות.",
+   "source": "src4",
+   "quote": "Bei der Totalfinsternis (der Sonne) am 18. Juli 1860 in Vittoria, wo nur 2½ Minuten Zeit gegeben war",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "מדלר כתב שגולדשמידט ראה, רשם ותיאר יותר משלושה עשר האחרים יחד.",
+   "source": "src4",
+   "quote": "hat er allein (von Mondkonturen, Protuberanzenentwicklung, Farben und Gliederung der Chromosphäre und der Korona) mehr gesehen, verzeichnet und beschrieben, als wir übrigen Dreizehn zusammengenommen",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "לדוח שלו על הליקוי צורפו שלושה ציורי שמן.",
+   "source": "src7",
+   "quote": "his report was accompanied by three impressive oil paintings",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הוא עבד עם האסטרונומים המקצועיים הידועים של צרפת וגרמניה בבדיקת התצפיות שלו, במתן שמות לתגליות ובקביעת מיקומים.",
+   "source": "src4",
+   "quote": "Er arbeitete bei Nachprüfung seiner Beobachtungen, Benennung von Neuentdeckungen und Durchführung von Positionsbestimmungen mit den bekanntesten zeitgenössischen Fachastronomen Frankreichs und Deutschlands zusammen.",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הוא צפה גם בכוכבים משתנים, בכוכבים כפולים, בכוכבי שביט ובערפיליות.",
+   "source": "src7",
+   "quote": "He also observed variable stars, double stars, comets, nebulae",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "הוא העריך בהירות של כוכבים בשיטה הדומה לזו של הרשל.",
+   "source": "src4",
+   "quote": "ein der Herschelschen Stufenschätzung ähnliches Verfahren",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "כ-40 פרסומים שלו הופיעו בכתב עת אסטרונומי גרמני בין 1853 ל-1867.",
+   "source": "src4",
+   "quote": "ca. 40 Publ. in: Astronom. Nachrr. 35-69, 1853-67.",
+   "locator": "Werke",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "מדלר תיאר אותו כמגלה כוכבי הלכת בר המזל ביותר, המוכר לכל האסטרונומים.",
+   "source": "src4",
+   "quote": "glücklichster Planetenentdecker allen Astronomen bekannt",
+   "locator": "Leben",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "האקדמיה למדעים העניקה לו את פרס לאלאנד שמונה פעמים.",
+   "source": "src1",
+   "quote": "The Lalande astronomical prize was awarded to him eight times by the Academy of Sciences",
+   "locator": "para 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "החברה האסטרונומית המלכותית בלונדון העניקה לו את מדליית הזהב ב-1861.",
+   "source": "src7",
+   "quote": "in 1861 the Royal Astronomical Society in London awarded him its Gold Medal",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "הוא נישא בפריז ב-1861 לאדלאיד פיירט מורו.",
+   "source": "src4",
+   "quote": "Paris 1861 Adelaide Pierrette Moreau",
+   "locator": "Genealogie",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "ממשלת צרפת קבעה לו ב-1862 קצבה של 1,500 פרנק.",
+   "source": "src1",
+   "quote": "In 1862 the French government awarded him a pension of 1,500 francs.",
+   "locator": "para 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "בשנות חייו האחרונות הוא היה חולה, ועבר לזמן מה לפונטנבלו כדי לחזק את עיניו.",
+   "source": "src8",
+   "quote": "Er war in den letzten Jahren seines Lebens leidend, so daß er zur Stärkung seiner Augen eine Zeit lang nach Fontainebleau zog",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הוא מת בפונטנבלו ב-10 בספטמבר 1866.",
+   "source": "src1",
+   "quote": "died at Fontainebleau Sept. 10, 1866",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "הוא מת בגיל 64 והשאיר אלמנה ובת.",
+   "source": "src8",
+   "quote": "64 Jahr alt, starb und eine Wittwe und Tochter hinterließ",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "הוא היה צייר ואסטרונום.",
+   "source": "src2",
+   "quote": "German painter and astronomer",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "גם הביוגרפיה הגרמנית משנת 1879 כותבת שהוא עבר לפריז ב-1834.",
+   "source": "src8",
+   "quote": "ging dann 1834 nach Paris, wo er seinen bleibenden Wohnort aufschlug",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "הוא מת בפונטנבלו ב-10 בספטמבר 1866, לפי הביוגרפיה הלאומית הגרמנית משנת 1964.",
+   "source": "src4",
+   "quote": "† (gestorben) 10.9.1866 Fontainebleau bei Paris",
+   "locator": "header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "הוא מת בפונטנבלו ב-10 בספטמבר 1866, לפי הביוגרפיה הלאומית הגרמנית משנת 1879.",
+   "source": "src8",
+   "quote": "gestorben zu Fontainebleau am 10. September 1866",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "מאגר הפנקס של האקדמיה במינכן מביא, לפי ספרות משנית, את התאריך 11 בספטמבר 1866.",
+   "source": "src5",
+   "quote": "Sterbedatum laut Sekundärliteratur 11.09.1866",
+   "locator": "Sterbedatum",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "בריטניקה משנת 1911 כותבת שהוא מת ב-26 באוגוסט 1866.",
+   "source": "src2",
+   "quote": "Goldschmidt died at Fontainebleau on the 26th of August 1866.",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "הביוגרפיה הלאומית הגרמנית משנת 1964 רושמת את דתו בסימן שאלה.",
+   "source": "src4",
+   "quote": "jüdisch?",
+   "locator": "Konfession",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "בריטניקה משנת 1911 כותבת שהוא התחיל ללמוד ציור במינכן ב-1832.",
+   "source": "src2",
+   "quote": "in 1832 began the study of painting at Munich",
+   "locator": "article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "הוא עזר לאביו בעסק עשר שנים.",
+   "source": "src2",
+   "quote": "He for ten years assisted his father in his business",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "בפנקס האקדמיה נרשם גילו, 23.",
+   "source": "src5",
+   "quote": "Alter 23",
+   "locator": "Alter",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "האנציקלופדיה היהודית, 1906: הרמן גולדשמידט",
+   "url": "https://www.jewishencyclopedia.com/articles/6755-goldschmidt-hermann.html",
+   "kind": "encyclopedia",
+   "date": "1906"
+  },
+  {
+   "id": "src2",
+   "label": "אנציקלופדיה בריטניקה 1911, באתר סטאדילייט: הרמן גולדשמידט",
+   "url": "https://www.studylight.org/encyclopedias/eng/bri/h/hermann-goldschmidt.html",
+   "kind": "encyclopedia",
+   "date": "1911"
+  },
+  {
+   "id": "src3",
+   "label": "אנציקלופדיה יודאיקה, באתר אנציקלופדיה דוט קום: אסטרונומיה",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/astronomy",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "הביוגרפיה הגרמנית החדשה, 1964: הרמן גולדשמידט",
+   "url": "https://www.deutsche-biographie.de/gnd116756454.html",
+   "kind": "encyclopedia",
+   "date": "1964"
+  },
+  {
+   "id": "src5",
+   "label": "האקדמיה לאמנות במינכן, פנקס התלמידים, 1826: רישום 01161",
+   "url": "https://matrikel.adbk.de/matrikel/mb_1809-1841/jahr_1826/matrikel-01161",
+   "kind": "archive",
+   "date": "1826"
+  },
+  {
+   "id": "src6",
+   "label": "הוצאת אוניברסיטת קיימברידג', 1988: אסטרונומים חובבים בצרפת במחצית השנייה של המאה ה-19",
+   "url": "https://cambridge.org/core/journals/international-astronomical-union-colloquium/article/some-french-amateurs-of-the-2nd-half-of-the-19th-century/F190ACC3009C3B5F2F2736FA04CC142D",
+   "kind": "academic",
+   "date": "1988"
+  },
+  {
+   "id": "src7",
+   "label": "אנציקלופדיה יודאיקה, באתר אנציקלופדיה דוט קום: הרמן גולדשמידט",
+   "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/goldschmidt-hermann",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src8",
+   "label": "הביוגרפיה הגרמנית הכללית, 1879, בוויקיטקסט: הרמן גולדשמידט",
+   "url": "https://de.wikisource.org/wiki/ADB:Goldschmidt,_Hermann",
+   "kind": "encyclopedia",
+   "date": "1879"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 79,
+   "w1_fixed": 9
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 9,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "hermann-goldschmidt-fourteen-asteroids",
+  "lead_id": "L0413",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "son of a Jewish merchant",
+   "url": "https://www.studylight.org/encyclopedias/eng/bri/h/hermann-goldschmidt.html"
+  }
+ }
+}

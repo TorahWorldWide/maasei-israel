@@ -6474,7 +6474,7 @@
    "deed_en": "Wanda Landowska brought the harpsichord back to the concert stage and ran an early music centre at Saint-Leu-la-Forêt from 1927 to 1940.",
    "source": "https://forward.com/culture/137858/bach-to-the-future-with-wanda-landowska",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Raised as the precocious daughter of well-to-do Polish-Jewish parents | https://forward.com/culture/137858/bach-to-the-future-with-wanda-landowska",
    "closest": "",
    "found": "2026-12-26",
@@ -6482,8 +6482,13 @@
     {
      "at": "2026-12-26T04:13:31Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T06:37:40Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "wanda-landowska-returns-harpsichord-to-concert-halls"
   },
   {
    "id": "L0421",
@@ -6756,10 +6761,16 @@
    "deed_en": "Florence Prag Kahn was elected to the US Congress in 1925 and re-elected six times for California's 4th District.",
    "source": "https://www.jta.org/1999/02/12/default/bella-abzug-wasnt-the-first-jewish-woman-won-in-1925",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Florence Prag Kahn — was indeed a Jew | https://www.jta.org/1999/02/12/default/bella-abzug-wasnt-the-first-jewish-woman-won-in-1925",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T06:37:43Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0434",
@@ -6812,10 +6823,16 @@
    "deed_en": "Archaeologist Ernst Herzfeld studied ancient Near Eastern sites, among them Persepolis in Iran.",
    "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/archaeologists",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: From the beginning of modern archaeology many Jews have contributed to the work in all aspects of the field. | https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/archaeologists",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T06:37:43Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0437",
@@ -7821,6 +7838,253 @@
    "found_in": "web",
    "status": "new",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: the child of an aristocratic Jewish family of Italian origin who had moved to Egypt in the 18th century | https://scoopempire.com/taking-a-step-down-memory-lane-with-the-most-prominent-egyptian-jews",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1008",
+   "name_he": "פאול פרויס",
+   "name_en": "Paul Preuss",
+   "deed": "המטפס פאול פרויס טיפס באלפים בלי עזרים מלאכותיים והניח את היסודות לטיפוס החופשי.",
+   "deed_en": "Climber Paul Preuss scaled the Alps without artificial aids and so founded free climbing.",
+   "source": "https://alpinepeacecrossing.org/blanked-out-the-connection-of-austrian-jews-with-the-alpine-region/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: der jüdische Bergsteiger Paul Preuss | https://sonntagsblatt.de/geschichte-alpinismus-judentum",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1009",
+   "name_he": "מוריץ פון קופנר",
+   "name_en": "Moriz von Kuffner",
+   "deed": "התעשיין ומטפס ההרים מוריץ פון קופנר מימן והקים בווינה מצפה כוכבים, מצפה קופנר.",
+   "deed_en": "Brewery owner and mountaineer Moriz von Kuffner paid for an observatory in Vienna, the Kuffner Observatory.",
+   "source": "https://cavac.at/cavacopedia/Moriz%20von%20Kuffner",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Jewish-Austrian industrialist | https://cavac.at/cavacopedia/Moriz%20von%20Kuffner",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1010",
+   "name_he": "דורה קלמוס (מאדאם ד'אורה)",
+   "name_en": "Dora Kallmus (Madame d'Ora)",
+   "deed": "הצלמת דורה קלמוס הייתה האישה הראשונה שהתקבלה לאגודת הצלמים האוסטרית, ובשנת 1907 פתחה סטודיו משלה בווינה.",
+   "deed_en": "Photographer Dora Kallmus was the first woman accepted by the Association of Austrian Photographers, in 1905, and opened her own Vienna studio in 1907.",
+   "source": "https://jwa.org/encyclopedia/article/madame-dora",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Dora Philippine Kallmus was born on March 20, 1881 to a Jewish family in Vienna. | https://jwa.org/encyclopedia/article/madame-dora",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1011",
+   "name_he": "אוסקר המרשטיין הראשון",
+   "name_en": "Oscar Hammerstein I",
+   "deed": "האמרגן אוסקר המרשטיין הראשון הקים בניו יורק שורה של תיאטראות, ובשנת 1906 פתח את בית האופרה מנהטן.",
+   "deed_en": "Impresario Oscar Hammerstein I built a string of New York theatres, among them the Olympia in 1895, and opened the Manhattan Opera House in 1906.",
+   "source": "https://jewishvirtuallibrary.org/oscar-hammerstein",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: the eldest son of a large, middle-class, German-speaking, Jewish family | https://jewishvirtuallibrary.org/oscar-hammerstein",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1012",
+   "name_he": "ב. מרקוס פריטקה",
+   "name_en": "B. Marcus Priteca",
+   "deed": "האדריכל מרקוס פריטקה תכנן את תיאטראות פנטג'ס בחוף המערבי של ארצות הברית ובקנדה, ובהם התיאטרון בהוליווד משנת 1930.",
+   "deed_en": "Architect B. Marcus Priteca designed the Pantages theatres of the American and Canadian west, including Hollywood's in 1930.",
+   "source": "https://historylink.org/file/8815",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: reflected Priteca's own heritage as an Eastern European Jew. | https://historylink.org/file/8815",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1013",
+   "name_he": "ג'י אלברט לנסבורג",
+   "name_en": "G. Albert Lansburgh",
+   "deed": "האדריכל אלברט לנסבורג תכנן את תיאטרון אורפאום בלוס אנג'לס משנת 1926.",
+   "deed_en": "Architect G. Albert Lansburgh designed the 1926 Orpheum Theatre in Los Angeles and worked on the El Capitan and Wiltern theatres.",
+   "source": "https://jewishjournal.com/is_featured_20110628/121300/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: another Jewish architect, G. Albert Lansburgh | https://jewishjournal.com/is_featured_20110628/121300/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1014",
+   "name_he": "אלפרד רוזנהיים",
+   "name_en": "Alfred F. Rosenheim",
+   "deed": "האדריכל אלפרד רוזנהיים תכנן בלוס אנג'לס את בניין הלמן ואת בית הכלבו המבורגר.",
+   "deed_en": "Architect Alfred F. Rosenheim designed the Hellman Building (1903) and Hamburger's Department Store (1906) in Los Angeles.",
+   "source": "https://jewishjournal.com/is_featured_20110628/121300/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: another Jewish architect, Alfred F. Rosenheim | https://jewishjournal.com/is_featured_20110628/121300/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1015",
+   "name_he": "א. מ. אדלמן",
+   "name_en": "A. M. Edelman",
+   "deed": "האדריכל אדלמן היה שותף לתכנון בית הכנסת בשדרות וילשייר ואולם שריין בלוס אנג'לס.",
+   "deed_en": "Architect A. M. Edelman helped design the Wilshire Boulevard Temple and the Shrine Auditorium in Los Angeles.",
+   "source": "https://jewishjournal.com/is_featured_20110628/121300/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: another Jewish architect, A.M. Edelman | https://jewishjournal.com/is_featured_20110628/121300/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1016",
+   "name_he": "ס. צ'ארלס לי",
+   "name_en": "S. Charles Lee",
+   "deed": "האדריכל צ'ארלס לי, שנולד בשם שמעון לוי, תכנן מאות ארמונות קולנוע, ובהם תיאטרון טאואר בלוס אנג'לס.",
+   "deed_en": "Architect S. Charles Lee, born Simeon Levi, designed hundreds of movie palaces, including the 1927 Tower Theatre in Los Angeles.",
+   "source": "https://jewishjournal.com/is_featured_20110628/121300/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: early Jewish architects | https://jewishjournal.com/is_featured_20110628/121300/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1017",
+   "name_he": "ליאופולד איידליץ",
+   "name_en": "Leopold Eidlitz",
+   "deed": "האדריכל ליאופולד איידליץ תכנן את בית הכנסת עמנואל בניו יורק ואת קתדרלת כנסיית המשיח בסנט לואיס.",
+   "deed_en": "Architect Leopold Eidlitz designed New York's former Temple Emanu-El and Christ Church Cathedral in St. Louis.",
+   "source": "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0002_0_01259.html",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: We are starting with architects know to be Jewish who were born before 1900 and practiced architecture in America. | https://isjm.org/directory-of-american-jewish-and-synagogue-architects/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1018",
+   "name_he": "היימן ויטקובר",
+   "name_en": "Hyman Witcover",
+   "deed": "האדריכל היימן ויטקובר תכנן את בניין עיריית סוואנה ואת הספרייה הציבורית של העיר.",
+   "deed_en": "Architect Hyman Witcover designed Savannah's City Hall and its public library.",
+   "source": "https://samgrubersjewishartmonuments.blogspot.com/2008/10/usa-savannah-georgia-historic-bnai.html",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: one of the first American-born Jewish architects practicing in the United States | https://samgrubersjewishartmonuments.blogspot.com/2008/10/usa-savannah-georgia-historic-bnai.html",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1019",
+   "name_he": "בלה לייטה",
+   "name_en": "Béla Lajta",
+   "deed": "האדריכל בלה לייטה תכנן בבודפשט את המכון לעיוורים היהודים, שנבנה בשנים 1905 עד 1908.",
+   "deed_en": "Architect Béla Lajta designed Budapest's Institute for the Jewish Blind, built 1905-1908.",
+   "source": "https://justbudapest.com/bela-lajta-jewish-architecture-budapest/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: visionary Jewish architect Béla Lajta | https://justbudapest.com/bela-lajta-jewish-architecture-budapest/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1020",
+   "name_he": "קונרד מאוטנר",
+   "name_en": "Konrad Mautner",
+   "deed": "חוקר הפולקלור קונרד מאוטנר חקר את התלבושות המסורתיות ואת האמנות העממית של חבל האלפים האוסטרי.",
+   "deed_en": "Folklorist Konrad Mautner, who settled in Grundlsee, was a leading researcher of traditional costume and folk art in the Austrian Alps.",
+   "source": "https://alpinepeacecrossing.org/blanked-out-the-connection-of-austrian-jews-with-the-alpine-region/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Folklore in the Alpine region was shaped by Jews and people of Jewish origin such as Konrad Mautner (1880–1924). | https://alpinepeacecrossing.org/blanked-out-the-connection-of-austrian-jews-with-the-alpine-region/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1021",
+   "name_he": "טרודה פליישמן",
+   "name_en": "Trude Fleischmann",
+   "deed": "הצלמת טרודה פליישמן פתחה בווינה בשנת 1918 סטודיו לדיוקנאות, ותיעדה בו שחקנים, רקדנים ומוזיקאים.",
+   "deed_en": "Photographer Trude Fleischmann opened a portrait studio in Vienna in 1918 and recorded actors, dancers and musicians.",
+   "source": "https://jwa.org/encyclopedia/article/photographers-in-united-states",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: grew up in a prosperous Jewish family in Vienna | https://jwa.org/encyclopedia/article/photographers-in-united-states",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1022",
+   "name_he": "גרטה שטרן ואלן אוארבך",
+   "name_en": "Grete Stern and Ellen Auerbach",
+   "deed": "הצלמות גרטה שטרן ואלן אוארבך הקימו בברלין בשנת 1930 את רינגל ופיט, סטודיו חדשני לצילום פרסומות.",
+   "deed_en": "Photographers Grete Stern and Ellen Auerbach founded ringl + pit in Berlin in 1930, an avant-garde advertising photo studio.",
+   "source": "https://jwa.org/encyclopedia/article/photographers-in-united-states",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: raised in bourgeois Jewish homes in Germany | https://jwa.org/encyclopedia/article/photographers-in-united-states",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1023",
+   "name_he": "הטי גולדמן",
+   "name_en": "Hetty Goldman",
+   "deed": "הארכאולוגית הטי גולדמן הייתה האישה הראשונה שהמכון הארכאולוגי של אמריקה מינה לנהל חפירה, וחפרה אתרים ביוון ובטורקיה.",
+   "deed_en": "Archaeologist Hetty Goldman was the first woman the Archaeological Institute of America appointed to direct an excavation, and dug sites in Greece and Turkey.",
+   "source": "https://jwa.org/encyclopedia/article/goldman-hetty",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: to a Jewish family in New York City | https://jwa.org/encyclopedia/article/goldman-hetty",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1024",
+   "name_he": "יעקב אדוארד פולק",
+   "name_en": "Jakob Eduard Polak",
+   "deed": "הרופא יעקב אדוארד פולק לימד רפואה בדאר אל-פנון בטהרן משנת 1851, כתב ספרי לימוד בפרסית ויצר את המינוח הרפואי הפרסי המודרני.",
+   "deed_en": "Physician Jakob Eduard Polak taught medicine at Tehran's Dar al-Fonun from 1851, wrote textbooks in Persian and created modern Persian medical terminology.",
+   "source": "https://www.iranicaonline.org/articles/polak-jakob-eduard/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: born into a Jewish family in Bohemia | https://www.iranicaonline.org/articles/polak-jakob-eduard/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1025",
+   "name_he": "סמואל טילדן נורטון",
+   "name_en": "Samuel Tilden Norton",
+   "deed": "האדריכל סמואל טילדן נורטון תכנן את התיאטרון היווני, במה פתוחה בלוס אנג'לס.",
+   "deed_en": "Architect Samuel Tilden Norton designed the Greek Theatre in Los Angeles, an open-air stage.",
+   "source": "https://jewishjournal.com/is_featured_20110628/121300/",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: with another Jewish architect, A.M. Edelman | https://jewishjournal.com/is_featured_20110628/121300/",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1026",
+   "name_he": "גרגורי ורשבצ'יק",
+   "name_en": "Gregori Warchavchik",
+   "deed": "האדריכל גרגורי ורשבצ'יק בנה בסאו פאולו בשנת 1927 את הבית המודרני הראשון בברזיל.",
+   "deed_en": "Architect Gregori Warchavchik built Brazil's first modern house, in São Paulo in 1927.",
+   "source": "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0002_0_01259.html",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: A country in the New World in which Jews have been particularly active in the field of architecture is Brazil. | https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0002_0_01259.html",
    "closest": "",
    "found": "2026-12-26"
   }

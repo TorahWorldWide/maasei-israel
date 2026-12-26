@@ -10329,10 +10329,16 @@
    "deed_en": "Alexander Grossman was among those who conceived and carried out the protective-certificate rescue operation in Budapest.",
    "source": "https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "found_in": "web",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Jews Who Rescued Jews During the Holocaust (booklet title; named there as one of the rescuers) | https://www.bnaibrith.org/wp-content/uploads/attachments/jews_who_rescued_jews_during_the_holocaust.pdf",
    "closest": "",
-   "found": "2026-12-26"
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T20:54:46Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L1098",
@@ -10668,7 +10674,7 @@
    "deed_en": "Engineer Martin Cooper and his team at Motorola presented the first handheld portable phone in 1973.",
    "source": "https://forward.com/culture/470647/this-nonagenarian-knows-more-about-the-cellphone-than-you-because-he/",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: The Chicago-born son of Jewish immigrants who fled pogroms in their native Ukraine | https://forward.com/culture/470647/this-nonagenarian-knows-more-about-the-cellphone-than-you-because-he/",
    "closest": "",
    "found": "2026-12-26",
@@ -10676,8 +10682,13 @@
     {
      "at": "2026-12-26T18:51:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:54:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "martin-cooper-motorola-handheld-mobile-phone-first-public-call"
   },
   {
    "id": "L1119",
@@ -10706,7 +10717,7 @@
    "deed_en": "In 1933 headmistress Anna Essinger moved her school, with 66 mostly Jewish pupils, from Nazi Germany to safety in England.",
    "source": "https://ajr.org.uk/2018/06/27/tante-anna-remembered-at-bunce-court/",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Anna Essinger was a German Jew born in 1879. | https://ajr.org.uk/2018/06/27/tante-anna-remembered-at-bunce-court/",
    "closest": "",
    "found": "2026-12-26",
@@ -10714,8 +10725,13 @@
     {
      "at": "2026-12-26T18:51:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:54:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "anna-essinger-moved-school-from-nazi-germany-to-england"
   },
   {
    "id": "L1121",
@@ -10858,7 +10874,7 @@
    "deed_en": "Lena Küchler-Silberman made a home in Poland after the Holocaust for about 100 Jewish children, most of them orphans, and led about 60 of them out of the country.",
    "source": "",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: עוד לא נבדק: החוקר יקבע לפי מקור",
    "closest": "",
    "found": "2026-12-26",
@@ -10866,8 +10882,13 @@
     {
      "at": "2026-12-26T18:51:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:54:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "lena-kuchler-silberman-zakopane-children-home"
   },
   {
    "id": "L1129",
@@ -10938,7 +10959,7 @@
    "deed_en": "Engineer Paul Eisler, a Jewish refugee from Vienna, developed the printed circuit in London.",
    "source": "",
    "found_in": "web",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: עוד לא נבדק: החוקר יקבע לפי מקור",
    "closest": "",
    "found": "2026-12-26",
@@ -10946,8 +10967,13 @@
     {
      "at": "2026-12-26T18:51:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:54:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "paul-eisler-printed-circuit-foil-method"
   },
   {
    "id": "L1133",
@@ -10995,14 +11021,18 @@
    "deed_en": "Physiologist Ida Hyde was the first woman to earn a doctorate at Heidelberg University and opened the way for women after her.",
    "source": "",
    "found_in": "web",
-   "status": "in-research",
-   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: עוד לא נבדק: החוקר יקבע לפי מקור",
+   "status": "ask-tomer",
+   "reason": "listed in Jewish encyclopedias but no opened source calls her or a parent Jewish",
    "closest": "",
    "found": "2026-12-26",
    "history": [
     {
      "at": "2026-12-26T20:12:39Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:30:08Z",
+     "status": "ask-tomer"
     }
    ]
   },
@@ -11021,6 +11051,95 @@
    "history": [
     {
      "at": "2026-12-26T20:12:39Z",
+     "status": "in-research"
+    }
+   ]
+  },
+  {
+   "id": "L1137",
+   "name_he": "ג'וזפין גולדמרק",
+   "name_en": "Josephine Goldmark",
+   "deed": "ג'וזפין גולדמרק ריכזה את החומר לתזכיר ברנדייס, שסייע ב-1908 לשכנע את בית המשפט העליון של ארצות הברית לאשר חוק של אורגון שהגביל את יום העבודה של נשים לעשר שעות.",
+   "deed_en": "Josephine Goldmark compiled the 1908 Brandeis Brief, which helped persuade the US Supreme Court to uphold an Oregon law limiting women's workday to ten hours.",
+   "source": "https://jwa.org/encyclopedia/article/goldmark-josephine-clara",
+   "found_in": "web",
+   "status": "in-research",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Despite their rationalist and assimilationist bent, the Goldmark-Brandeis family retained a strong Jewish identity. | https://jwa.org/encyclopedia/article/goldmark-josephine-clara",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T20:31:18Z",
+     "status": "in-research"
+    }
+   ]
+  },
+  {
+   "id": "L1138",
+   "name_he": "בסי אברמוביץ' הילמן",
+   "name_en": "Bessie Abramowitz Hillman",
+   "deed": "בסי אברמוביץ' הובילה בספטמבר 1910 שביתה של 16 תופרות צעירות נגד קיצוץ בשכר במפעל הבגדים הארט, שפנר ומרקס, ועד אמצע אוקטובר הצטרפו אליה רוב שמונת אלפי העובדים.",
+   "deed_en": "In September 1910 Bessie Abramowitz led 16 young women out of the Hart, Schaffner and Marx clothing works over a pay cut, and by mid-October most of its eight thousand workers had joined the strike.",
+   "source": "https://jwa.org/encyclopedia/article/hillman-bessie-abramowitz",
+   "found_in": "web",
+   "status": "in-research",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Yet the Hillmans were firm in identifying as Jews. | https://jwa.org/encyclopedia/article/hillman-bessie-abramowitz",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T20:54:46Z",
+     "status": "in-research"
+    }
+   ]
+  },
+  {
+   "id": "L1139",
+   "name_he": "פאולין ניומן",
+   "name_en": "Pauline Newman",
+   "deed": "פאולין ניומן וחברותיה הובילו שביתת שכר דירה של עשרת אלפים משפחות בדרום מנהטן, ומ-1923 ניהלה את החינוך לבריאות במרכז הבריאות של איגוד עובדות ההלבשה.",
+   "deed_en": "Pauline Newman and her friends led a rent strike of ten thousand families in lower Manhattan, and from 1923 she directed health education at the garment workers' Union Health Center.",
+   "source": "https://jwa.org/encyclopedia/article/newman-pauline",
+   "found_in": "web",
+   "status": "new",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: First the Kovno public school excluded her because her family was Jewish and poor. | https://jwa.org/encyclopedia/article/newman-pauline",
+   "closest": "",
+   "found": "2026-12-26"
+  },
+  {
+   "id": "L1140",
+   "name_he": "לילי מונטגיו",
+   "name_en": "Lily Montagu",
+   "deed": "לילי מונטגיו ייסדה בלונדון ב-1893, יחד עם אחותה ובת דודתה, מועדון לנערות יהודיות עובדות, שהציע להן שיעורים, חברה וטיולים.",
+   "deed_en": "In 1893 Lily Montagu, with her sister and a cousin, founded a London club for working-class Jewish girls that offered classes, company and outings.",
+   "source": "https://jwa.org/encyclopedia/article/montagu-lily",
+   "found_in": "web",
+   "status": "in-research",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: He was also an observant Jew. | https://jwa.org/encyclopedia/article/montagu-lily",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T20:31:18Z",
+     "status": "in-research"
+    }
+   ]
+  },
+  {
+   "id": "L1141",
+   "name_he": "אהרון גרינהוט",
+   "name_en": "Aron Grünhut",
+   "deed": "אהרון גרינהוט מברטיסלבה שכר בקיץ 1939 שתי ספינות נהר, והן הפליגו מהעיר עם 1,365 פליטים יהודים למסע הצלה של 83 ימים.",
+   "deed_en": "In summer 1939 Aron Grünhut of Bratislava chartered two river steamboats that left the city with 1,365 Jewish refugees on an 83-day escape journey.",
+   "source": "https://aish.com/aron-grunhut-a-jewish-hero-who-rescued-1350-jews/",
+   "found_in": "web",
+   "status": "in-research",
+   "reason": "לא מוזכר באתר, בקטלוג הישן או ברשימת הלידים. רמז לזהות: Aron Grünhut, a Jew from Bratislava, Slovakia, saved more than 1,350 lives during World War II. | https://aish.com/aron-grunhut-a-jewish-hero-who-rescued-1350-jews/",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T20:54:46Z",
      "status": "in-research"
     }
    ]

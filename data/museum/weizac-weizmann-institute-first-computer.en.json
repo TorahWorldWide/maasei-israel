@@ -1,0 +1,1689 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "weizac-weizmann-institute-first-computer",
+ "deed": "צוות של מכון ויצמן ברחובות, בחזונו המדעי של חיים לייב פקריס ובהובלתו ההנדסית של ג'רלד אסטרין, בנה בשנים 1954-1955 את ויצאק, המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון.",
+ "canonical_type": "team-invention",
+ "year": "1955",
+ "title": "The Weizmann Institute built WEIZAC, the first digital electronic computer constructed in the Middle East",
+ "trailer": [
+  {
+   "text": "In 1954-1955 the Weizmann Institute in Rehovot built WEIZAC, the first digital electronic computer constructed in the Middle East, with the scientific vision of Chaim Pekeris and the engineering leadership of Gerald Estrin.",
+   "claims": [
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "text": "Albert Einstein was skeptical, and Estrin's impression was that the leading scientists he met at the institute, except for Pekeris, thought it ridiculous to build a computer in Israel.",
+   "claims": [
+    "c19",
+    "c33",
+    "c-fix-3"
+   ]
+  },
+  {
+   "text": "Thin copper strips for the computer came from a small local bicycle-part shop.",
+   "claims": [
+    "c44"
+   ]
+  },
+  {
+   "text": "In October 1955 WEIZAC performed its first calculation.",
+   "claims": [
+    "c51"
+   ]
+  },
+  {
+   "text": "After hundreds of hours of calculations, the institute's researchers predicted where a point lies at which high and low tides never occur.",
+   "claims": [
+    "c57",
+    "c58",
+    "c59"
+   ]
+  },
+  {
+   "text": "Then came the measurements.",
+   "claims": [
+    "c60"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "The computer",
+   "value": "WEIZAC, short for Weizmann Automatic Computer",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "Built",
+   "value": "1954-1955, Weizmann Institute of Science, Rehovot",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "Who led it",
+   "value": "Chaim Pekeris in scientific vision, Gerald Estrin in engineering",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "label": "First calculation",
+   "value": "October 1955",
+   "claims": [
+    "c51"
+   ]
+  },
+  {
+   "label": "Memory",
+   "value": "4,096 words, 40 bits per word",
+   "claims": [
+    "c50"
+   ]
+  },
+  {
+   "label": "Operated until",
+   "value": "1963",
+   "claims": [
+    "c62"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "Pekeris's condition",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Weizmann Institute of Science, an Israeli institution in Rehovot, built WEIZAC during 1954-1955.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The name is short for Weizmann Automatic Computer.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "According to the engineers' organisation IEEE, it was the first digital electronic computer constructed in the Middle East.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The organisation cites the scientific vision of Chaim Pekeris and the engineering leadership of Gerald Estrin.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Chaim Leib Pekeris was born in Alytus, Lithuania, on 15 June 1908.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "The Weizmann Institute's memorial page describes him as a Lithuanian Jew.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "In his youth he was strongly encouraged to become a Talmudic scholar and a rabbi, but both he and his parents refused.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The Weizmann Institute asked him to establish a Department of Applied Mathematics.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "In November 1947 he was formally appointed its head.",
+      "claims": [
+       "c8",
+       "c7"
+      ]
+     },
+     {
+      "text": "According to an article by the institute, he had one condition: that a computer be built at the institute, similar to the one he had worked on at Princeton.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "Google's blog also says this was a condition of his accepting the job at the institute, which was then just starting out.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "Historians Raya Leviathan and Leo Corry call him the driving force behind the project.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "What the computer was for",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "According to a biography published by the US National Academy of Sciences, the primary ostensible reason for building WEIZAC was the tides.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "The aim was to solve Laplace's tidal equations for Earth's oceans, with realistic geographical boundaries.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "Earlier work had assumed unrealistic boundaries for the oceans, such as meridians and parallels.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "These were complex calculations that could not reasonably be performed manually.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to Leviathan and Corry, Pekeris wanted to promote economic development and modernization in the new Jewish state.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "In an impoverished and troubled society, they write, it sounded, among other things, like a foolish idea.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "They also write that the project contributed to creating a computer-savvy community of users in science and industry in Israel.",
+      "claims": [
+       "c17"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "Einstein's doubt",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "An illustrious committee was set up to consider Pekeris's request.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "Google's blog says that Albert Einstein was skeptical, and that it took much convincing by another committee member, the mathematician John von Neumann, before the project got the go-ahead.",
+      "claims": [
+       "c19",
+       "c20"
+      ]
+     },
+     {
+      "text": "According to the Weizmann Institute's article, Einstein argued that computers were still in their experimental stage and very expensive.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "In the end he was persuaded and gave his approval.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "The article tells of $50,000 for building a computer, one-fifth of the institute's budget.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "A ship to Haifa",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Some attempts to attract knowledgeable engineering leadership failed.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "In the end the chief engineer of the project was Gerald Estrin.",
+      "claims": [
+       "c25",
+       "c24"
+      ]
+     },
+     {
+      "text": "Estrin was a research engineer in the von Neumann group at the Institute for Advanced Study in Princeton.",
+      "claims": [
+       "c26",
+       "c27"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "On 26 December 1953 Estrin and his wife Thelma arrived in Haifa.",
+      "claims": [
+       "c28",
+       "c29"
+      ]
+     },
+     {
+      "text": "They came on a ship carrying immigrants from North Africa.",
+      "claims": [
+       "c30"
+      ]
+     },
+     {
+      "text": "Thelma Estrin was also an electrical engineer, and she joined the project.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "In 1954 she helped design WEIZAC.",
+      "claims": [
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Gerald Estrin brought design drawings based on the computer at the Institute for Advanced Study.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "According to Leviathan and Corry, WEIZAC was modeled after that famous machine.",
+      "claims": [
+       "c27"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "Three rooms in the basement",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Estrin recalled his meetings with leading Israeli scientists at the Weizmann Institute: \"My impression was that except for Pekeris, they thought it ridiculous to build a computer in Israel.\"",
+      "claims": [
+       "c33",
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "He recalled that there were no electronic digital engineers, no programmers and no support personnel.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "His next major hurdle was hiring and training staff.",
+      "claims": [
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Zvi Riesel recalled seeing an advertisement in the newspaper: the institute was looking for people to build an electronic computer.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "After the advertising, a small team of engineers and technicians was assembled, among them Aviezri Fraenkel.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "Micha Kedem, an Israeli electrical engineer, joined Pekeris.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "Hans Jarosch was assigned the writing of application programs.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "Philip Rabinowitz had already worked on the Whirlwind computer project.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "The director of the project was put in three rooms of the basement of the Ziskind Building.",
+      "claims": [
+       "c41"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "A shop for fans and bicycles",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Members of the project roamed the streets of Tel Aviv in search of parts for building a tube tester.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "The Weizmann Institute's article mentions a shop owned by recent immigrants from Bulgaria, which produced fans and bicycle parts.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "According to Google's blog, thin copper strips came from a small local bicycle-part shop.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Purchasing involved an import-export company called Landseas, with offices in New York and Tel Aviv.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "In June 1954 the equipment began arriving at the ports of Haifa and Tel Aviv.",
+      "claims": [
+       "c46"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The original vacuum tubes of the Princeton design were replaced by more reliable elements.",
+      "claims": [
+       "c47",
+       "c27"
+      ]
+     },
+     {
+      "text": "The project also acquired one of the earliest commercial ferrite core memories.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "According to Leviathan and Corry, only a handful of such memories existed in the entire world at the time.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "WEIZAC's memory held 4,096 words, 40 bits per word.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "According to a 2010 paper, a single fixed-point multiplication took it one millisecond.",
+      "claims": [
+       "c-fix-1"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "The first calculation",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In October 1955 WEIZAC performed its first calculation.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "The engineers' organisation also says the computer was put into operation that month.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "According to an opinion column in the newspaper Israel Hayom, the computer's switch-on ceremony was held in the institute's Department of Applied Mathematics.",
+      "claims": [
+       "c53",
+       "c-fix-7"
+      ]
+     },
+     {
+      "text": "WEIZAC was put into full operation by early 1958, according to the Weizmann Institute's article.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The computer was soon much in demand by Israeli scientists.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "Pekeris insisted that the entire scientific community of Israel, including the Defense Ministry, should have access to it.",
+      "claims": [
+       "c56"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "A point without tides",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The tide calculations on WEIZAC took hundreds of computer hours.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "As a result, the Weizmann researchers predicted the precise location of an amphidromic point.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "This is a point at which high and low tides never occur, the engineers' organisation explains.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "According to the organisation, measurements performed in the wake of the discovery confirmed that the point exists and that this is its location.",
+      "claims": [
+       "c60"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The American academy's biography also tells of Pekeris's tide calculations, without saying which computer was used. There were problems at first: some of the amphidromic points \"went the wrong way\".",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "The use of observed boundary conditions led to a more successful result.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "WEIZAC itself operated until 1963.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "According to the biography, Pekeris was the first to solve the equations numerically for the world's oceans, in 1969.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "A paper from that year solved them for the main lunar tide, in a realistic model of the world oceans.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "When friction at the ocean bottom was taken into account, the tidal heights it computed were in fair agreement with the observed values.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "Atoms and earthquakes",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1958 Pekeris and the programmer Yigal Accad used WEIZAC to compute the ground states of two-electron atoms.",
+      "claims": [
+       "c-fix-5",
+       "c-fix-6"
+      ]
+     },
+     {
+      "text": "The task kept the computer busy round the clock for months.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "In 2010 Christoph Koutschan and Doron Zeilberger wrote that the values could be computed within seconds, with the hardware and software of that time.",
+      "claims": [
+       "c67"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Earthquake-wave calculations were also done on WEIZAC, and later on a more powerful computer named GOLEM.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "The great earthquake in Chile, on 22 May 1960, gave Pekeris and his colleagues real data.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "According to the engineers' organisation, WEIZAC became an indispensable computing resource for many scientists and engineers worldwide.",
+      "claims": [
+       "c70"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "A retirement and a birth",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1963 the Estrins came back to Israel for a brief visit.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "WEIZAC was being put out to pasture, and a computer of a new generation, GOLEM, was about to be launched.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "WEIZAC had two successors: GOLEM I of 1964 and GOLEM II of 1972.",
+      "claims": [
+       "c73"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Pekeris himself received the Vetlesen Prize of Columbia University in 1974, and the State of Israel granted him the Israel Prize.",
+      "claims": [
+       "c74",
+       "c75"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "On 5 December 2006 the engineers' organisation's milestone for WEIZAC was dedicated in Rehovot.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "The plaque can be viewed in the lobby of the Weizmann Institute.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "Google supported the production of a short film, in its computing heritage series, that shares Fraenkel's story of working on WEIZAC.",
+      "claims": [
+       "c78",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "As of 2013 the computer stood in the Ziskind Building, the same building whose basement had once housed the project's director.",
+      "claims": [
+       "c79",
+       "c41"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "When was WEIZAC built?",
+   "versions": [
+    {
+     "says": "During 1954-1955, according to the engineers' organisation IEEE.",
+     "claims": [
+      "c1"
+     ]
+    },
+    {
+     "says": "In 1954, according to a page on the Weizmann Institute's site.",
+     "claims": [
+      "c80"
+     ]
+    },
+    {
+     "says": "Construction got underway already in late 1953, according to Google's blog.",
+     "claims": [
+      "c-fix-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "How long did WEIZAC work at full capacity?",
+   "versions": [
+    {
+     "says": "Almost a decade, according to Leviathan and Corry.",
+     "claims": [
+      "c81"
+     ]
+    },
+    {
+     "says": "It was put into full operation by early 1958, according to a Weizmann Institute article, and it operated until 1963, according to the engineers' organisation.",
+     "claims": [
+      "c54",
+      "c62"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "When did Pekeris come to Rehovot?",
+   "versions": [
+    {
+     "says": "He immigrated in 1948 and brought the idea of the computer with him to Rehovot, according to Leviathan and Corry.",
+     "claims": [
+      "c82"
+     ]
+    },
+    {
+     "says": "He moved to Rehovot in 1950, according to the biography of the US National Academy of Sciences.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "In the sources we read we found only the sum of $50,000, not the final cost of the computer.",
+   "claims": [
+    "c23"
+   ]
+  },
+  {
+   "text": "We did not find which computer produced the tide results of 1969.",
+   "claims": [
+    "c63"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "מכון ויצמן למדע ברחובות בנה את ויצאק בשנים 1954-1955.",
+   "source": "src1",
+   "quote": "The Weizmann Institute of Science in Rehovot, Israel, built the Weizmann Automatic Computer (WEIZAC) during 1954-1955",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "ויצאק היה המחשב הספרתי האלקטרוני הראשון שנבנה במזרח התיכון.",
+   "source": "src1",
+   "quote": "The machine was the first digital electronic computer constructed in the Middle East",
+   "locator": "citation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "נוסח אבן הדרך מזכיר את חזונו המדעי של פקריס ואת הובלתו ההנדסית של אסטרין.",
+   "source": "src2",
+   "quote": "with the scientific vision of Chaim Pekeris and the engineering leadership of Gerald Estrin.",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "פקריס נולד באליטוס שבליטא ב-15 ביוני 1908.",
+   "source": "src3",
+   "quote": "Chaim Leib Pekeris was born in Alytus A, Lithuania on June 15, 1908.",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "דף הזיכרון מתאר את פקריס כיהודי ליטאי.",
+   "source": "src3",
+   "quote": "a Lithuanian Jew",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "עודדו את פקריס מאוד להיות תלמיד חכם ורב, אבל הוא והוריו סירבו.",
+   "source": "src4",
+   "quote": "He was strongly encouraged to become a Talmudic scholar and a rabbi, but both he and his parents refused.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "מכון ויצמן ביקש מפקריס להקים מחלקה למתמטיקה שימושית.",
+   "source": "src3",
+   "quote": "asked by the Weizmann Institute to establish a Department of Applied Mathematics.",
+   "locator": "Pekeris biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "פקריס מונה רשמית לראש המחלקה בנובמבר 1947.",
+   "source": "src5",
+   "quote": "On November 1947, Pekeris was formally appointed head",
+   "locator": "about p. 32",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "התנאי היחיד של פקריס היה בניית מחשב במכון, דומה לזה שעבד עליו בפרינסטון.",
+   "source": "src6",
+   "quote": "Pekeris' one condition: the building of a computer at the Institute, similar to the one he'd worked on at Princeton.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "לפי גוגל, בניית המחשב הייתה תנאי לקבלת המשרה.",
+   "source": "src7",
+   "quote": "made it a condition of accepting a job at the then-fledgling Weizmann Institute",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "פקריס היה הכוח המניע מאחורי הפרויקט.",
+   "source": "src8",
+   "quote": "The driving force behind the WEIZAC project was Chaim Leib Pekeris (1908–1993)",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הסיבה העיקרית המוצהרת לבניית ויצאק הייתה פתרון משוואות הגאות של לפלס.",
+   "source": "src9",
+   "quote": "The primary ostensible reason to build WEIZAC was to solve Laplace's tidal equations for Earth's oceans with realistic geographical boundaries.",
+   "locator": "WEIZAC passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "עבודות קודמות השתמשו בגבולות לא מציאותיים.",
+   "source": "src9",
+   "quote": "Prior work had used unrealistic boundaries, such as meridians and parallels.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "נדרשו חישובים מורכבים שלא היה סביר לבצע ביד.",
+   "source": "src1",
+   "quote": "complex calculations which could not reasonably be performed manually.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "המטרה הייתה לקדם פיתוח כלכלי ומודרניזציה במדינה היהודית החדשה.",
+   "source": "src8",
+   "quote": "promoting economic development and modernization in the new Jewish state.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הרעיון נשמע בין השאר טיפשי בחברה ענייה ושרויה בקשיים.",
+   "source": "src8",
+   "quote": "sounded not only as a foolish idea in the context of an impoverished and troubled society",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הפרויקט תרם ליצירת קהילת משתמשים שמבינה במחשבים בישראל.",
+   "source": "src8",
+   "quote": "its immediate contribution to creating a computer-savvy community of users within the scientific and industrial realms in Israel",
+   "locator": "p. 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "הוקמה ועדה של אנשי שם לדון בבקשת פקריס.",
+   "source": "src7",
+   "quote": "An illustrious committee was set up to consider Pekeris's request",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "אלברט איינשטיין היה ספקן.",
+   "source": "src7",
+   "quote": "Albert Einstein was skeptical",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "נדרש שכנוע רב מצד חבר אחר בוועדה, ג'ון פון נוימן, עד שהפרויקט אושר.",
+   "source": "src7",
+   "quote": "It took much convincing by another committee member, mathematician and computing luminary John Von Neumann, before the project got the go-ahead.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "איינשטיין טען שהמחשבים בשלב ניסיוני ויקרים מאוד.",
+   "source": "src6",
+   "quote": "Einstein raised a skeptical brow; computers were in their experimental stage and very expensive, he argued.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "איינשטיין השתכנע לבסוף לאשר.",
+   "source": "src6",
+   "quote": "Einstein was finally persuaded to give a seal of approval",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "הסכום לבניית מחשב היה 50,000 דולר, חמישית מתקציב המכון.",
+   "source": "src6",
+   "quote": "engage $50,000, or one-fifth of the Institute's budget, to build a computer.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "כמה ניסיונות למשוך הנהגה הנדסית נכשלו.",
+   "source": "src1",
+   "quote": "After some failed attempts to attract knowledgeable engineering leadership",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "ג'רלד אסטרין היה המהנדס הראשי של הפרויקט.",
+   "source": "src8",
+   "quote": "the chief engineer of the project was Gerald Estrin (1921–2012)",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "אסטרין היה מהנדס מחקר בקבוצת פון נוימן במכון למחקר מתקדם.",
+   "source": "src10",
+   "quote": "research engineer in the von Neumann group at IAS from 1950-1956.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "לויתן וקורי כותבים שהמחשב נבנה לפי דגם המכונה של המכון למחקר מתקדם בפרינסטון.",
+   "source": "src8",
+   "quote": "was modeled after the famous machine of the Institute for Advanced Study (IAS) in Princeton",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "בני הזוג אסטרין הגיעו לחיפה ב-26 בדצמבר 1953.",
+   "source": "src1",
+   "quote": "They arrived in Haifa on 26 December 1953",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "תלמה אסטרין, גם היא מהנדסת חשמל, הצטרפה עם בעלה.",
+   "source": "src6",
+   "quote": "Estrin and his wife, Thelma, also an electrical engineer, came on board, literally.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "הם הגיעו באונייה שנשאה עולים מצפון אפריקה.",
+   "source": "src6",
+   "quote": "They arrived on a ship carrying immigrants from North Africa.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "תלמה אסטרין עזרה לתכנן את ויצאק ב-1954.",
+   "source": "src11",
+   "quote": "help design Israel's first computer, the WEIZAC, in 1954.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "אסטרין הביא שרטוטים שהתבססו על המחשב של המכון למחקר מתקדם.",
+   "source": "src7",
+   "quote": "arrived in Israel armed with design drawings based on the computer at the Institute of Advanced Study",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "אסטרין התרשם שחוץ מפקריס חשבו שמגוחך לבנות מחשב בישראל.",
+   "source": "src3",
+   "quote": "My impression was that except for Pekeris, they thought it ridiculous to build a computer in Israel.",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "לא היו מהנדסי אלקטרוניקה ספרתית, מתכנתים או אנשי תמיכה.",
+   "source": "src3",
+   "quote": "No electronic digital engineers. No programmers and no support personnel",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "המשוכה הבאה של אסטרין הייתה גיוס והכשרת עובדים.",
+   "source": "src1",
+   "quote": "Estrin's next major hurdle was the hiring and training of staff for the project.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "ריזל ראה בעיתון מודעה שמחפשת אנשים לבנות מחשב אלקטרוני.",
+   "source": "src3",
+   "quote": "I saw an advertisement in the newspaper saying the Institute is looking for people to build an electronic computer.",
+   "locator": "Riesel recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "אחרי הפרסום הורכב צוות קטן של מהנדסים וטכנאים, ביניהם אביעזרי פרנקל.",
+   "source": "src7",
+   "quote": "After advertising for recruits, a small team of engineers and technicians was assembled, among them Aviezri Fraenkel.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "מיכה קדם, מהנדס חשמל ישראלי, הצטרף לפקריס.",
+   "source": "src3",
+   "quote": "Pekeris was joined by Micha Kedem, an Israeli electrical engineer.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "על הנס ירוש הוטל לכתוב תוכניות יישום.",
+   "source": "src3",
+   "quote": "He was assigned the writing of application programs.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "פיליפ רבינוביץ עבד על פרויקט וירלווינד.",
+   "source": "src6",
+   "quote": "who'd worked on the Whirlwind Computer project",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "את מנהל הפרויקט שיכנו בשלושה חדרים במרתף בניין זיסקינד.",
+   "source": "src6",
+   "quote": "And where do you put the director of an important project that will later revolutionize the world? In three rooms of the basement of the Ziskind Building.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "אנשי הפרויקט חיפשו בתל אביב חלקים לבודק שפופרות.",
+   "source": "src3",
+   "quote": "Together they roamed the streets of Tel Aviv in search of the parts needed to construct a tube tester.",
+   "locator": "WEIZAC story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "חנות של עולים מבולגריה ייצרה מאווררים וחלקי אופניים.",
+   "source": "src6",
+   "quote": "the shop which produced fans and bicycle parts, owned by recent immigrants from Bulgaria.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "רצועות נחושת הגיעו מחנות קטנה לחלקי אופניים.",
+   "source": "src7",
+   "quote": "the thin copper strips that came from a small local bicycle-part shop.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "לחברת לנדסיז היו משרדים בניו יורק ובתל אביב.",
+   "source": "src1",
+   "quote": "a company called Landseas Import-Export with offices in New York and Tel Aviv.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "הציוד החל להגיע לנמלי חיפה ותל אביב ביוני 1954.",
+   "source": "src1",
+   "quote": "equipment began arriving to Israel's two major ports, Haifa and Tel Aviv in June 1954.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "השפופרות המקוריות הוחלפו ברכיבים אמינים יותר.",
+   "source": "src1",
+   "quote": "replacement of the original IAS vacuum tubes by more reliable elements.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "נרכש אחד מזיכרונות ליבות הפריט המסחריים המוקדמים.",
+   "source": "src1",
+   "quote": "acquisition of one of the earliest commercial ferrite core memories",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "בעולם כולו היו אז זיכרונות ספורים כאלה.",
+   "source": "src8",
+   "quote": "the crucial component of which at the time existed only a handful in the entire world",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הזיכרון הכיל 4,096 מילים בנות 40 סיביות.",
+   "source": "src12",
+   "quote": "the capacity of its memory was 4096 words (40 bits per word)",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ויצאק ביצע את החישוב הראשון באוקטובר 1955.",
+   "source": "src6",
+   "quote": "WEIZAC performed its first calculation, in October 1955.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ויצאק הופעל באוקטובר 1955.",
+   "source": "src1",
+   "quote": "in October 1955 the WEIZAC was put into operation.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "הטקס התקיים במחלקה למתמטיקה שימושית במכון ויצמן.",
+   "source": "src13",
+   "quote": "הטקס התקיים במחלקה למתמטיקה שימושית במכון ויצמן",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "ויצאק הגיע להפעלה מלאה עד תחילת 1958.",
+   "source": "src6",
+   "quote": "By early 1958, WEIZAC was put into full operation.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "המחשב היה עד מהרה מבוקש מאוד בקרב מדענים ישראלים.",
+   "source": "src7",
+   "quote": "was soon much in demand by Israeli scientists",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "פקריס דרש גישה לכל הקהילה המדעית בישראל, כולל משרד הביטחון.",
+   "source": "src9",
+   "quote": "insisted, however, that the entire scientific community of Israel, including the Defense Ministry, should have access to the WEIZAC.",
+   "locator": "WEIZAC passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "חישובי הגאות נמשכו מאות שעות מחשב.",
+   "source": "src1",
+   "quote": "The calculations carried out using WEIZAC took hundreds of computer hours.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "חוקרי ויצמן חזו את מיקומה המדויק של נקודה אמפידרומית.",
+   "source": "src1",
+   "quote": "As a result, the Weizmann researchers predicted the precise location of an amphidromic point",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "בנקודה כזאת לעולם אין גאות ואין שפל.",
+   "source": "src1",
+   "quote": "at which high and low tides never occur.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "מדידות אישרו את קיומה ואת מיקומה של הנקודה.",
+   "source": "src1",
+   "quote": "Measurements performed in the wake of the discovery confirmed the existence and location of this point.",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "בתחילה היו בעיות עם כמה מהנקודות האמפידרומיות, ותנאי גבול מתצפיות הביאו לתוצאה מוצלחת יותר.",
+   "source": "src4",
+   "quote": "There were initial problems with some of the amphidromes (they went the wrong way), but the use of observed boundary conditions led to a more successful result.",
+   "locator": "p. 12",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ויצאק פעל עד 1963.",
+   "source": "src1",
+   "quote": "It operated until 1963.",
+   "locator": "history section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "פקריס היה הראשון שפתר מספרית את המשוואות לאוקיינוסי העולם, ב-1969.",
+   "source": "src9",
+   "quote": "was the first to solve, numerically, these equations for the world's oceans (1969).",
+   "locator": "tides passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "המשוואות נפתרו לגאות הירח העיקרית בדגם מציאותי של האוקיינוסים.",
+   "source": "src14",
+   "quote": "Laplace's tidal equations were solved for the M 2 tide in a realistic model of the world oceans",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "כשהובא בחשבון החיכוך, הגבהים שחושבו התאימו במידה סבירה לערכים שנצפו.",
+   "source": "src14",
+   "quote": "A solution was also carried out with friction included, on the assumption of a bottom frictional force proportional to the first power of the velocity. For a coefficient of friction appropriate to tidal currents in shallow waters, the theoretical tidal heights came out in fair agreement with the observed values.",
+   "locator": "abstract",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "חישוב האטומים העסיק את ויצאק מסביב לשעון במשך חודשים.",
+   "source": "src12",
+   "quote": "a task that kept WEIZAC busy round-the-clock for months",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "ב-2010 אפשר היה לחשב את הערכים בתוך שניות.",
+   "source": "src12",
+   "quote": "we can compute the eigenvalues within seconds with today's hardware and software",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "חישובי הגלים נעשו בוויצאק ואחר כך בגולם.",
+   "source": "src9",
+   "quote": "the use of WEIZAC, and subsequently the more powerful GOLEM.",
+   "locator": "seismology passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "רעידת האדמה בצ'ילה ב-22 במאי 1960 סיפקה נתונים אמיתיים.",
+   "source": "src4",
+   "quote": "The great earthquake in Chile on May 22, 1960, soon gave Pekeris and his colleagues real data",
+   "locator": "p. 10",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "ויצאק נעשה משאב חישוב חיוני למדענים ולמהנדסים רבים בעולם.",
+   "source": "src2",
+   "quote": "and it became an indispensable scientific computing resource for many scientists and engineers worldwide.",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "בני הזוג אסטרין חזרו לביקור קצר ב-1963.",
+   "source": "src6",
+   "quote": "In 1963, the Estrins came back for a brief visit to Israel,",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "ויצאק עמד לצאת לגמלאות וגולם עמד להתחיל לפעול.",
+   "source": "src6",
+   "quote": "WEIZAC was being put out to pasture as a new generation of computer, the GOLEM, was about to be launched.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "יורשיו של ויצאק היו גולם 1 (1964) וגולם 2 (1972).",
+   "source": "src15",
+   "quote": "Two successors to WEIZAC - GOLEM I (1964) and GOLEM II (1972)",
+   "locator": "GOLEM paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "פקריס קיבל את פרס וטלסן ב-1974.",
+   "source": "src9",
+   "quote": "he received the Vetlesen Prize of Columbia University in 1974",
+   "locator": "honours passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "מדינת ישראל העניקה לפקריס את פרס ישראל.",
+   "source": "src4",
+   "quote": "the State of Israel granted him the Israel Prize",
+   "locator": "p. 13",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "אבן הדרך נחנכה ברחובות ב-5 בדצמבר 2006.",
+   "source": "src2",
+   "quote": "Rehovot, Israel, Dedicated 5 December 2006 - IEEE Israel Section",
+   "locator": "WEIZAC entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "הלוח מוצג בלובי של מכון ויצמן.",
+   "source": "src1",
+   "quote": "The plaque can be viewed in the lobby of the Weizmann Institute of Science, in Rehovot, Israel.",
+   "locator": "plaque section",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "גוגל תמכה בהפקת הסרט הקצר, בסדרה שלה על מורשת המחשוב.",
+   "source": "src7",
+   "quote": "Short film produced with support from Google as part of our ongoing computing heritage series",
+   "locator": "film caption",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "המחשב עומד בבניין זיסקינד, נכון ל-2013.",
+   "source": "src7",
+   "quote": "Nowadays it resides in the Weizmann Institute's Ziskind Building",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "דף של מכון ויצמן מציין שהמחשב תוכנן ונבנה ב-1954.",
+   "source": "src15",
+   "quote": "designed and constructed at the Weizmann Institute in 1954",
+   "locator": "WEIZAC paragraph",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לויתן וקורי כותבים שוויצאק עבד באופן מלא כמעט עשור.",
+   "source": "src8",
+   "quote": "WEIZAC was built in the years 1954–55 and worked in full capacity for almost a decade.",
+   "locator": "p. 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לויתן וקורי כותבים שפקריס עלה ב-1948 והביא איתו את רעיון המחשב.",
+   "source": "src5",
+   "quote": "Pekeris immigrated in 1948 and brought with him to Rehovot the idea of building an automatic computing machine.",
+   "locator": "p. 25",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "הביוגרפיה של האקדמיה כותבת שפקריס עבר לרחובות ב-1950.",
+   "source": "src4",
+   "quote": "moved to Rehovot in 1950",
+   "locator": "p. 8",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "פעולת כפל אחת בנקודה קבועה ארכה בוויצאק אלפית שנייה.",
+   "source": "src12",
+   "quote": "a fixed-point multiplication took 1 millisecond on this early computer",
+   "locator": "p. 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "גוגל הציגה סרט קצר על סיפורו של אביעזרי פרנקל מהעבודה על ויצאק.",
+   "source": "src7",
+   "quote": "Today, in honour of the 84th birthday of Professor Aviezri Fraenkel, we’re delighted to share a short film sharing his story of working on the WEIZAC, Israel’s first computer.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "אסטרין נפגש עם מדענים ישראלים מובילים במכון ויצמן.",
+   "source": "src3",
+   "quote": "Estrin recalls that after meeting with leading Israeli scientists at Weizmann",
+   "locator": "Estrin recollection",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי הבלוג של גוגל, הבנייה החלה בסוף 1953.",
+   "source": "src7",
+   "quote": "Construction of the WEIZAC (“Weizmann Automatic Calculator”) got underway in late 1953 under the leadership of Professor Pekeris and Jerry Estrin.",
+   "locator": "post body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "החישוב של 1958 היה שיתוף פעולה של פקריס, אכד וויצאק.",
+   "source": "src12",
+   "quote": "THE 1958 PEKERIS-ACCAD-WEIZAC GROUND-BREAKING COLLABORATION THAT COMPUTED GROUND STATES OF TWO-ELECTRON ATOMS",
+   "locator": "title",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "אכד כתב את התוכניות בשפת מכונה לחישוב.",
+   "source": "src12",
+   "quote": "Indeed Accad was the perfect person to tame Pekeris's monster recurrence, to write (machine-language) programs to generate the truncated matrices, and to implement the iterative algorithm for estimating the largest eigenvalue.",
+   "locator": "Accad passage",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "בטקס הורם מתג ההפעלה של המחשב.",
+   "source": "src13",
+   "quote": "נדרש להרים את מתג ההפעלה",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "IEEE, Engineering and Technology History Wiki: Milestones, WEIZAC Computer, 1955",
+   "url": "https://ethw.org/Milestones:WEIZAC_Computer,_1955",
+   "kind": "official"
+  },
+  {
+   "id": "src2",
+   "label": "IEEE, Engineering and Technology History Wiki: List of IEEE Milestones",
+   "url": "https://ethw.org/Milestones:List_of_IEEE_Milestones",
+   "kind": "official"
+  },
+  {
+   "id": "src3",
+   "label": "Weizmann Institute of Science, Faculty of Mathematics: In memoriam, Chaim Leib Pekeris",
+   "url": "https://weizmann.ac.il/math/in-memoriam",
+   "kind": "official"
+  },
+  {
+   "id": "src4",
+   "label": "US National Academy of Sciences, Freeman Gilbert: Chaim Leib Pekeris, biographical memoir (PDF)",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/pekeris-chaim.pdf",
+   "kind": "academic",
+   "date": "2004"
+  },
+  {
+   "id": "src5",
+   "label": "Springer, Leo Corry and Raya Leviathan: WEIZAC, An Israeli Pioneering Adventure in Electronic Computing",
+   "url": "https://sites.math.rutgers.edu/~zeilberg/akherim/WEIZAC.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src6",
+   "label": "Weizmann Institute of Science, the institute's own magazine site: The Weizac Days",
+   "url": "https://wis-wander.weizmann.ac.il/node/1983",
+   "kind": "official",
+   "date": "1998-05-01"
+  },
+  {
+   "id": "src7",
+   "label": "Google company blog, Yossi Matias: Remembering WEIZAC",
+   "url": "https://blog.google/topics/innovation-technology/remembering-weizac-beginning-of/",
+   "kind": "blog",
+   "date": "2013-06-08"
+  },
+  {
+   "id": "src8",
+   "label": "Tel Aviv University, Raya Leviathan and Leo Corry: introduction to their book on WEIZAC",
+   "url": "https://www.tau.ac.il/~corry/publications/books/pdf/WEIZAC-Int.pdf",
+   "kind": "academic"
+  },
+  {
+   "id": "src9",
+   "label": "US National Academies Press, Freeman Gilbert: Chaim Leib Pekeris, chapter 14",
+   "url": "https://books.nap.edu/read/11172/chapter/14",
+   "kind": "academic",
+   "date": "2004"
+  },
+  {
+   "id": "src10",
+   "label": "Engineering and Technology History Wiki: Gerald Estrin",
+   "url": "https://ethw.org/Gerald_Estrin",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src11",
+   "label": "Engineering and Technology History Wiki: Thelma Estrin",
+   "url": "https://ethw.org/Thelma_Estrin",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src12",
+   "label": "arXiv, Christoph Koutschan and Doron Zeilberger: paper on the 1958 atom computation on WEIZAC",
+   "url": "https://arxiv.org/pdf/1006.0200",
+   "kind": "academic",
+   "date": "2010"
+  },
+  {
+   "id": "src13",
+   "label": "Israel Hayom, Yaakov Itzikovitz: opinion column on Israel's first computer",
+   "url": "https://www.israelhayom.co.il/opinion/650383?amp=1",
+   "kind": "news",
+   "date": "2019-04-15"
+  },
+  {
+   "id": "src14",
+   "label": "Philosophical Transactions of the Royal Society A (Scilit record): Solution of Laplace's equations for the M2 tide in the world oceans",
+   "url": "https://scilit.com/publications/bdb3cabf9bb26239eb69ee3b78ab0497",
+   "kind": "academic",
+   "date": "1969-12-18"
+  },
+  {
+   "id": "src15",
+   "label": "Weizmann Institute of Science, the institute's own magazine site: Computer Studies",
+   "url": "https://wis-wander.weizmann.ac.il/content/computer-studies",
+   "kind": "official"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=I9QVx_fc4OY",
+   "youtube_id": "I9QVx_fc4OY",
+   "source_page": "https://www.youtube.com/watch?v=I9QVx_fc4OY",
+   "source_name": "computingheritage",
+   "credit": "computingheritage",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about WEIZAC, which its title calls Israel's first computer, from the channel computingheritage.",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": "unknown",
+   "role": "deed"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 90,
+   "w1_fixed": 13
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 13,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "weizac-weizmann-institute-first-computer",
+  "lead_id": "L0675",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "The Weizmann Institute of Science in Rehovot, Israel, built the Weizmann Automatic Computer (WEIZAC) during 1954-1955",
+   "url": "https://ethw.org/Milestones:WEIZAC_Computer,_1955"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

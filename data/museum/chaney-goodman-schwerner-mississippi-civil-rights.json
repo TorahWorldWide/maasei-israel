@@ -215,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -353,7 +355,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -468,7 +473,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -531,7 +538,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m10",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -670,7 +684,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -732,7 +749,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1622,6 +1647,338 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AndrewGoodman-JamesChaney-MichaelSchwerner-image.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AndrewGoodman-JamesChaney-MichaelSchwerner-image.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image or file is a work of a Federal Bureau of Investigation employee, taken or made as part of that person's official duties. As a work of the U.S. federa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1964",
+   "width": 858,
+   "height": 299,
+   "caption": "מייקל שוורנר, ג׳יימס צ׳ייני ואנדרו גודמן"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FBI%20Poster%20of%20Missing%20Civil%20Rights%20Workers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FBI_Poster_of_Missing_Civil_Rights_Workers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Federal Bureau of Investigation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1964",
+   "width": 400,
+   "height": 618,
+   "caption": "כרזת נעדרים של האף בי איי משנת 1964 עם תמונות שלושת הפעילים"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaney%2C%20Goodman%2C%20Schwerner%20station%20wagon%2C%201964.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chaney,_Goodman,_Schwerner_station_wagon,_1964.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Federal Bureau of Investigation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1964-06-23",
+   "width": 3568,
+   "height": 2754,
+   "caption": "מכונית הסטיישן השרופה של צ׳ייני, גודמן ושוורנר, 1964"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mississippi%20KKK%20Conspiracy%20Murders%20June%2021%201964%20CORE%20Ford%20Station%20Wagon%20Location.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mississippi_KKK_Conspiracy_Murders_June_21_1964_CORE_Ford_Station_Wagon_Location.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Federal Buearu of Investigation Workers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2012-09-20",
+   "width": 835,
+   "height": 679,
+   "caption": "תצלום אוויר של מקום המכונית ליד נהר בוג צ׳יטו, כביש 21"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mississippi%20KKK%20Conspiracy%20Murders%20June%2021%201964%20US%20Navy%20And%20Local%20Law%20Enforcement%20Search.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mississippi_KKK_Conspiracy_Murders_June_21_1964_US_Navy_And_Local_Law_Enforcement_Search.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.clarionledger.com/article/20071203/NEWS/712030343/Documents-identify-whistle-blower?nclick_check=1",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1964",
+   "width": 640,
+   "height": 511,
+   "caption": "אנשי צי ושוטרים מתכננים את המשך החיפוש במחוז נשובה, 1964"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Zion%20Methodist%20Church%20state%20history%20marker%20in%20Neshoba%20County.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mt._Zion_Methodist_Church_state_history_marker_in_Neshoba_County.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robfergusonjr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-07",
+   "width": 1500,
+   "height": 1125,
+   "caption": "שלט היסטורי ליד כנסיית הר ציון במחוז נשובה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Zion%20Methodist%20Church%20memorial%20marker%20in%20Neshoba%20County.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mt._Zion_Methodist_Church_memorial_marker_in_Neshoba_County.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robfergusonjr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-07",
+   "width": 1500,
+   "height": 1125,
+   "caption": "אנדרטה לשלושת הפעילים ליד כנסיית הר ציון במחוז נשובה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goodman%20Cheney%20and%20Schwerner%20Murder%20Site%20Marker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goodman_Cheney_and_Schwerner_Murder_Site_Marker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alaska4Me2",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-25",
+   "width": 1994,
+   "height": 1379,
+   "caption": "שלט מדינת מיסיסיפי במקום הרצח, מחוץ לפילדלפיה, מיסיסיפי"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neshoba%20County%20Hwy%2021%20South%20Old%20Trail%20Entrance%20%282%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neshoba_County_Hwy_21_South_Old_Trail_Entrance_(2).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robfergusonjr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-03",
+   "width": 1500,
+   "height": 1125,
+   "caption": "כביש 21 במחוז נשובה, סמוך למקום שבו נקברו גופות השלושה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lawrence%20Rainey%20flanked%20by%20FBI%20agents.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lawrence_Rainey_flanked_by_FBI_agents.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Horace Cort, AP",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1964",
+   "width": 550,
+   "height": 383,
+   "caption": "השריף לורנס רייני בליווי סוכני אף בי איי במרידיאן, אוקטובר 1964"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mississippi%20KKK%20Conspiracy%20Murders%20June%2021%201964%20Parties%20To%20The%20Conspiracy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mississippi_KKK_Conspiracy_Murders_June_21_1964_Parties_To_The_Conspiracy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Federal Bureau of Investigation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2012-10-01",
+   "width": 500,
+   "height": 230,
+   "caption": "תמונות האף בי איי של חלק מהמעורבים בקשירה, ובהם אדגר קילן"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20American%20and%20white%20Mississippi%20Freedom%20Democratic%20Party%20supporters%20demonstrating%2005237v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African_American_and_white_Mississippi_Freedom_Democratic_Party_supporters_demonstrating_05237v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Warren K. Leffler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1964",
+   "width": 7176,
+   "height": 4562,
+   "caption": "מפגינים בכינוס הדמוקרטי של 1964 עם תמונות שלושת הפעילים"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964%20DNC%20protests%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1964_DNC_protests_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Warren K. Leffler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1964-08-24",
+   "width": 6969,
+   "height": 4559,
+   "caption": "מפגינים באטלנטיק סיטי, 1964, עם שלטים לזכר צ׳ייני, גודמן ושוורנר"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GoodmanSchwernerChaneyMemorial.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GoodmanSchwernerChaneyMemorial.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "WhisperToMe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 2560,
+   "height": 1920,
+   "caption": "אנדרטה לשלושת הפעילים בכנסיית הר נבו"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Chaney%20et%20al%20marker%20in%20New%20York%20City%20IMG%201644.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Chaney_et_al_marker_in_New_York_City_IMG_1644.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Billy Hathorn ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 4000,
+   "height": 3000,
+   "caption": "לוח זיכרון לשלושת הפעילים בניו יורק"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sage%20Chapel%20stained%20glass%2C%20Cornell%20University%20Ithaca%20NY%20USA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sage_Chapel_stained_glass,_Cornell_University_Ithaca_NY_USA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cornellrockey04",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-05-25",
+   "width": 1137,
+   "height": 3103,
+   "caption": "ויטראז׳ לזכר שלושת הפעילים בקפלת סייג׳, אוניברסיטת קורנל"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Martyr%20Series.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Martyr_Series.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eoliver naacp",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-25",
+   "width": 1467,
+   "height": 495,
+   "caption": "סדרת כרזות של הנאקפ לזכר חללי התנועה לזכויות האזרח, ובהם השלושה"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foner%20%28Thomas%29%20Freedom%20Summer%20papers%20%22I%20am%20now%20in%20Mississippi%20-%20%22%20%289066429441%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Foner_(Thomas)_Freedom_Summer_papers_%22I_am_now_in_Mississippi_-_%22_(9066429441).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mississippi Department of Archives and History",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2012-11-19",
+   "width": 3120,
+   "height": 4957,
+   "caption": "מכתב ממיסיסיפי מקיץ 1964 שמזכיר את שלושת הפעילים הנעדרים"
   }
  ],
  "check": {

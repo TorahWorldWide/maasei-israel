@@ -158,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -290,7 +292,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7"
    ]
   },
   {
@@ -351,7 +354,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -395,7 +401,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -437,7 +445,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -734,7 +745,13 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3",
+    "m6",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
    ]
   }
  ],
@@ -1698,6 +1715,226 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Kahn%20%281932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Kahn_(1932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown photographer (photo: 1932 August 2)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1932-08-02",
+   "width": 4576,
+   "height": 5242,
+   "caption": "האדריכל אלברט קאהן בשנת 1932"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Highland%20park%20plant%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Highland_park_plant_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clarence Monroe Burton, William Stocking, Gordon K. Miller",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1922",
+   "width": 630,
+   "height": 510,
+   "caption": "מפעל פורד בהיילנד פארק, בערך 1922"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Farm%20Mechanics%201922%20Ford%20Highland%20Park%20cropped.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Farm_Mechanics_1922_Ford_Highland_Park_cropped.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard L. Johnson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1922-02-01",
+   "width": 1491,
+   "height": 583,
+   "caption": "מבט על מפעל פורד בהיילנד פארק בשנת 1922"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ausstellung%20150%20Jahre%20Architekt%20Albert%20Kahn%20%28cropped%29.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ausstellung_150_Jahre_Architekt_Albert_Kahn_(cropped).jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1150,
+   "height": 1451,
+   "caption": "אלברט קאהן ליד שולחן, מתוך תערוכה לציון 150 שנה לאדריכל"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Packard%20plant%20no%2010%20construction.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Packard_plant_no_10_construction.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1905",
+   "width": 965,
+   "height": 659,
+   "caption": "מפעל פקארד מספר 10 בבנייה, בראשית המאה העשרים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/River%20Rouge%20aerial%204a25915r.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:River_Rouge_aerial_4a25915r.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Co.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1927",
+   "width": 4446,
+   "height": 3149,
+   "caption": "מבט מן האוויר על מפעל פורד ריבר רוז' בדירבורן, בערך 1927"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ford%20Engineering%20Laboratory%2C%20Main%20Entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ford_Engineering_Laboratory,_Main_Entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TAPwiki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-08",
+   "width": 3673,
+   "height": 2066,
+   "caption": "הכניסה הראשית למעבדת ההנדסה של פורד, שתכנן אלברט קאהן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BethEl1905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BethEl1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 5114,
+   "height": 4066,
+   "caption": "בית הכנסת בית אל בדטרויט, שתכנן אלברט קאהן, חבר הקהילה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Kahn%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Kahn_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrew Jameson ( talk ) at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-05-10",
+   "width": 1656,
+   "height": 1023,
+   "caption": "ביתו של האדריכל אלברט קאהן ברובע בראש פארק בדטרויט"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detroitkalesbldg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Detroitkalesbldg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Mikerussell at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1901,
+   "height": 2551,
+   "caption": "בניין קיילס בדטרויט, שתכנן אלברט קאהן ונבנה בשנת 1914"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Willistead%20Manor%2C%20Windsor%2C%20Ontario%2C%202025-06-10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Willistead_Manor,_Windsor,_Ontario,_2025-06-10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Crisco 1492",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-06-10",
+   "width": 10300,
+   "height": 5250,
+   "caption": "אחוזת ויליסטד בווינדזור, אונטריו, שתכנן אלברט קאהן"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burton%20Memorial%20Tower%20%28Bell%20Tower%29%2C%20Albert%20Kahn%20Assoc.%281935%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Burton_Memorial_Tower_(Bell_Tower),_Albert_Kahn_Assoc.(1935).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Kahn Inc. Architects, ca 1935",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1935",
+   "width": 6008,
+   "height": 4448,
+   "caption": "שרטוט הצעה של משרד אלברט קאהן למגדל פעמונים ובניין מוזיקה"
   }
  ],
  "check": {

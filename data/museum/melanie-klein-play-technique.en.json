@@ -169,7 +169,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -233,7 +241,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -407,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -481,7 +495,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -561,7 +577,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -642,7 +661,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -719,7 +741,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1649,6 +1674,335 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%201952.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_1952.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Douglas Glass",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1952",
+   "width": 2706,
+   "height": 3393,
+   "caption": "Melanie Klein, 1952"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20dinner%20to%20celebrate%20Melanie%20Klein%27s%2070th%20birthday.%20Wellcome%20L0016246.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_dinner_to_celebrate_Melanie_Klein%27s_70th_birthday._Wellcome_L0016246.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/29/6a/92ab156b986f6d6b17ce88a6e1bf.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0016246.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 5292,
+   "height": 2068,
+   "caption": "A dinner for Melanie Klein's 70th birthday at Kettner's, London, 1952"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Klein%2C%20seated%20with%20grand-daughter%2C%20Diana.%20Wellcome%20L0018198.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Klein,_seated_with_grand-daughter,_Diana._Wellcome_L0018198.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/47/9a/26373ca6578b0e5f09ecd284cd74.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0018198.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1645,
+   "height": 1116,
+   "caption": "Melanie Klein seated with her granddaughter Diana"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Melanie%20Klein%20%26%20A.%20Freud%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Melanie_Klein_%26_A._Freud_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/17/62/cd9010254ef326647f10ed6f8c30.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017309.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 614,
+   "height": 326,
+   "caption": "Melanie Klein and Anna Freud, cropped from a portrait that also showed Ernest Jones"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%20c1927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_c1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elliott & Fry",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1927",
+   "width": 2624,
+   "height": 3432,
+   "caption": "Melanie Klein around 1927, photographed by Elliott & Fry"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%20c1890.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_c1890.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Atelier Olga, Vienna)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 798,
+   "height": 1064,
+   "caption": "Melanie Klein aged 7 or 8, Atelier Olga, Vienna"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Melanie%20Klein%2C%20aged%208-9%20years%2C%20by%20Atelier%20Olga.%20Wellcome%20L0017663.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Melanie_Klein,_aged_8-9_years,_by_Atelier_Olga._Wellcome_L0017663.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/26/aa/af4d8de571fad30659b9ae36bc8e.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017663.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1144,
+   "height": 1752,
+   "caption": "Melanie Klein aged 8 or 9, hand-tinted photograph by Atelier Olga"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%20c1900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_c1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Pietzner",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1900",
+   "width": 753,
+   "height": 1006,
+   "caption": "Melanie Klein around 1900, photographed by Carl Pietzner"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%2C%20bust%20Melanie%20Klein%20Wellcome%20L0017668.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait,_bust_Melanie_Klein_Wellcome_L0017668.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/f1/ff/364470f20046289e62034fb19774.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017668.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1206,
+   "height": 1592,
+   "caption": "Melanie Klein in profile, portrait bust"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%201902.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_1902.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1902",
+   "width": 756,
+   "height": 984,
+   "caption": "Melanie Klein, 1902"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%2C%20full%20length%2C%20turned%20slightly%20to%20left.%20Wellcome%20L0017671.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein,_full_length,_turned_slightly_to_left._Wellcome_L0017671.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/7d/b6/7d214c9f45bd5562a00b308756e2.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017671.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1112,
+   "height": 1666,
+   "caption": "Melanie Klein, full-length cabinet photograph by Carl Pietzner"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Melanie%20Klein%20by%20Hegedius%2C%20circa%201905%20Wellcome%20L0017676.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Melanie_Klein_by_Hegedius,_circa_1905_Wellcome_L0017676.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/45/06/dbe26cfc90a10489a39f21ee0a87.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017676.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1005,
+   "height": 1876,
+   "caption": "Melanie Klein in coat and hat, studio portrait by Hegedius, around 1905"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Melanie%20Klein%2C%20by%20Szekely%20Aladar%20circa%201910%20Wellcome%20L0018060.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Melanie_Klein,_by_Szekely_Aladar_circa_1910_Wellcome_L0018060.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/45/66/c02fb5c8b708ac0f8e172f7111fe.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0018060.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1062,
+   "height": 1705,
+   "caption": "Melanie Klein smiling, Budapest, around 1910"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%2C%20Budapest%20circa%201910%20Wellcome%20L0018057.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein,_Budapest_circa_1910_Wellcome_L0018057.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/8e/d3/70df530dce4411b9d22c816901aa.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0018057.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1110,
+   "height": 1662,
+   "caption": "Melanie Klein seated in hat and coat before a bookcase, Budapest, around 1910"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Melanie%20Klein%20aged%20about%2030%2C%20by%20Mate%20Olga%20Wellcome%20L0016692.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Melanie_Klein_aged_about_30,_by_Mate_Olga_Wellcome_L0016692.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/44/46/054fb16b8574458fb1ff4c87dbf7.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0016692.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3680,
+   "height": 4952,
+   "caption": "Melanie Klein aged about 30, Budapest, photographed by Olga Máté"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%2C%20bust%20by%20B%20Sachsel%2C%201944%20Wellcome%20L0017906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein,_bust_by_B_Sachsel,_1944_Wellcome_L0017906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/9c/2e/d1575240aeeabfadb32a6d5fea35.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0017906.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2915,
+   "height": 3881,
+   "caption": "Melanie Klein, hand to chin, photographed by B. Sachsel, 1944"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1945",
+   "width": 2772,
+   "height": 3806,
+   "caption": "Melanie Klein outdoors, around 1945"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melanie%20Klein%201950s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Melanie_Klein_1950s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jane Brown",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1950",
+   "width": 3744,
+   "height": 4744,
+   "caption": "Melanie Klein in the 1950s"
   }
  ],
  "check": {

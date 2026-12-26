@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -409,7 +411,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -463,7 +467,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -513,7 +520,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -713,7 +723,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1665,7 +1677,116 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Edward%20Emslie%20%281848-1918%29%20-%20James%20Joseph%20Sylvester%20%281814%E2%80%931897%29%2C%20Mathematician%20-%20129%20-%20St%20John%27s%20College.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Edward_Emslie_(1848-1918)_-_James_Joseph_Sylvester_(1814%E2%80%931897),_Mathematician_-_129_-_St_John%27s_College.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Edward Emslie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1889",
+   "width": 920,
+   "height": 1200,
+   "caption": "ג'יימס ג'וזף סילבסטר, דיוקן מצויר של אלפרד אדוארד אמסלי, 1889"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Joseph%20Sylvester.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Joseph_Sylvester.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "from: http://en.wikipedia.org/wiki/Image:Untitled04.jpg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 287,
+   "height": 400,
+   "caption": "ג'יימס ג'וזף סילבסטר, צילום מן המאה התשע עשרה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Joseph%20Sylvester.%20Stipple%20engraving%20by%20G.%20J.%20Stodart%2C%20Wellcome%20V0005697.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Joseph_Sylvester._Stipple_engraving_by_G._J._Stodart,_Wellcome_V0005697.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/84/c5/9e080ddbef924df8916cc720e799.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0005697.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2322,
+   "height": 3388,
+   "caption": "ג'יימס ג'וזף סילבסטר, תחריט של ג'. ג'. סטודארט, 1889"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SylvesterInvariants.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SylvesterInvariants.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J.J. Sylvester",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2018-03-12",
+   "width": 608,
+   "height": 806,
+   "caption": "לוח תרשימים מאת סילבסטר, המשמשים ליצירת אינווריאנטים"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Cayley.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arthur_Cayley.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert Barraud (1845–1896)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1883",
+   "width": 892,
+   "height": 1352,
+   "caption": "ארתור קיילי, צילום של הרברט בארו, לפני 1883"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lowes%20Cato%20Dickinson%20%E2%80%93%20Arthur%20Cayley%20Sc.D.%2C%20F.R.S.%2C%20Sadlerian%20Professor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lowes_Cato_Dickinson_%E2%80%93_Arthur_Cayley_Sc.D.,_F.R.S.,_Sadlerian_Professor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lowes Cato Dickinson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1873",
+   "width": 726,
+   "height": 944,
+   "caption": "ארתור קיילי, דיוקן מצויר של לואס קאטו דיקינסון, 1873 עד 1874"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -144,7 +144,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -244,7 +246,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -301,7 +305,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -359,7 +365,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -744,7 +754,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1577,6 +1589,118 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Fritz%20Meyerhof.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Fritz_Meyerhof.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nobel Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1923",
+   "width": 280,
+   "height": 396,
+   "caption": "הביוכימאי אוטו מאיירהוף בשנת 1923"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postcard%20from%20Otto%20Meyerhof%20to%20Georg%20Bredig%2C%20November%201923%20-%20DPLA%20-%204803fc719038c754f1635bef2d985f3c%20%28page%202%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Postcard_from_Otto_Meyerhof_to_Georg_Bredig,_November_1923_-_DPLA_-_4803fc719038c754f1635bef2d985f3c_(page_2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Science History Institute as part of a cooperation project. The donation was facilitated by the Digital Public",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1923",
+   "width": 2376,
+   "height": 3570,
+   "caption": "גלויה של מאיירהוף מנובמבר 1923, תודה על ברכה לפרס נובל"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archibald%20Vivian%20Hill.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Archibald_Vivian_Hill.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer unknown. Subject (Hill) deceased. This photo is under copyright by The Nobel Foundation, which is based in Sweden. The photograph was likely publis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1922",
+   "width": 280,
+   "height": 396,
+   "caption": "הפיזיולוג ארצ׳יבלד ויויאן היל בשנת 1922"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf-Hoeber-Strasse%201-2%20Kiel%20Detail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf-Hoeber-Strasse_1-2_Kiel_Detail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Siegbert Brey",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-08-23",
+   "width": 3473,
+   "height": 2241,
+   "caption": "לוח זיכרון לאוטו מאיירהוף על בניין אוניברסיטה בקיל"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kieler%20Nobelpreistr%C3%A4ger%20%2806%29%20%2829498074543%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kieler_Nobelpreistr%C3%A4ger_(06)_(29498074543).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rüdiger Stehn from Kiel, Deutschland",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-09-27",
+   "width": 5184,
+   "height": 3456,
+   "caption": "פסל ראש של אוטו מאיירהוף בקיל, מעשה ידי יורג פליקט, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-05-23%20160833%20Stadttafel%20Otto%20Meyerhof.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2020-05-23_160833_Stadttafel_Otto_Meyerhof.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tim Rademacher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-23",
+   "width": 3666,
+   "height": 5495,
+   "caption": "לוח זיכרון עירוני לאוטו מאיירהוף"
   }
  ],
  "check": {

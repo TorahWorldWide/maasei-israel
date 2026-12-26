@@ -173,7 +173,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -588,7 +590,16 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m11",
+    "m12"
    ]
   },
   {
@@ -706,7 +717,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1619,6 +1633,229 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Damrosch%20Mannes%20%281899%E2%80%931964%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold_Damrosch_Mannes_(1899%E2%80%931964).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1926-05-01",
+   "width": 347,
+   "height": 533,
+   "caption": "ליאופולד מאנס, דיוקן מתוך כתב עת למוזיקה, מאי 1926"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chromogenic%20Figure%20US2113329A.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chromogenic_Figure_US2113329A.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leopold D Mannes, Jr Leopold Godowsky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1938-04-05",
+   "width": 1382,
+   "height": 518,
+   "caption": "איור מפטנט של מאנס וגודובסקי משנת 1938: שכבות הסרט הצבעוני"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Regular8mmKodachromeP3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Regular8mmKodachromeP3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wiley.andrew.r",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-07-16",
+   "width": 2626,
+   "height": 3502,
+   "caption": "רצועת סרט קודאכרום בגודל 8 מ״מ, מוארת מאחור"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodachrome%20126%2C%20processed%20by%20Kodak.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodachrome_126,_processed_by_Kodak.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mliu92",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2023",
+   "width": 3072,
+   "height": 4080,
+   "caption": "שקופית קודאכרום שפותחה בקודאק בספטמבר 1974"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Film%20Box.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Film_Box.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kodak made box",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2009-11-28",
+   "width": 1069,
+   "height": 802,
+   "caption": "קופסה ישנה של סרט צילום קולנועי קודאכרום של קודאק"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodachrome%20II%20-%20Film%20for%20colour%20slides.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodachrome_II_-_Film_for_colour_slides.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dnalor 01",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2013-09-03",
+   "width": 1976,
+   "height": 3032,
+   "caption": "גליל סרט קודאכרום 2 לשקופיות צבעוניות"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodachrome%20K135%2020%20Color%20Reversal%20Film%20Expired%20in%201961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodachrome_K135_20_Color_Reversal_Film_Expired_in_1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thistle33",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-11-19",
+   "width": 2948,
+   "height": 2948,
+   "caption": "סרט קודאכרום לשקופיות שתוקפו פג בספטמבר 1961"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20Kodachrome%2040%2C%20Type%20A%2C%20set%20-%20Super%208%20film%2C%20cartridge%2C%20original%20box.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodak_Kodachrome_40,_Type_A,_set_-_Super_8_film,_cartridge,_original_box.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dnalor 01",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2015-08-31",
+   "width": 5547,
+   "height": 3618,
+   "caption": "ערכת קודאכרום 40 לסרט סופר 8: מחסנית וקופסה מקורית"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodachrome%2064.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodachrome_64.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mailbox",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1824,
+   "height": 1216,
+   "caption": "גליל וקופסה של סרט קודאכרום 64"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Standardmagazin%20Kodachrome.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Standardmagazin_Kodachrome.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harke",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2009-04-12",
+   "width": 2530,
+   "height": 3373,
+   "caption": "מגש ובו 50 שקופיות קודאכרום"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%20%2C%20Kodachrome%20by%20Chalmers%20Butterfield%20edit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:London_,_Kodachrome_by_Chalmers_Butterfield_edit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chalmers Butterfield",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "1949",
+   "width": 3500,
+   "height": 2409,
+   "caption": "שדרת שפטסברי בלונדון בשנת 1949, צילום על סרט קודאכרום"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kodachrome%20Postversandtasche.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kodachrome_Postversandtasche.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dnalor 01",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2015-08-31",
+   "width": 5870,
+   "height": 4875,
+   "caption": "מעטפת דואר לשליחת סרט קודאכרום לפיתוח"
   }
  ],
  "check": {

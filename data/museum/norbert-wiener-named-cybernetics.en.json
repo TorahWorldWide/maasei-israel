@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -274,7 +276,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -316,7 +323,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -507,7 +516,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -588,7 +599,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -663,7 +676,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +734,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1590,7 +1608,189 @@
    "kind": "news"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Norbert%20Wiener.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Norbert_Wiener.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Garry Olsh",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-05-15",
+   "width": 360,
+   "height": 450,
+   "caption": "Norbert Wiener, 1963"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Medal%20of%20Science%20ceremony%20at%20the%20White%20House%20for%20recipients.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Medal_of_Science_ceremony_at_the_White_House_for_recipients.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marion S. Trikosko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1964-01-13",
+   "width": 3738,
+   "height": 2321,
+   "caption": "Norbert Wiener (left) with fellow National Medal of Science recipients, White House, 1964"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Norbert%20Wiener.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Norbert_Wiener.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "M.I.T. archives",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964-02-06",
+   "width": 1024,
+   "height": 625,
+   "caption": "Norbert Wiener standing at a blackboard covered with formulas"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Norbert%20Wiener%2C%20Cybernetics.%201958.%20First%20Russian%20edition.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Norbert_Wiener,_Cybernetics._1958._First_Russian_edition.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1958",
+   "width": 500,
+   "height": 785,
+   "caption": "First Russian edition of Norbert Wiener's book Cybernetics, 1958"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gonzalo%20showing%20El%20Ajedrecista%20to%20Norbert%20Wiener.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gonzalo_showing_El_Ajedrecista_to_Norbert_Wiener.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1232,
+   "height": 1015,
+   "caption": "Gonzalo showing the chess machine El Ajedrecista to Norbert Wiener"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener%20Zurich1932.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Zurich1932.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johannes Meiner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1932",
+   "width": 209,
+   "height": 437,
+   "caption": "Norbert and Margaret Wiener at the International Congress of Mathematicians, Zurich, 1932"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Norbert%20wiener.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Norbert_wiener.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "width": 289,
+   "height": 400,
+   "caption": "Norbert Wiener, American mathematician"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arturo%20Rosenblueth.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arturo_Rosenblueth.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 463,
+   "height": 439,
+   "caption": "Mexican researcher Arturo Rosenblueth, around the 1940s"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MIT%20Building%2010%20and%20the%20Great%20Dome%2C%20Cambridge%20MA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MIT_Building_10_and_the_Great_Dome,_Cambridge_MA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Phelan",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-06-18",
+   "width": 2816,
+   "height": 2112,
+   "caption": "MIT Building 10 and the Great Dome, Cambridge, Massachusetts, 2011"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20of%20Moldova%20148.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Moldova_148.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Post of Moldova",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2000",
+   "width": 350,
+   "height": 412,
+   "caption": "Stamp of Moldova from 2000 showing Norbert Wiener"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

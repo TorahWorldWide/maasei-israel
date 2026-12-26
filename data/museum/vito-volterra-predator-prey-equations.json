@@ -188,7 +188,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -257,7 +259,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -336,7 +339,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -440,7 +445,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -1623,6 +1630,80 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vito%20Volterra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vito_Volterra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 256,
+   "height": 326,
+   "caption": "ויטו וולטרה, דיוקן מסביבות 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monsieur%20Vito%20Volterra%20avec%20son%20%C3%A9pouse%20-%20A19209.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monsieur_Vito_Volterra_avec_son_%C3%A9pouse_-_A19209.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chevalier Georges",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1919",
+   "width": 1519,
+   "height": 2048,
+   "caption": "ויטו וולטרה ורעייתו באחוזת אלבר קאהן בבולון, צרפת, 21 בדצמבר 1919"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vito%20Volterra2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vito_Volterra2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 257,
+   "height": 326,
+   "caption": "ויטו וולטרה הצעיר, דיוקן מסביבות 1890"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lotka-Volterra%20analytical%20solution.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lotka-Volterra_analytical_solution.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ami-de-la-Terre",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-14",
+   "width": 913,
+   "height": 685,
+   "caption": "גרף של פתרון מודל הטורף והנטרף של לוטקה וולטרה: שתי האוכלוסיות עולות ויורדות"
   }
  ],
  "check": {

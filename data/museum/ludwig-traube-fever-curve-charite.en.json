@@ -1,0 +1,1666 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "ludwig-traube-fever-curve-charite",
+ "deed": "הרופא היהודי לודוויג טראובה הנהיג מדידת חום סדירה בבית החולים, במדידה בבית השחי ובעקומת חום, ועסק בניסויים ברפואה.",
+ "canonical_type": "idea-that-changed",
+ "year": "1850",
+ "title": "Ludwig Traube, a Physician at Berlin's Charité, Introduced Regular Temperature Taking and the Fever Curve",
+ "trailer": [
+  {
+   "text": "The Jewish physician Ludwig Traube introduced regular temperature taking in the hospital, and presented the readings as a graph, the fever curve.",
+   "claims": [
+    "c4",
+    "c32",
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "text": "According to one medical website, he introduced the routine measurement together with another physician of the Charité hospital in Berlin, Felix von Bärensprung.",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "text": "The way into university teaching was opened to him, as an openly Jewish man, by the law of 23 July 1847.",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "text": "After he qualified to teach, misgivings over religion delayed his appointment as full professor for years.",
+   "claims": [
+    "c23",
+    "c59"
+   ]
+  },
+  {
+   "text": "His bronze bust, which stood in the garden of the Charité, was melted down.",
+   "claims": [
+    "c71"
+   ]
+  },
+  {
+   "text": "A volume of his papers opens with a 17-year-old baker's apprentice, whose temperature is recorded there in words.",
+   "claims": [
+    "c26",
+    "c27"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "Who",
+   "value": "Ludwig Traube, physician, 1818 to 1876",
+   "claims": [
+    "c1",
+    "c67"
+   ]
+  },
+  {
+   "label": "The act",
+   "value": "Taking the temperature in the armpit and showing the readings as a fever curve",
+   "claims": [
+    "c33",
+    "c34"
+   ]
+  },
+  {
+   "label": "Partner",
+   "value": "Felix von Bärensprung, 1850, according to a medical website",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "label": "Place",
+   "value": "Charité hospital, Berlin",
+   "claims": [
+    "c77"
+   ]
+  },
+  {
+   "label": "Journal",
+   "value": "Founded in 1846 with Benno Reinhardt and Rudolf Virchow",
+   "claims": [
+    "c18"
+   ]
+  },
+  {
+   "label": "Burial",
+   "value": "Jewish cemetery on Schönhauser Allee, Berlin",
+   "claims": [
+    "c68",
+    "c69"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "The Wine Merchant's Son",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Ludwig Traube was born in 1818 in Ratibor in Prussian Silesia, now in Poland.",
+      "claims": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "His father, Wilhelm, was a wholesale wine merchant.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "The Neue Deutsche Biographie describes Traube as an openly professing Jew.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "The newspaper Jüdische Allgemeine wrote that he always remained faithful to Judaism.",
+      "claims": [
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1835 he studied medicine at the University of Breslau, where his teachers included Purkinje in physiology and Otto in anatomy.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "In 1837 he moved to Berlin and studied under Johannes Müller and others.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "In his student years he became friends with his fellow students Robert Remak and Arnold Mendelssohn.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "In 1840 he received his medical degree with a dissertation on physiology and pathology.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "In Vienna he learned the methods of physical examination under Skoda and Rokitansky.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "Reading the French and Trying It Themselves",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1842 Traube established himself as a physician in Berlin.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "Purely practical work did not appeal to him much.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "He gave teaching and demonstration courses, with exercises in listening to the body and tapping it.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "Johann Lukas Schönlein and Moritz Romberg supported him.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He belonged to a circle that read the newest French publications on physiology and worked through them in experiments of its own.",
+      "claims": [
+       "c14",
+       "c15"
+      ]
+     },
+     {
+      "text": "The circle included Arnold Mendelssohn, Joseph Meyer, Hugo Rühle and Rudolf Virchow.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Traube carried out experiments on animals, and studied especially what happens to the lung tissue after the vagus nerves are cut.",
+      "claims": [
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "text": "In 1846 he founded a journal together with Benno Reinhardt and Rudolf Virchow, called \"Contributions to Experimental Pathology\".",
+      "claims": [
+       "c18",
+       "c19"
+      ]
+     },
+     {
+      "text": "Traube also edited it with his two partners.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "The Law of 23 July 1847",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Encyclopaedia Judaica describes the universities of Germany and Austria as open for admission.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "The inner doors to academic recognition, it says, remained partially closed during the first half of the century.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "At best, a Jew could hope to become a privatdocent or a titular professor.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Neue Deutsche Biographie, the law of 23 July 1847 made it possible for Traube, as an openly professing Jew, to enter university teaching.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "In 1848 he completed his habilitation, the qualification for academic teaching.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "In the same year he became a privatdocent at the University of Berlin.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "He was the first civilian assistant employed at Schönlein's clinic at the Charité.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "The Baker's Apprentice",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "On 1 October 1849 a 17-year-old baker's apprentice was admitted to the Charité.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "He had a weak constitution, but said that he had always been quite healthy until eight days before.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "The entry for 15 October says that the night was fairly quiet.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "The pulse was 100, the skin was dry, and the intense redness of the face had subsided.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "The temperature is given there in words: \"very elevated\".",
+      "claims": [
+       "c27"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The case report was printed in 1850 in the first volume of the Charité's annals.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "In the second volume of Traube's collected papers, from 1871, it is the first case.",
+      "claims": [
+       "c26",
+       "c28"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "The Readings Become a Line",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Anton de Haen found that temperature was a valuable indication of the progress of an illness.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "His contemporaries were unimpressed, and the thermometer did not come into wide use.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "The army surgeon George Zimmermann began to make very numerous observations on temperature.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1850, according to the medical website Life in the Fast Lane, Traube introduced temperature measurement as a routine examination together with Felix von Bärensprung.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "Bärensprung was head of the department of syphilitic diseases at the Charité.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "The newspaper Jüdische Allgemeine also wrote that Traube introduced regular fever measurement in the hospital.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "Traube introduced measurement in the armpit, and presented the measured values as a graph, the fever curve.",
+      "claims": [
+       "c33",
+       "c34"
+      ]
+     },
+     {
+      "text": "The same medical website dates the first graph of the course of a fever to 1852, and credits it to Traube.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "The pulse and the breathing rate were recorded in it at the same time.",
+      "claims": [
+       "c31"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The first curves of fever, pulse and breathing rate entered the documentation of illnesses in hospitals, writes the archive of the German Cardiac Society.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "The Neue Deutsche Biographie writes that the armpit method and the curve founded clinical thermometry.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Traube studied the effect of digitalis on body temperature in feverish illnesses.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "That study carries an appendix on taking the temperature of sick people.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "He also wrote on the effect of bloodletting on body temperature, and on the course of fever in acute illnesses.",
+      "claims": [
+       "c39",
+       "c40"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "Wunderlich's Thermometer",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "From about 1851 Carl Wunderlich took his patients' temperatures at least twice a day, and up to six times a day when a patient had a fever.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "His thermometer, of the older style, was a foot long, and one reading took 20 minutes.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "According to Life in the Fast Lane, he obtained over a million armpit readings from 25,000 patients.",
+      "claims": [
+       "c43"
+      ]
+     },
+     {
+      "text": "A book chapter on the history of the thermometer speaks of some 100,000 observations.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1868 Wunderlich published the early definitive work on the clinical utility of body temperature.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "Life in the Fast Lane writes that before his time clinical thermometry had been used sparingly.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "Through his work, according to the same site, fever would be recognized as a clinical sign rather than a disease.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "A portable six-inch model of thermometer cut the reading to five minutes, and its design in 1866 is credited to Thomas Clifford Allbutt.",
+      "claims": [
+       "c48",
+       "c-fix-8"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "Starting from the Patient",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1853 Traube was appointed head physician, and his department became independent and was enlarged in 1856.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "In 1857 he was appointed associate professor in the medical faculty.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "The archive of the German Cardiac Society states that he was the first Jewish director at the Charité.",
+      "claims": [
+       "c51"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "His lectures always set out from the clinical case presented, and kept to it alone.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "He taught students from all over the world to listen to patients' bodies and tap them.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "The older Allgemeine Deutsche Biographie wrote that he was heart and soul an academic teacher of the young.",
+      "claims": [
+       "c54"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In his small laboratory the pathologist Julius Cohnheim learned his scientific craft, and Ernst Leyden was also his student.",
+      "claims": [
+       "c55",
+       "c56"
+      ]
+     },
+     {
+      "text": "With his brother Moritz and his student Hermann Senator, Traube pursued physiological and chemical research.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "The Chair That Was Slow to Come",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Traube did not accept calls to Heidelberg in 1857, Breslau in 1860 and Zurich in 1865.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "According to the Allgemeine Deutsche Biographie, his full professorship dragged on until 1872 because of misgivings over religion.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "The newspaper Jüdische Allgemeine also counts 24 years from the habilitation in 1848 to the appointment.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "According to the Neue Deutsche Biographie, Berlin's medical faculty had no other full professor of the Jewish faith until the end of the German Empire.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He received the title of Geheimer Medicinalrath, privy medical councillor.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "In 1875 Leiden University awarded him an honorary doctorate.",
+      "claims": [
+       "c63"
+      ]
+     },
+     {
+      "text": "He also wrote on the connection between heart disease and kidney disease.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "As of 2009, numerous terms in heart medicine bore his name.",
+      "claims": [
+       "c65"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "The Bust in the Garden",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In his last years Traube was often ill.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "He died on 11 April 1876.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "He was buried in the Jewish cemetery on Schönhauser Allee in Berlin.",
+      "claims": [
+       "c68",
+       "c69"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1878 a monument to his memory was erected in the second court of the Charité.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "A bronze bust of him, made by M. Wolff in 1895, stood in the garden of the Charité.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "In 1940 the bust was taken down, and it was later melted down, probably in 1942, according to the archive of the German Cardiac Society.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "Only a single photograph of it survives, according to the same archive.",
+      "claims": [
+       "c-fix-7"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The Neue Deutsche Biographie writes that Traube is regarded as the founder of experimental pathology.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "The archive of the German Cardiac Society names him as a co-founder of the field, together with Rudolf Virchow.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "In 2009 the newspaper Jüdische Allgemeine wrote that in the 19th century Traube was more famous than his friend Virchow, and that today only a few know of him.",
+      "claims": [
+       "c75",
+       "c76"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "On which day in January 1818 was Traube born?",
+   "versions": [
+    {
+     "says": "The Jewish Encyclopedia: 18 January 1818.",
+     "claims": [
+      "c1"
+     ]
+    },
+    {
+     "says": "The Max Planck Institute's Virtual Laboratory and the Neue Deutsche Biographie: 12 January 1818.",
+     "claims": [
+      "c-fix-1",
+      "c-fix-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "What opened the way into university teaching for Traube?",
+   "versions": [
+    {
+     "says": "The Neue Deutsche Biographie: the law of 23 July 1847.",
+     "claims": [
+      "c4"
+     ]
+    },
+    {
+     "says": "The Allgemeine Deutsche Biographie and the newspaper Jüdische Allgemeine: the revolution of 1848.",
+     "claims": [
+      "c-fix-3",
+      "c78",
+      "c79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "When did he become Schönlein's assistant at the Charité?",
+   "versions": [
+    {
+     "says": "The Jewish Encyclopedia: 1848.",
+     "claims": [
+      "c24"
+     ]
+    },
+    {
+     "says": "The archive of the German Cardiac Society: 1849.",
+     "claims": [
+      "c77"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "When was he made full professor?",
+   "versions": [
+    {
+     "says": "The Allgemeine Deutsche Biographie: 1872.",
+     "claims": [
+      "c59"
+     ]
+    },
+    {
+     "says": "The Neue Deutsche Biographie: at the University of Berlin only in 1874, and at the military medical academy since 1862.",
+     "claims": [
+      "c-fix-4"
+     ]
+    },
+    {
+     "says": "The archive of the German Cardiac Society: 1862.",
+     "claims": [
+      "c-fix-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "When did he receive the title of privy medical councillor?",
+   "versions": [
+    {
+     "says": "The Allgemeine Deutsche Biographie: 1866.",
+     "claims": [
+      "c62"
+     ]
+    },
+    {
+     "says": "The Neue Deutsche Biographie, on the same page: 1865.",
+     "claims": [
+      "c-fix-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "When was the bronze bust melted down?",
+   "versions": [
+    {
+     "says": "The Neue Deutsche Biographie: 1940.",
+     "claims": [
+      "c71"
+     ]
+    },
+    {
+     "says": "The archive of the German Cardiac Society: probably 1942.",
+     "claims": [
+      "c72"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "We did not find who the patient in the 1852 fever graph was, or what the graph looked like.",
+   "claims": [
+    "c31"
+   ]
+  },
+  {
+   "text": "We did not find who took the temperature readings Traube introduced, or how many times a day.",
+   "claims": [
+    "c32"
+   ]
+  },
+  {
+   "text": "We did not find whether the 1878 monument and the 1895 bust are two separate things.",
+   "claims": [
+    "c70",
+    "c71"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "טראובה נולד ברטיבור שבשלזיה הפרוסית, לפי מקור זה ב-18 בינואר 1818.",
+   "source": "src1",
+   "quote": "born at Ratibor, Prussian Silesia, Jan. 18, 1818",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "רטיבור נמצאת היום בפולין.",
+   "source": "src2",
+   "quote": "Born 18 January, 1818 in Ratibor (Silesia), now Poland",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו וילהלם היה סוחר יין סיטונאי.",
+   "source": "src3",
+   "quote": "Sohn des Großweinhändlers Wilhelm T.",
+   "locator": "ADB, opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "החוק מ-23 ביולי 1847 אפשר לטראובה, כיהודי מוצהר, להגיע להוראה אקדמית.",
+   "source": "src3",
+   "quote": "Das Gesetz vom 23. 7. 1847 ermöglichte ihm als bekennendem Juden den Weg ins akademische Lehramt",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "טראובה נשאר תמיד נאמן ליהדות.",
+   "source": "src4",
+   "quote": "Trotz dieser Nachteile blieb er dem Judentum immer treu.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "לימודי הרפואה בברסלאו ב-1835 והמעבר לברלין ב-1837.",
+   "source": "src5",
+   "quote": "1835 studies of medicine under Purkyne (physiology), Otto (anatomy) and others at the University of Breslau; 1837 move to Berlin and studies under Johannes Müller and others;",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "החברות עם רוברט רמאק וארנולד מנדלסון.",
+   "source": "src6",
+   "quote": "freundete sich mit seinen Kommilitonen Robert Remak (1815-1865), Arnold Mendelssohn (1817-1854)",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "התואר ברפואה ב-1840 ועבודת הדוקטור.",
+   "source": "src5",
+   "quote": "1840 medical degree with a dissertation entitled Specimina nonnulla physiologica et pathologica",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "הלימוד אצל שקודה ורוקיטנסקי.",
+   "source": "src3",
+   "quote": "wo er sich unter Skoda und Rokitansky in der Handhabung der physikalischen Untersuchungsmethoden",
+   "locator": "ADB, studies",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "טראובה התיישב כרופא בברלין ב-1842.",
+   "source": "src1",
+   "quote": "he established himself as a physician in the city of Berlin in 1842",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "העבודה המעשית בלבד לא משכה אותו.",
+   "source": "src3",
+   "quote": "Doch sagte ihm die rein praktische Thätigkeit wenig zu",
+   "locator": "ADB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "קורסי ההוראה וההדגמה עם תרגול האזנה והקשה.",
+   "source": "src3",
+   "quote": "Lehr- und Demonstrationscurse mit Auscultations- und Percussionsübungen",
+   "locator": "ADB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "תמיכתם של שנליין ורומברג.",
+   "source": "src3",
+   "quote": "Von Johann Lukas Schönlein (1793–1864) und Moritz Romberg (1795–1873) unterstützt",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "קריאת הפרסומים הצרפתיים וחזרה עליהם בניסויים.",
+   "source": "src3",
+   "quote": "die neuesten franz. Veröffentlichungen zur Physiologie zu lesen und in eigenen Experimenten nachzuvollziehen",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "שמות חברי החוג.",
+   "source": "src3",
+   "quote": "Arnold Mendelssohn, Paul, Joseph Meyer, Hugo Rühle, Rudolf Virchow",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הניסויים בבעלי חיים וחיתוך עצב הוואגוס.",
+   "source": "src1",
+   "quote": "experiments on animals, especially in regard to affections of the lungs through cutting of the nervus vagus",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "חקר השינויים ברקמת הריאה.",
+   "source": "src3",
+   "quote": "welche das Lungenparenchym nach Durchschneidung der Nervi vagi erleidet",
+   "locator": "ADB, works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "ייסוד כתב העת ב-1846 עם ריינהרדט ווירכו.",
+   "source": "src3",
+   "quote": "1846 gründete T. mit Benno Reinhardt (1819–52) und Virchow die Zeitschrift",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "שמו של כתב העת.",
+   "source": "src3",
+   "quote": "Benno Reinhardt (1819–52) und Virchow die Zeitschrift „Beiträge zur experimentellen Pathologie“",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "טראובה היה ממייסדי כתב העת ומעורכיו.",
+   "source": "src5",
+   "quote": "co-founder and co-editor of Beiträge zur experimentellen Pathologie with Reinhardt and Virchow",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "הדלתות הפנימיות להכרה אקדמית נשארו סגורות בחלקן במחצית הראשונה של המאה.",
+   "source": "src7",
+   "quote": "In Austria and Germany, this involvement did not, however, come about suddenly. Although the gates of the universities were open for admission, the inner doors to academic recognition remained partially closed during the first half of the century.",
+   "locator": "medicine",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "יהודי יכול היה לקוות לכל היותר למשרת פריבטדוצנט או לפרופסור בתואר בלבד.",
+   "source": "src7",
+   "quote": "At best, a Jew could hope to become a privatdocent or a \"titular\" professor.",
+   "locator": "medicine, Germany",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "ההסמכה להוראה אקדמית ב-1848.",
+   "source": "src3",
+   "quote": "er habilitierte sich 1848.",
+   "locator": "NDB, life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "פריבטדוצנט באוניברסיטת ברלין ב-1848, ולפי מקור זה גם עוזרו של שנליין.",
+   "source": "src1",
+   "quote": "Traube became privat-docent at Berlin University and assistant to Schoenlein at the Charité Hospital in 1848",
+   "locator": "career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "העוזר האזרחי הראשון בקליניקה של שנליין.",
+   "source": "src3",
+   "quote": "erhielt er als der erste Civilassistent Anstellung an der Klinik der Kgl. Charité unter Schönlein",
+   "locator": "ADB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "שוליית האופים בן ה-17 שהתקבל ב-1 באוקטובר 1849.",
+   "source": "src8",
+   "quote": "Bäckerlehrling, 17 Jahr alt, wurde am 1. October 1849 in die Charite aufgenommen. Obgleich von schwacher Constitution, will Patient doch immer ganz gesund gewesen sein, bis vor 8 Tagen,",
+   "locator": "Case I, p. 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "הרישום מ-15 באוקטובר, והחום במילים.",
+   "source": "src8",
+   "quote": "Den 15. October: Nachts ziemlich ruhig. Puls 100; Temperatur sehr erhöht; die intensive Gesichtsröthe hat nachgelassen; Haut trocken; Urin gelbroth, trübe;",
+   "locator": "Case I, p. 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "תיאור המקרה הודפס תחילה בכתב העת של השאריטה ב-1850.",
+   "source": "src8",
+   "quote": "Abgedruckt aus den Charite-Annalen, Jahrgang I., 1850, p. 245.",
+   "locator": "note to a reprinted article",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "דה האן מצא שחום הגוף הוא סימן להתקדמות המחלה.",
+   "source": "src9",
+   "quote": "De Haen found that temperature was a valuable indication of the progress of an illness. However, his contemporaries were unimpressed with the findings, and the thermometer would remain to be not widely used.",
+   "locator": "predecessors",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "התצפיות הרבות של צימרמן.",
+   "source": "src10",
+   "quote": "George Zimmermann, an army surgeon at Hamm, began to make very numerous observations on temperature.",
+   "locator": "chapter II, history, section 8, p. 32",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "מדידת החום השגרתית ב-1850 עם ברנשפרונג, והגרף מ-1852.",
+   "source": "src2",
+   "quote": "In 1850, Traube introduced measurement of temperature as a routine clinical examination method along with Friedrich Wilhelm Felix von Bärensprung (1822-1864), head of the department of syphilitic diseases at the Charité. In 1852 Traube produced the first graphic presentation of a fever course with simultaneous recording of pulse and respiratory frequency.",
+   "locator": "key attribution",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "טראובה הנהיג מדידת חום סדירה בבית החולים.",
+   "source": "src4",
+   "quote": "So führte er die regelmäßige Fiebermessung im Krankenhaus ein",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "טראובה הנהיג מדידה בבית השחי והצגה גרפית.",
+   "source": "src3",
+   "quote": "Die von T. eingeführte axilläre Meßmethode und graphische Darstellung der Meßwerte",
+   "locator": "NDB, achievement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "הגרף הוא עקומת החום.",
+   "source": "src3",
+   "quote": "graphische Darstellung der Meßwerte (Fieberkurve)",
+   "locator": "NDB, achievement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "עקומות החום, הדופק והנשימה נכנסו לתיעוד המחלות.",
+   "source": "src6",
+   "quote": "Die ersten Fieber-Puls-Atemfrequenzkurven von Patienten gingen in die Dokumentation von Erkrankungen in Kliniken ein.",
+   "locator": "achievements",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "השיטה והעקומה ייסדו את מדידת החום הקלינית, לפי המילון.",
+   "source": "src3",
+   "quote": "Die von T. eingeführte axilläre Meßmethode und graphische Darstellung der Meßwerte (Fieberkurve) begründeten die klinische Thermometrie.",
+   "locator": "NDB, achievement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "המחקר על הדיגיטליס וחום הגוף.",
+   "source": "src3",
+   "quote": "Ueber d. Wirkungen der Digitalis, insbes. über d. Einfluß derselben auf d. Körpertemperatur in fieberhaften Krankheiten",
+   "locator": "NDB, works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "הנספח על מדידות חום אצל חולים.",
+   "source": "src8",
+   "quote": "mit einem Anhang über Temperatur-Messungen bei Kranken",
+   "locator": "table of contents, article VII, p. 97",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "החיבור על הקזת דם וחום הגוף.",
+   "source": "src8",
+   "quote": "Vom Einfluss der Blutentziehungen auf die Körper - Temperatur in fieberhaften Krankheiten",
+   "locator": "table of contents",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "החיבור על מהלך החום במחלות חריפות.",
+   "source": "src8",
+   "quote": "XI. Ueber den Verlauf des Fiebers in acuten Krankheiten",
+   "locator": "table of contents, article XI",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "תדירות המדידות של וונדרליך.",
+   "source": "src11",
+   "quote": "Starting in about 1851, Wunderlich began to take patients' temperatures at least twice a day ... as many as four to six times a day, when a patient had a fever.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "המדחום הישן ומשך המדידה.",
+   "source": "src9",
+   "quote": "Utilizing the older style foot-long thermometer, which required 20 minutes to determine a patient’s temperature",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "מספר המדידות והמטופלים של וונדרליך.",
+   "source": "src9",
+   "quote": "Wunderlich obtained over a million axillary readings from 25,000 different patients",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "כ-100,000 תצפיות של וונדרליך והצגתן בגרפים.",
+   "source": "src12",
+   "quote": "After some 100,000 observations, Wunderlich showed that when the temperatures were plotted on charts",
+   "locator": "history of the thermometer",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "החיבור של וונדרליך מ-1868.",
+   "source": "src11",
+   "quote": "the early definitive work on the clinical utility of body temperature was published by Carl Wunderlich in 1868.",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "לפני וונדרליך השימוש במדידת חום היה מועט.",
+   "source": "src9",
+   "quote": "Clinical thermometry before Wunderlich’s time had sparingly been utilized and scientifically documented.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "החום הוכר כסימן ולא כמחלה.",
+   "source": "src9",
+   "quote": "Arguably, the greatest contribution to arise from the work is that fever would be recognized more appropriately as a clinical sign rather than a disease.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "המדחום הנייד קיצר את המדידה לחמש דקות.",
+   "source": "src11",
+   "quote": "a more portable six-inch model that took five minutes to get a reading",
+   "locator": "article body",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "המינוי לרופא מנהל ב-1853 והרחבת המחלקה ב-1856.",
+   "source": "src3",
+   "quote": "Mit der Ernennung 1853 zum Dirigierenden Arzt wurde die Abteilung verselbständigt und 1856 vergrößert.",
+   "locator": "NDB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "המינוי לפרופסור חבר ב-1857.",
+   "source": "src3",
+   "quote": "1857 wurde T. zum ao. Professor an die Med. Fakultät berufen",
+   "locator": "NDB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "המנהל היהודי הראשון בשאריטה, לפי הארכיון.",
+   "source": "src6",
+   "quote": "zugleich war er der erste jüdische Direktor an der Charité",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "ההרצאות יצאו מן המקרה שהוצג.",
+   "source": "src3",
+   "quote": "Stets gingen sie von dem vorgestellten klinischen Fall aus, hielten sich lediglich an diesen",
+   "locator": "ADB, teaching",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "הוראת סטודנטים מכל העולם.",
+   "source": "src4",
+   "quote": "und unterrichtete Studenten aus aller Welt im Abhorchen und Abklopfen von Patienten.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "טראובה היה מורה בלב ובנפש.",
+   "source": "src3",
+   "quote": "mit Leib und Seele akademischer Jugendlehrer war",
+   "locator": "ADB, character",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "קונהיים למד במעבדתו.",
+   "source": "src3",
+   "quote": "In seinem kleinen Labor erlernte u. a. der Pathologe Julius Cohnheim (1839–84) sein wissenschaftliches Handwerk.",
+   "locator": "NDB, students",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "ארנסט ליידן היה תלמידו.",
+   "source": "src3",
+   "quote": "Zu T.s Schülern zählt noch Ernst Leyden (1832–1910).",
+   "locator": "NDB, students",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "המחקר עם מוריץ טראובה והרמן סנאטור.",
+   "source": "src3",
+   "quote": "Gemeinsam mit seinem Bruder Moritz und seinem Schüler Hermann Senator (1834–1911) trieb T. die physiologisch-chemischen",
+   "locator": "NDB, achievement",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "ההצעות שדחה מהיידלברג, מברסלאו ומציריך.",
+   "source": "src3",
+   "quote": "Nicht angenommene Rufe nach Heidelberg (1857), Breslau (1860) und Zürich (1865)",
+   "locator": "NDB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הפרופסורה המלאה התעכבה עד 1872 בגלל הסתייגויות דתיות.",
+   "source": "src3",
+   "quote": "die lange vorher verdiente Ernennung zum ordentlichen Professor infolge confessioneller Bedenken sich bis 1872 hinzog",
+   "locator": "ADB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "24 שנים מן ההסמכה ועד הפרופסורה המלאה.",
+   "source": "src4",
+   "quote": "Er habilitierte 1848, wurde aber erst 24 Jahre später zum ordentlichen Professor berufen.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "הפרופסור מן המניין היחיד בן הדת היהודית עד סוף הקיסרות.",
+   "source": "src3",
+   "quote": "womit T. der einzige Ordinarius jüd. Glaubens an der Berliner Med. Fakultät bis zum Ende des Kaiserreichs blieb.",
+   "locator": "NDB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "התואר יועץ רפואי חשאי.",
+   "source": "src3",
+   "quote": "1866 erhielt er den Titel als Geheimer Medicinalrath",
+   "locator": "ADB, honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "תואר הכבוד מאוניברסיטת ליידן ב-1875.",
+   "source": "src6",
+   "quote": "1875 wurde Ludwig Traube die Ehrendoktorwürde der Universität Leiden verliehen.",
+   "locator": "honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "כתיבתו על מחלות לב וכליה.",
+   "source": "src3",
+   "quote": "Abhandlungen über Fieber, über die Wirkungen der Digitalis, über den Zusammenhang von Herz- und Nierenkrankheiten",
+   "locator": "ADB, works",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "מונחים ברפואת הלב נושאים את שמו.",
+   "source": "src4",
+   "quote": "Bis heute sind zahlreiche Fachbegriffe der Herzmedizin mit seinem Namen verbunden",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "מחלותיו בשנים האחרונות.",
+   "source": "src3",
+   "quote": "In den letzten Lebensjahren kränkelte T. viel",
+   "locator": "ADB, death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "מותו ב-11 באפריל 1876.",
+   "source": "src3",
+   "quote": "Sein Tod erfolgte am 11. April 1876",
+   "locator": "ADB, death",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "טראובה קבור בבית הקברות היהודי בשדרת שנהאוזר.",
+   "source": "src3",
+   "quote": "Jüdischer Friedhof Schönhauser Allee. (jüdisch)",
+   "locator": "NDB, header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "ארכיון האגודה הקרדיולוגית מאשר את הקבורה בבית הקברות היהודי בברלין.",
+   "source": "src6",
+   "quote": "ist auf dem Jüdischen Friedhof in Berlin, Schönhauser Allee begraben.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "האנדרטה מ-1878.",
+   "source": "src1",
+   "quote": "In 1878 a monument was erected to the memory of Traube in the second court of the Charité.",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "פסל הברונזה מ-1895 והתכתו.",
+   "source": "src3",
+   "quote": "Bronzebüste v. M. Wolff, 1895 (Garten d. Charité, 1940 eingeschmolzen)",
+   "locator": "NDB, portraits",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "פירוק הפסל ב-1940 והתכתו, כנראה ב-1942.",
+   "source": "src6",
+   "quote": "wurde 1940 zunächst abgebaut und ist wohl 1942 eingeschmolzen worden.",
+   "locator": "monument",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "טראובה נחשב למייסד הפתולוגיה הניסויית.",
+   "source": "src3",
+   "quote": "T. gilt als Begründer der experimentellen Pathologie",
+   "locator": "NDB, assessment",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "טראובה נחשב לאחד ממייסדי הפתולוגיה הניסויית יחד עם וירכו.",
+   "source": "src6",
+   "quote": "gemeinsam mit Rudolf Virchow als Mitbegründer der experimentellen Pathologie",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "העיתון כותב שבמאה ה-19 היה מפורסם מווירכו.",
+   "source": "src4",
+   "quote": "Dabei war er als Begründer der experimentellen Pathologie im 19. Jahrhundert berühmter als sein Freund Virchow.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "העיתון כתב שמעטים מכירים אותו.",
+   "source": "src4",
+   "quote": "Ludwig (Louis) Traube hingegen ist nur wenigen bekannt.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "ארכיון האגודה הקרדיולוגית מתארך את משרת העוזר ל-1849.",
+   "source": "src6",
+   "quote": "wurde 1849 erster Zivilassistent von Johann Lukas Schönlein (1793–1865) an der Charité in Berlin.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "העיתון כותב שכיהודי נמנעה ממנו קריירה אקדמית.",
+   "source": "src4",
+   "quote": "Als Jude wurde ihm eine Hochschullaufbahn verwehrt",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "העיתון כותב שמהפכת 1848 פתחה לו את שערי האוניברסיטה.",
+   "source": "src4",
+   "quote": "erst die Revolution von 1848 eröffnete ihm die Pforten der Universität.",
+   "locator": "part on Traube",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי המעבדה הווירטואלית, טראובה נולד ב-12 בינואר 1818.",
+   "source": "src5",
+   "quote": "12.01.1818",
+   "locator": "header, birth date",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי המילון הביוגרפי הגרמני החדש, טראובה נולד ב-12 בינואר 1818 ברטיבור.",
+   "source": "src3",
+   "quote": "12.1.1818 Ratibor (Oberschlesien)",
+   "locator": "NDB, header",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "לפי המילון הביוגרפי הגרמני הישן, מהפכת 1848 אפשרה לטראובה, כיהודי, את ההסמכה להוראה.",
+   "source": "src3",
+   "quote": "Der Ausbruch der Revolution von 1848 ermöglichte T. als Juden die Habilitation als Privatdocent an der Berliner Universität",
+   "locator": "ADB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "פרופסור מן המניין באקדמיה הרפואית הצבאית מ-1862, ובאוניברסיטת ברלין רק ב-1874.",
+   "source": "src3",
+   "quote": "Obwohl seit 1862 o. Professor an der Militärärztlichen Akademie, erfolgte die Berufung zum o. Professor der Univ. Berlin erst 1874",
+   "locator": "NDB, career",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "לפי הארכיון, טראובה מונה לפרופסור חבר ב-1857 ולפרופסור מן המניין ב-1862.",
+   "source": "src6",
+   "quote": "wurde Traube 1857 außerordentlicher und schließlich 1862 ordentlicher Professor",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "לפי המילון הביוגרפי הגרמני החדש, התואר יועץ רפואי חשאי ניתן ב-1865.",
+   "source": "src3",
+   "quote": "Geh. Med.rat (1865)",
+   "locator": "NDB, honours",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "נשאר תצלום אחד בלבד של פסל הברונזה.",
+   "source": "src6",
+   "quote": "Es existiert heute nur ein einziges Foto der Bronzebüste.",
+   "locator": "monument",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "תכנון המדחום הקצר מיוחס לתומס קליפורד אולבוט, 1866.",
+   "source": "src11",
+   "quote": "The design of the thermometer, from an often foot-long model that took 20 minutes to get a reading ... to a more portable six-inch model that took five minutes to get a reading ... is credited to Thomas Clifford Allbutt in 1866",
+   "locator": "article body",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "Jewish Encyclopedia, Traube, Ludwig",
+   "url": "https://www.jewishencyclopedia.com/articles/14483-traube-ludwig.html",
+   "kind": "encyclopedia",
+   "date": "1906"
+  },
+  {
+   "id": "src2",
+   "label": "Life in the Fast Lane, medical website, Ludwig Traube",
+   "url": "https://litfl.com/ludwig-traube/",
+   "kind": "other"
+  },
+  {
+   "id": "src3",
+   "label": "Deutsche Biographie, Traube, Ludwig (Neue and Allgemeine Deutsche Biographie)",
+   "url": "https://www.deutsche-biographie.de/sfz18904.html",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src4",
+   "label": "Jüdische Allgemeine, Verfolgt und vergessen (Persecuted and Forgotten)",
+   "url": "https://www.juedische-allgemeine.de/allgemein/verfolgt-und-vergessen",
+   "kind": "news",
+   "date": "2009-01-22"
+  },
+  {
+   "id": "src5",
+   "label": "Max Planck Institute for the History of Science, Virtual Laboratory, Ludwig Traube",
+   "url": "https://vlp.mpiwg-berlin.mpg.de/references?id=per206",
+   "kind": "academic"
+  },
+  {
+   "id": "src6",
+   "label": "Historical Archive of the German Cardiac Society, Ludwig Traube",
+   "url": "https://historischesarchiv.dgk.org/files/2026/03/traube_2026_03_23.pdf",
+   "kind": "archive",
+   "date": "2026-03-23"
+  },
+  {
+   "id": "src7",
+   "label": "Encyclopaedia Judaica, Medicine",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/medicine",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src8",
+   "label": "August Hirschwald, Traube's Gesammelte Beiträge, volume 2, 1871",
+   "url": "https://archive.org/download/b28124637_0002/b28124637_0002.pdf",
+   "kind": "archive",
+   "date": "1871"
+  },
+  {
+   "id": "src9",
+   "label": "Life in the Fast Lane, medical website, Carl Wunderlich",
+   "url": "https://litfl.com/?p=196737",
+   "kind": "other"
+  },
+  {
+   "id": "src10",
+   "label": "C. A. Wunderlich, On the Temperature in Diseases, English edition, 1871",
+   "url": "https://archive.org/stream/ontemperaturein01wundgoog/ontemperaturein01wundgoog_djvu.txt",
+   "kind": "archive",
+   "date": "1871"
+  },
+  {
+   "id": "src11",
+   "label": "Healio, Thermometry and the role of fever in medicine",
+   "url": "https://www.healio.com/news/hematology-oncology/20120325/thermometry-and-the-role-of-fever-in-medicine",
+   "kind": "news",
+   "date": "2009-05-10"
+  },
+  {
+   "id": "src12",
+   "label": "PubMed Central, History of the Thermometer, book chapter",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7120475",
+   "kind": "academic",
+   "date": "2019-08-23"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 87,
+   "w1_fixed": 27
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 27,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "ludwig-traube-fever-curve-charite",
+  "lead_id": "L0415",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Das Gesetz vom 23. 7. 1847 ermöglichte ihm als bekennendem Juden den Weg ins akademische Lehramt",
+   "url": "https://www.deutsche-biographie.de/sfz18904.html"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

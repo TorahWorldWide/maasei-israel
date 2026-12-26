@@ -58,7 +58,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -161,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -437,7 +441,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -540,7 +546,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -1552,7 +1560,62 @@
    "date": "1922-01-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edgar%20Speyer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Edgar_Speyer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Orpen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1914",
+   "width": 1000,
+   "height": 1207,
+   "caption": "דיוקן סר אדגר שפייר מאת ויליאם אורפן, 1914"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Edgar%20%26%20Lady%20Leonora%20Speyer%20circa%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Edgar_%26_Lady_Leonora_Speyer_circa_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Walter Barnett",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 512,
+   "height": 742,
+   "caption": "סר אדגר שפייר ולידי לאונורה שפייר, בערך 1921"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%20Underground%20Electric%20Railways.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:London_Underground_Electric_Railways.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underground Electric Railway of London Company Limited. Designed by Mr W J Pawsey in 1907. The design was the winning entry in a competition, organized by the E",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1908",
+   "width": 640,
+   "height": 520,
+   "caption": "עיטור מכריכת מפת הכיס של הרכבות התחתיות החשמליות של לונדון, בערך 1908"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

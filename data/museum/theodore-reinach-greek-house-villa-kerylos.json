@@ -355,7 +355,20 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m18",
+    "m19",
+    "m20"
    ]
   },
   {
@@ -404,7 +417,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -485,7 +503,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -713,7 +734,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1643,6 +1666,385 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20K%C3%A9rylos.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_K%C3%A9rylos.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mullanasrudin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-12-04",
+   "width": 4118,
+   "height": 2224,
+   "caption": "וילה קרילוס על הצוק מול הים, במבט פנורמי"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Kerylos%20BW%202011-06-10%2011-56-07.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Kerylos_BW_2011-06-10_11-56-07.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-10",
+   "width": 3872,
+   "height": 2592,
+   "caption": "וילה קרילוס בבולייה סור מר, במבט מכף פרה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20K%C3%A9rylos%2C%20Beaulieu-sur-Mer%20P1030828.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_K%C3%A9rylos,_Beaulieu-sur-Mer_P1030828.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miniwark",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-02-26",
+   "width": 4000,
+   "height": 3000,
+   "caption": "וילה קרילוס בבולייה סור מר"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaulieu-BaieDesFourmisC-20071102.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beaulieu-BaieDesFourmisC-20071102.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Patrice Semeria",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2007-09-02",
+   "width": 1800,
+   "height": 1200,
+   "caption": "וילה קרילוס בבולייה סור מר"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Kerylos%20BW%202011-06-10%2011-55-14.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Kerylos_BW_2011-06-10_11-55-14.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-10",
+   "width": 3872,
+   "height": 2592,
+   "caption": "וילה קרילוס בבולייה סור מר, במבט מרחוק"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20Villa%20K%C3%A9rylos%2C%20Beaulieu-sur-Mer.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:01_Villa_K%C3%A9rylos,_Beaulieu-sur-Mer.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Waterborough",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-05-31",
+   "width": 4000,
+   "height": 3000,
+   "caption": "וילה קרילוס מעל הנמל של בולייה סור מר"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5764%20KER2063%20C%20Recoura.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:5764_KER2063_C_Recoura.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christophe Recoura",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 779,
+   "height": 519,
+   "caption": "הפטיו של וילה קרילוס"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1080383P%C3%A9ristyle2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1080383P%C3%A9ristyle2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Finoskov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-02",
+   "width": 2649,
+   "height": 2112,
+   "caption": "הפריסטיל של וילה קרילוס עם עמודים וציורי קיר"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20kerylos%20internal%20court.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_kerylos_internal_court.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abxbay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-06-24",
+   "width": 3000,
+   "height": 4000,
+   "caption": "החצר הפנימית של וילה קרילוס"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1080246P%C3%A9ristyle%20%26%20cadran%20solaire%20P.M..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1080246P%C3%A9ristyle_%26_cadran_solaire_P.M..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Finoskov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-02",
+   "width": 3072,
+   "height": 1728,
+   "caption": "גג הפריסטיל בווילה קרילוס, ושורות הרעפים מסתיימות בעיטורי דקלים"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20K%C3%A9rylos%20d%C3%A9tails%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_K%C3%A9rylos_d%C3%A9tails_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hélène Grenier",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-07",
+   "width": 2816,
+   "height": 2112,
+   "caption": "פסיפס רצפה בווילה קרילוס"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1080253mosa%C3%AFque%20du%20P%C3%A9ristyle.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1080253mosa%C3%AFque_du_P%C3%A9ristyle.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Finoskov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-02",
+   "width": 2636,
+   "height": 2112,
+   "caption": "פסיפס המעטר את הפריסטיל בווילה קרילוס"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20kerylos%20triklinos.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_kerylos_triklinos.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abxbay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-06-24",
+   "width": 4000,
+   "height": 3000,
+   "caption": "חדר האוכל, הטריקלינוס, בווילה קרילוס"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/07%20Villa%20K%C3%A9rylos%2C%20Beaulieu-sur-Mer.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:07_Villa_K%C3%A9rylos,_Beaulieu-sur-Mer.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Waterborough",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-05-31",
+   "width": 4000,
+   "height": 3000,
+   "caption": "אולם רהוט בווילה קרילוס"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1080323Andron%2Cvue%20sur%20le%20peristyle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1080323Andron,vue_sur_le_peristyle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Finoskov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-02",
+   "width": 2648,
+   "height": 2112,
+   "caption": "האנדרון, הסלון הגדול של וילה קרילוס, עם סורגי ברזל מול הפריסטיל"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/04%20Villa%20K%C3%A9rylos%2C%20Beaulieu-sur-Mer.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:04_Villa_K%C3%A9rylos,_Beaulieu-sur-Mer.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Waterborough",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-05-31",
+   "width": 4000,
+   "height": 3000,
+   "caption": "חדר בווילה קרילוס עם חלונות אל הים"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5756%20KER1013%20Culturespaces.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:5756_KER1013_Culturespaces.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "culturespaces/christophe Recoura",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-11-22",
+   "width": 1200,
+   "height": 800,
+   "caption": "מבט אל הים מתוך וילה קרילוס"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vu%20du%20toit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vu_du_toit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frankel06",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-30",
+   "width": 2954,
+   "height": 836,
+   "caption": "מבט מגג וילה קרילוס"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/925%20KER1017.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:925_KER1017.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christophe Recoura",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-11-22",
+   "width": 726,
+   "height": 484,
+   "caption": "הגן של וילה קרילוס"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Kerylos%2C%20Beaulieu-sur-Mer%2C%20Provence-Alpes-C%C3%B4te%20d%27Azur%2C%20France%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Kerylos,_Beaulieu-sur-Mer,_Provence-Alpes-C%C3%B4te_d%27Azur,_France_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "M.Strīķis",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 2816,
+   "height": 2112,
+   "caption": "הכניסה לווילה קרילוס"
   }
  ],
  "check": {

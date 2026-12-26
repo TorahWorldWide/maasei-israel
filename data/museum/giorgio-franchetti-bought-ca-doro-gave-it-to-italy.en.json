@@ -303,7 +303,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m8",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -375,7 +380,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -462,7 +472,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -503,7 +518,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s7",
@@ -651,7 +674,8 @@
     "m1",
     "m2",
     "m3",
-    "m4"
+    "m4",
+    "m18"
    ]
   }
  ],
@@ -1515,6 +1539,386 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20-%20a%20palace%20in%20Venice%2C%20located%20in%20the%20Cannaregio%20district.%20View%20from%20the%20Grand%20Canal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_-_a_palace_in_Venice,_located_in_the_Cannaregio_district._View_from_the_Grand_Canal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-15",
+   "width": 4496,
+   "height": 3000,
+   "caption": "The facade of the Ca' d'Oro on the Grand Canal in Venice"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27Oro%20dalle%20Pescherie%20%28da%20sud-est%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27Oro_dalle_Pescherie_(da_sud-est).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Congolandia.g",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-24",
+   "width": 5184,
+   "height": 3888,
+   "caption": "The Ca' d'Oro, home of the Galleria Giorgio Franchetti, seen from the fish market"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20-%20a%20palace%20in%20Venice%2C%20located%20in%20the%20Cannaregio%20district.%20View%20from%20the%20Grand%20Canal.%20Detail%20-floors.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_-_a_palace_in_Venice,_located_in_the_Cannaregio_district._View_from_the_Grand_Canal._Detail_-floors.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-15",
+   "width": 4496,
+   "height": 3000,
+   "caption": "Detail of the upper floors of the Ca' d'Oro facade, seen from the Grand Canal"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20-%20a%20palace%20in%20Venice%2C%20located%20in%20the%20Cannaregio%20district.%20View%20from%20the%20Grand%20Canal.%20Detail%20-ground%20floor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_-_a_palace_in_Venice,_located_in_the_Cannaregio_district._View_from_the_Grand_Canal._Detail_-ground_floor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-15",
+   "width": 4496,
+   "height": 3000,
+   "caption": "Ground floor arcade of the Ca' d'Oro facing the Grand Canal"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Detail%20-%20a%20Verona%20marble%20well%20from%201427.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Detail_-_a_Verona_marble_well_from_1427.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "A Verona marble well-head from 1427 on the ground floor of the Ca' d'Oro"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Detail%20-%20internal%20courtyard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Detail_-_internal_courtyard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-09-04",
+   "width": 3472,
+   "height": 3416,
+   "caption": "The inner courtyard of the Ca' d'Oro with its well-head and staircase"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Beautiful%20columns%2C%20mosaics%20and%20antique%20wooden%20ceiling.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Beautiful_columns,_mosaics_and_antique_wooden_ceiling.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "The ground-floor hall of the Ca' d'Oro with columns and a mosaic floor"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Detail%20-%20beautiful%20mosaics%20-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Detail_-_beautiful_mosaics_-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "Detail of the mosaic floor on the ground floor of the Ca' d'Oro"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20A%20beautiful%20mosaic.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._A_beautiful_mosaic.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "A mosaic floor on the ground floor of the Ca' d'Oro palace"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20The%20windows%20overlook%20the%20Grand%20Canal.%20Beautiful%20mosaics-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._The_windows_overlook_the_Grand_Canal._Beautiful_mosaics-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "Ground floor of the Ca' d'Oro, with windows on the Grand Canal and mosaic floor"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20The%20windows%20overlook%20the%20Grand%20Canal%20-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._The_windows_overlook_the_Grand_Canal_-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "View from the Ca' d'Oro ground floor through the arches to the Grand Canal"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Detail%20-%203%20with%20a%20gate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Detail_-_3_with_a_gate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 4496,
+   "height": 3000,
+   "caption": "A gate in the ground-floor courtyard of the Ca' d'Oro"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20%27d%27Oro%20Palace%20-%20ground%20floor.%20Detail%20-%20external%20stairs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_%27d%27Oro_Palace_-_ground_floor._Detail_-_external_stairs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tajchman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-19",
+   "width": 3000,
+   "height": 4496,
+   "caption": "External stairs in the courtyard of the Ca' d'Oro"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27oro%2C%20cappella%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27oro,_cappella_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-10",
+   "width": 2261,
+   "height": 3238,
+   "caption": "The chapel in the Ca' d'Oro"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%20d%20Oro%20soffitto%20a%20cassettoni%20Venezia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca_d_Oro_soffitto_a_cassettoni_Venezia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a message . This image is not in the publ",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2017-04-26",
+   "width": 5600,
+   "height": 4106,
+   "caption": "A carved and gilded coffered ceiling in the Galleria Franchetti, Ca' d'Oro"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27oro%2C%20portego%20del%20piano%20nobile%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27oro,_portego_del_piano_nobile_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-10",
+   "width": 2888,
+   "height": 2196,
+   "caption": "The portego of the piano nobile in the Ca' d'Oro"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CA%27%20D%27%20ORO.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CA%27_D%27_ORO.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FILLI76",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-09-14",
+   "width": 5529,
+   "height": 3686,
+   "caption": "The loggia of the Galleria Giorgio Franchetti in the Ca' d'Oro"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27oro%2C%20una%20sala%20al%20secondo%20piano%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27oro,_una_sala_al_secondo_piano_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-10",
+   "width": 3456,
+   "height": 2304,
+   "caption": "A room on the second floor of the Galleria Franchetti in the Ca' d'Oro"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27oro%2C%20una%20sala%20al%20secondo%20piano%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27oro,_una_sala_al_secondo_piano_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-10",
+   "width": 3456,
+   "height": 2304,
+   "caption": "Another room on the second floor of the Ca' d'Oro"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%27%20d%27oro%2C%20sala%20dedicata%20alla%20ceramica%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27oro,_sala_dedicata_alla_ceramica_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-10",
+   "width": 3456,
+   "height": 2304,
+   "caption": "The ceramics room of the Galleria Franchetti in the Ca' d'Oro"
   }
  ],
  "check": {

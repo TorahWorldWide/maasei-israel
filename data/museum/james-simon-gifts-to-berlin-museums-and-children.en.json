@@ -153,7 +153,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -341,7 +344,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5"
    ]
   },
   {
@@ -417,7 +421,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -507,7 +513,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -678,7 +686,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1652,6 +1663,136 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Simon.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Simon.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 1183,
+   "height": 1546,
+   "caption": "James Simon, portrait from around 1910."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nofretete%20Neues%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philip Pikart",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-11-08",
+   "width": 1282,
+   "height": 1877,
+   "caption": "The bust of Nefertiti in the Neues Museum, Berlin, 2009."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Haus%20James%20Simon%2C%20Arbeitszimmer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Haus_James_Simon,_Arbeitszimmer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 2046,
+   "height": 1440,
+   "caption": "The study in James Simon's house, hung with artworks, around 1900."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Reine%20Nefertiti%20%28Mus%C3%A9e%20%C3%A9gyptien%2C%20Berlin%29%20%2811782160603%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Reine_Nefertiti_(Mus%C3%A9e_%C3%A9gyptien,_Berlin)_(11782160603).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014-01-05",
+   "width": 533,
+   "height": 800,
+   "caption": "Profile of the Nefertiti bust, a workshop model from Thutmose's studio at Amarna."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Reine%20Nefertiti%20%28Neues%20Museum%2C%20Berlin%29%20%2837150660110%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Reine_Nefertiti_(Neues_Museum,_Berlin)_(37150660110).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-08-25",
+   "width": 1608,
+   "height": 2412,
+   "caption": "The Nefertiti bust seen from the front in the Neues Museum, Berlin, 2017."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nofretete%20Neues%20Museum%20Place.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum_Place.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Xenon 77 assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1000,
+   "height": 665,
+   "caption": "The room in the Neues Museum, Berlin, where the Nefertiti bust is displayed."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Simon-Mutter%20Erde%20fec.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Simon-Mutter_Erde_fec.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mutter Erde",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-05-29",
+   "width": 853,
+   "height": 1200,
+   "caption": "James Simon's gravestone in the Jewish cemetery on Schönhauser Allee, Berlin."
   }
  ],
  "check": {

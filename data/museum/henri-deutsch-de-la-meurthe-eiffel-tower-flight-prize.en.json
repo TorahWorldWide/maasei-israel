@@ -162,7 +162,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -270,7 +274,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -361,7 +369,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -475,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -529,7 +544,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -633,7 +650,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -1700,6 +1723,311 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luftschiff%20von%20Santos%20Dumont%20umkreist%20Eiffelturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luftschiff_von_Santos_Dumont_umkreist_Eiffelturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1901-10-19",
+   "width": 1277,
+   "height": 2475,
+   "caption": "Santos-Dumont's airship circles the Eiffel Tower on 19 October 1901."
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Deutsch%20de%20la%20Meurthe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Deutsch_de_la_Meurthe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1903",
+   "width": 1041,
+   "height": 1108,
+   "caption": "French industrialist Henry Deutsch de la Meurthe, around 1903."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santos-Dumont%20No.%205%20-%201901-07-13%20attempt%2006h55.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Santos-Dumont_No._5_-_1901-07-13_attempt_06h55.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author Possible attribution \"Raffaele\"",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1901-07-13",
+   "width": 1333,
+   "height": 1800,
+   "caption": "Airship No. 5 at the Eiffel Tower during the earlier attempt of 13 July 1901."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto%20Santos-Dumont%2C%20Vanity%20Fair%2C%201901-11-14.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alberto_Santos-Dumont,_Vanity_Fair,_1901-11-14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"GEO HUM\"",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1901-11-14",
+   "width": 600,
+   "height": 891,
+   "caption": "Vanity Fair caricature of Santos-Dumont, 1901, captioned \"the Deutsch Prize\"."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Deutsch%20de%20la%20Meurthe%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Deutsch_de_la_Meurthe_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 4893,
+   "height": 6428,
+   "caption": "Henry Deutsch de la Meurthe in 1912."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trac%C3%A9%20concours%20Henry%20Deutsch%201900%201904.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trac%C3%A9_concours_Henry_Deutsch_1900_1904.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 901,
+   "height": 601,
+   "caption": "Map of the route of the Henry Deutsch contest over Paris."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Contorno%20da%20Torre%20Eiffel%20com%20o%20Dirig%C3%ADvel%20N%C2%BA6%20-%201-13651-0000-0000%2C%20Acervo%20do%20Museu%20Paulista%20da%20USP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Contorno_da_Torre_Eiffel_com_o_Dirig%C3%ADvel_N%C2%BA6_-_1-13651-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 2521,
+   "height": 3307,
+   "caption": "Airship No. 6 near the Eiffel Tower, with onlookers in the foreground."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Contorno%20da%20Torre%20Eiffel%20com%20o%20Dirig%C3%ADvel%20N%C2%BA5%20-%201-13652-0000-0000%2C%20Acervo%20do%20Museu%20Paulista%20da%20USP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Contorno_da_Torre_Eiffel_com_o_Dirig%C3%ADvel_N%C2%BA5_-_1-13652-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 2451,
+   "height": 3306,
+   "caption": "Airship No. 5 near the top of the Eiffel Tower."
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santos%20Dumont%2C%20N%C2%B06%20making%20for%20eiffel%20tower.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Santos_Dumont,_N%C2%B06_making_for_eiffel_tower.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1904",
+   "width": 2821,
+   "height": 1970,
+   "caption": "Santos-Dumont's No. 6 making for the Eiffel Tower."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirig%C3%ADvel%20N%C2%BA%206%20-%201-13678-0000-0000%2C%20Acervo%20do%20Museu%20Paulista%20da%20USP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dirig%C3%ADvel_N%C2%BA_6_-_1-13678-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "José Rosael/Hélio Nobre/Museu Paulista da USP",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 2541,
+   "height": 3307,
+   "caption": "Airship No. 6 in flight, from the Santos-Dumont collection."
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20comble%20de%20la%20direction%20du%20ballon%20LCCN2002735681.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_comble_de_la_direction_du_ballon_LCCN2002735681.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/pictures/item/2002735681",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1901",
+   "width": 5000,
+   "height": 3396,
+   "caption": "A 1901 caricature of Santos-Dumont discussing how to steer his latest airship."
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MM.%20Deutsch%20et%20Kapferer%2C%20pr%C3%A8s%20du%20dirigeable%20Ville%20de%20Paris%2C%20dans%20le%20parc%20a%C3%A9rostatique%20de%20Sartrouville%2C%20en%20octobre%201906%20-%20btv1b53223296k.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MM._Deutsch_et_Kapferer,_pr%C3%A8s_du_dirigeable_Ville_de_Paris,_dans_le_parc_a%C3%A9rostatique_de_Sartrouville,_en_octobre_1906_-_btv1b53223296k.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 8548,
+   "height": 6232,
+   "caption": "Deutsch and Kapferer beside the airship Ville de Paris, 1906."
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%C3%A9rostation%20ballon%20dirigeable%20LA%20VILLE%20DE%20PARIS%2C%201906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A%C3%A9rostation_ballon_dirigeable_LA_VILLE_DE_PARIS,_1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1905",
+   "width": 1600,
+   "height": 1065,
+   "caption": "The airship La Ville de Paris, 1906."
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20LeBlanc%20congratulated.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_LeBlanc_congratulated.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection (Library of Congress)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 1536,
+   "height": 1077,
+   "caption": "Henri Deutsch de la Meurthe congratulates aviator Alfred Leblanc at Nancy, 1910."
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Farman%20%28M.%20Deutsch%20de%20la%20Meurthe%29%2C%20les%20fr%C3%A8res%20Voisin%20%28le%2013%20janvier%201908%2C%20%C3%A0%20Issy%20les%20Moulineaux%29%20-%20btv1b53109244s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Farman_(M._Deutsch_de_la_Meurthe),_les_fr%C3%A8res_Voisin_(le_13_janvier_1908,_%C3%A0_Issy_les_Moulineaux)_-_btv1b53109244s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1908",
+   "width": 6119,
+   "height": 8441,
+   "caption": "Deutsch with Henry Farman and the Voisin brothers at Issy-les-Moulineaux, 1908."
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wright%2C%20Lazare%20Weiller%20et%20Henri%20Deutsch%20de%20la%20Meurthe%20-%20btv1b69110206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wright,_Lazare_Weiller_et_Henri_Deutsch_de_la_Meurthe_-_btv1b69110206.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1908",
+   "width": 2000,
+   "height": 2778,
+   "caption": "Wilbur Wright, Lazare Weiller and Henri Deutsch de la Meurthe, 1908."
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecquevilly%20-%20Buste%20d%27Henry%20Deutsch%20de%20la%20Meurthe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ecquevilly_-_Buste_d%27Henry_Deutsch_de_la_Meurthe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spedona",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-09-14",
+   "width": 1024,
+   "height": 1536,
+   "caption": "Bust of Henry Deutsch de la Meurthe at Ecquevilly, France."
   }
  ],
  "check": {

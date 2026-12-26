@@ -157,7 +157,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -383,7 +390,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m8"
    ]
   },
   {
@@ -433,7 +442,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -602,7 +614,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -690,7 +704,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1630,6 +1647,241 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Morgenthau%2C%20Jr.%20%281944%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1944).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yousuf Karsh",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "1944",
+   "width": 1676,
+   "height": 2264,
+   "caption": "הנרי מורגנטאו הבן, דיוקן שצילם יוסוף קארש ב־1944"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR-Morgenthau-Warm-Springs-1932.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FDR-Morgenthau-Warm-Springs-1932.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1932-11-30",
+   "width": 800,
+   "height": 656,
+   "caption": "רוזוולט עם הנרי מורגנטאו ופורבס מורגן בבית הלבן הקטן בוורם ספרינגס, 1932"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20and%20Henry%20Morgenthau%20Jr%20-%20NARA%20-%20195619.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Henry_Morgenthau_Jr_-_NARA_-_195619.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1934",
+   "width": 3000,
+   "height": 2362,
+   "caption": "פרנקלין רוזוולט והנרי מורגנטאו הבן במכונית, 1934"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20and%20Henry%20Morgenthau%20Jr.%20in%20Ithaca%2C%20New%20York%20-%20NARA%20-%20197034.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Henry_Morgenthau_Jr._in_Ithaca,_New_York_-_NARA_-_197034.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1931",
+   "width": 2225,
+   "height": 3000,
+   "caption": "פרנקלין רוזוולט והנרי מורגנטאו הבן באיתקה, ניו יורק, 1931"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20and%20Henry%20Morgenthau%20Jr%20-%20NARA%20-%20196766.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Henry_Morgenthau_Jr_-_NARA_-_196766.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 2332,
+   "height": 3000,
+   "caption": "פרנקלין רוזוולט והנרי מורגנטאו הבן, 1930"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20and%20Henry%20Morgenthau%20Jr.%20in%20Poughkeepsie%2C%20New%20York%20-%20NARA%20-%20196023.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Henry_Morgenthau_Jr._in_Poughkeepsie,_New_York_-_NARA_-_196023.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1944",
+   "width": 3000,
+   "height": 2342,
+   "caption": "פרנקלין רוזוולט והנרי מורגנטאו הבן בפוקיפסי, ניו יורק, נובמבר 1944"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR%20in%201933.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elias Goldensky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1933-12-27",
+   "width": 2488,
+   "height": 2928,
+   "caption": "הנשיא פרנקלין דלאנו רוזוולט, 1933"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mr.%20Morgenthau%20playfully%20refers%20to%20this%20picture%20as%20the%20Morgenthau%20dynasty.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mr._Morgenthau_playfully_refers_to_this_picture_as_the_Morgenthau_dynasty.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1922",
+   "width": 1965,
+   "height": 2755,
+   "caption": "תמונה משפחתית של בני מורגנטאו, שמר מורגנטאו כינה בצחוק השושלת, 1922"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H.%20Morgenthau%20Jr.%20on%2020%20April%201915%20-%20LCCN2014700306%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H._Morgenthau_Jr._on_20_April_1915_-_LCCN2014700306_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1915",
+   "width": 2958,
+   "height": 3941,
+   "caption": "הנרי מורגנטאו הבן, 1915"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Morgenthau%2C%20Jr.%20%281932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Jr._(1932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1932",
+   "width": 2516,
+   "height": 3562,
+   "caption": "הנרי מורגנטאו, צילום של הרים ואיווינג, 1932"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgenthau%20Bretton%20Woods%20opening%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Morgenthau_Bretton_Woods_opening_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives and Records Administration, RG 208 Roll 211 (still)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 706,
+   "height": 572,
+   "caption": "מורגנטאו נואם בפתיחת ועידת ברטון וודס, 1944"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Refugees%20Registering%20at%20the%20Fort%20Ontario%20Refugee%20Camp%2C%20Oswego%2C%20New%20York%2C%2008-1944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Refugees_Registering_at_the_Fort_Ontario_Refugee_Camp,_Oswego,_New_York,_08-1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hikaru Iwasaki- Photographer. Department of the Interior. War Relocation Authority. Fort Ontario Emergency Refugee Shelter. (1944 - 1946)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1944",
+   "width": 3150,
+   "height": 3126,
+   "caption": "נשים וילדים נרשמים במחנה הפליטים בפורט אונטריו, אוסווגו, אוגוסט 1944"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Safe%20Haven.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Safe_Haven.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jojomojopete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011",
+   "width": 2848,
+   "height": 2144,
+   "caption": "שלט מוזיאון סייף הייבן במקום מקלט הפליטים בפורט אונטריו"
   }
  ],
  "check": {

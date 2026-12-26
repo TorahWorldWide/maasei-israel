@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -168,7 +170,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -223,7 +228,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m5",
+    "m8",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -301,7 +315,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -421,7 +437,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -643,7 +661,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -1663,7 +1684,262 @@
    "date": "10 April 2019"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarzschild.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarzschild.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1096,
+   "height": 1498,
+   "caption": "Karl Schwarzschild sitting outdoors and writing"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarzschild%20in%20his%20working%20place.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarzschild_in_his_working_place.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 1497,
+   "height": 1056,
+   "caption": "Karl Schwarzschild writing in his study at Potsdam"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20schwarzschild.portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_schwarzschild.portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Not mentioned",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 432,
+   "height": 600,
+   "caption": "Portrait of Karl Schwarzschild"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzschild%20in%20academic%20robe.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schwarzschild_in_academic_robe.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1916",
+   "width": 2124,
+   "height": 2866,
+   "caption": "Karl Schwarzschild in an academic robe"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarzschild%20and%20Ejnar%20Hertzsprung%20%281909%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarzschild_and_Ejnar_Hertzsprung_(1909).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Göttingen Observatory photo, courtesy Hartmut Grosser.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 768,
+   "height": 1088,
+   "caption": "Schwarzschild (left) and Ejnar Hertzsprung in gowns outside the Göttingen Observatory, 1909"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzschild%20interior.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schwarzschild_interior.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ARG",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2006",
+   "width": 523,
+   "height": 411,
+   "caption": "Illustration of the boundary between Schwarzschild's interior and exterior solutions"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwarzschild%20family.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schwarzschild_family.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1916",
+   "width": 1789,
+   "height": 1199,
+   "caption": "Outdoor Schwarzschild family portrait, Karl Schwarzschild second from left"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Stratton%2C%20John%20William%20Nicholson%2C%20K.%20Schwarzschild%2C%20Frank%20Watson%20Dyson%20ride%20in%20automobile.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_Stratton,_John_William_Nicholson,_K._Schwarzschild,_Frank_Watson_Dyson_ride_in_automobile.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Credit Line: AIP Emilio Segrè Visual Archives, Gift of Martin Schwarzschild",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 2550,
+   "height": 3141,
+   "caption": "Stratton, Nicholson, Schwarzschild and Dyson in a car, Eddington on a horse, 1913"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pleiaden%20Karl%20Schwarzschild%20crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pleiaden_Karl_Schwarzschild_crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Schwarzschild",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 1111,
+   "height": 943,
+   "caption": "The Pleiades, photographed by Karl Schwarzschild at the Kuffner Observatory, about 1900"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potsdam%2C%20Brandenburg%20-%20Astrophysikalisches%20Observatorium%20%28Zeno%20Ansichtskarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Potsdam,_Brandenburg_-_Astrophysikalisches_Observatorium_(Zeno_Ansichtskarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 2146,
+   "height": 1344,
+   "caption": "The Astrophysical Observatory at Potsdam on a postcard, about 1900"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AOP-Potsdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AOP-Potsdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Raab ( User:Vesta )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2017",
+   "width": 2493,
+   "height": 1024,
+   "caption": "The Astrophysical Observatory building in Potsdam, 2017"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6ttingen%20Observatory.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Observatory.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harshiitart",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-08",
+   "width": 3784,
+   "height": 2827,
+   "caption": "The former observatory of the University of Göttingen"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarzschild%20letter%20to%20Poincar%C3%A9.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarzschild_letter_to_Poincar%C3%A9.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Schwarzschild",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902-04-22",
+   "width": 2394,
+   "height": 1849,
+   "caption": "Karl Schwarzschild's letter to Henri Poincaré, April 22, 1902"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20Karl%20Schwarzschild%20at%20Stadtfriedhof%20G%C3%B6ttingen%202017%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_Karl_Schwarzschild_at_Stadtfriedhof_G%C3%B6ttingen_2017_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julian Herzog ( Website )",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017",
+   "width": 2734,
+   "height": 4096,
+   "caption": "Grave of Karl Schwarzschild at the city cemetery in Göttingen"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

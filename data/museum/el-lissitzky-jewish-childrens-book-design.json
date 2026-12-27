@@ -166,7 +166,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -250,7 +252,11 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m9",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -330,7 +336,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -374,7 +383,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -446,7 +459,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -508,7 +524,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -564,7 +583,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m22"
+   ]
   },
   {
    "id": "s8",
@@ -624,7 +646,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20",
+    "m23"
+   ]
   },
   {
    "id": "s9",
@@ -727,7 +752,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1593,6 +1620,366 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yingl%20tsingl%20khvat%20getseykhnt%20fun%20Elieyzer%20Lisitski.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yingl_tsingl_khvat_getseykhnt_fun_Elieyzer_Lisitski.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1919",
+   "width": 3195,
+   "height": 4018,
+   "caption": "ספר שירי הילדים \"יינגל צינגל חוואט\" באיורי אל ליסיצקי, 1919"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fire%20Came%20and%20Burnt%20the%20Stick.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Fire_Came_and_Burnt_the_Stick.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1919",
+   "width": 3423,
+   "height": 3648,
+   "caption": "\"ואתא נורא\", האש באה ושרפה את המקל, איור של ליסיצקי, 1919"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chad%20Gadya-11.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chad_Gadya-11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1919",
+   "width": 924,
+   "height": 1000,
+   "caption": "איור של ליסיצקי לשיר \"חד גדיא\" מהגדת פסח, 1919"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chad%20Gadya%201917.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chad_Gadya_1917.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1917",
+   "width": 992,
+   "height": 1154,
+   "caption": "\"חד גדיא\" של אל ליסיצקי, 1917"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/About%20Two%20Squares%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:About_Two_Squares_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1922",
+   "width": 1200,
+   "height": 750,
+   "caption": "עמודים מתוך \"על שני ריבועים\" של אל ליסיצקי, 1922"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sikhes%20Khulin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sikhes_Khulin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1917",
+   "width": 2880,
+   "height": 2442,
+   "caption": "\"שיחת חולין\" של אל ליסיצקי, 1917"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Lissitzky%20The%20Constructor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_The_Constructor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1924",
+   "width": 3200,
+   "height": 2959,
+   "caption": "\"הקונסטרוקטור\" של אל ליסיצקי, 1924"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Lissitzky%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous ( Germany ) Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 412,
+   "height": 480,
+   "caption": "אל ליסיצקי, 1912"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lissitzky%20Cold%20synagogue%20Mogilev%20dragon%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lissitzky_Cold_synagogue_Mogilev_dragon_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1923-01-01",
+   "width": 3963,
+   "height": 3248,
+   "caption": "ציור של ליסיצקי של הדרקון מבית הכנסת הקר במוגילב"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Embroidery%20by%20Polina%20Khentova%20After%20Lissitzky%E2%80%99s%20copies%20of%20motifs%20from%20the%20Mohilev%20synagogue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Embroidery_by_Polina_Khentova_After_Lissitzky%E2%80%99s_copies_of_motifs_from_the_Mohilev_synagogue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Polina Khentova",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1919",
+   "width": 900,
+   "height": 1385,
+   "caption": "רקמה של פולינה חנטובה לפי ציורי ליסיצקי מבית הכנסת במוגילב, 1919"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/For%20the%20Voice.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:For_the_Voice.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1923",
+   "width": 3000,
+   "height": 2127,
+   "caption": "הספר \"לקול\" של מאיאקובסקי בעיצוב אל ליסיצקי, 1923"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FortheVoice3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FortheVoice3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1923",
+   "width": 3000,
+   "height": 2115,
+   "caption": "עמודים מהספר \"לקול\" של מאיאקובסקי, ולצדם אינדקס מדורג, 1923"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shifs%20karta.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shifs_karta.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1922",
+   "width": 1324,
+   "height": 2396,
+   "caption": "\"שיפס קארטע\", איור של ליסיצקי לספרו של איליה ארנבורג, 1922"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UNOVIS%20group%20photo%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:UNOVIS_group_photo_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 4037,
+   "height": 5512,
+   "caption": "תלמידים ומורים של קבוצת אונוביס בוויטבסק, 1920"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/O%20Novykh%20Systemakh%20V%20Iskusstve%2002.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:O_Novykh_Systemakh_V_Iskusstve_02.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky, Kazimir Malevich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1919",
+   "width": 1024,
+   "height": 645,
+   "caption": "\"על שיטות חדשות באמנות\", מאת אל ליסיצקי וקזימיר מלביץ', 1919"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinom%20Krasnym%20Bej%20Belych.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Klinom_Krasnym_Bej_Belych.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1919",
+   "width": 3360,
+   "height": 2688,
+   "caption": "הכרזה \"הכה בלבנים בטריז האדום\" של ליסיצקי, 1919 עד 1920"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20Pabell%C3%B3n%20Pressa%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interior_Pabell%C3%B3n_Pressa_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Integración Cultural 2 UNLP",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1928",
+   "width": 2338,
+   "height": 1428,
+   "caption": "פנים הביתן של ליסיצקי בתערוכת פרסה, 1928"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Everything%20for%20the%20Front%2C%20USSR%20WWII%20propaganda%20poster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Everything_for_the_Front,_USSR_WWII_propaganda_poster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1941",
+   "width": 2623,
+   "height": 4000,
+   "caption": "הכרזה \"הכול למען החזית, הכול למען הניצחון\" של ליסיצקי, 1941"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1924.%20Merz%20Magazine%20Layout%20by%20El%20Lissitzky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1924._Merz_Magazine_Layout_by_El_Lissitzky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1924",
+   "width": 3567,
+   "height": 4557,
+   "caption": "שער כתב העת \"מרץ\" בעיצוב אל ליסיצקי, 1924"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artwork%20by%20El%20Lissitzky%20c1930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Artwork_by_El_Lissitzky_c1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "El Lissitzky",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1929",
+   "width": 1425,
+   "height": 2000,
+   "caption": "כרזה של ליסיצקי לתערוכה הרוסית בציריך, 1929"
   }
  ],
  "check": {

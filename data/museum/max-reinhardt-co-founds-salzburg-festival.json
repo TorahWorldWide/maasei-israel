@@ -176,7 +176,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -254,7 +258,12 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m13",
+    "m14",
+    "m15",
+    "m17",
+    "m20"
    ]
   },
   {
@@ -312,7 +321,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -408,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -539,7 +552,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +626,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -676,7 +696,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +747,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1626,6 +1652,355 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-H0927-506%2C%20Berlin%2C%20Max%20Reinhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H0927-506,_Berlin,_Max_Reinhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1930",
+   "width": 800,
+   "height": 547,
+   "caption": "מקס ריינהרדט מצולם לסרט בגן ביתו, 1930"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Reinhardt%20-%20btv1b531190054.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Reinhardt_-_btv1b531190054.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1923",
+   "width": 6135,
+   "height": 8577,
+   "caption": "מקס ריינהרדט, תצלום עיתונות מ-1923"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Reinhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Reinhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicola Perscheid",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1911",
+   "width": 3374,
+   "height": 5103,
+   "caption": "מקס ריינהרדט, 1911"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Geschwister%20Max%2C%20Jenny%20und%20Edmund%20Reinhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Geschwister_Max,_Jenny_und_Edmund_Reinhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1878",
+   "width": 5075,
+   "height": 5366,
+   "caption": "האחים מקס, ג'ני ואדמונד ריינהרדט, וינה 1878"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gare%20St%20Lazare%20-%20arriv%C3%A9e%20de%20Max%20Reinhardt%20et%20de%20sa%20femme%20-%20btv1b9026856v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gare_St_Lazare_-_arriv%C3%A9e_de_Max_Reinhardt_et_de_sa_femme_-_btv1b9026856v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1933",
+   "width": 5176,
+   "height": 7000,
+   "caption": "מקס ריינהרדט ואשתו עם הגיעם לפריז, אוקטובר 1933"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-09723%2C%20Max%20Reinhardt%20unterzeichnet%20Tonfilmvertrag.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-09723,_Max_Reinhardt_unterzeichnet_Tonfilmvertrag.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1930",
+   "width": 800,
+   "height": 552,
+   "caption": "מקס ריינהרדט (מימין) חותם על חוזה לסרט קולנוע מדבר, ברלין 1930"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auszug%20aus%20Brief%20Max%20Reinhardts%20an%20Asta%20Fleming-Whiteside%201935.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auszug_aus_Brief_Max_Reinhardts_an_Asta_Fleming-Whiteside_1935.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Reinhardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1935-11-27",
+   "width": 5737,
+   "height": 3209,
+   "caption": "קטע ממכתב של מקס ריינהרדט וחתימתו, 1935"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Reinhardt%20800.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Reinhardt_800.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony22 at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 800,
+   "height": 599,
+   "caption": "המאוזוליאום של מקס ריינהרדט בבית הקברות וסטצ'סטר הילס"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%BCste%20Schumannstr%2013a%20%28Mitte%29%20Max%20Reinhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%C3%BCste_Schumannstr_13a_(Mitte)_Max_Reinhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-08",
+   "width": 1382,
+   "height": 4288,
+   "caption": "פסל ראש של מקס ריינהרדט בברלין, מעשה וילפריד פיצנרייטר, 1963"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Das%20Wunderspiel%20London%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Das_Wunderspiel_London_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1911",
+   "width": 2046,
+   "height": 1478,
+   "caption": "סצנה מ\"הנס\" בבימוי מקס ריינהרדט, לונדון 1911"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Festspiel%20in%20deutschen%20Reimen%20Max%20Reinhardt%20Jakobiner-Szene%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Festspiel_in_deutschen_Reimen_Max_Reinhardt_Jakobiner-Szene_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Reinhardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1913",
+   "width": 1385,
+   "height": 903,
+   "caption": "סקיצת בימוי של מקס ריינהרדט למחזה חגיגי בחרוזים, 1913"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%201911%20-%20Eysoldt%20%26%20Moissi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_1911_-_Eysoldt_%26_Moissi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1911",
+   "width": 3006,
+   "height": 2017,
+   "caption": "גרטרוד אייזולדט ואלכסנדר מואיסי ב\"טורנדוט\" בבימוי ריינהרדט, 1911"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Moissi%20-%20Graphik%20von%20Emil%20Orlik%20-%20Einbandsentwurf%201927.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Moissi_-_Graphik_von_Emil_Orlik_-_Einbandsentwurf_1927.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlik, eigentlich Emil Orlík, (* 21. Juli 1870 in Prag; † 28. September 1932 in Berlin)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1927",
+   "width": 3807,
+   "height": 5923,
+   "caption": "השחקן אלכסנדר מואיסי בציור של אמיל אורליק לכריכת ספר, 1927"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Orlik%20Das%20Winterm%C3%A4rchen%20B%C3%BChnenbild%201906.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emil_Orlik_Das_Winterm%C3%A4rchen_B%C3%BChnenbild_1906.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlik",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1906",
+   "width": 793,
+   "height": 601,
+   "caption": "עיצוב במה של אמיל אורליק ל\"אגדת חורף\" בבימוי ריינהרדט, 1906"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jarmila%20Novotn%C3%A1%20in%20Offenbach%27s%20La%20Belle%20H%C3%A9l%C3%A8ne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jarmila_Novotn%C3%A1_in_Offenbach%27s_La_Belle_H%C3%A9l%C3%A8ne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gudenberg (photographer)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1931",
+   "width": 453,
+   "height": 569,
+   "caption": "ירמילה נובוטנה והנס מוזר ב\"הלנה היפה\" בבימוי ריינהרדט, ברלין 1931"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Sch%C3%BCtte%20Die%20sch%C3%B6ne%20Helena%201932.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Sch%C3%BCtte_Die_sch%C3%B6ne_Helena_1932.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ernst Schütte",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1932",
+   "width": 705,
+   "height": 1000,
+   "caption": "איור של ארנסט שיטה ל\"הלנה היפה\" של אופנבך בבימוי ריינהרדט, 1932"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Am%20Kupfergraben%207%20%28Mitte%29%20Magnus%20Haus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Am_Kupfergraben_7_(Mitte)_Magnus_Haus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-11-24",
+   "width": 1548,
+   "height": 917,
+   "caption": "לוחית בבית מגנוס בברלין, שבו גר מקס ריינהרדט מ-1911 עד 1921"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Fontanestr%208%20%28Grunew%29%20Max%20Reinhardt.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Fontanestr_8_(Grunew)_Max_Reinhardt.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-19",
+   "width": 1530,
+   "height": 1093,
+   "caption": "לוח זיכרון למקס ריינהרדט בשכונת גרונוולד בברלין"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Friedrichstr%20107%20%28Mitte%29%20Max%20Reinhardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Friedrichstr_107_(Mitte)_Max_Reinhardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-09-02",
+   "width": 947,
+   "height": 4304,
+   "caption": "עמוד זיכרון למקס ריינהרדט ברחוב פרידריך בברלין"
   }
  ],
  "check": {

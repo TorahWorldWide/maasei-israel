@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -397,7 +399,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -566,7 +572,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -614,7 +623,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -1592,6 +1603,136 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuter%2C%20Paul%20Julius%20von%2C%20Nadar%2C%20Gallica.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reuter,_Paul_Julius_von,_Nadar,_Gallica.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1860",
+   "width": 1034,
+   "height": 1363,
+   "caption": "פאול יוליוס רויטר בצילום של נדאר, בערך 1860"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Julius%20Reuter%201869.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Julius_Reuter_1869.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Lehmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1869",
+   "width": 1317,
+   "height": 1644,
+   "caption": "העתק של ציור רודולף להמן: פאול יוליוס רויטר בגיל 53, 1869"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Reuter%20Vanity%20Fair%2014%20December%201872.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Reuter_Vanity_Fair_14_December_1872.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Melchiorre Delfico",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1872",
+   "width": 401,
+   "height": 623,
+   "caption": "קריקטורה של הברון דה רויטר במגזין ואניטי פייר, 14 בדצמבר 1872"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Julius%20Reuter%20Statue%20-%20City%20Of%20London.%20%2816031913973%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Julius_Reuter_Statue_-_City_Of_London._(16031913973).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim Linwood from London",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2015-02-25",
+   "width": 2300,
+   "height": 3870,
+   "caption": "פסלו של פאול יוליוס רויטר בסיטי של לונדון, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PaulJuliusReuter-bust-v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PaulJuliusReuter-bust-v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Quick fix",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-01-19",
+   "width": 1362,
+   "height": 2048,
+   "caption": "פסלו של רויטר ליד הבורסה המלכותית בלונדון, מעשה ידי מייקל בלאק, 1976"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rear%20of%20the%20Reuter%20statue%20at%20The%20Royal%20Exchange%20-%20geograph.org.uk%20-%201257814.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rear_of_the_Reuter_statue_at_The_Royal_Exchange_-_geograph.org.uk_-_1257814.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Basher Eyre",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-04-17",
+   "width": 461,
+   "height": 640,
+   "caption": "גב פסלו של רויטר ליד הבורסה המלכותית בלונדון, מכוסה בכתובת, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Exchange%20%2813993854666%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Exchange_(13993854666).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "It's No Game",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014-04-17",
+   "width": 3456,
+   "height": 4608,
+   "caption": "הכניסה האחורית של הבורסה המלכותית בלונדון, ומאחור פסלו של רויטר, 2014"
   }
  ],
  "check": {

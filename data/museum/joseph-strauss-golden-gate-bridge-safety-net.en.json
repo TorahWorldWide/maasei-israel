@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "Role",
@@ -153,7 +155,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -248,7 +253,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -310,7 +317,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -450,7 +460,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -531,7 +544,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -609,7 +625,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -647,7 +665,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +743,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1723,7 +1748,271 @@
    "date": "2013-11-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strauss-1937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Strauss-1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer. The program (p. 36) credits photographs to Joseph B. Strauss, Chief Engineer, among others.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "date": "1937",
+   "width": 860,
+   "height": 1100,
+   "caption": "Joseph B. Strauss, chief engineer of the Golden Gate Bridge, 1937"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Golden%20Gate%20Bridge.%20%288096372539%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_Bridge._(8096372539).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2007-10-25",
+   "width": 2400,
+   "height": 1800,
+   "caption": "The Golden Gate Bridge in San Francisco, 2007"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC-1935-A93-0075-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ARC-1935-A93-0075-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA Ames Research Center",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1935",
+   "width": 4356,
+   "height": 3350,
+   "caption": "San Francisco from the air, 1935, with the beginnings of the bridge at upper right"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architect%20and%20engineer%20%281933%29%20%2814779495394%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Architect_and_engineer_(1933)_(14779495394).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1933",
+   "width": 2110,
+   "height": 1552,
+   "caption": "Composite picture of the Golden Gate Bridge from an architecture journal, 1933"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20%28CA%2C%20USA%29%2C%20Golden%20Gate%20Bridge%20--%202012%20--%204504.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2012_--_4504.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012",
+   "width": 5184,
+   "height": 3456,
+   "caption": "The Golden Gate Bridge seen from below, July 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Strauss%20Memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Strauss_Memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steven Pavlov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 800,
+   "height": 1200,
+   "caption": "The Joseph Strauss Memorial in San Francisco, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20-%20Golden%20Gate%20Bridge%20%22Visitors%20Center%20-%20Joseph%20Strauss%22%20%28330117901%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Golden_Gate_Bridge_%22Visitors_Center_-_Joseph_Strauss%22_(330117901).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Ohmer from Cincinnati, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-10-12",
+   "width": 764,
+   "height": 1000,
+   "caption": "The Joseph Strauss statue in front of the Golden Gate Bridge"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20%28CA%2C%20USA%29%2C%20Golden%20Gate%20Bridge%20--%202012%20--%204331.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2012_--_4331.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012",
+   "width": 5184,
+   "height": 3456,
+   "caption": "The Golden Gate Bridge above the water, July 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL%20VIEW%20SHOWING%20SECTION%20OF%20CABLE%20AND%20STATUE%20OF%20JOSEPH%20B.%20STRAUSS%20-%20Golden%20Gate%20Bridge%2C%20Spanning%20mouth%20of%20San%20Francisco%20Bay%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20CA%20HAER%20CAL%2C38-SANFRA%2C140-41.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DETAIL_VIEW_SHOWING_SECTION_OF_CABLE_AND_STATUE_OF_JOSEPH_B._STRAUSS_-_Golden_Gate_Bridge,_Spanning_mouth_of_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HAER_CAL,38-SANFRA,140-41.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lowe, Jet Related names: Strauss, Joseph B Pacific Bridge Company John Roebling's Sons Company Bethlehem Steel Company Incorporated Jackson, Donald C, transmitt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1984",
+   "width": 5047,
+   "height": 4051,
+   "caption": "A section of the bridge cable and the statue of Joseph B. Strauss, 1984"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Strauss%20statue%20at%20the%20Golden%20Gate%20Bridge%2C%20San%20Francisco%2C%20California%20LCCN2013630018.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Strauss_statue_at_the_Golden_Gate_Bridge,_San_Francisco,_California_LCCN2013630018.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2012",
+   "width": 4912,
+   "height": 6270,
+   "caption": "The Joseph Strauss statue at the Golden Gate Bridge, January 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20%28CA%2C%20USA%29%2C%20Golden%20Gate%20Bridge%20--%202022%20--%203019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2022_--_3019.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 5924,
+   "height": 3910,
+   "caption": "The Golden Gate Bridge from the San Francisco shore, July 2022"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20%28CA%2C%20USA%29%2C%20Golden%20Gate%20Bridge%20--%202022%20--%203041.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2022_--_3041.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 4405,
+   "height": 5873,
+   "caption": "Traffic on the Golden Gate Bridge, July 2022"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20%28CA%2C%20USA%29%2C%20Golden%20Gate%20Bridge%20--%202022%20--%203023%20%28bw%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Golden_Gate_Bridge_--_2022_--_3023_(bw).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 4097,
+   "height": 2049,
+   "caption": "The Golden Gate Bridge in black and white, July 2022"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Strauss%20statute%20Golden%20Gate%20Bridge%2009%202017%206162.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Strauss_statute_Golden_Gate_Bridge_09_2017_6162.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-27",
+   "width": 3000,
+   "height": 2000,
+   "caption": "The Golden Gate Bridge from the visitor plaza, September 2017"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

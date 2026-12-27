@@ -171,7 +171,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -230,7 +238,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m7",
+    "m8",
+    "m11"
    ]
   },
   {
@@ -381,7 +393,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4"
    ]
   },
   {
@@ -450,7 +464,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -512,7 +528,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -610,7 +628,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -690,7 +711,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +742,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21",
+    "m22",
+    "m23"
+   ]
   }
  ],
  "disagreements": [
@@ -1694,6 +1722,405 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gouvernement%20L%C3%A9on%20Blum%20-%20juin%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gouvernement_L%C3%A9on_Blum_-_juin_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1936",
+   "width": 2048,
+   "height": 1511,
+   "caption": "The government of Léon Blum in June 1936"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loi%20du%2020%20juin%201936%2C%20p4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Loi_du_20_juin_1936,_p4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "French government",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1936-06-20",
+   "width": 966,
+   "height": 1403,
+   "caption": "The signed page of the law on annual paid leave, 20 June 1936"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20en%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_en_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bulletin municipal de la ville de Toulouse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2018-04-20",
+   "width": 417,
+   "height": 607,
+   "caption": "Léon Blum, from the municipal bulletin of Toulouse, 1936"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loi%20du%2020%20juin%201936%2C%20p2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Loi_du_20_juin_1936,_p2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "French government",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1936-06-20",
+   "width": 966,
+   "height": 1403,
+   "caption": "Page 2 of the law of 20 June 1936 on annual paid leave"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%201936-2-13.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_1936-2-13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone-France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1936",
+   "width": 1024,
+   "height": 724,
+   "caption": "Léon Blum injured after an attack by far-right supporters in Paris, 13 February 1936"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20Meurisse%20b%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_Meurisse_b_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2014-11-12",
+   "width": 2277,
+   "height": 2948,
+   "caption": "Léon Blum during the socialist congress of 1927"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Discours%20de%20L%C3%A9on%20Blum%20au%20Congr%C3%A8s%20socialiste%2C%201932%2C%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Discours_de_L%C3%A9on_Blum_au_Congr%C3%A8s_socialiste,_1932,_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1932",
+   "width": 6999,
+   "height": 5193,
+   "caption": "Léon Blum speaking at the socialist congress, 1932"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Troisi%C3%A8me%20gouvernement%20L%C3%A9on%20Blum%20%C3%A0%20Matignon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Troisi%C3%A8me_gouvernement_L%C3%A9on_Blum_%C3%A0_Matignon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone-France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1946",
+   "width": 2048,
+   "height": 1483,
+   "caption": "First working session of Blum's third government at the Hôtel Matignon, December 1946"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20-%20Choumoff%2C%20Paris%20-%20btv1b8415867t.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_-_Choumoff,_Paris_-_btv1b8415867t.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Choumoff, Pierre (1872-1936). Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 4728,
+   "height": 3840,
+   "caption": "Léon Blum, photographed by Pierre Choumoff, 1920"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20directeur%20du%20Populaire%20-%20photo%20Henri%20Manuel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_directeur_du_Populaire_-_photo_Henri_Manuel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Manuel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 900,
+   "height": 1352,
+   "caption": "Léon Blum on a postcard with a photograph by Henri Manuel, 1920s"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20enfant%20et%20ses%20fr%C3%A8res.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_enfant_et_ses_fr%C3%A8res.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1880",
+   "width": 555,
+   "height": 800,
+   "caption": "Léon Blum as a child (back row, right) with his four brothers, 1880s"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20et%20Auguste%20Blum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marie_et_Auguste_Blum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1897",
+   "width": 567,
+   "height": 800,
+   "caption": "Marie and Auguste Blum, the parents of Léon Blum, 1897"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20jeune.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_jeune.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1888",
+   "width": 940,
+   "height": 1232,
+   "caption": "The young Léon Blum, about 1888 to 1894"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20fr%C3%A8res%20Ren%C3%A9%2C%20Lucien%2C%20Marcel%2C%20Georges%20et%20L%C3%A9on%20Blum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Les_fr%C3%A8res_Ren%C3%A9,_Lucien,_Marcel,_Georges_et_L%C3%A9on_Blum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 800,
+   "height": 599,
+   "caption": "The five Blum brothers, about 1906. Léon is at far right"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20by%20Vallotton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_by_Vallotton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Félix Vallotton",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 377,
+   "height": 520,
+   "caption": "Portrait drawing of Léon Blum by Félix Vallotton, 1900"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20comm%C3%A9morative%20sur%20sa%20maison%20natale%20%C3%A0%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_sur_sa_maison_natale_%C3%A0_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Staroad.fr",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-09-02",
+   "width": 1579,
+   "height": 1184,
+   "caption": "Plaque on the house where Léon Blum was born, rue Saint-Denis, Paris"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20et%20Winston%20Churchill.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_et_Winston_Churchill.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone-France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 1350,
+   "height": 978,
+   "caption": "Léon Blum and Winston Churchill at Westerham, Kent, May 1939"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20et%20Marx%20Dormoy%20-%20Vichy%2C%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_et_Marx_Dormoy_-_Vichy,_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author (Keystone-France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 2048,
+   "height": 1414,
+   "caption": "Léon Blum and Marx Dormoy in Vichy, July 1940"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%A9on%20Blum%20reading.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Blum_reading.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 3712,
+   "height": 4656,
+   "caption": "Léon Blum reading a book"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Blum%20memorial%20in%20kibbutz%20kfar%20blum%2C%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leon_Blum_memorial_in_kibbutz_kfar_blum,_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008-11-22",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Memorial to Léon Blum in Kibbutz Kfar Blum, Israel, 2008"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jouy-en-Josas%20Comm%C3%A9mo.%20Blum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jouy-en-Josas_Comm%C3%A9mo._Blum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ℍenry Salomé (Jaser !) 06:26, 3 November 2006 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-11-02",
+   "width": 2017,
+   "height": 1773,
+   "caption": "Plaque to Léon Blum in Jouy-en-Josas, France, 2006"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20BLUM%20L%20CIM-JouyEnJosas%202015-10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HC_BLUM_L_CIM-JouyEnJosas_2015-10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ederolland EdR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-23",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Grave of Léon Blum in the cemetery of Jouy-en-Josas, 2015"
   }
  ],
  "check": {

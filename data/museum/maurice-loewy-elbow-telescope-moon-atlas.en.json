@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Inventor",
@@ -148,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -206,7 +210,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -286,7 +292,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -349,7 +358,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -411,7 +422,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -472,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s7",
@@ -547,7 +565,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10",
+    "m12",
+    "m21"
+   ]
   },
   {
    "id": "s8",
@@ -591,7 +614,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m11",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -635,7 +664,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -714,7 +745,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m19",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1705,7 +1740,413 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/21-7-31%2C%20observatoire%20de%20Paris%2C%20petit%20%C3%A9quatorial%20coud%C3%A9%20%28lunette%29%20%28photom%C3%A9trie%29%20-%20btv1b53246723w.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:21-7-31,_observatoire_de_Paris,_petit_%C3%A9quatorial_coud%C3%A9_(lunette)_(photom%C3%A9trie)_-_btv1b53246723w.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 8502,
+   "height": 6134,
+   "caption": "The small elbow telescope (petit équatorial coudé) at the Paris Observatory, July 1931"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20elements%20of%20astronomy%3B%20a%20textbook%20%281919%29%20%2814781945442%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_elements_of_astronomy;_a_textbook_(1919)_(14781945442).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1919",
+   "width": 1944,
+   "height": 1304,
+   "caption": "Illustration of the elbow telescope in Paris, from a 1919 astronomy textbook"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Loevy%20i.e.%20Loewy%20-%20btv1b531911559.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Loevy_i.e._Loewy_-_btv1b531911559.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Nadar. Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1875",
+   "width": 3240,
+   "height": 4364,
+   "caption": "Maurice Loewy, studio portrait by Atelier Nadar"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Loewy%2C%20membre%20%28de%20l%27%29Institut%2C%20directeur%20de%20%28l%27%29Observatoire%20-%20btv1b53222848b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Loewy,_membre_(de_l%27)Institut,_directeur_de_(l%27)Observatoire_-_btv1b53222848b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1907",
+   "width": 6226,
+   "height": 8548,
+   "caption": "Maurice Loewy, director of the Observatory, at a desk, 1907"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/22-7-31%2C%20observatoire%20de%20Paris%2C%20oculaire%20du%20petit%20%C3%A9quatorial%20coud%C3%A9%20-%20btv1b532466887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:22-7-31,_observatoire_de_Paris,_oculaire_du_petit_%C3%A9quatorial_coud%C3%A9_-_btv1b532466887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "date": "1931",
+   "width": 8502,
+   "height": 6134,
+   "caption": "The eyepiece of the small elbow telescope at the Paris Observatory, July 1931"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maanlandschap%20%28pl.V%29%2C%20RP-F-2005-107-398.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maanlandschap_(pl.V),_RP-F-2005-107-398.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1894",
+   "width": 4988,
+   "height": 6298,
+   "caption": "The lunar Apennines, Caucasus and Alps, plate V by Loewy and Puiseux, 1894"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20lunaire.%20Rayonnement%20de%20tycho-phase%20croissante%20%28pl.%20XXXVI%29%2C%20RP-F-2007-390.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photographie_lunaire._Rayonnement_de_tycho-phase_croissante_(pl._XXXVI),_RP-F-2007-390.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1899",
+   "width": 2000,
+   "height": 2500,
+   "caption": "Rays around the lunar crater Tycho, photographed by Loewy and Puiseux, November 1899"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gezicht%20op%20de%20maan%20Photographie%20lunaire%20obtenue%20a%20l%27observatoire%20de%20Paris%20%28titel%20op%20object%29%2C%20RP-F-2001-7-1347A-5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_maan_Photographie_lunaire_obtenue_a_l%27observatoire_de_Paris_(titel_op_object),_RP-F-2001-7-1347A-5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1894",
+   "width": 5752,
+   "height": 4262,
+   "caption": "The Moon on 14 February 1894, taken with the large elbow telescope by Loewy and Puiseux"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Loewy%20%28de%20l%27Obervatoire%29%20-%20btv1b53113869c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Loewy_(de_l%27Obervatoire)_-_btv1b53113869c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Nadar. Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1893",
+   "width": 3181,
+   "height": 4253,
+   "caption": "Maurice Loewy in a studio portrait by Atelier Nadar, 1893 or 1894"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moon%20loewy%20puiseux%201894.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moon_loewy_puiseux_1894.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurice Loewy (1833-1907) and Pierre Henri Puiseux (1855-1928)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 2346,
+   "height": 4748,
+   "caption": "A half Moon photographed by Maurice Loewy and Pierre Puiseux, 1894"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arzachel%2C%20Alphonse%2C%20Ptolemee%2C%20by%20Maurice%20Loewy%20%28Getty%201043ZE%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arzachel,_Alphonse,_Ptolemee,_by_Maurice_Loewy_(Getty_1043ZE).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurice Loewy",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 443,
+   "height": 600,
+   "caption": "The lunar craters Arzachel, Alphonsus and Ptolemaeus, photographed by Loewy and Puiseux"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PierrePuiseuxD%C3%A9butVingti%C3%A8me.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PierrePuiseuxD%C3%A9butVingti%C3%A8me.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auteur inconnu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 729,
+   "height": 941,
+   "caption": "Portrait of Pierre Puiseux, early 20th century"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gezicht%20op%20de%20maan%20Photographie%20lunaire%20obtenue%20a%20l%27observatoire%20de%20Paris%20%28titel%20op%20object%29%2C%20RP-F-2001-7-1347D-16.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_maan_Photographie_lunaire_obtenue_a_l%27observatoire_de_Paris_(titel_op_object),_RP-F-2001-7-1347D-16.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1897",
+   "width": 6936,
+   "height": 4892,
+   "caption": "The crescent Moon on 7 March 1897, photographed by Loewy and Puiseux, in a book"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gezicht%20op%20de%20maan%20Photographie%20lunaire%20obtenue%20a%20l%27observatoire%20de%20Paris%20%28titel%20op%20object%29%2C%20RP-F-2001-7-1347D-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_maan_Photographie_lunaire_obtenue_a_l%27observatoire_de_Paris_(titel_op_object),_RP-F-2001-7-1347D-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1896",
+   "width": 6934,
+   "height": 4890,
+   "caption": "The Moon on 23 February 1896, photographed by Loewy and Puiseux, in a book"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20Observatory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_Observatory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-04-14",
+   "width": 3888,
+   "height": 2592,
+   "caption": "A rusted structure at the Paris Observatory, 2011"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Morvan%2C%20Carte%20photographique%20de%20la%20Lune%20%281914%29%2C%20plate%20XVII%20%28NGA%202018.22.1.17%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Morvan,_Carte_photographique_de_la_Lune_(1914),_plate_XVII_(NGA_2018.22.1.17).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Le Morvan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1914",
+   "width": 3247,
+   "height": 4096,
+   "caption": "The Moon on 22 March 1899, taken with Paris's large elbow telescope, from Le Morvan's map"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carte%20Photographique%20Syst%C3%A9matique%20de%20la%20Lune%20%28Phases%20croissantes%20et%20phases%20d%C3%A9croissantes%29%20MET%20DP-13619-019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carte_Photographique_Syst%C3%A9matique_de_la_Lune_(Phases_croissantes_et_phases_d%C3%A9croissantes)_MET_DP-13619-019.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Creator:L. Massard",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1899",
+   "width": 2993,
+   "height": 3793,
+   "caption": "The Moon on 12 February 1905, plate X in Charles Le Morvan's map of the Moon"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Morvan%2C%20Carte%20photographique%20de%20la%20Lune%20%281914%29%2C%20plate%20XVIII%20%28NGA%202018.22.1.18%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Morvan,_Carte_photographique_de_la_Lune_(1914),_plate_XVIII_(NGA_2018.22.1.18).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Le Morvan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1914",
+   "width": 3243,
+   "height": 4096,
+   "caption": "The Moon on 17 April 1902, plate XVIII in Charles Le Morvan's map of the Moon"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Morvan%2C%20Carte%20photographique%20de%20la%20Lune%20%281914%29%2C%20plate%20XVIII.A%20%28NGA%202018.22.1.42%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Morvan,_Carte_photographique_de_la_Lune_(1914),_plate_XVIII.A_(NGA_2018.22.1.42).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Le Morvan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1914",
+   "width": 3259,
+   "height": 4096,
+   "caption": "The Moon on 20 October 1905, taken with the Paris Observatory's large elbow telescope"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Loevy%20%28i.e.%20Loewy%29%20-%20btv1b531911576.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Loevy_(i.e._Loewy)_-_btv1b531911576.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Nadar. Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1875",
+   "width": 3261,
+   "height": 4314,
+   "caption": "Maurice Loewy looking aside, studio portrait by Atelier Nadar"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PierrePuiseuxClich%C3%A9Manuel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PierrePuiseuxClich%C3%A9Manuel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Indication : cliché Manuel",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1929",
+   "width": 508,
+   "height": 600,
+   "caption": "The astronomer and mountaineer Pierre Puiseux"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20Observatory%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_Observatory_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-04-14",
+   "width": 3888,
+   "height": 2592,
+   "caption": "A building with a tower at the Paris Observatory, 2011"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

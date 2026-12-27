@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -131,7 +133,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -165,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -723,7 +732,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1655,7 +1675,289 @@
    "date": "1947-10-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehudi%20Menuhin%2043.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_43.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Annemarie Heinrich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1943",
+   "width": 648,
+   "height": 1000,
+   "caption": "תצלום של יהודי מנוחין משנת 1941, עם הקדשה וחתימה משנת 1943"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CBS%2002%201937%20Yehudi%20Menuhin%20and%20his%20sister%20Hephzibah.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CBS_02_1937_Yehudi_Menuhin_and_his_sister_Hephzibah.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "CBS",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1937-02-01",
+   "width": 1400,
+   "height": 1530,
+   "caption": "הכנר יהודי מנוחין ואחותו הפסנתרנית חפציבה בניו יורק, 1937"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehudi%20Menuhin%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1937",
+   "width": 485,
+   "height": 762,
+   "caption": "תצלום יחסי ציבור של יהודי מנוחין, 1937"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-12786%2C%20Bruno%20Walter%20und%20Yehudin%20Menuhin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12786,_Bruno_Walter_und_Yehudin_Menuhin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1929",
+   "width": 528,
+   "height": 792,
+   "caption": "יהודי מנוחין הצעיר עם המנצח ברונו ולטר בברלין, אפריל 1929"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%2013%20-jarige%20violist%20Yehudi%20Menuhin%20%281916-1999%29%20met%20zijn%20begeleider%20bij%20aankomst%20in%20Nederland%2C%20SFA022002903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_13_-jarige_violist_Yehudi_Menuhin_(1916-1999)_met_zijn_begeleider_bij_aankomst_in_Nederland,_SFA022002903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1929",
+   "width": 2049,
+   "height": 3510,
+   "caption": "יהודי מנוחין בן ה-13 עם מלווהו בהגיעו להולנד, 1929"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CH-KBAR%20-%20Yehudi%20Menuhin%20in%20der%20Lukaskirche%20Luzern%20-%20KB-021133.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CH-KBAR_-_Yehudi_Menuhin_in_der_Lukaskirche_Luzern_-_KB-021133.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maeder, Herbert, 1930–2017",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1957",
+   "width": 3780,
+   "height": 5669,
+   "caption": "יהודי מנוחין בחזרה עם תזמורת קאמרית בכנסיית לוקאס בלוצרן, 1957"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehudi%20Menuhin%20visit%20to%20Israel%20%28997009326698205171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_visit_to_Israel_(997009326698205171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1963",
+   "width": 1586,
+   "height": 1547,
+   "caption": "יהודי מנוחין בביקור בישראל, 1963"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/75%20Jarig%20bestaan%20Concertgebouw%20in%20Amsterdam%20Hephzibah%20en%20Yehudi%20Menuhin%2C%20Bestanddeelnr%20914-9987.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:75_Jarig_bestaan_Concertgebouw_in_Amsterdam_Hephzibah_en_Yehudi_Menuhin,_Bestanddeelnr_914-9987.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joop van Bilsen for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1963-04-02",
+   "width": 4115,
+   "height": 3304,
+   "caption": "חפציבה ויהודי מנוחין בחגיגות 75 שנה לקונצרטחבאו באמסטרדם, 2 באפריל 1963"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hepsyba%20en%20Yehudi%20Menuhin%20%281963%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hepsyba_en_Yehudi_Menuhin_(1963).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joop van Bilsen for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1963-04-01",
+   "width": 3044,
+   "height": 2283,
+   "caption": "חפציבה ויהודי מנוחין באמסטרדם, 1 באפריל 1963"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CODE720-1958-GG-cu-Yehudi-Mehuhin-David-Oistrach-aplauze.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CODE720-1958-GG-cu-Yehudi-Mehuhin-David-Oistrach-aplauze.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ioana Georgescu-Răileanu ( IGeorgescuR ), OanaMihaelaC",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-14",
+   "width": 4157,
+   "height": 2583,
+   "caption": "ג'ורג'ה ג'ורג'סקו עם יהודי מנוחין ודוד אויסטרך בפסטיבל אנסקו, 1958"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-81100-0188%2C%20Leipziger%20Fr%C3%BChjahrsmesse%2C%20Menuhin-Konzert%20mit%20Gewandhaus-Orchester.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-81100-0188,_Leipziger_Fr%C3%BChjahrsmesse,_Menuhin-Konzert_mit_Gewandhaus-Orchester.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hochneder, Christa",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1981",
+   "width": 581,
+   "height": 576,
+   "caption": "יהודי מנוחין עם תזמורת הגוואנדהאוס בלייפציג, מרץ 1961"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aankomst%20Jehudi%20Menukin%20op%20Schiphol%2C%20Bestanddeelnr%20918-0219.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aankomst_Jehudi_Menukin_op_Schiphol,_Bestanddeelnr_918-0219.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack de Nijs for Anefo / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1965-07-29",
+   "width": 2496,
+   "height": 2607,
+   "caption": "יהודי מנוחין עם הגעתו לשדה התעופה סכיפהול, 29 ביולי 1965"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehudi%20Menuhin%20%26%20Stephane%20Grappelli%20Allan%20Warren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_%26_Stephane_Grappelli_Allan_Warren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan warren",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1976",
+   "width": 4728,
+   "height": 4495,
+   "caption": "סטפן גרפלי ויהודי מנוחין, 1976"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Clare%20with%20Yehudi%20Menuhin%20%26%20Stephane%20Grappelli%20Allan%20Warren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alan_Clare_with_Yehudi_Menuhin_%26_Stephane_Grappelli_Allan_Warren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan Warren",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 9807,
+   "height": 9082,
+   "caption": "יהודי מנוחין, אלן קלייר וסטפן גרפלי באולפני אבי רוד בלונדון"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehudi%20Menuhin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "World Economic Forum from Cologny, Switzerland",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1999",
+   "width": 796,
+   "height": 518,
+   "caption": "יהודי מנוחין והסופר פאולו קואלו בפורום הכלכלי העולמי בדאבוס, ינואר 1999"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

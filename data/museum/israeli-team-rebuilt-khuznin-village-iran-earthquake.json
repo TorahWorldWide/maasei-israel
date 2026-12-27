@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "האסון",
@@ -168,7 +170,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -479,7 +487,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -1636,7 +1646,115 @@
    "date": "2018-04-03"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photos-of-an-Old-Earthquake-in-Iran%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photos-of-an-Old-Earthquake-in-Iran_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 500,
+   "height": 343,
+   "caption": "אנשים עומדים בין ההריסות אחרי רעידת האדמה בבואין זהרה, 1962"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photos-of-an-Old-Earthquake-in-Iran%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photos-of-an-Old-Earthquake-in-Iran_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 350,
+   "height": 420,
+   "caption": "אישה וגבר יושבים על ערימת הריסות אחרי רעידת האדמה בבואין זהרה, 1962"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photos-of-an-Old-Earthquake-in-Iran%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photos-of-an-Old-Earthquake-in-Iran_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 350,
+   "height": 484,
+   "caption": "אישה עומדת עם ילד על גבה בין ההריסות, רעידת האדמה בבואין זהרה, 1962"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1962%20Buin%20Zahra%20earthquake%20intensity.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1962_Buin_Zahra_earthquake_intensity.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2020-06-03",
+   "width": 787,
+   "height": 965,
+   "caption": "מפת עוצמת הרעידה של 1962 בבואין זהרה, המכון הגאולוגי של ארצות הברית"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SC565222%20%282721469529%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SC565222_(2721469529).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otis Historical Archives National Museum of Health and Medicine",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-08-01",
+   "width": 2422,
+   "height": 2986,
+   "caption": "חובש אמריקאי מאכיל תינוקת שנולדה בבית חולים שדה שנשלח לסייע לנפגעי הרעידה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buin%20Zahra%20%282022%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buin_Zahra_(2022).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Parsa 2au",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-04",
+   "width": 3000,
+   "height": 2537,
+   "caption": "רחוב בבואין זהרה, 2022"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

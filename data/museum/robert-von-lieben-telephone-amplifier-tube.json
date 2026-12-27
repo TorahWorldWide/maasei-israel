@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -170,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -473,7 +477,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -515,7 +521,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -581,7 +590,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -629,7 +640,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -697,7 +712,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1589,7 +1607,193 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20Museum%20of%20Technology%2C%20Berlin%202017%20015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_Museum_of_Technology,_Berlin_2017_015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-04",
+   "width": 3456,
+   "height": 5184,
+   "caption": "שפופרת ליבן במוזאון הטכנולוגיה הגרמני בברלין, 2017"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lieben-robert-in-1926-02-12-radio-wien-jg02-nr20-s27-foto-h-c-kosel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lieben-robert-in-1926-02-12-radio-wien-jg02-nr20-s27-foto-h-c-kosel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Clemens Kosel (1867–1945)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913",
+   "width": 691,
+   "height": 945,
+   "caption": "רוברט פון ליבן בצילום של הרמן קלמנס קוזל"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lieben-Reisz%20vacuum%20tube.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lieben-Reisz_vacuum_tube.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Ambrose Fleming",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1919",
+   "width": 460,
+   "height": 1416,
+   "caption": "שפופרת ליבן ורייס, שפופרת מגבירה מוקדמת, מתוך ספר משנת 1919"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telefunken%20Liebenr%C3%B6hre%20DMM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Telefunken_Liebenr%C3%B6hre_DMM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Drahtlos",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-29",
+   "width": 4280,
+   "height": 1475,
+   "caption": "שפופרת ליבן של טלפונקן, בערך 1925, המוזאון הגרמני במינכן"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20von%20Lieben%20and%20Anny%20Schindler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_von_Lieben_and_Anny_Schindler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Clemens Kosel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1911",
+   "width": 800,
+   "height": 1121,
+   "caption": "רוברט פון ליבן ואשתו, השחקנית אני שינדלר, 1911"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meissner%20radiotelephone%20transmitter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meissner_radiotelephone_transmitter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred N. Goldsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1917",
+   "width": 811,
+   "height": 1026,
+   "caption": "משדר הרדיו טלפון של אלכסנדר מייסנר מ־1913, ובו שפופרת ליבן ורייס"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanden%20Heinrich%20Doppeldecker%20Robert%20von%20Lieben%20Steinfeld%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sanden_Heinrich_Doppeldecker_Robert_von_Lieben_Steinfeld_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinrich Sanden (1877–1946)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910-02-26",
+   "width": 896,
+   "height": 769,
+   "caption": "מטוס רייט של רוברט פון ליבן, ליד ההגה הטייס ויזנבאך, פברואר 1910"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien01%20Schottenbastei007-9%202017-12-30%20GuentherZ%20GD%20Lieben%200025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien01_Schottenbastei007-9_2017-12-30_GuentherZ_GD_Lieben_0025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GuentherZ",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2017-12-30",
+   "width": 4608,
+   "height": 3456,
+   "caption": "לוח זיכרון לרוברט פון ליבן ברחוב שוטנבסטיי 7 עד 9 בווינה, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien04%20Argentinierstrasse030%202018-10-12%20GuentherZ%20GD%20Rundfunk%202270.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien04_Argentinierstrasse030_2018-10-12_GuentherZ_GD_Rundfunk_2270.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GuentherZ",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2018-10-12",
+   "width": 4608,
+   "height": 3456,
+   "caption": "לוח זיכרון לחלוצי הרדיו ברחוב ארגנטינייר 30 בווינה, 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lieben%20family%20grave%20%28I%29%2C%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lieben_family_grave_(I),_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Papergirl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-08",
+   "width": 3888,
+   "height": 5184,
+   "caption": "קבר משפחת ליבן, שבו קבור גם רוברט פון ליבן, 2016"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

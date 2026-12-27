@@ -289,7 +289,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -382,7 +384,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -537,7 +542,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -659,7 +666,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -713,7 +725,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1706,6 +1725,260 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Goldfaden.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Goldfaden.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt (Ausschnitt Abraham Goldfaden von birkho)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2022-06-06",
+   "width": 795,
+   "height": 1275,
+   "caption": "אברהם גולדפאדן, משורר ומלחין יידי"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Grodner%2C%20Eduard%20Margules%2C%20Kheym%20Shmuel%20Lukatsher%2C%20Avrom%20Akselrod.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Grodner,_Eduard_Margules,_Kheym_Shmuel_Lukatsher,_Avrom_Akselrod.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1874",
+   "width": 1746,
+   "height": 2034,
+   "caption": "ישראל גרודנר עם השחקנים מרגוליס, לוקאצ'ר ואקסלרוד, 1874"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20of%20Abraham%20Goldfaden%20in%20Iasi%2C%20Romania.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monument_of_Abraham_Goldfaden_in_Iasi,_Romania.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avishai Teicher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2002",
+   "width": 789,
+   "height": 1181,
+   "caption": "האנדרטה לאברהם גולדפאדן ביאשי שברומניה, 2002"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avraham%20goldfaden.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Avraham_goldfaden.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. GORIN, Author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2012-04-23",
+   "width": 700,
+   "height": 499,
+   "caption": "אברהם גולדפאדן, מתוך ספרו של ב. גורין על התיאטרון היידי"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Goldfaden%20in%20London.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Goldfaden_in_London.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1890",
+   "width": 903,
+   "height": 1134,
+   "caption": "אברהם גולדפאדן בלונדון, שנות ה-90 של המאה ה-19"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalman%20Marmor%20and%20Abraham%20Goldfaden%2C%20considered%20the%20father%20of%20the%20Yiddish%20theater%2C%20London%2C%20circa%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kalman_Marmor_and_Abraham_Goldfaden,_considered_the_father_of_the_Yiddish_theater,_London,_circa_1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1905",
+   "width": 500,
+   "height": 744,
+   "caption": "קלמן מרמור ואברהם גולדפאדן בלונדון, 1905 לערך"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldfaden%20-%20a%20zecea%20porunca.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldfaden_-_a_zecea_porunca.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1892",
+   "width": 644,
+   "height": 964,
+   "caption": "כרזה ברומנית למחזה הדיבר העשירי מאת גולדפאדן, 1892"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two%20Kuni%20Lemel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Two_Kuni_Lemel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Haimlevy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-21",
+   "width": 2018,
+   "height": 2471,
+   "caption": "שער המחזה שני קוני למל מאת גולדפאדן"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamps%20of%20Romania%2C%202009-62.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamps_of_Romania,_2009-62.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Post of Romania",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2006",
+   "width": 1490,
+   "height": 640,
+   "caption": "בול רומני משנת 2009 לכבוד גולדפאדן והתיאטרון היידי הראשון"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bustul%20lui%20Avraham%20Goldfaden%20din%20Ia%C5%9Fi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bustul_lui_Avraham_Goldfaden_din_Ia%C5%9Fi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cezar Suceveanu",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2009",
+   "width": 2304,
+   "height": 3072,
+   "caption": "פסל הראש של אברהם גולדפאדן ביאשי"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sorceress%20Goldfaden%20GOSET%201922.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sorceress_Goldfaden_GOSET_1922.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 1332,
+   "height": 782,
+   "caption": "סצנה מהצגת המכשפה מאת גולדפאדן בתיאטרון גוסט, 1922"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldfaden%20-%20poster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldfaden_-_poster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown; image of Goldfaden at the top is credited to \"Crane Co. NY\"",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1870",
+   "width": 567,
+   "height": 796,
+   "caption": "כרזה ביידיש ובעברית עם דיוקנו של אברהם גולדפאדן"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Goldfaden%20Ben-Ami%201908.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Goldfaden_Ben-Ami_1908.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1908",
+   "width": 855,
+   "height": 1100,
+   "caption": "כריכת התווים של בן עמי מאת אברהם גולדפאדן, 1908"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shulamith%20arr.%20Russotto.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shulamith_arr._Russotto.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1898",
+   "width": 625,
+   "height": 871,
+   "caption": "שער התווים של שולמית מאת גולדפאדן בעיבוד הנרי רוסוטו, 1898"
   }
  ],
  "check": {

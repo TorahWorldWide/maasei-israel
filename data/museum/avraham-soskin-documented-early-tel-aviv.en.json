@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -140,7 +142,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -203,7 +207,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -289,7 +296,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -359,7 +368,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -503,7 +514,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -629,7 +644,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -1648,7 +1666,188 @@
    "date": "2009-04-17"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TelAviv-Founding.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TelAviv-Founding.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avraham Soskin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1909",
+   "width": 1457,
+   "height": 998,
+   "caption": "A crowd on the sand dunes north of Jaffa, photographed by Avraham Soskin"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A1%D7%95%D7%A1%D7%A7%D7%99%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A1%D7%95%D7%A1%D7%A7%D7%99%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1963",
+   "width": 297,
+   "height": 433,
+   "caption": "The photographer Avraham Soskin"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%A8%D7%90%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%201908%20-%201926.%20%D7%94%D7%90%D7%A1%D7%99%D7%A4%D7%94%20%D7%94%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%AA%20%D7%A9%D7%9C%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%201908%20.%20%D7%94%D7%92%D7%A8%D7%9C%D7%AA%20%D7%94%D7%9E%D7%92%D7%A8%D7%A9%D7%99%D7%9D-PHAL-1614165.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A8%D7%90%D7%95%D7%AA_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_1908_-_1926._%D7%94%D7%90%D7%A1%D7%99%D7%A4%D7%94_%D7%94%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%AA_%D7%A9%D7%9C_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_1908_._%D7%94%D7%92%D7%A8%D7%9C%D7%AA_%D7%94%D7%9E%D7%92%D7%A8%D7%A9%D7%99%D7%9D-PHAL-1614165.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "הארכיון הציוני המרכזי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1908",
+   "width": 500,
+   "height": 500,
+   "caption": "The crowd on the sand, catalogued by the Central Zionist Archives as \"the plot lottery\""
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elkonin%20hotel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elkonin_hotel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אברהם סוסקין Avraham Soskin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1964",
+   "width": 1073,
+   "height": 769,
+   "caption": "The Elkonin Hotel in its early years, photographed by Avraham Soskin"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umjuny01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Umjuny01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avraham Soskin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 2816,
+   "height": 2060,
+   "caption": "The hut of the Hadera commune at Umm Juni, photographed by Avraham Soskin, 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Zaritsky%20in%201926%2C%20by%20Avraham%20Soskin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Zaritsky_in_1926,_by_Avraham_Soskin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1926",
+   "width": 1026,
+   "height": 1597,
+   "caption": "Joseph Zaritsky, photographed by Avraham Soskin, 1926"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Chana%20Orloff%20by%20Avraham%20Soskin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Chana_Orloff_by_Avraham_Soskin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אברהם סוסקין, ישראלי, (יליד רוסיה), 1882-1965",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 373,
+   "height": 500,
+   "caption": "Portrait of Chana Orloff by Avraham Soskin"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daughters%20of%20Judaea%20in%20the%20present.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daughters_of_Judaea_in_the_present.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 720,
+   "height": 1076,
+   "caption": "Sisters Ester and Yehudit Wissotzky, Herzliya Gymnasium pupils, on a Soskin postcard"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%97%D7%96%D7%95%D7%A8%20%D7%9B%D7%90%201932%20%D7%91%D7%A9%D7%A2%D7%AA%20%D7%9E%D7%91%D7%97%D7%9F%20%D7%94%D7%91%D7%95%D7%97%D7%9F%20%D7%94%D7%A8%D7%A8%D7%99%20%D7%9C%D7%99%D7%93%20%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%94%D7%9E%D7%A9%D7%92%D7%99%D7%97%D7%99%D7%9D-%20%D7%A9%D7%9E%D7%A2%D7%95%D7%A0%D7%95%D7%91%D7%99%D7%A5%20%D7%94%D7%A8%D7%A8%D7%99%20btm10116.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%97%D7%96%D7%95%D7%A8_%D7%9B%D7%90_1932_%D7%91%D7%A9%D7%A2%D7%AA_%D7%9E%D7%91%D7%97%D7%9F_%D7%94%D7%91%D7%95%D7%97%D7%9F_%D7%94%D7%A8%D7%A8%D7%99_%D7%9C%D7%99%D7%93_%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%94%D7%9E%D7%A9%D7%92%D7%99%D7%97%D7%99%D7%9D-_%D7%A9%D7%9E%D7%A2%D7%95%D7%A0%D7%95%D7%91%D7%99%D7%A5_%D7%94%D7%A8%D7%A8%D7%99_btm10116.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1932",
+   "width": 476,
+   "height": 340,
+   "caption": "Herzliya Gymnasium pupils during an exam, photographed by Avraham Soskin, 1932"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%92%D7%99%D7%9E%D7%A0%D7%A1%D7%99%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%92%D7%99%D7%9E%D7%A0%D7%A1%D7%99%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "חיים ליפשיץ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-20",
+   "width": 3967,
+   "height": 2853,
+   "caption": "Negative of a Soskin photograph: a class at the Herzliya Gymnasium, around 1912"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

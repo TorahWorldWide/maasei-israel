@@ -180,7 +180,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -273,7 +275,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m11"
    ]
   },
   {
@@ -337,7 +340,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -394,7 +401,8 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m4"
    ]
   },
   {
@@ -566,7 +574,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -730,7 +740,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1767,6 +1779,155 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Methuselah-Ketura-2018-10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Methuselah-Ketura-2018-10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DASonnenfeld",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-09",
+   "width": 3015,
+   "height": 3773,
+   "caption": "The \"Methuselah\" date palm at Kibbutz Ketura, germinated in 2005 from a Masada seed; 2018 photo"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KeturaMar172022%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KeturaMar172022_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-03-17",
+   "width": 3998,
+   "height": 2052,
+   "caption": "A view of Ketura, March 2022"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qetura%20sign.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Qetura_sign.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chaver83 ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2007",
+   "width": 816,
+   "height": 612,
+   "caption": "Road sign to Ketura and the Arava Institute, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Date%20palm%20trees%20in%20Kibbutz%20Ketura.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Date_palm_trees_in_Kibbutz_Ketura.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-02-03",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Date palm trees at Kibbutz Ketura in the Negev, 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sestertius%20-%20Vespasiano%20-%20Iudaea%20Capta-RIC%200424.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sestertius_-_Vespasiano_-_Iudaea_Capta-RIC_0424.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CNG",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2002",
+   "width": 691,
+   "height": 350,
+   "caption": "Roman coin of Vespasian, struck 71 AD, with a mourning woman beneath a palm tree"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AIES-dormitories-2018.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AIES-dormitories-2018.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DASonnenfeld",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-08",
+   "width": 3008,
+   "height": 3282,
+   "caption": "Student dormitories of the Arava Institute at Ketura, October 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%98%D7%95%D7%A8%D7%94.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%98%D7%95%D7%A8%D7%94.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "tomer_chelouche",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2006",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Ketura, in the Negev, seen from above"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qetura%20from%20outside.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Qetura_from_outside.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chaver83 ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007",
+   "width": 816,
+   "height": 612,
+   "caption": "Kibbutz Ketura seen from outside, 2007"
   }
  ],
  "check": {

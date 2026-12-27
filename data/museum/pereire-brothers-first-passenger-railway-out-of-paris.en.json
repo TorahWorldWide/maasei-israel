@@ -161,7 +161,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -210,7 +213,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m7"
    ]
   },
   {
@@ -286,7 +291,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -408,7 +415,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -538,7 +547,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -624,7 +635,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m11",
+    "m13",
+    "m15",
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -671,7 +688,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -712,7 +732,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1580,6 +1607,372 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Lazare%20Europe-4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saint-Lazare_Europe-4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vues de Paris, Saint-Cloud, Versailles, Fontainebleau (1837), planche 17, Arnout, Jean-Baptiste (1788-1865) Peintre lithographe, Lemercier, Bernard et Cie. [Lit",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2020-11-15",
+   "width": 975,
+   "height": 798,
+   "caption": "Print of the temporary station of the Paris to Saint-Germain railway, Place de l'Europe, Paris"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A8res%20pereire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fr%C3%A8res_pereire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon-Louis Chapon (1836-1918) d'apr. une photographie de Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1863",
+   "width": 400,
+   "height": 497,
+   "caption": "Émile and Isaac Pereire in an engraving from 1863"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A8res%20Rothschild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fr%C3%A8res_Rothschild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "d'après Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1863",
+   "width": 600,
+   "height": 495,
+   "caption": "Émile Pereire (left) and Isaac Pereire, drawn after photographs by Nadar, 1863"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20Pereire%2C%20financier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Pereire,_financier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1854",
+   "width": 1024,
+   "height": 1310,
+   "caption": "Émile Pereire photographed by Nadar, between 1854 and 1860"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac.Pereire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac.Pereire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1850",
+   "width": 731,
+   "height": 1207,
+   "caption": "Isaac Pereire photographed by Nadar"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20Pereire%20%281800-1875%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Pereire_(1800-1875).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Jalabert, d'après Paul Delaroche",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1894",
+   "width": 606,
+   "height": 886,
+   "caption": "Émile Pereire (1800-1875) in a painted portrait"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inauguration%20du%20chemin%20de%20fer%20du%20Midi%20de%20Bordeaux%20%C3%A0%20S%C3%A8te.%20-%20FRAC31555%2026Fi101%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inauguration_du_chemin_de_fer_du_Midi_de_Bordeaux_%C3%A0_S%C3%A8te._-_FRAC31555_26Fi101_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LE GRAY, Gustave (30/08/1820-29/07/1884). Auteur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1857",
+   "width": 2877,
+   "height": 2207,
+   "caption": "Inauguration of the Bordeaux to Sète railway line, 2 April 1857"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Fr%C3%A8res%20Pereire%2C%20Promenade%20Pereire%2C%20Paris%2017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Fr%C3%A8res_Pereire,_Promenade_Pereire,_Paris_17.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikimedia Commons / Mu",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-23",
+   "width": 1510,
+   "height": 1705,
+   "caption": "Memorial plaque to Émile and Isaac Pereire at the Promenade Pereire, Paris, 2010"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SaintGermain%20Pereire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SaintGermain_Pereire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boubloub",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-06",
+   "width": 3024,
+   "height": 4032,
+   "caption": "A plaque on Émile Pereire's role in developing a quarter of Saint-Germain-en-Laye, 2021"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pereire-Lebreton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pereire-Lebreton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Le Breton",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 1998,
+   "height": 1349,
+   "caption": "The steamer Pereire in a 19th-century picture"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20pereire.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_pereire.tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bonnat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1850",
+   "width": 654,
+   "height": 808,
+   "caption": "Isaac Pereire (1806-1880), painted by Léon Bonnat"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20d%27Emile%20P%C3%A9reire%2C%20%281800-1875%29%2C%20%28banquier%2C%20d%C3%A9put%C3%A9%29%2C%20PH55056%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_d%27Emile_P%C3%A9reire,_(1800-1875),_(banquier,_d%C3%A9put%C3%A9),_PH55056_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Nadar, photographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1860",
+   "width": 2878,
+   "height": 4552,
+   "caption": "Émile Pereire photographed by the Nadar studio"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20P%C3%A9reire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_P%C3%A9reire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean Baptiste Adolphe Lafosse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1865",
+   "width": 832,
+   "height": 1162,
+   "caption": "Émile Pereire, 1865"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac-Pereire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac-Pereire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 845,
+   "height": 1186,
+   "caption": "Isaac Pereire photographed by the Nadar studio, 19th century"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Pereire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Pereire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1850",
+   "width": 908,
+   "height": 1190,
+   "caption": "Isaac Pereire seated, photographed by the Nadar studio"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20Isaac%20P%C3%A9reire%2C%20d%C3%A9c%C3%A9d%C3%A9.%20G.31939.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._Isaac_P%C3%A9reire,_d%C3%A9c%C3%A9d%C3%A9._G.31939.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bocourt, Etienne-Gabriel (Paris, 24–08–1821 - après 1882), graveur",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 2392,
+   "height": 3000,
+   "caption": "Engraving of Isaac Pereire from Le Monde illustré, published after his death"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20famille%20Pereire%20vers%201875.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_famille_Pereire_vers_1875.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1875",
+   "width": 4629,
+   "height": 3223,
+   "caption": "The Pereire family in an old photograph, photographer unknown"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20Pereire.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_Pereire.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomon",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-17",
+   "width": 4608,
+   "height": 3456,
+   "caption": "The tomb of Isaac and Émile Pereire, 2016"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcachon%20-%20villa%20P%C3%A9reire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arcachon_-_villa_P%C3%A9reire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Neurdein (1900-1910)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1900",
+   "width": 996,
+   "height": 653,
+   "caption": "Villa Pereire in Arcachon on a postcard from around 1900"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Bd%20Pereire%20Nord.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Bd_Pereire_Nord.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Jexpire",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-29",
+   "width": 5184,
+   "height": 3888,
+   "caption": "A street sign for Boulevard Pereire Nord, 2019"
   }
  ],
  "check": {

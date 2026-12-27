@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -184,7 +186,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -353,7 +357,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -478,7 +484,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -547,7 +556,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m8",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -621,7 +639,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -702,7 +722,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m15",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1656,7 +1681,327 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Iffla%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Iffla_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 1085,
+   "height": 1600,
+   "caption": "דניאל איפלה, תצלום מלפני 1907"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pavillon%20Osiris%20Rueil%20Malmaison.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pavillon_Osiris_Rueil_Malmaison.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moonik",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-09-19",
+   "width": 2948,
+   "height": 2102,
+   "caption": "ביתן אוזיריס בכניסה לאחוזת מלמזון, שנבנה לאוסף של אוזיריס והושלם ב-1924"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20en%20pied%20de%20Daniel%20Iffla%2C%20dit%20Osiris%2C%201897.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_en_pied_de_Daniel_Iffla,_dit_Osiris,_1897.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Édouard Bisson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1897",
+   "width": 407,
+   "height": 637,
+   "caption": "דניאל איפלה, המכונה אוזיריס, בציור של אדואר ביסון, 1897"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bordeaux%20-%20Bateau%20soupe%20Osiris%20%28A.H%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Bateau_soupe_Osiris_(A.H).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "A.H.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1914",
+   "width": 994,
+   "height": 589,
+   "caption": "סירת המרק \"אוזיריס\" בבורדו, בגלויה מסביבות 1914"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20Buffault%20-%20Paris%20IX%20%28FR75%29%20-%202026-12-05%20-%2010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_Buffault_-_Paris_IX_(FR75)_-_2026-12-05_-_10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-12-05",
+   "width": 9269,
+   "height": 10962,
+   "caption": "חזית בית הכנסת ברחוב בופו בפריז"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20Synagogue%20Buffault%20plaque%20308.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_Synagogue_Buffault_plaque_308.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-29",
+   "width": 3776,
+   "height": 2520,
+   "caption": "לוח בבית הכנסת ברחוב בופו: הוקם בידי דניאל אוזיריס איפלה ב-1877"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeanne%20d%27Arc%20Nancy%201889.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jeanne_d%27Arc_Nancy_1889.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marc Baronnet",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-19",
+   "width": 3000,
+   "height": 4000,
+   "caption": "פסל ז'אן דארק מאת פרמייה בנאנסי, 1889, מתנת דניאל אוזיריס איפלה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Henri-Mathieu-Juda%C3%AFsme%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Henri-Mathieu-Juda%C3%AFsme_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ji-Elle",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-20",
+   "width": 2927,
+   "height": 1875,
+   "caption": "לוח מבית הכנסת לשעבר בברוייר, שאוזיריס הקים, 1903"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%205e%20Mus%C3%A9e%20Curie%20Plaque%20762.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_5e_Mus%C3%A9e_Curie_Plaque_762.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-11-12",
+   "width": 4474,
+   "height": 2982,
+   "caption": "לוח לזכר דניאל איפלה אוזיריס במוזיאון קירי בפריז"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb%20of%20Daniel%20Iffla%20at%20Montmartre%20Cemetery%2C%202012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Daniel_Iffla_at_Montmartre_Cemetery,_2012.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Son of Groucho",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-10-09",
+   "width": 7359,
+   "height": 4912,
+   "caption": "קברו של דניאל איפלה בבית הקברות מונמרטר בפריז, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temples%20d%27Osiris%20%28Comic-Finance%2C%201877-08-30%29.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Temples_d%27Osiris_(Comic-Finance,_1877-08-30).jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. B. Humbert",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1877",
+   "width": 1696,
+   "height": 2228,
+   "caption": "\"המקדשים של אוזיריס\", איור מאת ז' ב' הומבר בעיתון קומיק פיננס, 1877"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Henri-Mathieu-Juda%C3%AFsme%20%289%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Henri-Mathieu-Juda%C3%AFsme_(9).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ji-Elle",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-20",
+   "width": 3496,
+   "height": 2955,
+   "caption": "לוח שיש שהקדיש אוזיריס ליהודים ידועי שם, מבית הכנסת לשעבר בברוייר"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20Buffault%20%40%20Paris%20%2831523197340%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_Buffault_@_Paris_(31523197340).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guilhem Vellut from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-12-26",
+   "width": 5472,
+   "height": 3648,
+   "caption": "הכניסה המקומרת של בית הכנסת ברחוב בופו בפריז, 2016"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20Buffault%20-%20Paris%20IX%20%28FR75%29%20-%202026-12-05%20-%208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_Buffault_-_Paris_IX_(FR75)_-_2026-12-05_-_8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-12-05",
+   "width": 4032,
+   "height": 3024,
+   "caption": "החלון העגול בחזית בית הכנסת ברחוב בופו בפריז"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Iffla%20Osiris%20tombe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Iffla_Osiris_tombe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ManoSolo13241324",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-15",
+   "width": 3072,
+   "height": 4080,
+   "caption": "הפסל בקברו של דניאל איפלה אוזיריס בבית הקברות מונמרטר, 2023"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Place%20Daniel%20Iffla%20Osiris%20-%20Rueil-Malmaison%20%28FR92%29%20-%202023-09-07%20-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Place_Daniel_Iffla_Osiris_-_Rueil-Malmaison_(FR92)_-_2023-09-07_-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-07",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שלט כיכר דניאל איפלה אוזיריס ברואי מלמזון, 2023"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Place%20Daniel%20Iffla%20Osiris%20-%20Paris%20IX%20%28FR75%29%20-%202022-01-16%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Place_Daniel_Iffla_Osiris_-_Paris_IX_(FR75)_-_2022-01-16_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-01-16",
+   "width": 3379,
+   "height": 2631,
+   "caption": "שלט כיכר דניאל איפלה אוזיריס בפריז, 2022"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

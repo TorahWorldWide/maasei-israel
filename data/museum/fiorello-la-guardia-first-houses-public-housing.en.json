@@ -151,7 +151,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -184,7 +188,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m14",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -246,7 +254,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m5",
+    "m9",
+    "m15",
+    "m16"
    ]
   },
   {
@@ -441,7 +454,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -554,7 +569,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -635,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +741,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m18",
+    "m19",
+    "m20"
+   ]
   }
  ],
  "disagreements": [
@@ -1663,6 +1688,353 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First-houses-3rd-street.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First-houses-3rd-street.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Americasroof",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-04-02",
+   "width": 2868,
+   "height": 1756,
+   "caption": "First Houses on East 3rd Street in the East Village, New York, 2009"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Guardia%20Swears%20In%20New%20NYCHA%20Members%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Guardia_Swears_In_New_NYCHA_Members_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ACME Newspictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 1073,
+   "height": 782,
+   "caption": "Mayor La Guardia swears in new members of the New York City Housing Authority, 1937"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Houses%20in%20winter%20from%20west.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Houses_in_winter_from_west.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-01-26",
+   "width": 2119,
+   "height": 1680,
+   "caption": "First Houses in Manhattan in the snow, January 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Guardia%20by%20NYT%20Studios%20circa%201934%E2%80%931945%20Trim%20Edit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Guardia_by_NYT_Studios_circa_1934%E2%80%931945_Trim_Edit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York Times Studios",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1934",
+   "width": 2627,
+   "height": 3352,
+   "caption": "Portrait of New York City Mayor Fiorello La Guardia, about 1934 to 1945"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Houses%20in%20winter%20closeup.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Houses_in_winter_closeup.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-01-26",
+   "width": 1720,
+   "height": 1650,
+   "caption": "A closeup of one of the First Houses buildings in Manhattan, January 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Houses%20in%20winter%20from%20east.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Houses_in_winter_from_east.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-01-26",
+   "width": 2048,
+   "height": 1696,
+   "caption": "The row of First Houses buildings seen from the east, January 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20LaGuardia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_LaGuardia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Palumbo, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 2171,
+   "height": 2716,
+   "caption": "Mayor La Guardia speaking over the radio station WNYC, March 23, 1940"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20H.%20La%20Guardia%201933%20Edit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_H._La_Guardia_1933_Edit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1933-11-07",
+   "width": 2447,
+   "height": 3286,
+   "caption": "Fiorello H. La Guardia, November 1933"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20La%20Guardia%20and%20family%20in%201890s.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_La_Guardia_and_family_in_1890s.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 811,
+   "height": 542,
+   "caption": "Fiorello La Guardia and his family at Fort Whipple in the 1890s"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20La%20Guardia%20Age%2013.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_La_Guardia_Age_13.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1895",
+   "width": 294,
+   "height": 540,
+   "caption": "Fiorello La Guardia at age 13"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20and%20Thea%20La%20Guardia.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_and_Thea_La_Guardia.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1921",
+   "width": 403,
+   "height": 559,
+   "caption": "Fiorello La Guardia with his wife Thea Almerigotti, before her death in 1921"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20La%20Guardia%20by%20Underwood%20%26%20Underwood%201918%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_La_Guardia_by_Underwood_%26_Underwood_1918_Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underwood & Underwood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918-07-01",
+   "width": 4256,
+   "height": 5719,
+   "caption": "Portrait of Fiorello La Guardia, 1918"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F.H.%20LaGuardia%20LOC%2016269554128.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F.H._LaGuardia_LOC_16269554128.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 3296,
+   "height": 4866,
+   "caption": "F.H. La Guardia at a desk, between about 1915 and 1920"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LaGuardia%20Vladeck%20Poster%201937%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LaGuardia_Vladeck_Poster_1937_Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Labor Party",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 556,
+   "height": 918,
+   "caption": "American Labor Party campaign poster with La Guardia and Baruch Charney Vladeck, 1937"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20and%20Fiorello%20LaGuardia%20in%20Hyde%20Park%20-%20NARA%20-%20196764.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Fiorello_LaGuardia_in_Hyde_Park_-_NARA_-_196764.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1938",
+   "width": 3000,
+   "height": 2328,
+   "caption": "Franklin D. Roosevelt and Fiorello La Guardia in Hyde Park, August 27, 1938"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opposition%20to%20Prohibition%2C%201930%20Edit.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Opposition_to_Prohibition,_1930_Edit.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Collection of U.S. House of Representatives",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1930",
+   "width": 2248,
+   "height": 2837,
+   "caption": "Congressmen La Guardia and William Sirovich in the debate over Prohibition, 1930"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N.Y.%20Mayor%20visits%20Veteran%20Nebraska%20Senator.%20Washington%2C%20D.C.%2C%20Dec.%2030.%20Following%20a%20call%20on%20Senator%20George%20W.%20Norris%20of%20Nebraska%20today%2C%20New%20York%27s%20Mayor%20Fiorello%20La%20Guardia%20predicted%20that%20the%20LCCN2016874648%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:N.Y._Mayor_visits_Veteran_Nebraska_Senator._Washington,_D.C.,_Dec._30._Following_a_call_on_Senator_George_W._Norris_of_Nebraska_today,_New_York%27s_Mayor_Fiorello_La_Guardia_predicted_that_the_LCCN2016874648_Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1938",
+   "width": 8825,
+   "height": 7289,
+   "caption": "Mayor La Guardia visiting Senator George W. Norris in Washington, December 1938"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20La%20Guardia%20discorso%20Roma%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_La_Guardia_discorso_Roma_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1946-01-01",
+   "width": 546,
+   "height": 416,
+   "caption": "Fiorello La Guardia giving a speech in Rome, 1946"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiorello%20LaGuardia%20Grave%201024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fiorello_LaGuardia_Grave_1024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony22 ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-10-14",
+   "width": 1024,
+   "height": 766,
+   "caption": "The grave of Fiorello La Guardia in Woodlawn Cemetery, Bronx, 2008"
   }
  ],
  "check": {

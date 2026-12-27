@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Office",
@@ -153,7 +155,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -283,7 +287,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -365,7 +372,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -444,7 +453,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -593,7 +604,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -635,7 +649,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +735,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1675,7 +1697,243 @@
    "date": "2025-08-03"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto%20Nathan%20LCCN2014699172.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernesto_Nathan_LCCN2014699172.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 5697,
+   "height": 4116,
+   "caption": "Ernesto Nathan, photographed by the Bain News Service"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto%20Nathan%20in%20San%20Francisco%2C%201915%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernesto_Nathan_in_San_Francisco,_1915_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1915",
+   "width": 287,
+   "height": 400,
+   "caption": "Ernesto Nathan in embroidered ceremonial dress, San Francisco, 1915"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto%20Nathan%20in%20San%20Francisco%2C%201915%20%284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernesto_Nathan_in_San_Francisco,_1915_(4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1915",
+   "width": 271,
+   "height": 400,
+   "caption": "Ernesto Nathan in a plumed hat and ceremonial dress, San Francisco, 1915"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istituto%20Nazionale%20per%20la%20Grafica%20F-N752.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Istituto_Nazionale_per_la_Grafica_F-N752.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alessandro Vasari",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1880",
+   "width": 2479,
+   "height": 1918,
+   "caption": "The Palazzo Senatorio on the Capitoline, Rome's city hall, in an old photograph"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto%20Nathan%20in%20San%20Francisco%2C%201915%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernesto_Nathan_in_San_Francisco,_1915_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915",
+   "width": 606,
+   "height": 400,
+   "caption": "Ernesto Nathan beside an Italian flag, San Francisco, 1915"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomba%20Nathan%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tomba_Nathan_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sofocle77",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010",
+   "width": 1920,
+   "height": 2560,
+   "caption": "Detail of Ernesto Nathan's tomb in the Verano cemetery, Rome, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomba%20Nathan%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tomba_Nathan_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sofocle77",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010-04-22",
+   "width": 1920,
+   "height": 2560,
+   "caption": "The tomb of Ernesto Nathan in the Verano cemetery, Rome, 2010"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome-Italy%2C%20Via%20Torino%20%28Via%20Nazionale%29%20-%20Targa%20Ernesto%20Nathan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rome-Italy,_Via_Torino_(Via_Nazionale)_-_Targa_Ernesto_Nathan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "RenioLinossi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Plaque to Ernesto Nathan, mayor of Rome, on Via Torino in Rome"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E.%20Nathan%20LCCN2014698405.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E._Nathan_LCCN2014698405.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1915-02-10",
+   "width": 2871,
+   "height": 4628,
+   "caption": "Ernesto Nathan on the deck of a ship, 1915"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto%20Nathan%20in%20San%20Francisco%2C%201915%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernesto_Nathan_in_San_Francisco,_1915_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1915",
+   "width": 278,
+   "height": 400,
+   "caption": "Ernesto Nathan in a coat and hat, San Francisco, 1915"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istituto%20Nazionale%20per%20la%20Grafica%20F-N753.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Istituto_Nazionale_per_la_Grafica_F-N753.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alessandro Vasari",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1880",
+   "width": 2461,
+   "height": 1904,
+   "caption": "The Capitoline square in Rome, seen from the Palazzo Senatorio steps, old photograph"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istituto%20Nazionale%20per%20la%20Grafica%20F-N751.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Istituto_Nazionale_per_la_Grafica_F-N751.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alessandro Vasari",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1880",
+   "width": 2475,
+   "height": 1915,
+   "caption": "The steps up to the Palazzo Senatorio on Rome's Capitoline hill, in an old photograph"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F.%20Fezzarotti%2C%20C.G.B.%20Vittelli%2C%20E.%20Nathan%2C%20L.%20Salani%2C%20V.%20Sama%20LCCN2014698404.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F._Fezzarotti,_C.G.B._Vittelli,_E._Nathan,_L._Salani,_V._Sama_LCCN2014698404.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915-02-10",
+   "width": 4659,
+   "height": 2858,
+   "caption": "Ernesto Nathan with Fezzarotti, Vittelli, Salani and Sama, 1915"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

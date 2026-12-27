@@ -157,7 +157,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -219,7 +223,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -349,7 +355,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11",
+    "m12",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -378,7 +389,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -424,7 +438,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -541,7 +557,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -614,7 +633,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m17",
+    "m19"
    ]
   },
   {
@@ -683,7 +704,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m10",
+    "m14",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1614,6 +1640,367 @@
    ],
    "spoken": "tr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Izmir%20historical%20elevator%20tower.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Izmir_historical_elevator_tower.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yusif536",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-29",
+   "width": 1200,
+   "height": 1600,
+   "caption": "Visitors at the entrance of the historic elevator tower in Izmir, 2019"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%202011%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r_2011_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scott Dexter",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-09-30",
+   "width": 2921,
+   "height": 1935,
+   "caption": "The French and Hebrew inscription naming Nissim Levy above the elevator entrance, 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor%20Side%20View%20Izmir%20Turkey.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor_Side_View_Izmir_Turkey.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ergener",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-14",
+   "width": 960,
+   "height": 1280,
+   "caption": "The elevator tower beside the cliff, with Izmir behind it, 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scott Dexter",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-09-30",
+   "width": 2326,
+   "height": 3512,
+   "caption": "A sign at the site says Nesim Levi built the elevator tower in 1907"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor-4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor-4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Levent at Turkish Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008",
+   "width": 2576,
+   "height": 1920,
+   "caption": "The entrance doors of the elevator, with the round inscription above them"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor%20yandan.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor_yandan.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yabancı",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-04-06",
+   "width": 2304,
+   "height": 3072,
+   "caption": "The brick elevator tower in Karataş, Izmir, 2008"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%20%28yandan%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r_(yandan).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yılmaz Uğurlu (metoikos_) from İzmir, Turkey",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-07-09",
+   "width": 1024,
+   "height": 768,
+   "caption": "The elevator tower and the bridge joining it to the clifftop, 2006"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor%20ust%20kisim.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor_ust_kisim.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yabancı",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-04-06",
+   "width": 3072,
+   "height": 2304,
+   "caption": "The upper part of the elevator tower with the bay behind it, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%20%28yukar%C4%B1dan%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r_(yukar%C4%B1dan).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yılmaz Uğurlu (metoikos_) from İzmir, Turkey",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-07-09",
+   "width": 1024,
+   "height": 768,
+   "caption": "The white bridge between the top of the elevator tower and the cliff, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor%20From%20Ground%20Level%20Izmir%20Turkey.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor_From_Ground_Level_Izmir_Turkey.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ergener",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-14",
+   "width": 960,
+   "height": 1280,
+   "caption": "View from street level up the elevator tower in Izmir, 2011"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%2C%202011%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r,_2011_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scott Dexter",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-09-30",
+   "width": 3264,
+   "height": 4928,
+   "caption": "The brick front of the elevator tower in Izmir, 2011"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%20-%20panoramio%20%287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r_-_panoramio_(7).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aziz Akbiyik",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014",
+   "width": 1836,
+   "height": 3264,
+   "caption": "Two doors under an awning bearing the name Asansör, 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ahmetyi1maz",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-08-20",
+   "width": 4687,
+   "height": 2895,
+   "caption": "The elevator tower lit up at night above Izmir, 2017"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarih%C3%AE%20Asans%C3%B6r%202011-07-21%2020.07.13%201791047305.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarih%C3%AE_Asans%C3%B6r_2011-07-21_20.07.13_1791047305.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlahattinKanlıoğlu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-07-21",
+   "width": 2144,
+   "height": 1424,
+   "caption": "The top of the elevator tower and its bridge lit up in the evening, 2011"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor%20View%20from%20Dario%20Moreno%20Street%20Izmir%20Turkey.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor_View_from_Dario_Moreno_Street_Izmir_Turkey.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ergener",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-14",
+   "width": 960,
+   "height": 1280,
+   "caption": "The elevator tower seen from Dario Moreno Street in Izmir, 2011"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Levent at Turkish Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008",
+   "width": 2576,
+   "height": 1920,
+   "caption": "The upper entrance of the elevator on a rainy day"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asansor-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asansor-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Levent at Turkish Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008",
+   "width": 2476,
+   "height": 1845,
+   "caption": "The elevator tower above the houses of Izmir"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asans%C3%B6r%2C%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asans%C3%B6r,_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Patty O'Hara",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-11-12",
+   "width": 1024,
+   "height": 683,
+   "caption": "The elevator tower above neighborhood roofs in Izmir, 2009"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarihi%20Asans%C3%B6r-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarihi_Asans%C3%B6r-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ozlmktv",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-23",
+   "width": 3072,
+   "height": 4096,
+   "caption": "The historic elevator tower seen from below, 2025"
   }
  ],
  "check": {

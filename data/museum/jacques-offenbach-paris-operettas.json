@@ -193,7 +193,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -249,7 +252,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m10"
    ]
   },
   {
@@ -312,7 +317,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m17"
+   ]
   },
   {
    "id": "s4",
@@ -389,7 +397,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -561,7 +571,10 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m6",
+    "m21",
+    "m22"
    ]
   },
   {
@@ -632,7 +645,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m15",
+    "m21",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s9",
@@ -688,7 +707,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -730,7 +754,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m18",
+    "m19",
+    "m20",
+    "m25",
+    "m26"
+   ]
   }
  ],
  "disagreements": [
@@ -1683,6 +1714,422 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Offenbach%20by%20Nadar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_Offenbach_by_Nadar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 2501,
+   "height": 3840,
+   "caption": "ז'אק אופנבך בצילומו של נדאר"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bouffes-Parisiens-Nadar.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bouffes-Parisiens-Nadar.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "date": "1855",
+   "width": 1024,
+   "height": 1205,
+   "caption": "כרזה של נדאר לתיאטרון בוף פריזיין, ובה מופיע גם שם היצירה שני העיוורים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1878%20poster%20for%20Jacques%20Offenbach%27s%20Orph%C3%A9e%20aux%20enfers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1878_poster_for_Jacques_Offenbach%27s_Orph%C3%A9e_aux_enfers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jules Chéret",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1878",
+   "width": 9924,
+   "height": 14091,
+   "caption": "כרזה מאת ז'ול שרה לאורפאוס בשאול של אופנבך, 1878"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carjat%20etienne%20portrait%20de%20jacques-offenbach%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carjat_etienne_portrait_de_jacques-offenbach_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Étienne Carjat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1861",
+   "width": 2811,
+   "height": 4731,
+   "caption": "ז'אק אופנבך בצילומו של אטיין קרז'ה, בין 1861 ל-1865"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Offenbach.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Young_Offenbach.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexandre Laemlein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1850",
+   "width": 254,
+   "height": 380,
+   "caption": "רישום של ז'אק אופנבך הצעיר עם הצ'לו שלו"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Offenbach-in-1840s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Offenbach-in-1840s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Raunheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1846",
+   "width": 470,
+   "height": 612,
+   "caption": "דיוקן של ז'אק אופנבך מאת הרמן ראונהיים, 1846"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Offenbach%20by%20%C3%89douard%20Riou%20%26%20Nadar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_Offenbach_by_%C3%89douard_Riou_%26_Nadar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Édouard Riou / Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1858",
+   "width": 485,
+   "height": 580,
+   "caption": "קריקטורה של אופנבך עם צ'לו מאת נדאר, לפי רישום של אדואר ריו, 1858"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Offenbach-by-Andr%C3%A9-Gill.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques-Offenbach-by-Andr%C3%A9-Gill.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "André Gill",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1874",
+   "width": 495,
+   "height": 483,
+   "caption": "קריקטורה של ז'אק אופנבך מאת אנדרה ז'יל, 1874"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hortense-Schneider-Grande-Duchesse-crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hortense-Schneider-Grande-Duchesse-crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Disdéri (1819–1889)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1867",
+   "width": 752,
+   "height": 1248,
+   "caption": "הורטנס שניידר בתפקיד הדוכסית הגדולה מגרולשטיין, 1867"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbe-Bleue.%20Op%C3%A9ra-bouffe%20en%20trois%20actes%20%26%20quatre%20tableaux%2C%20paroles%20de%20Henri%20Meilhac%20et%20Ludovic%20Hal%C3%A9vy.%20musique%20de%20J.%20Offenbach.%20Ancienne%20maison%20Meissonnier%20ci-devant%20r.%20Dauphine.%20Paris%2C%201%2C%20rue%20de%20la.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbe-Bleue._Op%C3%A9ra-bouffe_en_trois_actes_%26_quatre_tableaux,_paroles_de_Henri_Meilhac_et_Ludovic_Hal%C3%A9vy._musique_de_J._Offenbach._Ancienne_maison_Meissonnier_ci-devant_r._Dauphine._Paris,_1,_rue_de_la.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Delay, Émile (1833-1...). Illustrateur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1866",
+   "width": 3514,
+   "height": 5061,
+   "caption": "כרזה לכחול הזקן של אופנבך, למילים מאת מיילאק והלוי, 1866"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Genevi%C3%A8ve%20de%20Brabant%2C%20op%C3%A9ra-bouffe%20de%20Jacques%20Offenbach%20-%20les%20gendarmes%20Grabuge%20et%20Pitou%20-%20dessin%20-%20de%20Draner%20-%20btv1b64021708.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Genevi%C3%A8ve_de_Brabant,_op%C3%A9ra-bouffe_de_Jacques_Offenbach_-_les_gendarmes_Grabuge_et_Pitou_-_dessin_-_de_Draner_-_btv1b64021708.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Draner (1833-1926). Dessinateur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1867",
+   "width": 2316,
+   "height": 3088,
+   "caption": "איור של דראנר לשני השוטרים בז'נבייב מבראבאן של אופנבך, 1867"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Perichole-royalty-1875.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Perichole-royalty-1875.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published by Richard D'Oyly Carte for Selina Dolaro",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1875",
+   "width": 348,
+   "height": 548,
+   "caption": "עמוד מתוכניית ההצגה המקורית של לה פריקול באנגלית בלונדון, 1875"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoffman-1881-miracle-antonia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hoffman-1881-miracle-antonia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tim riley at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1881",
+   "width": 335,
+   "height": 419,
+   "caption": "אמיל טסקן ואדל איזאק בבכורת סיפורי הופמן, 1881"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bouffes-Parisiens.%20Bagatelle%2C%20op%C3%A9ra-comique%20en%20un%20acte%20de%20H.%20Cr%C3%A9mieux%20%26%20E.%20Blum.%20Musique%20de%20J.%20Offenbach%20-%20%28affiche%29%20%28Variante%20-%20affiche%20avec%20illustration%29%20-%20Stop%20-%20btv1b53254532q.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bouffes-Parisiens._Bagatelle,_op%C3%A9ra-comique_en_un_acte_de_H._Cr%C3%A9mieux_%26_E._Blum._Musique_de_J._Offenbach_-_(affiche)_(Variante_-_affiche_avec_illustration)_-_Stop_-_btv1b53254532q.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stop (1825-1899). Illustrateur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1874",
+   "width": 5982,
+   "height": 7858,
+   "caption": "כרזה לבגטל, אופרה קומית של אופנבך בתיאטרון בוף פריזיין, 1874"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Docteur%20Ox%20op%C3%A9ra-bouffe%20en%20trois%20actes%2C%20musique%20de%20J.%20Offenbach%20affiche%2C%20A.%20Michele.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Docteur_Ox_op%C3%A9ra-bouffe_en_trois_actes,_musique_de_J._Offenbach_affiche,_A._Michele.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michele, A. (18..-1... ; dessinateur). Illustrateur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1877",
+   "width": 4659,
+   "height": 6323,
+   "caption": "כרזה לדוקטור אוקס, אופרה בופה של אופנבך, 1877"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Foire%20Saint-Laurent%20op%C3%A9ra%20bouffe%2C%20musique%20de%20J.%20Offenbach%20affiche%2C%20A.%20Michele.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Foire_Saint-Laurent_op%C3%A9ra_bouffe,_musique_de_J._Offenbach_affiche,_A._Michele.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michele, A. (18..-1... ; dessinateur). Illustrateur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1877",
+   "width": 7352,
+   "height": 9600,
+   "caption": "כרזה ליריד סן לורן, אופרה בופה של אופנבך, 1877"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lavoix%20-%20Histoire%20de%20la%20musique%2C%201884%20%28page%20370%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lavoix_-_Histoire_de_la_musique,_1884_(page_370_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Marie Lavoix",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1884",
+   "width": 2469,
+   "height": 1439,
+   "caption": "תווים בכתב ידו של ז'אק אופנבך, מתוך ספר על תולדות המוזיקה, 1884"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Offenbach%20-%20Najpiekniejsze%20spiewy%20z%20opery%20Orfeusz%20w%20piekle%20illustrated%20title%20page%20%28Warsaw%20J.%20Kaufmann%201861%2C%20Polona%20Mus.III.112.598-2%20Cim.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_Offenbach_-_Najpiekniejsze_spiewy_z_opery_Orfeusz_w_piekle_illustrated_title_page_(Warsaw_J._Kaufmann_1861,_Polona_Mus.III.112.598-2_Cim.).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Offenbach, Jacques (1819-1880)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "date": "1861",
+   "width": 4354,
+   "height": 5281,
+   "caption": "שער חוברת תווים מוורשה לשירים מתוך אורפאוס בשאול, 1861"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Ludwik%20Quattrini%20after%20Jacques%20Offenbach%20-%20Orphee%20aux%20Enfers%20red-ink%20illustrated%20piano%20score%20cover%2C%20Warsaw%20G.%20Sennewald%20ca.%201865%20%28Polona%20Mus.III.152.540%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Ludwik_Quattrini_after_Jacques_Offenbach_-_Orphee_aux_Enfers_red-ink_illustrated_piano_score_cover,_Warsaw_G._Sennewald_ca._1865_(Polona_Mus.III.152.540).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jan Ludwik Quattrini (1822–1893) after Jacques Offenbach",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1865",
+   "width": 4384,
+   "height": 5416,
+   "caption": "שער תווים מוורשה לעיבוד לפסנתר של אורפאוס בשאול, בערך 1865"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Offenbach%20and%20Josef%20Strauss%20-%20La%20Grande-Duchesse%20de%20Gerolstein%20illustrated%20title%20page%20%28Warsaw%20J.%20Kaufmann%20ca.%201870%2C%20Polona%20Mus.III.81.453%20Cim.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_Offenbach_and_Josef_Strauss_-_La_Grande-Duchesse_de_Gerolstein_illustrated_title_page_(Warsaw_J._Kaufmann_ca._1870,_Polona_Mus.III.81.453_Cim.).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Offenbach, Jacques (1819-1880)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1870",
+   "width": 3093,
+   "height": 3878,
+   "caption": "שער תווים מוורשה לקדריל על נושאים מהדוכסית הגדולה מגרולשטיין, בערך 1870"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Josef%20Strauss%20after%20Jacques%20Offenbach%20-%20Rozbojnicy%20%28Les%20Brigands%29%20illustrated%20Warsaw%20quadrille%20cover%2C%20Warsaw%20Jozef%20Kaufmann%20ca.%201860-1870%20%28Polona%20BJ%20Muz.%2014355%20III%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Josef_Strauss_after_Jacques_Offenbach_-_Rozbojnicy_(Les_Brigands)_illustrated_Warsaw_quadrille_cover,_Warsaw_Jozef_Kaufmann_ca._1860-1870_(Polona_BJ_Muz._14355_III).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef Strauss (1827–1870) after Jacques Offenbach",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1860",
+   "width": 3377,
+   "height": 4189,
+   "caption": "שער תווים מוורשה לקדריל של יוזף שטראוס על נושאים מהשודדים של אופנבך"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Cr%C3%A9ole%20Quadrille%20pour%20piano%20Arban%20couverture%2C%20G.32099.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Cr%C3%A9ole_Quadrille_pour_piano_Arban_couverture,_G.32099.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lamy, Pierre-Auguste (Paris, 01–07–1827 - Paris, 06–10–1883), dessinateur-lithographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 3000,
+   "height": 2310,
+   "caption": "שער תווים לקדריל לפסנתר על פי לה קריאול של אופנבך"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Boulang%C3%A8re%20a%20des%20%C3%A9cus%20Quadrille%20pour%20Piano%20E.%20Deransart%20couverture%2C%20G.32007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Boulang%C3%A8re_a_des_%C3%A9cus_Quadrille_pour_Piano_E._Deransart_couverture,_G.32007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lamy, Pierre-Auguste (Paris, 01–07–1827 - Paris, 06–10–1883), dessinateur-lithographe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 3000,
+   "height": 2319,
+   "caption": "שער תווים לקדריל לפסנתר על פי לה בולנז'ר א דז אקי של אופנבך"
   }
  ],
  "check": {

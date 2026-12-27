@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "שם",
@@ -187,7 +189,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -282,7 +286,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -379,7 +387,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -453,7 +463,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -513,7 +526,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -696,7 +711,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m11",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1631,7 +1653,268 @@
    "date": "2012"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahel%20Hirsch%20%28LOC%20ggbain.15297%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahel_Hirsch_(LOC_ggbain.15297).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1913",
+   "width": 3537,
+   "height": 4965,
+   "caption": "ד\"ר רחל הירש, צילום של שירות החדשות ביין"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/01%20AddF-D1-00177.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:01_AddF-D1-00177.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jungmann, geb. Matzdorff, Alice (Fotografin)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1910",
+   "width": 567,
+   "height": 664,
+   "caption": "דיוקן של רחל הירש, בערך 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Citron%20with%20historic%20group%20of%20medical%20researchers%20at%20the%20Charite%20in%201909.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Citron_with_historic_group_of_medical_researchers_at_the_Charite_in_1909.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1909-03-30",
+   "width": 1100,
+   "height": 872,
+   "caption": "חוקרי רפואה בשריטה בברלין, 1909. רחל הירש מסומנת במספר 5"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charit%C3%A9%2C%20Gesamtansicht.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charit%C3%A9,_Gesamtansicht.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Rückwardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1907",
+   "width": 3179,
+   "height": 2223,
+   "caption": "מבט כללי על בית החולים שריטה בברלין, בערך 1907"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Berlin%20-%20Charit%C3%A9%20%28Zeno%20Ansichtskarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Berlin_-_Charit%C3%A9_(Zeno_Ansichtskarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. Goldiner, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1909",
+   "width": 2150,
+   "height": 1355,
+   "caption": "בית החולים שריטה בברלין על גלויה, 1909"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Berlin%20-%20Charit%C3%A9%2C%20Sommerlazarett%20%28Zeno%20Ansichtskarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Berlin_-_Charit%C3%A9,_Sommerlazarett_(Zeno_Ansichtskarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. Goldiner, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 1417,
+   "height": 2165,
+   "caption": "בית החולים הקיצי של השריטה בברלין על גלויה, 1910"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skulptur%20Rahel-Hirsch-Weg%204%20%28Mitte%29%20Rahel%20Hirsch%26Susanne%20Wehland%261995.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Skulptur_Rahel-Hirsch-Weg_4_(Mitte)_Rahel_Hirsch%26Susanne_Wehland%261995.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-10-25",
+   "width": 2398,
+   "height": 4357,
+   "caption": "הפסל \"רחל הירש\" מאת סוזנה וילנד, 1995, ברלין"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahel%20Hirsch%2C%20Skulptur%20von%20Susanne%20Wehland%20%281995%29%20auf%20dem%20Gel%C3%A4nde%20der%20Charit%C3%A9%20Berlin-Mitte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahel_Hirsch,_Skulptur_von_Susanne_Wehland_(1995)_auf_dem_Gel%C3%A4nde_der_Charit%C3%A9_Berlin-Mitte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Neuköllner",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-03-10",
+   "width": 3431,
+   "height": 4614,
+   "caption": "פסלה של רחל הירש בשטח השריטה בברלין, 2025"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-12-01%20Rahel-Hirsch-Skulptur%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2024-12-01_Rahel-Hirsch-Skulptur_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bärbel Miemietz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-01",
+   "width": 2565,
+   "height": 3836,
+   "caption": "פסלה של רחל הירש, ומאחוריו לוח מידע, שטח השריטה בברלין, 2024"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Gedenktafel%20Kurf%C3%BCrstendamm%20220%20%28Charl%29%20Rahel%20Hirsch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Gedenktafel_Kurf%C3%BCrstendamm_220_(Charl)_Rahel_Hirsch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-06-03",
+   "width": 3422,
+   "height": 2560,
+   "caption": "לוח זיכרון לרחל הירש בשדרת קורפירסטנדאם 220, ברלין"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Rahel-Hirsch-Weg%204%20%28Mitte%29%20Rahel%20Hirsch%26Susanne%20Wehland%261995.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Rahel-Hirsch-Weg_4_(Mitte)_Rahel_Hirsch%26Susanne_Wehland%261995.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-10-25",
+   "width": 2224,
+   "height": 2592,
+   "caption": "לוח המידע ליד פסלה של רחל הירש בברלין, 2017"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Rahel-Hirsch-Weg%204%20%28Mitte%29%20Rahel%20Hirsch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Rahel-Hirsch-Weg_4_(Mitte)_Rahel_Hirsch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-10-25",
+   "width": 3284,
+   "height": 2265,
+   "caption": "לוח זיכרון לרחל הירש בשביל רחל הירש 4, ברלין"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahel-Hirsch-Stra%C3%9Fe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahel-Hirsch-Stra%C3%9Fe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bodo müller",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-07-12",
+   "width": 1280,
+   "height": 960,
+   "caption": "שלט רחוב רחל הירש ברובע מואביט בברלין, 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahel-Hirsch-Schule%20Peter-Weiss-Gasse%20sculpture%20by%20Per%20Kirkeby%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahel-Hirsch-Schule_Peter-Weiss-Gasse_sculpture_by_Per_Kirkeby_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Singlespeedfahrer",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-04-10",
+   "width": 5776,
+   "height": 3245,
+   "caption": "בית הספר על שם רחל הירש בהלרסדורף, ברלין, 2022"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "ראש המועצה",
@@ -161,7 +163,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m16",
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -225,7 +232,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -549,7 +558,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m8",
+    "m9",
+    "m10",
+    "m12",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s7",
@@ -652,7 +671,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -720,7 +741,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m13",
+    "m14",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1645,7 +1672,386 @@
    "date": "2020-03-30"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NahalAlexander.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NahalAlexander.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ramessos",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-03-27",
+   "width": 4000,
+   "height": 3000,
+   "caption": "שביל בין עצים לאורך נחל אלכסנדר, מרץ 2012"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A0%D7%97%D7%9C%20%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A0%D7%97%D7%9C_%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dana Hen Photographer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-14",
+   "width": 5472,
+   "height": 3648,
+   "caption": "נחל אלכסנדר ולאורכו גדה מדורגת מאבן, 2015"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African-Softshell-Turtle-On-Rock---Alexander-river---Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African-Softshell-Turtle-On-Rock---Alexander-river---Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dan Schwartz",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-25",
+   "width": 4616,
+   "height": 2992,
+   "caption": "צב רך על סלע בנחל אלכסנדר, יוני 2012"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nahal%20Alexander%2004%202016%20%28235%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nahal_Alexander_04_2016_(235).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chenspec",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-30",
+   "width": 4000,
+   "height": 2672,
+   "caption": "נחל אלכסנדר, אפריל 2016"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nachal%20Alexander.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nachal_Alexander.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Limor Noah",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-20",
+   "width": 3648,
+   "height": 2736,
+   "caption": "צמחייה משתקפת במי נחל אלכסנדר, אוקטובר 2017"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Stream%202..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Stream_2..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Ventura",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1975",
+   "width": 2436,
+   "height": 1669,
+   "caption": "נחל אלכסנדר בתצלום משנת 1975"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20stream.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_stream.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sapir chen",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-02",
+   "width": 5184,
+   "height": 3456,
+   "caption": "נחל אלכסנדר בשפכו לים התיכון בחוף בית ינאי, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trionyx%20triunguis%20Alexander%20Stream.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trionyx_triunguis_Alexander_Stream.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wanax01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-13",
+   "width": 5344,
+   "height": 3563,
+   "caption": "צב רך במי נחל אלכסנדר, יוני 2019"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Softshell%20Turtle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African_Softshell_Turtle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JulianAlper",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 3455,
+   "height": 2303,
+   "caption": "צב רך על גדת נחל אלכסנדר ליד נתניה, יוני 2022"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African-Softshell-Turtle-Eating---Alexander-river---Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African-Softshell-Turtle-Eating---Alexander-river---Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dan Schwartz",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-25",
+   "width": 2520,
+   "height": 1872,
+   "caption": "צב רך אוכל בנחל אלכסנדר, יוני 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%9C%D7%9C%20%D7%A6%D7%99%D7%A4%D7%95%D7%A8%D7%99%D7%9D%20%D7%A0%D7%95%D7%93%D7%93%D7%95%D7%AA%20%D7%A0%D7%99%D7%AA%D7%9F%20%D7%9C%D7%9E%D7%A6%D7%95%D7%90%20%D7%91%D7%90%D7%96%D7%95%D7%A8%20%D7%94%D7%A0%D7%97%D7%9C%20%D7%91%D7%97%D7%95%D7%93%D7%A9%D7%99%20%D7%94%D7%A1%D7%AA%D7%99%D7%95.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9C%D7%9C_%D7%A6%D7%99%D7%A4%D7%95%D7%A8%D7%99%D7%9D_%D7%A0%D7%95%D7%93%D7%93%D7%95%D7%AA_%D7%A0%D7%99%D7%AA%D7%9F_%D7%9C%D7%9E%D7%A6%D7%95%D7%90_%D7%91%D7%90%D7%96%D7%95%D7%A8_%D7%94%D7%A0%D7%97%D7%9C_%D7%91%D7%97%D7%95%D7%93%D7%A9%D7%99_%D7%94%D7%A1%D7%AA%D7%99%D7%95.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "yandud , Hamal Photography",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-03",
+   "width": 6000,
+   "height": 2890,
+   "caption": "ציפורי מים בנחל אלכסנדר, אוקטובר 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC%205234%D7%92%D7%A9%D7%A8%20%D7%91%D7%A0%D7%97%D7%9C%20%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC_5234%D7%92%D7%A9%D7%A8_%D7%91%D7%A0%D7%97%D7%9C_%D7%90%D7%9C%D7%9B%D7%A1%D7%A0%D7%93%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Limoriko",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-09-20",
+   "width": 5568,
+   "height": 3712,
+   "caption": "הולכת רגל ואופניים על גשר בנחל אלכסנדר, ספטמבר 2020"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ALEXANDER%20STREAM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ALEXANDER_STREAM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Limoriko",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-09-20",
+   "width": 5568,
+   "height": 3712,
+   "caption": "צמחייה ירוקה צפה על מי נחל אלכסנדר, ספטמבר 2020"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/9-0200-10%20Nahal%20Alexander%2C%2024-12-15%20-%20547.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:9-0200-10_Nahal_Alexander,_24-12-15_-_547.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dorontalmi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-24",
+   "width": 1926,
+   "height": 1284,
+   "caption": "גזע עץ מתחת לגשר בנחל אלכסנדר, דצמבר 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Stream%20general.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Stream_general.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pacman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2006",
+   "width": 3072,
+   "height": 2304,
+   "caption": "מבט כללי על נחל אלכסנדר, אוקטובר 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Stream%2C%20Israel%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Stream,_Israel_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yuvalr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-03",
+   "width": 3072,
+   "height": 2304,
+   "caption": "נחל אלכסנדר, אוגוסט 2008"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nahal%20Alexander%2004%202016%20%28229%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nahal_Alexander_04_2016_(229).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chenspec",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-30",
+   "width": 4000,
+   "height": 2672,
+   "caption": "נחל אלכסנדר ליד עמודי גשר, אפריל 2016"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Softshell%20Turtle%20with%20Red-eared%20Sliders.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African_Softshell_Turtle_with_Red-eared_Sliders.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JulianAlper",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 3323,
+   "height": 2215,
+   "caption": "צב רך ולידו צבים אדומי אוזן בנחל אלכסנדר, יוני 2022"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Head%20of%20African%20Softshell%20Turtle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Head_of_African_Softshell_Turtle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JulianAlper",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-06-20",
+   "width": 2234,
+   "height": 1489,
+   "caption": "ראש של צב רך מציץ ממי נחל אלכסנדר, יוני 2022"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PEF%20Survey%20of%20Palestine%20%E2%80%93%20Alexander%20Stream%20labeled%20%28en%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PEF_Survey_of_Palestine_%E2%80%93_Alexander_Stream_labeled_(en).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mr.Shoval , מקף־עברי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2025-02-15",
+   "width": 724,
+   "height": 649,
+   "caption": "מפה ישנה של אזור נחל אלכסנדר ונמל אבו זבורה, עם תוויות שנוספו"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

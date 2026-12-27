@@ -155,7 +155,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -209,7 +212,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m17",
+    "m18",
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -279,7 +287,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +364,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m12"
+   ]
   },
   {
    "id": "s5",
@@ -430,7 +445,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m15"
+   ]
   },
   {
    "id": "s6",
@@ -499,7 +518,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -563,7 +585,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m11",
+    "m16",
+    "m21"
    ]
   },
   {
@@ -641,7 +666,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -717,7 +745,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m23"
+   ]
   }
  ],
  "disagreements": [
@@ -1664,6 +1695,390 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20sch%C3%B6nberg%20man%20ray.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_sch%C3%B6nberg_man_ray.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Man Ray",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1927",
+   "width": 1163,
+   "height": 1540,
+   "caption": "Arnold Schoenberg, photographed by Man Ray, 1927"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schoenberg%20-%20Piano%20Piece%20op.33a%20tone%20row.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schoenberg_-_Piano_Piece_op.33a_tone_row.png",
+   "source_name": "Wikimedia Commons",
+   "credit": ". The original uploader was Hyacinth at English Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2012",
+   "width": 2118,
+   "height": 1056,
+   "caption": "The tone row of Schoenberg's Piano Piece op. 33a"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reconversion%20de%20Sch%C3%B6nberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reconversion_de_Sch%C3%B6nberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olevy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-11-01",
+   "width": 2589,
+   "height": 3915,
+   "caption": "Document attesting Schoenberg's return to Judaism, July 24, 1933"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erwin%20Stein%2C%20Arnold%20Sch%C3%B6nberg%20et%20Eduard%20Steuermann%20-%20btv1b100249343%20%281%20of%204%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erwin_Stein,_Arnold_Sch%C3%B6nberg_et_Eduard_Steuermann_-_btv1b100249343_(1_of_4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 1694,
+   "height": 1181,
+   "caption": "Erwin Stein, Arnold Schoenberg and Eduard Steuermann, 1920s"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schoenberg%20-%20Variations%20for%20Orchestra%20op.%2031%20tone%20row.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schoenberg_-_Variations_for_Orchestra_op._31_tone_row.png",
+   "source_name": "Wikimedia Commons",
+   "credit": ". The original uploader was Hyacinth at English Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2010",
+   "width": 2118,
+   "height": 1023,
+   "caption": "The tone row of Schoenberg's Variations for Orchestra op. 31"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Schonberg%20%28i.e.%20Schoenberg%29%2C%20compositeur%20autrichien%20%28CN%29%20-%20btv1b53141950j.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Schonberg_(i.e._Schoenberg),_compositeur_autrichien_(CN)_-_btv1b53141950j.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 6120,
+   "height": 8376,
+   "caption": "Arnold Schoenberg, press photo, January 1925"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%2CSchoenberg%20%281874-1951%29%20Joods-Duits-Amerikaanse%20expressionistisch%20componist%2C%20SFA022004266.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg,Schoenberg_(1874-1951)_Joods-Duits-Amerikaanse_expressionistisch_componist,_SFA022004266.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 2551,
+   "height": 2953,
+   "caption": "Arnold Schoenberg and Alma Mahler in Amsterdam, 1920"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Schoenberg%20la%201948.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Schoenberg_la_1948.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Florence Homolka",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1947",
+   "width": 549,
+   "height": 700,
+   "caption": "Arnold Schoenberg in Los Angeles, believed to be 1947"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierrot%20lunaire%20Ensemble%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pierrot_lunaire_Ensemble_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s7"
+   ],
+   "date": "1912-10-16",
+   "width": 800,
+   "height": 800,
+   "caption": "Schoenberg with the premiere ensemble of Pierrot lunaire, Berlin, 1912"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Op36-P0-I5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Op36-P0-I5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kontrapunkt2006",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-08",
+   "width": 757,
+   "height": 305,
+   "caption": "The row of Schoenberg's Violin Concerto op. 36 and its inversion"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%20%281874%E2%80%931951%29%20um%201928%20%C2%A9%20Georg%20Fayer%20%281892%E2%80%931950%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_(1874%E2%80%931951)_um_1928_%C2%A9_Georg_Fayer_(1892%E2%80%931950).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georg Fayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1928",
+   "width": 966,
+   "height": 1234,
+   "caption": "Arnold Schoenberg, photographed by Georg Fayer, around 1928"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%20%281874%E2%80%931951%29%20~1930%20%C2%A9%20Max%20Fenichel%20%281885%E2%80%931942%29%20OeNB%201208877.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_(1874%E2%80%931951)_~1930_%C2%A9_Max_Fenichel_(1885%E2%80%931942)_OeNB_1208877.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Fenichel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1930",
+   "width": 459,
+   "height": 719,
+   "caption": "Arnold Schoenberg, photographed by Max Fenichel, around 1930"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%20-%20btv1b100249360%20%281%20of%202%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_-_btv1b100249360_(1_of_2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 1264,
+   "height": 1723,
+   "caption": "Arnold Schoenberg, 1920s"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jokes%20about%20Arnold%20Sch%C3%B6nberg%20after%20the%20Skandalkonzert%20%28Wiener%20Caricaturen%2C%201913%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jokes_about_Arnold_Sch%C3%B6nberg_after_the_Skandalkonzert_(Wiener_Caricaturen,_1913).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-04-06",
+   "width": 895,
+   "height": 1794,
+   "caption": "Jokes about Schoenberg after the Skandalkonzert, Wiener Caricaturen, 1913"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Farben%20by%20Arnold%20Schoenberg.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Farben_by_Arnold_Schoenberg.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Trumpetrep",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-17",
+   "width": 1642,
+   "height": 1122,
+   "caption": "Opening of Farben from Schoenberg's Five Orchestral Pieces, 1909"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%20Herzgew%C3%A4chse%20Der%20blaue%20Reiter%201912%20221.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_Herzgew%C3%A4chse_Der_blaue_Reiter_1912_221.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arnold Schönberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 506,
+   "height": 388,
+   "caption": "A page of Schoenberg's score for Herzgewächse, 1912"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold%20Sch%C3%B6nberg%20Richard%20Gerstl%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_Richard_Gerstl_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Gerstl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1905",
+   "width": 719,
+   "height": 847,
+   "caption": "Portrait of Arnold Schoenberg by Richard Gerstl, around 1905"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blaues%20Selbstportrait%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Blaues_Selbstportrait_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arnold Schoenberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 1040,
+   "height": 1413,
+   "caption": "Blue Self-Portrait, painted by Arnold Schoenberg, 1910"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schiele%20-%20Bildnis%20des%20Komponisten%20Arnold%20Sch%C3%B6nberg.%201917.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schiele_-_Bildnis_des_Komponisten_Arnold_Sch%C3%B6nberg._1917.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Egon Schiele",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917",
+   "width": 816,
+   "height": 1280,
+   "caption": "Portrait of the composer Arnold Schoenberg by Egon Schiele, 1917"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerstl%20-%20Die%20Familie%20Sch%C3%B6nberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gerstl_-_Die_Familie_Sch%C3%B6nberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Gerstl",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 612,
+   "height": 493,
+   "caption": "The Schönberg Family, painting by Richard Gerstl"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zentralfriedhof%20Vienna%20-%20Schoenberg.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zentralfriedhof_Vienna_-_Schoenberg.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Schoenberg's grave in the Vienna Central Cemetery"
   }
  ],
  "check": {

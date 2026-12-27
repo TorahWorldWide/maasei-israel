@@ -148,7 +148,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -239,7 +242,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -401,7 +407,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -458,7 +466,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -683,7 +693,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -738,7 +749,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1783,6 +1804,299 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VitebskVKhU.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:VitebskVKhU.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Шишанов В.А",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 512,
+   "height": 385,
+   "caption": "בניין בית הספר העממי לאמנות בוויטבסק, 2005"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yury%20Pen%20-%20Portrait%20of%20Marc%20Chagall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yury_Pen_-_Portrait_of_Marc_Chagall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yehuda (Yury) Pen (1854—1937)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1914",
+   "width": 3520,
+   "height": 4963,
+   "caption": "דיוקן מארק שאגאל, ציור של יהודה פן, בערך 1914"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shagal%20Choumoff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shagal_Choumoff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pierre Choumoff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 1724,
+   "height": 2244,
+   "caption": "מארק שאגאל בצילום של פייר שומוף, שנות ה-20"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UNOVIS%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:UNOVIS_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1920",
+   "width": 886,
+   "height": 665,
+   "caption": "חברי קבוצת אונוביס, 1920"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall%20%E2%80%94%20The%20Walk%20%281917%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_%E2%80%94_The_Walk_(1917).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marc Chagall",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1917",
+   "width": 975,
+   "height": 1023,
+   "caption": "\"הטיול\", ציור של מארק שאגאל, 1917"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D0%86%D0%A6%D0%95%D0%91%D0%A1%D0%9A.%20%D0%9C%D1%83%D0%B7%D0%B5%D0%B9%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B0%20%D0%A8%D0%B0%D0%B3%D0%B0%D0%BB%D0%B0%20-%20VICIEBSK.%20Marc%20Chagall%20Museum..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%86%D0%A6%D0%95%D0%91%D0%A1%D0%9A._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_%D0%A8%D0%B0%D0%B3%D0%B0%D0%BB%D0%B0_-_VICIEBSK._Marc_Chagall_Museum..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jurasikt",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-07-21",
+   "width": 1528,
+   "height": 1195,
+   "caption": "בית ילדותו של מארק שאגאל בוויטבסק, היום מוזיאון, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belarus-Vitsebsk-Marc%20Chagall%20Art-Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belarus-Vitsebsk-Marc_Chagall_Art-Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alex Zelenko",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-05-27",
+   "width": 2288,
+   "height": 1712,
+   "caption": "מרכז האמנות על שם מארק שאגאל בוויטבסק, 2006"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20and%20Bella%20Chagall%20by%20Hugo%20Erfurth%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_and_Bella_Chagall_by_Hugo_Erfurth_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hugo Erfurth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1923",
+   "width": 2030,
+   "height": 2685,
+   "caption": "מארק ובלה שאגאל בצילום של הוגו ארפורט, 1923"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall%20at%20the%20New%20Bezalel%20Jerusalem%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_at_the_New_Bezalel_Jerusalem_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ראובן מילון",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1951",
+   "width": 1025,
+   "height": 1024,
+   "caption": "מארק שאגאל בביקור בבצלאל החדש בירושלים, 1951"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall%20at%20the%20New%20Bezalel%20Jerusalem%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_at_the_New_Bezalel_Jerusalem_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ראובן מילון",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1951",
+   "width": 2469,
+   "height": 2698,
+   "caption": "מארק שאגאל עם קבוצת אנשים בבצלאל החדש בירושלים, 1951"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall%20at%20the%20New%20Bezalel%20Jerusalem%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_at_the_New_Bezalel_Jerusalem_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ראובן מילון",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1951",
+   "width": 2487,
+   "height": 2492,
+   "caption": "מרדכי ארדון, מארק שאגאל ואחרים בבצלאל החדש בירושלים, 1951"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Marc%20Chagall%2C%201941.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Marc_Chagall,_1941.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1941-07-04",
+   "width": 1032,
+   "height": 1497,
+   "caption": "מארק שאגאל בצילום של קרל ואן וכטן, 1941"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HISTORICAL%20PHOTOS%20-%20Varian%20Fry%20and%20Marc%20Chagall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HISTORICAL_PHOTOS_-_Varian_Fry_and_Marc_Chagall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IRCDECOMMS",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-08",
+   "width": 1776,
+   "height": 1392,
+   "caption": "מארק שאגאל (משמאל) ולצדו וריאן פריי"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Chagall%20CI.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_CI.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 862,
+   "height": 1024,
+   "caption": "תעודת הזהות של מארק שאגאל מטעם השלטונות בצרפת, 1929"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vava%20Brodsky%20and%20Marc%20Chagall%201967.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vava_Brodsky_and_Marc_Chagall_1967.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mario De Biasi (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1967",
+   "width": 534,
+   "height": 549,
+   "caption": "מארק שאגאל ואשתו ואווה ברודסקי בסן פול דה ואנס, 1967"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Popiersie%20Marc%20Chagall%20ssj%2020060914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Popiersie_Marc_Chagall_ssj_20060914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sculptor: Tomasz Łukaszczyk Photographer: Paweł Cieśla Staszek_Szybki_Jest",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-09-14",
+   "width": 1704,
+   "height": 2272,
+   "caption": "פסל ראש של מארק שאגאל בקיילצה, פולין, 2006"
   }
  ],
  "check": {

@@ -157,7 +157,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -478,7 +479,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -577,7 +579,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -720,7 +724,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1770,6 +1786,266 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marshall-Bob-plaque-ESF-detail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marshall-Bob-plaque-ESF-detail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DASonnenfeld",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-01",
+   "width": 599,
+   "height": 763,
+   "caption": "Bob Marshall on a memorial plaque at the forestry college in Syracuse, New York"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Signing%20of%20Wilderness%20Act%201964.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Signing_of_Wilderness_Act_1964.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1964-09-03",
+   "width": 2035,
+   "height": 2048,
+   "caption": "President Lyndon B. Johnson signs the Wilderness Act, September 3, 1964"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lower%20Saranac%20Lake%20from%20Bluff%20Island%2C%20Adirondacks%20%283990819176%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lower_Saranac_Lake_from_Bluff_Island,_Adirondacks_(3990819176).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York Public Library",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-10-07",
+   "width": 760,
+   "height": 491,
+   "caption": "Lower Saranac Lake in the Adirondacks, seen from Bluff Island, on an old postcard"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flathead%20NF%20Historic%20Ranger%20Stations%20and%20Photos%20%285574878178%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flathead_NF_Historic_Ranger_Stations_and_Photos_(5574878178).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth Dupee Swan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2011",
+   "width": 2685,
+   "height": 2125,
+   "caption": "The Chinese Wall in the Bob Marshall Wilderness Area, July 1934"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Big%20Salmon%20Lake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Big_Salmon_Lake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Forest Service",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 728,
+   "height": 486,
+   "caption": "Big Salmon Lake in the Bob Marshall Wilderness, Montana"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Marshall%20Wilderness%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bob_Marshall_Wilderness_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Beebe",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009",
+   "width": 3796,
+   "height": 2520,
+   "caption": "Aerial view of Old Baldy in Teton County, Montana, with Our Lake at left, 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiking%20in%20Bob%20Marshall%20Wilderness%2099-06008%20%285878167497%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hiking_in_Bob_Marshall_Wilderness_99-06008_(5878167497).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Forest Service Northern Region from Missoula, MT, USA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2011-06-27",
+   "width": 2450,
+   "height": 1940,
+   "caption": "Boy Scouts cross a bridge over the Flathead River, Bob Marshall Wilderness, 1967"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Marshall%20Headstone%201000.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bob_Marshall_Headstone_1000.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony22 ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-12",
+   "width": 1024,
+   "height": 685,
+   "caption": "Bob Marshall's headstone in Salem Fields Cemetery, Brooklyn, New York"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Wall%20from%20Prairie%20Reef%20Lookout.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_of_the_Wall_from_Prairie_Reef_Lookout.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Apple646398",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-10",
+   "width": 4032,
+   "height": 3024,
+   "caption": "View of the Wall from Prairie Reef Lookout, 2017"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscapes%20-%20Bob%20Marshall%20Wilderness%2099-06175%20%285878172439%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landscapes_-_Bob_Marshall_Wilderness_99-06175_(5878172439).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Forest Service Northern Region from Missoula, MT, USA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2011-06-27",
+   "width": 912,
+   "height": 1346,
+   "caption": "Backpackers in the mountain landscape of the Bob Marshall Wilderness Area"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photography%20by%20Victor%20Albert%20Grigas%20%281919-2017%29%201953%20BOB%20MARSHALL%20WILDERNESS%20MONTANA%2000183%20%2850704533486%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photography_by_Victor_Albert_Grigas_(1919-2017)_1953_BOB_MARSHALL_WILDERNESS_MONTANA_00183_(50704533486).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Grigas",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-12-10",
+   "width": 6641,
+   "height": 4501,
+   "caption": "A river among forests and mountains, Bob Marshall Wilderness, Montana, 1953"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photography%20by%20Victor%20Albert%20Grigas%20%281919-2017%29%201953%20BOB%20MARSHALL%20WILDERNESS%20MONTANA%2000166%20%2850704597362%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photography_by_Victor_Albert_Grigas_(1919-2017)_1953_BOB_MARSHALL_WILDERNESS_MONTANA_00166_(50704597362).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Grigas",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-12-10",
+   "width": 6241,
+   "height": 4441,
+   "caption": "Snowy peaks in the Bob Marshall Wilderness, Montana, 1953"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photography%20by%20Victor%20Albert%20Grigas%20%281919-2017%29%201953%20BOB%20MARSHALL%20WILDERNESS%20MONTANA%2000195%20%2850704598367%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photography_by_Victor_Albert_Grigas_(1919-2017)_1953_BOB_MARSHALL_WILDERNESS_MONTANA_00195_(50704598367).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Grigas",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-12-10",
+   "width": 6321,
+   "height": 4481,
+   "caption": "A forest camp in the Bob Marshall Wilderness, Montana, 1953"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photography%20by%20Victor%20Albert%20Grigas%20%281919-2017%29%201953%20BOB%20MARSHALL%20WILDERNESS%20MONTANA%2000218%20%2850704513431%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photography_by_Victor_Albert_Grigas_(1919-2017)_1953_BOB_MARSHALL_WILDERNESS_MONTANA_00218_(50704513431).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Grigas",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-12-10",
+   "width": 6641,
+   "height": 4541,
+   "caption": "Horses in the snow, Bob Marshall Wilderness, Montana, 1953"
   }
  ],
  "check": {

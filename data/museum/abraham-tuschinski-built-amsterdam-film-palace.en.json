@@ -137,7 +137,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -224,7 +226,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -278,7 +283,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -422,7 +430,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -503,7 +516,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s8",
@@ -644,7 +664,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m21"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +741,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m14",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1715,6 +1742,384 @@
    ],
    "spoken": "nl",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Tuschinski.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Tuschinski.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1938",
+   "width": 227,
+   "height": 321,
+   "caption": "Abraham Tuschinski, 1938"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Tuschinski%20%28staand%2C%20wijzend%20naar%20een%20ontwerp%20van%20een%20gebouw%20op%20een%20tekening%20op%20het%2C%20SFA001010191.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Tuschinski_(staand,_wijzend_naar_een_ontwerp_van_een_gebouw_op_een_tekening_op_het,_SFA001010191.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1933",
+   "width": 2966,
+   "height": 2139,
+   "caption": "Tuschinski, standing, points to a building plan, with Ehrlich and Gerschtanowitz, 1933"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuschinski%20front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tuschinski_front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:DirkvdM",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-01-14",
+   "width": 1944,
+   "height": 2592,
+   "caption": "The front of the Tuschinski theatre in Amsterdam, 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theater%20Tuschinski%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theater_Tuschinski_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gryffindor",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-01",
+   "width": 4529,
+   "height": 3397,
+   "caption": "The curtain and stage of the Tuschinski theatre in Amsterdam, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theater%20Tuschinski%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theater_Tuschinski_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gryffindor",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-01",
+   "width": 3058,
+   "height": 4077,
+   "caption": "The lit balconies in the hall of the Tuschinski theatre in Amsterdam, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interieur%20Thalia%20bioscoop%2C%20Coolvest%2044%20%281911-1912%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interieur_Thalia_bioscoop,_Coolvest_44_(1911-1912).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tuschinski Nieuws, Stadsarchief Rotterdam.",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-06-23",
+   "width": 479,
+   "height": 391,
+   "caption": "Inside the Thalia cinema in Rotterdam, the first cinema run by Abraham Tuschinski"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuschinski%20Theater%203031.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tuschinski_Theater_3031.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C messier",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-02",
+   "width": 4012,
+   "height": 3164,
+   "caption": "The entrance of the Tuschinski theatre at night, 2016"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Abraham%20Icek%20Tuschinski%202%20%28Rotterdam%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Abraham_Icek_Tuschinski_2_(Rotterdam).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-20",
+   "width": 2516,
+   "height": 2556,
+   "caption": "The memorial stone for Abraham Icek Tuschinski in Rotterdam"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20View%20SSW%20on%20Tuschinski%20Theatre%201921%20Hijman%20Louis%20de%20Jong%20IV.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_View_SSW_on_Tuschinski_Theatre_1921_Hijman_Louis_de_Jong_IV.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 3915,
+   "height": 2592,
+   "caption": "The name Tuschinski above the theatre entrance in Amsterdam, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoogstraat%20Rotterdam%20with%20Thalia%20Cinema.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hoogstraat_Rotterdam_with_Thalia_Cinema.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1939",
+   "width": 800,
+   "height": 521,
+   "caption": "The Hoogstraat in Rotterdam with the Thalia cinema, 1939"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20ICE%20Fisheye%20View%20South%20on%20Theater%20Tuschinski%201921%20Hijman%20Louis%20de%20Jong%20-%20Late%20Art%20Nouveau%2C%20Art%20D%C3%A9co.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_ICE_Fisheye_View_South_on_Theater_Tuschinski_1921_Hijman_Louis_de_Jong_-_Late_Art_Nouveau,_Art_D%C3%A9co.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 3631,
+   "height": 6309,
+   "caption": "The Tuschinski theatre in the Reguliersbreestraat, a fisheye view, 2009"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tuschinski%20Theater%202894.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tuschinski_Theater_2894.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C messier",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-02",
+   "width": 4152,
+   "height": 2614,
+   "caption": "The entrance of the Tuschinski theatre in Amsterdam, 2016"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20View%20West%20on%20Tuschinski%20Theatre%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_View_West_on_Tuschinski_Theatre_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 2592,
+   "height": 3872,
+   "caption": "A green cupola on the roof of the Tuschinski theatre, 2009"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20View%20SSW%20on%20Tuschinski%20Theatre%201921%20Hijman%20Louis%20de%20Jong%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_View_SSW_on_Tuschinski_Theatre_1921_Hijman_Louis_de_Jong_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 3915,
+   "height": 2592,
+   "caption": "The top of the facade and the two towers of the Tuschinski theatre, 2009"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Theater%20Tuschinski%20aka%20Tivoli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Theater_Tuschinski_aka_Tivoli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Whythealgarve",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2005",
+   "width": 3264,
+   "height": 2448,
+   "caption": "A lantern and sculpted ornament on the front of the Tuschinski theatre, 2005"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Theater%20Tuschinski%20aka%20Tivoli%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Theater_Tuschinski_aka_Tivoli_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Whythealgarve",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2005-07-07",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Ornaments and lamps by the entrance of the Tuschinski theatre, 2005"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20View%20SW%20on%20Tuschinski%20Theatre%201921%20-%20Architect%20Hijman%20Louis%20de%20Jong.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_View_SW_on_Tuschinski_Theatre_1921_-_Architect_Hijman_Louis_de_Jong.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 2592,
+   "height": 3873,
+   "caption": "Sculpted ornament on the wall of the Tuschinski theatre in Amsterdam, 2009"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Reguliersbreestraat%20-%20View%20SW%20on%20Theater%20Tuschinski%201921%20Hijman%20Louis%20de%20Jong%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Reguliersbreestraat_-_View_SW_on_Theater_Tuschinski_1921_Hijman_Louis_de_Jong_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Txllxt TxllxT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-07-16",
+   "width": 2592,
+   "height": 3872,
+   "caption": "Ornate lamps on the front of the Tuschinski theatre in Amsterdam, 2009"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolpersteine%20Rochussenstraat%2077%20C%20%28Rotterdam%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolpersteine_Rochussenstraat_77_C_(Rotterdam).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-12-09",
+   "width": 4016,
+   "height": 6016,
+   "caption": "Memorial stones in the pavement at Rochussenstraat 77 C in Rotterdam, 2018"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20Tuschinski%20Theater%20aan%20de%20grotendeels%20lege%20Reguliersbreestraat%20tijdens%20de%20coronacrisis%20%282021%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_Tuschinski_Theater_aan_de_grotendeels_lege_Reguliersbreestraat_tijdens_de_coronacrisis_(2021).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MatteoNL97",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2021-04-24",
+   "width": 4096,
+   "height": 3072,
+   "caption": "The Tuschinski theatre on a largely empty street during the corona crisis, April 2021"
   }
  ],
  "check": {

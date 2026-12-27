@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מקום",
@@ -200,7 +202,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -273,7 +277,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5",
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -328,7 +337,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -455,7 +467,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -528,7 +543,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s7",
@@ -606,7 +626,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -654,7 +681,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -742,7 +771,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1848,7 +1879,387 @@
    "date": "2020-09-17"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neve-Shalom-2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neve-Shalom-2013.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MathKnight",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-17",
+   "width": 3648,
+   "height": 2736,
+   "caption": "נווה שלום, כפר יהודי ערבי בישראל, אוגוסט 2013"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20Bruno%20Hussar%20in%20Neve%20Shalom%2C%20Israel.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_Bruno_Hussar_in_Neve_Shalom,_Israel.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-24",
+   "width": 2048,
+   "height": 1536,
+   "caption": "קברו של ברונו הוסאר, מייסד נווה שלום, בכפר, 2011"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Neve%20Shalom%20school%20and%20rainbow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Neve_Shalom_school_and_rainbow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Utilisateur:Djampa - User:Djampa",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-11-08",
+   "width": 4000,
+   "height": 3000,
+   "caption": "בית הספר בנווה שלום וקשת בענן צבועה, נובמבר 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Lady%20Hillary%20Rodham%20Clinton%20and%20Sara%20Netanyahu%20at%20Neve%20Shalom-Wahat-Al-Salam%20Arab-Jewish%20Village.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Lady_Hillary_Rodham_Clinton_and_Sara_Netanyahu_at_Neve_Shalom-Wahat-Al-Salam_Arab-Jewish_Village.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1998",
+   "width": 550,
+   "height": 478,
+   "caption": "הילרי קלינטון ושרה נתניהו בנווה שלום, דצמבר 1998"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20east%20121202c%20760.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_east_121202c_760.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Howard Shippin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2002",
+   "width": 760,
+   "height": 570,
+   "caption": "נווה שלום ובית הדומיה בצורת ביצה, 2002"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20of%20Silence%20in%20Neve%20Shalom%2C%20Israel.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_of_Silence_in_Neve_Shalom,_Israel.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-24",
+   "width": 2048,
+   "height": 1536,
+   "caption": "בית הדומיה בנווה שלום, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flute%20player%20in%20house%20of%20silence%20%28Dumia%29%20in%20Neve%20Shalom.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flute_player_in_house_of_silence_(Dumia)_in_Neve_Shalom.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-10-24",
+   "width": 2048,
+   "height": 1536,
+   "caption": "נגן חליל בבית הדומיה בנווה שלום, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neve%20shalom3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neve_shalom3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Namikilisu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019",
+   "width": 2592,
+   "height": 1944,
+   "caption": "תחנת האוטובוס של התלמידים בנווה שלום, מרץ 2019"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neve%20shalom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neve_shalom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Namikilisu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-06",
+   "width": 2592,
+   "height": 1944,
+   "caption": "מפת היישוב בכניסה לנווה שלום, מרץ 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Neve%20Shalom%20House%20of%20Silence%20through%20the%20window.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Neve_Shalom_House_of_Silence_through_the_window.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Utilisateur:Djampa - User:Djampa",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-11-08",
+   "width": 4000,
+   "height": 3000,
+   "caption": "הנוף מחלון בית הדומיה בנווה שלום, נובמבר 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Neve%20Shalom%20inside%20the%20House%20of%20Silence.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Neve_Shalom_inside_the_House_of_Silence.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Utilisateur:Djampa - User:Djampa",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-11-08",
+   "width": 4000,
+   "height": 3000,
+   "caption": "בתוך בית הדומיה בנווה שלום, נובמבר 2011"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neve%20shalom1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neve_shalom1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Namikilisu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-23",
+   "width": 2592,
+   "height": 1944,
+   "caption": "נווה שלום, מרץ 2019"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20House%20in%20Neve%20Shalom.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_House_in_Neve_Shalom.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-24",
+   "width": 2048,
+   "height": 1536,
+   "caption": "בית בנווה שלום, אוקטובר 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20in%20Neve%20Shalom.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_in_Neve_Shalom.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-24",
+   "width": 2048,
+   "height": 1536,
+   "caption": "בית אבן בנווה שלום, אוקטובר 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terrace%20House%20by%20Senan%20Abdelqader.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Terrace_House_by_Senan_Abdelqader.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yaffay6",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-01-01",
+   "width": 3293,
+   "height": 3364,
+   "caption": "בית הטרסות בנווה שלום, בתכנון האדריכל סנאן עבד אלקאדר"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otel%20neve%20shalom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otel_neve_shalom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Namikilisu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019",
+   "width": 2592,
+   "height": 1944,
+   "caption": "המלון בנווה שלום, מרץ 2019"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20SINGERS%20SHALOM%20HANOCH%20AND%20DAPHNA%20ARMONI%20GETTING%20READY%20TO%20PERFORM%20AT%20THE%20FIRST%20ISRAEL%20PEACE%20FESTIVAL%20IN%20NEVE%20SHALOM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_SINGERS_SHALOM_HANOCH_AND_DAPHNA_ARMONI_GETTING_READY_TO_PERFORM_AT_THE_FIRST_ISRAEL_PEACE_FESTIVAL_IN_NEVE_SHALOM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nino Herman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1985-04-10",
+   "width": 2048,
+   "height": 3072,
+   "caption": "שלום חנוך ודפנה ארמוני לפני הופעה בפסטיבל השלום בנווה שלום, 1985"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Shlomo%20Bar%20performing%20at%20the%20Israel%20Peace%20Festival%20in%20Neve%20Shalom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Shlomo_Bar_performing_at_the_Israel_Peace_Festival_in_Neve_Shalom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nino Herman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1985-04-10",
+   "width": 2048,
+   "height": 3072,
+   "caption": "שלמה בר מופיע בפסטיבל השלום בנווה שלום, 1985"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Yehuda%20Poliker%20singing%20at%20the%20Jewish%20Arab%20Peace%20Rally%20in%20Neve%20Shalom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Yehuda_Poliker_singing_at_the_Jewish_Arab_Peace_Rally_in_Neve_Shalom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nino Herman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1987-04-10",
+   "width": 3072,
+   "height": 2048,
+   "caption": "יהודה פוליקר שר בעצרת השלום היהודית ערבית בנווה שלום, 1987"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Ehud%20Banai%2C%20Yaacov%20Banai%27s%20son%20on%20stage%20at%20the%20Neve%20Shalom%20Rally%20for%20Peace.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Ehud_Banai,_Yaacov_Banai%27s_son_on_stage_at_the_Neve_Shalom_Rally_for_Peace.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nino Herman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1987-04-10",
+   "width": 3072,
+   "height": 2048,
+   "caption": "אהוד בנאי על הבמה בעצרת השלום בנווה שלום, 1987"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

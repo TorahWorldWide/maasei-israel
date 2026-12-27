@@ -159,7 +159,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -216,7 +219,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m11",
+    "m12"
    ]
   },
   {
@@ -280,7 +285,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -342,7 +349,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s5",
@@ -402,7 +411,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9",
+    "m14",
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -463,7 +477,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -536,7 +553,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -598,7 +617,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -674,7 +695,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +745,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1609,6 +1634,286 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20116%20%28Hamburg-Eppendorf%29.KBW.20480.ajb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_116_(Hamburg-Eppendorf).KBW.20480.ajb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2015-05-24",
+   "width": 5537,
+   "height": 3691,
+   "caption": "חזית ספריית ורבורג בהמבורג עם האותיות K B W, מאי 2015"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz%20Saxl%20Foto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fritz_Saxl_Foto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1921",
+   "width": 4498,
+   "height": 2878,
+   "caption": "פריץ זקסל בחדר הקריאה של ספריית ורבורג בהמבורג, 1921 בערך"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aby%20Warburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aby_Warburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aby Warburg Institut, London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 400,
+   "height": 524,
+   "caption": "אבי ורבורג, היסטוריון אמנות גרמני, 1900 בערך"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aby%20Warburg%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aby_Warburg_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kunsthistorisches Institut in Florenz, Max-Planck-Institut",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1900",
+   "width": 362,
+   "height": 492,
+   "caption": "אבי ורבורג"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Warburg%20Institute.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Warburg_Institute.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philafrenzy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-02",
+   "width": 3232,
+   "height": 2496,
+   "caption": "מכון ורבורג, 2015"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulturwissenschaftliche%20Bibliothek%20Warburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kulturwissenschaftliche_Bibliothek_Warburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-27",
+   "width": 2399,
+   "height": 3200,
+   "caption": "בניין ספריית ורבורג לשעבר ברחוב היילוויג 116, המבורג, 2011"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20116%20%28Hamburg-Eppendorf%29.Tafel.20480.ajb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_116_(Hamburg-Eppendorf).Tafel.20480.ajb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2015-05-24",
+   "width": 4000,
+   "height": 6000,
+   "caption": "לוח זיכרון על בניין ספריית ורבורג בהמבורג, מאי 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sandro Botticelli",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 4926,
+   "height": 3236,
+   "caption": "האביב, ציור של סנדרו בוטיצ'לי, 1480 עד 1485"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aby%20Warburg%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aby_Warburg_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Warburg Institute London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1896-10-26",
+   "width": 864,
+   "height": 858,
+   "caption": "אבי ורבורג בביקור אצל הפואבלו, 1896"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Warburg%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Warburg_1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Dührkoop",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1905",
+   "width": 540,
+   "height": 738,
+   "caption": "הבנקאי מקס ורבורג מהמבורג, 1905"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20114%2C%20116%20%28Hamburg-Eppendorf%29.30727.ajb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_114,_116_(Hamburg-Eppendorf).30727.ajb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2015-05-24",
+   "width": 3763,
+   "height": 4704,
+   "caption": "בית ורבורג, רחוב היילוויג 114 ו-116 בהמבורג, מאי 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Warburg%20Institute%20from%20Woburn%20Square.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Warburg_Institute_from_Woburn_Square.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ethan Doyle White",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016",
+   "width": 1264,
+   "height": 752,
+   "caption": "מכון ורבורג בלונדון במבט מכיכר ווברן, פברואר 2016"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20114%2C%20116%20in%20Hamburg-Eppendorf%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_114,_116_in_Hamburg-Eppendorf_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Minderbinder",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-26",
+   "width": 3965,
+   "height": 2943,
+   "caption": "הבתים 114, 116 ו-118 ברחוב היילוויג בהמבורג, 2023"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20116%20%28Hamburg-Eppendorf%29.Kandelaber.2.ajb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_116_(Hamburg-Eppendorf).Kandelaber.2.ajb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2013-09-16",
+   "width": 2848,
+   "height": 4288,
+   "caption": "פנס בכניסה לספריית ורבורג בהמבורג, ספטמבר 2013"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heilwigstra%C3%9Fe%20116%20%28Hamburg-Eppendorf%29.Detail.1.20480.ajb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heilwigstra%C3%9Fe_116_(Hamburg-Eppendorf).Detail.1.20480.ajb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ajepbah",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2015-05-24",
+   "width": 4000,
+   "height": 6000,
+   "caption": "פרט מבניין ספריית ורבורג בהמבורג, מאי 2015"
   }
  ],
  "check": {

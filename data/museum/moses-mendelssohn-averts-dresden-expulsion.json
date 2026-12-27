@@ -179,7 +179,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -235,7 +239,13 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5",
+    "m7",
+    "m10",
+    "m11",
+    "m15"
    ]
   },
   {
@@ -297,7 +307,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -672,7 +685,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -720,7 +735,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1645,6 +1665,298 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Mendelson%20P7160073.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_Mendelson_P7160073.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "After Anton Graff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1771",
+   "width": 945,
+   "height": 1190,
+   "caption": "משה מנדלסון, תמונה על פי ציור שמן של אנטון גראף מ-1771"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mendelssohn%2C%20Lessing%2C%20Lavater.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mendelssohn,_Lessing,_Lavater.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moritz Daniel Oppenheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1856",
+   "width": 1818,
+   "height": 2278,
+   "caption": "לאוואטר ולסינג מבקרים אצל מנדלסון, מפגש דמיוני בציור של אופנהיים, 1856"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chodowiecki%20Basedow%20Tafel%2080%20b%20Z.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chodowiecki_Basedow_Tafel_80_b_Z.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Nikolaus Chodowiecki",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1770",
+   "width": 1380,
+   "height": 1013,
+   "caption": "משה מנדלסון, רישום של דניאל חודובייצקי, 1770 לערך"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MendelssohnM.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MendelssohnM.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernhard Rode",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1768",
+   "width": 441,
+   "height": 540,
+   "caption": "משה מנדלסון, דיוקן מאת ברנהרד רודה, 1768"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kempen%20-%20Dessau%20028.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kempen_-_Dessau_028.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anhaltisches Film- und Lichtbildarchiv Dessau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1925",
+   "width": 880,
+   "height": 1148,
+   "caption": "משה מנדלסון בתחריט בן זמנו שהיה שייך לקהילה היהודית בדסאו"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Mendelson%27s%20glases%20P7160074.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_Mendelson%27s_glases_P7160074.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror avi",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007-07-17",
+   "width": 1856,
+   "height": 1704,
+   "caption": "המשקפיים של משה מנדלסון במוזיאון היהודי בברלין, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%99%D7%AA%D7%95%20%D7%A9%D7%9C%20%D7%9E%D7%A9%D7%94%20%D7%9E%D7%A0%D7%93%D7%9C%D7%A1%D7%95%D7%9F%201930%20btm11014.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA%D7%95_%D7%A9%D7%9C_%D7%9E%D7%A9%D7%94_%D7%9E%D7%A0%D7%93%D7%9C%D7%A1%D7%95%D7%9F_1930_btm11014.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 755,
+   "height": 1035,
+   "caption": "הבית שנבנה בדסאו ב-1880 במקום בית הולדתו של מנדלסון, 1930"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20Mendelssohn%20Gedenktafel%20am%20Geburtshaus.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_Mendelssohn_Gedenktafel_am_Geburtshaus.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "M_H.DE",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2012-04-09",
+   "width": 2592,
+   "height": 1944,
+   "caption": "לוח הזיכרון למשה מנדלסון מבית הולדתו בדסאו, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Mehringdamm%2021%20%28Kreuz%29%20Moses%20Mendelssohn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Mehringdamm_21_(Kreuz)_Moses_Mendelssohn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-09-02",
+   "width": 4141,
+   "height": 1670,
+   "caption": "לוח הזיכרון המקורי מביתו של מנדלסון ברחוב שפנדאואר 68 בברלין"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abramson%2C%20Abraham%20und%20Abraham%2C%20Jacob-%20Moses%20Mendelssohn%20-%20M%C3%BCnzkabinett%2C%20Berlin%20-%205533617.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abramson,_Abraham_und_Abraham,_Jacob-_Moses_Mendelssohn_-_M%C3%BCnzkabinett,_Berlin_-_5533617.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reinhard Saczewski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2192,
+   "height": 1084,
+   "caption": "מדליה עם דיוקנו של משה מנדלסון, מעשה ידי אברהם אברמסון ויעקב אברהם"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e10%20865-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e10_865-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 1104,
+   "height": 1569,
+   "caption": "דיוקן משה מנדלסון, איור מהאנציקלופדיה היהודית של ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juedischer%20Friedhof%20Berlin-mitte%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Juedischer_Friedhof_Berlin-mitte_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Achim Raschka assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1712,
+   "height": 2288,
+   "caption": "המצבה המחודשת של משה מנדלסון בבית הקברות היהודי בברלין, 2005"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Moses%20Mendelssohn%20by%20Jean-Pierre-Antoine%20Tassaert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_Moses_Mendelssohn_by_Jean-Pierre-Antoine_Tassaert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-28",
+   "width": 1471,
+   "height": 3118,
+   "caption": "פסל ראשו של מנדלסון מאת טאסאר בבית הכנסת החדש בברלין, 2019"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritualgesetze%20der%20Juden.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ritualgesetze_der_Juden.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LGLou",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-28",
+   "width": 5472,
+   "height": 3648,
+   "caption": "שער הספר חוקי הטקס של היהודים, ועליו שמו של משה מנדלסון"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moses%20mendelssohn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moses_mendelssohn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1854",
+   "width": 535,
+   "height": 640,
+   "caption": "דיוקן משה מנדלסון, 1854"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e10%20863-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e10_863-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1906",
+   "width": 529,
+   "height": 772,
+   "caption": "אנדרטה למשה מנדלסון, איור מהאנציקלופדיה של ברוקהאוז ואפרון"
   }
  ],
  "check": {

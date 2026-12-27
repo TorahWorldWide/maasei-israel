@@ -244,7 +244,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -412,7 +414,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -525,7 +531,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -559,7 +568,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -631,7 +642,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -701,7 +717,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m14"
    ]
   }
  ],
@@ -1663,6 +1681,226 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Bethe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Bethe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos National Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 730,
+   "height": 913,
+   "caption": "Physicist Hans Bethe, photo by Los Alamos National Laboratory"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Bethe%20and%20Swedish%20King.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Bethe_and_Swedish_King.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author / Scanpix",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1967",
+   "width": 370,
+   "height": 480,
+   "caption": "Hans Bethe receives the Nobel Prize in Physics from King Gustaf VI Adolf, 1967"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Albrecht%20Bethe%20%281906-2005%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Albrecht_Bethe_(1906-2005).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2010-06-21",
+   "width": 3427,
+   "height": 2932,
+   "caption": "Hans Bethe sits on the grass while being interviewed by journalists"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pp%20chain%20and%20CNO%20cycle.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pp_chain_and_CNO_cycle.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Haythornthwaite ( nagualdesign )",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-12-17",
+   "width": 1600,
+   "height": 900,
+   "caption": "Diagram of solar fusion reactions: the proton-proton chain and the CNO-I cycle"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cno%20cycle.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cno_cycle.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Harp assumed (based on copyright claims).",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006",
+   "width": 992,
+   "height": 639,
+   "caption": "Diagram of the carbon-nitrogen-oxygen (CNO) cycle in stars"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pict--proton-proton-chain-reaction-diagram-proton-proton-chain-reaction-diagram.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pict--proton-proton-chain-reaction-diagram-proton-proton-chain-reaction-diagram.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "CS Odessa",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2014-06-18",
+   "width": 640,
+   "height": 342,
+   "caption": "Diagram of the proton-proton chain reaction, which turns hydrogen into helium"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Bethe%2C%20aged%2012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Bethe,_aged_12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2013-06-25",
+   "width": 1536,
+   "height": 1224,
+   "caption": "Hans Bethe, aged 12, with his parents"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethe-hans%20a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bethe-hans_a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos National Laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1536,
+   "height": 2036,
+   "caption": "Hans Bethe in his Los Alamos badge photo, 1940s"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skiing%20Group%20at%20Los%20Alamos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Skiing_Group_at_Los_Alamos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Emilio Segrè, AIP Emilio Segrè Visual Archives, Segrè Collection",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1943",
+   "width": 3001,
+   "height": 1850,
+   "caption": "Enrico Fermi, Hans Bethe and others on a ski outing near Los Alamos, 1943"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HD.4G.051%20%2810540204495%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HD.4G.051_(10540204495).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1000,
+   "height": 788,
+   "caption": "Bethe and Fermi with two others in a jeep, date unknown"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Bethe%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Bethe_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NPS/GLOWINSKI",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2022",
+   "width": 1600,
+   "height": 900,
+   "caption": "The house that was once Hans Bethe's home, photographed in 2022"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Bethe%20House%2C%20Cornell%20University.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hans_Bethe_House,_Cornell_University.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 3000,
+   "height": 2224,
+   "caption": "Hans Bethe House at Cornell University, Ithaca, New York, 2018"
   }
  ],
  "check": {

@@ -367,7 +367,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m7",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -505,7 +511,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m8",
+    "m9",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -549,7 +564,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s9",
@@ -694,7 +717,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   }
  ],
@@ -1535,6 +1559,397 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Int%C3%A9rieur%20du%20laboratoire%20des%20Archives%20de%20la%20Plan%C3%A8te%20-%20A30739.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_du_laboratoire_des_Archives_de_la_Plan%C3%A8te_-_A30739.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gadmer Frédéric",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1922",
+   "width": 1519,
+   "height": 2048,
+   "caption": "בתוך המעבדה של ארכיוני כוכב הלכת בבולון, ינואר 1922"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20poste%20mongole%20croise%20la%20caravane%20de%20St%C3%A9phane%20Passet%20-%20A3946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_poste_mongole_croise_la_caravane_de_St%C3%A9phane_Passet_-_A3946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Passet Stéphane",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 2560,
+   "height": 1898,
+   "caption": "הדואר המונגולי פוגש את שיירתו של הצלם סטפן פאסה, 19 ביולי 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Moulin%20Rouge%2C%20Boulevard%20de%20Clichy%2C%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Moulin_Rouge,_Boulevard_de_Clichy,_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet (d. 1942)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1914-06-24",
+   "width": 800,
+   "height": 1110,
+   "caption": "המולן רוז' בפריז, צילום צבע של סטפן פאסה לארכיוני כוכב הלכת, 1914"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mongolia%2C%20near%20Ulaanbaatar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mongolia,_near_Ulaanbaatar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-07-17",
+   "width": 1200,
+   "height": 886,
+   "caption": "נזיר בודהיסטי רכוב על סוס ליד אולן בטור, מונגוליה, יולי 1913"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Musee%20Albert%20Kahn%20-%20exposition%20autochromes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Musee_Albert_Kahn_-_exposition_autochromes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlSepPhoenix",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-04-13",
+   "width": 4608,
+   "height": 3072,
+   "caption": "גלריית תמונות האוטוכרום במוזיאון אלבר קאהן, 2025"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/France%2C%20Paris%20%28Family%20in%20the%20Rue%20du%20Pot-de-Fer%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:France,_Paris_(Family_in_the_Rue_du_Pot-de-Fer).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet (1875-1942)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1914-06-24",
+   "width": 1400,
+   "height": 1012,
+   "caption": "משפחה ברחוב פו דה פר בפריז, צילום צבע של סטפן פאסה, 1914"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20fort%20de%20la%20Pompelle%20-%20A22326.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_fort_de_la_Pompelle_-_A22326.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chevalier Georges",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1920",
+   "width": 2366,
+   "height": 1733,
+   "caption": "טנק ליד מבצר פומפל שבאזור ריימס, צילום של ז'ורז' שבלייה, יוני 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1913%20a%20street%20in%20Khuree.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1913_a_street_in_Khuree.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet (1875-1942)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 1024,
+   "height": 768,
+   "caption": "מקדש דצ'ינגלב במונגוליה, צילום צבע של סטפן פאסה, יולי 1913"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pajevi%C4%87%20house%20in%20Podhum%2C%20Mostar%20%2820%20October%201912%29%20by%20Auguste%20L%C3%A9on%20%28Bosnia%20and%20Herzegovina%29-bs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pajevi%C4%87_house_in_Podhum,_Mostar_(20_October_1912)_by_Auguste_L%C3%A9on_(Bosnia_and_Herzegovina)-bs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auguste Léon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1912-10-20",
+   "width": 802,
+   "height": 1102,
+   "caption": "בית משפחת פאייביץ' במוסטר, צילום של אוגוסט לאון, 20 באוקטובר 1912"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BriIliant.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BriIliant.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frédéric Gadmer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2016-05-30",
+   "width": 745,
+   "height": 561,
+   "caption": "אולם המראות בארמון גולסטאן בטהרן, צילום של פרדריק גדמר, 4 ביולי 1927"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20cochers%20pr%C3%A8s%20de%20l%27une%20des%20deux%20voitures%20de%20l%27%C3%A9quipage%20de%20St%C3%A9phane%20Passet%20-%20A5468.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Les_cochers_pr%C3%A8s_de_l%27une_des_deux_voitures_de_l%27%C3%A9quipage_de_St%C3%A9phane_Passet_-_A5468.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Passet Stéphane",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 2560,
+   "height": 1898,
+   "caption": "העגלונים ליד אחת הכרכרות של סטפן פאסה במסע למונגוליה, יולי 1913"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20deux%20voitures%20et%20les%20cochers%20de%20l%27%C3%A9quipage%20de%20St%C3%A9phane%20Passet%20-%20A68505X.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Les_deux_voitures_et_les_cochers_de_l%27%C3%A9quipage_de_St%C3%A9phane_Passet_-_A68505X.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Passet Stéphane",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 2560,
+   "height": 1898,
+   "caption": "שתי הכרכרות והעגלונים של סטפן פאסה בדרך במונגוליה, יולי 1913"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/June%2023%2C%201913%20in%20Khuree.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:June_23,_1913_in_Khuree.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-07-23",
+   "width": 1024,
+   "height": 752,
+   "caption": "נזירים בודהיסטים על הגבעה הלבנה באורגה, מונגוליה, 1913"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/India%2C%20Mongolia%2C%20Ulaanbaatar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:India,_Mongolia,_Ulaanbaatar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Passet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-07-25",
+   "width": 1200,
+   "height": 893,
+   "caption": "אסיר שנידון לעונש באולן בטור, מונגוליה, צילום של סטפן פאסה, 1913"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20chien%20Pierrot%20sur%20le%20perron%20du%20laboratoire%20des%20Archives%20de%20la%20Plan%C3%A8te%20-%20B115.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_chien_Pierrot_sur_le_perron_du_laboratoire_des_Archives_de_la_Plan%C3%A8te_-_B115.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1911",
+   "width": 2560,
+   "height": 1898,
+   "caption": "הכלב פיירו על מדרגות המעבדה של ארכיוני כוכב הלכת בבולון, יולי 1911"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20marais%20et%20l%27atelier%20photo%2C%20devenu%20laboratoire%20des%20%22Archives%20de%20la%20Plan%C3%A8te%22%2C%20apr%C3%A8s%20l%27agrandissement%20et%20la%20transformation%20du%20b%C3%A2timent%20en%20briques%20qui%20jouxtait%20le%20laboratoire%20original%20%28vu%20de%20l%27est%29%20-%20B1419S.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_marais_et_l%27atelier_photo,_devenu_laboratoire_des_%22Archives_de_la_Plan%C3%A8te%22,_apr%C3%A8s_l%27agrandissement_et_la_transformation_du_b%C3%A2timent_en_briques_qui_jouxtait_le_laboratoire_original_(vu_de_l%27est)_-_B1419S.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1930",
+   "width": 2560,
+   "height": 1898,
+   "caption": "הביצה ומעבדת ארכיוני כוכב הלכת באחוזת אלבר קאהן בבולון, מאי 1930"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Partie%20voisine%20du%20%22Laboratoire%20des%20Archives%20de%20la%20Plan%C3%A8te%22%20avant%20sa%20transformation%20%28entre%201924%20et%201930%29%20en%20%22Salle%20des%20Plaques%22%20%28c%C3%B4t%C3%A9%20est%29%20-%20B1144.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Partie_voisine_du_%22Laboratoire_des_Archives_de_la_Plan%C3%A8te%22_avant_sa_transformation_(entre_1924_et_1930)_en_%22Salle_des_Plaques%22_(c%C3%B4t%C3%A9_est)_-_B1144.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1923",
+   "width": 2560,
+   "height": 1898,
+   "caption": "הגן שליד מעבדת ארכיוני כוכב הלכת בבולון, מרץ 1923"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boulogne-Bill%20Mus%C3%A9e%20A-Kahn%20Le%20palmarium%202014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boulogne-Bill_Mus%C3%A9e_A-Kahn_Le_palmarium_2014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JLPC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-06",
+   "width": 4609,
+   "height": 2860,
+   "caption": "חממת הדקלים בגני מוזיאון אלבר קאהן בבולון בילנקור, 2014"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20jardin%20albert%20kahn%20boulogne%20billancourt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_jardin_albert_kahn_boulogne_billancourt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexandre Delbos",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2005-04-22",
+   "width": 1024,
+   "height": 768,
+   "caption": "גני מוזיאון אלבר קאהן בבולון בילנקור, 2005"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20for%C3%AAt%20vosgienne%20-%20jardin%20Albert%20Khan%20-%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_for%C3%AAt_vosgienne_-_jardin_Albert_Khan_-_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Titlutin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-13",
+   "width": 3888,
+   "height": 2592,
+   "caption": "יער הווז' בגן של מוזיאון אלבר קאהן, 2024"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boulogne-Bill%20Mus%C3%A9e%20A-Kahn%20Lanterne%20japonaise%201%202014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boulogne-Bill_Mus%C3%A9e_A-Kahn_Lanterne_japonaise_1_2014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JLPC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-06",
+   "width": 3264,
+   "height": 4928,
+   "caption": "פנס אבן יפני בגן של מוזיאון אלבר קאהן, 2014"
   }
  ],
  "check": {

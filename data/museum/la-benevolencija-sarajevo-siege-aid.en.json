@@ -149,7 +149,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m8",
+    "m9",
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -239,7 +244,20 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -1685,6 +1703,306 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SarajevoSynagogue.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SarajevoSynagogue.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "CeeGee",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-19",
+   "width": 3630,
+   "height": 2346,
+   "caption": "The synagogue in Sarajevo, 2015"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Queue%20for%20UNHCR-rations.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Queue_for_UNHCR-rations.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 1281,
+   "height": 927,
+   "caption": "Sarajevo residents wait for UNHCR food rations under siege, winter of 1992-1993"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Fetching%20Water1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Fetching_Water1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1993",
+   "width": 3129,
+   "height": 4642,
+   "caption": "A woman fetching water in besieged Sarajevo, winter of 1992-1993"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Gathering%20Firewood.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Gathering_Firewood.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1992",
+   "width": 1452,
+   "height": 1282,
+   "caption": "Collecting branches for firewood in besieged Sarajevo; the man on the right holds bread"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20firewood%20couple%201992.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_firewood_couple_1992.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1992",
+   "width": 1688,
+   "height": 1132,
+   "caption": "Residents collect firewood in besieged Sarajevo, winter of 1992"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evstafiev-bosnia-cello.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Evstafiev-bosnia-cello.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mikhail Evstafiev",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "1992",
+   "width": 700,
+   "height": 472,
+   "caption": "Cellist Vedran Smailović plays in the partially destroyed National Library, Sarajevo, 1992"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1920%20A%C5%A1kena%C5%A1ka%20sinagoga%20Sarajevo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1920_A%C5%A1kena%C5%A1ka_sinagoga_Sarajevo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 1437,
+   "height": 960,
+   "caption": "The Ashkenazi synagogue in Sarajevo between 1900 and 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%2C%20Ashkenazi%20Synagogue%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo,_Ashkenazi_Synagogue_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dans",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-14",
+   "width": 4128,
+   "height": 3096,
+   "caption": "Inside the Ashkenazi synagogue in Sarajevo, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Fetching%20Water%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Fetching_Water_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 1676,
+   "height": 1128,
+   "caption": "Hauling water containers on a snowy street in besieged Sarajevo, winter of 1992-1993"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Running%20Across%20Street.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Running_Across_Street.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1992",
+   "width": 1590,
+   "height": 1138,
+   "caption": "A Sarajevo resident runs across a street exposed to snipers, winter of 1992-1993"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Siege%20Children%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Siege_Children_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 4686,
+   "height": 3135,
+   "caption": "Children enjoy fresh snow in besieged Sarajevo, winter of 1992-1993"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20siege%20sniper%20screens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_siege_sniper_screens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1993",
+   "width": 1684,
+   "height": 1134,
+   "caption": "Steel screens shield a Sarajevo intersection from snipers, March 1993"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20siege%20garbage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_siege_garbage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Maréchal",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1992",
+   "width": 2788,
+   "height": 1984,
+   "caption": "Garbage piles up in a street of besieged Sarajevo, winter of 1992-1993"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Siege%20of%20Sarajevo%20street%20map.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Siege_of_Sarajevo_street_map.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "BiHVolim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-07-15",
+   "width": 4000,
+   "height": 3000,
+   "caption": "A map of the siege of Sarajevo on a sign near the Tunnel Museum, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20tunnel%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_tunnel_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elias Bizannes from Sydney, Australia",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005-06-18",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Inside the Sarajevo tunnel used during the siege, 2005"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarajevo%20Synagogue%202023.01.22%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Synagogue_2023.01.22_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Niegodzisie",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-01-22",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The Sarajevo synagogue in the snow, January 2023"
   }
  ],
  "check": {

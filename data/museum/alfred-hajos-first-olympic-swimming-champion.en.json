@@ -153,7 +153,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -274,7 +275,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -397,7 +400,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -454,7 +459,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -560,7 +567,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9",
+    "m11",
+    "m12",
+    "m13",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -628,7 +642,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m14",
+    "m15",
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -704,7 +724,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5"
    ]
   }
  ],
@@ -1681,6 +1702,286 @@
    ],
    "spoken": "hu",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hajos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hajos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s1"
+   ],
+   "width": 579,
+   "height": 698,
+   "caption": "The swimmer Alfréd Hajós"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BASA-3K-7-422-20-1896%20Summer%20Olympics.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BASA-3K-7-422-20-1896_Summer_Olympics.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Meyer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1896",
+   "width": 960,
+   "height": 653,
+   "caption": "The Hungarian team of the 1896 Summer Olympics, without Momčilo Tapavica"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.%20Szab%C3%B3%20Ferenc%20%C3%A9s%20Haj%C3%B3s%20Alfr%C3%A9d%2C%201950%20k%C3%B6r%C3%BCl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S._Szab%C3%B3_Ferenc_%C3%A9s_Haj%C3%B3s_Alfr%C3%A9d,_1950_k%C3%B6r%C3%BCl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vörös Éva: Képtörténet – máskép/p. Apertúra, LXVIII. – 2024. március [1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1950",
+   "width": 1200,
+   "height": 739,
+   "caption": "Ferenc S. Szabó and Alfréd Hajós, circa 1950"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemzeti%20Sportuszoda%20%281200.%20sz%C3%A1m%C3%BA%20m%C5%B1eml%C3%A9k%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nemzeti_Sportuszoda_(1200._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rivendin",
+   "licence": "CC BY-SA 2.5 hu",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/hu/deed.en",
+   "date": "2011-10-01",
+   "width": 1600,
+   "height": 1067,
+   "caption": "The National Swimming Pool building on Margaret Island, Budapest, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlfredHajosSportuszoda-Ext.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AlfredHajosSportuszoda-Ext.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Illustratedjc",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-04-19",
+   "width": 6016,
+   "height": 4000,
+   "caption": "Water polo practice in an outdoor pool of the Alfréd Hajós swimming complex, 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C5%B1egyetemi%20FC%201898.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M%C5%B1egyetemi_FC_1898.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1898-06-01",
+   "width": 508,
+   "height": 301,
+   "caption": "The Műegyetemi FC football team in 1898, with Hajós seated in the middle of the front row"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20West%20facade.%20Arcades.%20Listed%20ID%201200.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._West_facade._Arcades._Listed_ID_1200._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The arcade on the west facade of the National Swimming Pool, Budapest, 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20Northern%20part.%20Big%20swimming%20pool%20from%20north.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._Northern_part._Big_swimming_pool_from_north._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The big open-air pool on Margaret Island seen from the north, 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20Southwest%20corner.%20Listed%20ID%201200.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._Southwest_corner._Listed_ID_1200._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The rounded southwest corner of the National Swimming Pool, Budapest, 2015"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20South%20facade.%20Listed%20ID%201200.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._South_facade._Listed_ID_1200._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The south facade of the National Swimming Pool in Budapest, 2015"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20Main%20building%2C%20east%20side.%20Listed%20ID%201200.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._Main_building,_east_side._Listed_ID_1200._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The east side of the main building, seen from the open pool, 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20Northern%20part.%20Big%20swimming%20pool.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._Northern_part._Big_swimming_pool._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The open pool and stands in the northern part of the swimming complex, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Swimming%20Pool.%20Eastern%2C%20small%20pool.%20Listed%20ID%201200.%20-%20Margaret%20Island%2C%20Budapest%2C%20Hungary.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Swimming_Pool._Eastern,_small_pool._Listed_ID_1200._-_Margaret_Island,_Budapest,_Hungary.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The small eastern pool on Margaret Island, Budapest, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fot%C3%B3s%C3%A9ta%20bp%20Nemzeti%20Sportuszoda.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fot%C3%B3s%C3%A9ta_bp_Nemzeti_Sportuszoda.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "V.Mariann",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-28",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The path to the National Swimming Pool in Budapest, 2013"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Komj%C3%A1di%20B%C3%A9la%20s%C3%ADrja.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Komj%C3%A1di_B%C3%A9la_s%C3%ADrja.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr Varga József",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1200,
+   "height": 1600,
+   "caption": "The grave of Béla Komjádi in Budapest, designed by architect Alfréd Hajós, 1934"
   }
  ],
  "check": {

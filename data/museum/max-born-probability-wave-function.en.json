@@ -157,7 +157,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m14"
    ]
   },
   {
@@ -242,7 +243,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m5"
    ]
   },
   {
@@ -400,7 +402,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -443,7 +447,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m15"
+   ]
   },
   {
    "id": "s6",
@@ -561,7 +568,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s8",
@@ -645,7 +657,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -721,7 +735,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12",
+    "m13",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1714,6 +1733,262 @@
    ],
    "spoken": "unknown",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 768,
+   "height": 1024,
+   "caption": "Physicist Max Born"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solvay%20conference%201927%20restored.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_restored.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wilfredo Rodríguez (Wilfredor) / Benjamin Couprie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1927",
+   "width": 4708,
+   "height": 3227,
+   "caption": "The 1927 Solvay Conference in Brussels, with Max Born among the participants"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franckfeier%201923%20Die%20Bonzen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franckfeier_1923_Die_Bonzen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1923",
+   "width": 1640,
+   "height": 1405,
+   "caption": "Max Reich, Max Born, James Franck and Robert Pohl, 1923"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born%201954.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born_1954.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nobel foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1954",
+   "width": 280,
+   "height": 396,
+   "caption": "Max Born, Nobel Foundation photograph, 1954"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born%20signed%20portrait%20Cyril%20Studio%20Bangalore%2018%20March%201936.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born_signed_portrait_Cyril_Studio_Bangalore_18_March_1936.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cyril Studio, Bangalore in 1936. Under Indian copyright law for photographs taken before 1994, copyright lasted 50 years from creation — meaning it expired in 1",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 790,
+   "height": 1110,
+   "caption": "Signed portrait of Max Born, Cyril Studio, Bangalore, 1936"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Hedwig%20Born%20Grab%20Detail%20G%C3%B6ttingen%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Hedwig_Born_Grab_Detail_G%C3%B6ttingen_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stefan Bellini",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-01-06",
+   "width": 3672,
+   "height": 4896,
+   "caption": "Detail of Max and Hedwig Born's gravestone in Göttingen, with the formula"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born%20Portrait%201938.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born_Portrait_1938.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1938",
+   "width": 784,
+   "height": 1126,
+   "caption": "Max Born, circa 1938"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1937",
+   "width": 3215,
+   "height": 2261,
+   "caption": "Max and Hedwig Born in Indian dress, Bangalore"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Born%20and%20Hedi%20Born%20visiting%20BS%20Madhava%20Rao%20home%20Bangalore%20c.%20October%201935%2C%20early%20in%20Born%27s%20residency%20at%20the%20Indian%20Institute%20of%20Science%2C%20Bangalore.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Born_and_Hedi_Born_visiting_BS_Madhava_Rao_home_Bangalore_c._October_1935,_early_in_Born%27s_residency_at_the_Indian_Institute_of_Science,_Bangalore.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1935",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Max and Hedwig Born visiting B.S. Madhava Rao's home, Bangalore, c. 1935-36"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Born%2CMax%201966%20G%C3%B6ttingen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Born,Max_1966_G%C3%B6ttingen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1966",
+   "width": 900,
+   "height": 600,
+   "caption": "Friedrich Hund and Max Born in Göttingen, February 1966"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20Max%20Born%20at%20Stadtfriedhof%20G%C3%B6ttingen%202017%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_Max_Born_at_Stadtfriedhof_G%C3%B6ttingen_2017_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julian Herzog ( Website )",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017",
+   "width": 2311,
+   "height": 4096,
+   "caption": "Grave of Max Born at the city cemetery in Göttingen, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wroc%C5%82aw%20~21muylgj~%20Max%20Born%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_~21muylgj~_Max_Born_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Grzegorz W. Tężycki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021",
+   "width": 3326,
+   "height": 4526,
+   "caption": "Memorial plaque to Max Born on a building in Wrocław, 2021"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Born%2C%20Max%20%E2%80%93%20Einstein%27s%20theory%20of%20relativity%20%28Die%20Relativit%C3%A4tstheorie%20Einsteins%20und%20ihre%20physikalischen%20Grundlagen%29%2C%201922%20%E2%80%93%20BEIC%2010969245.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Born,_Max_%E2%80%93_Einstein%27s_theory_of_relativity_(Die_Relativit%C3%A4tstheorie_Einsteins_und_ihre_physikalischen_Grundlagen),_1922_%E2%80%93_BEIC_10969245.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Born",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 2547,
+   "height": 4145,
+   "caption": "Title page of Max Born's book \"Einstein's Theory of Relativity\""
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6ttingen-Weende%2C%20road%20sign%20Max-Born-Ring.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen-Weende,_road_sign_Max-Born-Ring.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solafide",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-28",
+   "width": 2464,
+   "height": 1336,
+   "caption": "Max-Born-Ring street sign in Göttingen, 2016"
   }
  ],
  "check": {

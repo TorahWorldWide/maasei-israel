@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -204,7 +206,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -279,7 +282,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -343,7 +348,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m18"
+   ]
   },
   {
    "id": "s5",
@@ -466,7 +474,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -546,7 +557,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -594,7 +607,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -656,7 +672,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9",
+    "m12",
+    "m13",
+    "m14",
+    "m17",
+    "m19",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s10",
@@ -698,7 +724,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1680,6 +1708,372 @@
    ],
    "spoken": "ru",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubinstein%20repin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubinstein_repin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ilya Repin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1887",
+   "width": 754,
+   "height": 1030,
+   "caption": "Composer Anton Rubinstein conducting, painting by Ilya Repin, 1887"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20playing.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_playing.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1894",
+   "width": 661,
+   "height": 1024,
+   "caption": "Anton Rubinstein playing the piano"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein1842%20Litho.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein1842_Litho.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Decker (+1871); Foto Peter Geymayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1842",
+   "width": 1653,
+   "height": 2500,
+   "caption": "Anton Rubinstein as a boy, lithograph by Albert Decker, 1842"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%201855%20Litho.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_1855_Litho.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolf Dauthage (+1883); Foto Peter Geymayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1855",
+   "width": 1651,
+   "height": 2500,
+   "caption": "Anton Rubinstein, lithograph by Adolf Dauthage, 1855"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubinstein%20N%20%26%20A%20Postcard-1910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubinstein_N_%26_A_Postcard-1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown Photograf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 652,
+   "height": 834,
+   "caption": "Nikolai and Anton Rubinstein on an early 20th-century postcard"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Grigorjevitsj%20Rubinstein%20portrait%20%2810134576066%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Grigorjevitsj_Rubinstein_portrait_(10134576066)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bergen Public Library Norway from Bergen, Norway",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2013-10-07",
+   "width": 648,
+   "height": 992,
+   "caption": "Anton Rubinstein, photograph by Carl Krause & Co, Berlin"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20c1880.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_c1880.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1880",
+   "width": 674,
+   "height": 880,
+   "caption": "Anton Rubinstein, circa 1880"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20by%20Fritz%20Luckhardt.%20c.%201871.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_by_Fritz_Luckhardt._c._1871.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Luckhardt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1871",
+   "width": 378,
+   "height": 631,
+   "caption": "Anton Rubinstein, photograph by Fritz Luckhardt, circa 1871"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubenstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubenstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "W. & D. Downey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1894",
+   "width": 825,
+   "height": 1134,
+   "caption": "Anton Rubinstein, photograph by W. & D. Downey"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%2C%20CSR%20PH%2032810.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein,_CSR_PH_32810.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luckhardt, Fritz (Cassel, 17–03–1843 - Vienne, 29–11–1894)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 2990,
+   "height": 4746,
+   "caption": "Anton Rubinstein, card photograph by Fritz Luckhardt"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20foto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_foto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. Ganz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1876-01-20",
+   "width": 4143,
+   "height": 6266,
+   "caption": "Anton Rubinstein, photograph by J. Ganz, Brussels"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20%281829%E2%80%931894%29%20by%20Emilie%20Bieber%20%281810%E2%80%931884%29%20MK%205541289.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_(1829%E2%80%931894)_by_Emilie_Bieber_(1810%E2%80%931884)_MK_5541289.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "E. Bieber",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1872",
+   "width": 904,
+   "height": 1327,
+   "caption": "Anton Rubinstein, photograph by the Bieber studio, after 1872"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton-Rubinstein-1890s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton-Rubinstein-1890s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. St. Eneret",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1895",
+   "width": 2814,
+   "height": 3543,
+   "caption": "Composer and pianist Anton Rubinstein, photograph from before 1895"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.%20Rubinstein%2C%20PA02083.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A._Rubinstein,_PA02083.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maes, Joseph (Belgian photographer, 1838-1908) (artist) (designer)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1421,
+   "height": 2213,
+   "caption": "Anton Rubinstein, printed portrait by photographer Joseph Maes"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.%20Rubinstein%20%28titel%20op%20object%29%20Portret%20van%20componist%2C%20pianist%20en%20dirigent%20Anton%20Rubinstein%2C%20RP-F-F01622.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A._Rubinstein_(titel_op_object)_Portret_van_componist,_pianist_en_dirigent_Anton_Rubinstein,_RP-F-F01622.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1880",
+   "width": 4088,
+   "height": 6118,
+   "caption": "Composer, pianist and conductor Anton Rubinstein, photograph in the Rijksmuseum"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20%28Turgenev%27s%20museum%20%28Ostozhenka%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_(Turgenev%27s_museum_(Ostozhenka).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Используя мою фотографию, подписывайте её: Kotofey2016 / Википедия Using my photo please mark it: Kotofey2016 / Wikipedia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-02-10",
+   "width": 3468,
+   "height": 4624,
+   "caption": "Anton Rubinstein by an unknown artist, 1884, Turgenev museum collection"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.Rubinstein%20Romance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A.Rubinstein_Romance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anton Rubinstein (1829 – 1894)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1894",
+   "width": 1600,
+   "height": 2228,
+   "caption": "Sheet music cover of Rubinstein's Romance, Op. 44 No. 1, 1894 edition"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%20Rubinstein%20headstone%20in%20Tikhvin%20Cemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anton_Rubinstein_headstone_in_Tikhvin_Cemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dolly442",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-07",
+   "width": 2033,
+   "height": 2840,
+   "caption": "Anton Rubinstein's headstone in Tikhvin Cemetery, Saint Petersburg"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/502.%20Peterhof.%20Monument%20to%20the%20composer%20A.G.%20Rubinstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:502._Peterhof._Monument_to_the_composer_A.G._Rubinstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GAlexandrova",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-06-22",
+   "width": 3059,
+   "height": 2294,
+   "caption": "Square with a monument to composer Anton Rubinstein, Peterhof, 2013"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-02-24%20Rubinsteinstra%C3%9Fe%2C%20Dresden%2C%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2022-02-24_Rubinsteinstra%C3%9Fe,_Dresden,_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stefan Kühn",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-02-24",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Rubinsteinstrasse street sign and wall paintings, Dresden, 2022"
   }
  ],
  "check": {

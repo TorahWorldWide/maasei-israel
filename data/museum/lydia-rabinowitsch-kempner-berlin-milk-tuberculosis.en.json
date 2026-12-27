@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -183,7 +185,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -244,7 +249,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -465,7 +474,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -548,7 +559,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -662,7 +675,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m11",
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +745,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1642,7 +1666,305 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Frankl%20Lydia%20Kempner-Rabinowitsch%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Frankl_Lydia_Kempner-Rabinowitsch_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Frankl",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 827,
+   "height": 1121,
+   "caption": "Lydia Rabinowitsch-Kempner at a microscope, 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Lydia%20Rabinowitch%20Kempner%20of%20Berlin%20LCCN2014686689.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prof._Lydia_Rabinowitch_Kempner_of_Berlin_LCCN2014686689.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1900",
+   "width": 5810,
+   "height": 4185,
+   "caption": "Professor Lydia Rabinowitsch-Kempner of Berlin at her desk"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deze%20grote%20melkwagens%2C%20die%20bekend%20stonden%20als%20%27Bolle-Milchwagen%27%2C%20waren%20tot%20de%20Eerste%2C%20SFA022005443.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deze_grote_melkwagens,_die_bekend_stonden_als_%27Bolle-Milchwagen%27,_waren_tot_de_Eerste,_SFA022005443.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1913",
+   "width": 3483,
+   "height": 2573,
+   "caption": "A Bolle milk wagon in Berlin, the milkman helping a customer, 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allers%20Spree%2003%20Klingel-Bolle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Allers_Spree_03_Klingel-Bolle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Wilhelm Allers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1889",
+   "width": 1317,
+   "height": 1778,
+   "caption": "The Bolle milk wagon in Berlin, drawn by Christian Wilhelm Allers, 1889"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-R84685%2C%20Berlin%2C%20Bolle-%20Milchwagen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R84685,_Berlin,_Bolle-_Milchwagen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1927",
+   "width": 798,
+   "height": 550,
+   "caption": "A Bolle dairy milk wagon on its morning delivery round in Berlin, 1927"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institut%20fur%20Infektionskrankheiten%20Wellcome%20M0013262.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institut_fur_Infektionskrankheiten_Wellcome_M0013262.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/f7/e2/abfee8c64c917a552c916f75f1d7.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0013262.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3750,
+   "height": 2805,
+   "caption": "The old building of Robert Koch's Institute for Infectious Diseases"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institut%20f%C3%BCr%20Infektionskrankheiten%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institut_f%C3%BCr_Infektionskrankheiten_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 1414,
+   "height": 566,
+   "caption": "The Institute for Infectious Diseases in Berlin, before 1902"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6niglich%20Preu%C3%9Fisches%20Institut%20f%C3%BCr%20Infektionskrankheiten.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:K%C3%B6niglich_Preu%C3%9Fisches_Institut_f%C3%BCr_Infektionskrankheiten.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hawaiianer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-21",
+   "width": 3456,
+   "height": 4608,
+   "caption": "Main building of the Institute for Infectious Diseases in Berlin, built 1897 to 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20Potsdamer%20Str%2058A%20%28Lifel%29%20Lydia%20Rabinowitsch-Kempner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_Potsdamer_Str_58A_(Lifel)_Lydia_Rabinowitsch-Kempner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-03-09",
+   "width": 2963,
+   "height": 3000,
+   "caption": "Memorial stone for Lydia Rabinowitsch-Kempner on Potsdamer Strasse, Berlin"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Turmstr%2021%20%28Moab%29%20J%C3%BCdische%20%C3%84rzte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Turmstr_21_(Moab)_J%C3%BCdische_%C3%84rzte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-26",
+   "width": 1431,
+   "height": 2153,
+   "caption": "Plaque to the Jewish doctors of Moabit Hospital, Rabinowitsch-Kempner among them"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schild%20Lydia-Rabinowitsch-Str%20%28Moabit%29%20Lydia%20Rabinowitsch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schild_Lydia-Rabinowitsch-Str_(Moabit)_Lydia_Rabinowitsch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-03-11",
+   "width": 1997,
+   "height": 861,
+   "caption": "Street sign of Lydia-Rabinowitsch-Strasse in Berlin-Moabit"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Familie%20Kempner%20-%20Parkfriedhof%20Lichterfelde.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Familie_Kempner_-_Parkfriedhof_Lichterfelde.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mutter Erde",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-04-16",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Grave of Lydia Rabinowitsch-Kempner and her family in Berlin"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital%20Moabit%20003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hospital_Moabit_003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lecartia",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006-09-02",
+   "width": 3156,
+   "height": 2301,
+   "caption": "Main entrance of the former Moabit Hospital in Berlin, 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital%20Moabit%20Auditorium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hospital_Moabit_Auditorium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lecartia",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006-09-09",
+   "width": 3150,
+   "height": 1988,
+   "caption": "Auditorium of the former Moabit Hospital in Berlin, 2006"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Krankenhaus%20Moabit%20Lageplan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Krankenhaus_Moabit_Lageplan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berlin und seine Bauten, Verlag Wilhelm Ernst & Sohn 1896",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1896",
+   "width": 3508,
+   "height": 2048,
+   "caption": "Site plan of Moabit Hospital in Berlin, 1896"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moabit%20Lydia-Rabinowitsch-Stra%C3%9Fe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moabit_Lydia-Rabinowitsch-Stra%C3%9Fe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fridolin freudenfett",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-06-29",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Lydia-Rabinowitsch-Strasse in Berlin-Moabit, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -148,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -197,7 +201,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -246,7 +252,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -311,7 +319,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -460,7 +470,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -533,7 +545,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -569,7 +584,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -636,7 +654,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -1556,7 +1577,189 @@
    "date": "2012"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Raum%20zeit%20Minkowski%20Bild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Raum_zeit_Minkowski_Bild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Minkowski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1909",
+   "width": 1670,
+   "height": 2165,
+   "caption": "דיוקן של הרמן מינקובסקי עם חתימתו, כפי שנדפס ב-1909"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Minkowski%20Diagram%20from%201908%20%27Raum%20und%20Zeit%27%20lecture.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Minkowski_Diagram_from_1908_%27Raum_und_Zeit%27_lecture.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Minkowski , died 1909",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1908-09-21",
+   "width": 680,
+   "height": 418,
+   "caption": "שקף צבוע ביד שהציג מינקובסקי בהרצאתו מרחב וזמן, 1908"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Minkowski.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Minkowski.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1883",
+   "width": 580,
+   "height": 854,
+   "caption": "הרמן מינקובסקי בתקופה שבה זכה בפרס האקדמיה של פריז, אביב 1883"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Raum%20Zeit%20Minkowski%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Raum_Zeit_Minkowski_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Minkowski (text) August Gutzmer (foreword)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 987,
+   "height": 1326,
+   "caption": "כריכת החוברת מרחב וזמן מאת הרמן מינקובסקי"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Raum%20Zeit%20Minkowski%20017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Raum_Zeit_Minkowski_017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Minkowski (text) August Gutzmer (foreword)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 2599,
+   "height": 3929,
+   "caption": "עמוד 8 במרחב וזמן של מינקובסקי, ובו תרשים של חרוטים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Minkowski%202.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Minkowski_2.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 604,
+   "height": 858,
+   "caption": "הרמן מינקובסקי בתצלום לא מתוארך"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oskar%2C%20Hermann%20Minkowski.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oskar,_Hermann_Minkowski.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vilensija",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017",
+   "width": 1944,
+   "height": 2592,
+   "caption": "לוח זיכרון לאוסקר ולהרמן מינקובסקי בקובנה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20f%C3%BCr%20Hermann%20Minkowski%20am%20Haus%20Planckstra%C3%9Fe%2015%20zu%20G%C3%B6ttingen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Hermann_Minkowski_am_Haus_Planckstra%C3%9Fe_15_zu_G%C3%B6ttingen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Barbara Arand",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-08-29",
+   "width": 1536,
+   "height": 2048,
+   "caption": "לוח זיכרון להרמן מינקובסקי על הבית ברחוב פלנק 15 בגטינגן"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20Hermann%20und%20Oskar%20Minkowski.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_Hermann_und_Oskar_Minkowski.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Axel Mauruszat",
+   "licence": "CC BY 2.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+   "date": "2008-04-19",
+   "width": 628,
+   "height": 1148,
+   "caption": "קברם של הרמן ואוסקר מינקובסקי בבית הקברות הרשטראסה בברלין"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Hilbert%2C%201907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Hilbert,_1907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 1185,
+   "height": 1695,
+   "caption": "המתמטיקאי דוד הילברט, 1907"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

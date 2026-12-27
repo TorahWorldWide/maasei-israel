@@ -176,7 +176,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m19",
+    "m20",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -258,7 +263,10 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m5",
+    "m6",
+    "m9"
    ]
   },
   {
@@ -352,7 +360,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -415,7 +426,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -458,7 +471,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m15",
+    "m21"
+   ]
   },
   {
    "id": "s6",
@@ -570,7 +587,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -612,7 +632,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -652,7 +674,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m17",
+    "m23",
+    "m24",
+    "m25"
+   ]
   },
   {
    "id": "s10",
@@ -720,7 +748,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1733,6 +1763,402 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Engel-at-the-phonograph.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Engel-at-the-phonograph.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 1254,
+   "height": 1126,
+   "caption": "Joel Engel (left) with a phonograph, about 1912"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yudovin%20engel%20ansky%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yudovin_engel_ansky_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 643,
+   "height": 862,
+   "caption": "The first expedition, 1912. From left: Solomon Yudovin, Joel Engel and S. An-sky"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ansky1912.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ansky1912.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 600,
+   "height": 451,
+   "caption": "S. An-sky in the Pale of Settlement, 1912"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Members%20of%20the%20S.%20An-sky%27s%20ethnographic%20expedition%2C%201914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Members_of_the_S._An-sky%27s_ethnographic_expedition,_1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1914",
+   "width": 1241,
+   "height": 960,
+   "caption": "Expedition members Rechtman, Yudovin and An-sky with Sholem Aleichem and his wife, 1914"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berdychiv%2CSynagogue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berdychiv,Synagogue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "An-sky expedition",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 500,
+   "height": 608,
+   "caption": "Interior of a synagogue in Berdychiv, photographed by the An-sky expedition, 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shepetivka%2C%20jews.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shepetivka,_jews.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solomon Yudovin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1921,
+   "height": 1333,
+   "caption": "Winding thread in the Jewish shtetl of Shepetivka, photo by Solomon Yudovin, 1912"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A2%D0%B0%D0%BB%D0%BC%D1%83%D0%B4%D0%B7%D1%96%D1%81%D1%82.%20%D0%A4%D0%BE%D1%82%D0%B0%20%D0%A1.%20%D0%AE%D0%B4%D0%BE%D0%B2%D1%96%D0%BD%D0%B0.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D0%BB%D0%BC%D1%83%D0%B4%D0%B7%D1%96%D1%81%D1%82._%D0%A4%D0%BE%D1%82%D0%B0_%D0%A1._%D0%AE%D0%B4%D0%BE%D0%B2%D1%96%D0%BD%D0%B0.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Хомелка",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1912",
+   "width": 1552,
+   "height": 2081,
+   "caption": "A Talmud scholar, photographed by Solomon Yudovin, 1912 to 1914"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yeshiva%20in%20Skvyra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yeshiva_in_Skvyra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solomon Yudovin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912",
+   "width": 1024,
+   "height": 640,
+   "caption": "A yeshiva in Skvyra, photo by Solomon Yudovin, 1912"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sz%20An-ski%201914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sz_An-ski_1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1914",
+   "width": 1299,
+   "height": 2137,
+   "caption": "S. An-sky as a Red Cross volunteer, 1914"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Der%20yudisher%20hurbn%20fun%20Poylen%2C%20Galitsye%20un%20Bukovine%20Fun%20tog-buh%201...%20-%20An-Ski%20%281863-1920%29%20-%201~2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Der_yudisher_hurbn_fun_Poylen,_Galitsye_un_Bukovine_Fun_tog-buh_1..._-_An-Ski_(1863-1920)_-_1~2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Der yudisher hurbn fun Poylen, Galitsye un Bukovine : Fun tog-buh 1914-1917. Vol. 3",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 1068,
+   "height": 1394,
+   "caption": "An-sky with his sisters, while he worked for the Sanitary Union of the Russian Cities"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anski%20Dybuk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anski_Dybuk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1920",
+   "width": 1499,
+   "height": 795,
+   "caption": "An-sky with \"Dybbuk\" performers of the Vilna troupe and Warsaw writers"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An-ski%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:An-ski_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "[1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1910-05-19",
+   "width": 600,
+   "height": 445,
+   "caption": "S. An-sky at a desk, 1910"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semyon%20Akimovich%20An-skiy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Semyon_Akimovich_An-skiy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1911",
+   "width": 398,
+   "height": 556,
+   "caption": "The writer and public figure S. An-sky, before 1911"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alter%20Kacyzne%20Szymon%20An-ski%201917.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alter_Kacyzne_Szymon_An-ski_1917.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1917",
+   "width": 1825,
+   "height": 2797,
+   "caption": "Alter Kacyzne and S. An-sky, 1917"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joel%20Engel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joel_Engel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1924",
+   "width": 217,
+   "height": 320,
+   "caption": "The composer Joel Engel, about 1924"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sz.%20An-ski%20lata%2090.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sz._An-ski_lata_90.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 574,
+   "height": 860,
+   "caption": "Portrait of S. An-sky, 1890s"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anski%20%C5%BByt%C5%82owski.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anski_%C5%BByt%C5%82owski.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 696,
+   "height": 1025,
+   "caption": "S. An-sky and Chaim Zhitlowsky in their youth, before 1900"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ravnitzki%20An-ski%20Mocher%20Sforim%20Bialik%20Frug.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ravnitzki_An-ski_Mocher_Sforim_Bialik_Frug.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published in Dubnov's paper, Jewish Cheder (Еврейской неделе), № 46, November 13, 1916",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1916",
+   "width": 605,
+   "height": 401,
+   "caption": "Odessa writers: Ravnitzki, An-sky, Mendele Mocher Sforim, Bialik and Frug, before 1916"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sh.%20An-sky%20and%20Shmuel%20Niger%20%281883-1955%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sh._An-sky_and_Shmuel_Niger_(1883-1955).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 500,
+   "height": 732,
+   "caption": "S. An-sky and Shmuel Niger, about 1910"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasternak%20Ansky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pasternak_Ansky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 400,
+   "height": 579,
+   "caption": "A painted portrait of S. An-sky"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An-sky%20dead.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:An-sky_dead.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1920",
+   "width": 382,
+   "height": 382,
+   "caption": "Drawing of S. An-sky on his deathbed, 1920"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauzoleum%20Trzech%20Pisarzy%204.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mauzoleum_Trzech_Pisarzy_4.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cezary p",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1730,
+   "height": 2600,
+   "caption": "Mausoleum of the Three Writers, Warsaw Jewish Cemetery, with An-sky's name on it"
   }
  ],
  "check": {

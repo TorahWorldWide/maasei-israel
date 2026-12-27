@@ -139,7 +139,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -188,7 +191,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -238,7 +242,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -298,7 +304,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -370,7 +380,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -452,7 +464,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -519,7 +535,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -575,7 +593,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10",
+    "m11",
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -648,7 +671,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +748,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1626,6 +1655,318 @@
    ],
    "spoken": "pl",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Jews%20Praying%20in%20the%20Synagogue%20on%20Yom%20Kippur.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Jews_Praying_in_the_Synagogue_on_Yom_Kippur.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "date": "1878",
+   "width": 1647,
+   "height": 2130,
+   "caption": "יהודים מתפללים בבית הכנסת ביום הכיפורים, מאוריצי גוטליב, 1878"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20Photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_Photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1877",
+   "width": 1500,
+   "height": 2632,
+   "caption": "הצייר מאוריצי גוטליב בתצלום משנת 1877"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarz%20Tel%20aviv%20musem010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarz_Tel_aviv_musem010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אברהם סוסקין",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1939",
+   "width": 1877,
+   "height": 1200,
+   "caption": "ציור יום הכיפורים של גוטליב תלוי במוזיאון תל אביב, 1939"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottlieb-Self-Portrait%20in%20Polish%20Nobleman%27s%20Dress%201874.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottlieb-Self-Portrait_in_Polish_Nobleman%27s_Dress_1874.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s8"
+   ],
+   "date": "1874",
+   "width": 1555,
+   "height": 2000,
+   "caption": "דיוקן עצמי בלבוש אציל פולני, מאוריצי גוטליב, 1874"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy.Gottlieb.Autoportret.1876.ws.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy.Gottlieb.Autoportret.1876.ws.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1876",
+   "width": 800,
+   "height": 1000,
+   "caption": "דיוקן עצמי של מאוריצי גוטליב, 1876 לערך"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-portrait%20by%20Maurycy%20Gottlieb-%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Self-portrait_by_Maurycy_Gottlieb-_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-25",
+   "width": 2241,
+   "height": 2723,
+   "caption": "דיוקן עצמי של מאוריצי גוטליב, צולם ב-2017"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20gr%C3%B3b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_gr%C3%B3b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Slav",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 1488,
+   "height": 1984,
+   "caption": "קברו של מאוריצי גוטליב בבית העלמין היהודי החדש בקרקוב, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportret%201879.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Autoportret_1879.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jan Styfi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1879",
+   "width": 1500,
+   "height": 1746,
+   "caption": "דיוקנו של מאוריצי גוטליב, הדפס של יאן סטיפי, 1879"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcin%20Gottlieb%20autoportrait%20de%20Maurycy%20Gottlieb%201887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcin_Gottlieb_autoportrait_de_Maurycy_Gottlieb_1887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 749,
+   "height": 1236,
+   "caption": "מאוריצי גוטליב בלבוש ערבי, העתק של מרצין גוטליב לדיוקן עצמי, 1887"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%2C%20Chrystus%20nauczaj%C4%85cy%20w%20Kafarnaum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb,_Chrystus_nauczaj%C4%85cy_w_Kafarnaum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1878",
+   "width": 4724,
+   "height": 6196,
+   "caption": "ישו מטיף בכפר נחום, ציור של מאוריצי גוטליב, 1878-1879"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Portrait%20of%20Anna%2C%20artist%E2%80%99s%20sister%20at%20Tel%20Aviv%20Museum%20of%20Art.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Portrait_of_Anna,_artist%E2%80%99s_sister_at_Tel_Aviv_Museum_of_Art.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair-haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-23",
+   "width": 2104,
+   "height": 2512,
+   "caption": "דיוקן אנה, אחות הצייר, מאוריצי גוטליב, מוזיאון תל אביב לאמנות"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Portrait%20of%20a%20Boy%20from%20the%20Gottlieb%20Family%201875.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Portrait_of_a_Boy_from_the_Gottlieb_Family_1875.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1875",
+   "width": 402,
+   "height": 501,
+   "caption": "דיוקן ילד ממשפחת גוטליב, מאוריצי גוטליב, 1875"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Shylock%20e%20jessica.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Shylock_e_jessica.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1876",
+   "width": 1080,
+   "height": 1438,
+   "caption": "שיילוק וג'סיקה, ציור של מאוריצי גוטליב, 1876"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Torah%20Scribe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Torah_Scribe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1876",
+   "width": 715,
+   "height": 944,
+   "caption": "סופר סת\"ם, ציור של מאוריצי גוטליב, 1876"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurycy%20Gottlieb%20-%20Ahasuerus%20wandering%20-%201876.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Ahasuerus_wandering_-_1876.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1876",
+   "width": 730,
+   "height": 875,
+   "caption": "אחשוורוש, ציור של מאוריצי גוטליב, 1876"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottlieb%20Recha%20welcoming%20her%20father.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottlieb_Recha_welcoming_her_father.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maurycy Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1867",
+   "width": 2680,
+   "height": 3704,
+   "caption": "רכה מקבלת את פני אביה, יצירה של מאוריצי גוטליב"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20street%20sign%20named%20after%20Maurice%20Gottlieb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_street_sign_named_after_Maurice_Gottlieb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Korenn",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-02-23",
+   "width": 3024,
+   "height": 3024,
+   "caption": "שלט רחוב על שם מאוריצי גוטליב, 2022"
   }
  ],
  "check": {

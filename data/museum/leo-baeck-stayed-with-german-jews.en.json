@@ -139,7 +139,10 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -388,7 +391,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -469,7 +474,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -716,7 +723,16 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6",
+    "m7",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
    ]
   }
  ],
@@ -1700,6 +1716,269 @@
    ],
    "spoken": "unknown",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck%20%281912%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck_(1912).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 340,
+   "height": 332,
+   "caption": "Leo Baeck, 1912"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20Fritz-Elsas-Str%2015%20%28Sch%C3%B6n%29%20Leo%20Baeck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_Fritz-Elsas-Str_15_(Sch%C3%B6n)_Leo_Baeck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-11-09",
+   "width": 2790,
+   "height": 2808,
+   "caption": "Stumbling stone for Leo Baeck at Fritz-Elsas-Strasse 15, Berlin-Schöneberg"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Leo%20Baeck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_Leo_Baeck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WienerLibraryWIR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-05",
+   "width": 960,
+   "height": 1280,
+   "caption": "Bust of Leo Baeck at the Wiener Library, London"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutsche Bundespost",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1957",
+   "width": 360,
+   "height": 428,
+   "caption": "Leo Baeck on a stamp of the Deutsche Bundespost, 1957"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Terezin%20CZ%20Magdeburg%20Barracks%20Ater91.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Terezin_CZ_Magdeburg_Barracks_Ater91.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Weingartz = Leonce49 http://www.pass-weingartz.de/hw.htm",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "2006-07-01",
+   "width": 1266,
+   "height": 770,
+   "caption": "The Magdeburg Barracks in Terezín, 2006"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lucaok",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-25",
+   "width": 340,
+   "height": 512,
+   "caption": "Display on Leo Baeck at a conference titled \"the most famous Jew from Leszno\", 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-08-14%20Gedenktafel%20Leo%20Baeck%201050691.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2024-08-14_Gedenktafel_Leo_Baeck_1050691.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bärbel Miemietz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-14",
+   "width": 4000,
+   "height": 2672,
+   "caption": "Memorial stone for Opole's New Synagogue and a plaque for Leo Baeck, its first rabbi"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Tucholskystrasse%209%2C%20Leo-Baeck-Haus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Tucholskystrasse_9,_Leo-Baeck-Haus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-04-12",
+   "width": 1296,
+   "height": 1896,
+   "caption": "The Leo Baeck House in Berlin, built in 1907 as a college for Jewish studies"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo-baeck-haus.berlin.fassade.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo-baeck-haus.berlin.fassade.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "De-okin ( talk ) 16:34, 23 November 2008 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-11-23",
+   "width": 3888,
+   "height": 2592,
+   "caption": "Facade of the Leo Baeck House, Berlin, seat of the Central Council of Jews in Germany, 2008"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Megalit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-01",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Plaque to Leo Baeck at Colmore Court, 283 Watford Way, London"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck%20house.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck_house.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Megalit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-01",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Colmore Court on Watford Way, London, which bears a plaque to Leo Baeck, 2020"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Baeck%20-%20Dr%20S%20Spier%203-Nov-1955%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Baeck_-_Dr_S_Spier_3-Nov-1955_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author , secretary of Leo Baeck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1955-11-03",
+   "width": 3238,
+   "height": 2608,
+   "caption": "Air letter sent by Leo Baeck to Dr. Selmar Spier, 3 November 1955"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20baeck%20grabstelle%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_baeck_grabstelle_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hartmut Riehm",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006-10-30",
+   "width": 345,
+   "height": 453,
+   "caption": "Grave of Leo and Natalie Baeck in Golders Green Jewish Cemetery, London"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenkstein%20leo%20baeck%20j%C3%BCd%20friedhof%20berlin%20wei%C3%9Fensee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenkstein_leo_baeck_j%C3%BCd_friedhof_berlin_wei%C3%9Fensee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-16",
+   "width": 3120,
+   "height": 4160,
+   "caption": "Memorial stone for Leo Baeck in the Weissensee Jewish cemetery, Berlin, 2016"
   }
  ],
  "check": {

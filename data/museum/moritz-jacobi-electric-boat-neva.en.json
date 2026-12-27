@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "When",
@@ -211,7 +213,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -350,7 +354,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -442,7 +448,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m5",
+    "m7",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -529,7 +542,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -607,7 +622,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -675,7 +692,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -715,7 +734,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1632,7 +1653,207 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hermann%20von%20Jacobi%2C%201837%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Hermann_von_Jacobi,_1837_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Hau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1837",
+   "width": 920,
+   "height": 1360,
+   "caption": "Moritz Hermann Jacobi, lithograph by Eduard Hau, 1837"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dampfschiff%20Ishora.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dampfschiff_Ishora.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leopold Ludwig Müller",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1834",
+   "width": 1118,
+   "height": 780,
+   "caption": "The steamship Ishora arriving in St. Petersburg in June 1834, gouache"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hermann%20Jacobi%20Litho.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Hermann_Jacobi_Litho.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolph Hoffmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1856",
+   "width": 1667,
+   "height": 2500,
+   "caption": "Moritz Hermann Jacobi, lithograph by Rudolf Hoffmann, 1856"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bogolubov%20Petersburg%20at%20Sunset%201850.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bogolubov_Petersburg_at_Sunset_1850.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexey Bogolyubov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1850",
+   "width": 1975,
+   "height": 1350,
+   "caption": "Petersburg at sunset, painting by Alexey Bogolyubov, 1850"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaakievskiy%20bridge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaakievskiy_bridge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vasily Sadovnikov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1830",
+   "width": 2048,
+   "height": 1550,
+   "caption": "St. Isaac's Bridge in St. Petersburg, coloured lithograph, 1830s"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hermann%20von%20Jacobi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Hermann_von_Jacobi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 860,
+   "height": 953,
+   "caption": "Moritz Hermann Jacobi, portrait by an unknown author"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Palace%20bridge%20in%20the%2019th%20century.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Palace_bridge_in_the_19th_century.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph-Maria Charlemagne-Baudet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1852",
+   "width": 4980,
+   "height": 3572,
+   "caption": "The Palace Bridge in St. Petersburg, 19th century, lithograph after Charlemagne"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulletin%20de%20l%27Acadmie%20impriale%20des%20sciences%20de%20St.-Ptersbourg%20%2820437343371%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bulletin_de_l%27Acadmie_impriale_des_sciences_de_St.-Ptersbourg_(20437343371).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1825",
+   "width": 2441,
+   "height": 3308,
+   "caption": "Portrait and signature of Jacobi, from the St. Petersburg Academy of Sciences bulletin"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Petersbourg%20Neva.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saint-Petersbourg_Neva.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1850",
+   "width": 5000,
+   "height": 3500,
+   "caption": "The Neva in St. Petersburg, 19th-century lithograph"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plan%20von%20St.%20Petersburg%20%28with%20skyline%20panorama%20along%20the%20Neva%29%2C%20Hildburghausen%201844%20steel-engraved%20map%20%28Polona%20ZZK%2010%20265%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plan_von_St._Petersburg_(with_skyline_panorama_along_the_Neva),_Hildburghausen_1844_steel-engraved_map_(Polona_ZZK_10_265).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliographisches Institut (Hildburghausen)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1844",
+   "width": 13388,
+   "height": 9428,
+   "caption": "Plan of St. Petersburg with a panorama along the Neva, 1844"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ru-SPb-Jakobi-tomb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ru-SPb-Jakobi-tomb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dj-2",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2017-04-29",
+   "width": 2962,
+   "height": 2197,
+   "caption": "Tomb of the engineer and physicist Moritz Hermann Jacobi, 2017"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

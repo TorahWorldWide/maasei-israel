@@ -41,7 +41,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -175,7 +177,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -236,7 +243,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -364,7 +373,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -439,7 +451,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -551,7 +567,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -677,7 +697,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m9",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1550,7 +1575,310 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Brighton%20Station%201841.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_of_the_Brighton_Station_1841.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G. Childs after David Mocatta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1940",
+   "width": 2640,
+   "height": 1585,
+   "caption": "תחנת ברייטון של רכבת לונדון וברייטון, ליתוגרפיה לפי דייוויד מוקטה, 1841"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Mocatta%20FRIBA%201806-1882%20architect%20to%20L%26BR%20designed%20this%20building%20which%20was%20opened%20in%201841.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Mocatta_FRIBA_1806-1882_architect_to_L%26BR_designed_this_building_which_was_opened_in_1841.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-31",
+   "width": 2000,
+   "height": 1500,
+   "caption": "לוחית לזכר דייוויד מוקטה, אדריכל הרכבת, בתחנת ברייטון, 2014"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20viaduct%20-%2042183534692.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_viaduct_-_42183534692.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dmitry Djouce",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-05-19",
+   "width": 4608,
+   "height": 3456,
+   "caption": "גשר הרכבת בעמק אוז, 2018"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mocatta%20-%2010%20Terminus%20Rd%20Brighton%20The%20City%20of%20Brighton%20and%20Hove%20BN1%203ZE.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mocatta_-_10_Terminus_Rd_Brighton_The_City_of_Brighton_and_Hove_BN1_3ZE.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-31",
+   "width": 2000,
+   "height": 1500,
+   "caption": "הבניין שתכנן דייוויד מוקטה בתחנת ברייטון, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Former%20Goods%20Shed%20-%20geograph.org.uk%20-%201125587.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Former_Goods_Shed_-_geograph.org.uk_-_1125587.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Capper",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-01-17",
+   "width": 640,
+   "height": 426,
+   "caption": "מחסן מטענים לשעבר של הרכבת, שתכנן דייוויד מוקטה ב-1840, צולם ב-2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%2C%20August%202023%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct,_August_2023_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HJ Mitchell",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-08-27",
+   "width": 3024,
+   "height": 4032,
+   "caption": "מבט דרך הפתחים בעמודי הגשר בעמק אוז, 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%20-%20geograph.org.uk%20-%207031.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct_-_geograph.org.uk_-_7031.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Barrett",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2004-06-21",
+   "width": 480,
+   "height": 640,
+   "caption": "עמודי הלבנים של הגשר בעמק אוז, 2004"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%2C%20August%202023%2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct,_August_2023_16.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HJ Mitchell",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-08-27",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הגשר בעמק אוז ליד הייוורדס הית', חלקו בפיגומים, 2023"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%20-%20geograph.org.uk%20-%202716890.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct_-_geograph.org.uk_-_2716890.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Capper",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-11-27",
+   "width": 640,
+   "height": 425,
+   "caption": "הגשר בעמק אוז במבט מרחוק, נובמבר 2011"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%2C%20August%202023%2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct,_August_2023_07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HJ Mitchell",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-08-27",
+   "width": 3024,
+   "height": 4032,
+   "caption": "נחל זורם לרגלי הגשר בעמק אוז, 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%2C%20August%202023%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct,_August_2023_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HJ Mitchell",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-08-27",
+   "width": 4032,
+   "height": 3024,
+   "caption": "קשתות הגשר בעמק אוז עטופות פיגומים לשיפוץ, 2023"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ouse%20Valley%20Viaduct%2C%20August%202023%2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ouse_Valley_Viaduct,_August_2023_13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HJ Mitchell",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-08-27",
+   "width": 4032,
+   "height": 3024,
+   "caption": "קשתות הלבנים של הגשר בעמק אוז מקרוב, 2023"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Maria%20degli%20Angeli%20e%20dei%20Martiri%20pianta.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_degli_Angeli_e_dei_Martiri_pianta.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Alfred Mocatta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1824",
+   "width": 335,
+   "height": 426,
+   "caption": "תוכנית כנסיית סנטה מריה דלי אנג'לי, שרטוט של דייוויד מוקטה, 1824"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%9E%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%99%20%D7%91%D7%A8%D7%9E%D7%A1%D7%92%D7%99%D7%99%D7%98%202014-08-10%2004-32.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%9E%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%99_%D7%91%D7%A8%D7%9E%D7%A1%D7%92%D7%99%D7%99%D7%98_2014-08-10_04-32.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1906",
+   "width": 500,
+   "height": 360,
+   "caption": "קבר מונטיפיורי ובית הכנסת ברמסגייט שבאנגליה, צולם לפני 1906"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%A9%D7%9C%20%D7%A8%20%D7%9E%D7%A9%D7%94%20%D7%9E%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%99%20%D7%96%D7%A6%D7%A7%D7%9C%20%D7%A8%D7%90%D7%9E%D7%A1%D7%92%D7%99%D7%99%D7%98%20%D7%A7%D7%A0%D7%98%202013-05-26%2022-58.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%A9%D7%9C_%D7%A8_%D7%9E%D7%A9%D7%94_%D7%9E%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%99_%D7%96%D7%A6%D7%A7%D7%9C_%D7%A8%D7%90%D7%9E%D7%A1%D7%92%D7%99%D7%99%D7%98_%D7%A7%D7%A0%D7%98_2013-05-26_22-58.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Srsai",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013",
+   "width": 1936,
+   "height": 2592,
+   "caption": "הכניסה לבית הכנסת של משה מונטיפיורי ברמסגייט, 2013"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%9E%D7%95%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%992.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%9E%D7%95%D7%A0%D7%98%D7%99%D7%A4%D7%99%D7%95%D7%A8%D7%992.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לויוני-YL",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-07-22",
+   "width": 1196,
+   "height": 1600,
+   "caption": "היכל בית הכנסת מונטיפיורי ברמסגייט שבאנגליה, 2021"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

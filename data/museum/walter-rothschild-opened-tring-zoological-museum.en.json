@@ -208,7 +208,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -275,7 +278,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m8",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -336,7 +345,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m24"
+   ]
   },
   {
    "id": "s5",
@@ -396,7 +408,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m21"
+   ]
   },
   {
    "id": "s6",
@@ -459,7 +476,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -493,7 +513,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -559,7 +581,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -625,7 +649,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   },
   {
    "id": "s10",
@@ -707,7 +733,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m14",
+    "m16",
+    "m19",
+    "m23"
    ]
   }
  ],
@@ -1645,6 +1676,431 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WalterRothschildWithZebras.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:WalterRothschildWithZebras.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. T. Newman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1895",
+   "width": 800,
+   "height": 426,
+   "caption": "Walter Rothschild with his zebra carriage, 1895"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RothschildTortoise.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RothschildTortoise.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cornish, C. J. (Charles John), 1858-1906",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1902",
+   "width": 466,
+   "height": 470,
+   "caption": "Walter Rothschild on Rotumah, a Galapagos tortoise, from a 1902 book"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Natural%20History%20Museum%2C%20Tring%20-%20geograph.org.uk%20-%208389622.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum,_Tring_-_geograph.org.uk_-_8389622.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph French",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018-06-04",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The Natural History Museum at Tring, June 2018"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel%20Walter%20Rothschild%20%281868%E2%80%931937%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lionel_Walter_Rothschild_(1868%E2%80%931937).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jozsi Arpád Koppay",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 476,
+   "height": 685,
+   "caption": "Walter Rothschild in a painting by Jozsi Arpad Koppay, about 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_16.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "An aisle between the display cases at the Tring museum, September 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "The gallery of the zoological museum at Tring, September 2023"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Natural%20History%20Museum%20at%20Tring%20-%20geograph.org.uk%20-%201480844.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Natural_History_Museum_at_Tring_-_geograph.org.uk_-_1480844.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Petticrew",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-08-18",
+   "width": 514,
+   "height": 640,
+   "caption": "Entrance to the museum at Tring, formerly Rothschild's Zoological Museum, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hon.%20L.W.%20Rothschild%20LCCN2014685660.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hon._L.W._Rothschild_LCCN2014685660.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 4241,
+   "height": 5779,
+   "caption": "Walter Rothschild, in a photo by the Bain News Service"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Hartert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Hartert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "By permission Messers. Eliott & Fry. John Bale, Sons, & Danielsson Ltd., London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930",
+   "width": 375,
+   "height": 377,
+   "caption": "Ernst Hartert, 1930"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ExtinctBirds1907.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ExtinctBirds1907.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lionel Walter Rothschild, 2nd Baron Rothschild (8 February 1868 – 27 August 1937)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 2572,
+   "height": 3678,
+   "caption": "Title page of Extinct Birds by Walter Rothschild, 1907"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Extinctbirds1907%20P42%20Dinornis%20ingens0375.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Extinctbirds1907_P42_Dinornis_ingens0375.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frederick William Frohawk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 2654,
+   "height": 3754,
+   "caption": "Illustration of a giant moa, an extinct bird, from Rothschild's 1907 book"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Extinct%20birds%20-%20Rothschild%201907%20%2814566064217%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Extinct_birds_-_Rothschild_1907_(14566064217).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1907",
+   "width": 3956,
+   "height": 5505,
+   "caption": "A bird illustration from Rothschild's book Extinct Birds, 1907"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Marsupials in a display case at the Tring museum, September 2023"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_15.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "A giant tortoise on display in a room of the Tring museum, September 2023"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Mounted animals in a glass case at the Tring museum, September 2023"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Natural%20History%20Museum%20at%20Tring%20-%20geograph.org.uk%20-%201483625.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Natural_History_Museum_at_Tring_-_geograph.org.uk_-_1483625.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Petticrew",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-07-09",
+   "width": 640,
+   "height": 480,
+   "caption": "The courtyard of the museum at Tring, July 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Natural%20History%20Museum%20at%20Tring%20-%20geograph.org.uk%20-%201480846.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Natural_History_Museum_at_Tring_-_geograph.org.uk_-_1480846.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian Petticrew",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-08-18",
+   "width": 449,
+   "height": 640,
+   "caption": "A brick wall and chimney of the museum building at Tring, August 2009"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LORD%20WALTER%20LIONEL%20ROTSCHILD.%20%D7%A4%D7%95%D7%A8%D7%98%D7%A8%D7%98%2C%20%D7%95%D7%95%D7%9C%D7%98%D7%A8%20%D7%9C%D7%99%D7%95%D7%A0%D7%9C%20%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LORD_WALTER_LIONEL_ROTSCHILD._%D7%A4%D7%95%D7%A8%D7%98%D7%A8%D7%98,_%D7%95%D7%95%D7%9C%D7%98%D7%A8_%D7%9C%D7%99%D7%95%D7%A0%D7%9C_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לשכת העיתונות הממשלתית",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1917",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Portrait of Lord Lionel Walter Rothschild, 1917"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Rothschild%2C%202nd%20Baron%20Rothschild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Rothschild,_2nd_Baron_Rothschild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1937",
+   "width": 524,
+   "height": 700,
+   "caption": "Walter Rothschild, 2nd Baron Rothschild"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter%20Rothschild%20Bookplate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Rothschild_Bookplate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles William Sherborn, RE (14 June 1831 - 10 February 1912)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1912",
+   "width": 982,
+   "height": 1259,
+   "caption": "The bookplate of Lionel Walter Rothschild"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortune%20-%201930.02%20-%20100%20-%20Lionel%20Walter%2C%20Baron%20Rothschild.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fortune_-_1930.02_-_100_-_Lionel_Walter,_Baron_Rothschild.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fortune Magazine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1930",
+   "width": 618,
+   "height": 809,
+   "caption": "Walter Rothschild in a picture from Fortune magazine, February 1930"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tring%20zoological%20museum%2C%20Tring%2C%20September%202023%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tring_zoological_museum,_Tring,_September_2023_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No Swan So Fine",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-16",
+   "width": 3024,
+   "height": 4032,
+   "caption": "A mounted dog on display at the Tring museum, September 2023"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartert%20Ernst%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hartert_Ernst_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Evergreen68",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-05-14",
+   "width": 746,
+   "height": 1024,
+   "caption": "The grave of the ornithologist Ernst Hartert in Berlin, 2011"
   }
  ],
  "check": {

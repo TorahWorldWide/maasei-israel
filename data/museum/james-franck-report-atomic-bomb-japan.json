@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -129,7 +131,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -212,7 +216,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -333,7 +339,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -391,7 +403,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -446,7 +460,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -523,7 +539,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -641,7 +659,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -729,7 +749,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1697,7 +1726,363 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobelprijswinnaars%2C%20James%20Franck%2C%20SFA002012809.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nobelprijswinnaars,_James_Franck,_SFA002012809.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 2483,
+   "height": 3557,
+   "caption": "פרופסור ג'יימס פרנק, חתן פרס נובל לפיזיקה לשנת 1925"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franck%2CJames%20Autogramm%201952..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franck,James_Autogramm_1952..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1952",
+   "width": 1992,
+   "height": 1339,
+   "caption": "תצלום של ג'יימס פרנק עם חתימתו, 1952"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Albert%20Einstein%2C%20Niels%20Bohr%2C%20James%20Franck%20and%20Rabi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Albert_Einstein,_Niels_Bohr,_James_Franck_and_Rabi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution from United States",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2008",
+   "width": 3555,
+   "height": 3014,
+   "caption": "נילס בוהר, ג'יימס פרנק, אלברט איינשטיין וראבי, אוקטובר 1954"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Franck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Franck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 378,
+   "height": 300,
+   "caption": "ג'יימס פרנק ליד מכשירי מעבדה"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Physiker%20u%20Chemiker%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Physiker_u_Chemiker_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 1516,
+   "height": 1080,
+   "caption": "פיזיקאים וכימאים בברלין, 1920, ובהם ג'יימס פרנק, איינשטיין ופריץ הבר"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franckfeier%201923%20Die%20Bonzen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franckfeier_1923_Die_Bonzen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1923",
+   "width": 1640,
+   "height": 1405,
+   "caption": "מקס רייך, מקס בורן, ג'יימס פרנק ורוברט פוהל בטקס לכבוד פרנק, 1923"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20goettingen%20physical%20institute%201927.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:University_of_goettingen_physical_institute_1927.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1927",
+   "width": 1398,
+   "height": 990,
+   "caption": "ג'יימס פרנק, רביעי משמאל, מול המכון הפיזיקלי של אוניברסיטת גטינגן, 1927"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kossel%2CWalther%20Franck%2CJames%201928.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kossel,Walther_Franck,James_1928.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1928",
+   "width": 1250,
+   "height": 1000,
+   "caption": "ולתר קוסל וג'יימס פרנק, 1928"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franck%20james%20d21.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franck_james_d21.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "4149315pidcock",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1927-06-23",
+   "width": 4045,
+   "height": 2586,
+   "caption": "קבוצה ובה היינריך קון, רוברט אופנהיימר וג'יימס פרנק, יוני 1927"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%B6ttinger%20Gedenktafel%20-%20Franck%2C%20James.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttinger_Gedenktafel_-_Franck,_James.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solafide",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-13",
+   "width": 2112,
+   "height": 2600,
+   "caption": "לוח זיכרון לג'יימס פרנק ברחוב מרקל 4 בגטינגן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W.%20Zimmerli%20Nachruf%201964%20auf%20J.%20Franck.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:W._Zimmerli_Nachruf_1964_auf_J._Franck.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Walther Zimmerli GFHund",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1964-06-10",
+   "width": 1416,
+   "height": 1068,
+   "caption": "דברי הספד לג'יימס פרנק מאת רקטור אוניברסיטת גטינגן, 10 ביוני 1964"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aparell%20Franck-Hertz.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aparell_Franck-Hertz.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoni Salvà",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-12-19",
+   "width": 534,
+   "height": 407,
+   "caption": "תרשים של המכשיר ששימש את ג'יימס פרנק וגוסטב הרץ ב-1914, עם כיתוב בקטלאנית"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Er%C3%B6ffnung%2025.6.1962-%20James%20Franck%20stehend%20und%20zu%20Gustav%20Hertz%20gebeugt%2C%20rechts%20Adolf%20Butenandt%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069576b.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Er%C3%B6ffnung_25.6.1962-_James_Franck_stehend_und_zu_Gustav_Hertz_gebeugt,_rechts_Adolf_Butenandt_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069576b.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 1108,
+   "height": 723,
+   "caption": "ג'יימס פרנק רוכן אל גוסטב הרץ בפתיחת כנס פיזיקה, 25 ביוני 1962"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Er%C3%B6ffnung%2025.6.1962-%20James%20Franck%2C%20Max%20Born%2C%202.%20Reihe-%20Gustav%20Hertz%2C%20Adolf%20Butenandt%20%28verdeckt%29%2C%20Frau%20Lamb%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069579a.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Er%C3%B6ffnung_25.6.1962-_James_Franck,_Max_Born,_2._Reihe-_Gustav_Hertz,_Adolf_Butenandt_(verdeckt),_Frau_Lamb_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069579a.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 1110,
+   "height": 720,
+   "caption": "ג'יימס פרנק ומקס בורן בפתיחת כנס פיזיקה, 25 ביוני 1962"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Er%C3%B6ffnung%2025.6.1962-%20James%20Franck%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069594.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Er%C3%B6ffnung_25.6.1962-_James_Franck_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069594.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 1108,
+   "height": 720,
+   "caption": "ג'יימס פרנק בפתיחת כנס פיזיקה, 25 ביוני 1962"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Er%C3%B6ffnung%2025.6.1962-%20James%20Franck%20im%20Saaldunkel%20sitzend%20mit%20Papier%20und%20Mappe%20und%20Stock%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069577.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Er%C3%B6ffnung_25.6.1962-_James_Franck_im_Saaldunkel_sitzend_mit_Papier_und_Mappe_und_Stock_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069577.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 723,
+   "height": 1108,
+   "caption": "ג'יימס פרנק יושב באולם עם ניירות, תיק ומקל, 25 ביוני 1962"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Maik%C3%A4ferrede-%20James%20Franck%2C%20Gustav%20Hertz%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069615.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Maik%C3%A4ferrede-_James_Franck,_Gustav_Hertz_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069615.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 1128,
+   "height": 738,
+   "caption": "ג'יימס פרנק וגוסטב הרץ בכנס פיזיקה, 1962"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck-%20James%20Franck%20mit%20Postkarte%20%28wahrscheinlich%20Lindau%29%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069603h.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck-_James_Franck_mit_Postkarte_(wahrscheinlich_Lindau)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069603h.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 712,
+   "height": 1123,
+   "caption": "ג'יימס פרנק מחזיק גלויה בארוחת בוקר בווארית בכנס פיזיקה, 1962"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DBP%201982%201147%20James%20Franck%20und%20Max%20Born.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DBP_1982_1147_James_Franck_und_Max_Born.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutsche Bundespost",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010-08-21",
+   "width": 840,
+   "height": 720,
+   "caption": "בול גרמני לציון 100 שנה להולדת ג'יימס פרנק ומקס בורן"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

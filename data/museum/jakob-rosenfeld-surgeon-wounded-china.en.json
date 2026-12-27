@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -272,7 +274,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -332,7 +338,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -527,7 +536,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -726,7 +742,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1497,7 +1515,224 @@
    "date": "2025-08-28"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Rosenfeld%20%28individual%2C%20in%20New%20Fourth%20Army%20uniform%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Rosenfeld_(individual,_in_New_Fourth_Army_uniform).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1942",
+   "width": 890,
+   "height": 1162,
+   "caption": "Jakob Rosenfeld in his New Fourth Army uniform, around 1942"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Rosenfeld.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Rosenfeld.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1943",
+   "width": 500,
+   "height": 351,
+   "caption": "Rosenfeld with Liu Shaoqi and Chen Yi at the New Fourth Army headquarters in Yancheng"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E7%BD%97%E8%8D%A3%E6%A1%93%201943-09.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E7%BD%97%E8%8D%A3%E6%A1%93_1943-09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1943",
+   "width": 1000,
+   "height": 750,
+   "caption": "Rosenfeld (second from left) with Luo Ronghuan, whom he came to treat, Junan County, 1943"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Rosenfeld%20and%20health%20workers%20in%20Junan%20County%20took%20a%20group%20photo%20in%20Shuyuan%20village.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Rosenfeld_and_health_workers_in_Junan_County_took_a_group_photo_in_Shuyuan_village.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1945",
+   "width": 1000,
+   "height": 618,
+   "caption": "Rosenfeld with model health workers in Shuyuan village, Junan County, June 1945"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BD%97%E7%94%9F%E7%89%B9%E5%9C%A8%E5%85%AB%E8%B7%AF%E5%86%9B%E5%B1%B1%E4%B8%9C%E5%86%9B%E5%8C%BA%E6%95%AC%E8%80%81%E7%A5%9D%E5%AF%BF%E5%A4%A7%E4%BC%9A%E4%B8%8A%E8%87%B4%E8%BE%9E.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E7%94%9F%E7%89%B9%E5%9C%A8%E5%85%AB%E8%B7%AF%E5%86%9B%E5%B1%B1%E4%B8%9C%E5%86%9B%E5%8C%BA%E6%95%AC%E8%80%81%E7%A5%9D%E5%AF%BF%E5%A4%A7%E4%BC%9A%E4%B8%8A%E8%87%B4%E8%BE%9E.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "不详",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1000,
+   "height": 710,
+   "caption": "Rosenfeld (right) speaks at a birthday celebration for elders held by the army in Shandong"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BD%97%E7%94%9F%E7%89%B9%E3%80%81%E7%99%BD%E5%A4%87%E4%BC%8D%E5%92%8C%E5%8F%8A%E6%9E%97%E6%9C%88%E7%90%B4%E7%AD%89%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E7%94%9F%E7%89%B9%E3%80%81%E7%99%BD%E5%A4%87%E4%BC%8D%E5%92%8C%E5%8F%8A%E6%9E%97%E6%9C%88%E7%90%B4%E7%AD%89_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "不详",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1943",
+   "width": 1000,
+   "height": 750,
+   "caption": "Rosenfeld (back row, second from left) with the army's health chief, Junan, winter 1943"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E8%82%96%E5%8D%8E%E7%9C%8B%E6%9C%9B%E9%83%A8%E9%98%9F%201944-10.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E8%82%96%E5%8D%8E%E7%9C%8B%E6%9C%9B%E9%83%A8%E9%98%9F_1944-10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "不详",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1944",
+   "width": 1000,
+   "height": 469,
+   "caption": "Rosenfeld, adviser to the army health department in Shandong, visits troops, October 1944"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9C%A8%E9%99%88%E5%AE%B6%E5%BA%84%E5%AD%90.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E7%BD%97%E7%94%9F%E7%89%B9%E5%92%8C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9C%A8%E9%99%88%E5%AE%B6%E5%BA%84%E5%AD%90.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "不详",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1944",
+   "width": 1000,
+   "height": 761,
+   "caption": "Rosenfeld (second from left) with staff members, spring 1944"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B0%A2%E7%BD%97%E6%9B%BC%E4%B8%8E%E7%BD%97%E7%94%9F%E7%89%B9%E5%90%88%E5%BD%B1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E8%B0%A2%E7%BD%97%E6%9B%BC%E4%B8%8E%E7%BD%97%E7%94%9F%E7%89%B9%E5%90%88%E5%BD%B1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "不详",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1000,
+   "height": 861,
+   "caption": "Rosenfeld (right) with a companion, before 1945"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Fourth%20Army%20Memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_Fourth_Army_Memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "风之清扬",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The main exhibition hall of the New Fourth Army memorial in Yancheng, 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Fourth%20Army%20Memorial%20Hall-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_Fourth_Army_Memorial_Hall-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "风之清扬",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The New Fourth Army Memorial Hall in Yancheng, Jiangsu, 2011"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kshaul%20007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kshaul_007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ori~",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009-03-02",
+   "width": 2048,
+   "height": 1536,
+   "caption": "The entrance to Kiryat Shaul cemetery, 2009"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

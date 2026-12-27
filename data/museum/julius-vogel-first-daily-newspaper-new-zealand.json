@@ -414,7 +414,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -542,7 +544,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -658,7 +662,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +726,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1637,6 +1647,115 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius%20Vogel%2C%20ca%201865.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julius_Vogel,_ca_1865.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer unidentified",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1865",
+   "width": 3366,
+   "height": 4893,
+   "caption": "ג'וליוס פוגל, סביבות 1865"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius%20Vogel%2C%20ca%201870s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julius_Vogel,_ca_1870s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Morris (1853–1919) [1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1870",
+   "width": 2366,
+   "height": 3086,
+   "caption": "ג'וליוס פוגל, שנות ה-70 של המאה ה-19"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Zealand%20Ministry%20by%20Samuel%20Calvert%20-%20Illustrated%20Australian%20News%20%281873%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_Zealand_Ministry_by_Samuel_Calvert_-_Illustrated_Australian_News_(1873).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Samuel Calvert",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1873",
+   "width": 1341,
+   "height": 2114,
+   "caption": "ג'וליוס פוגל ושרי ממשלת ניו זילנד, איור בעיתון אוסטרלי, 1873"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ANNO%20DOMINI%202000%20Original%20Front%20Cover%20%281889%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ANNO_DOMINI_2000_Original_Front_Cover_(1889).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "MOFFAT, Kirstine. The Puritan Paradox: An Annotated Bibliography of Puritan and Anti-Puritan New Zealand Fiction, 1860-1940 — Part 1: The Puritan Legacy . Kōtar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1889-01-29",
+   "width": 481,
+   "height": 739,
+   "caption": "כריכת הרומן \"אנו דומיני 2000\" מאת ג'וליוס פוגל, 1889"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Julius%20Vogel%20%2825423335586%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Julius_Vogel_(25423335586).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Archives New Zealand from New Zealand",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-02-26",
+   "width": 1240,
+   "height": 1626,
+   "caption": "סר ג'וליוס פוגל, דיוקן מארכיון ניו זילנד"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Parnell%20Tunnel%20Being%20Built%20I.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Parnell_Tunnel_Being_Built_I.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richardson, James Douglas, 1878-1942.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1870",
+   "width": 800,
+   "height": 540,
+   "caption": "בניית מנהרת הרכבת בפרנל, אוקלנד, ניו זילנד, סביבות 1873"
   }
  ],
  "check": {

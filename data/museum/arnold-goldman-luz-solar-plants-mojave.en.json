@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "What was built",
@@ -409,7 +411,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -499,7 +505,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -548,7 +556,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -741,7 +751,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1778,7 +1791,134 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luz%20Kramer%20Junction.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luz_Kramer_Junction.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Gipe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 800,
+   "caption": "Luz parabolic trough mirrors at Kramer Junction, California, early 1990s"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luz-Kramer-Junction-302.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luz-Kramer-Junction-302.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Gipe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 800,
+   "caption": "Rows of mirrors and pipes at the Luz solar stations, Kramer Junction, early 1990s"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luz%20Kramer%20Junction%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luz_Kramer_Junction_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Gipe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 800,
+   "caption": "The power block at the Luz solar stations, Kramer Junction, California, early 1990s"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar%20Plant%20kl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solar_Plant_kl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USA.Gov - BLM - BUREAU OF LAND MANAGEMENT",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1008,
+   "height": 679,
+   "caption": "A field of parabolic trough mirrors at a solar power plant in California"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luz-Kramer-Junction-304.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luz-Kramer-Junction-304.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Gipe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 800,
+   "caption": "Mirrors and piping at the Luz solar stations, Kramer Junction, California, early 1990s"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solar%20Energy%20Generating%20Systems%20at%20Kramer%20Junction.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solar_Energy_Generating_Systems_at_Kramer_Junction.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z22",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-16",
+   "width": 2191,
+   "height": 1385,
+   "caption": "The solar stations at Kramer Junction seen from Route 395, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun%20Glint%20from%20Solar%20Electric%20Generating%20Stations%20%284517%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sun_Glint_from_Solar_Electric_Generating_Stations_(4517).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Image credit: NASA/GSFC/LaRC/JPL, MISR Team. Text acknowledgment: Clare Averill (Raytheon ITSS / Jet Propulsion Laboratory), Mike Garay (Jet Propulsion Laborato",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2003",
+   "width": 680,
+   "height": 792,
+   "caption": "The area of the Mojave Desert solar stations from space, at four angles, April 8, 2003"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

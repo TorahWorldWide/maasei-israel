@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -158,7 +160,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m23"
+   ]
   },
   {
    "id": "s2",
@@ -201,7 +206,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -281,7 +288,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +355,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -472,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m21"
+   ]
   },
   {
    "id": "s7",
@@ -526,7 +544,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -574,7 +600,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -617,7 +645,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s10",
@@ -700,7 +732,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1570,7 +1604,426 @@
    "date": "2026-04-01"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20N%C3%A4chtliche%20Strassenszene%2C%20Berlin%20%281920%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_N%C3%A4chtliche_Strassenszene,_Berlin_(1920).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 1533,
+   "height": 2029,
+   "caption": "A Berlin street scene at night, painted by Lesser Ury around 1920"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Am%20Kurf%C3%BCrstendamm%20%281910%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Am_Kurf%C3%BCrstendamm_(1910).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 1811,
+   "height": 2568,
+   "caption": "On the Kurfürstendamm, a 1910 painting by Lesser Ury"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Vor%20dem%20Caf%C3%A9.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Vor_dem_Caf%C3%A9.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 650,
+   "height": 444,
+   "caption": "In Front of the Café, painted by Lesser Ury in the 1920s"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%201910%20Selbstportr%C3%A4t%20mit%20Pinsel%20und%20Palette.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_1910_Selbstportr%C3%A4t_mit_Pinsel_und_Palette.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 1620,
+   "height": 2262,
+   "caption": "Lesser Ury in a self-portrait with brush and palette, 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Street%20Scene%20with%20Horse-drawn%20Cabs%2C%20c.1910%20by%20Lesser%20Ury.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Street_Scene_with_Horse-drawn_Cabs,_c.1910_by_Lesser_Ury.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1950",
+   "width": 2081,
+   "height": 2999,
+   "caption": "Berlin street scene with horse-drawn cabs, painted by Lesser Ury around 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Zeitungsleser1890.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Zeitungsleser1890.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1890",
+   "width": 1400,
+   "height": 2200,
+   "caption": "Newspaper reader in a café, a work by Lesser Ury from 1890"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1925%20Ury%20Bahnhof%20Nollendorfplatz%20bei%20Nacht%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1925_Ury_Bahnhof_Nollendorfplatz_bei_Nacht_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 4752,
+   "height": 3485,
+   "caption": "Nollendorfplatz station at night, painted by Lesser Ury in 1925"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%201925%20Nollendorfplatz%20bei%20Nacht.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_1925_Nollendorfplatz_bei_Nacht.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 1924,
+   "height": 2606,
+   "caption": "Nollendorfplatz at night, painted by Lesser Ury in 1925"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Alexanderplatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Alexanderplatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 2346,
+   "height": 3200,
+   "caption": "Alexanderplatz in Berlin, painted by Lesser Ury in the 1910s"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Dame%20im%20Kaffee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Dame_im_Kaffee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 457,
+   "height": 650,
+   "caption": "Lady in a café, a print by Lesser Ury"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Tiergartenallee%20im%20Regen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Tiergartenallee_im_Regen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1931",
+   "width": 502,
+   "height": 800,
+   "caption": "An avenue in Berlin's Tiergarten in the rain, a drypoint by Lesser Ury"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street%20scene%2C%20Rain%2C%20Berlin%2C%201926%20by%20Lesser%20Ury.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Street_scene,_Rain,_Berlin,_1926_by_Lesser_Ury.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "陳寅恪",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-03-12",
+   "width": 3826,
+   "height": 2167,
+   "caption": "A Berlin street in the rain, painted by Lesser Ury in 1926"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LesserUry%20HotelAdlon%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LesserUry_HotelAdlon_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fibonaccina",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1925",
+   "width": 1976,
+   "height": 2813,
+   "caption": "Hotel Adlon, an oil painting by Lesser Ury from 1925"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20In%20den%20Zelten%20%28Berlin-Tiergarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_In_den_Zelten_(Berlin-Tiergarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 780,
+   "height": 546,
+   "caption": "In den Zelten, Berlin-Tiergarten, a pastel by Lesser Ury from the 1920s"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Am%20Landwehrkanal%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Am_Landwehrkanal_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1915",
+   "width": 780,
+   "height": 558,
+   "caption": "By the Landwehr Canal in Berlin, a pastel by Lesser Ury, about 1915 to 1920"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Fl%C3%A4mische%20Schenke%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Fl%C3%A4mische_Schenke_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1884",
+   "width": 1765,
+   "height": 3425,
+   "caption": "Flemish Tavern, painted by Lesser Ury in 1884"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20im%20Gebet%20ca.%201900-1907%20Lesser%20Ury%20%281861-1931%29%20A54A6004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_im_Gebet_ca._1900-1907_Lesser_Ury_(1861-1931)_A54A6004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GodeNehler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-26",
+   "width": 6788,
+   "height": 5090,
+   "caption": "David in Prayer by Lesser Ury, about 1900 to 1907, in the Jewish Museum Berlin"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2086%20144%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_86_144_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 2073,
+   "height": 2676,
+   "caption": "Lesser Ury in a 1923 lithograph by Hermann Struck"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2081%2090%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_81_90_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 2556,
+   "height": 2996,
+   "caption": "Lesser Ury in profile, an etching by Hermann Struck, around 1923"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Selfportrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Selfportrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1921",
+   "width": 469,
+   "height": 650,
+   "caption": "Lesser Ury in a self-portrait, around 1921"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Lesser%20Ury%20Nollendorfplatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Lesser_Ury_Nollendorfplatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Brueckels",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1833,
+   "height": 2374,
+   "caption": "Memorial plaque for the painter Lesser Ury at Nollendorfplatz underground station, Berlin"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20J%C3%BCdischer%20Friedhof%20Berlin-Wei%C3%9Fensee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_J%C3%BCdischer_Friedhof_Berlin-Wei%C3%9Fensee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 2336,
+   "height": 4160,
+   "caption": "Lesser Ury's grave of honour in the Weissensee Jewish cemetery, Berlin"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring%20by%20Lesser%20Ury%20%281861-1931%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spring_by_Lesser_Ury_(1861-1931).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paradise Chronicle",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2023-05-03",
+   "width": 1574,
+   "height": 2202,
+   "caption": "Spring, a painting by Lesser Ury from 1903"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

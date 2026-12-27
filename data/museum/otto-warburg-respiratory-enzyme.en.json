@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -150,7 +152,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -315,7 +320,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -381,7 +388,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -423,7 +432,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -491,7 +503,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -686,7 +700,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1624,7 +1645,233 @@
    "date": "2021-03-16"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-12525%2C%20Otto%20Heinrich%20Warburg%20retouched.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12525,_Otto_Heinrich_Warburg_retouched.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pahl, Georg",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1931",
+   "width": 1414,
+   "height": 906,
+   "caption": "Otto Warburg in his laboratory at the Kaiser Wilhelm Institute, Berlin, October 1931"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CSIRO%20ScienceImage%203842%20Laboratory%20work%20with%20Warburg%20Manometer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3842_Laboratory_work_with_Warburg_Manometer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "division, CSIRO",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007-02-13",
+   "width": 2708,
+   "height": 2828,
+   "caption": "A researcher at Australia's CSIRO working with a Warburg manometer"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Boltzmannstra%C3%9Fe%2014%20%28Dahl%29%20Otto%20Heinrich%20Warburg.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Boltzmannstra%C3%9Fe_14_(Dahl)_Otto_Heinrich_Warburg.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-01-29",
+   "width": 1918,
+   "height": 1418,
+   "caption": "Berlin plaque on the house where Otto Heinrich Warburg did research, Boltzmannstraße 14"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Heinrich%20Warburg%20Wellcome%20L0004931.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Heinrich_Warburg_Wellcome_L0004931.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/cb/1a/7db6b87534ef6b5a9e86ed65039b.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0004931.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1224,
+   "height": 1642,
+   "caption": "A portrait of Otto Heinrich Warburg from the Wellcome collection"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drs.%20Otto%20Warburg%2C%20Bernardo%20Houssay%20and%20Rollo%20Dyer%20%2814172706319%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drs._Otto_Warburg,_Bernardo_Houssay_and_Rollo_Dyer_(14172706319).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NIH History Office from Bethesda",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1949-01-01",
+   "width": 600,
+   "height": 480,
+   "caption": "Otto Warburg, Bernardo Houssay and Rollo Dyer at the US National Institutes of Health"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-2003-0612-500%2C%20Dahlemer%20Colloquium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2003-0612-500,_Dahlemer_Colloquium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Laupenmühlen",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1946",
+   "width": 800,
+   "height": 548,
+   "caption": "Otto Warburg in the audience at a scientific colloquium in Dahlem, Berlin, October 1946"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad%20Schachen-%20Portr%C3%A4t%3B%20Otto%20H.%20Warburg%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20020188.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bad_Schachen-_Portr%C3%A4t;_Otto_H._Warburg_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._020188.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1951",
+   "width": 733,
+   "height": 1121,
+   "caption": "Otto H. Warburg in Bad Schachen, 1951"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12.%20Tagung%201962%20Physik%3B%20Bayrisches%20Fr%C3%BChst%C3%BCck-%20Otto%20H.%20Warburg%20Portr%C3%A4t%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20069609.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck-_Otto_H._Warburg_Portr%C3%A4t_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069609.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Pragher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1962",
+   "width": 736,
+   "height": 1095,
+   "caption": "Otto H. Warburg at a scientific meeting in 1962"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Warburg%20%28BerlLeben%201900-02%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emil_Warburg_(BerlLeben_1900-02).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicht zu ermittelnder Fotograf der Epoche.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 610,
+   "height": 867,
+   "caption": "Emil Warburg, professor of physics in Berlin, 1900"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1911%20Solvay%20conference.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1911_Solvay_conference.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benjamin Couprie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1911",
+   "width": 1920,
+   "height": 1362,
+   "caption": "Emil Warburg and Albert Einstein among those at the first Solvay Conference, Brussels, 1911"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sabina%20Grzimek%20-%20Otto%20Warburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sabina_Grzimek_-_Otto_Warburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Axel Mauruszat",
+   "licence": "CC BY 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "date": "2011-04-06",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Bust of Otto Warburg by Sabina Grzimek, 2001, in Berlin-Buch"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20Otto%20Heinrich%20Warburg%20St-Annen-Kirchhof%20Dahlem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_Otto_Heinrich_Warburg_St-Annen-Kirchhof_Dahlem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jonathan Groß",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-23",
+   "width": 2592,
+   "height": 3888,
+   "caption": "The grave of Otto Heinrich Warburg in the Dahlem cemetery, Berlin"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -150,7 +150,17 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
    ]
   },
   {
@@ -316,7 +326,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -661,7 +675,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s10",
@@ -1550,6 +1570,336 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 424,
+   "height": 572,
+   "caption": "Portrait of John Monash in a suit"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20statue%20Melbourne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_statue_Melbourne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo: User:Gsl Statue: William Leslie-Bowles [2] (1885-1954) [3]",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004",
+   "width": 650,
+   "height": 800,
+   "caption": "Monash's statue in Melbourne; its plaque names him State Electricity Commission chairman"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elliott & Fry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1919",
+   "width": 446,
+   "height": 654,
+   "caption": "Portrait of Sir John Monash in uniform, about 1919"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20terrace%20in%20Dudley%20Street%20Melbourne%20where%20John%20Monash%20was%20born.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_terrace_in_Dudley_Street_Melbourne_where_John_Monash_was_born.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Quincepaste",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-07-07",
+   "width": 3605,
+   "height": 2997,
+   "caption": "The terrace in Dudley Street, Melbourne, where John Monash was born, 2026 photo"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20as%20a%20boy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_as_a_boy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stewart & Co.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1878",
+   "width": 1212,
+   "height": 1765,
+   "caption": "John Monash as a teenager"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%203%20years%20old%20%281868%29%20-%20Davies%20%26%20Co.%2C%20Photographers%2C%20Melbourne%20%2812199143986%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_3_years_old_(1868)_-_Davies_%26_Co.,_Photographers,_Melbourne_(12199143986).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Davies & Co. Photographers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1868",
+   "width": 770,
+   "height": 1200,
+   "caption": "John Monash aged three, Melbourne, 1868"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JerilderieJohnMonashHouse.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JerilderieJohnMonashHouse.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mattinbgn",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-31",
+   "width": 2272,
+   "height": 1704,
+   "caption": "The Jerilderie house where Monash lived from 1874 to 1877, photographed in 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20arriving%20at%20St.%20Kilda%2C%20Boxing%20Day%201919%2006.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_arriving_at_St._Kilda,_Boxing_Day_1919_06.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Table Talk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920-01-01",
+   "width": 364,
+   "height": 727,
+   "caption": "John Monash on his arrival at St. Kilda, December 1919"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20arriving%20at%20St.%20Kilda%2C%20Boxing%20Day%201919%2003.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_arriving_at_St._Kilda,_Boxing_Day_1919_03.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Table Talk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920-01-01",
+   "width": 760,
+   "height": 455,
+   "caption": "John Monash being welcomed at St. Kilda, December 1919"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20%28Cohen%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_(Cohen).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Isaac Michael Cohen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1919",
+   "width": 990,
+   "height": 1920,
+   "caption": "Painting of John Monash by Isaac Michael Cohen, 1919"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AUSTRALIAN%20FORCES%20ON%20THE%20WESTERN%20FRONT%20DURING%20THE%20FIRST%20WORLD%20WAR%20-%20IWM%20E%28AUS%29%202350.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AUSTRALIAN_FORCES_ON_THE_WESTERN_FRONT_DURING_THE_FIRST_WORLD_WAR_-_IWM_E(AUS)_2350.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Australian official photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918-05-25",
+   "width": 1450,
+   "height": 1450,
+   "caption": "Lieutenant General Sir John Monash, May 1918"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9n%C3%A9ral%20John%20Monash%20et%20son%20Etat%20Major%2C%2031%20mai%201918.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_John_Monash_et_son_Etat_Major,_31_mai_1918.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "François Ansart",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918-05-31",
+   "width": 2048,
+   "height": 1536,
+   "caption": "John Monash, seated, with his staff at Saint-Gratien castle, May 31, 1918"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20George%20V%20congratulating%20Lieutenant%20General%20Sir%20John%20Monash%20KCB%20VD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:King_George_V_congratulating_Lieutenant_General_Sir_John_Monash_KCB_VD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "British Official Photograph",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918-08-12",
+   "width": 640,
+   "height": 477,
+   "caption": "King George V congratulating Lieutenant General Sir John Monash, August 12, 1918"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monash%20Gallipoli%201915.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monash_Gallipoli_1915.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1915",
+   "width": 640,
+   "height": 384,
+   "caption": "Colonel Monash and his officers at their headquarters, Gallipoli, 1915"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Graves%20of%20Hannah%20Victoria%20Monash%20%281871%E2%80%931920%29%20and%20John%20Monash%20%281865%E2%80%931931%29%20at%20Brighton%20General%20Cemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Graves_of_Hannah_Victoria_Monash_(1871%E2%80%931920)_and_John_Monash_(1865%E2%80%931931)_at_Brighton_General_Cemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nick Number",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-05-30",
+   "width": 2688,
+   "height": 3344,
+   "caption": "Graves of John and Hannah Victoria Monash at Brighton General Cemetery, 2023 photo"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Monash%20Monument%20detail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Monash_Monument_detail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adamm",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-07-12",
+   "width": 3024,
+   "height": 4032,
+   "caption": "The plaque on John Monash's grave, photographed in 2024"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20John%20Monash%2C%20Shrine%20of%20Remembrance%2C%20Melbourne%202017-10-28%2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_John_Monash,_Shrine_of_Remembrance,_Melbourne_2017-10-28_13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Crisco 1492",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-28",
+   "width": 3110,
+   "height": 4666,
+   "caption": "Bust of John Monash at the Shrine of Remembrance, Melbourne, 2017"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General%20Sir%20John%20Monash%20statue%20by%20Sarah%2C%20Holland-Batt%2C%20Charles%20Robb%2C%20Billmans%20Foundry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:General_Sir_John_Monash_statue_by_Sarah,_Holland-Batt,_Charles_Robb,_Billmans_Foundry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shkuru Afshar",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-02-11",
+   "width": 4000,
+   "height": 2252,
+   "caption": "A statue of Sir John Monash in civilian clothes, photographed in 2026"
   }
  ],
  "check": {

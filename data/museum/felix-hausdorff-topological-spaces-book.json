@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -186,7 +188,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -331,7 +336,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -398,7 +406,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -459,7 +469,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -644,7 +658,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -706,7 +725,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1605,7 +1626,246 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorff%201913-1921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hausdorff_1913-1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 1000,
+   "height": 1500,
+   "caption": "המתמטיקאי פליקס האוסדורף"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorfplatte%20Bonngasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hausdorfplatte_Bonngasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Weingartz",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "2007",
+   "width": 842,
+   "height": 866,
+   "caption": "לוח לזכר פליקס האוסדורף בריצוף רחוב בונגאסה בבון, 2007"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Cantor%20%28Kunstbibliothek%20Berlin%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Cantor_(Kunstbibliothek_Berlin).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ferdinand Anders-Paltzow / Otto Zeth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1870",
+   "width": 937,
+   "height": 1500,
+   "caption": "המתמטיקאי הגרמני גאורג קנטור בכרטיס ביקור מצולם, 1870 עד 1885"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greifswald%2C%20Mecklenburg-Vorpommern%20-%20Universit%C3%A4t%2C%20Hauptgeb%C3%A4ude%20%28Zeno%20Ansichtskarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Greifswald,_Mecklenburg-Vorpommern_-_Universit%C3%A4t,_Hauptgeb%C3%A4ude_(Zeno_Ansichtskarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Graphische Verlagsanstalt. GmbH, Dresden-Blasewitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 2094,
+   "height": 1367,
+   "caption": "הבניין הראשי של אוניברסיטת גרייפסוואלד בגלויה משנת 1920"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dem%20Geist%20der%20Schwere.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dem_Geist_der_Schwere.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Mongré bzw. Felix Hausdorff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1398,
+   "height": 2194,
+   "caption": "שיר מאת פול מונגרה, הוא פליקס האוסדורף, 1900"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolpersteins%20Felix%20Hausdorff%2C%20Charlotte%20Hausdorff%2C%20Edith%20Pappenheim%20Hausdorffstra%C3%9Fe%2061%20Bonn.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolpersteins_Felix_Hausdorff,_Charlotte_Hausdorff,_Edith_Pappenheim_Hausdorffstra%C3%9Fe_61_Bonn.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef 'Jupp' Schugt (aka 'Penpen')",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2015-08-18",
+   "width": 4000,
+   "height": 3000,
+   "caption": "אבני זיכרון לפליקס ושרלוטה האוסדורף ולאדית פפנהיים בבון, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorff-strasse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hausdorff-strasse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hausdorff-edition at de.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004",
+   "width": 2588,
+   "height": 1116,
+   "caption": "שלט רחוב האוסדורף בבון, 2004"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabstein%20Felix%20Hausdorff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabstein_Felix_Hausdorff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Regina Pacis BN",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-05",
+   "width": 4000,
+   "height": 3000,
+   "caption": "מצבת פליקס האוסדורף בבית העלמין פופלסדורף בבון, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorff%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hausdorff_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Traitor",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-01-19",
+   "width": 1452,
+   "height": 1362,
+   "caption": "פתיחת מרכז האוסדורף למתמטיקה באוניברסיטת בון, ינואר 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Distance%20de%20Hausdorff%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Distance_de_Hausdorff_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Luc W",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-10-09",
+   "width": 2500,
+   "height": 1098,
+   "caption": "תרשים המדגים מרחק האוסדורף בין שתי צורות"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hausdorff%20Edith%20Grave%20Bonn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hausdorff_Edith_Grave_Bonn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pfrishauf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 752,
+   "height": 528,
+   "caption": "קבר משפחת האוסדורף בתצלום ישן"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verfr%C3%BChtes%20Dichten.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Verfr%C3%BChtes_Dichten.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Mongré bzw. Felix Hausdorff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 1508,
+   "height": 1448,
+   "caption": "שיר נוסף מאת פול מונגרה, הוא פליקס האוסדורף, 1900"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EMAU-Hauptgeb%C3%A4ude%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EMAU-Hauptgeb%C3%A4ude_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Axt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006-06-01",
+   "width": 2304,
+   "height": 1728,
+   "caption": "חזית הבניין הראשי של אוניברסיטת גרייפסוואלד, 2006"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

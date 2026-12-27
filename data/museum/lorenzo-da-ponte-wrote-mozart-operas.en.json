@@ -158,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -259,7 +261,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -325,7 +329,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -404,7 +412,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s6",
@@ -497,7 +509,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10",
+    "m12",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -638,7 +655,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -699,7 +720,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1655,6 +1678,283 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorenzo%20da%20Ponte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lorenzo_da_Ponte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michele Pekenino (engraver, 19th century) after Nathaniel Rogers (American, 1788-1844)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1822",
+   "width": 1375,
+   "height": 1600,
+   "caption": "Lorenzo Da Ponte, engraving by Michele Pekenino, circa 1822"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TheMarriageofFigaroOriginalPoster.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TheMarriageofFigaroOriginalPoster.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1786",
+   "width": 2160,
+   "height": 1716,
+   "caption": "An original poster for Mozart's opera The Marriage of Figaro, 1786"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Morse%20zugeschrieben%20Lorenzo%20Da%20Ponte%20New%20York%20Yacht%20Club%20Detail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_Morse_zugeschrieben_Lorenzo_Da_Ponte_New_York_Yacht_Club_Detail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Morse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1830",
+   "width": 760,
+   "height": 606,
+   "caption": "Lorenzo Da Ponte, painting attributed to Samuel Morse, circa 1830, detail"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozart%20libretto%20figaro%201786.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_libretto_figaro_1786.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 400,
+   "height": 609,
+   "caption": "Title page of the libretto of Le nozze di Figaro, Prague, 1786"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mozart%20Family%20Croce%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_Family_Croce_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Possibly Johann Nepomuk della Croce",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1780",
+   "width": 1781,
+   "height": 2858,
+   "caption": "Wolfgang Mozart, detail of a family portrait, 1780s"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian%20Opera%20House%2C%20Later%20National%20Theatre%2C%20Leonard%20Street%2C%20New%20York%2C%201833%2C%20Lorenzo%20Da%20Ponte%20Company.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Italian_Opera_House,_Later_National_Theatre,_Leonard_Street,_New_York,_1833,_Lorenzo_Da_Ponte_Company.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1872-11-23",
+   "width": 670,
+   "height": 574,
+   "caption": "The Italian Opera House on Leonard Street, New York, 1833, printed illustration"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stavovsk%C3%A9%20divadlo%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "VitVit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-04-18",
+   "width": 2000,
+   "height": 1481,
+   "caption": "The Estates Theatre in Prague, 2018"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VV25%20172748Lorenzo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:VV25_172748Lorenzo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Acquamarina",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-11-07",
+   "width": 900,
+   "height": 1200,
+   "caption": "Statue of Da Ponte in Papadopoli park, Vittorio Veneto, 2025"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2026%20Estates%20Theatre%20Prague%20chandelier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2026_Estates_Theatre_Prague_chandelier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Qasinka",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-11-16",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Chandelier inside the Estates Theatre in Prague, 2026"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Altes%20Burgtheater%2C%20Michaelerplatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Altes_Burgtheater,_Michaelerplatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herzi Pinki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-08-31",
+   "width": 4508,
+   "height": 3300,
+   "caption": "Memorial plaque for the old Burgtheater, Michaelerplatz, Vienna, 2022"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millstatt%20Stiftgasse%20Plastik%20des%20Lorenzo%20da%20Ponte%2016082014%20557.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Millstatt_Stiftgasse_Plastik_des_Lorenzo_da_Ponte_16082014_557.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2014-08-16",
+   "width": 3280,
+   "height": 4928,
+   "caption": "Sculpture of Lorenzo Da Ponte by Giorgio Igne, Millstatt, Austria, 2014"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Marriage%20of%20Figaro%20at%20the%20Stavros%20Niarchos%20Hall%20of%20the%20Greek%20National%20Opera%20%2814-04-2019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Marriage_of_Figaro_at_the_Stavros_Niarchos_Hall_of_the_Greek_National_Opera_(14-04-2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "StrangeTraveler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-14",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The Marriage of Figaro at the Greek National Opera, 14 April 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrett%20av%20Thorvald%20Lammers%20som%20Leporello%20i%20%22Don%20Giovanni%22%20%289369765872%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrett_av_Thorvald_Lammers_som_Leporello_i_%22Don_Giovanni%22_(9369765872).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Norway",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2013-07-22",
+   "width": 3099,
+   "height": 5100,
+   "caption": "Thorvald Lammers as Leporello in Don Giovanni, old card photograph"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariella%20Adani%20-%20Le%20nozze%20di%20Figaro%20-%20collezione%20Tino%20Barindelli.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mariella_Adani_-_Le_nozze_di_Figaro_-_collezione_Tino_Barindelli.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1950",
+   "width": 4368,
+   "height": 6678,
+   "caption": "Singer Mariella Adani as Susanna in Le nozze di Figaro, 1950s"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaroslav%20Hor%C3%A1%C4%8Dek%20-%20Figaro%2C%20Figarova%20svatba%20%28N%C3%A1rodn%C3%AD%20divadlo%20magazine%2C%201955%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jaroslav_Hor%C3%A1%C4%8Dek_-_Figaro,_Figarova_svatba_(N%C3%A1rodn%C3%AD_divadlo_magazine,_1955).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1955",
+   "width": 1184,
+   "height": 1616,
+   "caption": "Jaroslav Horáček as Figaro, Národní divadlo magazine, 1955"
   }
  ],
  "check": {

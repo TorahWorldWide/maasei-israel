@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -346,7 +348,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -400,7 +404,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -644,7 +650,21 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -699,7 +719,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1640,7 +1665,349 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20Teddy%20Wilson%20MelTorne.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_Teddy_Wilson_MelTorne.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"Popsie\". The photographer did not provide any other identification except this name and two telephone numbers which have no area codes and are not in all numer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 813,
+   "height": 633,
+   "caption": "From left: Teddy Wilson at the piano, Benny Goodman on clarinet and Mel Tormé at the drums"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20rehearsal%20NYWTS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_rehearsal_NYWTS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York World-Telegram and the Sun staff photographer: Fred Palumbo .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1952",
+   "width": 2736,
+   "height": 2056,
+   "caption": "Goodman with former musicians of his, among them Gene Krupa and Teddy Wilson (piano), 1952"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20and%20Charlie%20Christian%20%281941-04%20photo%20at%20Carl%20Fischer%20studio%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_and_Charlie_Christian_(1941-04_photo_at_Carl_Fischer_studio).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published by Metronome magazine. Likely photographed by Burt Goldblatt , based on a credit seen on a reprinted close-up print seen in the SoloFlight.cc photo ga",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 997,
+   "height": 784,
+   "caption": "Benny Goodman and Charlie Christian in a New York studio, April 1941"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20with%20Sid%20Catlett%20%28William%20P.%20Gottlieb%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_with_Sid_Catlett_(William_P._Gottlieb).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William P. Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1946",
+   "width": 777,
+   "height": 1024,
+   "caption": "Goodman playing with Vido Musso and Sid Catlett (in the background)"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%2C%20three-quarter%20length%20portrait%2C%20standing%2C%20facing%20down%2C%20at%20music%20stand%2C%20with%20clarinet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman,_three-quarter_length_portrait,_standing,_facing_down,_at_music_stand,_with_clarinet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.M. Stieglitz, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1932",
+   "width": 4856,
+   "height": 6014,
+   "caption": "Benny Goodman with his clarinet at a music stand, between 1932 and 1938"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%2C%20Leonard%20Bernstein%2C%20and%20Max%20Hollander%2C%20Carnegie%20Hall%2C%20New%20York%2C%20N.Y.%2C%20between%201946%20and%201948%20%28William%20P.%20Gottlieb%2015151%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman,_Leonard_Bernstein,_and_Max_Hollander,_Carnegie_Hall,_New_York,_N.Y.,_between_1946_and_1948_(William_P._Gottlieb_15151).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William P. Gottlieb",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 1024,
+   "height": 1086,
+   "caption": "Goodman, Leonard Bernstein and Max Hollander at Carnegie Hall, New York, between 1946 and 1948"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oakland%2C%20California.%20Hot%20Jazz%20Recreation.%20A%20crowd%20of%20young%20people%20at%20the%20concert%20of%20the%20Benny%20Goodman%20Band%20which%20took...%20-%20NARA%20-%20532264%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oakland,_California._Hot_Jazz_Recreation._A_crowd_of_young_people_at_the_concert_of_the_Benny_Goodman_Band_which_took..._-_NARA_-_532264_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Partridge, Rondal, 1917-",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940-04-26",
+   "width": 2919,
+   "height": 2254,
+   "caption": "Young people at a Benny Goodman Band concert in Oakland, California, April 1940"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20Star%20Time%20DuMont%20Network.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_Star_Time_DuMont_Network.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "DuMont Television network; photographer: William Kahn, New York City.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1950",
+   "width": 681,
+   "height": 545,
+   "caption": "Benny Goodman and his band on the television program Star Time, around 1950"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo by Jammes J. Kriegsmann , New York",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1942-07-01",
+   "width": 1091,
+   "height": 1339,
+   "caption": "Benny Goodman in a studio portrait, 1942"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Portrait%20of%20Benny%20Goodman%2C%20400%20Restaurant%2C%20New%20York%2C%20N.Y.%2C%20ca.%20July%201946%29%20%28LOC%29%20%284843744408%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Benny_Goodman,_400_Restaurant,_New_York,_N.Y.,_ca._July_1946)_(LOC)_(4843744408).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1946",
+   "width": 3983,
+   "height": 5213,
+   "caption": "Benny Goodman with his clarinet at the 400 Restaurant, New York, 1946"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Portrait%20of%20Benny%20Goodman%2C%20400%20Restaurant%2C%20New%20York%2C%20N.Y.%2C%20ca.%20July%201946%29%20%28LOC%29%20%284976474143%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Benny_Goodman,_400_Restaurant,_New_York,_N.Y.,_ca._July_1946)_(LOC)_(4976474143).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 3999,
+   "height": 5207,
+   "caption": "Goodman playing at his music stand, 400 Restaurant, New York, around July 1946"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Portrait%20of%20Benny%20Goodman%2C%20400%20Restaurant%2C%20New%20York%2C%20N.Y.%2C%20ca.%20July%201946%29%20%28LOC%29%20%284977085904%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Benny_Goodman,_400_Restaurant,_New_York,_N.Y.,_ca._July_1946)_(LOC)_(4977085904).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1946",
+   "width": 3994,
+   "height": 5213,
+   "caption": "Benny Goodman leaning over his sheet music at the 400 Restaurant, New York, 1946"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1938%20-%20Dorney%20Park%20Ad%20-%2010%20May%20MC%20-%20Allentown%20PA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1938_-_Dorney_Park_Ad_-_10_May_MC_-_Allentown_PA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author Self-scanned",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1938-05-10",
+   "width": 490,
+   "height": 750,
+   "caption": "Advertisement for a Benny Goodman dance night at Dorney Park, Allentown, May 1938"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BennyGoodmanandBandStageDoorCanteen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BennyGoodmanandBandStageDoorCanteen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Film screenshot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1943",
+   "width": 448,
+   "height": 336,
+   "caption": "Goodman and his band with singer Peggy Lee in the film Stage Door Canteen, 1943"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BennyGoodmanStageDoorCanteen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BennyGoodmanStageDoorCanteen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Film screenshot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1943",
+   "width": 448,
+   "height": 336,
+   "caption": "Benny Goodman playing in the film Stage Door Canteen, 1943"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%20-%20c1970.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman_-_c1970.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1970",
+   "width": 1044,
+   "height": 1308,
+   "caption": "Benny Goodman with his clarinet, around 1970"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman%2C%20Hamburg%201972%20%28Heinrich%20Klaffs%20Collection%2059%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman,_Hamburg_1972_(Heinrich_Klaffs_Collection_59).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinrich Klaffs",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1972",
+   "width": 1024,
+   "height": 695,
+   "caption": "Benny Goodman playing in Hamburg, March 1972"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benny%20Goodman2.1971.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benny_Goodman2.1971.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Bernhard ( Schnobby )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1971",
+   "width": 1356,
+   "height": 979,
+   "caption": "Benny Goodman in concert, 1971"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Los%20Angeles%20%28California%2C%20USA%29%2C%20Hollywood%20Boulevard%2C%20Benny%20Goodman%20--%202012%20--%204977.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_Hollywood_Boulevard,_Benny_Goodman_--_2012_--_4977.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dietmar Rabich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012",
+   "width": 3461,
+   "height": 2656,
+   "caption": "Benny Goodman's star on Hollywood Boulevard, Los Angeles, 2012"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

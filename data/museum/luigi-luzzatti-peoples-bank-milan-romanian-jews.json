@@ -416,7 +416,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -477,7 +480,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m4",
+    "m11"
    ]
   },
   {
@@ -539,7 +545,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -682,7 +690,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -738,7 +750,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1720,6 +1736,222 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Luzzatti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luigi_Luzzatti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1554,
+   "height": 2295,
+   "caption": "לואיג'י לוצאטי, ראש ממשלת איטליה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Luzzatti%2C%20nuovo%20ministro%20del%20Tesoro%20%28xilografia%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luigi_Luzzatti,_nuovo_ministro_del_Tesoro_(xilografia).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1891",
+   "width": 1426,
+   "height": 1728,
+   "caption": "לואיג'י לוצאטי, שר האוצר החדש, בתחריט עץ משנת 1891"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Luzzatti%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Luigi_Luzzatti_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 640,
+   "height": 888,
+   "caption": "לואיג'י לוצאטי, מדינאי איטלקי וראש ממשלה בשנים 1910 עד 1911"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conf%C3%A9rence%20de%20G%C3%AAnes%2C%20de%20Nava%20et%20Luzzatti%20%28hommes%20politiques%20italiens%29%20-%20btv1b53077401r.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_G%C3%AAnes,_de_Nava_et_Luzzatti_(hommes_politiques_italiens)_-_btv1b53077401r.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 6051,
+   "height": 8409,
+   "caption": "לואיג'י לוצאטי וג'וזפה דה נאווה בוועידת גנואה, 1922"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e10%20394-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e10_394-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1906",
+   "width": 547,
+   "height": 671,
+   "caption": "לואיג'י לוצאטי, איור מהאנציקלופדיה היהודית של ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.%20%28Luigi%29%20Luzzati%20%28Italien%29%20-%20btv1b53101112h.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M._(Luigi)_Luzzati_(Italien)_-_btv1b53101112h.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1923",
+   "width": 6105,
+   "height": 8369,
+   "caption": "לואיג'י לוצאטי בכובע ובמעיל, בתצלום עיתונות של סוכנות רול"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.M.%20Re%20Vittorio%20Emanuele%20III%20con%20Luigi%20Luzzatti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S.M._Re_Vittorio_Emanuele_III_con_Luigi_Luzzatti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Person",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1920",
+   "width": 720,
+   "height": 530,
+   "caption": "מלך איטליה ויטוריו אמנואלה השלישי עם לואיג'י לוצאטי, 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Luigi%20Luzzatti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_Luigi_Luzzatti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Krzysztof Golik",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-18",
+   "width": 2845,
+   "height": 5332,
+   "caption": "פסל ראשו של לואיג'י לוצאטי בגן וילה בורגזה ברומא"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parco%20Ca%27%20Diedo%20con%20la%20statua%20di%20Luigi%20Luzzatti.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parco_Ca%27_Diedo_con_la_statua_di_Luigi_Luzzatti.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniela Pellegrini2",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-09-26",
+   "width": 3456,
+   "height": 4608,
+   "caption": "פארק קא דיידו באיטליה ובו פסל של לואיג'י לוצאטי, 2014"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beltrami%20-%20Caricature%2006%20Luzzatti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beltrami_-_Caricature_06_Luzzatti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luca Beltrami",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1909",
+   "width": 636,
+   "height": 1265,
+   "caption": "קריקטורה של לוצאטי כחבר פרלמנט, מאת לוקה בלטרמי"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conf%C3%A9rence%20de%20G%C3%AAnes%2C%20commission%20parlementaire%20italienne%20-%20btv1b530773468.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Conf%C3%A9rence_de_G%C3%AAnes,_commission_parlementaire_italienne_-_btv1b530773468.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 8438,
+   "height": 6109,
+   "caption": "חברי הוועדה הפרלמנטרית האיטלקית בוועידת גנואה, 1922"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manifesto%20dell%27Unione%20Intellettuale%20Italiana.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Manifesto_dell%27Unione_Intellettuale_Italiana.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luigi Luzzatti (* 1841; + 1927)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1925",
+   "width": 3079,
+   "height": 3652,
+   "caption": "מנשר האיחוד האינטלקטואלי האיטלקי מאת לואיג'י לוצאטי, אפריל 1925"
   }
  ],
  "check": {

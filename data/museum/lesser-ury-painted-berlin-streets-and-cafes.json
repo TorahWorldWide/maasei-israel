@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -158,7 +160,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m23"
+   ]
   },
   {
    "id": "s2",
@@ -201,7 +206,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -281,7 +288,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +355,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -472,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m21"
+   ]
   },
   {
    "id": "s7",
@@ -526,7 +544,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -574,7 +600,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -617,7 +645,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s10",
@@ -700,7 +732,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1570,7 +1604,426 @@
    "date": "2026-04-01"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20N%C3%A4chtliche%20Strassenszene%2C%20Berlin%20%281920%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_N%C3%A4chtliche_Strassenszene,_Berlin_(1920).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 1533,
+   "height": 2029,
+   "caption": "סצנת רחוב לילית בברלין, ציור של לסר אורי, בסביבות 1920"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Am%20Kurf%C3%BCrstendamm%20%281910%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Am_Kurf%C3%BCrstendamm_(1910).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 1811,
+   "height": 2568,
+   "caption": "בשדרת קורפירסטנדאם, ציור של לסר אורי משנת 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Vor%20dem%20Caf%C3%A9.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Vor_dem_Caf%C3%A9.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 650,
+   "height": 444,
+   "caption": "לפני בית הקפה, ציור של לסר אורי משנות ה־20 של המאה ה־20"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%201910%20Selbstportr%C3%A4t%20mit%20Pinsel%20und%20Palette.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_1910_Selbstportr%C3%A4t_mit_Pinsel_und_Palette.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 1620,
+   "height": 2262,
+   "caption": "לסר אורי בדיוקן עצמי עם מכחול ופלטה, 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Street%20Scene%20with%20Horse-drawn%20Cabs%2C%20c.1910%20by%20Lesser%20Ury.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Street_Scene_with_Horse-drawn_Cabs,_c.1910_by_Lesser_Ury.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1950",
+   "width": 2081,
+   "height": 2999,
+   "caption": "רחוב בברלין עם כרכרות רתומות לסוסים, ציור של לסר אורי, בסביבות 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Zeitungsleser1890.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Zeitungsleser1890.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1890",
+   "width": 1400,
+   "height": 2200,
+   "caption": "קורא עיתון בבית קפה, עבודה של לסר אורי משנת 1890"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1925%20Ury%20Bahnhof%20Nollendorfplatz%20bei%20Nacht%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1925_Ury_Bahnhof_Nollendorfplatz_bei_Nacht_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 4752,
+   "height": 3485,
+   "caption": "תחנת נולנדורפפלאץ בלילה, ציור של לסר אורי משנת 1925"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%201925%20Nollendorfplatz%20bei%20Nacht.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_1925_Nollendorfplatz_bei_Nacht.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 1924,
+   "height": 2606,
+   "caption": "כיכר נולנדורפפלאץ בלילה, ציור של לסר אורי משנת 1925"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Alexanderplatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Alexanderplatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 2346,
+   "height": 3200,
+   "caption": "כיכר אלכסנדרפלאץ בברלין, ציור של לסר אורי משנות ה־10 של המאה ה־20"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Dame%20im%20Kaffee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Dame_im_Kaffee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 457,
+   "height": 650,
+   "caption": "גברת בבית קפה, הדפס של לסר אורי"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Tiergartenallee%20im%20Regen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Tiergartenallee_im_Regen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1931",
+   "width": 502,
+   "height": 800,
+   "caption": "שדרה בטירגרטן בברלין בגשם, תחריט של לסר אורי"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Street%20scene%2C%20Rain%2C%20Berlin%2C%201926%20by%20Lesser%20Ury.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Street_scene,_Rain,_Berlin,_1926_by_Lesser_Ury.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "陳寅恪",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-03-12",
+   "width": 3826,
+   "height": 2167,
+   "caption": "רחוב בברלין בגשם, ציור של לסר אורי משנת 1926"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LesserUry%20HotelAdlon%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LesserUry_HotelAdlon_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fibonaccina",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1925",
+   "width": 1976,
+   "height": 2813,
+   "caption": "מלון אדלון, ציור שמן של לסר אורי משנת 1925"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20In%20den%20Zelten%20%28Berlin-Tiergarten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_In_den_Zelten_(Berlin-Tiergarten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 780,
+   "height": 546,
+   "caption": "הרחוב אין דן צלטן בטירגרטן בברלין, פסטל של לסר אורי משנות ה־20"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Am%20Landwehrkanal%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Am_Landwehrkanal_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1915",
+   "width": 780,
+   "height": 558,
+   "caption": "ליד תעלת לנדוור בברלין, פסטל של לסר אורי, בסביבות 1915 עד 1920"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20Fl%C3%A4mische%20Schenke%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_Fl%C3%A4mische_Schenke_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1884",
+   "width": 1765,
+   "height": 3425,
+   "caption": "מסבאה פלמית, ציור של לסר אורי משנת 1884"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20im%20Gebet%20ca.%201900-1907%20Lesser%20Ury%20%281861-1931%29%20A54A6004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_im_Gebet_ca._1900-1907_Lesser_Ury_(1861-1931)_A54A6004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GodeNehler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-26",
+   "width": 6788,
+   "height": 5090,
+   "caption": "דוד בתפילה, ציור של לסר אורי, בערך 1900 עד 1907, במוזאון היהודי בברלין"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2086%20144%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_86_144_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 2073,
+   "height": 2676,
+   "caption": "לסר אורי בליתוגרפיה של הרמן שטרוק, 1923"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2081%2090%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_81_90_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1923",
+   "width": 2556,
+   "height": 2996,
+   "caption": "לסר אורי בפרופיל, תחריט של הרמן שטרוק, בסביבות 1923"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20Selfportrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_Selfportrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lesser Ury",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1921",
+   "width": 469,
+   "height": 650,
+   "caption": "לסר אורי בדיוקן עצמי, בסביבות 1921"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Lesser%20Ury%20Nollendorfplatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Lesser_Ury_Nollendorfplatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Brueckels",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1833,
+   "height": 2374,
+   "caption": "לוח זיכרון לצייר לסר אורי בתחנת הרכבת התחתית נולנדורפפלאץ בברלין"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lesser%20Ury%20-%20J%C3%BCdischer%20Friedhof%20Berlin-Wei%C3%9Fensee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lesser_Ury_-_J%C3%BCdischer_Friedhof_Berlin-Wei%C3%9Fensee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 2336,
+   "height": 4160,
+   "caption": "מצבת הכבוד של לסר אורי בבית הקברות היהודי וייסנזה בברלין"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spring%20by%20Lesser%20Ury%20%281861-1931%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spring_by_Lesser_Ury_(1861-1931).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paradise Chronicle",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2023-05-03",
+   "width": 1574,
+   "height": 2202,
+   "caption": "אביב, ציור של לסר אורי משנת 1903"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

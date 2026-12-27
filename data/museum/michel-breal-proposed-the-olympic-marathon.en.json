@@ -145,7 +145,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -199,7 +201,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -261,7 +266,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -318,7 +325,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -428,7 +437,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -586,7 +599,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7",
+    "m9",
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -712,7 +736,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m16"
    ]
   }
  ],
@@ -1611,6 +1636,332 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20Br%C3%A9al.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michel_Br%C3%A9al.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Théodore Truchelut / Félix Théodore Valkman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s4"
+   ],
+   "date": "1883",
+   "width": 4480,
+   "height": 7035,
+   "caption": "Michel Bréal, photograph by Truchelut and Valkman, published in 1883"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Start%20of%201896%20marathon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Start_of_1896_marathon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1896",
+   "width": 1774,
+   "height": 1132,
+   "caption": "The start of the 1896 marathon"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20entering%20Kallimarmaron%20at%20the%201896%20Athens%20Olympics.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_entering_Kallimarmaron_at_the_1896_Athens_Olympics.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1897",
+   "width": 694,
+   "height": 481,
+   "caption": "Spyridon Louis entering the stadium at the end of the marathon, Athens, 1896"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michel%20Br%C3%A9al.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michel_Br%C3%A9al.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 354,
+   "height": 448,
+   "caption": "Michel Bréal, portrait, probably late 19th century"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spyridon%20Louis%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spyridon_Louis_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 699,
+   "height": 999,
+   "caption": "Greek athlete Spyridon Louis, the marathon winner, circa 1896"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spyridon%20Louis%20at%201896%20Summer%20Olympics.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spyridon_Louis_at_1896_Summer_Olympics.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896-04-10",
+   "width": 1060,
+   "height": 1307,
+   "caption": "Spyridon Louis (centre) at the marathon medal ceremony, Athens, 1896"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1896%20Olympic%20marathon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1896_Olympic_marathon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Burton Holmes , published 1901, book title The Burton Holmes Lectures (Volume 3): With Illustrations from Photographs by the Author , page 69, ISBN 978133340575",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1896",
+   "width": 1021,
+   "height": 710,
+   "caption": "Three runners training on the road from Marathon, 1896, Charilaos Vasilakos in the middle"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spyridon%20louis%20marathon%20winner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spyridon_louis_marathon_winner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896-04-10",
+   "width": 1170,
+   "height": 780,
+   "caption": "Spyridon Louis after winning the marathon, 1896"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charilaos%20Vasilakos%20at%20the%201896%20Olympic%20marathon%20finish%20line%20-%20Panathenaic%20Stadium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charilaos_Vasilakos_at_the_1896_Olympic_marathon_finish_line_-_Panathenaic_Stadium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Ioannis Lampakis (1848–1916) [1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 1269,
+   "height": 915,
+   "caption": "Charilaos Vasilakos nearing the marathon finish line, Athens, 10 April 1896"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Program%201896%20corrected%20marathon%20distance.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Program_1896_corrected_marathon_distance.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1896",
+   "width": 632,
+   "height": 995,
+   "caption": "Official 1896 Games program with the corrected marathon distance"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spyridon%20Louis%20medal.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spyridon_Louis_medal.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ioannis Lampakis (1851-1916)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 870,
+   "height": 623,
+   "caption": "Spyridon Louis posing with his silver medal from the marathon, 1896"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowd%20Marathon%201896.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crowd_Marathon_1896.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 1352,
+   "height": 872,
+   "caption": "Crowd entering the stadium on marathon day, 1896"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dessin%20de%20la%20course%20du%20Marathon%20aux%20JO%201896%2C%20par%20Raymond%20de%20la%20N%C3%A9zi%C3%A8re.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dessin_de_la_course_du_Marathon_aux_JO_1896,_par_Raymond_de_la_N%C3%A9zi%C3%A8re.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raymond de la Nézière",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2017-08-16",
+   "width": 440,
+   "height": 525,
+   "caption": "The 1896 marathon race, drawing by Raymond de la Nézière"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Breal2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Breal2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User de:User:FreeMO on de.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2006-11-10",
+   "width": 480,
+   "height": 380,
+   "caption": "Commemorative plaque on the house where Michel Bréal was born"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9pulture%20de%20Michel%20Breal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S%C3%A9pulture_de_Michel_Breal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Charton-Thomas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-14",
+   "width": 615,
+   "height": 820,
+   "caption": "Grave of Michel Bréal at Montparnasse Cemetery, Paris, 2022"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Rue%20Michel%20Br%C3%A9al%20-%20Paris%20XIII%20%28FR75%29%20-%202021-06-06%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Rue_Michel_Br%C3%A9al_-_Paris_XIII_(FR75)_-_2021-06-06_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-06-06",
+   "width": 3222,
+   "height": 2503,
+   "caption": "Street sign of Rue Michel Bréal, Paris, 2021"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Participants%20olympic%20marathon%201896.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Participants_olympic_marathon_1896.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 512,
+   "height": 849,
+   "caption": "List of registered entrants for the 1896 Olympic marathon"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spiridon%20Louis%20en%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spiridon_Louis_en_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "L'Asty",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2017-08-16",
+   "width": 603,
+   "height": 695,
+   "caption": "Spyridon Louis, 1896, illustration credited to L'Asty"
   }
  ],
  "check": {

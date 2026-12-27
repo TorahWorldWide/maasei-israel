@@ -165,7 +165,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -226,7 +231,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -268,7 +276,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -556,7 +569,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m18"
    ]
   },
   {
@@ -715,7 +730,18 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m5",
+    "m6",
+    "m8",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25",
+    "m26"
    ]
   }
  ],
@@ -1757,6 +1783,434 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Benny%20Isaac%20Stern%20Eugene%20Ormandy%20Philadelphia%20Orchestra%20Carnegie%20Hall%201961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jack_Benny_Isaac_Stern_Eugene_Ormandy_Philadelphia_Orchestra_Carnegie_Hall_1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CBS Television",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1961-09-08",
+   "width": 715,
+   "height": 949,
+   "caption": "Jack Benny and Isaac Stern perform with the Philadelphia Orchestra at Carnegie Hall, 1961"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carnegie%20Hall%20Jan%202026%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_Jan_2026_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Epicgenius",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-12",
+   "width": 4080,
+   "height": 3060,
+   "caption": "The Isaac Stern Auditorium at Carnegie Hall in New York, January 2026"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Malraux%20Dinner%20-%20President%20and%20First%20Lady%2C%20Mme.%20Malraux%2C%20and%20Isaac%20Stern%2C%2011%20May%201962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Malraux_Dinner_-_President_and_First_Lady,_Mme._Malraux,_and_Isaac_Stern,_11_May_1962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Knudsen, White House",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1962",
+   "width": 760,
+   "height": 760,
+   "caption": "Isaac Stern with President Kennedy and the First Lady at the White House, May 11, 1962"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carnegie%20Hall%20Apr%202026%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_Apr_2026_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Epicgenius",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-07",
+   "width": 4080,
+   "height": 3060,
+   "caption": "The stage and ceiling of the Isaac Stern Auditorium at Carnegie Hall, April 2026"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Midtown%20Manhattan%20July%202025%20215.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_July_2025_215.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kidfly182",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-07-22",
+   "width": 4608,
+   "height": 2072,
+   "caption": "The Isaac Stern Place street sign on West 57th Street in Manhattan, July 2025"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern1961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Cohen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1961-08-15",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Violinist Isaac Stern during a visit to Israel, 1961"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20Caesarea1961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_Caesarea1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israeli GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1961-09-17",
+   "width": 2052,
+   "height": 3066,
+   "caption": "Isaac Stern on his way to the theatre at Caesarea before a concert, 1961"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Istomin-Stern-Rose%20Trio%201961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Istomin-Stern-Rose_Trio_1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israel Government Press Office",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1961-09-17",
+   "width": 3059,
+   "height": 2021,
+   "caption": "Eugene Istomin, Leonard Rose and Isaac Stern playing at Caesarea, 1961"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20violinist%20and%20conductor%20visits%20with%20Oak%20Ridge%20Symphony%20%287160212879%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_violinist_and_conductor_visits_with_Oak_Ridge_Symphony_(7160212879).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "doe-oakridge",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2012-06-06",
+   "width": 7584,
+   "height": 5752,
+   "caption": "Isaac Stern visits the Oak Ridge Symphony in Tennessee, 1948"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20%28997008137386005171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_(997008137386005171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1949",
+   "width": 584,
+   "height": 847,
+   "caption": "Isaac Stern playing the violin, December 1949"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20%28997008137385905171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_(997008137385905171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1949",
+   "width": 908,
+   "height": 592,
+   "caption": "Isaac Stern with the Israel Philharmonic Orchestra, December 1949"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20%28997008137386205171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_(997008137386205171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1949",
+   "width": 847,
+   "height": 592,
+   "caption": "Isaac Stern on stage with the Israel Philharmonic Orchestra, December 1949"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20schatz%20002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_schatz_002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The schatz house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1955",
+   "width": 1674,
+   "height": 1263,
+   "caption": "Bezalel Schatz painting Isaac Stern, around 1955"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carnegie%20Hall%20Jan%202026%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_Jan_2026_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Epicgenius",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-12",
+   "width": 4080,
+   "height": 3060,
+   "caption": "Balconies and ceiling of the Isaac Stern Auditorium at Carnegie Hall, January 2026"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20Auditorium-Carnegie%20Hall-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_Auditorium-Carnegie_Hall-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-05-28",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The Isaac Stern Auditorium at Carnegie Hall, 2012"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zukerman%2C%20Perlman%2C%20Mehta%2C%20Stern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zukerman,_Perlman,_Mehta,_Stern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gotfryd, Bernard, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1980",
+   "width": 4807,
+   "height": 3336,
+   "caption": "Pinchas Zukerman, Itzhak Perlman, Zubin Mehta and Isaac Stern, September 1980"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20-%20Mehta%20-%201980.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_-_Mehta_-_1980.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "PBS TV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1980",
+   "width": 1178,
+   "height": 1291,
+   "caption": "Zubin Mehta and Isaac Stern, publicity photo for Stern's 60th birthday concert, 1980"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Issac%20Stern%202000.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Issac_Stern_2000.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018",
+   "width": 698,
+   "height": 1024,
+   "caption": "Isaac Stern at the Library of Congress 200th anniversary celebration, 2000"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Violist%20Isaac%20Stern%20speelt%20bij%20Rotterdam%20Philharmonisch%20orkest%20dirigent%20Edo%20de%20%2C%20Bestanddeelnr%20930-0791.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Violist_Isaac_Stern_speelt_bij_Rotterdam_Philharmonisch_orkest_dirigent_Edo_de_,_Bestanddeelnr_930-0791.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979",
+   "width": 3688,
+   "height": 2445,
+   "caption": "Conductor Edo de Waart and Isaac Stern in Rotterdam, January 1979"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Violist%20Isaac%20Stern%20speelt%20bij%20Rotterdam%20Philharmonisch%20orkest%20Isaac%20Stern%20spee%2C%20Bestanddeelnr%20930-0793.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Violist_Isaac_Stern_speelt_bij_Rotterdam_Philharmonisch_orkest_Isaac_Stern_spee,_Bestanddeelnr_930-0793.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979-01-17",
+   "width": 3688,
+   "height": 2445,
+   "caption": "Isaac Stern playing with one hand in Rotterdam, January 1979"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20Central%20Philharmonic%20Orchestra%20China%201979.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_Central_Philharmonic_Orchestra_China_1979.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sumin Chou",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1979-06-20",
+   "width": 1283,
+   "height": 875,
+   "caption": "Isaac Stern rehearsing with the Central Philharmonic Orchestra in China, 1979"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Stern%20and%20Li%20Delun.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_and_Li_Delun.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1979",
+   "width": 2881,
+   "height": 1929,
+   "caption": "Isaac Stern and Li Delun rehearsing with an orchestra in China, 1979"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uitreiking%20Edisons%20Klassiek%201971%20in%20Geertekerk%20Utrecht%2C%20Isaac%20Stern%20met%20Edison%2C%20Bestanddeelnr%20925-0912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Uitreiking_Edisons_Klassiek_1971_in_Geertekerk_Utrecht,_Isaac_Stern_met_Edison,_Bestanddeelnr_925-0912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Peters for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-10-29",
+   "width": 2430,
+   "height": 3672,
+   "caption": "Isaac Stern holding his Edison award in Utrecht, 1971"
   }
  ],
  "check": {

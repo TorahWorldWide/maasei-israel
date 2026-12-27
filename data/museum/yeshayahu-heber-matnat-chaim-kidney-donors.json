@@ -221,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -330,7 +332,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -537,7 +541,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -588,7 +595,8 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m9"
    ]
   },
   {
@@ -643,7 +651,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -717,7 +727,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   }
  ],
@@ -1729,6 +1740,139 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A8%D7%91%20%D7%94%D7%91%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A8%D7%91_%D7%94%D7%91%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "מרים הנחמדה",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-03-19",
+   "width": 2008,
+   "height": 3008,
+   "caption": "הרב אברהם ישעיהו הבר, בתצלום של ארגון מתנת חיים, מרץ 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosted%20a%20special%20event%20at%20the%20Beit%20HaNassi%2C%20March%202017%20%284428%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosted_a_special_event_at_the_Beit_HaNassi,_March_2017_(4428).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mark Neyman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-03-08",
+   "width": 3071,
+   "height": 1949,
+   "caption": "הנשיא ריבלין באירוע לציון 400 השתלות כליה של מתנת חיים, מרץ 2017"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20Heber.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rachel_Heber.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "צלם: בניה יהודה",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-12-17",
+   "width": 3648,
+   "height": 5472,
+   "caption": "רחל הבר, יושבת ראש עמותת מתנת חיים, דצמבר 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosted%20a%20special%20event%20at%20the%20Beit%20HaNassi%2C%20March%202017%20%284325%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosted_a_special_event_at_the_Beit_HaNassi,_March_2017_(4325).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mark Neyman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-03-08",
+   "width": 3071,
+   "height": 2137,
+   "caption": "חיבוקים באירוע לציון 400 השתלות כליה של מתנת חיים, בית הנשיא, 2017"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosted%20a%20special%20event%20at%20the%20Beit%20HaNassi%2C%20March%202017%20%284394%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosted_a_special_event_at_the_Beit_HaNassi,_March_2017_(4394).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mark Neyman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-03-08",
+   "width": 3071,
+   "height": 2325,
+   "caption": "הנשיא ריבלין עם משתתפים באירוע לציון 400 השתלות של מתנת חיים, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20Haber.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rachel_Haber.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chaim Meiersdorf (חיים מאירסדורף)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2023-01-28",
+   "width": 1500,
+   "height": 2250,
+   "caption": "רחל הבר, ינואר 2023"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dialog-dialysis-machine-b-braun.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dialog-dialysis-machine-b-braun.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jonas@sodratornet.se",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-27",
+   "width": 2750,
+   "height": 3819,
+   "caption": "מכונת דיאליזה, המשמשת לטיפול בחולים באי ספיקת כליות"
   }
  ],
  "check": {

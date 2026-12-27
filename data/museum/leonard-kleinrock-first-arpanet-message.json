@@ -1,0 +1,1820 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "leonard-kleinrock-first-arpanet-message",
+ "deed": "מדען המחשב לאונרד קליינרוק חקר בכלים של תורת התורים את העיכוב ברשתות תקשורת, וממעבדתו באוניברסיטת קליפורניה בלוס אנג'לס נשלחה ב-29 באוקטובר 1969 ההודעה הראשונה בין מחשבים ברשת ארפאנט, שהובילה לאינטרנט.",
+ "canonical_type": "team-invention",
+ "year": "1969",
+ "title": "לאונרד קליינרוק, שממעבדתו נשלחה ההודעה הראשונה ברשת שקדמה לאינטרנט",
+ "trailer": [
+  {
+   "text": "ממעבדתו של מדען המחשב לאונרד קליינרוק בלוס אנג'לס נשלחה באוקטובר 1969 ההודעה הראשונה בין מחשבים ברשת ארפאנט, שהובילה לאינטרנט.",
+   "claims": [
+    "c36",
+    "c40",
+    "c41",
+    "c62"
+   ]
+  },
+  {
+   "text": "המתכנת התכוון להתחבר בפקודה login, אבל המחשב בצד השני קרס וההודעה הראשונה נשארה בת שתי אותיות.",
+   "claims": [
+    "c41",
+    "c45",
+    "c49",
+    "c56"
+   ]
+  },
+  {
+   "text": "כילד במנהטן בנה קליינרוק, לפי הוראות מחוברת קומיקס, רדיו מסכין גילוח משומש של אביו ומגליל ריק של נייר טואלט.",
+   "claims": [
+    "c6",
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "text": "הוא חשב שמחשבים יצטרכו בסופו של דבר לדבר זה עם זה, וחברת הטלפונים AT&T, כך זכר, אמרה שזה לא יעבוד.",
+   "claims": [
+    "c16",
+    "c25"
+   ]
+  },
+  {
+   "text": "את המכונה שחיברה את המחשב שלו לרשת הוא החביא לימים במשרד קטן שלא היה בשימוש.",
+   "claims": [
+    "c34",
+    "c77"
+   ]
+  },
+  {
+   "text": "ועל שאלה אחת המקורות חלוקים: מי חשב ראשון לפרק הודעות לחלקים קטנים.",
+   "claims": [
+    "c65",
+    "c66",
+    "c67"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "נולד",
+   "value": "13 ביוני 1934, ניו יורק",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "label": "ההודעה הראשונה",
+   "value": "29 באוקטובר 1969, האותיות Lo",
+   "claims": [
+    "c40",
+    "c56"
+   ]
+  },
+  {
+   "label": "מי הקליד",
+   "value": "צ'רלי קליין, מתכנת בצוות של קליינרוק",
+   "claims": [
+    "c41",
+    "c46"
+   ]
+  },
+  {
+   "label": "שני הצמתים הראשונים",
+   "value": "אוניברסיטת קליפורניה בלוס אנג'לס ומכון SRI",
+   "claims": [
+    "c39"
+   ]
+  },
+  {
+   "label": "מי בנה את מכונות הקישור",
+   "value": "חברת BBN",
+   "claims": [
+    "c33"
+   ]
+  },
+  {
+   "label": "הכרה",
+   "value": "המדליה הלאומית למדע של ארצות הברית לשנת 2007",
+   "claims": [
+    "c74"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "רדיו מחוברת קומיקס",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "לאונרד קליינרוק נולד ב-13 ביוני 1934 בהארלם שבניו יורק.",
+      "claims": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "\"הייתי אחד משני ילדים יהודים בשכונה\", סיפר בריאיון לעיתון \"דיילי ברואין\".",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "השכונה שכנה מול בית ספר קתולי.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "לשכת הנשיא של אוניברסיטת קליפורניה בלוס אנג'לס, UCLA, תיארה את משפחתו כמשפחת פועלים של מהגרים יהודים מאוקראינה.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "הוא עצמו סיפר ששני הוריו נולדו באוסטריה של אז: אמו במקום שנמצא היום בפולין, ואביו במקום שנמצא היום במערב אוקראינה.",
+      "claims": [
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי אתר האינטרנט שלו, בגיל 6 קרא חוברת של סופרמן בדירה שלו במנהטן.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "בעמודי האמצע של חוברת קומיקס הוא מצא הוראות לבניית רדיו גביש.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "מגזין UCLA כתב שהוא בנה אותו בגיל 7.",
+      "claims": [
+       "c-fix-3"
+      ]
+     },
+     {
+      "text": "החומרים היו סכין גילוח משומש של אביו, חתיכת גרפיט של עיפרון, גליל ריק של נייר טואלט וחוט מתכת.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "את האוזנייה הוא לקח מתא טלפון ציבורי.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "על בניית הרדיו אמר שהיא נשארה אירוע מכונן בחייו.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "לימודים בערב, עבודה ביום",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "אביו של קליינרוק חלה ולא יכול היה להמשיך לנהל את חנות המכולת שלו.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "קליינרוק נרשם לתוכנית לימודי הערב של סיטי קולג', ובאותו זמן עבד במשרה מלאה כטכנאי ומהנדס אלקטרוניקה.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את הדוקטורט עשה במכון הטכנולוגי של מסצ'וסטס, MIT.",
+      "claims": [
+       "c13",
+       "c14"
+      ]
+     },
+     {
+      "text": "לפי אתר האינטרנט שלו, רוב גדול של חבריו ללימודים כתבו שם דוקטורט בתורת המידע.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "הוא בחר ברשתות נתונים, תחום שהאתר מתאר כמעט לא מוכר.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "\"מחשבים יצטרכו בסופו של דבר לדבר זה עם זה\", כך שחזר את המחשבה שלו.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "בוועדת הדוקטורט שלו ישב קלוד שאנון, אבי תורת המידע.",
+      "claims": [
+       "c14"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי האתר שלו, במאי 1961 הגיש הצעת דוקטורט על זרימת מידע ברשתות תקשורת גדולות.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "בריאיון משנת 1990 אמר שהציג את ההצעה ב-1959, ושסיים את עבודת הדוקטורט עד סוף 1962.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "המתמטיקה של ההמתנה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "קליינרוק חקר את העיכוב של הודעות ברשתות תקשורת.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "הכלי שלו בא מתורת התורים.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "לפי המגזין \"פאסט קומפני\", התורה הזאת נותנת דרך לחבילות נתונים משיחות שונות להתחלק באותם קווים באופן דינמי.",
+      "claims": [
+       "c21"
+      ]
+     },
+     {
+      "text": "ב-1990 סיפר שרשתות של תורים התאימו באופן מושלם למודל של רשתות מחשבים.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "מיד אחר כך תיקן את עצמו: ההתאמה לא הייתה מושלמת, והוא נאלץ להתאים את המודל למציאות של רשתות מחשבים.",
+      "claims": [
+       "c22"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "את הקירובים המתמטיים שלו בדק בסימולציה ענקית על מחשב בשם TX-2.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "העבודה יצאה לאור כספר בהוצאת מקגרו-היל ב-1964.",
+      "claims": [
+       "c24"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "\"אין שם הכנסות\"",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "קליינרוק זכר שחברת הטלפונים AT&T אמרה שזה לא יעבוד.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "ב-1990 סיפר איך ענו חברות התקשורת לאנשי המחשבים, שרצו לשלוח נתונים בקווים שלהן: \"לך מפה, ילד קטן, אין שם הכנסות\".",
+      "claims": [
+       "c26"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "הסוכנות האמריקאית ARPA הביאה את לארי רוברטס, חבר ותיק של קליינרוק מימי MIT, לנהל את פרויקט ארפאנט.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "רוברטס פנה לעבודותיהם של מדען המחשב הבריטי דונלד דייוויס ושל האמריקאי פול בארן.",
+      "claims": [
+       "c28"
+      ]
+     },
+     {
+      "text": "קליינרוק אמר שקיבל את החוזה בתחילה משום שהוא ורוברטס הכירו היטב וכיבדו זה את זה.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "UCLA הייתה מרכז המדידות של הרשת, וחקרה ושיפרה את תנועת הנתונים בה.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בתקופה מסוימת, לדבריו, עבדו אצלו כארבעים איש: מזכירות, מתכנתים, מנהלים, חברי סגל וסטודנטים.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "סטיב קרוקר, וינט סרף וג'ון פוסטל עבדו אז אצלו.",
+      "claims": [
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "סוף שבוע של חג העבודה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "חברת BBN מקיימברידג' בנתה את המכונות המיוחדות שקישרו את המחשבים לרשת, מעבדי הודעות הממשק, ובקיצור IMP.",
+      "claims": [
+       "c33",
+       "c34"
+      ]
+     },
+     {
+      "text": "ה-IMP היה גרסה מחוזקת ומותאמת של מחשב האניוול DDP-516.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "הראשון הגיע למעבדה של קליינרוק בסוף השבוע של חג העבודה האמריקאי.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "אליו חובר המחשב המרכזי של UCLA, סיגמה 7.",
+      "claims": [
+       "c34"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "ב-2 בספטמבר 1969 התחילו ביטים לנוע בין המחשב של UCLA ל-IMP.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "גם אנשי הקווים הבין-עירוניים של AT&T היו שם, כי המערכת התחברה לרשת שלהם.",
+      "claims": [
+       "c38"
+      ]
+     },
+     {
+      "text": "UCLA הייתה הצומת הראשון ברשת, ומכון המחקר SRI היה השני.",
+      "claims": [
+       "c39"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "שתי אותיות וקריסה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ההודעה הראשונה בין מחשבים בארפאנט נשלחה ב-29 באוקטובר 1969, ולפי קליינרוק השעה הייתה 22:30.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "צ'רלי קליין, אחד המתכנתים של קליינרוק, ניסה להתחבר מהמחשב של UCLA למחשב של SRI.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "\"הייתי בן 21, מתכנת שאהב לתכנת בכל שעות היום והלילה\", סיפר קליין.",
+      "claims": [
+       "c42"
+      ]
+     },
+     {
+      "text": "בצד השני, ליד מחשב SDS 940 של SRI, היה ביל דובאל.",
+      "claims": [
+       "c43",
+       "c44"
+      ]
+     },
+     {
+      "text": "השניים דיברו ביניהם באוזניות טלפון.",
+      "claims": [
+       "c44"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "המחשב של SRI היה אמור להשלים לבד את סוף הפקודה login ולהוסיף את האותיות in.",
+      "claims": [
+       "c45"
+      ]
+     },
+     {
+      "text": "קליין הקליד קודם L.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "אחר כך הקליד O, ודובאל קיבל את ה-O.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "לפי קליינרוק, ב-UCLA הקלידו גם g, שאלו אם היא הגיעה, ובאותו רגע המערכת קרסה.",
+      "claims": [
+       "c48"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "\"המחשב שקרס לא היה שלנו\", הדגיש קליינרוק.",
+      "claims": [
+       "c49"
+      ]
+     },
+     {
+      "text": "דובאל הסביר שאחרי כמה אותיות הייתה גלישה של חוצץ, אזור הזיכרון שקולט נתונים.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "הוא איתר את התקלה, ולפי האתר לייב סיינס המערכת פעלה שוב כעבור שעה.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "דובאל עצמו סיפר שהתיקון היה פשוט מאוד, ושהמערכת בעצם חזרה לפעול מיד.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "קליין הקליד שוב L, O ו-G, והפעם קיבל בחזרה I ו-N.",
+      "claims": [
+       "c52"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "רישום אחד ביומן",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "התיעוד היחיד של האירוע הוא רישום ביומן ה-IMP של UCLA.",
+      "claims": [
+       "c53"
+      ]
+     },
+     {
+      "text": "לצוות לא הייתה מצלמה, ואפילו לא מכשיר הקלטה.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "\"בהחלט לא הבנתי באותו זמן שעשינו משהו מיוחד\", אמר קליין.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "קליינרוק כתב לימים שההודעה הראשונה הייתה Lo, כמו בביטוי האנגלי Lo and behold, \"ראו זה פלא\".",
+      "claims": [
+       "c56"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "עד סוף 1969 נוספו לארפאנט אוניברסיטת קליפורניה בסנטה ברברה ואוניברסיטת יוטה.",
+      "claims": [
+       "c57"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m2",
+    "m4"
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "לשבור את הרשת לפי הזמנה",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "\"שברנו את הרשת כמעט לפי הזמנה\", סיפר קליינרוק ב-1990 על עבודת הקבוצה שלו.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "לדבריו, בנתיבים של הנתונים היו לולאות, ובאלגוריתם שמווסת את הזרימה היו מצבי תקיעה.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "אלכס מקנזי, שפרסם ביקורת מפורטת על קליינרוק, כתב שהיה לו תפקיד חשוב בניתוח ובמדידה של ארפאנט.",
+      "claims": [
+       "c60",
+       "c61"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "לפי הסוכנות DARPA, ההדגמה הראשונה של ארפאנט ב-1969 הובילה לאינטרנט.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "קליינרוק כתב ב-2019 שלא חזה את הכוח של הצד החברתי של האינטרנט.",
+      "claims": [
+       "c63"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "הוויכוח על החבילות",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ארגון חובבי הרדיו האמריקאי ARRL מנה את קליינרוק, דייוויס ובארן כשלושת הממציאים של רשתות מיתוג מנות, שבהן ההודעה עוברת בחבילות נתונים.",
+      "claims": [
+       "c64"
+      ]
+     },
+     {
+      "text": "לפי האתר של קליינרוק, הוא פרסם את המאמר הראשון שהציג פירוק של הודעות לחלקים קטנים באורך קבוע.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "מקנזי בדק את הטענה וכתב שאין בכל הספר מ-1964 דבר שמציע את הרעיון, מנתח אותו או רומז אליו.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "את הרעיון של חבילות קטנות שכל אחת מהן עוברת במסלול משלה ייחס מקנזי לבארן.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "על דייוויס כתב שבנה דגם מעבדה של רשת מנות במעבדה הלאומית הבריטית לפיזיקה.",
+      "claims": [
+       "c68"
+      ]
+     },
+     {
+      "text": "ועם זאת כתב מקנזי שהשימוש של קליינרוק בתורת התורים לניתוח רשתות היה תרומה גדולה, ושהוא אחד מ\"אבות\" רבים של תקשורת הנתונים המודרנית.",
+      "claims": [
+       "c-fix-2",
+       "c69"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "קליינרוק עצמו אמר שדייוויס הוא שטבע את המילה \"חבילה\", packet.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "על בארן אמר ב-1990 שהיו לו כמה מהרעיונות החשובים של מיתוג מנות כמערכת.",
+      "claims": [
+       "c71"
+      ]
+     },
+     {
+      "text": "הוא הוסיף שהכיר היטב את התוצאות של בארן וציטט אותן בדוקטורט שלו.",
+      "claims": [
+       "c72"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "חדר 3420",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "ב-1999 קיבל קליינרוק פרס מארגון חוקרי הביצועים INFORMS, ששיבח אותו על כמעט חמישים בוגרי הדוקטורט שהדריך.",
+      "claims": [
+       "c-fix-1",
+       "c73"
+      ]
+     },
+     {
+      "text": "הוא קיבל את המדליה הלאומית למדע של ארצות הברית לשנת 2007.",
+      "claims": [
+       "c74"
+      ]
+     },
+     {
+      "text": "הטכניון העניק לו דוקטורט לשם כבוד ב-2010.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "ב-2020 העניקה לו UCLA את מדליית האוניברסיטה.",
+      "claims": [
+       "c76"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "בשנות ה-80, כך סיפר \"דיילי ברואין\", ניסתה UCLA לזרוק את ה-IMP הישן כדי לחסוך מקום, וקליינרוק \"גנב\" אותו והחביא אותו במשרד קטן שלא היה בשימוש.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "ב-2019 תיאר \"פאסט קומפני\" את חדר 3420, שבו לפי כותרת הכתבה נולד האינטרנט, כחדר ששוחזר למראה שהיה לו ב-1969.",
+      "claims": [
+       "c78"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m3"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "מי הגה את הרעיון של פירוק הודעות לחבילות קטנות?",
+   "versions": [
+    {
+     "says": "לפי אתר האינטרנט של קליינרוק, המאמר הראשון שהציג פירוק של הודעות לחלקים קטנים באורך קבוע היה שלו.",
+     "claims": [
+      "c65"
+     ]
+    },
+    {
+     "says": "ארגון ARRL מונה את בארן, דייוויס וקליינרוק כשלושת הממציאים של רשתות מיתוג מנות.",
+     "claims": [
+      "c64"
+     ]
+    },
+    {
+     "says": "לפי אלכס מקנזי, אין בכל ספרו של קליינרוק מ-1964 דבר על פירוק לחבילות, ובארן הוא שהמציא את הרעיון של חבילות קטנות במסלולים נפרדים.",
+     "claims": [
+      "c66",
+      "c67"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "מאין באה משפחתו של קליינרוק?",
+   "versions": [
+    {
+     "says": "לשכת הנשיא של UCLA כתבה על מהגרים יהודים מאוקראינה.",
+     "claims": [
+      "c4"
+     ]
+    },
+    {
+     "says": "קליינרוק עצמו סיפר ששני הוריו נולדו באוסטריה של אז, ושמקום הולדתה של אמו נמצא היום בפולין ושל אביו במערב אוקראינה.",
+     "claims": [
+      "c5"
+     ]
+    },
+    {
+     "says": "מגזין UCLA כתב שהוא בן למהגרים מאוסטריה.",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "באיזו אות קרסה המערכת?",
+   "versions": [
+    {
+     "says": "לפי קליינרוק, הקריסה באה אחרי שב-UCLA הקלידו את ה-g ושאלו אם היא הגיעה.",
+     "claims": [
+      "c48"
+     ]
+    },
+    {
+     "says": "לפי רשת CBS, המערכת קרסה מיד אחרי ה-o.",
+     "claims": [
+      "c80"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "מה קרה ב-22:30 ב-29 באוקטובר 1969?",
+   "versions": [
+    {
+     "says": "קליינרוק כתב שבשעה הזאת נשלחה ההודעה הראשונה בין מחשבים.",
+     "claims": [
+      "c40"
+     ]
+    },
+    {
+     "says": "המוזיאון להיסטוריה של המחשב כתב שעד 22:30 החיבור כבר פעל במלואו.",
+     "claims": [
+      "c81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "מתי הגיע ה-IMP הראשון ל-UCLA?",
+   "versions": [
+    {
+     "says": "לפי אתר האינטרנט של קליינרוק, הוא הגיע בשבת, 30 באוגוסט 1969.",
+     "claims": [
+      "c82"
+     ]
+    },
+    {
+     "says": "לפי \"דיילי ברואין\", הוא התקבל ב-31 באוגוסט 1969.",
+     "claims": [
+      "c83"
+     ]
+    },
+    {
+     "says": "בריאיון משנת 1990 אמר קליינרוק שהוא נמסר בספטמבר 1969.",
+     "claims": [
+      "c84"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "question": "כמה אנשים היו בצוות של קליינרוק?",
+   "versions": [
+    {
+     "says": "קליינרוק אמר ב-1990 שבתקופה מסוימת היו אצלו כארבעים איש.",
+     "claims": [
+      "c31"
+     ]
+    },
+    {
+     "says": "\"דיילי ברואין\" כתב על צוות של 20 עד 30 איש.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "עבודת הדוקטורט המקורית של קליינרוק לא נבדקה לעמוד הזה. מה שכתוב כאן על חבילות נשען על דבריו ועל דברי מבקריו.",
+   "claims": [
+    "c65",
+    "c66"
+   ]
+  },
+  {
+   "text": "לא מצאנו מקור למשקל ולמחיר של ה-IMP, שהיה גרסה מותאמת של מחשב האניוול.",
+   "claims": [
+    "c35"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "הוא נולד בהארלם שבניו יורק.",
+   "source": "src1",
+   "quote": "Leonard Kleinrock was born in Harlem, New York City.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "הוא נולד ב-13 ביוני 1934 בניו יורק.",
+   "source": "src2",
+   "quote": "Leonard Kleinrock was born on June 13, 1934, in New York City.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "קליינרוק סיפר שהיה אחד משני ילדים יהודים בשכונה, מול בית ספר קתולי.",
+   "source": "src3",
+   "quote": "I was one of two Jewish kids in the neighborhood, which was across the street from a Catholic, parochial school.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "לשכת הנשיא של UCLA מתארת את משפחתו כמשפחת פועלים של מהגרים יהודים מאוקראינה.",
+   "source": "src4",
+   "quote": "From a working class family of Ukrainian Jewish immigrants",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "קליינרוק סיפר ששני הוריו נולדו באוסטריה של אז, אמו במה שהוא היום פולין ואביו במה שהוא היום מערב אוקראינה.",
+   "source": "src3",
+   "quote": "my mother was born in what is now Poland. My dad was born in Austria, then they were both born in Austria. My father's location is now in Western Ukraine.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "בגיל 6 קרא חוברת סופרמן בדירתו במנהטן.",
+   "source": "src5",
+   "quote": "At the age of 6, Leonard Kleinrock was reading a Superman comic at his apartment in Manhattan",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "בעמודי האמצע של חוברת קומיקס מצא הוראות לבניית הרדיו.",
+   "source": "src6",
+   "quote": "In the centerfold of a comic book, I found the directions for building it",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "החומרים לרדיו: סכין גילוח משומש של אביו, גרפיט של עיפרון, גליל נייר טואלט ריק וחוט מתכת.",
+   "source": "src5",
+   "quote": "his father's used razor blade, a piece of pencil lead, an empty toilet paper roll, and some wire",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "את האוזנייה לקח מתא טלפון ציבורי.",
+   "source": "src5",
+   "quote": "an earphone which he promptly appropriated from a public telephone booth",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "בניית הרדיו נשארה לדבריו אירוע מכונן בחייו.",
+   "source": "src7",
+   "quote": "My early building of a crystal radio remains a watershed event in my life.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "אביו חלה ולא יכול היה להמשיך לנהל את חנות המכולת.",
+   "source": "src7",
+   "quote": "My father fell ill and could not continue to run his grocery store",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "הוא למד בתוכנית ערב ועבד במשרה מלאה כטכנאי ומהנדס אלקטרוניקה.",
+   "source": "src5",
+   "quote": "he enrolled in their evening session program while working full time as an electronics technician/engineer",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "רוב חבריו ללימודים כתבו דוקטורט בתורת המידע.",
+   "source": "src5",
+   "quote": "the vast majority of his classmates were doing their Ph.D. research in the overpopulated area of Information Theory",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "קלוד שאנון, אבי תורת המידע והקידוד, ישב בוועדת הדוקטורט שלו.",
+   "source": "src1",
+   "quote": "with the father of information and coding theory, Claude Shannon, on his committee.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "הוא בחר בתחום הכמעט לא מוכר של רשתות נתונים.",
+   "source": "src5",
+   "quote": "he chose to break new ground in the virtually unknown area of data networks",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "הוא נזכר שחשב שמחשבים יצטרכו לדבר זה עם זה.",
+   "source": "src3",
+   "quote": "Ah, computers are eventually gonna have to talk to each other.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הצעת הדוקטורט על זרימת מידע ברשתות תקשורת גדולות הוגשה במאי 1961, לפי אתרו.",
+   "source": "src5",
+   "quote": "in May 1961, he submitted a Ph.D. proposal entitled, \"Information Flow in Large Communication Nets\"",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "ב-1990 אמר שהציג את ההצעה ב-1959 וסיים את הדוקטורט עד סוף 1962.",
+   "source": "src8",
+   "quote": "I began my work and presented my thesis proposal in 1959 and by the end of 1962 I finished my dissertation.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "הוא חקר עיכוב של הודעות ברשתות תקשורת.",
+   "source": "src1",
+   "quote": "research message delay in communication networks",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "רשתות של תורים, כלי מתורת התורים, התאימו לדבריו למודל של רשתות מחשבים.",
+   "source": "src8",
+   "quote": "The mathematical tool that had been developed in queueing theory, namely queueing networks, matched perfectly the model of computer networks.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "תורת התורים מאפשרת לחבילות נתונים משיחות שונות להתחלק בקווים באופן דינמי.",
+   "source": "src9",
+   "quote": "Queuing theory provides a way for data packets from different communications sessions to share links dynamically.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "הוא תיקן שההתאמה לא הייתה מושלמת ושנאלץ להתאים את המודל.",
+   "source": "src8",
+   "quote": "Actually, it didn't match perfectly and I had to adjust that model to fit the realities of computer networks.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "על מחשב TX-2 הריץ סימולציה ענקית לבדיקת הקירובים המתמטיים.",
+   "source": "src7",
+   "quote": "The TX2 allowed me to run an enormous simulation to verify the accuracy of my mathematical approximations.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "העבודה יצאה לאור ב-1964 במקגרו-היל.",
+   "source": "src5",
+   "quote": "later published in 1964 by McGraw-Hill",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "הוא זכר ש-AT&T אמרה שזה לא יעבוד.",
+   "source": "src3",
+   "quote": "AT and T said, it wouldn't work.",
+   "locator": "interview",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "כך תיאר במילותיו את תשובת חברות התקשורת לאנשי המחשבים שרצו לשלוח נתונים: אין שם הכנסות.",
+   "source": "src8",
+   "quote": "All I want to do is send a hundred milliseconds of data. Go away little boy, there's no revenue there.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "ARPA הביאה את לארי רוברטס, חברו מ-MIT, לנהל את פרויקט ארפאנט.",
+   "source": "src9",
+   "quote": "ARPA brought in Larry Roberts, an old MIT buddy of Kleinrock's, to manage the ARPANET project.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "רוברטס פנה לעבודותיהם של דייוויס ובארן.",
+   "source": "src9",
+   "quote": "Roberts turned to the work of the British computer scientist Donald Davies and the American Paul Baran",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "הוא אמר שקיבל את החוזה בתחילה כי הוא ורוברטס הכירו היטב וכיבדו זה את זה.",
+   "source": "src8",
+   "quote": "The reason I got the contract initially was because Larry and I knew each other well, we respected each other, and the ARPANET thing got going.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "UCLA הייתה מרכז המדידות של הרשת.",
+   "source": "src10",
+   "quote": "UCLA was the Network Measurement Center, researching and improving how data moved across the network.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "הוא אמר שבתקופה מסוימת היו אצלו כארבעים איש.",
+   "source": "src8",
+   "quote": "I had at one time about forty people - secretaries, programmers, managers, faculty and students.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "סטיב קרוקר, וינט סרף וג'ון פוסטל עבדו אצלו.",
+   "source": "src8",
+   "quote": "Steve Crocker, Vint Cerf and Jon Postel all worked for me at the time.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "חברת BBN מקיימברידג' בנתה את מכונות ה-IMP.",
+   "source": "src10",
+   "quote": "Cambridge-based BBN built the special Interface Message Processors (IMPs)",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "המחשב המרכזי סיגמה 7 של UCLA חובר ל-IMP.",
+   "source": "src9",
+   "quote": "UCLA's Sigma 7 mainframe computer to connect to the IMP",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "ה-IMP היה גרסה מחוזקת ומותאמת של האניוול DDP-516.",
+   "source": "src9",
+   "quote": "a ruggedized, modified version of a Honeywell DDP-516 computer",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "המתג הראשון הגיע למעבדתו בסוף השבוע של חג העבודה.",
+   "source": "src6",
+   "quote": "The first Internet switch [Interface Message Processor, or IMP] was delivered to my lab on Labor Day weekend",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "ביטים התחילו לנוע בין מחשב UCLA ל-IMP באותו יום, 2 בספטמבר 1969.",
+   "source": "src5",
+   "quote": "bits began moving between the UCLA computer and the IMP that same day",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "אנשי הקווים הבין-עירוניים של AT&T היו שם.",
+   "source": "src5",
+   "quote": "AT&T long lines was there (we were attaching to their network)",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "UCLA הייתה הצומת הראשון ו-SRI השני.",
+   "source": "src8",
+   "quote": "UCLA was the first node, and SRI was the second node.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "ההודעה הראשונה בין מחשבים בארפאנט נשלחה ב-22:30 ב-29 באוקטובר 1969.",
+   "source": "src11",
+   "quote": "The ARPANET's first host-to-host message was sent at 10:30 p.m. on October 29, 1969",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "צ'רלי קליין, מתכנת של קליינרוק, ביצע את ההתחברות מ-UCLA ל-SRI.",
+   "source": "src11",
+   "quote": "one of my programmers, Charley Kline, proceeded to “login” to the SRI host from the UCLA host.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "קליין סיפר שהיה בן 21 ואהב לתכנת בכל שעה.",
+   "source": "src12",
+   "quote": "I was 21 and a programmer who liked to program all hours of the day and night",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "בצד השני היה מחשב SDS 940 של SRI.",
+   "source": "src9",
+   "quote": "first transmission from UCLA to SRI's SDS 940",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "קליין והאיש בצד השני דיברו באוזניות טלפון.",
+   "source": "src12",
+   "quote": "We were hooked up with a telephone headset, and we were talking to each other.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "המערכת ב-SRI הייתה אמורה להשלים את הפקודה ולהוסיף in.",
+   "source": "src11",
+   "quote": "the system at SRI was clever enough to fill out the rest of the command, adding “in,”",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "קליין הקליד קודם L.",
+   "source": "src12",
+   "quote": "The first thing I typed was an L",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "קליין הקליד O, והצד השני קיבל אותה.",
+   "source": "src12",
+   "quote": "I typed the O, and he got the O.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "לפי קליינרוק, המערכת קרסה אחרי הקלדת ה-g.",
+   "source": "src11",
+   "quote": "UCLA then typed in the “g,” asked “Did you get the g?” at which point the system crashed!",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "קליינרוק הדגיש שלא המחשב של UCLA קרס.",
+   "source": "src13",
+   "quote": "The important thing to remember here is that it wasn't our computer that crashed.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "דובאל ייחס את התקלה לגלישת חוצץ אחרי כמה אותיות, וסיפר שהתיקון היה פשוט והמערכת חזרה לפעול מיד.",
+   "source": "src9",
+   "quote": "After a couple of letters, there was a buffer overflow issue. That was a very simple thing to detect and fix, and basically it came right back up and it worked.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "דובאל איתר את התקלה והמערכת פעלה כעבור שעה.",
+   "source": "src14",
+   "quote": "Duvall identified the problem and got the system up and running an hour later.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "בניסיון החוזר קיבל קליין את האותיות I ו-N.",
+   "source": "src9",
+   "quote": "I typed the L and the O and the G, but this time I got back the 'I N.'",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "התיעוד היחיד הוא רישום ביומן ה-IMP.",
+   "source": "src11",
+   "quote": "The only record of this event is an entry in our IMP log recording.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "לא הייתה להם מצלמה או מכשיר הקלטה.",
+   "source": "src11",
+   "quote": "we didn’t have a camera or even a voice recorder.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "קליין לא הבין אז שעשו משהו מיוחד.",
+   "source": "src9",
+   "quote": "I certainly didn't realize that what we had done was anything special at the time",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "קליינרוק קרא את ההודעה Lo כמו בביטוי Lo and behold.",
+   "source": "src5",
+   "quote": "So we see that the first message, ever on the Internet, was \"Lo\" as in \"Lo and behold!\"",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "עד סוף 1969 הצטרפו סנטה ברברה ויוטה.",
+   "source": "src10",
+   "quote": "By the end of 1969, the ARPANET had added the University of California, Santa Barbara and the University of Utah",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "הקבוצה שברה את הרשת כמעט לפי הזמנה.",
+   "source": "src8",
+   "quote": "We would, almost on demand, break the network.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "נמצאו לולאות בניתוב ומצבי תקיעה בבקרת הזרימה.",
+   "source": "src8",
+   "quote": "There would be loops in the routing procedure and some deadlocks in the flow control algorithm.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "מקנזי כותב שלקליינרוק היה תפקיד חשוב בניתוח ובמדידה של ארפאנט.",
+   "source": "src15",
+   "quote": "Dr. Kleinrock played an important role in the analysis and measurement of the ARPANET.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "מקנזי מסיק שהראיות אינן תומכות בטענת הבכורה של קליינרוק על רעיון הבקרה המבוזרת.",
+   "source": "src15",
+   "quote": "Therefore, we must conclude that Kleinrock's claim to precedence for this concept is not supported by the evidence.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "לפי DARPA, ההדגמה הראשונה ב-1969 הובילה לאינטרנט.",
+   "source": "src16",
+   "quote": "Its initial demonstration in 1969 led to the Internet",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "הוא כתב שלא חזה את הצד החברתי של האינטרנט.",
+   "source": "src11",
+   "quote": "what I did not foresee was the powerful social networking side of the Internet",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "ARRL מונה את בארן, דייוויס וקליינרוק כשלושת הממציאים של רשתות מיתוג מנות.",
+   "source": "src17",
+   "quote": "Baran was one of the three inventors of packet-switched networks, along with Donald Davies and Leonard Kleinrock.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "לפי אתרו, הוא פרסם את המאמר הראשון על פירוק הודעות לחלקים באורך קבוע.",
+   "source": "src5",
+   "quote": "the first paper to introduce the concept of breaking messages into smaller fixed-length pieces.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "מקנזי כותב שאין בספר מ-1964 דבר על פירוק לחבילות.",
+   "source": "src15",
+   "quote": "there is NOTHING in the entire 1964 book that suggests, analyzes, or alludes to the idea of packetization.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "מקנזי מייחס לבארן את רעיון החבילות הקטנות במסלולים נפרדים.",
+   "source": "src15",
+   "quote": "Paul Baran invented the concepts of small packets and independent routes for each packet",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "מקנזי כותב שדייוויס בנה דגם מעבדה של רשת מנות במעבדה הלאומית הבריטית לפיזיקה.",
+   "source": "src15",
+   "quote": "Donald Davies built a laboratory model packet network at the British National Physical Laboratory (NPL)",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "מקנזי מכיר בחיבור בין תורת התורים לרשתות כתרומה גדולה, ובקליינרוק כאחד מאבות רבים.",
+   "source": "src15",
+   "quote": "So far as I am aware this is an accurate claim, and Kleinrock deserves full credit for making this connection. This is a major contribution and qualifies Kleinrock as one of the many \"fathers\" of modern data networking.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "קליינרוק אמר שדייוויס טבע את המילה packet.",
+   "source": "src7",
+   "quote": "He coined the word “packet”",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "קליינרוק אמר שלבארן היו כמה מהרעיונות החשובים של מיתוג מנות.",
+   "source": "src8",
+   "quote": "He had some of the important ideas of packet switching as a system.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "קליינרוק הכיר את תוצאותיו של בארן וציטט אותן בדוקטורט.",
+   "source": "src8",
+   "quote": "I was well aware of his results. In fact I quoted his results in my own dissertation.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "INFORMS כותב שקליינרוק זכה לשבח על כמעט חמישים בוגרי דוקטורט שהדריך.",
+   "source": "src1",
+   "quote": "Kleinrock was lauded for the nearly fifty doctoral graduates he has supervised",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "הוא קיבל את המדליה הלאומית למדע לשנת 2007.",
+   "source": "src18",
+   "quote": "2007 National Medal of Science, the highest honor for achievement in science.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "הטכניון העניק לו דוקטורט לשם כבוד ב-2010.",
+   "source": "src19",
+   "quote": "2010 Honorary Doctorate of Science Technion - Israel Institute of Technology",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "UCLA העניקה לו את מדליית האוניברסיטה.",
+   "source": "src4",
+   "quote": "we are proud to bestow upon you the UCLA Medal.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "בשנות ה-80 ניסתה UCLA לזרוק את ה-IMP המקורי כדי לחסוך מקום, וקליינרוק לקח אותו והחביא אותו במשרד קטן.",
+   "source": "src13",
+   "quote": "In the 1980s, UCLA attempted to throw out the original IMP to save space, so Kleinrock stole it, despite it being taller than an average person, and hid it in a small unused office.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "חדר 3420 שוחזר למראהו מ-1969.",
+   "source": "src9",
+   "quote": "Room 3420, restored to its 1969 glory.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "מגזין UCLA כותב שהוא בן למהגרים מאוסטריה וגדל בניו יורק.",
+   "source": "src6",
+   "quote": "The son of Austrian immigrants, Leonard Kleinrock grew up in New York City.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "לפי CBS, המערכת קרסה מיד אחרי ה-o.",
+   "source": "src20",
+   "quote": "the system crashed right after they typed in the 'o.'",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לפי המוזיאון להיסטוריה של המחשב, החיבור פעל במלואו עד 22:30.",
+   "source": "src10",
+   "quote": "the connection was fully in place by 10:30 p.m.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "לפי אתרו, ה-IMP הגיע בשבת, 30 באוגוסט 1969.",
+   "source": "src5",
+   "quote": "arrived on time (Saturday, August 30, 1969).",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "לפי דיילי ברואין, ה-IMP התקבל ב-31 באוגוסט 1969.",
+   "source": "src13",
+   "quote": "UCLA received its IMP on Aug. 31, 1969.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "ב-1990 אמר שה-IMP הראשון נמסר בספטמבר 1969.",
+   "source": "src8",
+   "quote": "In September 1969 they delivered the first IMP to me at UCLA.",
+   "locator": "interview transcript",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "דיילי ברואין כותב על צוות של 20 עד 30 איש.",
+   "source": "src13",
+   "quote": "Kleinrock built a team of 20 to 30 people.",
+   "locator": "body text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ב-1999 קיבל קליינרוק את פרס הנשיא של INFORMS.",
+   "source": "src1",
+   "quote": "In 1999, Kleinrock received the Institute for Operations Research and the Management Sciences (INFORMS) President's Award.",
+   "locator": "page text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי מקנזי, הטענה של קליינרוק היא שהכניס את תורת התורים ככלי העיקרי לניתוח התנהגות של רשתות.",
+   "source": "src15",
+   "quote": "Kleinrock claims the introduction of queueing theory as the principal tool for analyzing network behavior.",
+   "locator": "page text",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "מגזין UCLA כתב שקליינרוק בנה את רדיו הגביש בגיל 7.",
+   "source": "src6",
+   "quote": "At age 7, he scrapped together found materials to build a crystal radio.",
+   "locator": "page text",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "INFORMS, פרופיל ביוגרפי של קליינרוק",
+   "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/Biographical-Profiles/Kleinrock-Leonard",
+   "kind": "academic"
+  },
+  {
+   "id": "src2",
+   "label": "EBSCO, ערך על לאונרד קליינרוק",
+   "url": "https://ebsco.com/research-starters/computer-science/leonard-kleinrock",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "דיילי ברואין, ריאיון עם לאונרד קליינרוק",
+   "url": "https://dailybruin.com/2024/04/10/bruin-to-bruin-leonard-kleinrock",
+   "kind": "news",
+   "date": "2024-04-10"
+  },
+  {
+   "id": "src4",
+   "label": "לשכת הנשיא של UCLA, נאום הענקת מדליית האוניברסיטה",
+   "url": "https://chancellor.ucla.edu/writings-speeches/ucla-medal-presentation-leonard-kleinrock",
+   "kind": "official",
+   "date": "2020-02-21"
+  },
+  {
+   "id": "src5",
+   "label": "אתר האינטרנט של קליינרוק ב-UCLA, קורות חיים",
+   "url": "https://www.lk.cs.ucla.edu/personal_history.html",
+   "kind": "official"
+  },
+  {
+   "id": "src6",
+   "label": "מגזין UCLA, ריאיון עם לאונרד קליינרוק",
+   "url": "https://newsroom.ucla.edu/magazine/leonard-kleinrock-engineering-computer-internet",
+   "kind": "official"
+  },
+  {
+   "id": "src7",
+   "label": "כתב העת של איגוד מדעי המחשב ACM, ריאיון עם קליינרוק",
+   "url": "https://cacm.acm.org/news/an-interview-with-leonard-kleinrock",
+   "kind": "academic"
+  },
+  {
+   "id": "src8",
+   "label": "מכון צ'ארלס בבג', אוניברסיטת מינסוטה, ריאיון היסטוריה בעל פה, 1990",
+   "url": "https://conservancy.umn.edu/server/api/core/bitstreams/adb96777-8d45-48aa-b933-e60f81b8787a/content",
+   "kind": "archive",
+   "date": "1990"
+  },
+  {
+   "id": "src9",
+   "label": "פאסט קומפני, 50 שנה להולדת האינטרנט בחדר 3420",
+   "url": "https://fastcompany.com/90423457/50-years-ago-today-the-internet-was-born-in-room-3420",
+   "kind": "news",
+   "date": "2019-10-29"
+  },
+  {
+   "id": "src10",
+   "label": "המוזיאון להיסטוריה של המחשב, הודעה לעיתונות משותפת עם SRI ו-BBN: 40 שנה לשידור הראשון בארפאנט",
+   "url": "https://computerhistory.org/?p=950",
+   "kind": "press-release",
+   "date": "2009"
+  },
+  {
+   "id": "src11",
+   "label": "ICANN, בלוג, ההודעה הראשונה, מאת לאונרד קליינרוק",
+   "url": "https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en",
+   "kind": "official",
+   "date": "2019-10-29"
+  },
+  {
+   "id": "src12",
+   "label": "הרדיו הציבורי האמריקאי NPR, כתבה על ההודעה הראשונה",
+   "url": "https://www.npr.org/2009/10/29/114280698/lo-and-behold-a-communication-revolution",
+   "kind": "news",
+   "date": "2009-10-29"
+  },
+  {
+   "id": "src13",
+   "label": "דיילי ברואין, יום הולדת לאינטרנט",
+   "url": "https://features.dailybruin.com/2019/happy-birthday-internet/",
+   "kind": "news",
+   "date": "2019"
+  },
+  {
+   "id": "src14",
+   "label": "לייב סיינס, ההודעה הראשונה ממחשב למחשב",
+   "url": "https://www.livescience.com/technology/communications/science-history-first-computer-to-computer-message-lays-the-foundation-for-the-internet-but-it-crashes-halfway-through-oct-29-1969",
+   "kind": "news"
+  },
+  {
+   "id": "src15",
+   "label": "אלכס מקנזי, דף אישי, הערות על טענותיו של קליינרוק",
+   "url": "http://alexmckenzie.weebly.com/comments-on-kleinrocks-claims.html",
+   "kind": "other"
+  },
+  {
+   "id": "src16",
+   "label": "DARPA, ציר הזמן: ארפאנט",
+   "url": "https://www.darpa.mil/about/innovation-timeline/arpanet",
+   "kind": "official"
+  },
+  {
+   "id": "src17",
+   "label": "ארגון חובבי הרדיו האמריקאי ARRL, הספד לפול בארן",
+   "url": "https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk",
+   "kind": "news",
+   "date": "2011-03-30"
+  },
+  {
+   "id": "src18",
+   "label": "סיטי קולג' של ניו יורק, דף הבוגר לאונרד קליינרוק",
+   "url": "https://www.ccny.cuny.edu/engineering/leonard-kleinrock-57-ee",
+   "kind": "official"
+  },
+  {
+   "id": "src19",
+   "label": "אתר האינטרנט של קליינרוק ב-UCLA, פרופיל",
+   "url": "https://www.lk.cs.ucla.edu/profile.html",
+   "kind": "official"
+  },
+  {
+   "id": "src20",
+   "label": "CBS, ההודעה הראשונה באינטרנט לפני 45 שנה",
+   "url": "https://www.cbsnews.com/amp/news/first-message-sent-over-the-internet-45-years-ago",
+   "kind": "news",
+   "date": "2014-10-29"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6_H5S1XDo5E",
+   "youtube_id": "6_H5S1XDo5E",
+   "source_page": "https://www.youtube.com/watch?v=6_H5S1XDo5E",
+   "source_name": "Fowler Museum at UCLA",
+   "credit": "Fowler Museum at UCLA",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מוזיאון פאולר באוניברסיטת קליפורניה בלוס אנג'לס: ההודעה הראשונה באינטרנט.",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": "en",
+   "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MZeU_KEZK88",
+   "youtube_id": "MZeU_KEZK88",
+   "source_page": "https://www.youtube.com/watch?v=MZeU_KEZK88",
+   "source_name": "UCLA Connection Lab",
+   "credit": "UCLA Connection Lab",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מעבדת הקישוריות באוניברסיטת קליפורניה בלוס אנג'לס: פרופ' לן קליינרוק, מחלוצי האינטרנט, בברכת יום הולדת לאינטרנט.",
+   "illustrates": [
+    "s7"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mjYwr0SL4fQ",
+   "youtube_id": "mjYwr0SL4fQ",
+   "source_page": "https://www.youtube.com/watch?v=mjYwr0SL4fQ",
+   "source_name": "UCLA",
+   "credit": "UCLA",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של אוניברסיטת קליפורניה בלוס אנג'לס על מקום הולדתו של האינטרנט: בית הספר להנדסה על שם הנרי סמואלי.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Y254aZ2yuJ0",
+   "youtube_id": "Y254aZ2yuJ0",
+   "source_page": "https://www.youtube.com/watch?v=Y254aZ2yuJ0",
+   "source_name": "AAAS_org",
+   "credit": "AAAS_org",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של האגודה האמריקנית לקידום המדע: ארפאנט, חמישים שנה להודעה הראשונה.",
+   "illustrates": [
+    "s7"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 88,
+   "w1_fixed": 13
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 13,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "leonard-kleinrock-first-arpanet-message",
+  "lead_id": "L0713",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "I was one of two Jewish kids in the neighborhood, which was across the street from a Catholic, parochial school.",
+   "url": "https://dailybruin.com/2024/04/10/bruin-to-bruin-leonard-kleinrock"
+  }
+ }
+}

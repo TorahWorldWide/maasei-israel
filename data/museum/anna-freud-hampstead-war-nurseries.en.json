@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -184,6 +184,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3",
     "m4",
     "m5",
@@ -361,6 +362,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m9"
    ]
   },
@@ -532,6 +534,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m1",
     "m6"
    ]
@@ -735,6 +738,8 @@
     ]
    ],
    "media": [
+    "m20",
+    "m18",
     "m2",
     "m10",
     "m11",
@@ -1718,6 +1723,76 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yku-kda1BX4",
+   "youtube_id": "yku-kda1BX4",
+   "source_page": "https://www.youtube.com/watch?v=yku-kda1BX4",
+   "source_name": "The Carter-Jenkins Center",
+   "credit": "The Carter-Jenkins Center",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the Carter-Jenkins Center, a non-profit educational organisation in Tampa, Florida, about Anna Freud and the Hampstead War Nurseries.",
+   "illustrates": [
+    "s4",
+    "s7"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TAKLOfelGHE",
+   "youtube_id": "TAKLOfelGHE",
+   "source_page": "https://www.youtube.com/watch?v=TAKLOfelGHE",
+   "source_name": "The British Psychological Society",
+   "credit": "The British Psychological Society",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the British Psychological Society in which Dr Nick Midgley speaks about Anna Freud as an advocate for children.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5pUxWyL86Ig",
+   "youtube_id": "5pUxWyL86Ig",
+   "source_page": "https://www.youtube.com/watch?v=5pUxWyL86Ig",
+   "source_name": "Botstiber Institute for Austrian-American Studies",
+   "credit": "Botstiber Institute for Austrian-American Studies",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the Botstiber Institute for Austrian-American Studies about Anna Freud and 'The Conscience of Society', with German subtitles.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VM8wplQuad4",
+   "youtube_id": "VM8wplQuad4",
+   "source_page": "https://www.youtube.com/watch?v=VM8wplQuad4",
+   "source_name": "Freud Museum London",
+   "credit": "Freud Museum London",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by the Freud Museum London about Anna Freud and child analysis.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -468,6 +468,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m3",
     "m8"
    ]
@@ -627,6 +628,9 @@
     ]
    ],
    "media": [
+    "m23",
+    "m22",
+    "m21",
     "m1",
     "m9",
     "m13",
@@ -1880,6 +1884,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=d8E1OWYYBuU",
+   "youtube_id": "d8E1OWYYBuU",
+   "source_page": "https://www.youtube.com/watch?v=d8E1OWYYBuU",
+   "source_name": "כאן 11 - תאגיד השידור הישראלי",
+   "credit": "כאן 11 - תאגיד השידור הישראלי",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A Kan Docu film from the Israeli Public Broadcasting Corporation about a one-of-a-kind village where Muslims, Christians and Jews live in coexistence.",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XwhGkN7CYEI",
+   "youtube_id": "XwhGkN7CYEI",
+   "source_page": "https://www.youtube.com/watch?v=XwhGkN7CYEI",
+   "source_name": "afnswas",
+   "credit": "afnswas",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from the American Friends of Neve Shalom/Wahat al-Salam presenting the village, known as the Oasis of Peace.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=c7qwmD8N8vc",
+   "youtube_id": "c7qwmD8N8vc",
+   "source_page": "https://www.youtube.com/watch?v=c7qwmD8N8vc",
+   "source_name": "AGENCIA EFE",
+   "credit": "AGENCIA EFE",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A Spanish-language report by the Spanish news agency EFE on Neve Shalom, a village committed to peace and coexistence between Israelis and Palestinians.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
   {
    "id": "m1",
    "kind": "image",

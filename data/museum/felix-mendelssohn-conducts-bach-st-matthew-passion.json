@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -419,6 +419,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m3"
    ]
   },
@@ -568,6 +569,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1"
    ]
   },
@@ -675,6 +677,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m4",
     "m5",
     "m6",
@@ -1698,6 +1701,41 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sgB-hYrPixk",
+   "youtube_id": "sgB-hYrPixk",
+   "source_page": "https://www.youtube.com/watch?v=sgB-hYrPixk",
+   "source_name": "MendelssohnChorus",
+   "credit": "MendelssohnChorus",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מקהלת מנדלסון מפילדלפיה על באך, מנדלסון והמתאוס פסיון.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6UeDZgNEpCA",
+   "youtube_id": "6UeDZgNEpCA",
+   "source_page": "https://www.youtube.com/watch?v=6UeDZgNEpCA",
+   "source_name": "MendelssohnChorus",
+   "credit": "MendelssohnChorus",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מקהלת מנדלסון מפילדלפיה על השאלה מדוע לבצע את הגרסה של מנדלסון למתאוס פסיון של באך.",
+   "illustrates": [
+    "s5",
+    "s9"
+   ],
+   "role": "deed"
+  },
   {
    "id": "m1",
    "kind": "image",

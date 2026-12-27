@@ -11133,11 +11133,16 @@
    "deed_en": "Excavations at Tel Dan uncovered a Canaanite mud-brick gate with three arches, which the Israel Nature and Parks Authority protects from the weather.",
    "source": "https://en.parks.org.il/reserve-park/tel-dan-nature-reserve/",
    "found_in": "hunt3-I (Israel and the Yishuv), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T21:27:31Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Canaanite gate",
@@ -16233,7 +16238,7 @@
    "deed_en": "Dove-Myer Robinson, later mayor of Auckland, fought a plan to pump raw sewage into the Waitemata Harbour and built an oxidation-pond treatment works instead, leaving a clean harbour.",
    "source": "https://teara.govt.nz/en/biographies/5r19/robinson-dove-myer/print",
    "found_in": "hunt7-Y (women, artists, film, athletes, mayors, astronomers), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -16241,6 +16246,10 @@
     {
      "at": "2026-12-26T17:40:49Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:31:52Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -16250,7 +16259,8 @@
     "Mangere treatment works and lagoons",
     "Waitemata Harbour",
     "Dove-Myer Robinson Park, Parnell"
-   ]
+   ],
+   "slug": "dove-myer-robinson-auckland-harbour-sewage-scheme"
   },
   {
    "id": "L0690",
@@ -18133,7 +18143,7 @@
    "deed_en": "Architect Gordon Bunshaft designed Yale's Beinecke Rare Book and Manuscript Library (1960-1963), whose translucent marble walls let soft light in.",
    "source": "https://www.encyclopedia.com/people/literature-and-arts/architecture-biographies/gordon-bunshaft",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18141,6 +18151,10 @@
     {
      "at": "2026-12-26T19:07:04Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:27:14Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18150,7 +18164,8 @@
     "Hirshhorn Museum, Washington",
     "LBJ Library, Austin",
     "Haj Terminal, Jeddah"
-   ]
+   ],
+   "slug": "gordon-bunshaft-beinecke-library-marble-light"
   },
   {
    "id": "L0706",
@@ -18160,7 +18175,7 @@
    "deed_en": "Architect Phyllis Lambert created the Canadian Centre for Architecture in Montreal and directed the 1987-1990 restoration project of Cairo's Ben Ezra Synagogue.",
    "source": "https://jwa.org/encyclopedia/article/lambert-phyllis",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18168,6 +18183,10 @@
     {
      "at": "2026-12-26T18:09:52Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:31:53Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18176,7 +18195,8 @@
     "Seagram Building, New York",
     "Ben Ezra Synagogue, Cairo",
     "Portraits of Lambert"
-   ]
+   ],
+   "slug": "phyllis-lambert-ben-ezra-synagogue-restoration"
   },
   {
    "id": "L0707",
@@ -18186,18 +18206,24 @@
    "deed_en": "Physicist Paul Ehrenfest trained a generation of physicists at Leiden, working with one student at a time almost every afternoon; Einstein called him the best teacher in the profession he had known.",
    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Ehrenfest/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "new",
+   "status": "on-hold",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T21:27:15Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Ehrenfest with Einstein and Bohr",
     "Ehrenfest's house in Leiden",
     "Solvay and Leiden group photographs",
     "Leiden University physics laboratory"
-   ]
+   ],
+   "hold_reason": "He shot his son before his own death in 1933; not a fit for a deeds page without the owner's word."
   },
   {
    "id": "L0708",
@@ -18227,7 +18253,7 @@
    "deed_en": "Engineer Abe Silverstein helped plan NASA's first crewed space programs and gave the Apollo program its name.",
    "source": "https://www.ijhs.org/wp-content/uploads/2022/09/Silverstein-Copy-of-2022-Hoosier-Jewish-Legends-profiles.pdf",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18235,6 +18261,10 @@
     {
      "at": "2026-12-26T20:05:32Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T22:20:08Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18244,7 +18274,8 @@
     "Apollo and Saturn V launches",
     "Mercury capsule",
     "Centaur upper stage"
-   ]
+   ],
+   "slug": "abe-silverstein-named-apollo"
   },
   {
    "id": "L0710",
@@ -18254,18 +18285,28 @@
    "deed_en": "Mathematician Paul Erdős, with more than 1,500 papers to his name, lived on little and gave most of his lecture earnings to help students or as prizes for problems he posed.",
    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Erdos/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T20:31:54Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:38Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Portraits and conference photographs",
     "Erdős with young Terence Tao",
     "Family grave in Budapest",
     "Collaboration graph diagrams"
-   ]
+   ],
+   "slug": "paul-erdos-gave-away-lecture-earnings"
   },
   {
    "id": "L0711",
@@ -18315,11 +18356,20 @@
    "deed_en": "Computer scientist Leonard Kleinrock set out a mathematical theory of packet networks, and in September 1969 his team connected the first node of the ARPANET, forerunner of the internet.",
    "source": "https://history-computer.com/people/leonard-kleinrock-biography-history-and-inventions/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T21:13:31Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:39Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Kleinrock with the first IMP",
@@ -18327,7 +18377,8 @@
     "ARPANET maps",
     "Boelter Hall room 3420, UCLA",
     "ARPANET first message log"
-   ]
+   ],
+   "slug": "leonard-kleinrock-first-arpanet-message"
   },
   {
    "id": "L0714",
@@ -18357,11 +18408,16 @@
    "deed_en": "Mathematician Hugo Steinhaus discovered Stefan Banach, wrote the popular book Mathematical Snapshots (1937), and from 1945 organised mathematics at the University of Wrocław.",
    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Steinhaus/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T21:27:15Z",
+     "status": "in-research"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Portraits of Steinhaus",
@@ -18379,7 +18435,7 @@
    "deed_en": "Mathematician Richard Courant, forced out of Göttingen by the Nazis, helped many refugee mathematicians find posts in the United States and built the New York institute that bears his name.",
    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Courant/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18387,6 +18443,10 @@
     {
      "at": "2026-12-26T20:05:32Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T22:20:09Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18395,7 +18455,8 @@
     "Mathematical Institute, Göttingen",
     "Warren Weaver Hall, New York University",
     "Courant with Hilbert's circle"
-   ]
+   ],
+   "slug": "richard-courant-helped-refugee-mathematicians-find-jobs"
   },
   {
    "id": "L0717",
@@ -18405,7 +18466,7 @@
    "deed_en": "Architect Peter Eisenman designed the field of 2,711 stelae of the Memorial to the Murdered Jews of Europe, opened in central Berlin on 10 May 2005.",
    "source": "https://www.stiftung-denkmal.de/en/memorials/memorial-to-the-murdered-jews-of-europe/",
    "found_in": "hunt8-A (scientists, engineers, architects, mathematicians 1800-1990), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18413,6 +18474,10 @@
     {
      "at": "2026-12-26T18:36:42Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:13:29Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18422,7 +18487,8 @@
     "Underground Information Centre",
     "Construction photographs 2003-2004",
     "Portraits of Eisenman"
-   ]
+   ],
+   "slug": "peter-eisenman-berlin-holocaust-memorial"
   },
   {
    "id": "L0718",
@@ -18432,7 +18498,7 @@
    "deed_en": "Architect Jaime Lerner, mayor of Curitiba, Brazil, built separate bus lanes that made public transport nearly as quick as a subway; cities around the world copied the system.",
    "source": "https://www.jta.org/quick-reads/jaime-lerner-renowned-brazilian-jewish-urban-planner-and-politician-dies-at-84",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18440,6 +18506,10 @@
     {
      "at": "2026-12-26T18:09:52Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T20:31:53Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18450,7 +18520,8 @@
     "Wire Opera House (Opera de Arame)",
     "Oscar Niemeyer Museum, Curitiba",
     "Portraits of Lerner"
-   ]
+   ],
+   "slug": "jaime-lerner-curitiba-bus-rapid-transit"
   },
   {
    "id": "L0719",
@@ -18460,7 +18531,7 @@
    "deed_en": "Nathan Phillips, Toronto's first Jewish mayor, won approval for an international design competition for a new City Hall; the large public square in front of it bears his name.",
    "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/phillips-nathan",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18468,6 +18539,10 @@
     {
      "at": "2026-12-26T18:37:08Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:13:30Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18478,7 +18553,8 @@
     "Old City Hall",
     "Construction 1961-1965",
     "Architect Viljo Revell"
-   ]
+   ],
+   "slug": "nathan-phillips-toronto-city-hall-competition"
   },
   {
    "id": "L0720",
@@ -18488,7 +18564,7 @@
    "deed_en": "The Jewish Hungarian-born architect Max Herz worked to save Cairo's cultural heritage and restored old Islamic buildings, among them the facade of the Al-Aqmar Mosque of 1125.",
    "source": "https://jpost.com/Jerusalem-Report/The-Jewish-architect-who-saved-Cairos-Islamic-buildings-552885",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18496,6 +18572,10 @@
     {
      "at": "2026-12-26T19:07:04Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:27:15Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18506,7 +18586,8 @@
     "Museum of Islamic Art, Cairo",
     "Comite photographs before 1914",
     "Qalawun complex"
-   ]
+   ],
+   "slug": "max-herz-saving-egypt-islamic-monuments"
   },
   {
    "id": "L0721",
@@ -18516,7 +18597,7 @@
    "deed_en": "David Marshall was elected Singapore's first chief minister in 1955 and gave it its first taste of internal self-government.",
    "source": "https://biblioasia.nlb.gov.sg/vol-9/issue-1/apr-jun-2013/mexican-jewish-community/",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18524,6 +18605,10 @@
     {
      "at": "2026-12-26T18:36:42Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:13:30Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18533,7 +18618,8 @@
     "London constitutional talks 1956",
     "Maghain Aboth Synagogue",
     "Empress Place, Singapore"
-   ]
+   ],
+   "slug": "david-marshall-singapore-self-government-demand"
   },
   {
    "id": "L0722",
@@ -18543,11 +18629,20 @@
    "deed_en": "Merchant August Abrahamson opened a handicraft (sloyd) school for boys at his Naas estate in Sweden in 1872 and set up its well-known seminary for sloyd teachers.",
    "source": "https://sok.riksarkivet.se/Sbl/pdf/5497",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T20:31:54Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:39Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Naas Castle",
@@ -18556,7 +18651,8 @@
     "Otto Salomon portrait",
     "Abrahamson portrait",
     "Sloyd models and tools"
-   ]
+   ],
+   "slug": "august-abrahamson-naas-sloyd-school"
   },
   {
    "id": "L0723",
@@ -18566,7 +18662,7 @@
    "deed_en": "Amsterdam teacher and naturalist Eli Heimans was a pioneer of nature education in the Netherlands, teaching people to look closely at nature and enjoy it.",
    "source": "https://natuurtijdschriften.nl/pub/642039/Natura2012109002005.pdf",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18574,6 +18670,10 @@
     {
      "at": "2026-12-26T19:36:37Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T22:00:02Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18583,7 +18683,8 @@
     "Heimans and Thijsse book covers and plates before 1914",
     "Portraits with Jac. P. Thijsse",
     "Geul valley, South Limburg"
-   ]
+   ],
+   "slug": "eli-heimans-nature-teaching-for-city-children"
   },
   {
    "id": "L0724",
@@ -18593,11 +18694,20 @@
    "deed_en": "Sir Isaac Isaacs, the first native-born Australian appointed governor-general (1931), voluntarily gave up a quarter of his salary during the Depression.",
    "source": "https://adb.anu.edu.au/biography/isaacs-sir-isaac-alfred-6805",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T21:13:31Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:39Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Official portraits 1890s-1930s",
@@ -18606,7 +18716,8 @@
     "Yarralumla (Government House)",
     "Stamp and bust",
     "Grave in Melbourne General Cemetery"
-   ]
+   ],
+   "slug": "isaac-isaacs-gave-up-quarter-of-salary"
   },
   {
    "id": "L0725",
@@ -18616,11 +18727,20 @@
    "deed_en": "Chilean TV host Mario Kreutzberger, known as Don Francisco, created the Teleton, a charity telethon for physically disabled children.",
    "source": "https://www.televisionacademy.com/news/hall-fame/mario-kreutzberger-don-francisco-hall-fame-tribute",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T20:31:54Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:39Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Kreutzberger at Teleton broadcasts",
@@ -18628,7 +18748,8 @@
     "Teatro Teleton, Santiago",
     "Hollywood Walk of Fame star",
     "Chilean presidents at the Teleton"
-   ]
+   ],
+   "slug": "mario-kreutzberger-don-francisco-teleton-chile"
   },
   {
    "id": "L0726",
@@ -18638,7 +18759,7 @@
    "deed_en": "Toronto merchant Ed Mirvish bought the Royal Alexandra, Canada's oldest theatre, in 1963 when it was slated for demolition and kept it alive; he also gave away free turkeys at Christmas.",
    "source": "https://wiesenthalcanada.ca/education-newsletter/spotlight-on-ed-mirvish",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18646,6 +18767,10 @@
     {
      "at": "2026-12-26T19:07:04Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:27:15Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18656,7 +18781,8 @@
     "Mirvish Village",
     "Princess of Wales Theatre",
     "Ed Mirvish portraits / plaque"
-   ]
+   ],
+   "slug": "ed-mirvish-saves-royal-alexandra-theatre"
   },
   {
    "id": "L0727",
@@ -18709,7 +18835,7 @@
    "deed_en": "Architect Hermann Kallenbach used his own money in 1910 to buy the land of Tolstoy Farm in South Africa and helped Gandhi set up his community there.",
    "source": "https://in.mfa.lt/en/news/182/mahatma-gandhis-jewish-soulmate:778",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18717,6 +18843,10 @@
     {
      "at": "2026-12-26T20:05:32Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T22:20:09Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18726,7 +18856,8 @@
     "Satyagraha House, Johannesburg",
     "Gandhi-Kallenbach statue, Rusne",
     "Kallenbach's buildings in Johannesburg"
-   ]
+   ],
+   "slug": "hermann-kallenbach-buys-tolstoy-farm-for-gandhi-community"
   },
   {
    "id": "L0730",
@@ -18736,7 +18867,7 @@
    "deed_en": "Musician Johnny Clegg performed in South Africa with multi-racial bands in defiance of apartheid's barriers, and sang of the imprisoned Mandela in Asimbonanga.",
    "source": "https://www.timesofisrael.com/johnny-clegg-who-fought-apartheid-in-south-africa-with-music-dies-at-66/",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18744,6 +18875,10 @@
     {
      "at": "2026-12-26T18:36:42Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T21:13:31Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18753,7 +18888,8 @@
     "Zulu dance on stage",
     "Nelson Mandela",
     "Apartheid-era signs"
-   ]
+   ],
+   "slug": "johnny-clegg-mixed-bands-against-apartheid"
   },
   {
    "id": "L0731",
@@ -18763,7 +18899,7 @@
    "deed_en": "Italian chemist and writer Primo Levi, an Auschwitz survivor, wrote If This Is a Man (Survival in Auschwitz) as testimony to the atrocities committed there.",
    "source": "https://www.encyclopedia.com/people/literature-and-arts/italian-literature-biographies/primo-levi",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
@@ -18771,6 +18907,10 @@
     {
      "at": "2026-12-26T19:36:37Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-26T22:00:03Z",
+     "status": "researched"
     }
    ],
    "images": "rich",
@@ -18781,7 +18921,8 @@
     "House and Stolperstein in Turin",
     "Grave in Turin",
     "Italian Memorial at Auschwitz"
-   ]
+   ],
+   "slug": "primo-levi-if-this-is-a-man-auschwitz-testimony"
   },
   {
    "id": "L0732",
@@ -18791,11 +18932,20 @@
    "deed_en": "Poet Nelly Sachs fled Germany for Sweden in 1940, translated Swedish poetry into German, and shared the 1966 Nobel Prize in Literature with S. Y. Agnon.",
    "source": "https://www.encyclopedia.com/people/literature-and-arts/german-literature-biographies/nelly-sachs",
    "found_in": "hunt8-Z (Jews outside the USA and Germany), 2026-12-26",
-   "status": "new",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
    "closest": "",
    "found": "2026-12-26",
-   "history": [],
+   "history": [
+    {
+     "at": "2026-12-26T20:31:54Z",
+     "status": "in-research"
+    },
+    {
+     "at": "2026-12-27T07:04:39Z",
+     "status": "researched"
+    }
+   ],
    "images": "rich",
    "image_subjects": [
     "Portraits (1910, 1966)",
@@ -18804,7 +18954,8 @@
     "Nelly-Sachs-Park and plaque, Berlin",
     "Home and memorial in Stockholm",
     "Grave at Norra begravningsplatsen"
-   ]
+   ],
+   "slug": "nelly-sachs-escape-to-sweden-nobel"
   },
   {
    "id": "L0733",
@@ -18825,6 +18976,329 @@
     "Animals in the zoo",
     "Kankaria Lake",
     "Magen Abraham Synagogue, Ahmedabad"
+   ]
+  },
+  {
+   "id": "L0734",
+   "name_he": "אהרן אהרנסון",
+   "name_en": "Aaron Aaronsohn",
+   "deed": "האגרונום אהרן אהרנסון גילה ב-1906 בראש פינה את חיטת הבר, אם החיטה, והקים תחנת מחקר חקלאית בעתלית.",
+   "deed_en": "Agronomist Aaron Aaronsohn discovered wild emmer wheat growing at Rosh Pina in 1906 and founded an agricultural research station at Atlit.",
+   "source": "https://archive.jewishagency.org/leaders/content/26034",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "in-research",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T22:00:26Z",
+     "status": "in-research"
+    }
+   ],
+   "images": "rich",
+   "image_subjects": [
+    "portraits and expedition photographs",
+    "wild emmer wheat",
+    "Aaronsohn House museum, Zikhron Ya'akov",
+    "Atlit station and palm avenue"
+   ]
+  },
+  {
+   "id": "L0735",
+   "name_he": "ג'יימס לב",
+   "name_en": "James Loeb",
+   "deed": "הבנקאי ג'יימס לב ייסד ומימן ב-1911 את ספריית לב הקלאסית, והוריש אותה להרווארד יחד עם כספים.",
+   "deed_en": "Banker James Loeb founded and endowed the Loeb Classical Library in 1911 and left it, with funds, to Harvard University.",
+   "source": "https://www.sdjewishworld.com/?p=183100",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "in-research",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T22:00:26Z",
+     "status": "in-research"
+    }
+   ],
+   "images": "rich",
+   "image_subjects": [
+    "portraits",
+    "green and red Loeb volumes",
+    "Loeb's house at Murnau",
+    "antiquities he left to Munich"
+   ]
+  },
+  {
+   "id": "L0736",
+   "name_he": "קורט לנדאואר",
+   "name_en": "Kurt Landauer",
+   "deed": "קורט לנדאואר היה נשיא באיירן מינכן באליפות הראשונה שלה ב-1932, נאלץ לברוח מגרמניה, ואחרי המלחמה שב לעזור לבנות את המועדון.",
+   "deed_en": "Kurt Landauer was president of FC Bayern when it won its first German title in 1932, was forced to flee Germany, and returned after the war to help build the club.",
+   "source": "https://fcbayern.com/en/news/2024/07/140-years-kurt-landauer",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits and team photographs",
+    "Landauer statue at the club grounds",
+    "Kurt-Landauer-Platz",
+    "fan displays in his memory"
+   ]
+  },
+  {
+   "id": "L0737",
+   "name_he": "יהודית פולגאר",
+   "name_en": "Judit Polgár",
+   "deed": "שחמטאית העל יהודית פולגאר ייסדה ב-2012 קרן שהכניסה את השחמט ככלי לימודי לכיתות הנמוכות בבתי הספר בהונגריה.",
+   "deed_en": "Chess grandmaster Judit Polgár established a foundation in 2012 whose chess-based teaching programme entered the lower grades of Hungarian primary schools in 2013.",
+   "source": "https://juditpolgar.com/bio",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "in-research",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T22:00:26Z",
+     "status": "in-research"
+    }
+   ],
+   "images": "rich",
+   "image_subjects": [
+    "tournament photographs over the decades",
+    "simultaneous exhibitions",
+    "Global Chess Festival, Budapest",
+    "the Polgár sisters"
+   ]
+  },
+  {
+   "id": "L0738",
+   "name_he": "ז'יזל חלימי",
+   "name_en": "Gisèle Halimi",
+   "deed": "עורכת הדין ז'יזל חלימי הגנה ב-1972 בבוביני על נערה בת 16 שהואשמה בהפלה, והזיכוי סלל את הדרך להפלה חוקית בצרפת.",
+   "deed_en": "Lawyer Gisèle Halimi defended a sixteen-year-old girl at Bobigny in 1972; the acquittal opened the way to legal abortion in France.",
+   "source": "https://sephardicu.com/sephardic_figure/gisele-halimi/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "on-hold",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [
+    {
+     "at": "2026-12-26T22:20:10Z",
+     "status": "in-research"
+    }
+   ],
+   "images": "some",
+   "image_subjects": [
+    "portraits",
+    "Bobigny court",
+    "streets and schools named for her",
+    "murals and tributes"
+   ],
+   "hold_reason": "The deed is about abortion law; a contested subject, so it waits for the owner's word."
+  },
+  {
+   "id": "L0739",
+   "name_he": "פארק תמנע",
+   "name_en": "Timna Park",
+   "deed": "עמק תמנע שבערבה, ובו מכרות קדומים, פותח במשך עשרות שנים לפארק פתוח לקהל עם מסלולי הליכה ומרכז מבקרים.",
+   "deed_en": "The Timna Valley in Israel's Arava, with its ancient mines, was developed over decades into a public park with trails and a visitor centre, led by the Jewish National Fund-USA.",
+   "source": "https://www.jnf.org/byachad-magazine/article/site-in-focus-timna-park",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "Solomon's Pillars",
+    "the Mushroom rock",
+    "ancient copper mines",
+    "rock engravings",
+    "the lake"
+   ]
+  },
+  {
+   "id": "L0740",
+   "name_he": "מוזיאון מגדל דוד",
+   "name_en": "Tower of David Museum, Jerusalem",
+   "deed": "מוזיאון מגדל דוד בירושלים יצא לפרויקט חידוש ושימור של 40 מיליון דולר, ששומר על המצודה ההיסטורית ומוסיף מעליות להנגשה.",
+   "deed_en": "Jerusalem's Tower of David Museum undertook a $40 million renewal and conservation project that preserves the historic citadel and adds elevators to make it accessible.",
+   "source": "https://blooloop.com/museum/news/tower-of-david-museum-groundbreaking-renovation/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "the citadel walls and minaret",
+    "archaeological courtyard",
+    "exhibition rooms",
+    "historic photographs",
+    "night show"
+   ]
+  },
+  {
+   "id": "L0741",
+   "name_he": "פרנץ קפקא",
+   "name_en": "Franz Kafka",
+   "deed": "הסופר פרנץ קפקא, יליד פראג, כתב יצירות שהפכו אותו לאחד מעמודי היסוד של הספרות המודרנית.",
+   "deed_en": "Prague-born Franz Kafka wrote works that made him a foundational modernist writer.",
+   "source": "https://jewishmuseummilwaukee.org/48-jews-biographies/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits",
+    "statues in Prague",
+    "homes and birthplace",
+    "grave",
+    "manuscripts and first editions",
+    "stamps"
+   ]
+  },
+  {
+   "id": "L0742",
+   "name_he": "מרסל פרוסט",
+   "name_en": "Marcel Proust",
+   "deed": "הסופר מרסל פרוסט כתב את בעקבות הזמן האבוד, רומן בשבעה כרכים.",
+   "deed_en": "Writer Marcel Proust, son of a Jewish mother, wrote the seven-volume novel In Search of Lost Time.",
+   "source": "https://jewishmuseummilwaukee.org/48-jews-biographies/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits",
+    "Illiers-Combray house museum",
+    "Grand Hotel, Cabourg",
+    "manuscripts and proofs",
+    "grave at Père Lachaise"
+   ]
+  },
+  {
+   "id": "L0743",
+   "name_he": "מרטין בובר",
+   "name_en": "Martin Buber",
+   "deed": "הפילוסוף מרטין בובר פיתח את פילוסופיית הדיאלוג.",
+   "deed_en": "Philosopher Martin Buber developed the philosophy of dialogue.",
+   "source": "https://jewishmuseummilwaukee.org/48-jews-biographies/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits",
+    "house at Heppenheim",
+    "stamps",
+    "busts and memorials",
+    "grave in Jerusalem"
+   ]
+  },
+  {
+   "id": "L0744",
+   "name_he": "חנה ארנדט",
+   "name_en": "Hannah Arendt",
+   "deed": "ההוגה חנה ארנדט הייתה מהתיאורטיקנים הפוליטיים המשפיעים של המאה ה-20.",
+   "deed_en": "Hannah Arendt became one of the most influential political theorists of the 20th century.",
+   "source": "https://jewishmuseummilwaukee.org/48-jews-biographies/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "portraits",
+    "birthplace in Hanover",
+    "stamps and coins",
+    "plaques and street signs",
+    "murals and monuments"
+   ]
+  },
+  {
+   "id": "L0745",
+   "name_he": "ארתור מילר",
+   "name_en": "Arthur Miller",
+   "deed": "המחזאי ארתור מילר כתב את מותו של סוכן, מחזה שזכה בפרס פוליצר.",
+   "deed_en": "Playwright Arthur Miller wrote Death of a Salesman, which won the Pulitzer Prize.",
+   "source": "https://jewishmuseummilwaukee.org/48-jews-biographies/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "some",
+   "image_subjects": [
+    "portraits",
+    "stage productions",
+    "programmes and posters",
+    "Arthur Miller Theatre, Michigan"
+   ]
+  },
+  {
+   "id": "L0746",
+   "name_he": "יאשה חפץ",
+   "name_en": "Jascha Heifetz",
+   "deed": "הכנר יאשה חפץ הוביל מאמצים לקבוע את 911 כמספר החירום בארצות הברית, ונאבק למען אוויר נקי.",
+   "deed_en": "Violinist Jascha Heifetz led efforts to establish 911 as an emergency phone number and crusaded for clean air.",
+   "source": "https://www.pbs.org/wnet/americanmasters/jascha-heifetz-biography-and-timeline/3731",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "press portraits from the 1910s and 1920s",
+    "concert posters",
+    "concerts for troops",
+    "plaque in Vilnius",
+    "his studio"
+   ]
+  },
+  {
+   "id": "L0747",
+   "name_he": "מיכאל אבישי והגן הבוטני בירושלים",
+   "name_en": "Michael Avishai and the Jerusalem Botanical Gardens",
+   "deed": "ד\"ר מיכאל אבישי, ממייסדי הגן הבוטני בירושלים ומנהלו המדעי, התבקש ב-1962 להקים אותו על שטח של 65 אקר, והוסיף לו חממה טרופית ובריכות של צמחי מים.",
+   "deed_en": "Dr. Michael Avishai, co-founder and scientific director of the Jerusalem Botanical Gardens, was asked in 1962 to start them on a 65-acre site and added a tropical conservatory and water plant ponds.",
+   "source": "https://www.timesofisrael.com/michael-avishai-founder-of-jerusalem-botanical-gardens-inspired-generations/",
+   "found_in": "hunt9-H (photographed people and places, Israeli public bodies), 2026-12-26",
+   "status": "new",
+   "reason": "לא נמצא באתר, בקטלוג הישן או ברשימות הלידים של שני הענפים (בדיקת שם מדויקת, 26.12.2026).",
+   "closest": "",
+   "found": "2026-12-26",
+   "history": [],
+   "images": "rich",
+   "image_subjects": [
+    "tropical conservatory",
+    "lake and water plants",
+    "oak collection",
+    "seasonal flower beds"
    ]
   }
  ]

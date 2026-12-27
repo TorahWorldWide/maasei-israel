@@ -1,0 +1,1837 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "primo-levi-if-this-is-a-man-auschwitz-testimony",
+ "deed": "הכימאי פרימו לוי, יהודי מטורינו שניצל מאושוויץ, כתב את \"הזהו אדם\", ספר עדות על מחנה מונוביץ שבו הוחזק.",
+ "canonical_type": "cultural-creation",
+ "year": "1947",
+ "title": "Primo Levi, an Auschwitz survivor, wrote If This Is a Man, a testimony about the camp where he was held",
+ "trailer": [
+  {
+   "text": "Primo Levi, a Jewish chemist from Turin who survived Auschwitz, wrote If This Is a Man, a book of testimony about the camp where he was held.",
+   "claims": [
+    "c1",
+    "c5",
+    "c13",
+    "c53"
+   ]
+  },
+  {
+   "text": "In the camp an Italian civilian worker brought him a piece of bread and the remainder of his ration every day for six months.",
+   "claims": [
+    "c27"
+   ]
+  },
+  {
+   "text": "Levi wrote that thanks to this man, Lorenzo, he did not forget that he himself was a man.",
+   "claims": [
+    "c32"
+   ]
+  },
+  {
+   "text": "One nightmare kept returning to him in Auschwitz: he tells his story, and the audience refuses to listen.",
+   "claims": [
+    "c45"
+   ]
+  },
+  {
+   "text": "After the war he wrote the book, and the Einaudi house and five other Italian publishers turned it down.",
+   "claims": [
+    "c49",
+    "c56",
+    "c-fix-8"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1"
+ ],
+ "glance": [
+  {
+   "label": "Born",
+   "value": "31 July 1919, Turin",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "Held at",
+   "value": "The Buna-Monowitz camp (Auschwitz III), from February 1944",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "label": "The book",
+   "value": "If This Is a Man, a prologue and 17 chapters",
+   "claims": [
+    "c82"
+   ]
+  },
+  {
+   "label": "Published",
+   "value": "October 1947, De Silva",
+   "claims": [
+    "c59",
+    "c-fix-9"
+   ]
+  },
+  {
+   "label": "In English",
+   "value": "1959, translated by Stuart Woolf",
+   "claims": [
+    "c65"
+   ]
+  },
+  {
+   "label": "Died",
+   "value": "11 April 1987",
+   "claims": [
+    "c80"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "A Jewish family in Turin",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Primo Levi was born on 31 July 1919 in Turin into a family of Jewish faith.",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His family belonged to a small, highly assimilated middle-class Jewish community.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "A Jewish culture, Levi said, was something he constructed for himself very late, after the war.",
+      "claims": [
+       "c3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1937 he enrolled in the University of Turin.",
+      "claims": [
+       "c4"
+      ]
+     },
+     {
+      "text": "In 1941 he completed his degree in chemistry with excellence.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "His diploma bore a stamp: 'of Jewish race'.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "The arrest",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "On 13 December 1943, when he was 24, Levi was arrested as part of an anti-fascist resistance movement.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "An informant had tipped off the Fascist militia.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "Levi was convinced that he would be shot as a partisan, and under questioning he admitted that he was Jewish.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He was moved to the Fossoli transit camp.",
+      "claims": [
+       "c10"
+      ]
+     },
+     {
+      "text": "The Germans took over control of the camp and deported all the prisoners to Auschwitz.",
+      "claims": [
+       "c11"
+      ]
+     },
+     {
+      "text": "A book that collects the testimonies of Levi and of Leonardo De Benedetti describes a convoy of 650 Jews, of both sexes and of every age.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "Prisoner 174517",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In February 1944 Levi was interned in the Buna-Monowitz camp, also known as Auschwitz III.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "He did forced labour there, at first general tasks for the construction of plants meant to produce synthetic rubber.",
+      "claims": [
+       "c-fix-1",
+       "c-fix-2"
+      ]
+     },
+     {
+      "text": "He kept his tattoo, 174517, his whole life as a reminder of Auschwitz.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "'Here there is no why', a guard told him in German.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "The book has a prisoner named Steinlauf, who insists on maintaining personal hygiene.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "According to an encyclopedia entry on the book, Steinlauf told Levi that each person at Auschwitz had a moral obligation to remain alive.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In the camp Levi was given a chemistry exam, and he passed.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "The exam was in German, and after it he was employed in a chemistry laboratory.",
+      "claims": [
+       "c20"
+      ]
+     },
+     {
+      "text": "'I was saved by my trade', he later said.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In Auschwitz Levi recited Dante's poetry from memory to another prisoner.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "'Who knows how or why it comes into my mind', he wrote of it in the book.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m2"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Lorenzo's bread",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Lorenzo Perrone was born in 1904 in Fossano, in the Italian province of Cuneo.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "He belonged to a group of skilled bricklayers who were civilian workers.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "For half a year Perrone brought Levi food every day.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "'An Italian civilian worker brought me a piece of bread and the remainder of his ration every day for six months', Levi wrote.",
+      "claims": [
+       "c27"
+      ]
+     },
+     {
+      "text": "According to the organisation Gariwo, Perrone supplied extra litres of soup every day to Levi and to his friend Alberto Dalla Volta.",
+      "claims": [
+       "c28"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "He also gave Levi a multi-patched vest to wear under his prisoner's uniform.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "He agreed to send postcards to a non-Jewish friend of Levi's.",
+      "claims": [
+       "c30",
+       "c-fix-6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "'I believe that it was really due to Lorenzo that I am alive today', Levi wrote.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "He also wrote: 'Thanks to Lorenzo, I managed not to forget that I myself was a man.'",
+      "claims": [
+       "c32"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "The sick who stayed",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Around the time of the camp's evacuation Levi became ill with scarlet fever and was admitted to the camp's hospital.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "After the SS left, Levi and two others, Charles and Arthur, cared for the sick in their hospital ward.",
+      "claims": [
+       "c34"
+      ]
+     },
+     {
+      "text": "Levi told the writer Philip Roth that he and his two French companions were consciously and happily willing to work at last for a just and human goal.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "On 27 January 1945 the Soviet forces arrived at the camp.",
+      "claims": [
+       "c36"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "As for who survived, Levi told Roth, apart from arriving in good health and knowing German, luck dominated.",
+      "claims": [
+       "c37"
+      ]
+     },
+     {
+      "text": "In his testimony he estimated that no more than 2 percent of the Italians in the Monowitz camp were able to return home.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "A report on Monowitz",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The Soviets asked Levi to write a report on what he had endured at Buna-Monowitz.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "He wrote it with the doctor Leonardo De Benedetti, on the hygienic and medical organisation of the camp.",
+      "claims": [
+       "c39",
+       "c40"
+      ]
+     },
+     {
+      "text": "The report was published in 1946 in the scientific journal Minerva Medica.",
+      "claims": [
+       "c41"
+      ]
+     },
+     {
+      "text": "Several of the episodes in it reappeared, worked over, in If This Is a Man.",
+      "claims": [
+       "c42"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Levi returned to his family home in Turin in October 1945.",
+      "claims": [
+       "c43"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "At night, in the lab, on the train",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "While still in the camp Levi committed himself to communicating the nature of the experience.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "In Auschwitz he had a recurring nightmare: he tells his story to an audience that refuses to listen.",
+      "claims": [
+       "c45"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1946 he began working at a paint factory near Turin.",
+      "claims": [
+       "c-fix-3",
+       "c-fix-4"
+      ]
+     },
+     {
+      "text": "It seemed to him, he said, that he had the book ready in his head.",
+      "claims": [
+       "c47"
+      ]
+     },
+     {
+      "text": "He wrote at night, in the lab and on the train.",
+      "claims": [
+       "c48"
+      ]
+     },
+     {
+      "text": "By late 1946 he had finished.",
+      "claims": [
+       "c49"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Levi told Roth that he wrote the book struggling to explain to others, and to himself.",
+      "claims": [
+       "c50"
+      ]
+     },
+     {
+      "text": "His model was the 'weekly report' commonly used in factories.",
+      "claims": [
+       "c51"
+      ]
+     },
+     {
+      "text": "Such a report, he explained, must be precise, concise and written in a language that everybody in the industrial hierarchy understands.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "He deliberately assumed the calm and sober language of the witness.",
+      "claims": [
+       "c53"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m1"
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Six Italian publishers said no",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Levi sent ten chapters to his cousin Anna Foa in Cambridge, Massachusetts.",
+      "claims": [
+       "c54"
+      ]
+     },
+     {
+      "text": "The American editor who turned the book down cited an alleged lack of interest in the Nazi concentration camps.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "In Italy it was turned down by the prestigious Einaudi house and by five other publishers.",
+      "claims": [
+       "c56",
+       "c-fix-8"
+      ]
+     },
+     {
+      "text": "According to Tony Judt, the reader who rejected the book out of hand for Einaudi was Natalia Ginzburg.",
+      "claims": [
+       "c57"
+      ]
+     },
+     {
+      "text": "According to an encyclopedia entry on Levi, the house's editors judged that the times were not yet ripe for a Holocaust memoir.",
+      "claims": [
+       "c58"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In October 1947 the book appeared at De Silva, a small publishing house directed by Franco Antonicelli.",
+      "claims": [
+       "c59",
+       "c-fix-9"
+      ]
+     },
+     {
+      "text": "According to Judt, just 2,500 copies were published.",
+      "claims": [
+       "c60"
+      ]
+     },
+     {
+      "text": "According to an encyclopedia entry by Risa Sodi, five Italian newspapers gave it favourable reviews.",
+      "claims": [
+       "c61"
+      ]
+     },
+     {
+      "text": "A blog article of the Dublin Review of Books describes the reviews as respectful but unenthusiastic, and says it sold just 1,500 copies, mostly in Levi's home city.",
+      "claims": [
+       "c62",
+       "c-fix-7"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "The readers decided",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1958 Einaudi, which had rejected the book, republished it.",
+      "claims": [
+       "c63",
+       "c64"
+      ]
+     },
+     {
+      "text": "In 1959 Stuart Woolf's English translation was published in Britain.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "Levi assisted Woolf and checked the translation weekly.",
+      "claims": [
+       "c66"
+      ]
+     },
+     {
+      "text": "The publisher Collier changed the English title to Survival in Auschwitz: The Nazi Assault on Humanity.",
+      "claims": [
+       "c67"
+      ]
+     },
+     {
+      "text": "In 1973 Einaudi issued an edition with a presentation and notes by Levi himself.",
+      "claims": [
+       "c68"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The writer Marco Belpoliti wrote that it was the readers who decreed the slow but inexorable success of the book.",
+      "claims": [
+       "c69"
+      ]
+     },
+     {
+      "text": "A reference guide to Holocaust literature describes Levi's writing as lucid, precise and astonishingly free of rhetorical heightening.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "According to the same guide, the book is generally understood to be a supreme achievement intellectually, morally and stylistically.",
+      "claims": [
+       "c71"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "Lisa Lorenza",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1948 Levi joined a paint business named SIVA.",
+      "claims": [
+       "c72"
+      ]
+     },
+     {
+      "text": "That year he named his eldest daughter Lisa Lorenza, in tribute to his bricklayer friend.",
+      "claims": [
+       "c73"
+      ]
+     },
+     {
+      "text": "His son, Renzo, was named after Lorenzo too.",
+      "claims": [
+       "c74"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the publisher Polity, Levi wrote a deposition for the trial of Adolf Eichmann.",
+      "claims": [
+       "c75"
+      ]
+     },
+     {
+      "text": "The Truce, about his way home, was written 14 years after If This Is a Man.",
+      "claims": [
+       "c76"
+      ]
+     },
+     {
+      "text": "The Truce won the Campiello literary award.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "In The Periodic Table each story is named after a chemical element.",
+      "claims": [
+       "c78"
+      ]
+     },
+     {
+      "text": "His last book, The Drowned and the Saved, was published in 1986.",
+      "claims": [
+       "c79"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Primo Levi died on 11 April 1987.",
+      "claims": [
+       "c80"
+      ]
+     },
+     {
+      "text": "In 1998 Yad Vashem recognised Lorenzo Perrone as Righteous Among the Nations.",
+      "claims": [
+       "c81"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m3"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "How many copies were printed in the first edition?",
+   "versions": [
+    {
+     "says": "According to Tony Judt, 2,500 copies.",
+     "claims": [
+      "c60"
+     ]
+    },
+    {
+     "says": "According to the Davidson Institute, 2,000 copies.",
+     "claims": [
+      "c83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "How many copies of the first edition were sold?",
+   "versions": [
+    {
+     "says": "According to Risa Sodi, 1,400 of the 2,500 printed.",
+     "claims": [
+      "c84"
+     ]
+    },
+    {
+     "says": "According to the Dublin Review of Books, just 1,500 copies.",
+     "claims": [
+      "c62"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "When in 1998 was Lorenzo Perrone recognised as Righteous Among the Nations?",
+   "versions": [
+    {
+     "says": "According to Yad Vashem, on 7 June 1998.",
+     "claims": [
+      "c81"
+     ]
+    },
+    {
+     "says": "According to the organisation Gariwo, on 29 July 1998.",
+     "claims": [
+      "c85"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "Where was the paint factory where Levi worked in 1946?",
+   "versions": [
+    {
+     "says": "According to ChemistryViews and Risa Sodi, near Turin.",
+     "claims": [
+      "c-fix-3",
+      "c-fix-4"
+     ]
+    },
+    {
+     "says": "According to the Davidson Institute, near Milan.",
+     "claims": [
+      "c46"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d5",
+   "question": "Who rejected the book at the Einaudi publishing house?",
+   "versions": [
+    {
+     "says": "According to Tony Judt, Natalia Ginzburg.",
+     "claims": [
+      "c57"
+     ]
+    },
+    {
+     "says": "According to a research project of the Politecnico di Milano, Cesare Pavese, in 1947.",
+     "claims": [
+      "c-fix-5"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "We did not find how many copies of the book have been sold to date. The figures we found are for the first edition only.",
+   "claims": [
+    "c84",
+    "c62"
+   ]
+  },
+  {
+   "text": "We did not find into how many languages the book has been translated, beyond the English translation described here.",
+   "claims": [
+    "c65"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "פרימו לוי נולד ב-31 ביולי 1919 בטורינו למשפחה בת הדת היהודית.",
+   "source": "src1",
+   "quote": "Born on 31 July 1919 in Turin into a family of Jewish faith",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "משפחתו הייתה חלק מקהילה יהודית קטנה, מתבוללת מאוד, של המעמד הבינוני.",
+   "source": "src2",
+   "quote": "His family was part of a small, highly assimilated middle-class Jewish community",
+   "locator": "Early life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "לוי סיפר שבנה לעצמו תרבות יהודית מאוחר מאוד, אחרי המלחמה.",
+   "source": "src3",
+   "quote": "I constructed a Jewish culture for myself, but very late, after the war.",
+   "locator": "interview, Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "לוי נרשם לאוניברסיטת טורינו ב-1937.",
+   "source": "src2",
+   "quote": "He enrolled in the University of Turin in 1937, at the age of seventeen.",
+   "locator": "Education",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "לוי השלים תואר בכימיה בהצטיינות ב-1941.",
+   "source": "src4",
+   "quote": "In 1941, Levi completed his degree in chemistry with excellence",
+   "locator": "studies",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "על הדיפלומה של לוי הוטבעה חותמת \"מגזע יהודי\".",
+   "source": "src4",
+   "quote": "his diploma bore an 'of Jewish race' stamp",
+   "locator": "studies",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "לוי נעצר בגיל 24 כחלק מתנועת התנגדות אנטי-פשיסטית.",
+   "source": "src5",
+   "quote": "On December 13 1943, when he was 24, Levi was arrested as part of an anti-fascist resistance movement.",
+   "locator": "life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "מלשין מסר מידע למיליציה הפשיסטית בדצמבר 1943, והקבוצה נעצרה.",
+   "source": "src4",
+   "quote": "An informant tipped off the Fascist militia in December 1943 and they were arrested and held in custody.",
+   "locator": "arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "לוי הודה בחקירה שהוא יהודי, משום שהיה משוכנע שיירו בו כפרטיזן.",
+   "source": "src2",
+   "quote": "Convinced that he would be shot as a partisan, Levi admitted under questioning that he was Jewish.",
+   "locator": "Arrest",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "לוי נתפס ב-13 בדצמבר 1943 והועבר למחנה המעבר פוסולי.",
+   "source": "src1",
+   "quote": "On 13 December 1943 he was captured and subsequently moved to the Fossoli transit camp where his odyssey started.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הגרמנים קיבלו את השליטה במחנה ושילחו את כל האסירים לאושוויץ.",
+   "source": "src1",
+   "quote": "German took over control of the camp and deported all prisoners into Auschwitz.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "ספר העדויות מתאר משלוח של 650 יהודים בני שני המינים ובכל הגילים.",
+   "source": "src6",
+   "quote": "con un convoglio di 650 Ebrei di ambo i sessi e di ogni età",
+   "locator": "testimony on the Fossoli convoy",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "לוי נכלא בפברואר 1944 במחנה בונה-מונוביץ, אושוויץ 3.",
+   "source": "src7",
+   "quote": "Il est interné en février 1944 dans le Lager de Buna-Monowitz (Auschwitz III).",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "לוי השאיר את הקעקוע 174517 כל חייו כתזכורת לאושוויץ.",
+   "source": "src9",
+   "quote": "would keep his tattoo, 174517, his whole life, as a reminder of Auschwitz",
+   "locator": "events",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "שומר אמר ללוי בגרמנית \"כאן אין למה\".",
+   "source": "src10",
+   "quote": "Hier ist kein warum",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "בספר האסיר שטיינלאוף מקפיד על היגיינה אישית.",
+   "source": "src9",
+   "quote": "maintaining personal hygiene",
+   "locator": "events in the book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "לפי ערך אנציקלופדי, שטיינלאוף אמר שלכל אדם באושוויץ חובה מוסרית להישאר בחיים.",
+   "source": "src11",
+   "quote": "each person at Auschwitz had a moral obligation to remain alive",
+   "locator": "summary",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "לוי נבחן בכימיה במחנה ועבר את הבחינה.",
+   "source": "src9",
+   "quote": "given a chemistry exam, which he passed",
+   "locator": "events",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "לוי הועסק במעבדה כימית אחרי שעבר בחינה בכימיה בגרמנית.",
+   "source": "src12",
+   "quote": "employed in a chemistry laboratory after passing a chemistry exam in German",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "לוי אמר שניצל בזכות מקצועו.",
+   "source": "src3",
+   "quote": "I was saved by my trade.",
+   "locator": "interview, Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "לוי נזכר בשירת דנטה ודקלם אותה לאסיר אחר.",
+   "source": "src5",
+   "quote": "whose poetry he recalled and recited to another prisoner",
+   "locator": "readings",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "לוי כתב בספר שאינו יודע איך ולמה עולה השיר בדעתו.",
+   "source": "src9",
+   "quote": "Who knows how or why it comes into my mind",
+   "locator": "Canto of Ulysses",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "לורנצו פרונה נולד ב-1904 בפוסאנו שבמחוז קונאו.",
+   "source": "src13",
+   "quote": "Lorenzo Perrone, born in 1904, in Fossano, in Cuneo province.",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "פרונה השתייך לקבוצת בנאים מיומנים שהיו עובדים אזרחיים.",
+   "source": "src13",
+   "quote": "belonged to a group of skilled bricklayers who were civilian workers",
+   "locator": "opening",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "פרונה הביא ללוי אוכל בכל יום במשך חצי שנה.",
+   "source": "src13",
+   "quote": "From that day on, Perrone brought Levi food every day for half a year.",
+   "locator": "story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "לוי כתב שפועל אזרחי איטלקי הביא לו לחם ואת שארית מנתו בכל יום במשך שישה חודשים.",
+   "source": "src13",
+   "quote": "An Italian civilian worker brought me a piece of bread and the remainder of his ration every day for six months.",
+   "locator": "Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "לפי גאריוו, פרונה סיפק מרק נוסף ללוי ולאלברטו דלה וולטה בכל יום במשך שישה חודשים.",
+   "source": "src14",
+   "quote": "supplied extra litres of soup to Primo Levi and his friend Alberto Dalla Volta every day for six months",
+   "locator": "story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "פרונה נתן ללוי אפודה מרובת טלאים ללבוש מתחת למדי האסיר.",
+   "source": "src13",
+   "quote": "Perrone also gave Levi a multi-patched vest to wear under his prisoner's uniform.",
+   "locator": "story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "פרונה הסכים לשלוח גלויות לידידה לא יהודייה של לוי.",
+   "source": "src13",
+   "quote": "He also agreed to send postcards to a non-Jewish friend of Levi's",
+   "locator": "story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "לוי כתב שהוא מאמין שבזכות לורנצו הוא חי.",
+   "source": "src13",
+   "quote": "I believe that it was really due to Lorenzo that I am alive today.",
+   "locator": "Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "לוי כתב שבזכות לורנצו לא שכח שהוא עצמו אדם.",
+   "source": "src9",
+   "quote": "Thanks to Lorenzo, I managed not to forget that I myself was a man.",
+   "locator": "Levi's words in the book",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "לוי חלה בסקרלטינה ואושפז בבית החולים של המחנה.",
+   "source": "src4",
+   "quote": "Levi became ill with scarlet fever and was admitted to the camp's hospital, Ka-Be.",
+   "locator": "evacuation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "לוי, שארל וארתור טיפלו בחולים שבחדרם בבית החולים.",
+   "source": "src9",
+   "quote": "care for the sick in their hospital ward",
+   "locator": "last ten days",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "לוי סיפר שהוא וחבריו רצו לעבוד סוף סוף למען מטרה צודקת ואנושית.",
+   "source": "src15",
+   "quote": "were consciously and happily willing to work at last for a just and human goal",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "הכוחות הסובייטיים הגיעו למחנה ב-27 בינואר 1945.",
+   "source": "src4",
+   "quote": "the Soviet forces would finally arrive at the camp on January 27, the official liberation day",
+   "locator": "liberation",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "לוי אמר שמלבד בריאות וידיעת גרמנית, המזל שלט בהישרדות.",
+   "source": "src15",
+   "quote": "Barring this, luck dominated.",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "לוי העיד שלא יותר מ-2 אחוזים מהאיטלקים במחנה מונוביץ הצליחו לשוב לארצם.",
+   "source": "src6",
+   "quote": "non piú del 2% degli italiani del campo di Monowitz (Auschwitz) ha potuto fare ritorno in patria.",
+   "locator": "deposition",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "הסובייטים ביקשו מלוי לכתוב דוח על מה שעבר בבונה-מונוביץ.",
+   "source": "src16",
+   "quote": "Levi was asked by the Soviets to write a report on what he had endured at Buna-Monowitz",
+   "locator": "review",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "הדוח עסק בארגון ההיגייני והרפואי של מחנה הריכוז ליהודים מונוביץ.",
+   "source": "src6",
+   "quote": "Rapporto sulla organizzazione igienico-sanitaria del Campo di concentramento per Ebrei di Monowitz",
+   "locator": "title of the report",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "הדוח פורסם ב-1946 בכתב העת המדעי \"מינרווה מדיקה\".",
+   "source": "src6",
+   "quote": "La relazione, pubblicata nel 1946 sulla rivista scientifica «Minerva Medica»",
+   "locator": "introduction",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "כמה אפיזודות מן הדוח חוזרות, בעיבוד, ב\"הזהו אדם\".",
+   "source": "src16",
+   "quote": "Several of the episodes related here reappear, suitably worked over, in If This is a Man",
+   "locator": "review",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "לוי חזר לבית משפחתו בטורינו באוקטובר 1945.",
+   "source": "src4",
+   "quote": "Finally, in October 1945, Levi returned to his family home in Turin",
+   "locator": "journey home",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "לוי התחייב עוד במחנה למסור את טיבה של החוויה.",
+   "source": "src17",
+   "quote": "committed himself while still in the Lager to communicating the nature of the experience",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "בסיוט החוזר של לוי באושוויץ הקהל סירב להקשיב לסיפורו.",
+   "source": "src18",
+   "quote": "to an audience that refused to listen",
+   "locator": "review of Anissimov's biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "לפי מכון דוידסון, לוי החל לעבוד בתחילת 1946 ככימאי ייצור במפעל צבע ליד מילאנו.",
+   "source": "src4",
+   "quote": "In early 1946, he began working as a production chemist at a Du Pont Company paint factory near Milan.",
+   "locator": "after the war",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "ללוי נדמה היה שהספר מוכן בראשו.",
+   "source": "src10",
+   "quote": "It seemed to me that I had this book ready in my head",
+   "locator": "essay, Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "לוי כתב בלילה, במעבדה וברכבת.",
+   "source": "src9",
+   "quote": "night, in the lab, on the train",
+   "locator": "how the book was written",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "לוי סיים את הספר עד סוף 1946.",
+   "source": "src19",
+   "quote": "which Levi finished by late 1946",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "לוי סיפר שכתב את הספר מתוך מאבק להסביר לאחרים ולעצמו.",
+   "source": "src15",
+   "quote": "I wrote If This is a Man struggling to explain to others, and to myself",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "לוי הזכיר כדגם את \"הדוח השבועי\" הנהוג במפעלים.",
+   "source": "src15",
+   "quote": "the 'weekly report' commonly used in factories",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "לפי לוי, דוח כזה חייב להיות מדויק, תמציתי ומובן לכל ההיררכיה התעשייתית.",
+   "source": "src15",
+   "quote": "must be precise, concise, and written in a language comprehensible to everybody in the industrial hierarchy",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "לוי בחר במכוון בשפה הרגועה והמפוכחת של העד.",
+   "source": "src10",
+   "quote": "deliberately assumed the calm and sober language of the witness",
+   "locator": "essay, Levi's words",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "לוי שלח עשרה פרקים לבת דודתו אנה פואה בקיימברידג', מסצ'וסטס.",
+   "source": "src20",
+   "quote": "Levi sent ten chapters to his cousin Anna Foa in Cambridge, Massachussets.",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "הנימוק לדחייה בארצות הברית היה חוסר עניין לכאורה במחנות הריכוז הנאציים.",
+   "source": "src20",
+   "quote": "the alleged lack of interest for the Nazi concentration camps",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "הספר נדחה בידי איינאודי וחמישה מוציאים לאור איטלקים נוספים.",
+   "source": "src19",
+   "quote": "turned down by the prestigious Einaudi house and by five other Italian publishers",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "לפי טוני ג'אדט, נטליה גינצבורג דחתה את הספר על הסף.",
+   "source": "src21",
+   "quote": "it was rejected out of hand by the publisher's (anonymous) reader, Natalia Ginzburg",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "לפי Encyclopedia.com, עורכי איינאודי סברו שהזמן לא בשל לספר זיכרונות על השואה.",
+   "source": "src2",
+   "quote": "its editors rejected it, judging that the times were not yet ripe for a Holocaust memoir",
+   "locator": "publication",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "הספר יצא באוקטובר בהוצאת דה סילבה הקטנה, בניהול פרנקו אנטוניצ'לי.",
+   "source": "src20",
+   "quote": "appeared in volume in October for a small publishing house directed by Franco Antonicelli (De Silva)",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "לפי ג'אדט, הספר יצא ב-2,500 עותקים בלבד בהוצאה קטנה.",
+   "source": "src21",
+   "quote": "Levi's book was published in just 2,500 copies by a small press.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "הספר זכה לביקורות אוהדות בחמישה עיתונים איטלקיים.",
+   "source": "src9",
+   "quote": "received favorable reviews in five Italian newspapers",
+   "locator": "publication",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "לפי דבלין רוויו אוף בוקס, נמכרו 1,500 עותקים בלבד, רובם בעירו של המחבר.",
+   "source": "src19",
+   "quote": "sold just 1,500 copies, mostly in the author's home city",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "ב-1958 הוציאה איינאודי את הספר מחדש.",
+   "source": "src21",
+   "quote": "In 1958 the prestigious Turin publishing house Einaudi republished his book.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "צ'זרה פבזה מאיינאודי כתב שהספר הוגש להוצאה ונדחה.",
+   "source": "src22",
+   "quote": "had been previously submitted to us and rejected",
+   "locator": "Pavese's letter as quoted",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "תרגומו של סטיוארט וולף יצא בבריטניה ב-1959 בשם If This Is a Man.",
+   "source": "src21",
+   "quote": "Stuart Woolf's translation of Se questo è un uomo was published in Britain in 1959 as If This Is a Man.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "לוי סייע בתרגום ובדק את התוצאות מדי שבוע.",
+   "source": "src20",
+   "quote": "undertook the translation assisted by the author himself, who checked the results of the work weekly",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "הוצאת קולייר שינתה את שם הספר באנגלית ל\"הישרדות באושוויץ: המתקפה הנאצית על האנושיות\".",
+   "source": "src20",
+   "quote": "Collier changed the title in Survival in Auschwitz: The Nazi Assault on Humanity.",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "ב-1973 יצאה באיינאודי מהדורה עם הקדמה והערות של המחבר.",
+   "source": "src23",
+   "quote": "Se questo è un uomo, presentazione e note a cura dell'autore (Einaudi, 1973)",
+   "locator": "bibliography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "לפי מרקו בלפוליטי, הקוראים הכריעו את הצלחתו האיטית אך הבלתי נעצרת של הספר.",
+   "source": "src22",
+   "quote": "It was in fact his readers who decreed the slow but inexorable success of the book.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "מדריך עיון מתאר את כתיבתו של לוי כצלולה, מדויקת וחופשייה במפתיע מהגבהה רטורית.",
+   "source": "src17",
+   "quote": "His writing is lucid, precise, and astonishingly free of rhetorical heightening.",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "לפי מדריך העיון, הספר נחשב בדרך כלל להישג עליון אינטלקטואלי, מוסרי וסגנוני.",
+   "source": "src17",
+   "quote": "generally understood to be a supreme achievement intellectually, morally, and stylistically",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "ב-1948 הצטרף לוי לחברת הצבע סיווה.",
+   "source": "src8",
+   "quote": "In 1948, Levi joined a paint business named SIVA.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "ב-1948 קרא לוי לבתו הבכורה ליזה לורנצה לכבוד חברו הבנאי.",
+   "source": "src14",
+   "quote": "In 1948, Primo Levi named his eldest daughter Lisa Lorenza, to pay tribute to his bricklayer friend.",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "בתו של לוי, ליזה לורנצה, ובנו רנצו נקראו על שם לורנצו.",
+   "source": "src5",
+   "quote": "Levi honoured his memory by naming his daughter, Lisa Lorenza, and son, Renzo, after him.",
+   "locator": "life",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "לוי כתב עדות למשפט אייכמן.",
+   "source": "src24",
+   "quote": "the deposition written for Eichmann's trial",
+   "locator": "publisher's description",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "\"ההפוגה\" נכתב 14 שנה אחרי \"הזהו אדם\".",
+   "source": "src15",
+   "quote": "was written 14 years after If This is a Man",
+   "locator": "Levi's words to Philip Roth",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "\"ההפוגה\" זכה בפרס הספרותי קמפיילו.",
+   "source": "src2",
+   "quote": "which won the Campiello literary award",
+   "locator": "The Truce",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "כל סיפור ב\"הטבלה המחזורית\" נקרא על שם יסוד כימי.",
+   "source": "src8",
+   "quote": "Each story is named after a chemical element.",
+   "locator": "The Periodic Table",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "ספרו האחרון של לוי, \"השוקעים והניצולים\", יצא ב-1986.",
+   "source": "src21",
+   "quote": "His last book, I sommersi e i salvati (The Drowned and the Saved), was published in 1986.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "פרימו לוי נפטר ב-11 באפריל 1987.",
+   "source": "src25",
+   "quote": "Primo Levi (July 31, 1919–April 11, 1987)",
+   "locator": "bibliography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "לפי יד ושם, לורנצו פרונה הוכר כחסיד אומות העולם ב-7 ביוני 1998.",
+   "source": "src13",
+   "quote": "On June 7, 1998, Yad Vashem recognized Lorenzo Perrone as Righteous Among the Nations.",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "הספר בנוי מפרולוג ומ-17 פרקים.",
+   "source": "src17",
+   "quote": "The book is composed of a prologue plus 17 chapters.",
+   "locator": "entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "לפי מכון דוידסון, הודפסו 2,000 עותקים.",
+   "source": "src4",
+   "quote": "Eventually, Levi found a small publishing house, Antonicelli, which was willing to print 2,000 copies of the book.",
+   "locator": "writing",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "לפי ריסה סודי, הודפסו 2,500 עותקים ונמכרו 1,400.",
+   "source": "src9",
+   "quote": "printed 2,500 copies of the memoir and sold 1,400",
+   "locator": "publication",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "לפי גאריוו, פרונה קיבל את ההכרה מיד ושם ב-29 ביולי 1998.",
+   "source": "src14",
+   "quote": "he was awarded this prestigious recognition by Yad Vashem on 29th July 1998",
+   "locator": "end",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לוי עבד תחילה בעבודות כלליות בהקמת מפעלים כימיים שנועדו לייצר גומי סינתטי.",
+   "source": "src12",
+   "quote": "he first performed some general tasks for the construction of chemical plants dedicated to producing synthetic rubber",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "האסירים במחנה היו עובדי כפייה של חברות גרמניות.",
+   "source": "src5",
+   "quote": "Prisoners were slave labour for German companies",
+   "locator": "life in the camp",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ב-1946 החל לוי לעבוד בדוקו, מפעל צבע ליד טורינו.",
+   "source": "src8",
+   "quote": "In 1946 he started work at DUCO, a paint factory near Turin.",
+   "locator": "biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "לפי ריסה סודי, לוי מצא עבודה מחוץ לטורינו, במפעל הצבע דוקו-מונטקטיני.",
+   "source": "src9",
+   "quote": "found work outside Turin in the Duco-Montecatini paint factory and began his memoir.",
+   "locator": "how the book was written",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "לפי פרויקט של הפוליטכניון של מילאנו, צ'זרה פבזה דחה את הספר עבור איינאודי ב-1947.",
+   "source": "src20",
+   "quote": "In 1947, similar reasons convinced Cesare Pavese to reject the book for the publishing house Einaudi.",
+   "locator": "atlas entry",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "ביאנקה גוידטי סרה הייתה ידידה לא יהודייה של לוי, ודרכה הגיעו ידיעות למשפחתו.",
+   "source": "src14",
+   "quote": "managing to get news to Levi's family in Italy through his non-Jewish friend Bianca Guidetti Serra",
+   "locator": "story",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "לפי מאמר בבלוג של דבלין רוויו אוף בוקס, הביקורות על הספר היו מכבדות אך לא נלהבות.",
+   "source": "src19",
+   "quote": "It received respectful but unenthusiastic reviews",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-8",
+   "text": "חמישה מוציאים לאור נוספים דחו את הספר.",
+   "source": "src-fix-1",
+   "quote": "It was also rejected by five other publishers.",
+   "locator": "essay",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-9",
+   "text": "הספר יצא לאור במקור באיטלקית ב-1947.",
+   "source": "src5",
+   "quote": "It appeared in the author's original Italian as Se questo è un uomo in 1947.",
+   "locator": "the book",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "Gariwo, the Gardens of the Righteous, Primo Levi",
+   "url": "https://en.gariwo.net/righteous/holocaust/primo-levi-12790.html",
+   "kind": "other"
+  },
+  {
+   "id": "src2",
+   "label": "Encyclopedia.com (Gale), Primo Levi",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/italian-literature-biographies/primo-levi",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src3",
+   "label": "Literary Review, Germaine Greer Talks to Primo Levi",
+   "url": "https://literaryreview.co.uk/germaine-greer-talks-to-primo-levi",
+   "kind": "news",
+   "date": "1985-11"
+  },
+  {
+   "id": "src4",
+   "label": "Davidson Institute, Weizmann Institute of Science, The Chemist Who Arose from the Ashes",
+   "url": "https://davidson.org.il/read-experience/en/sciencehistory-en/chemist-who-arose-ashes/",
+   "kind": "academic",
+   "date": "2018-04-11"
+  },
+  {
+   "id": "src5",
+   "label": "Mail & Guardian, Primo Levi's legacy 70 years on",
+   "url": "https://mg.co.za/article/2017-07-04-primo-levis-legacy-70-years-on",
+   "kind": "news",
+   "date": "2017-07-04"
+  },
+  {
+   "id": "src6",
+   "label": "University of Turin and Einaudi, Così fu Auschwitz, testimonies 1945 to 1986",
+   "url": "https://iris.unito.it/retrieve/e27ce427-5dd7-2581-e053-d805fe0acbaa/20141211%2c%20Cosi%20fu%20Auschwitz%2c%20DEF.pdf",
+   "kind": "academic",
+   "date": "2015"
+  },
+  {
+   "id": "src7",
+   "label": "Encyclopaedia Universalis, Levi Primo (1919-1987)",
+   "url": "https://www.universalis.fr/encyclopedie/primo-levi/",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src8",
+   "label": "ChemistryViews, Primo Levi",
+   "url": "https://www.chemistryviews.org/?p=40264",
+   "kind": "news"
+  },
+  {
+   "id": "src9",
+   "label": "Encyclopedia.com, Risa Sodi, Survival in Auschwitz",
+   "url": "https://encyclopedia.com/arts/culture-magazines/survival-auscbwitz",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src10",
+   "label": "Claremont Review of Books, Benjamin Balint, Here There Is No Why",
+   "url": "https://claremontreviewofbooks.com/?p=9675",
+   "kind": "news",
+   "date": "2016"
+  },
+  {
+   "id": "src11",
+   "label": "EBSCO Research Starters, If This Is a Man by Primo Levi",
+   "url": "https://ebsco.com/research-starters/history/if-man-primo-levi",
+   "kind": "encyclopedia",
+   "date": "2022"
+  },
+  {
+   "id": "src12",
+   "label": "Italian Chemical Society, Primo Levi Award, Primo Levi",
+   "url": "https://primoleviaward.chim.it/primo-levi/",
+   "kind": "official"
+  },
+  {
+   "id": "src13",
+   "label": "Yad Vashem, Lorenzo Perrone",
+   "url": "https://www.yadvashem.org/yv/en/exhibitions/righteous-auschwitz/perrone.asp",
+   "kind": "museum"
+  },
+  {
+   "id": "src14",
+   "label": "Gariwo, the Gardens of the Righteous, Lorenzo Perrone",
+   "url": "https://en.gariwo.net/righteous/holocaust/lorenzo-perrone-7579.html",
+   "kind": "other"
+  },
+  {
+   "id": "src15",
+   "label": "London Review of Books, Philip Roth talks to the Italian writer Primo Levi",
+   "url": "https://www.lrb.co.uk/v08/n18/philip-roth/philip-roth-talks-to-the-italian-writer-primo-levi-about-his-life-and-times",
+   "kind": "news",
+   "date": "1986-10-23"
+  },
+  {
+   "id": "src16",
+   "label": "Democratiya, issue 10, Jonathan Derbyshire, review of Auschwitz Report (file hosted by Dissent Magazine)",
+   "url": "https://www.dissentmagazine.org/wp-content/files_mf/1389735483d10Derbyshire.pdf",
+   "kind": "news",
+   "date": "2007"
+  },
+  {
+   "id": "src17",
+   "label": "Reference Guide to Holocaust Literature, Ralph G. Williams, Survival in Auschwitz",
+   "url": "https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/survival-auschwitz-se-questo-e-un-uomo",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src18",
+   "label": "Literary Review, Brian Phillips, Terror of Not Being Heard",
+   "url": "https://literaryreview.co.uk/terror-of-not-being-heard",
+   "kind": "news",
+   "date": "1998-08"
+  },
+  {
+   "id": "src19",
+   "label": "Dublin Review of Books, blog article, Enda O'Doherty, Who do you think you are?",
+   "url": "https://drb.ie/?p=3255",
+   "kind": "blog",
+   "date": "2020-11-02"
+  },
+  {
+   "id": "src20",
+   "label": "Politecnico di Milano, Transatlantic Transfers, If This Is a Man",
+   "url": "https://transatlantictransfers.polimi.it/en/atlas/339/if-this-is-a-man/",
+   "kind": "academic"
+  },
+  {
+   "id": "src21",
+   "label": "The New York Review of Books, Tony Judt, The Courage of the Elementary",
+   "url": "https://www.nybooks.com/articles/1999/05/20/the-courage-of-the-elementary/",
+   "kind": "news",
+   "date": "1999-05-20"
+  },
+  {
+   "id": "src22",
+   "label": "Literary Hub, How (And Why) Primo Levi's Work Was Once Rejected",
+   "url": "https://lithub.com/how-and-why-primo-levis-work-was-once-rejected/",
+   "kind": "news",
+   "date": "2022-05-26"
+  },
+  {
+   "id": "src23",
+   "label": "Fondazione Luigi Einaudi, Primo Levi in the Foundation's library",
+   "url": "https://fondazioneeinaudi.it/uploads/9e6999cd-a363-163a-a6d5-518faef78e46/Primo_Levi_alla_Fondazione_Einaudi.pdf",
+   "kind": "archive"
+  },
+  {
+   "id": "src24",
+   "label": "Company page, Wiley and Polity, Auschwitz Testimonies: 1945-1986",
+   "url": "https://wiley-vch.de/en/areas-interest/humanities-social-sciences/auschwitz-testimonies-978-1-5095-1336-9",
+   "kind": "company",
+   "date": "2017-10"
+  },
+  {
+   "id": "src25",
+   "label": "Gale, Encyclopedia.com, Levi, Primo",
+   "url": "https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/levi-primo",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "The New York Review of Books, Tim Parks, The Mystery of Primo Levi",
+   "url": "https://www.nybooks.com/?p=42680",
+   "kind": "news",
+   "date": "2015-11-05"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=cZMq-cSTMRE",
+   "youtube_id": "cZMq-cSTMRE",
+   "source_page": "https://www.youtube.com/watch?v=cZMq-cSTMRE",
+   "source_name": "Wissenschaftskolleg zu Berlin - Institute for Advanced Study",
+   "credit": "Wissenschaftskolleg zu Berlin - Institute for Advanced Study",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video from the Wissenschaftskolleg zu Berlin, an institute for advanced study: Luca Giuliani on Primo Levi and Dante. Its title is \"Ulysses in Auschwitz\".",
+   "illustrates": [
+    "s7"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ylCya-ksKdA",
+   "youtube_id": "ylCya-ksKdA",
+   "source_page": "https://www.youtube.com/watch?v=ylCya-ksKdA",
+   "source_name": "World Jewish Congress",
+   "credit": "World Jewish Congress",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A World Jewish Congress video about the testimony of Primo Levi.",
+   "illustrates": [
+    "s3"
+   ],
+   "spoken": "en",
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vmI_BfkS-fw",
+   "youtube_id": "vmI_BfkS-fw",
+   "source_page": "https://www.youtube.com/watch?v=vmI_BfkS-fw",
+   "source_name": "JCCSF",
+   "credit": "JCCSF",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from the Jewish Community Center of San Francisco (JCCSF): a tribute to Primo Levi.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en",
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-25",
+  "counts": {
+   "confirmed": 93,
+   "w1_fixed": 11
+  },
+  "w1": {
+   "date": "2026-12-25",
+   "real": 11,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "primo-levi-if-this-is-a-man-auschwitz-testimony",
+  "lead_id": "L0731",
+  "pipeline": "new-pages line (Claude Duet thread, 25.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "Born on 31 July 1919 in Turin into a family of Jewish faith",
+   "url": "https://en.gariwo.net/righteous/holocaust/primo-levi-12790.html"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

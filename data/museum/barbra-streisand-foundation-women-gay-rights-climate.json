@@ -562,6 +562,12 @@
       ]
      },
      {
+      "text": "ב-1984 הקימה סטרייסנד באוניברסיטה העברית, בקמפוס הר הצופים, את הבניין למדעי היהדות על שם אביה, עמנואל סטרייסנד.",
+      "claims": [
+       "c81"
+      ]
+     },
+     {
       "text": "ב-2024 שילמה הקרן 56,972 דולר לאגודת הידידים האמריקאית של האוניברסיטה העברית בירושלים.",
       "claims": [
        "c63"
@@ -1425,6 +1431,14 @@
    "quote": "Tax exemption issued: Nov. 1968",
    "locator": "page header",
    "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "ב-1984 הקימה סטרייסנד באוניברסיטה העברית, בקמפוס הר הצופים, את הבניין למדעי היהדות על שם אביה, עמנואל סטרייסנד.",
+   "source": "src23",
+   "quote": "Streisand established the Emanuel Streisand Building for Jewish Studies on the University's Mount Scopus campus in 1984.",
+   "locator": "article body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1577,6 +1591,12 @@
    "label": "פרופבליקה, מאגר העמותות: קרן ברברה סטרייסנד",
    "url": "https://projects.propublica.org/nonprofits/organizations/132620702/202243189349104049/full",
    "kind": "archive"
+  },
+  {
+   "id": "src23",
+   "label": "פלייביל: ברברה סטרייסנד מקבלת תואר דוקטור לשם כבוד מהאוניברסיטה העברית",
+   "url": "https://playbill.com/article/barbra-streisand-receives-honorary-doctorate-from-the-hebrew-university-of-jerusalem-june-17-com-206606",
+   "kind": "news"
   }
  ],
  "media": [
@@ -1879,7 +1899,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 80,
+   "confirmed": 81,
    "w1_fixed": 4
   },
   "w1": {

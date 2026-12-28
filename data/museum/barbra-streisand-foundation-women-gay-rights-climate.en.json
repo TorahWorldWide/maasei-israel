@@ -562,6 +562,12 @@
       ]
      },
      {
+      "text": "In 1984 Streisand established the building for Jewish studies named for her father, Emanuel Streisand, on the Mount Scopus campus of the Hebrew University.",
+      "claims": [
+       "c81"
+      ]
+     },
+     {
       "text": "In 2024 the foundation paid $56,972 to the American Friends of the Hebrew University of Jerusalem.",
       "claims": [
        "c63"
@@ -1425,6 +1431,14 @@
    "quote": "Tax exemption issued: Nov. 1968",
    "locator": "page header",
    "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "ב-1984 הקימה סטרייסנד באוניברסיטה העברית, בקמפוס הר הצופים, את הבניין למדעי היהדות על שם אביה, עמנואל סטרייסנד.",
+   "source": "src23",
+   "quote": "Streisand established the Emanuel Streisand Building for Jewish Studies on the University's Mount Scopus campus in 1984.",
+   "locator": "article body",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1577,6 +1591,12 @@
    "label": "ProPublica Nonprofit Explorer: Barbra Streisand Foundation",
    "url": "https://projects.propublica.org/nonprofits/organizations/132620702/202243189349104049/full",
    "kind": "archive"
+  },
+  {
+   "id": "src23",
+   "label": "Playbill: Barbra Streisand Receives Honorary Doctorate from the Hebrew University of Jerusalem",
+   "url": "https://playbill.com/article/barbra-streisand-receives-honorary-doctorate-from-the-hebrew-university-of-jerusalem-june-17-com-206606",
+   "kind": "news"
   }
  ],
  "media": [
@@ -1879,7 +1899,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 80,
+   "confirmed": 81,
    "w1_fixed": 4
   },
   "w1": {

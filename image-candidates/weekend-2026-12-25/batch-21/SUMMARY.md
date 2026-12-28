@@ -1,6 +1,6 @@
-# Weekend batch 21, run of 2026-12-28 11:16
+# Weekend batch 21, run of 2026-12-28 11:51
 
-Pages: 40 of 49. Images: 1178. Pages this run: 40 in 67.9 minutes. Failures this run: 75.
+Pages: 49 of 49. Images: 1442. Pages this run: 49 in 103.2 minutes. Failures this run: 81.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,14 +44,23 @@ Pages: 40 of 49. Images: 1178. Pages this run: 40 in 67.9 minutes. Failures this
 | ed-mirvish-saves-royal-alexandra-theatre | 32 | 32 | 2129 |
 | jaime-lerner-curitiba-bus-rapid-transit | 32 | 32 | 2445 |
 | august-abrahamson-naas-sloyd-school | 4 | 4 | 689 |
+| eli-heimans-nature-teaching-for-city-children | 32 | 32 | 2044 |
+| hermann-kallenbach-buys-tolstoy-farm-for-gandhi-community | 14 | 14 | 1068 |
+| abe-silverstein-named-apollo | 40 | 32 | 1994 |
+| leonard-kleinrock-first-arpanet-message | 24 | 24 | 1442 |
+| richard-courant-helped-refugee-mathematicians-find-jobs | 24 | 24 | 2570 |
+| paul-erdos-gave-away-lecture-earnings | 26 | 26 | 1518 |
+| isaac-isaacs-gave-up-quarter-of-salary | 32 | 32 | 1487 |
+| mario-kreutzberger-don-francisco-teleton-chile | 41 | 32 | 1487 |
+| nelly-sachs-escape-to-sweden-nobel | 31 | 31 | 2137 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2187 | 171 | 7832 | 0 |  |
-| Commons search | 538 | 430 | 20183 | 0 |  |
-| Wikimedia pictures | 7331 | 205 | 12643 | 3 |  |
+| Wikimedia API | 2189 | 171 | 7832 | 0 |  |
+| Commons search | 545 | 437 | 20683 | 0 |  |
+| Wikimedia pictures | 7500 | 227 | 14624 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -63,9 +72,9 @@ Pages: 40 of 49. Images: 1178. Pages this run: 40 in 67.9 minutes. Failures this
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
-| Cleveland pictures | 3 | 0 | 0 | 0 |  |
-| NASA pictures | 57 | 0 | 0 | 0 |  |
-| Wellcome pictures | 20 | 0 | 0 | 0 |  |
+| Cleveland pictures | 4 | 0 | 0 | 0 |  |
+| NASA pictures | 59 | 0 | 0 | 0 |  |
+| Wellcome pictures | 26 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -144,3 +153,9 @@ Pages: 40 of 49. Images: 1178. Pages this run: 40 in 67.9 minutes. Failures this
 - leonard-kleinrock-first-arpanet-message: search 'Leonard Kleinrock': cirrussearch-too-busy-error
 - leonard-kleinrock-first-arpanet-message: search 'ARPANET first message IMP log': cirrussearch-too-busy-error
 - leonard-kleinrock-first-arpanet-message: search 'ARPANET map 1969': cirrussearch-too-busy-error
+- isaac-isaacs-gave-up-quarter-of-salary: search 'High Court of Australia 1903 1906 justices': cirrussearch-too-busy-error
+- isaac-isaacs-gave-up-quarter-of-salary: search 'Beechworth Victoria historic': cirrussearch-too-busy-error
+- mario-kreutzberger-don-francisco-teleton-chile: search 'Don Francisco Teletón': cirrussearch-too-busy-error
+- mario-kreutzberger-don-francisco-teleton-chile: search 'Instituto Teletón': cirrussearch-too-busy-error
+- richard-courant-helped-refugee-mathematicians-find-jobs: picture File:Courant,Richard 1963 Kopenhagen-a.jpg: HTTP 429
+- nelly-sachs-escape-to-sweden-nobel: picture File:Nelly Sachs postage stamp.jpg: HTTP 429

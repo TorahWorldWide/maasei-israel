@@ -1,6 +1,6 @@
-# Weekend batch 20, run of 2026-12-28 10:07
+# Weekend batch 20, run of 2026-12-28 10:08
 
-Pages: 50 of 51. Images: 1541. Pages this run: 50 in 98.1 minutes. Failures this run: 83.
+Pages: 51 of 51. Images: 1572. Pages this run: 51 in 98.6 minutes. Failures this run: 84.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,6 +54,7 @@ Pages: 50 of 51. Images: 1541. Pages this run: 50 in 98.1 minutes. Failures this
 | stephen-wise-naacp-cofounder-child-labor | 32 | 32 | 1573 |
 | camillo-olivetti-typewriter-factory-and-workers-fund | 32 | 32 | 1573 |
 | agnes-keleti-gymnastics-israel | 32 | 32 | 1571 |
+| hugo-gernsback-low-cost-radio-sets-and-magazines | 31 | 31 | 1604 |
 
 ## Sites
 
@@ -61,7 +62,7 @@ Pages: 50 of 51. Images: 1541. Pages this run: 50 in 98.1 minutes. Failures this
 |---|---|---|---|---|---|
 | Wikimedia API | 1743 | 131 | 5972 | 0 |  |
 | Commons search | 457 | 364 | 16938 | 0 |  |
-| Wikimedia pictures | 6042 | 173 | 11143 | 3 |  |
+| Wikimedia pictures | 6044 | 176 | 11173 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -162,3 +163,4 @@ Pages: 50 of 51. Images: 1541. Pages this run: 50 in 98.1 minutes. Failures this
 - agnes-keleti-gymnastics-israel: search 'Keleti Ágnes': cirrussearch-too-busy-error
 - agnes-keleti-gymnastics-israel: search '1957 Maccabiah': cirrussearch-too-busy-error
 - agnes-keleti-gymnastics-israel: search 'Gymnastics 1956 Summer Olympics Melbourne': cirrussearch-too-busy-error
+- hugo-gernsback-low-cost-radio-sets-and-magazines: picture File:Amazing Stories-1928-08 083-2.jpg: HTTP 429

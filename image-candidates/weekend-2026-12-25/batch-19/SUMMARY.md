@@ -1,6 +1,6 @@
-# Weekend batch 19, run of 2026-12-28 08:20
+# Weekend batch 19, run of 2026-12-28 08:28
 
-Pages: 40 of 51. Images: 915. Pages this run: 40 in 69.0 minutes. Failures this run: 142.
+Pages: 50 of 51. Images: 1241. Pages this run: 50 in 76.9 minutes. Failures this run: 143.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,27 +44,37 @@ Pages: 40 of 51. Images: 915. Pages this run: 40 in 69.0 minutes. Failures this 
 | sigismund-mohr-lit-dufferin-terrace-from-montmorency-falls | 32 | 32 | 2869 |
 | bessie-abramowitz-chicago-garment-strike-1910 | 29 | 29 | 1603 |
 | bessie-moses-baltimore-birth-control-clinic | 21 | 21 | 1886 |
+| josephine-goldmark-facts-for-the-brandeis-brief | 32 | 32 | 1891 |
+| louis-bamberger-caroline-fuld-found-institute-for-advanced-study | 39 | 32 | 857 |
+| eddie-cantor-named-the-march-of-dimes | 32 | 32 | 832 |
+| henri-polak-diamond-workers-eight-hour-day | 32 | 32 | 900 |
+| annie-nathan-meyer-barnard-college | 32 | 32 | 900 |
+| hugo-breitner-vienna-housing-tax | 32 | 32 | 959 |
+| leo-szilard-petition-atomic-bomb-japan | 32 | 32 | 131 |
+| andre-citroen-mass-production-cars-france | 32 | 32 | 193 |
+| meir-dizengoff-home-tel-aviv-museum | 31 | 31 | 247 |
+| betty-friedan-national-organization-for-women | 32 | 32 | 483 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1225 | 89 | 3978 | 0 |  |
-| Commons search | 339 | 270 | 12717 | 0 |  |
-| Wikimedia pictures | 4161 | 127 | 7733 | 3 |  |
+| Wikimedia API | 1263 | 92 | 4134 | 0 |  |
+| Commons search | 348 | 278 | 13142 | 0 |  |
+| Wikimedia pictures | 4417 | 129 | 7753 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 171 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 172 | 0 | 0 | 1 |  |
-| NASA | 171 | 0 | 0 | 0 |  |
-| Wellcome Collection | 171 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 173 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 174 | 0 | 0 | 1 |  |
+| NASA | 173 | 0 | 0 | 0 |  |
+| Wellcome Collection | 173 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 9 | 0 | 0 | 0 |  |
+| NASA pictures | 16 | 0 | 0 | 0 |  |
 | Wellcome pictures | 14 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -211,3 +221,4 @@ Pages: 40 of 51. Images: 915. Pages this run: 40 in 69.0 minutes. Failures this 
 - henri-polak-diamond-workers-eight-hour-day: search 'diamond workers Amsterdam 1900': cirrussearch-too-busy-error
 - annie-nathan-meyer-barnard-college: search 'Annie Nathan Meyer': cirrussearch-too-busy-error
 - annie-nathan-meyer-barnard-college: search 'Milbank Hall Barnard College': cirrussearch-too-busy-error
+- betty-friedan-national-organization-for-women: search 'The Feminine Mystique': cirrussearch-too-busy-error

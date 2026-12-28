@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
 """Maasei Israel: find YouTube videos for deed pages and read their captions.
 Standard library only. Needs yt-dlp.exe (path in --exe). Downloads no video and no sound, uses no
-sign-in and no browser cookies. One request at a time, with pauses; stops when YouTube refuses.
-The repository is public, so full captions stay on this computer: the results hold only the title,
-channel, length, start of the description and short caption lines around the page's key words.
+sign-in and no browser cookies. One request at a time, with pauses; stops for good when YouTube refuses.
+The repository is public, so whole captions never leave this computer: they are kept in --keep (outside
+the repository). Results hold title, channel, length, start of the description, and short lines around the
+page's key words. For an official body's channel (captions/official.json) the results hold longer passages,
+at most a quarter of the captions and 1200 words. More passages from kept captions can be asked for in
+captions/passages-NAME.json, with the same limit.
 
-  python video_captions.py --exe PATH --in trial.json --out DIR [--per-page 8]
+  python video_captions.py --exe PATH --in trial.json --out DIR          one list
+  python video_captions.py --exe PATH --keep DIR --queue --until "2026-12-30 22:00"
+      works through company-scripts/captions/QUEUE.txt, commits video-captions/ only and pushes it to its
+      own branch every 20 pages, then looks for new lists every 10 minutes until the time given.
 Input: {slug: {"queries": [..], "ids": [..], "terms": [..]}}   Output: DIR/<slug>.json, DIR/SUMMARY.md
 """
 import argparse, json, os, re, subprocess, sys, tempfile, time
@@ -50,6 +56,7 @@ def pick_lang(info):
     if same:
         return same[0], "written"
     orig = [k for k in auto if k.endswith("-orig")]
+    orig.sort(key=lambda k: {"iw": "he"}.get(k.split("-")[0], k.split("-")[0]) != lang)
     if orig:
         return orig[0], "automatic"
     if subs:
@@ -85,7 +92,48 @@ def extracts(lines, terms, most=10):
     return hits[:most], total
 
 
-def look(exe, vid, terms, tmp):
+def samples(lines, n=5):
+    step = max(1, len(lines) // (n + 1))
+    return [f"[{lines[i][0]}] " + " ".join(x for _, x in lines[i:i + 3])[:200]
+            for i in range(step, len(lines) - 2, step)][:n]
+
+
+def words(lines):
+    return sum(len(x.split()) for _, x in lines)
+
+
+def passages(lines, terms, ranges=()):
+    """Whole passages around the key words or in the asked time ranges, within the publishing limit."""
+    pats = [re.compile(re.escape(x), re.I) for x in terms if len(x) > 2]
+    want = set()
+    for lo, hi in ranges:
+        want |= {i for i, (t, _) in enumerate(lines) if lo <= t <= hi}
+    for i, (_, x) in enumerate(lines):
+        if any(p.search(x) for p in pats):
+            want |= set(range(max(0, i - 3), min(len(lines), i + 6)))
+    limit, used, out, last = min(1200, words(lines) // 4), 0, [], -9
+    for i in sorted(want):
+        used += len(lines[i][1].split())
+        if used > limit:
+            break
+        if i == last + 1:
+            out[-1] += " " + lines[i][1]
+        else:
+            out.append(f"[{lines[i][0]}] {lines[i][1]}")
+        last = i
+    return out
+
+
+def is_official(rec, off):
+    """How the channel matched the list of official bodies. A name alone still has to be confirmed by a reader."""
+    if (rec.get("channel_url") or "").rsplit("/", 1)[-1] in off.get("ids", {}):
+        return "channel id"
+    if rec.get("channel") in off.get("names", []):
+        return "name, verified by YouTube" if rec.get("verified") else "name only"
+    return ""
+
+
+def look(exe, vid, terms, tmp, keep="", off=None):
     out, err = run(exe, ["--skip-download", "--ignore-no-formats-error", "-J",
                          "https://www.youtube.com/watch?v=" + vid])
     try:
@@ -116,25 +164,29 @@ def look(exe, vid, terms, tmp):
     hits, total = extracts(lines, terms)
     rec.update(captions=kind, caption_language=lang, caption_lines=len(lines), term_lines=total,
                opening=" ".join(s for _, s in lines[:6])[:300], extracts=hits)
+    if total < 3:
+        rec["samples"] = samples(lines)
+    title = (rec["title"] or "") + " " + rec["description"]
+    if keep and (total or any(x.lower() in title.lower() for x in terms)):
+        with open(os.path.join(keep, vid + ".json"), "w", encoding="utf-8") as f:
+            json.dump({"id": vid, "title": rec["title"], "channel": rec["channel"], "captions": kind,
+                       "language": lang, "lines": lines}, f, ensure_ascii=False)
+        rec["kept"] = True
+    if off and is_official(rec, off):
+        rec["official_channel"] = is_official(rec, off)
+        rec["passages"] = passages(lines, terms)
     return rec
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--exe", required=True)
-    ap.add_argument("--in", dest="src", required=True)
-    ap.add_argument("--out", required=True)
-    ap.add_argument("--per-page", type=int, default=8)
-    ap.add_argument("--pause", type=float, default=4)
-    a = ap.parse_args()
-    exe = [sys.executable, a.exe] if a.exe.endswith(".py") else [a.exe]
-    pages = json.load(open(a.src, encoding="utf-8"))
-    os.makedirs(a.out, exist_ok=True)
+def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
+    """One list of pages. Returns the refusal text, or an empty string."""
+    pages = json.load(open(src, encoding="utf-8"))
+    os.makedirs(out, exist_ok=True)
     start, rows, stop = time.time(), [], ""
     for slug, p in pages.items():
         if not re.match(r"^[a-z0-9-]+$", slug):
             continue
-        dest = os.path.join(a.out, slug + ".json")
+        dest = os.path.join(out, slug + ".json")
         if os.path.exists(dest):
             continue
         t0, notes, found = time.time(), [], []
@@ -143,16 +195,16 @@ def main():
                 ids, err = search(exe, q, 8)
                 notes.append({"query": q, "results": len(ids), "error": err})
                 found.append(ids)
-                time.sleep(a.pause)
+                time.sleep(pause)
             ids = [i for i in p.get("ids", []) if ID.match(i)]
             for k in range(8):
                 ids += [r[k] for r in found if k < len(r)]
-            ids = list(dict.fromkeys(ids))[:a.per_page]
+            ids = list(dict.fromkeys(ids))[:per_page]
             vids = []
             for vid in ids:
                 with tempfile.TemporaryDirectory() as tmp:
-                    vids.append(look(exe, vid, p.get("terms", []), tmp))
-                time.sleep(a.pause)
+                    vids.append(look(exe, vid, p.get("terms", []), tmp, keep, off))
+                time.sleep(pause)
         except Refused as e:
             stop = str(e)
             break
@@ -160,13 +212,116 @@ def main():
             json.dump({"slug": slug, "searches": notes, "videos": vids}, f, ensure_ascii=False, indent=1)
         rows.append((slug, len(vids), sum(1 for v in vids if v.get("caption_lines")), round(time.time() - t0)))
         print(*rows[-1], flush=True)
-    with open(os.path.join(a.out, "SUMMARY.md"), "a", encoding="utf-8") as f:
-        f.write(f"\n# Run of {time.strftime('%Y-%m-%d %H:%M')}: {len(rows)} pages in {(time.time()-start)/60:.1f} minutes\n")
-        if stop:
-            f.write("\nSTOPPED: YouTube refused, nothing was retried. " + stop + "\n")
-        f.write("\n| page | videos | with captions | seconds |\n|---|---|---|---|\n")
-        f.writelines(f"| {s} | {n} | {c} | {t} |\n" for s, n, c, t in rows)
-    return 3 if stop else 0
+        if after and len(rows) % 20 == 0:
+            after(f"{os.path.basename(out)}: {len(rows)} pages")
+    if rows or stop:
+        with open(os.path.join(out, "SUMMARY.md"), "a", encoding="utf-8") as f:
+            f.write(f"\n# Run of {time.strftime('%Y-%m-%d %H:%M')}: {len(rows)} pages in {(time.time()-start)/60:.1f} minutes\n")
+            if stop:
+                f.write("\nSTOPPED: YouTube refused, nothing was retried. " + stop + "\n")
+            f.write("\n| page | videos | with captions | seconds |\n|---|---|---|---|\n")
+            f.writelines(f"| {s} | {n} | {c} | {t} |\n" for s, n, c, t in rows)
+    return stop
+
+
+def run_passages(src, out, keep):
+    """{video id: {"terms": [..], "ranges": [["00:04:30","00:06:00"]]}} from the kept captions."""
+    ask, res = json.load(open(src, encoding="utf-8")), {}
+    for vid, a in ask.items():
+        path = os.path.join(keep, vid + ".json")
+        if not ID.match(vid) or not os.path.exists(path):
+            res[vid] = {"error": "not kept"}
+            continue
+        k = json.load(open(path, encoding="utf-8"))
+        res[vid] = {x: k[x] for x in ("title", "channel", "captions", "language")}
+        res[vid]["passages"] = passages([tuple(x) for x in k["lines"]], a.get("terms", []), a.get("ranges", []))
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(res, f, ensure_ascii=False, indent=1)
+
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LISTS = os.path.join(ROOT, "company-scripts", "captions")
+RESULTS = os.path.join(ROOT, "video-captions")
+BRANCH = "video-captions-2026-12-28"
+
+
+def git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+
+
+def push(message):
+    """Commits only video-captions/ and pushes only to this script's own branch."""
+    git("add", "--", "video-captions")
+    if git("diff", "--cached", "--quiet").returncode:
+        git("commit", "-m", "Video captions " + message)
+    for _ in range(3):
+        git("pull", "--rebase", "origin", BRANCH)
+        if git("push", "origin", "HEAD:refs/heads/" + BRANCH).returncode == 0:
+            return
+        time.sleep(20)
+    print("push failed, will be tried again after the next pages", flush=True)
+
+
+def queue(exe, a):
+    if git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != BRANCH:
+        print("not on branch " + BRANCH + ", stopping")
+        return 2
+    until = time.mktime(time.strptime(a.until, "%Y-%m-%d %H:%M"))
+    while time.time() < until:
+        git("pull", "--rebase", "origin", BRANCH)
+        off = json.load(open(os.path.join(LISTS, "official.json"), encoding="utf-8"))
+        did = False
+        for line in open(os.path.join(LISTS, "QUEUE.txt"), encoding="utf-8"):
+            m = re.match(r"^((?:run|passages)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
+            if not m or not os.path.exists(os.path.join(LISTS, m[1] + ".json")):
+                continue
+            src, out = os.path.join(LISTS, m[1] + ".json"), os.path.join(RESULTS, m[1])
+            done = out + (".json" if m[1].startswith("passages") else "/DONE.txt")
+            if os.path.exists(done):
+                continue
+            did = True
+            if m[1].startswith("passages"):
+                os.makedirs(RESULTS, exist_ok=True)
+                run_passages(src, done, a.keep)
+            else:
+                stop = run_list(exe, src, out, int(m[2] or a.per_page), a.pause, a.keep, off, push)
+                if stop:
+                    push(m[1] + ": stopped, YouTube refused")
+                    print("STOPPED: YouTube refused. Not trying again.")
+                    return 3
+                with open(done, "w") as f:
+                    f.write("done " + time.strftime("%Y-%m-%d %H:%M") + "\n")
+            push(m[1] + ": done")
+            break
+        if not did:
+            time.sleep(600)
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--exe", required=True)
+    ap.add_argument("--in", dest="src")
+    ap.add_argument("--out")
+    ap.add_argument("--keep", default="")
+    ap.add_argument("--queue", action="store_true")
+    ap.add_argument("--until", default="")
+    ap.add_argument("--per-page", type=int, default=8)
+    ap.add_argument("--pause", type=float, default=4)
+    a = ap.parse_args()
+    exe = [sys.executable, a.exe] if a.exe.endswith(".py") else [a.exe]
+    if a.keep:
+        a.keep = os.path.abspath(a.keep)
+        if (a.keep + os.sep).lower().startswith((ROOT + os.sep).lower()):
+            ap.error("--keep must be outside the repository")
+        os.makedirs(a.keep, exist_ok=True)
+    if a.queue:
+        if not (a.keep and a.until):
+            ap.error("--queue needs --keep and --until")
+        return queue(exe, a)
+    if not (a.src and a.out):
+        ap.error("--in and --out are needed")
+    return 3 if run_list(exe, a.src, a.out, a.per_page, a.pause, a.keep) else 0
 
 
 if __name__ == "__main__":

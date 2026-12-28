@@ -1,6 +1,6 @@
-# Weekend batch 21, run of 2026-12-28 10:42
+# Weekend batch 21, run of 2026-12-28 11:16
 
-Pages: 30 of 49. Images: 914. Pages this run: 30 in 34.3 minutes. Failures this run: 43.
+Pages: 40 of 49. Images: 1178. Pages this run: 40 in 67.9 minutes. Failures this run: 75.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,27 +34,37 @@ Pages: 30 of 49. Images: 914. Pages this run: 30 in 34.3 minutes. Failures this 
 | gordon-bunshaft-beinecke-library-marble-light | 32 | 32 | 121 |
 | goldie-hawn-mindup-school-program | 32 | 32 | 608 |
 | phyllis-lambert-ben-ezra-synagogue-restoration | 31 | 31 | 530 |
+| samuil-marshak-childrens-books-and-ghetto-songs | 31 | 31 | 1882 |
+| nathan-phillips-toronto-city-hall-competition | 32 | 32 | 438 |
+| primo-levi-if-this-is-a-man-auschwitz-testimony | 31 | 31 | 966 |
+| johnny-clegg-mixed-bands-against-apartheid | 10 | 10 | 1507 |
+| vera-salomons-museum-for-islamic-art-jerusalem | 30 | 30 | 2587 |
+| max-herz-saving-egypt-islamic-monuments | 32 | 32 | 1519 |
+| dove-myer-robinson-auckland-harbour-sewage-scheme | 30 | 30 | 2525 |
+| ed-mirvish-saves-royal-alexandra-theatre | 32 | 32 | 2129 |
+| jaime-lerner-curitiba-bus-rapid-transit | 32 | 32 | 2445 |
+| august-abrahamson-naas-sloyd-school | 4 | 4 | 689 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2119 | 166 | 7650 | 0 |  |
-| Commons search | 496 | 398 | 18650 | 0 |  |
-| Wikimedia pictures | 6943 | 181 | 11223 | 3 |  |
+| Wikimedia API | 2187 | 171 | 7832 | 0 |  |
+| Commons search | 538 | 430 | 20183 | 0 |  |
+| Wikimedia pictures | 7331 | 205 | 12643 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 263 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 264 | 0 | 0 | 1 |  |
-| NASA | 263 | 0 | 0 | 0 |  |
-| Wellcome Collection | 263 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 273 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 274 | 0 | 0 | 1 |  |
+| NASA | 273 | 0 | 0 | 0 |  |
+| Wellcome Collection | 273 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 3 | 0 | 0 | 0 |  |
-| NASA pictures | 49 | 0 | 0 | 0 |  |
+| NASA pictures | 57 | 0 | 0 | 0 |  |
 | Wellcome pictures | 20 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -102,3 +112,35 @@ Pages: 30 of 49. Images: 914. Pages this run: 30 in 34.3 minutes. Failures this 
 - nadine-gordimer-novels-under-apartheid: search 'Nobel Prize ceremony Stockholm Concert Hall': cirrussearch-too-busy-error
 - phyllis-lambert-ben-ezra-synagogue-restoration: search 'Phyllis Lambert': cirrussearch-too-busy-error
 - phyllis-lambert-ben-ezra-synagogue-restoration: search 'CCA sculpture garden Melvin Charney': cirrussearch-too-busy-error
+- samuil-marshak-childrens-books-and-ghetto-songs: search 'Самуил Маршак': cirrussearch-too-busy-error
+- samuil-marshak-childrens-books-and-ghetto-songs: search 'Singer House Saint Petersburg Nevsky Prospect': cirrussearch-too-busy-error
+- samuil-marshak-childrens-books-and-ghetto-songs: search 'Vladimir Lebedev illustrator Marshak book': cirrussearch-too-busy-error
+- samuil-marshak-childrens-books-and-ghetto-songs: search 'Мороженое Маршак Лебедев 1925': cirrussearch-too-busy-error
+- samuil-marshak-childrens-books-and-ghetto-songs: search 'Kaunas Jewish children 1945': cirrussearch-too-busy-error
+- nathan-phillips-toronto-city-hall-competition: search 'Nathan Phillips mayor of Toronto': cirrussearch-too-busy-error
+- vera-salomons-museum-for-islamic-art-jerusalem: search 'L.A. Mayer Institute for Islamic Art': cirrussearch-too-busy-error
+- vera-salomons-museum-for-islamic-art-jerusalem: search 'Breguet Marie Antoinette watch': cirrussearch-too-busy-error
+- vera-salomons-museum-for-islamic-art-jerusalem: search 'Broomhill Salomons Tunbridge Wells': cirrussearch-too-busy-error
+- ed-mirvish-saves-royal-alexandra-theatre: search 'Ed Mirvish': cirrussearch-too-busy-error
+- ed-mirvish-saves-royal-alexandra-theatre: search 'Mirvish Village Markham Street Toronto': cirrussearch-too-busy-error
+- jaime-lerner-curitiba-bus-rapid-transit: search 'Curitiba biarticulated bus': cirrussearch-too-busy-error
+- abe-silverstein-named-apollo: search 'Centaur rocket Lewis Research Center': cirrussearch-too-busy-error
+- richard-courant-helped-refugee-mathematicians-find-jobs: search 'Warren Weaver Hall New York University': cirrussearch-too-busy-error
+- johnny-clegg-mixed-bands-against-apartheid: search 'Juluka band': cirrussearch-too-busy-error
+- johnny-clegg-mixed-bands-against-apartheid: search 'Zulu dance indlamu': cirrussearch-too-busy-error
+- johnny-clegg-mixed-bands-against-apartheid: search 'Sipho Mchunu': cirrussearch-too-busy-error
+- dove-myer-robinson-auckland-harbour-sewage-scheme: search 'Dove-Myer Robinson statue Aotea Square': cirrussearch-too-busy-error
+- dove-myer-robinson-auckland-harbour-sewage-scheme: search 'Browns Island Motukorea Auckland': cirrussearch-too-busy-error
+- dove-myer-robinson-auckland-harbour-sewage-scheme: search 'Mangere Wastewater Treatment Plant': cirrussearch-too-busy-error
+- dove-myer-robinson-auckland-harbour-sewage-scheme: search 'Mangere oxidation ponds Manukau Harbour': cirrussearch-too-busy-error
+- primo-levi-if-this-is-a-man-auschwitz-testimony: picture File:Sketch-1.jpg: HTTP 429
+- hermann-kallenbach-buys-tolstoy-farm-for-gandhi-community: search 'Gandhi South Africa 1913 Kallenbach Sonia Schlesin': cirrussearch-too-busy-error
+- paul-erdos-gave-away-lecture-earnings: search 'Technion Haifa mathematics': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'August Abrahamson': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs slott': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs slöjdlärareseminarium': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs sloyd': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Euphrosyne Abrahamson': cirrussearch-too-busy-error
+- leonard-kleinrock-first-arpanet-message: search 'Leonard Kleinrock': cirrussearch-too-busy-error
+- leonard-kleinrock-first-arpanet-message: search 'ARPANET first message IMP log': cirrussearch-too-busy-error
+- leonard-kleinrock-first-arpanet-message: search 'ARPANET map 1969': cirrussearch-too-busy-error

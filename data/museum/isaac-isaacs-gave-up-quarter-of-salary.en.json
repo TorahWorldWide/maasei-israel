@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -296,7 +298,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -383,7 +388,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -425,7 +436,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -516,7 +529,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m13",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -564,7 +582,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m14",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -646,7 +672,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -1618,7 +1646,368 @@
    "date": "2013-01-21"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Isaac%20Isaacs%20and%20Lady%20Isaacs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Isaac_Isaacs_and_Lady_Isaacs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1934",
+   "width": 4848,
+   "height": 3534,
+   "caption": "Governor-General Sir Isaac Isaacs and Lady Isaacs, around 1934"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Isaacs%20-%20viceregal%20uniform.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Isaacs_-_viceregal_uniform.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 627,
+   "height": 875,
+   "caption": "Sir Isaac Isaacs in his viceregal uniform, around 1931"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Isaacs%20c.%201930%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Isaacs_c._1930_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fairfax Corporation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930",
+   "width": 1994,
+   "height": 2792,
+   "caption": "Isaac Isaacs, around 1930"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%206429%20First%20Australianborn%20Governor%20General%20Sir%20Isaac%20Isaccs%20takes%20the%20salute%20from%20the%20steps%20of%20the%20then%20new%20Parliament%20House%20his%20AidedeCamp%20Captain%20Bracegirdle%20on%20left%20the%20press%20photographer%20is%20Alec%20Bell.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_6429_First_Australianborn_Governor_General_Sir_Isaac_Isaccs_takes_the_salute_from_the_steps_of_the_then_new_Parliament_House_his_AidedeCamp_Captain_Bracegirdle_on_left_the_press_photographer_is_Alec_Bell.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 1400,
+   "height": 1031,
+   "caption": "Isaacs takes the salute from the steps of Parliament House, around 1931"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Isaacs%20at%20his%20desk%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Isaacs_at_his_desk_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930-04-08",
+   "width": 746,
+   "height": 642,
+   "caption": "Isaacs at his desk shortly after his appointment as Chief Justice, April 1930"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chief%20Justice%20Isaacs%201930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chief_Justice_Isaacs_1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930",
+   "width": 828,
+   "height": 1121,
+   "caption": "Sir Isaac Isaacs as Chief Justice of Australia, 1930"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Isaacs%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Isaacs_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1936",
+   "width": 1779,
+   "height": 1329,
+   "caption": "Isaac Isaacs seated in an armchair, 1936"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Isaacs%20%281898%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Isaacs_(1898).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1898",
+   "width": 939,
+   "height": 1143,
+   "caption": "Isaac Isaacs, from the 1898 Australasian Federal Convention album"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IsaacIsaacs1900s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IsaacIsaacs1900s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1900",
+   "width": 1425,
+   "height": 1800,
+   "caption": "Portrait of Isaac Isaacs from the 1900s"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%209824%20Sir%20Isaac%20and%20Lady%20Isaacs%20at%20top%20of%20steps%20Parliament%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_9824_Sir_Isaac_and_Lady_Isaacs_at_top_of_steps_Parliament_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 1400,
+   "height": 1091,
+   "caption": "Sir Isaac and Lady Isaacs at the top of the steps, Parliament House, 1934"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%209822%20Governor%20General%20Sir%20Isaac%20Isaacs%20receive%20VIPs%20at%20Government%20House%20Yarralumla%20Parliament%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_9822_Governor_General_Sir_Isaac_Isaacs_receive_VIPs_at_Government_House_Yarralumla_Parliament_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 1400,
+   "height": 1079,
+   "caption": "Governor-General Isaacs receiving distinguished guests, 1934"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaacs%2C%20Gloucester%2C%20and%20Lyons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaacs,_Gloucester,_and_Lyons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 3922,
+   "height": 5000,
+   "caption": "From left: Isaacs, Prince Henry and Prime Minister Joseph Lyons, 1934"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingsford-Smith%2C%20Isaacs%2C%20and%20Game.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kingsford-Smith,_Isaacs,_and_Game.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 908,
+   "height": 677,
+   "caption": "Aviator Charles Kingsford-Smith, Isaacs and Governor Philip Game, around 1931"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%2052317%20Governor-General%20Sir%20Isaac%20Isaacs%20talking%20with%20Sir%20Claude%20Reading%2C%20chairman%20of%20the%20Commonwealth%20Bank%2C%20and%20Caroline%20Reading%2C%20at%20an%20honours%20investiture%2C%20Government%20House%2C%20Sydney%20%2815%20September%201934%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_52317_Governor-General_Sir_Isaac_Isaacs_talking_with_Sir_Claude_Reading,_chairman_of_the_Commonwealth_Bank,_and_Caroline_Reading,_at_an_honours_investiture,_Government_House,_Sydney_(15_September_1934).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934-09-15",
+   "width": 1400,
+   "height": 1070,
+   "caption": "Isaacs talking with Claude Reading, chairman of the Commonwealth Bank, September 1934"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queensland%20State%20Archives%203836%20Sir%20James%20Blair%20Chief%20Justice%20and%20Sir%20Isaac%20Isaacs%20Governor%20General%20at%20RNA%20Show%20Official%20Opening%201931.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3836_Sir_James_Blair_Chief_Justice_and_Sir_Isaac_Isaacs_Governor_General_at_RNA_Show_Official_Opening_1931.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agriculture And Stock Department, Publicity Branch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 504,
+   "height": 720,
+   "caption": "Chief Justice James Blair and Governor-General Isaacs at the RNA Show opening, 1931"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%2051858%20First%20Australianborn%20Governor%20General%20Sir%20Isaac%20Issacs%20in%20large%20group%20of%20VIPs%20after%20swearingin%20ceremony.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_51858_First_Australianborn_Governor_General_Sir_Isaac_Issacs_in_large_group_of_VIPs_after_swearingin_ceremony.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934-05-03",
+   "width": 1400,
+   "height": 1022,
+   "caption": "Isaacs, front row centre, after an honours ceremony at Government House, Sydney, May 1934"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%209118%20Debutantes%20presented%20to%20Sir%20Isaac%20and%20Lady%20Isaacs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_9118_Debutantes_presented_to_Sir_Isaac_and_Lady_Isaacs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 1400,
+   "height": 1013,
+   "caption": "Debutantes presented to Sir Isaac and Lady Isaacs, around 1934"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SLNSW%209258%20Inspection%20of%20the%20Royal%20Marines%20Guard%20of%20Honour%20with%20Governor%20General%20Sir%20Isaac%20Isaacs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SLNSW_9258_Inspection_of_the_Royal_Marines_Guard_of_Honour_with_Governor_General_Sir_Isaac_Isaacs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sam Hood",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 1400,
+   "height": 1053,
+   "caption": "Inspection of the Royal Marines guard of honour with Governor-General Isaacs, 1934"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Scullin%20at%20his%20desk-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Scullin_at_his_desk-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "uncertain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1931",
+   "width": 883,
+   "height": 1075,
+   "caption": "James Scullin at his desk, around 1931"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20James%20H.%20Scullin%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_James_H._Scullin_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library of Australia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1930",
+   "width": 2299,
+   "height": 3219,
+   "caption": "Portrait of Australian prime minister James Scullin, 1930s"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

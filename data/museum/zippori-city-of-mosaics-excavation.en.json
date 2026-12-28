@@ -173,7 +173,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -233,7 +235,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m13",
+    "m19"
+   ]
   },
   {
    "id": "s3",
@@ -303,7 +309,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -383,7 +395,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -444,7 +460,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -532,7 +550,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -608,7 +628,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -678,7 +700,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10",
+    "m11",
+    "m20"
    ]
   },
   {
@@ -735,7 +760,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1844,6 +1871,354 @@
    ],
    "spoken": "he",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%20of%20the%20Galilee%20large.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_of_the_Galilee_large.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tomisti",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 2140,
+   "height": 1640,
+   "caption": "The \"Mona Lisa of the Galilee\", an ancient mosaic in Zippori"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dionysus%20Mosaic%20depicting%20scenes%20from%20the%20life%20of%20Dionysus%2C%20Sepphoris%2C%20Israel%20%2815630884375%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dionysus_Mosaic_depicting_scenes_from_the_life_of_Dionysus,_Sepphoris,_Israel_(15630884375).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carole Raddato from FRANKFURT, Germany",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-10-20",
+   "width": 2004,
+   "height": 1341,
+   "caption": "The Dionysus mosaic in Zippori, with scenes from the life of Dionysus, photographed in 2014"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NileHouse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NileHouse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 2285,
+   "height": 2605,
+   "caption": "A woman and a basket of fruit in a mosaic from the Nile House in Zippori"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsipori-2-314.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tsipori-2-314.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-04-19",
+   "width": 1746,
+   "height": 1473,
+   "caption": "A figure and a Hebrew inscription in the ancient synagogue mosaic, Zippori, April 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sepphoris%20%28Diocaesarea%29%2C%20Israel%20%2816457821932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sepphoris_(Diocaesarea),_Israel_(16457821932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carole Raddato from FRANKFURT, Germany",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-10-20",
+   "width": 4928,
+   "height": 3264,
+   "caption": "The Roman theatre at Zippori, October 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DionysusRomanVila.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DionysusRomanVila.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 2968,
+   "height": 891,
+   "caption": "A procession of basket carriers in a mosaic from the Roman villa of Dionysus"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0012%D7%A8%D7%99%D7%A6%D7%A4%D7%AA%20%D7%A4%D7%A1%D7%99%D7%A4%D7%A1%20%D7%91%D7%A6%D7%99%D7%A4%D7%95%D7%A8%D7%99.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0012%D7%A8%D7%99%D7%A6%D7%A4%D7%AA_%D7%A4%D7%A1%D7%99%D7%A4%D7%A1_%D7%91%D7%A6%D7%99%D7%A4%D7%95%D7%A8%D7%99.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "עמוס גל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-09",
+   "width": 4288,
+   "height": 2848,
+   "caption": "An open-air mosaic floor in Zippori, May 2015"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20six-Shaft%20Tunnel%20Zippori%20-.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_six-Shaft_Tunnel_Zippori_-.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-12",
+   "width": 2736,
+   "height": 3648,
+   "caption": "The six-shaft tunnel in the ancient water system of Zippori, April 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cipori142.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cipori142.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ori~",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2009-07-31",
+   "width": 3264,
+   "height": 2448,
+   "caption": "A paved street at the Zippori archaeological site, July 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tzipori-crusader-tower-3053.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tzipori-crusader-tower-3053.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-05-30",
+   "width": 2334,
+   "height": 1738,
+   "caption": "The Crusader tower in Zippori National Park, May 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cipori145.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cipori145.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ori~",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2009-07-31",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Exposed remains of buildings in Zippori, July 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsipori-2-375.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tsipori-2-375.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-04-19",
+   "width": 2592,
+   "height": 1623,
+   "caption": "The Roman theatre at Zippori seen from above, April 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saffuriya%20%28Palestinian%20town%20in%20Israel%29%20in%201949%20after%20its%20depopulation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saffuriya_(Palestinian_town_in_Israel)_in_1949_after_its_depopulation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Eldan, 1949-1950, via the Israel Government Press Office.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1949",
+   "width": 2114,
+   "height": 1414,
+   "caption": "The houses of Saffuriya and the citadel on the hilltop, 1949"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saffurieh.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saffurieh.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karimeh Abbud",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1925",
+   "width": 1028,
+   "height": 700,
+   "caption": "Saffuriya, photographed by Karimeh Abbud, around 1925"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galilee%20trip.%20Saffourieh%20%28near%20Nazareth%29.%20Saforis%20%28Sepphoris%29.%20General%20view%20of%20the%20Saffourie%28h%29%20threshing%20floors%20below%20the%20village%20LOC%20matpc.20755.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Galilee_trip._Saffourieh_(near_Nazareth)._Saforis_(Sepphoris)._General_view_of_the_Saffourie(h)_threshing_floors_below_the_village_LOC_matpc.20755.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matson Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 3141,
+   "height": 2230,
+   "caption": "The threshing floors of Saffuriya below the village, 1940"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saffuriya%20Fortification%20-%20Claude%20Conder%20p.%20344.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saffuriya_Fortification_-_Claude_Conder_p._344.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claude Reignier Conder",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1875",
+   "width": 580,
+   "height": 416,
+   "caption": "The citadel at Saffuriya, an illustration from Claude Conder's survey, 1875"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sefurieh%20-%20Plain%20of%20Buttauf%2C%20Palestine%2C%201859.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sefurieh_-_Plain_of_Buttauf,_Palestine,_1859.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1205,
+   "height": 745,
+   "caption": "Sefurieh and the Plain of Buttauf, an 1859 illustration"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient%20Roman%20theatre%20%28Tzippori%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_(Tzippori).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-29",
+   "width": 4032,
+   "height": 1908,
+   "caption": "The stone seats of the ancient Roman theatre in Zippori, August 2019"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cipori155.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cipori155.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ori~",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2009-07-31",
+   "width": 2592,
+   "height": 1944,
+   "caption": "A decorated arch over a stone doorway in Zippori, July 2009"
   }
  ],
  "check": {

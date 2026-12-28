@@ -158,7 +158,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -233,7 +240,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -307,7 +318,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -698,7 +712,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1626,6 +1643,248 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20at%20TED%202008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_at_TED_2008.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erik Charlton",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-02-28",
+   "width": 1848,
+   "height": 1960,
+   "caption": "Goldie Hawn on stage at TED, February 2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20rehearsing%20with%20her%20father%20Edward%20Rutledge%20Hawn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_rehearsing_with_her_father_Edward_Rutledge_Hawn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Judd Gunderson, Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1970-12-01",
+   "width": 3900,
+   "height": 3900,
+   "caption": "Goldie Hawn rehearsing with her father, violinist Edward Rutledge Hawn, Los Angeles, 1970"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20in%202021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_in_2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peabody Awards",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2021-06-16",
+   "width": 689,
+   "height": 922,
+   "caption": "Goldie Hawn in a Peabody Awards video, June 2021"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20%28Berlin%20Film%20Festival%202008%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_(Berlin_Film_Festival_2008).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Siebbi",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008",
+   "width": 1160,
+   "height": 1230,
+   "caption": "Goldie Hawn at an event during the Berlin Film Festival, February 2008"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%202011%20v02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_2011_v02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadja Amireh http://www.getnoticed.de/",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-05-18",
+   "width": 373,
+   "height": 564,
+   "caption": "Goldie Hawn at the Cinema Against AIDS event, May 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Towpilot",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "1981",
+   "width": 768,
+   "height": 1024,
+   "caption": "Goldie Hawn in Sweden, 1981"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20-%201970.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_-_1970.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Columbia Pictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1970",
+   "width": 1000,
+   "height": 1249,
+   "caption": "Goldie Hawn in a publicity photo for the film Cactus Flower"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laugh%20in%20hawn%20buzzi.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laugh_in_hawn_buzzi.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Television Uploaded by We hope at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1968",
+   "width": 977,
+   "height": 1291,
+   "caption": "Goldie Hawn and Ruth Buzzi in a trick or treat skit on Laugh-In, 1968"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20Carl%20Reiner%20Laugh%20In%201970.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_Carl_Reiner_Laugh_In_1970.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Television",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1970",
+   "width": 723,
+   "height": 936,
+   "caption": "Goldie Hawn and Carl Reiner in a publicity photo for the TV program Laugh-In"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Good%20morning%20world%201967.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Good_morning_world_1967.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CBS Television Uploaded by We hope at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1967",
+   "width": 585,
+   "height": 413,
+   "caption": "Ronnie Schell and Goldie Hawn in a publicity photo for Good Morning, World, 1967"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20and%20Kurt%20Russell%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_and_Kurt_Russell_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alan Light",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1989",
+   "width": 1037,
+   "height": 1565,
+   "caption": "Goldie Hawn and Kurt Russell at the Academy Awards, 1989"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20%2846604499774%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_(46604499774).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 626,
+   "height": 1024,
+   "caption": "Goldie Hawn in Washington, D.C., undated"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goldie%20Hawn%20star.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goldie_Hawn_star.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Caterpillar84",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-08-03",
+   "width": 874,
+   "height": 788,
+   "caption": "Goldie Hawn's star on the Hollywood Walk of Fame"
   }
  ],
  "check": {

@@ -162,7 +162,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -725,7 +727,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1746,6 +1757,174 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Tiberias%20%28Sea%20of%20Galilee%29%2C%20Northern%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Tiberias_(Sea_of_Galilee),_Northern_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image was taken by the NASA Expedition 20 crew.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2009-09-14",
+   "width": 1440,
+   "height": 2168,
+   "caption": "The Sea of Galilee photographed from space by NASA's Expedition 20 crew, September 2009"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HukokCanalApril2023%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HukokCanalApril2023_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-27",
+   "width": 4000,
+   "height": 2668,
+   "caption": "The Hukok Canal of the National Water Carrier, with the lake behind it, April 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HukokCanalApril2023%2014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HukokCanalApril2023_14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-28",
+   "width": 4000,
+   "height": 2668,
+   "caption": "The Hukok Canal of the National Water Carrier from the air, April 2023"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HukokCanalApril2023%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HukokCanalApril2023_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-27",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The Hukok Canal winding through the hills, April 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HukokCanalApril2023%2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HukokCanalApril2023_07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-28",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The Hukok Canal of the National Water Carrier beside a deep gorge, April 2023"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Water%20Carrier%20of%20Israel%20near%20Kadarim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Water_Carrier_of_Israel_near_Kadarim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-11",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The National Water Carrier near Kadarim in the Galilee, May 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Water%20Carrier%20of%20Israel%20near%20kibbutz%20Hukok%20ap%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Water_Carrier_of_Israel_near_kibbutz_Hukok_ap_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ariel Palmon",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-11-02",
+   "width": 2432,
+   "height": 2153,
+   "caption": "The National Water Carrier canal near Kibbutz Hukok, November 2011"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20of%20Israel%20-%20Independance%20day%201965.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamp_of_Israel_-_Independance_day_1965.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zvi Narkis for Israel Post",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1965",
+   "width": 310,
+   "height": 713,
+   "caption": "An Israeli Independence Day stamp from 1965 showing the National Water Carrier"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DIAMETER%20WATER%20PIPELINE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DIAMETER_WATER_PIPELINE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "COHEN FRITZ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1959-06-01",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Levelling ground for the Jordan-Negev water pipeline in the Sharon plain, June 1959"
   }
  ],
  "check": {

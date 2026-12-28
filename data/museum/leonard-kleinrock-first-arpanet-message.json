@@ -422,7 +422,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -567,7 +571,8 @@
    ],
    "media": [
     "m2",
-    "m4"
+    "m4",
+    "m6"
    ]
   },
   {
@@ -611,7 +616,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -678,7 +685,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +737,11 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m5",
+    "m9",
+    "m11",
+    "m14"
    ]
   }
  ],
@@ -1786,6 +1799,192 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kleinrock%20headshot.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kleinrock_headshot.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "TippyZora",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-03",
+   "width": 710,
+   "height": 700,
+   "caption": "לאונרד קליינרוק"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First-arpanet-imp-log.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First-arpanet-imp-log.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles S. Kline",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1969-10-29",
+   "width": 504,
+   "height": 281,
+   "caption": "יומן הארפאנט הראשון, 29 באוקטובר 1969, עם ראשי התיבות של צ'ארלס קליין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ARPANET%20first%20router.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ARPANET_first_router.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steve Jurvetson from Menlo Park, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-03-13",
+   "width": 3542,
+   "height": 5400,
+   "caption": "מעבד המסרים שניתב את החבילות ברשת הארפאנט, צולם ב-2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BBN%20IMP%20connected%20computers%20to%20Arpanet%20%287995221220%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BBN_IMP_connected_computers_to_Arpanet_(7995221220).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Don DeBold from San Jose, CA, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-09-16",
+   "width": 4000,
+   "height": 3000,
+   "caption": "לוח הבקרה של מעבד מסרים שחיבר מחשבים לארפאנט, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Internet%20Hall%20of%20Fame%20inductees%202012.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Internet_Hall_of_Fame_inductees_2012.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brewster Kahle",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2012-04-24",
+   "width": 4288,
+   "height": 3216,
+   "caption": "קליינרוק ונבחרי היכל התהילה של האינטרנט, 24 באפריל 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MobiCom%202014%20Pioneers%20of%20Wireless.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MobiCom_2014_Pioneers_of_Wireless.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Personal communication with Victor Bahl, used with permission.",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 960,
+   "height": 720,
+   "caption": "קליינרוק (שלישי משמאל) בפאנל חלוצי הרשתות האלחוטיות, 2014"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UCLA%20Henry%20Samueli%20School%20of%20Engineering%20and%20Applied%20Science.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:UCLA_Henry_Samueli_School_of_Engineering_and_Applied_Science.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Simon Cobb",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2020-02-02",
+   "width": 5427,
+   "height": 3617,
+   "caption": "בית הספר להנדסה באוניברסיטת קליפורניה בלוס אנג'לס, פברואר 2020"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BBN%20Interface%20Message%20Processor%20CHM.agr.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BBN_Interface_Message_Processor_CHM.agr.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ArnoldReinhold",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-01-28",
+   "width": 960,
+   "height": 1280,
+   "caption": "מעבד מסרים מימי הארפאנט במוזיאון תולדות המחשב, ינואר 2018"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CHM%20Artifacts%20Please%20put%20this%20label%20in%20prominent%20place%20%282375773169%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CHM_Artifacts_Please_put_this_label_in_prominent_place_(2375773169).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcin Wichary from San Francisco, Calif.",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-03-16",
+   "width": 3888,
+   "height": 2588,
+   "caption": "תווית על מעבד מסרים עם הוראות למקרה תקלה, צולמה ב-2008"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Medal%20of%20Science.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Medal_of_Science.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Science Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2014-06-09",
+   "width": 626,
+   "height": 594,
+   "caption": "המדליה הלאומית למדע של ארצות הברית, צד הפנים"
   }
  ],
  "check": {

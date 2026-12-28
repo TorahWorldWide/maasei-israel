@@ -138,7 +138,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -198,7 +201,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -271,7 +277,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m10",
+    "m11"
    ]
   },
   {
@@ -608,7 +616,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -711,7 +725,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1853,6 +1871,271 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Divine-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Divine-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "dbking",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010",
+   "width": 1302,
+   "height": 1190,
+   "caption": "Bette Midler speaking at the Human Rights Campaign annual dinner, 2010"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bette%20Midler%202021%20Kennedy%20Center%20Honors%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bette_Midler_2021_Kennedy_Center_Honors_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Library of Congress Life",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-12-04",
+   "width": 1476,
+   "height": 1967,
+   "caption": "Bette Midler at the Kennedy Center Honors ceremony, Library of Congress, December 4, 2021"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Jay%20Sharp%20Boathouse%20%288026585425%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Jay_Sharp_Boathouse_(8026585425).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BriYYZ from Toronto, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012",
+   "width": 4256,
+   "height": 2832,
+   "caption": "The Peter Jay Sharp Boathouse on the Harlem River in Swindler Cove, 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swindlers%20cherries%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Swindlers_cherries_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011",
+   "width": 4224,
+   "height": 3168,
+   "caption": "Cherry trees in bloom in the Swindler Cove area, April 7, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abelmoschus%20esculentus%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abelmoschus_esculentus_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kristine Paulus from New York, United States",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012",
+   "width": 2736,
+   "height": 3648,
+   "caption": "An okra plant in flower at Swindler Cove Park, August 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Jay%20Sharp%20Boathouse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Jay_Sharp_Boathouse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jessica Spengler",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012",
+   "width": 1762,
+   "height": 2350,
+   "caption": "The Peter Jay Sharp Boathouse, October 11, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rowing%20facilities%2C%20Manhattan%20%286945027079%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rowing_facilities,_Manhattan_(6945027079).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chris Hamby from Brooklyn, NY, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-02-29",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The rowing facilities in Manhattan in winter, February 29, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%20Fort%20Tryon%20Park%20main%20entrance%20sign%20at%20Margaret%20Corbin%20Circle%20in%20snow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2013_Fort_Tryon_Park_main_entrance_sign_at_Margaret_Corbin_Circle_in_snow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-12-10",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The main entrance to Fort Tryon Park in the snow, December 10, 2013"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Highbridge%20Play%20Center%20Highbridge%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Highbridge_Play_Center_Highbridge_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-05-14",
+   "width": 3264,
+   "height": 2065,
+   "caption": "The Highbridge Play Center in Highbridge Park, Manhattan, May 2014"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1973%20Bette%20Midler.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1973_Bette_Midler.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "CMA-Creative Management Associates/AEC-Aaron Russo (management)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1973-08-26",
+   "width": 719,
+   "height": 873,
+   "caption": "Bette Midler, photographed by Francesco Scavullo, 1973"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bette%20Midler%20%281981%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bette_Midler_(1981).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Bogaerts for Anefo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1981-01-24",
+   "width": 2089,
+   "height": 2089,
+   "caption": "Bette Midler at a press conference in Amsterdam, January 24, 1981"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bette%20Midler-Arif%20Mardin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bette_Midler-Arif_Mardin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alan Light",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1990",
+   "width": 1191,
+   "height": 875,
+   "caption": "Bette Midler and Arif Mardin at the Grammy Awards, February 1990"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bette%20Midler%20%2818939287670%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bette_Midler_(18939287670)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alan Light",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2015-06-18",
+   "width": 740,
+   "height": 910,
+   "caption": "Bette Midler, June 18, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bette%20Midler%20Hello%20Dolly%20Broadway%20%2834654432724%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bette_Midler_Hello_Dolly_Broadway_(34654432724).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steam Pipe Trunk Distribution Venue from Harrisburg, PA, United States",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-01-21",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Bette Midler's name on the Shubert Theatre sign for Hello, Dolly!, Broadway, 2017"
   }
  ],
  "check": {

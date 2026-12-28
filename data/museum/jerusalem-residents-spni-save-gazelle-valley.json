@@ -134,7 +134,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -190,7 +195,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -276,7 +285,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -429,7 +441,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -575,7 +590,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -1666,6 +1685,271 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle-Valley-093.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gazelle-Valley-093.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MathKnight",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-29",
+   "width": 2885,
+   "height": 2078,
+   "caption": "צבאים ארץ ישראליים בעמק הצבאים, ירושלים, אוקטובר 2016"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle-Valley-121.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gazelle-Valley-121.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MathKnight",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-29",
+   "width": 2564,
+   "height": 1917,
+   "caption": "צבאים ליד המים בעמק הצבאים, אוקטובר 2016"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emekatzvaiim1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emekatzvaiim1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ערן",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-04-08",
+   "width": 800,
+   "height": 600,
+   "caption": "שלט ברוכים הבאים בכניסה לעמק הצבאים, אפריל 2005"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle%20Valley%20in%20Jerusalem%2C%20as%20seen%20from%20the%20south.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gazelle_Valley_in_Jerusalem,_as_seen_from_the_south.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yuvalr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-30",
+   "width": 10528,
+   "height": 2402,
+   "caption": "עמק הצבאים במבט מדרום, ומאחוריו פרויקט הולילנד, מרץ 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer%20at%20Deer%20Valey%20%286904106016%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deer_at_Deer_Valey_(6904106016).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "zeevveez from Jerusalem, Israel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-04-06",
+   "width": 1600,
+   "height": 1202,
+   "caption": "צבי בעמק הצבאים, אפריל 2012"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emekatzvaiim3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emekatzvaiim3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ערן",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-04-08",
+   "width": 800,
+   "height": 600,
+   "caption": "צבי בעמק הצבאים בירושלים, אפריל 2005"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer%20Valley%20at%20Dusk%20%288030641690%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deer_Valley_at_Dusk_(8030641690).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "zeevveez from Jerusalem, Israel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-09-27",
+   "width": 1024,
+   "height": 683,
+   "caption": "עמק הצבאים בין הבתים, מבט ממתחם הולילנד, ספטמבר 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle%20Valley%20from%20west.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gazelle_Valley_from_west.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yuvalr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-30",
+   "width": 7568,
+   "height": 2502,
+   "caption": "עמק הצבאים במבט ממערב, מרץ 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rehavia%20Lake%20as%20seen%20in%20the%20Gazelle%20Valley.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rehavia_Lake_as_seen_in_the_Gazelle_Valley.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shimon Tregubov",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-04-25",
+   "width": 4080,
+   "height": 3060,
+   "caption": "אגם רחביה בעמק הצבאים, אפריל 2026"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EmekHatzvaim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EmekHatzvaim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "user:הדס",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "width": 2080,
+   "height": 450,
+   "caption": "עמק הצבאים במבט משכונת בית וגן"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sign%20in%20Gazelle%20Valley%2C%20Jerusalem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sign_in_Gazelle_Valley,_Jerusalem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yuvalr",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-30",
+   "width": 2448,
+   "height": 1632,
+   "caption": "שלט בעמק הצבאים, מרץ 2013"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer%20Valley%20at%20Night%20%283%29%20%288030643256%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deer_Valley_at_Night_(3)_(8030643256).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "zeevveez from Jerusalem, Israel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-09-27",
+   "width": 1024,
+   "height": 683,
+   "caption": "עמק הצבאים החשוך בלילה וברקע קטמון, ספטמבר 2012"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barley%20in%20Deer%20ValleyJerusalem-2%20%287029150081%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barley_in_Deer_ValleyJerusalem-2_(7029150081).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "zeevveez from Jerusalem, Israel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-03-30",
+   "width": 1600,
+   "height": 1202,
+   "caption": "שיבולי שעורה בעמק הצבאים, מרץ 2012"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22You%20talkin%27%20to%20me%3F%22-1%20%286862235520%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22You_talkin%27_to_me%3F%22-1_(6862235520).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "zeevveez from Jerusalem, Israel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-03-23",
+   "width": 1412,
+   "height": 956,
+   "caption": "לטאה בין הסלעים בעמק הצבאים, מרץ 2012"
   }
  ],
  "check": {

@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -238,7 +240,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -358,7 +362,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -460,7 +466,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -584,7 +594,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -640,7 +657,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -702,7 +721,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m11",
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1610,7 +1635,309 @@
    "kind": "blog"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EliHeimans02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EliHeimans02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1914",
+   "width": 386,
+   "height": 330,
+   "caption": "אלי היימנס (1861 עד 1914)"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vignet%20de%20Levende%20Natuur.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vignet_de_Levende_Natuur.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "L.W.R. Wenckebach",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910",
+   "width": 2576,
+   "height": 1322,
+   "caption": "איור הכותרת של הירחון \"דה לבנדה נאטור\" מאת ונקבאך, 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jac.%20P.%20Thijsse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jac._P._Thijsse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Roepers at German Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004",
+   "width": 430,
+   "height": 628,
+   "caption": "יאק פ' תייסה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heijmans%20groeve%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heijmans_groeve_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "holadeejay for Panor…",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 2185,
+   "height": 1066,
+   "caption": "מחצבת היימנס מצפון מערב לכפר קוטסן, 2009"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vaals-Geologisch%20monument%20Heimansgroeve%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vaals-Geologisch_monument_Heimansgroeve_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Romaine",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2010-11-22",
+   "width": 4000,
+   "height": 3000,
+   "caption": "האתר הגאולוגי מחצבת היימנס בוואלס, לימבורג, הולנד, נובמבר 2010"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steengroeve%2C%20niet%20meer%20in%20gebruik%20-%20Cottessen%20-%2020460968%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steengroeve,_niet_meer_in_gebruik_-_Cottessen_-_20460968_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Huijts, C.S.T.J. (Fotograaf)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988-05-11",
+   "width": 1200,
+   "height": 900,
+   "caption": "מחצבת היימנס בקוטסן, שכבר אינה פעילה, 11 במאי 1988"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/...van%20boven%20af%20gezien%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:...van_boven_af_gezien_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "holadeejay for Panor…",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 4928,
+   "height": 3264,
+   "caption": "מחצבת היימנס במבט מלמעלה, אוקטובר 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Zandkuil%20by%20Jac.%20P.%20Thijsse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Zandkuil_by_Jac._P._Thijsse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jac. P. Thijsse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1903",
+   "width": 1002,
+   "height": 847,
+   "caption": "בור חול בטקסל, ציור של תייסה בגיליון אפריל 1903 של הירחון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20groote%20bijenfort%20in%20de%20zandkuil%20by%20Jac.%20P.%20Thijsse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_groote_bijenfort_in_de_zandkuil_by_Jac._P._Thijsse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jac. P. Thijsse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1903",
+   "width": 1172,
+   "height": 877,
+   "caption": "\"מבצר הדבורים הגדול\" בבור החול, ציור של תייסה, אפריל 1903"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interieur%2C%20eerste%20verdieping%2C%20Heijmans%20diorama%20-%2020000118%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interieur,_eerste_verdieping,_Heijmans_diorama_-_20000118_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerard Dukker",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1998",
+   "width": 2990,
+   "height": 2916,
+   "caption": "דיורמת היימנס, דצמבר 1998"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interieur%2C%20eerste%20verdieping%2C%20Heijmans%20diorama%20-%2020000117%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interieur,_eerste_verdieping,_Heijmans_diorama_-_20000117_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerard Dukker",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1998",
+   "width": 3020,
+   "height": 3014,
+   "caption": "הקומה הראשונה ובה דיורמת היימנס, דצמבר 1998"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epen-Krijtrots%20van%20Heimans%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Epen-Krijtrots_van_Heimans_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Romaine",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-09-29",
+   "width": 3264,
+   "height": 2448,
+   "caption": "צוק הגיר של היימנס ליד אפן, לימבורג, הולנד, ספטמבר 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epen-Krijtrots%20van%20Heimans%20%2811%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Epen-Krijtrots_van_Heimans_(11).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Romaine",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-09-29",
+   "width": 3000,
+   "height": 4000,
+   "caption": "השביל אל צוק הגיר של היימנס ליד אפן, ספטמבר 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20160722Heimans%20herdenking%2044b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20160722Heimans_herdenking_44b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WeeJeeVee",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-22",
+   "width": 3203,
+   "height": 2439,
+   "caption": "אדם בדמות היימנס מאזין לנגינה באירוע לזכרו באפן, 22 ביולי 2016"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2.Overzicht.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2.Overzicht.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gwondana2000",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-09",
+   "width": 1200,
+   "height": 1600,
+   "caption": "עצים בצבעי סתיו בגן היימנס הוף, אוקטובר 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017%20Maastricht%2C%20Kleine%20Weerd%2015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2017_Maastricht,_Kleine_Weerd_15.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-25",
+   "width": 2800,
+   "height": 2167,
+   "caption": "אנדרטה ליאק פ' תייסה בשמורת קליינה ויירד במאסטריכט, 2017"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

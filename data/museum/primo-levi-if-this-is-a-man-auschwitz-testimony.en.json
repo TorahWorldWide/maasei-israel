@@ -137,7 +137,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -185,7 +188,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -269,7 +275,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -387,7 +396,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -430,7 +441,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -576,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -637,7 +652,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m14",
+    "m15",
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -712,7 +732,11 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m16",
+    "m19",
+    "m20",
+    "m21"
    ]
   }
  ],
@@ -1796,6 +1820,340 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20Levi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_Levi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1950",
+   "width": 670,
+   "height": 1024,
+   "caption": "Primo Levi, 1950s"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20Levi%20%281960%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_Levi_(1960).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1960",
+   "width": 946,
+   "height": 1024,
+   "caption": "Primo Levi reading at his desk, around 1960"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20Levi%2C%201942-1943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_Levi,_1942-1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author . Cropping and color balancing by the uploader.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1942",
+   "width": 810,
+   "height": 1042,
+   "caption": "Primo Levi in the courtyard of his maternal grandmother's estate, 1942 or 1943"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Famiglia%20Levi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Famiglia_Levi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1927",
+   "width": 1024,
+   "height": 727,
+   "caption": "Group portrait of the Levi family, January 1927"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20146-2007-0057%2C%20IG-Farbenwerke%20Auschwitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0057,_IG-Farbenwerke_Auschwitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 800,
+   "height": 495,
+   "caption": "The IG Farben Buna works at Auschwitz, 1941"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20146-2007-0056%2C%20IG-Farbenwerke%20Auschwitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2007-0056,_IG-Farbenwerke_Auschwitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 800,
+   "height": 496,
+   "caption": "The power station of the IG Farben works at Auschwitz, 1941"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FARBEN%20DWORY.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FARBEN_DWORY.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "HEROMAX",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-03-11",
+   "width": 1024,
+   "height": 902,
+   "caption": "Diagram of the IG Farben Buna works with Monowitz and other subcamps, as of 1944"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/I.G.%20Farben%20Complex%20-%20Monowice%2C%20Poland%20-%20NARA%20-%20305911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:I.G._Farben_Complex_-_Monowice,_Poland_-_NARA_-_305911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1945",
+   "width": 3000,
+   "height": 2463,
+   "caption": "Aerial photo of the I.G. Farben complex at Monowice, Poland, January 14, 1945"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fossoli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fossoli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fondazione",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008",
+   "width": 1840,
+   "height": 1224,
+   "caption": "The entrance to the Fossoli camp, 2008"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartina%20La%20tregua%20-%20Primo%20Levi.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cartina_La_tregua_-_Primo_Levi.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clop",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2009-06-07",
+   "width": 1066,
+   "height": 707,
+   "caption": "Map of Primo Levi's journey from Auschwitz to Turin, on present-day borders"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Levi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 919,
+   "height": 554,
+   "caption": "Primo Levi's visit to the memorial at the Buchenwald camp"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/201907%20Books%20by%20Primo%20Levi%20translated%20in%20Simplified%20Chinese.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:201907_Books_by_Primo_Levi_translated_in_Simplified_Chinese.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jonashtand",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-24",
+   "width": 2988,
+   "height": 4182,
+   "caption": "Books by Primo Levi in Chinese translation at a bookstore in Harbin, July 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20Storico%20della%20Civilt%C3%A0%20Contadina%20e%20della%20cultura%20popolare%20%27A.%20Montori%27.%20Il%20berretto%20dello%20scrittore.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Museo_Storico_della_Civilt%C3%A0_Contadina_e_della_cultura_popolare_%27A._Montori%27._Il_berretto_dello_scrittore.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albarubescens",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-02-18",
+   "width": 3251,
+   "height": 4461,
+   "caption": "The writer Levi's beret, donated by his sister, in a museum in Anguillara Sabazia, 2024"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marble%20plaque%20Shema%20by%20Arrigo%20Levi%20Town%20Hall%20Livorno.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marble_plaque_Shema_by_Arrigo_Levi_Town_Hall_Livorno.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LivornoDP",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-02",
+   "width": 1024,
+   "height": 768,
+   "caption": "Marble plaque with Primo Levi's poem \"Shema\", Town Hall, Livorno, 2014"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orta%20San%20Giulio%20Mario%20und%20Roberto%20Levi.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orta_San_Giulio_Mario_und_Roberto_Levi.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Goesseln",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-22",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Plaque for Mario and Roberto Levi, Primo Levi's uncle and cousin, Orta San Giulio"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca%20Primo%20Levi%20di%20Torino%20WLM%202022%2010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Biblioteca_Primo_Levi_di_Torino_WLM_2022_10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mastrocom",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-28",
+   "width": 3456,
+   "height": 4608,
+   "caption": "A portrait of Primo Levi in the Primo Levi Library, Turin, September 2022"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PRIMO%20LEVI%20by%20Sof%C3%ADa%20Gandarias.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PRIMO_LEVI_by_Sof%C3%ADa_Gandarias.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sf2000",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-05-24",
+   "width": 2214,
+   "height": 3328,
+   "caption": "A painting of Primo Levi by Sofía Gandarias, at the Hebrew University"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lapide%20Primo%20Levi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lapide_Primo_Levi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mastrocom",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-18",
+   "width": 3456,
+   "height": 4608,
+   "caption": "Primo Levi's grave in the Monumental Cemetery of Turin, September 2022"
   }
  ],
  "check": {

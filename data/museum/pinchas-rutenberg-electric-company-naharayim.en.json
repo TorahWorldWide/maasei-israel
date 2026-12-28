@@ -142,7 +142,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -186,7 +188,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -298,7 +303,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -459,7 +467,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m8",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -533,7 +546,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -602,7 +618,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -678,7 +698,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m15",
+    "m19",
+    "m20",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1664,6 +1690,370 @@
     "s7"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinhas%20Rutenberg%201941-1923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pinhas_Rutenberg_1941-1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "עובד חברת החשמל לישראל",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1923",
+   "width": 596,
+   "height": 874,
+   "caption": "Pinhas Rutenberg, director general of the electric company from 1923 to 1941"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rutenbergh%20power%20station%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rutenbergh_power_station_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. Raad",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1935",
+   "width": 1783,
+   "height": 959,
+   "caption": "The power station on the Jordan River, 1935"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Jordan%20Hydro-Electric%20Power%20House%20Opening%20Ceremony.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Jordan_Hydro-Electric_Power_House_Opening_Ceremony.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Palestine Electric Corporation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1932",
+   "width": 2851,
+   "height": 1928,
+   "caption": "Opening ceremony of the First Jordan Hydro-Electric Power House, 1932"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A4%D7%9C%D7%92%D7%AA%20%D7%92%D7%93%D7%95%D7%93%20%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94%20%D7%91%D7%94%D7%A7%D7%9E%D7%AA%20%D7%9E%D7%A4%D7%A2%D7%9C%20%D7%94%D7%97%D7%A9%D7%9E%D7%9C%20%D7%91%D7%A0%D7%94%D7%A8%D7%99%D7%99%D7%9D%201928%20btm4643.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A4%D7%9C%D7%92%D7%AA_%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%94%D7%A7%D7%9E%D7%AA_%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%97%D7%A9%D7%9E%D7%9C_%D7%91%D7%A0%D7%94%D7%A8%D7%99%D7%99%D7%9D_1928_btm4643.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1928",
+   "width": 658,
+   "height": 453,
+   "caption": "A Labour Battalion crew building the power plant at Naharayim, 1928"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20views%20of%20Palestine%20Electric%20Corporation%20Establishment%20%28P.E.C.%29%20The%20Rutenberg%20Hydro-Electric%20Works.%201931%20Oct.%20matpc.15828.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Air_views_of_Palestine_Electric_Corporation_Establishment_(P.E.C.)_The_Rutenberg_Hydro-Electric_Works._1931_Oct._matpc.15828.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Colony (Jerusalem). Photo Dept., photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1931",
+   "width": 4394,
+   "height": 3100,
+   "caption": "Air view of Rutenberg's hydro-electric works: canals, power plant and workshops, October 1931"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Rutenberg%20Hydroelectric%20Plant%20in%20Naharayim%20and%20Tel%20Or%20in%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Rutenberg_Hydroelectric_Plant_in_Naharayim_and_Tel_Or_in_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1937",
+   "width": 383,
+   "height": 600,
+   "caption": "Aerial view of the Rutenberg plant at Naharayim and the workers' quarter Tel Or, 1937"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20Aviv.%20Electric%20power%20house.%20Interior%20showing%20motors.%20matpc.02668.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv._Electric_power_house._Interior_showing_motors._matpc.02668.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Colony (Jerusalem). Photo Dept., photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 6143,
+   "height": 4442,
+   "caption": "Motors inside the Tel Aviv electric power house, between about 1920 and 1933"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinchas%20Rotenberg%20and%20his%20employees%20%281920%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pinchas_Rotenberg_and_his_employees_(1920).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "משה פינטוך",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1920",
+   "width": 2592,
+   "height": 1914,
+   "caption": "Group photo of Pinhas Rutenberg and his employees, 1920"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinhas%20Rutenberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pinhas_Rutenberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matson Photo Service, photographer.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 2829,
+   "height": 3870,
+   "caption": "Pinhas Rutenberg, founder of the Palestine Electric Company, between 1940 and 1942"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinhas%20Rutenberg%201919%20passport.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pinhas_Rutenberg_1919_passport.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Huddyhuddy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1919",
+   "width": 2522,
+   "height": 1858,
+   "caption": "The passport Pinhas Rutenberg used to escape from Odessa in 1919"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Piotr%20Moiseyevich%20Rutenberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Piotr_Moiseyevich_Rutenberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 312,
+   "height": 488,
+   "caption": "Pinhas (Pyotr) Rutenberg, early 20th century"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rutenberg%20wanted%20too.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rutenberg_wanted_too.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Департамент полиции",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 394,
+   "height": 593,
+   "caption": "Revolutionary Pyotr (Pinhas) Rutenberg in a Russian police department photo, 1900s"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A3%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%BE%20%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%B0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%BE_%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%B0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1925",
+   "width": 1199,
+   "height": 803,
+   "caption": "Title pages of The Killing of Gapon, Rutenberg's notes, Leningrad, 1925"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2087%2030%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_87_30_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1930",
+   "width": 2050,
+   "height": 2463,
+   "caption": "Pinhas Rutenberg in an etching by Hermann Struck, about 1930 or later"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LordReading.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LordReading.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Colony (Jerusalem). Photo Dept., photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 6174,
+   "height": 4397,
+   "caption": "Lord and Lady Reading with a large group inside a power house"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rutenberg%20Palestine%20Electric%20Company%20Ltd.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rutenberg_Palestine_Electric_Company_Ltd.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 3147,
+   "height": 1899,
+   "caption": "A building of Pinhas Rutenberg's Palestine Electric Company, early 20th century"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naharaym%20Plant.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naharaym_Plant.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "אסף.צ",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-02-05",
+   "width": 475,
+   "height": 529,
+   "caption": "The power plant at Naharayim, aerial photo facing east, 2007"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rutenberg%20building%20in%20Haifa%20power%20station%20-%20Haifa%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rutenberg_building_in_Haifa_power_station_-_Haifa_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Danny Gershoni",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-26",
+   "width": 4608,
+   "height": 2592,
+   "caption": "The Rutenberg building at the Haifa power station, 26 May 2022"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rutenberg%20building%20in%20Haifa%20power%20station%20-%20Haifa%2010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rutenberg_building_in_Haifa_power_station_-_Haifa_10.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Danny Gershoni",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-26",
+   "width": 2592,
+   "height": 4608,
+   "caption": "The meeting room in Rutenberg's office at the Haifa power station, 2022"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1190678%20-%20%D7%91%D7%99%D7%AA%20%D7%A8%D7%95%D7%98%D7%A0%D7%91%D7%A8%D7%92%20-%20%D7%94%D7%91%D7%99%D7%AA%20%D7%A2%D7%98%D7%95%D7%A8%20%D7%91%D7%A6%D7%9E%D7%97%D7%99%D7%94.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1190678_-_%D7%91%D7%99%D7%AA_%D7%A8%D7%95%D7%98%D7%A0%D7%91%D7%A8%D7%92_-_%D7%94%D7%91%D7%99%D7%AA_%D7%A2%D7%98%D7%95%D7%A8_%D7%91%D7%A6%D7%9E%D7%97%D7%99%D7%94.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eneemann@gmail.com",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-27",
+   "width": 4320,
+   "height": 3240,
+   "caption": "Rutenberg House, 27 September 2012"
   }
  ],
  "check": {

@@ -283,7 +283,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -667,7 +669,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m5",
+    "m9"
    ]
   },
   {
@@ -717,7 +722,14 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m10",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1745,6 +1757,197 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nadine%20Gordimer%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nadine_Gordimer_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boberger . Photo: Bengt Oberger",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010-09-24",
+   "width": 1104,
+   "height": 1472,
+   "caption": "נדין גורדימר ביריד הספרים בגטבורג, 2010"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nadine%20Gordimer%202010.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nadine_Gordimer_2010.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vogler",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-09-24",
+   "width": 2878,
+   "height": 2878,
+   "caption": "הסופרת הדרום אפריקאית נדין גורדימר מדברת ביריד הספרים בגטבורג, 2010"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20Menem%20with%20Nadine%20Gordimer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carlos_Menem_with_Nadine_Gordimer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Víctor Bugge",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1997-04-09",
+   "width": 460,
+   "height": 337,
+   "caption": "נשיא ארגנטינה מנם מקבל את פני כלת פרס נובל נדין גורדימר, אפריל 1997"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nadine%20Gordimer%20und%20David%20Grossman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nadine_Gordimer_und_David_Grossman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yaffa",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-04-29",
+   "width": 2592,
+   "height": 1944,
+   "caption": "נדין גורדימר ודויד גרוסמן, אפריל 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nadine%20Gordimer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nadine_Gordimer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yaffa Phillips",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-04-29",
+   "width": 1096,
+   "height": 1511,
+   "caption": "נדין גורדימר בשיחה עם דויד גרוסמן, אפריל 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphie%20Etgar-%20%22The%20Soft%20Voice%20of%20the%20Serpent%22%20by%20Nadine%20Gordimer%20%28Book%20cover%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raphie_Etgar-_%22The_Soft_Voice_of_the_Serpent%22_by_Nadine_Gordimer_(Book_cover).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raphie Etgar",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-15",
+   "width": 400,
+   "height": 606,
+   "caption": "כריכת ספרה של נדין גורדימר ״קולו הרך של הנחש״, בעיצוב רפי אתגר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ASC%20Leiden%20-%20Library%20-%20Shelf%20-%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Library_-_Shelf_-_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "African Studies Centre Leiden",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-12-15",
+   "width": 2272,
+   "height": 1704,
+   "caption": "ספר של נדין גורדימר על מדף הספרייה במרכז ללימודי אפריקה בליידן, 2017"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calle%20de%20Nadine%20Gordimer%2C%20Vitoria%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calle_de_Nadine_Gordimer,_Vitoria_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alavense",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-11-07",
+   "width": 4080,
+   "height": 3060,
+   "caption": "שלט רחוב על שם נדין גורדימר בעיר ויטוריה בספרד, 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panneau%20d%27information%20Nadine%20Gordimer%2C%20Nantes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Panneau_d%27information_Nadine_Gordimer,_Nantes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kalepom",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-05-05",
+   "width": 3000,
+   "height": 4000,
+   "caption": "שלט מידע על נדין גורדימר בעיר נאנט, 2024"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20rue%20Nadine%20Gordimer%2C%20Nantes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_rue_Nadine_Gordimer,_Nantes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kalepom",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-05-05",
+   "width": 4000,
+   "height": 3000,
+   "caption": "שלט רחוב נדין גורדימר בעיר נאנט, 2024"
   }
  ],
  "check": {

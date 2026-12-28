@@ -124,7 +124,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -175,7 +177,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -354,7 +360,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m16",
+    "m18",
+    "m19"
    ]
   },
   {
@@ -420,7 +429,12 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m20"
    ]
   },
   {
@@ -485,7 +499,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -580,7 +600,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -1845,6 +1867,329 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/By%20ovedc%20-%20Ben%20Ezra%20Synagogue%20-%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Ben_Ezra_Synagogue_-_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ovedc",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-04",
+   "width": 5312,
+   "height": 2988,
+   "caption": "Interior of the Ben Ezra Synagogue in Cairo, 2017"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20ezra%20synagogue%20%282638677965%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ben_ezra_synagogue_(2638677965).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "kmf164",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-07-05",
+   "width": 3504,
+   "height": 2336,
+   "caption": "Facade of the Ben Ezra Synagogue in Cairo, 2008"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/By%20ovedc%20-%20Ben%20Ezra%20Synagogue%20-%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Ben_Ezra_Synagogue_-_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ovedc",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-04",
+   "width": 5312,
+   "height": 2988,
+   "caption": "The Ben Ezra Synagogue in Cairo among trees, 2017"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Ezra%20Synagogue-3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue-3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faris knight",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-10",
+   "width": 1600,
+   "height": 1200,
+   "caption": "Entrance gate of the Ben Ezra Synagogue in Cairo, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben%20Ezra%20Synagogue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faris knight",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-10",
+   "width": 1000,
+   "height": 528,
+   "caption": "Arabic sign at the Ben Ezra Synagogue entrance: property of Cairo's Jewish community, 2011"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BenEzraAnnex.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BenEzraAnnex.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zerida at English Wikipedia ( Original text: — Zerida )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 1818,
+   "height": 1228,
+   "caption": "Annex of the Library of Jewish Heritage in Egypt at Ben Ezra Synagogue, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Affiche%2082%20Citizen%20Lambert%20-%20Jeanne%20d%27architecture%20En.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Affiche_82_Citizen_Lambert_-_Joan_of_Architecture_En.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FilmOption",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007",
+   "width": 453,
+   "height": 700,
+   "caption": "Poster of the film \"Citizen Lambert: Joan of Architecture\", 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NewYorkSeagram%2004.30.2008.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NewYorkSeagram_04.30.2008.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Noroton ( talk ) 03:19, 1 May 2008 (UTC)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2008-04-30",
+   "width": 2736,
+   "height": 4206,
+   "caption": "The Seagram Building in New York City, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio%20seagram%20%2816323229106%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_seagram_(16323229106).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Fernandes from São Paulo, Brasil",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-01-02",
+   "width": 1909,
+   "height": 2561,
+   "caption": "Plaza and entrance of the Seagram Building, designed by Mies van der Rohe, 2015"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edif%C3%ADcio%20seagram%20%2815729234343%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_seagram_(15729234343).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Fernandes from São Paulo, Brasil",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-01-02",
+   "width": 2112,
+   "height": 2816,
+   "caption": "The Seagram Building facade from the street, New York, January 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20Centre%20for%20Architecture%20%28aerial%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canadian_Centre_for_Architecture_(aerial)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lëa-Kim Châteauneuf",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-26",
+   "width": 6644,
+   "height": 3337,
+   "caption": "The Canadian Centre for Architecture seen from the air, 2020"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Centre%20Canadien%20Architecture%20Montreal.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Centre_Canadien_Architecture_Montreal.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stéphane Batigne",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 2773,
+   "height": 1953,
+   "caption": "Building of the Canadian Centre for Architecture in Montreal, 2009"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CCA%20-%20Exterior%202015-11-18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CCA_-_Exterior_2015-11-18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Winter",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-18",
+   "width": 2660,
+   "height": 3325,
+   "caption": "Entrance of the Canadian Centre for Architecture, Montreal, November 2015"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20Centre%20for%20Architecture%20Entrance%20stairs%202026.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canadian_Centre_for_Architecture_Entrance_stairs_2026.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canmenwalker",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Entrance stairs of the Canadian Centre for Architecture, 2026"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20Centre%20for%20Architecture%20Octagonal%20Gallery%202026.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canadian_Centre_for_Architecture_Octagonal_Gallery_2026.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canmenwalker",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The Octagonal Gallery of the Canadian Centre for Architecture, 2026"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20Centre%20for%20Architecture%20Main%20Galleries%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canadian_Centre_for_Architecture_Main_Galleries_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canmenwalker",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026",
+   "width": 2272,
+   "height": 1704,
+   "caption": "The main galleries of the Canadian Centre for Architecture, 2026"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CCA%20November%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CCA_November_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Winter",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-11-16",
+   "width": 2840,
+   "height": 3151,
+   "caption": "The Canadian Centre for Architecture in Montreal at night, November 2016"
   }
  ],
  "check": {

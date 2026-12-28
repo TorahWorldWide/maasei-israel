@@ -150,7 +150,13 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
    ]
   },
   {
@@ -206,7 +212,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10"
    ]
   },
   {
@@ -277,7 +284,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -417,7 +426,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -491,7 +503,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -640,7 +656,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -716,7 +734,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   }
  ],
  "disagreements": [
@@ -1743,6 +1766,339 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amir%20drori%20and%20yigael%20yadin%20at%20masada.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amir_drori_and_yigael_yadin_at_masada.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1963",
+   "width": 1377,
+   "height": 2142,
+   "caption": "Amir Drori and Yigael Yadin at the Masada excavations, 1963"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigael%20Yadin%20%28997009326873905171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigael_Yadin_(997009326873905171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1963",
+   "width": 1615,
+   "height": 1664,
+   "caption": "Yigael Yadin looking through a book among bookshelves, 1963"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armor%20Scales%20Massada.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armor_Scales_Massada.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Superikonoskop",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-08",
+   "width": 4752,
+   "height": 3168,
+   "caption": "Armor scales dated 73 AD, found in the Northern Palace at Masada, Israel Museum"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almacenes%20y%20telecabina%20desde%20palacio%20norte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Almacenes_y_telecabina_desde_palacio_norte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file is a work by Takashi kurita . Please, credit this: Álvaro C.E. I would appreciate being notified (acantos30 hotmail.com) if you use my work outside Wi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-22",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Part of the Northern Palace at Masada and the cable car, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masada%20051013%20Synagogue%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Masada_051013_Synagogue_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oren Rozen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-05",
+   "width": 2000,
+   "height": 1333,
+   "caption": "The ancient synagogue at Masada, 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlmacenesMasada2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AlmacenesMasada2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file is a work by Takashi kurita . Please, credit this: Álvaro C.E. I would appreciate being notified (acantos30 hotmail.com) if you use my work outside Wi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-22",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The storerooms of the Northern Palace at Masada, 2014"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20massada%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_massada_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Ventura",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1152,
+   "height": 864,
+   "caption": "Inside the synagogue at Masada, with its rows of seats along the wall"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D512-110%20Yadin%2C%20Ben-Gurion%20and%20Peres.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D512-110_Yadin,_Ben-Gurion_and_Peres.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Pridan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1958-09-01",
+   "width": 3072,
+   "height": 2048,
+   "caption": "David Ben-Gurion, Yigael Yadin and Shimon Peres visiting the Hazor excavations, September 1958"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigael%20Yadin%2C%20Chief%20of%20General%20Staff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigael_Yadin,_Chief_of_General_Staff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 599,
+   "height": 800,
+   "caption": "Yigael Yadin in uniform as chief of the General Staff"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Members%20of%20Israeli%20Delegation%20to%20Armistice%20talks%20in%20Rhodes%2C%20January%201949.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Members_of_Israeli_Delegation_to_Armistice_talks_in_Rhodes,_January_1949.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israeli GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1949-01-03",
+   "width": 2610,
+   "height": 2292,
+   "caption": "Harkabi, Simon, Yadin and Rabin study a map at the Rhodes armistice talks, January 1949"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D357-089%20Yigael%20%26%20Carmella%20Yadin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D357-089_Yigael_%26_Carmella_Yadin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Eldan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1949-12-01",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Yigael Yadin and his wife Carmella, December 1949"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D357-090%20%2841048657282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D357-090_(41048657282).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israeli GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1950",
+   "width": 2000,
+   "height": 1334,
+   "caption": "Chief of Staff Yadin with General Riley of the United Nations in Jerusalem, April 1950"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D844-120%20%2826220832557%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D844-120_(26220832557).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israeli GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1948",
+   "width": 2000,
+   "height": 1339,
+   "caption": "Yigael Yadin, Henry Morgenthau and Yaacov Dori at army headquarters, October 1948"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/7th%20Armored%20Brigade%20%28997009323271705171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:7th_Armored_Brigade_(997009323271705171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1950",
+   "width": 1297,
+   "height": 1314,
+   "caption": "Yigael Yadin, Moshe Dayan and the brigade commander salute the soldiers, 1950"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leader%20of%20the%20Democratic%20Movement%20for%20Change%2C%20Yigael%20Yadin%2C%20held%20a%20press%20conference%20%28FL50354082%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leader_of_the_Democratic_Movement_for_Change,_Yigael_Yadin,_held_a_press_conference_(FL50354082).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yosi Rot",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 2047,
+   "height": 3335,
+   "caption": "Yigael Yadin at a press conference, January 1977"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Begin%20and%20Yadin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Begin_and_Yadin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nino Herman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1980-07-29",
+   "width": 3012,
+   "height": 2048,
+   "caption": "Prime Minister Menachem Begin and his deputy Yigael Yadin in the Knesset, July 1980"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yadin22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yadin22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "תמר הירדני - תמרה at Hebrew Wikipedia",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 700,
+   "height": 525,
+   "caption": "Yigael Yadin's gravestone on Mount Herzl, 2008"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/YIGAEL%20YADIN%20MONUMENT.RAMLA.ISRAEL.%D7%A4%D7%A1%D7%9C%20%D7%99%D7%92%D7%90%D7%9C%20%D7%99%D7%93%D7%99%D7%9F%20%D7%91%D7%A8%D7%9E%D7%9C%D7%94.%D7%A8%D7%97%D7%91%D7%AA%20%D7%9E%D7%91%D7%A6%D7%A2%20%D7%93%D7%A0%D7%99.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YIGAEL_YADIN_MONUMENT.RAMLA.ISRAEL.%D7%A4%D7%A1%D7%9C_%D7%99%D7%92%D7%90%D7%9C_%D7%99%D7%93%D7%99%D7%9F_%D7%91%D7%A8%D7%9E%D7%9C%D7%94.%D7%A8%D7%97%D7%91%D7%AA_%D7%9E%D7%91%D7%A6%D7%A2_%D7%93%D7%A0%D7%99.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avisadehh",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-09-22",
+   "width": 1868,
+   "height": 4000,
+   "caption": "The Yigael Yadin monument in Ramla, 2024"
   }
  ],
  "check": {

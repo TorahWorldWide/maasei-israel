@@ -159,7 +159,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m19",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -225,7 +233,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +285,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +439,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m5"
    ]
   },
   {
@@ -692,7 +709,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m18",
+    "m22",
+    "m23",
+    "m24"
+   ]
   }
  ],
  "disagreements": [
@@ -1687,6 +1712,381 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%E2%80%93first%20all%20female%20spacewalk%20in%20history-2019-10-18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir%E2%80%93first_all_female_spacewalk_in_history-2019-10-18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "Jessica Meir waves during the first all-woman spacewalk, October 18, 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS%20Expedition%2061%20crew%20before%20first%20all-female%20spacewalk%20in%20history%20%E2%80%93%202019-10-18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS_Expedition_61_crew_before_first_all-female_spacewalk_in_history_%E2%80%93_2019-10-18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "The Expedition 61 crew as Meir and Koch prepare to exit the station, Oct. 18, 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20official%20portrait%20in%20an%20EMU.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_official_portrait_in_an_EMU.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josh Valcarcel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2018",
+   "width": 6876,
+   "height": 8595,
+   "caption": "Astronaut Jessica Meir in a spacewalk suit, 2018"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20-%20Neutral%20Buoyancy%20Laboratory%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_-_Neutral_Buoyancy_Laboratory_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josh Valcarcel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2019",
+   "width": 3464,
+   "height": 4618,
+   "caption": "Jessica Meir before spacewalk training in NASA's Neutral Buoyancy Laboratory, February 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expedition%2061%20Crew%20Wave%20Farewell%20%28NHQ201909250003%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expedition_61_Crew_Wave_Farewell_(NHQ201909250003).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bill Ingalls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 4218,
+   "height": 4065,
+   "caption": "Meir, Almansoori and Skripochka wave before boarding the Soyuz MS-15, September 2019"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-60%20Soyuz%20MS-15%20crew%20ship%20ascending%20into%20space%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-60_Soyuz_MS-15_crew_ship_ascending_into_space_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/Christina Koch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 3712,
+   "height": 2620,
+   "caption": "The Soyuz carrying Meir rises into space, photographed by Christina Koch, Sept. 25, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-61%20EVA-4%20%28b%29%20Jessica%20Meir%20at%20the%20robotics%20workstation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-61_EVA-4_(b)_Jessica_Meir_at_the_robotics_workstation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "Jessica Meir controls the Canadarm2 robotic arm on the space station, November 2019"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expedition%2062%20Soyuz%20Landing%20%28NHQ202004170014%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expedition_62_Soyuz_Landing_(NHQ202004170014).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/GCTC/Andrey Shelepin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2020",
+   "width": 3000,
+   "height": 2000,
+   "caption": "Jessica Meir after landing in Kazakhstan following 205 days in space, April 17, 2020"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/iss074e0789734/iss074e0789734~large.jpg",
+   "source_page": "https://images.nasa.gov/details/iss074e0789734",
+   "source_name": "NASA",
+   "credit": "NASA/JSC",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2016",
+   "caption": "Jessica Meir's selfie during a spacewalk, June 30, 2026"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%20class%20of%20NASA%20astronauts.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2013_class_of_NASA_astronauts.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014",
+   "width": 4000,
+   "height": 3200,
+   "caption": "NASA's 2013 astronaut class, including Jessica Meir, January 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20astronaut%20candidate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_astronaut_candidate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 2493,
+   "height": 3307,
+   "caption": "Jessica Meir of Caribou, Maine, selected for NASA's 2013 astronaut candidate class"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20U.%20Meir%20works%20with%20survival%20gear.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_U._Meir_works_with_survival_gear.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lauren Harnett",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 3696,
+   "height": 2456,
+   "caption": "Jessica Meir in wilderness survival training near Rangeley, Maine, August 2013"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Introducing%20the%202013%20Astronaut%20Class.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Introducing_the_2013_Astronaut_Class.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 1024,
+   "height": 682,
+   "caption": "NASA's 2013 astronaut class with an Orion capsule in Houston, August 20, 2013"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soyuz%20MS-15%20crew%20in%20front%20of%20the%20Soyuz%20spacecraft%20simulator%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Soyuz_MS-15_crew_in_front_of_the_Soyuz_spacecraft_simulator_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mark Sowa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 3344,
+   "height": 2217,
+   "caption": "Almansoori, Skripochka and Meir at crew exams in Star City, Russia, August 2019"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-61%20Jessica%20Meir%20waters%20Mizuna%20mustard%20greens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-61_Jessica_Meir_waters_Mizuna_mustard_greens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "Jessica Meir waters Mizuna mustard greens on the space station, October 2019"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Duque%20participates%20in%20Ultrasound%20proficiency%20training%20with%20Jessica%20Meir.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pedro_Duque_participates_in_Ultrasound_proficiency_training_with_Jessica_Meir.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2003",
+   "width": 3032,
+   "height": 2008,
+   "caption": "Instructor Jessica Meir assists Pedro Duque in ultrasound training, August 2003"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth-to-space%20call%20from%20the%20Oval%20Office%20seen%20at%20Mission%20Control.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Earth-to-space_call_from_the_Oval_Office_seen_at_Mission_Control.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2017",
+   "width": 5396,
+   "height": 3597,
+   "caption": "Jessica Meir in Mission Control during an Oval Office call to the space station, April 2017"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20portrait%20in%20a%20WB-57%20flight%20suit%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_portrait_in_a_WB-57_flight_suit_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2016",
+   "width": 5412,
+   "height": 7216,
+   "caption": "Jessica Meir in a WB-57 high altitude flight suit, 2016"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/iss074e0365172/iss074e0365172~large.jpg",
+   "source_page": "https://images.nasa.gov/details/iss074e0365172",
+   "source_name": "NASA",
+   "credit": "NASA/JSC",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2026",
+   "caption": "Jessica Meir prepares a spacesuit helmet in the station's Quest airlock, March 2026"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20four%20members%20of%20NASA%27s%20SpaceX%20Crew-12%20mission%20to%20the%20International%20Space%20Station%20%28jsc2026e004045%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_four_members_of_NASA%27s_SpaceX_Crew-12_mission_to_the_International_Space_Station_(jsc2026e004045).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA Johnson Space Center",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2025-10-17",
+   "width": 5000,
+   "height": 4000,
+   "caption": "The crew of NASA's SpaceX Crew-12 mission, including Jessica Meir, 2025"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/NHQ202009150005/NHQ202009150005~medium.jpg",
+   "source_page": "https://images.nasa.gov/details/NHQ202009150005",
+   "source_name": "NASA",
+   "credit": "NASA/Bill Ingalls",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2020",
+   "caption": "Jessica Meir in the Blue Flight Control Room at Johnson Space Center, September 2020"
   }
  ],
  "check": {

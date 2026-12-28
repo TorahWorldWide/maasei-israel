@@ -41,7 +41,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -304,7 +306,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -430,7 +434,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -552,7 +558,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -687,7 +696,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1540,7 +1551,101 @@
    "date": "1956-01-17"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zvi%20Tabor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zvi_Tabor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Pridan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1955-07-03",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Dr. Zvi Tabor with his invention that absorbs sun rays and turns them into heat, July 3, 1955"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zvi%20Tabor%20and%20Solar%20hot%20water%20panels.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zvi_Tabor_and_Solar_hot_water_panels.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Pridan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1964-08-04",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Tabor displays a solar energy power unit on his lab roof at the Hebrew University, 1964"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafika6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafika6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mr.mu517j",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 2484,
+   "height": 3512,
+   "caption": "Diagram of water heating with a solar panel"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornbirn-damaged%20Solar%20water%20heating%20system-03ASD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dornbirn-damaged_Solar_water_heating_system-03ASD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Asurnipal",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-26",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Panel from a dismantled solar water heating system in Dornbirn, Austria, 2020"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Warm%20water%20producerend%20apparaat%20op%20zonne-energie%20ingenieursschool%20%27Ecole%20d%27Ingenieurs%20te%20Ouagadougou%20TMnr%2020010406.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Warm_water_producerend_apparaat_op_zonne-energie_ingenieursschool_%27Ecole_d%27Ingenieurs_te_Ouagadougou_TMnr_20010406.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jan Broekhuijse",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1979",
+   "width": 492,
+   "height": 700,
+   "caption": "Solar water heating device at an engineering school in Ouagadougou, 1979"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

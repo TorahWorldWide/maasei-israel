@@ -151,7 +151,15 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5",
+    "m10",
+    "m14",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22"
    ]
   },
   {
@@ -249,7 +257,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m23"
+   ]
   },
   {
    "id": "s4",
@@ -377,7 +388,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -507,7 +522,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4",
+    "m11"
    ]
   },
   {
@@ -564,7 +582,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -639,7 +660,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -699,7 +722,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1755,6 +1781,401 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A0%D7%92%D7%9C.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A0%D7%92%D7%9C.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-01",
+   "width": 4160,
+   "height": 3120,
+   "caption": "Engel House, 84 Rothschild Boulevard, Tel Aviv, April 2019"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/84%20Rothschild%20Boulevard%20Engel%20House%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:84_Rothschild_Boulevard_Engel_House_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Engel House, 84 Rothschild Boulevard, December 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angel%20house.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Angel_house.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יצחק קלטר (Transferred by Matanya /Original uploaded by Archiuser )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011-03-13",
+   "width": 505,
+   "height": 348,
+   "caption": "Engel House, designed by Zeev Rechter, about 1940"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nitza%20Szmuk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nitza_Szmuk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "פטר סמוק",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-07-17",
+   "width": 1417,
+   "height": 2015,
+   "caption": "Architect Nitza Metzger-Szmuk, who documented and preserved International Style buildings"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zina%20Dizengoff%20Circle%20in%20the%201940s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zina_Dizengoff_Circle_in_the_1940s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1938",
+   "width": 1386,
+   "height": 932,
+   "caption": "Zina Dizengoff Circle, Tel Aviv, in the 1940s"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/69%20Rothschild%20Boulevard%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:69_Rothschild_Boulevard_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 2516,
+   "height": 2358,
+   "caption": "A White City building during works, 69 Rothschild Boulevard, December 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max-Liebling%20House%20%2815%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max-Liebling_House_(15).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Laliv g",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-11-07",
+   "width": 2240,
+   "height": 3968,
+   "caption": "Max Liebling House, the White City Center, 29 Idelson Street, November 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20Aviv%20Ben%20Gurion%20-%20Emil%20Zola%202011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Ben_Gurion_-_Emil_Zola_2011.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elekhh",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-03",
+   "width": 1545,
+   "height": 1545,
+   "caption": "A 1935 building at Ben Gurion and Emile Zola streets, renovated in 1995"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/18%20Bialik%20St%20-%20round%20balconies%20from%20left.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:18_Bialik_St_-_round_balconies_from_left.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marsupium",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-01-04",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Feldmann House, 18 Bialik Street, built in 1934 and under preservation"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HaYarkon%2096.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HaYarkon_96.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artem.G",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-07-09",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The Bauhaus building at 96 HaYarkon Street, July 2022"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thermometre%20House%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thermometre_House_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BergA",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-11-19",
+   "width": 1840,
+   "height": 2490,
+   "caption": "The Thermometer House in Tel Aviv, November 2010"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Geddes%20Plan%20for%20Tel%20Aviv%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Geddes_Plan_for_Tel_Aviv_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Patrick Geddes (1854-1932)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1925",
+   "width": 628,
+   "height": 1000,
+   "caption": "Patrick Geddes's master plan for Tel Aviv, 1925"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/71%20Rothschild%20Boulevard%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:71_Rothschild_Boulevard_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1962,
+   "height": 2239,
+   "caption": "Rieger House, 71 Rothschild Boulevard, designed by Zeev Rechter, 1934"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/118%20Rothschild%20Boulevard%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:118_Rothschild_Boulevard_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 3264,
+   "height": 2448,
+   "caption": "An unusual \"thermometer\" facade at 118 Rothschild Boulevard, December 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5Lavontin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:5Lavontin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Idobi ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1854,
+   "height": 1229,
+   "caption": "A run-down building at 5 Lavontin Street, Tel Aviv, March 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/63%20Rothschild%20Boulevard%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:63_Rothschild_Boulevard_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 2461,
+   "height": 2440,
+   "caption": "A building with a \"thermometer\" window column, 63 Rothschild Boulevard, December 2007"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avezerman%20House.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Avezerman_House.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "FLLL",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-12-15",
+   "width": 1536,
+   "height": 2048,
+   "caption": "Avezerman House, 5 Bialik Street, built in 1938"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hahagana%20masarik.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hahagana_masarik.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 1600,
+   "height": 1200,
+   "caption": "An International Style house at King George and Netzah Israel streets"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beit%20Rekanatti.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beit_Rekanatti.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Sambach",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2007",
+   "width": 1025,
+   "height": 1196,
+   "caption": "Recanati House, at Menachem Begin and Mazeh streets, 2007"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beit%20dfus%20haaretz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beit_dfus_haaretz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Sambach",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2007",
+   "width": 1000,
+   "height": 750,
+   "caption": "The Haaretz printing house on Mazeh Street, October 2007"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bauhaus%20in%20Tel%20Aviv%2019940522-28%2C%20HRO%20MSH.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bauhaus_in_Tel_Aviv_19940522-28,_HRO_MSH.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ulf Heinsohn",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-01",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Poster of a Bauhaus in Tel Aviv event, May 1994"
   }
  ],
  "check": {

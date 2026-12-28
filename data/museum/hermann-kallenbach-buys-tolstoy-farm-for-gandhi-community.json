@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -173,7 +175,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -317,7 +322,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -383,7 +391,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -475,7 +486,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -532,7 +545,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -600,7 +615,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -1731,7 +1750,207 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Tolstoy%20Farm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Tolstoy_Farm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 479,
+   "height": 300,
+   "caption": "חברי חוות טולסטוי בדרום אפריקה, ובהם הרמן קלנבך וגנדי, 1910"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolstoy%20farm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tolstoy_farm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1913",
+   "width": 480,
+   "height": 275,
+   "caption": "חוות טולסטוי וסביבתה, 1913"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%2C%20Sonia%20Schlesin%2C%20Hermann%20Kallenbach.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi,_Sonia_Schlesin,_Hermann_Kallenbach.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913",
+   "width": 2164,
+   "height": 3196,
+   "caption": "גנדי, מזכירתו סוניה שלזין והרמן קלנבך, 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MGandhi%20%281917%29%2005%20pg%20lxix%20%281%29%20Mr%20H%20Kallenbach.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MGandhi_(1917)_05_pg_lxix_(1)_Mr_H_Kallenbach.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1917",
+   "width": 766,
+   "height": 945,
+   "caption": "הרמן קלנבך, איור מספר על גנדי שיצא לאור ב-1917"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Tolstoy%20farm%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Tolstoy_farm_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1912",
+   "width": 479,
+   "height": 398,
+   "caption": "גנדי, קסטורבה וסוניה שלזין (ראשונה מימין) בחוות טולסטוי, יוני 1912"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tolstoy%20farm%20and%20surroundings.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tolstoy_farm_and_surroundings.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1913",
+   "width": 480,
+   "height": 289,
+   "caption": "חוות טולסטוי והשטח סביבה, 1913"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Countryside%20near%20Tolstoy%20farm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Countryside_near_Tolstoy_farm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1913",
+   "width": 480,
+   "height": 310,
+   "caption": "הנוף הכפרי ליד חוות טולסטוי בדרום אפריקה, 1913"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schlesin%2C%20Gandhi%20and%20Kallenbach%20after%20the%20Great%20March.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schlesin,_Gandhi_and_Kallenbach_after_the_Great_March.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown page 146 taken in 1913 (South Africa has 50 year rule)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2013-07-27",
+   "width": 711,
+   "height": 807,
+   "caption": "סוניה שלזין, גנדי והרמן קלנבך אחרי הצעדה הגדולה, 1913"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahatma%20Gandhi%20Herman%20Kallenbach%20and%20Sonja%20Schlesin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mahatma_Gandhi_Herman_Kallenbach_and_Sonja_Schlesin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2013-07-27",
+   "width": 700,
+   "height": 466,
+   "caption": "גנדי עם הרמן קלנבך, סוניה שלזין ואחרים אחרי מאסרו, 1913"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20group%20Gokhale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_group_Gokhale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1912",
+   "width": 3328,
+   "height": 2232,
+   "caption": "קלנבך, גנדי וגוקהלה בקבוצה בדרבן, בביקור גוקהלה בדרום אפריקה, 1912"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Satyagraha%20House%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Satyagraha_House_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James Ball",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-08",
+   "width": 1024,
+   "height": 768,
+   "caption": "הבית שבנה האדריכל הרמן קלנבך וגר בו עם גנדי ב-1908 וב-1909"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -144,7 +144,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
    ]
   },
   {
@@ -266,7 +271,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -334,7 +341,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -446,7 +458,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -727,7 +741,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1769,6 +1785,216 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20flight%20of%20a%20griffon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_flight_of_a_griffon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artemy Voikhansky",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-02",
+   "width": 4962,
+   "height": 3722,
+   "caption": "נשר מקראי בתעופה מעל הכרמל, צולם בשמורת החי-בר, 2 בספטמבר 2017"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20-%20Vulture%20%283%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_-_Vulture_(3).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "נשרים בכלוב האקלום בחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20-%20Vulture%20%282%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_-_Vulture_(2).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "נשרים על גג כלוב האקלום בחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%289%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(9).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "שלט של פרויקט \"פורשים כנף\" בחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%2811%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(11).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "תחנת האכלה לנשרים על הרכס שמול חי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%282%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(2).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "הכניסה לחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%284%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(4).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "שמורת חי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%283%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(3).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "מרפסת התצפית בחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "מבנה ההדרכה בחי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmel%20Hai-Bar%20%286%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carmel_Hai-Bar_(6).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-27",
+   "width": 2736,
+   "height": 3648,
+   "caption": "שלט המסביר מהו חי-בר, חי-בר כרמל, 27 במאי 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gyps%20fulvus%20-Basque%20Country-8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_-Basque_Country-8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Markel Olano, goierritarra1",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-10-26",
+   "width": 1888,
+   "height": 2843,
+   "caption": "נשר מקראי צעיר בארלר שבחבל הבסקים, אוקטובר 2008"
   }
  ],
  "check": {

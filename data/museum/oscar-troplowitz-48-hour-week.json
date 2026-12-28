@@ -157,7 +157,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -364,7 +366,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -552,7 +556,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -675,7 +682,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -726,7 +737,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1698,6 +1715,231 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20N%C3%B6lken%2C%20Oscar%20Troplowitz%2C%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franz_N%C3%B6lken,_Oscar_Troplowitz,_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Nölken",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1916",
+   "width": 1200,
+   "height": 1555,
+   "caption": "דיוקן של אוסקר טרופלוביץ, ציור של פרנץ נלקן, 1916"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ring%2026%20%28Gleiwitz%29%20im%20Jahr%201900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ring_26_(Gleiwitz)_im_Jahr_1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verlag des Oberschlesischen Wanderers, Gleiwitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 3312,
+   "height": 2168,
+   "caption": "גלויה ישנה של כיכר השוק בגלייביץ, סוף המאה ה-19"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Troplowitz-Haus%2C%20Agnesstra%C3%9Fe%201%20in%20Hamburg%20%28entst%C3%BCrzt%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Troplowitz-Haus,_Agnesstra%C3%9Fe_1_in_Hamburg_(entst%C3%BCrzt).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alinea , nachbearbeitet von Telrúnya",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 1844,
+   "height": 1451,
+   "caption": "בית טרופלוביץ ברחוב אגנס 1 בהמבורג, שנבנה ב-1908 עד 1909"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GrabmalTroplowitz%20FriedhofOhlsdorf4.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GrabmalTroplowitz_FriedhofOhlsdorf4.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-08",
+   "width": 2808,
+   "height": 2156,
+   "caption": "קבר משפחות טרופלוביץ ומנקייביץ בבית העלמין אולסדורף בהמבורג, 2015"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GrabmalTroplowitz%20FriedhofOhlsdorf1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GrabmalTroplowitz_FriedhofOhlsdorf1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-08",
+   "width": 3000,
+   "height": 2270,
+   "caption": "לוח זיכרון לד\"ר אוסקר טרופלוביץ ליד קברו באולסדורף, המבורג, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%20mit%20Hunden%20Arthur%20Bock%20Plakette.NNW.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diana_mit_Hunden_Arthur_Bock_Plakette.NNW.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NordNordWest",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2012-05-01",
+   "width": 3648,
+   "height": 2736,
+   "caption": "לוחית בפארק העירוני בהמבורג: ד\"ר אוסקר טרופלוביץ תרם את הפסל של ארתור בוק"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%20mit%20Hunden%20Arthur%20Bock%203.NNW.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diana_mit_Hunden_Arthur_Bock_3.NNW.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NordNordWest",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2012-05-01",
+   "width": 3648,
+   "height": 2736,
+   "caption": "הפסל \"דיאנה עם כלבים\" של ארתור בוק בפארק העירוני בהמבורג, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Troplowitzstra%C3%9Fe%20Stra%C3%9Fenschild%20Hamburg-Hoheluft-West.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Troplowitzstra%C3%9Fe_Stra%C3%9Fenschild_Hamburg-Hoheluft-West.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-02-18",
+   "width": 4608,
+   "height": 3456,
+   "caption": "שלט רחוב טרופלוביץ בשכונת הוהלופט מערב בהמבורג, 2021"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnesstra%C3%9Fe%201%20in%20Hamburg-Winterhude%20%2801%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Agnesstra%C3%9Fe_1_in_Hamburg-Winterhude_(01).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Minderbinder",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-12-02",
+   "width": 3804,
+   "height": 2756,
+   "caption": "וילה טרופלוביץ בהמבורג בשמש הבוקר, דצמבר 2021"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GrabmalTroplowitz%20FriedhofOhlsdorf5.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GrabmalTroplowitz_FriedhofOhlsdorf5.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-19",
+   "width": 3000,
+   "height": 2250,
+   "caption": "מבנה העמודים מעל קברם של אוסקר טרופלוביץ ואשתו גרטרוד, המבורג, 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GrabmalTroplowitz%20FriedhofOhlsdorf8.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GrabmalTroplowitz_FriedhofOhlsdorf8.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-19",
+   "width": 2250,
+   "height": 3000,
+   "caption": "המצבה של אוסקר וגרטרוד טרופלוביץ בבית העלמין אולסדורף, אפריל 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana%20mit%20Hunden%20von%20Arthur%20Bock%20im%20Kurgarten%20des%20Stadtparks%20in%20Hamburg-Winterhude%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diana_mit_Hunden_von_Arthur_Bock_im_Kurgarten_des_Stadtparks_in_Hamburg-Winterhude_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claus-Joachim Dickow",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-10-14",
+   "width": 1280,
+   "height": 960,
+   "caption": "הפסל \"דיאנה עם כלבים\", מתנת טרופלוביץ להמבורג, מבט אל הגן, 2007"
   }
  ],
  "check": {

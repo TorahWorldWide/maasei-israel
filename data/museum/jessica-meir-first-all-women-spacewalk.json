@@ -159,7 +159,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m19",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -225,7 +233,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +285,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +439,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m5"
    ]
   },
   {
@@ -692,7 +709,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m18",
+    "m22",
+    "m23",
+    "m24"
+   ]
   }
  ],
  "disagreements": [
@@ -1687,6 +1712,381 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%E2%80%93first%20all%20female%20spacewalk%20in%20history-2019-10-18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir%E2%80%93first_all_female_spacewalk_in_history-2019-10-18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "ג׳סיקה מאיר מנופפת למצלמה בהליכת החלל הראשונה של נשים בלבד, 18 באוקטובר 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS%20Expedition%2061%20crew%20before%20first%20all-female%20spacewalk%20in%20history%20%E2%80%93%202019-10-18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS_Expedition_61_crew_before_first_all-female_spacewalk_in_history_%E2%80%93_2019-10-18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "צוות משלחת 61 עם מאיר וקוק לפני יציאתן להליכת החלל, 18 באוקטובר 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20official%20portrait%20in%20an%20EMU.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_official_portrait_in_an_EMU.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josh Valcarcel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2018",
+   "width": 6876,
+   "height": 8595,
+   "caption": "האסטרונאוטית ג׳סיקה מאיר בחליפת הליכת חלל, 2018"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20-%20Neutral%20Buoyancy%20Laboratory%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_-_Neutral_Buoyancy_Laboratory_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josh Valcarcel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2019",
+   "width": 3464,
+   "height": 4618,
+   "caption": "ג׳סיקה מאיר לפני כניסה לבריכת האימונים של נאס״א להליכות חלל, פברואר 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expedition%2061%20Crew%20Wave%20Farewell%20%28NHQ201909250003%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expedition_61_Crew_Wave_Farewell_(NHQ201909250003).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bill Ingalls",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 4218,
+   "height": 4065,
+   "caption": "מאיר, אלמנסורי וסקריפוצ׳קה נפרדים לשלום לפני העלייה לסויוז, ספטמבר 2019"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-60%20Soyuz%20MS-15%20crew%20ship%20ascending%20into%20space%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-60_Soyuz_MS-15_crew_ship_ascending_into_space_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/Christina Koch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 3712,
+   "height": 2620,
+   "caption": "החללית סויוז שנשאה את מאיר עולה לחלל, בצילום של כריסטינה קוק, 25 בספטמבר 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-61%20EVA-4%20%28b%29%20Jessica%20Meir%20at%20the%20robotics%20workstation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-61_EVA-4_(b)_Jessica_Meir_at_the_robotics_workstation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "ג׳סיקה מאיר מפעילה את הזרוע הרובוטית בתחנת החלל, נובמבר 2019"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expedition%2062%20Soyuz%20Landing%20%28NHQ202004170014%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expedition_62_Soyuz_Landing_(NHQ202004170014).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/GCTC/Andrey Shelepin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2020",
+   "width": 3000,
+   "height": 2000,
+   "caption": "ג׳סיקה מאיר לאחר הנחיתה בקזחסטן בתום 205 ימים בחלל, 17 באפריל 2020"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/iss074e0789734/iss074e0789734~large.jpg",
+   "source_page": "https://images.nasa.gov/details/iss074e0789734",
+   "source_name": "NASA",
+   "credit": "NASA/JSC",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2016",
+   "caption": "תמונה עצמית של ג׳סיקה מאיר בהליכת חלל, 30 ביוני 2026"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%20class%20of%20NASA%20astronauts.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2013_class_of_NASA_astronauts.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014",
+   "width": 4000,
+   "height": 3200,
+   "caption": "מחזור האסטרונאוטים של נאס״א משנת 2013, ובו ג׳סיקה מאיר, ינואר 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20astronaut%20candidate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_astronaut_candidate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 2493,
+   "height": 3307,
+   "caption": "ג׳סיקה מאיר מהעיירה קריבו במיין עם בחירתה למחזור האסטרונאוטים, 2013"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20U.%20Meir%20works%20with%20survival%20gear.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_U._Meir_works_with_survival_gear.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lauren Harnett",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 3696,
+   "height": 2456,
+   "caption": "ג׳סיקה מאיר באימון הישרדות ביער ליד ריינג׳לי, מיין, אוגוסט 2013"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Introducing%20the%202013%20Astronaut%20Class.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Introducing_the_2013_Astronaut_Class.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2013",
+   "width": 1024,
+   "height": 682,
+   "caption": "מחזור האסטרונאוטים של 2013 לצד חללית אוריון ביוסטון, 20 באוגוסט 2013"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soyuz%20MS-15%20crew%20in%20front%20of%20the%20Soyuz%20spacecraft%20simulator%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Soyuz_MS-15_crew_in_front_of_the_Soyuz_spacecraft_simulator_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mark Sowa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2019",
+   "width": 3344,
+   "height": 2217,
+   "caption": "אלמנסורי, סקריפוצ׳קה ומאיר במבחני הצוות בעיר הכוכבים ברוסיה, אוגוסט 2019"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-61%20Jessica%20Meir%20waters%20Mizuna%20mustard%20greens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISS-61_Jessica_Meir_waters_Mizuna_mustard_greens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2019",
+   "width": 5568,
+   "height": 3712,
+   "caption": "ג׳סיקה מאיר משקה עלי חרדל מיזונה בתחנת החלל, אוקטובר 2019"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro%20Duque%20participates%20in%20Ultrasound%20proficiency%20training%20with%20Jessica%20Meir.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pedro_Duque_participates_in_Ultrasound_proficiency_training_with_Jessica_Meir.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2003",
+   "width": 3032,
+   "height": 2008,
+   "caption": "ג׳סיקה מאיר מדריכה את פדרו דוקה באימון אולטרסאונד ביוסטון, אוגוסט 2003"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth-to-space%20call%20from%20the%20Oval%20Office%20seen%20at%20Mission%20Control.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Earth-to-space_call_from_the_Oval_Office_seen_at_Mission_Control.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2017",
+   "width": 5396,
+   "height": 3597,
+   "caption": "ג׳סיקה מאיר בחדר הבקרה בעת שיחה מהבית הלבן לתחנת החלל, אפריל 2017"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica%20Meir%20portrait%20in%20a%20WB-57%20flight%20suit%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_portrait_in_a_WB-57_flight_suit_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Markowitz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2016",
+   "width": 5412,
+   "height": 7216,
+   "caption": "ג׳סיקה מאיר בחליפת טיסה לגובה רב, 2016"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/iss074e0365172/iss074e0365172~large.jpg",
+   "source_page": "https://images.nasa.gov/details/iss074e0365172",
+   "source_name": "NASA",
+   "credit": "NASA/JSC",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2026",
+   "caption": "ג׳סיקה מאיר מכינה קסדה לחליפת חלל בתא היציאה של תחנת החלל, מרץ 2026"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20four%20members%20of%20NASA%27s%20SpaceX%20Crew-12%20mission%20to%20the%20International%20Space%20Station%20%28jsc2026e004045%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_four_members_of_NASA%27s_SpaceX_Crew-12_mission_to_the_International_Space_Station_(jsc2026e004045).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA Johnson Space Center",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2025-10-17",
+   "width": 5000,
+   "height": 4000,
+   "caption": "צוות קרו 12 של נאס״א וספייס אקס, ובו ג׳סיקה מאיר, 2025"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/NHQ202009150005/NHQ202009150005~medium.jpg",
+   "source_page": "https://images.nasa.gov/details/NHQ202009150005",
+   "source_name": "NASA",
+   "credit": "NASA/Bill Ingalls",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2020",
+   "caption": "ג׳סיקה מאיר בחדר הבקרה הכחול במרכז החלל ג׳ונסון ביוסטון, ספטמבר 2020"
   }
  ],
  "check": {

@@ -309,7 +309,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -459,7 +463,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m7",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -520,7 +528,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -606,7 +619,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m9",
+    "m11",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -654,7 +673,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m21"
+   ]
   },
   {
    "id": "s10",
@@ -710,7 +732,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1662,6 +1688,377 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-Rare-Book-Manuscript-Library-Interior-Yale-University-New-Haven-Connecticut-Apr-2014-c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-Rare-Book-Manuscript-Library-Interior-Yale-University-New-Haven-Connecticut-Apr-2014-c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gunnar Klack",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-04-17",
+   "width": 1600,
+   "height": 1660,
+   "caption": "אור יום חודר דרך לוחות השיש בפנים ספריית ביינקי, אוניברסיטת ייל, אפריל 2014"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20170420%20Beinecke%20Rare%20Book%20Library%20Interior%20Yale%20University%20New%20Haven%20Connecticut.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20170420_Beinecke_Rare_Book_Library_Interior_Yale_University_New_Haven_Connecticut.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael Kastelic",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-20",
+   "width": 4035,
+   "height": 3270,
+   "caption": "מגדל הספרים בתוך ספריית ביינקי, אוניברסיטת ייל, אפריל 2017"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Library%20at%20night.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Library_at_night.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nick Allen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-11",
+   "width": 5184,
+   "height": 3456,
+   "caption": "ספריית ביינקי בכיכר יואיט, מוארת בלילה, אפריל 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BeineckeInterior.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BeineckeInterior.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdbrandt at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 2592,
+   "height": 3872,
+   "caption": "קיר השיש ומגדל הספרים בפנים ספריית ביינקי, אוניברסיטת ייל"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1960s%20Yale%205062811384%20card%20catalog.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1960s_Yale_5062811384_card_catalog.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beinecke Library",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1963",
+   "width": 1176,
+   "height": 1048,
+   "caption": "אדם לא מזוהה מעיין בקטלוג הכרטיסים של ספריית ביינקי, 1963"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-Rare-Book-Manuscript-Library-Yale-University-Hewitt-Quadrangle-New-Haven-Connecticut-Apr-2014-b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-Rare-Book-Manuscript-Library-Yale-University-Hewitt-Quadrangle-New-Haven-Connecticut-Apr-2014-b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gunnar Klack",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-04-17",
+   "width": 2200,
+   "height": 1577,
+   "caption": "ספריית ביינקי בכיכר יואיט, אוניברסיטת ייל, אפריל 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yale%20University%27s%20Beinecke%20Rare%20Book%20and%20Manuscript%20Library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yale_University%27s_Beinecke_Rare_Book_and_Manuscript_Library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lauren Manning",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-01-16",
+   "width": 2048,
+   "height": 1316,
+   "caption": "אולם ספריית ביינקי: ספרים במרכז ולוחות שיש דקים מסביב, ינואר 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Rare%20Book%20%26%20Manuscript%20Library%20Interior%20%2834254026911%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Rare_Book_%26_Manuscript_Library_Interior_(34254026911).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gunnar Klack",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-04-15",
+   "width": 1700,
+   "height": 1408,
+   "caption": "ארונות הספרים מאחורי זכוכית בספריית ביינקי, אפריל 2014"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Library%20interior.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Library_interior.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Ragesoss",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006-06-13",
+   "width": 1200,
+   "height": 1600,
+   "caption": "פנים \"קוביית השיש\", ספריית ביינקי של אוניברסיטת ייל, יוני 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Library%20interior%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Library_interior_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Ragesoss assumed (based on copyright claims).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2006",
+   "width": 1600,
+   "height": 1200,
+   "caption": "אזור המדפים המרכזי של ספריית ביינקי, אוניברסיטת ייל, יוני 2006"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-and-law-buildings.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-and-law-buildings.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry M. Trotter at English Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2006",
+   "width": 750,
+   "height": 1000,
+   "caption": "ספריית ביינקי מהצד, ומאחוריה מגדלי בניין המשפטים סטרלינג, 2005"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yale%20Campus%20from%20SSS%20roof.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yale_Campus_from_SSS_roof.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ragesoss",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007-12-18",
+   "width": 3888,
+   "height": 2205,
+   "caption": "קמפוס אוניברסיטת ייל מגג אולם שפילד סטרלינג סטרתקונה, דצמבר 2007"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Library%20Highsmith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Library_Highsmith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2011-09-16",
+   "width": 5624,
+   "height": 3337,
+   "caption": "ספריית ביינקי בכיכר יואיט, אוניברסיטת ייל, ספטמבר 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Rare%20Book%20and%20Manuscript%20Library%2C%20Yale%20University%2C%20New%20Haven%2C%20Connecticut%20-%20200802.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Rare_Book_and_Manuscript_Library,_Yale_University,_New_Haven,_Connecticut_-_200802.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mkimberl .",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008",
+   "width": 3337,
+   "height": 2225,
+   "caption": "פינת ספריית ביינקי מבעד לענפים, ניו הייבן, פברואר 2008"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-library-pillar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-library-pillar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 750,
+   "height": 1000,
+   "caption": "ספריית ביינקי לצד עמוד אבן מחורץ"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-Rare-Book-Manuscript-Library-Yale-University-Hewitt-Quadrangle-New-Haven-Connecticut-Apr-2014-a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-Rare-Book-Manuscript-Library-Yale-University-Hewitt-Quadrangle-New-Haven-Connecticut-Apr-2014-a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gunnar Klack",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-04-17",
+   "width": 2200,
+   "height": 1585,
+   "caption": "חזית ספריית ביינקי של גורדון בונשפט, אוניברסיטת ייל, אפריל 2014"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20Rare%20Book%20%26%20Manuscript%20Library%20%2854106261813%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_Rare_Book_%26_Manuscript_Library_(54106261813).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ajay_suresh",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2024-10-29",
+   "width": 5184,
+   "height": 3888,
+   "caption": "אנשים יושבים לשולחנות ליד ספריית ביינקי, ניו הייבן, אוקטובר 2024"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke%20library%20III.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke_library_III.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Thomas Moore",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-06",
+   "width": 7360,
+   "height": 4912,
+   "caption": "מדפי ספרים בספריית ביינקי, אוקטובר 2016"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hewitt-Quad-Beinecke.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hewitt-Quad-Beinecke.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1333,
+   "height": 1000,
+   "caption": "כיכר יואיט, וספריית ביינקי מימין"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beinecke-gutenburg-bible.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beinecke-gutenburg-bible.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 1000,
+   "height": 750,
+   "caption": "תנ\"ך גוטנברג בתיבת תצוגה בספריית ביינקי"
   }
  ],
  "check": {

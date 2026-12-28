@@ -241,7 +241,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -284,7 +287,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -348,7 +354,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12"
+   ]
   },
   {
    "id": "s5",
@@ -533,7 +542,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m8",
+    "m11",
+    "m18",
+    "m19"
    ]
   },
   {
@@ -591,7 +605,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -654,7 +671,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -739,7 +758,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m13",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1693,6 +1718,356 @@
    ],
    "spoken": "fi",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Nathan%20Phillips%20wearing%20chain%20of%20office.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Nathan_Phillips_wearing_chain_of_office.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artin Cavouk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1959",
+   "width": 676,
+   "height": 859,
+   "caption": "ראש עיריית טורונטו נתן פיליפס עונד את שרשרת התפקיד, 1959"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/At%20Nathan%20Phillips%20Square%20on%20May%2021%2C%202022%20%284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:At_Nathan_Phillips_Square_on_May_21,_2022_(4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maksim Sokolov (maxergon.com)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-21",
+   "width": 9504,
+   "height": 6336,
+   "caption": "כיכר נתן פיליפס ובניין העירייה בטורונטו, 21 במאי 2022"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City%20Hall%2C%20Toronto%2C%20Ontario.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:City_Hall,_Toronto,_Ontario.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jerome Decq",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008",
+   "width": 3177,
+   "height": 2376,
+   "caption": "בניין עיריית טורונטו במבט מחדר במלון, אוגוסט 2008"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Nathan%20Phillips%20in%201962%20%28TSPA%200073645F%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Nathan_Phillips_in_1962_(TSPA_0073645F).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reg Innell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1962-11-14",
+   "width": 1920,
+   "height": 1549,
+   "caption": "ראש העירייה נתן פיליפס, 14 בנובמבר 1962"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto%20City%20Council%201955.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Toronto_City_Council_1955.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexandra Studios (commissioned photograph)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1955",
+   "width": 1031,
+   "height": 712,
+   "caption": "מועצת העיר טורונטו ב-1955, ראש העירייה נתן פיליפס יושב במרכז"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathan%20Phillips%20Ad%20Toronto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathan_Phillips_Ad_Toronto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jamie from Toronto, ON",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1954-12-04",
+   "width": 640,
+   "height": 1212,
+   "caption": "מודעת בחירות של נתן פיליפס, מועמד לראשות עיריית טורונטו, דצמבר 1954"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viljo-Rewell-1953.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viljo-Rewell-1953.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U. A. Saarinen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1953",
+   "width": 4400,
+   "height": 4617,
+   "caption": "האדריכל הפיני וילו רוול, 1953"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandra%20Hotel%2C%20demolished%20to%20construct%20Nathan%20Philips%20Square.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexandra_Hotel,_demolished_to_construct_Nathan_Philips_Square.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexandra Studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1945",
+   "width": 1005,
+   "height": 767,
+   "caption": "מלון אלכסנדרה, שנהרס כדי לפנות מקום לכיכר נתן פיליפס, בערך 1945"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto%20-%20ON%20-%20Rathaus%20und%20Nathan%20Phillips%20Square.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Rathaus_und_Nathan_Phillips_Square.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Taxiarchos228",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-05-08",
+   "width": 5832,
+   "height": 2928,
+   "caption": "כיכר נתן פיליפס בטורונטו, 8 במאי 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arches%20%283780123090%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arches_(3780123090).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Taylor from Stirling, ON, Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1976-09-01",
+   "width": 2323,
+   "height": 1413,
+   "caption": "הקשתות מעל הבריכה ליד בניין עיריית טורונטו, 1976"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathan%20Phillips%20and%20Louis%20St.%20Laurent%20in%20mayor%27s%20office%2C%20Old%20City%20Hall%20%2850540770207%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathan_Phillips_and_Louis_St._Laurent_in_mayor%27s_office,_Old_City_Hall_(50540770207).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Toronto History from Toronto, Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1956-10-13",
+   "width": 1050,
+   "height": 872,
+   "caption": "נתן פיליפס ולואי סן לורן בלשכת ראש העיר בבניין העירייה הישן, אוקטובר 1956"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NathanPhillipsSquare1976.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NathanPhillipsSquare1976.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Forster from Centobuchi, Italy",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1976",
+   "width": 1080,
+   "height": 704,
+   "caption": "כיכר נתן פיליפס בטורונטו, 1976"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swearing%20in%20Jean%20Newman%20as%20Controller.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Swearing_in_Jean_Newman_as_Controller.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexandra Studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1959-01-02",
+   "width": 1022,
+   "height": 793,
+   "caption": "ג'ין ניומן מושבעת לתפקיד בעירייה, נתן פיליפס עומד מימין, ינואר 1959"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princess%20Margaret%201958%20visit%20to%20Canada%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Princess_Margaret_1958_visit_to_Canada_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gar Lunney",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1958",
+   "width": 1000,
+   "height": 1017,
+   "caption": "הנסיכה מרגרט מתקבלת בטורונטו, גם ראש העירייה פיליפס ואשתו שם, 31 ביולי 1958"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toronto%2C%20Nathan%20Phillips%20Square%2C%20Sunday%20winter%20morning%20%284316432807%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Toronto,_Nathan_Phillips_Square,_Sunday_winter_morning_(4316432807).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Taylor from Stirling, ON, Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1975",
+   "width": 1800,
+   "height": 1102,
+   "caption": "בוקר חורפי בכיכר נתן פיליפס, ינואר 1975"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter%20scene%20at%20Nathan%20Phillips%20Square%201984%20%28F0620%20it0069%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Winter_scene_at_Nathan_Phillips_Square_1984_(F0620_it0069).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avard Woolaver",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1984",
+   "width": 703,
+   "height": 1052,
+   "caption": "חורף בכיכר נתן פיליפס בטורונטו, 1984"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/101%20New%20City%20Hall%2C%20Toronto%2C%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:101_New_City_Hall,_Toronto,_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "XeresNelro",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-06-12",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בניין העירייה החדש של טורונטו, 12 ביוני 2009"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viljo%20Revell%20and%20Aarne%20Ervi%20June%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viljo_Revell_and_Aarne_Ervi_June_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charlotte Rohrbach",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1943",
+   "width": 403,
+   "height": 538,
+   "caption": "האדריכל וילו רוול (מימין) עם ארנה ארבי, יוני 1943"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BayandAlbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BayandAlbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William James",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1918",
+   "width": 1015,
+   "height": 822,
+   "caption": "מערבית לרחובות ביי ואלברט בטורונטו, ברקע בניין העירייה, 1918"
   }
  ],
  "check": {

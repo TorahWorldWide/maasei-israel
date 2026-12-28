@@ -177,7 +177,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -245,7 +247,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -319,7 +323,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -391,7 +399,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -499,7 +510,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -569,7 +582,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -606,7 +622,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m15"
    ]
   },
   {
@@ -681,7 +699,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m16"
    ]
   },
   {
@@ -724,7 +743,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m13",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1719,6 +1742,307 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Actress%20Marlee%20Matlin%20at%20Salt%20River%20Pima-Maricopa%20Indian%20Community%20in%20Arizona%2C%201989.%20Photo%20by%20Ithaka%20Darin%20Pappas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Actress_Marlee_Matlin_at_Salt_River_Pima-Maricopa_Indian_Community_in_Arizona,_1989._Photo_by_Ithaka_Darin_Pappas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IthakaDarinPappas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1989-08-13",
+   "width": 2448,
+   "height": 3063,
+   "caption": "מרלי מטלין בקהילת סולט ריבר באריזונה, 1989"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%20at%20Maiersdorf%20Conference%20Center%20in%20Israel%20June%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_at_Maiersdorf_Conference_Center_in_Israel_June_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yossi Zamir",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017",
+   "width": 3840,
+   "height": 2560,
+   "caption": "מרלי מטלין מדברת באוניברסיטה העברית בירושלים, יוני 2017"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Actress%20Marlee%20Matlin%20in%20Malibu%2C%20California%201989%20-%20photographed%20by%20Ithaka%20Darin%20Pappas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Actress_Marlee_Matlin_in_Malibu,_California_1989_-_photographed_by_Ithaka_Darin_Pappas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IthakaDarinPappas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1989-10-23",
+   "width": 2160,
+   "height": 2736,
+   "caption": "מרלי מטלין במליבו, קליפורניה, 1989"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%20at%20the%202025%20Sundance%20Film%20Festival%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_at_the_2025_Sundance_Film_Festival_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Chitayat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-04",
+   "width": 3456,
+   "height": 5184,
+   "caption": "מרלי מטלין מסמנת בידה בפסטיבל סאנדנס 2025"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matlin%20at%202014%20AHA%20Hero%20Dog%20Awards.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Matlin_at_2014_AHA_Hero_Dog_Awards.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "State Farm",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-09-27",
+   "width": 968,
+   "height": 1235,
+   "caption": "מרלי מטלין מגישה בטקס פרסי הכלבים הגיבורים, ספטמבר 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Closed%20Caption%20Demonstration%20Still-Felix.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Closed_Caption_Demonstration_Still-Felix.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Original cartoon created by Van Beuren Studios, captioning created and added by the uploader Torindkflt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1936",
+   "width": 320,
+   "height": 240,
+   "caption": "הדגמה של כתוביות על סרט מצויר של החתול פליקס"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Closed-Caption-Example.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Closed-Caption-Example.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henrique",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-07-23",
+   "width": 800,
+   "height": 600,
+   "caption": "איור לדוגמה של שידור טלוויזיה עם כתוביות"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Closed%20captions%2C%20knocking%20on%20door.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Closed_captions,_knocking_on_door.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis R. Foster",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1929",
+   "width": 712,
+   "height": 547,
+   "caption": "כתובית שמתארת דפיקה בדלת, בסרט של לורל והארדי"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarleeMatlinMay09.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MarleeMatlinMay09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 2014,
+   "height": 1890,
+   "caption": "מרלי מטלין מקבלת כוכב בשדרת הכוכבים בהוליווד, מאי 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%20Star.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_Star.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "daveynin",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014-10-08",
+   "width": 1274,
+   "height": 631,
+   "caption": "הכוכב של מרלי מטלין בשדרת הכוכבים בהוליווד, 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%20at%20the%202025%20Sundance%20Film%20Festival%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_at_the_2025_Sundance_Film_Festival_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Chitayat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-04",
+   "width": 1442,
+   "height": 1922,
+   "caption": "מרלי מטלין בפסטיבל סאנדנס 2025, לרגל סרט על אודותיה"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20matlan%202007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_matlan_2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Larry D. Moore",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2007",
+   "width": 468,
+   "height": 585,
+   "caption": "מרלי מטלין, שחקנית וסופרת, בפסטיבל הספר של טקסס, נובמבר 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%201999.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_1999.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018-12-17",
+   "width": 860,
+   "height": 1531,
+   "caption": "מרלי מטלין בוושינגטון, 1999"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Troy%20Kotsur%20during%20an%20interview%2C%20March%202022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Troy_Kotsur_during_an_interview,_March_2022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lyn Fairly Media",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2022-03-06",
+   "width": 710,
+   "height": 770,
+   "caption": "השחקן טרוי קוטסור בזמן ריאיון, מרץ 2022"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20111005-OHRM-RBN-0263%20-%20Flickr%20-%20USDAgov.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20111005-OHRM-RBN-0263_-_Flickr_-_USDAgov.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Department of Agriculture",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2011-10-05",
+   "width": 1500,
+   "height": 2100,
+   "caption": "בוורלי ארלי מקלידה כתוביות בזמן אמת באירוע ממשלתי בוושינגטון, אוקטובר 2011"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlee%20Matlin%20at%20the%202025%20Sundance%20Film%20Festival%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlee_Matlin_at_the_2025_Sundance_Film_Festival_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Chitayat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-04",
+   "width": 3456,
+   "height": 5184,
+   "caption": "מרלי מטלין על רקע לוח החסויות של פסטיבל סאנדנס 2025"
   }
  ],
  "check": {

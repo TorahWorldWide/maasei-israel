@@ -211,7 +211,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -265,7 +269,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -379,7 +386,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -742,7 +751,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1776,6 +1788,156 @@
    ],
    "spoken": "he",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Azaria%20Alon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Azaria_Alon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arie Gal",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-06-05",
+   "width": 1359,
+   "height": 2175,
+   "caption": "Azaria Alon, 2009"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pura%200062a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pura_0062a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "M ath K night and Zachi Evenor",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-02-19",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Visitors among anemones in the Pura Reserve, Israel, February 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemones5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anemones5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aviad2001",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-02-29",
+   "width": 2596,
+   "height": 1948,
+   "caption": "Crown anemones near Megiddo, Israel, 2008"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yagur%20%E2%80%93%20Nesher%2C%20the%20Green%20Path%20%E2%80%93%20Mount%20Carmel%20016.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yagur_%E2%80%93_Nesher,_the_Green_Path_%E2%80%93_Mount_Carmel_016.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-02-13",
+   "width": 1944,
+   "height": 2592,
+   "caption": "Cyclamen on the Green Path between Nesher and Yagur, Mount Carmel, 2010"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Narcissus-tazetta-0006a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Narcissus-tazetta-0006a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zachi Evenor",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-11-23",
+   "width": 2538,
+   "height": 2518,
+   "caption": "Narcissus tazetta in Shoham Forest Park, Israel, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Society%20for%20the%20Protection%20of%20Nature%20in%20Israel%20SPNI%20member%20card%201984.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Society_for_the_Protection_of_Nature_in_Israel_SPNI_member_card_1984.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "סריקה עצמית, התעודה של החברה להגנת הטבע",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1984",
+   "width": 897,
+   "height": 713,
+   "caption": "Member card of the Society for the Protection of Nature in Israel, 1984"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Meron%20Bet-Sefer%20Sade%20sign.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mount_Meron_Bet-Sefer_Sade_sign.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Itai",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007-04-05",
+   "width": 2816,
+   "height": 2112,
+   "caption": "Sign of the nature society's Mount Meron field school, 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%99%D7%A8%D7%95%D7%A2%20%D7%92%D7%91%D7%A2%D7%95%D7%AA%20%D7%93%D7%A8%D7%95%D7%9E%D7%99%D7%95%D7%AA%202018.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%99%D7%A8%D7%95%D7%A2_%D7%92%D7%91%D7%A2%D7%95%D7%AA_%D7%93%D7%A8%D7%95%D7%9E%D7%99%D7%95%D7%AA_2018.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אביטל יוגב",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 4032,
+   "height": 3024,
+   "caption": "A nature society event in the southern hills of Modi'in, February 2018"
   }
  ],
  "check": {

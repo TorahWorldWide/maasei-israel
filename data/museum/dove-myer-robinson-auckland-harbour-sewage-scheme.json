@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "המקום",
@@ -192,7 +194,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -256,7 +260,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -450,7 +456,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -644,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +728,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1681,7 +1700,229 @@
    "date": "1990-05-01"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Browns%20Island%20and%20Musick%20Point.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Browns_Island_and_Musick_Point.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avenue",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-25",
+   "width": 3072,
+   "height": 2304,
+   "caption": "האי בראונס (מוטוקוריאה) ומיוזיק פוינט, מבט מהאי רנגיטוטו, 2009"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dove-Myer%20Robinson%20and%20Keith%20Buttle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dove-Myer_Robinson_and_Keith_Buttle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1959-12-02",
+   "width": 800,
+   "height": 1057,
+   "caption": "דאב מאייר רובינסון וקית' באטל, 2 בדצמבר 1959"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Elizabeth%20II%20and%20Auckland%20Mayor%20Dove-Myer%20Robinson.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_and_Auckland_Mayor_Dove-Myer_Robinson.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Archives NZ",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1974",
+   "width": 2448,
+   "height": 3717,
+   "caption": "המלכה אליזבת השנייה וראש עיריית אוקלנד רובינסון בביקור המלכותי, 1974"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patu%20Hohepa%20and%20Dove-Myer%20Robinson%20at%20ARA%20meeting%201975.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Patu_Hohepa_and_Dove-Myer_Robinson_at_ARA_meeting_1975.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Basil Williams",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1975",
+   "width": 2000,
+   "height": 1097,
+   "caption": "רובינסון ליד פאטו הוהפה (מימין מלפנים) בישיבת הרשות האזורית של אוקלנד, 1975"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dove-Myer%20Robinson%2C%20Waikumete%20Chapel%20Restoration%20Trust%2C%201977.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dove-Myer_Robinson,_Waikumete_Chapel_Restoration_Trust,_1977.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://kura.aucklandlibraries.govt.nz/digital/collection/photos/id/311726/rec/13",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1977",
+   "width": 1367,
+   "height": 2000,
+   "caption": "סר דאב מאייר רובינסון חותם על מסמך בישיבת קרן לשיקום קפלה, 1977"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20City%20Council%201959-1962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auckland_City_Council_1959-1962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auckland City Council",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1962",
+   "width": 2000,
+   "height": 1656,
+   "caption": "מועצת העיר אוקלנד: ראש העיר, חברי המועצה והצוות, 1959 עד 1962"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20City%20Council%201962-1965.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auckland_City_Council_1962-1965.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auckland City Council",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1965",
+   "width": 2000,
+   "height": 1607,
+   "caption": "מועצת העיר אוקלנד: ראש העיר, חברי המועצה והצוות, 1962 עד 1965"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Dove-Myer%20Robinson%2020240203%20130352%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Statue_of_Dove-Myer_Robinson_20240203_130352_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prosperosity",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-02-03",
+   "width": 3000,
+   "height": 4000,
+   "caption": "פסל דאב מאייר רובינסון בכיכר אאוטאה באוקלנד, 2024"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dove-Myer%20Robinson%20Aotea.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dove-Myer_Robinson_Aotea.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ingolfson at English Wikipedia ( Original text: Uploader. )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-06-20",
+   "width": 1200,
+   "height": 1600,
+   "caption": "פסל ראש העיר לשעבר רובינסון בכיכר אאוטאה באוקלנד, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Dove-Myer%20Robinson%20Is%20Back.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Dove-Myer_Robinson_Is_Back.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ingolfson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010",
+   "width": 1600,
+   "height": 1200,
+   "caption": "פסל רובינסון חזר למקומו אחרי העבודות בכיכר אאוטאה, 2010"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AucklandHarbourBridge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AucklandHarbourBridge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 800,
+   "height": 400,
+   "caption": "גשר הנמל של אוקלנד מעל מי הנמל"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%281871%29%20p227%20AUCKLAND%20HARBOUR%2C%20N.Z.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B(1871)_p227_AUCKLAND_HARBOUR,_N.Z.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file is from the Mechanical Curator collection , a set of over 1 million images scanned from out-of-copyright books and released to Flickr Commons by the B",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1871",
+   "width": 2183,
+   "height": 1447,
+   "caption": "איור של נמל אוקלנד בניו זילנד, 1871"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

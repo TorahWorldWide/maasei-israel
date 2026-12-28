@@ -272,7 +272,9 @@
    ],
    "media": [
     "m1",
-    "m3"
+    "m3",
+    "m5",
+    "m8"
    ]
   },
   {
@@ -356,7 +358,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -562,7 +566,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m9"
    ]
   },
   {
@@ -640,7 +645,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -709,7 +716,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1693,6 +1702,119 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdos%20budapest%20fall%201992%20%28cropped%20again%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992_(cropped_again).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kmhkmh",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1992",
+   "width": 378,
+   "height": 567,
+   "caption": "פאול ארדש בסמינר לסטודנטים בבודפשט, סתיו 1992"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Erdos%20with%20Terence%20Tao.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Erdos_with_Terence_Tao.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "either Billy or Grace Tao",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1985",
+   "width": 515,
+   "height": 348,
+   "caption": "ארדש מלמד את טרנס טאו בן ה־10 באוניברסיטת אדלייד, 1985"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronald%20graham%20couple%20with%20erdos%201986.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ronald_graham_couple_with_erdos_1986.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Che Graham",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1986",
+   "width": 773,
+   "height": 650,
+   "caption": "ארדש (משמאל) עם רונלד גראהם ורעייתו פאן צ'ונג גראהם ביפן, 1986"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erd%C5%91s%20P%C3%A1l%20s%C3%ADrja.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erd%C5%91s_P%C3%A1l_s%C3%ADrja.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr Varga József",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 600,
+   "height": 800,
+   "caption": "קברו של פאול ארדש בבית העלמין היהודי ברחוב קוזמה בבודפשט"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdosnumber.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erdosnumber.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "h2g2bob",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-11-06",
+   "width": 487,
+   "height": 214,
+   "caption": "איור שמסביר את מספר ארדש: מרחק השותפות במאמרים מארדש"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szemeredi3.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Szemeredi3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Seghers",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-04-09",
+   "width": 3261,
+   "height": 3264,
+   "caption": "פרופסור אנדרה סמרדי בכנס המתמטיקה הבריטי, לונדון, 2014"
   }
  ],
  "check": {

@@ -140,7 +140,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m6",
+    "m10"
    ]
   },
   {
@@ -201,7 +204,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -262,7 +273,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -323,7 +336,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -385,7 +400,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -427,7 +444,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -528,7 +547,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -597,7 +619,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +690,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -1601,6 +1628,324 @@
    ],
    "spoken": "he",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entranceyehoshua.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entranceyehoshua.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Almog",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2008-06-06",
+   "width": 1512,
+   "height": 2016,
+   "caption": "הכניסה למוזיאון רכבת העמק בכפר יהושע ביום פתיחת המוזיאון, יוני 2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emek-Yzrael-tahana-kfar-Yehoshua.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emek-Yzrael-tahana-kfar-Yehoshua.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Imalester",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-03-21",
+   "width": 2048,
+   "height": 1536,
+   "caption": "תחנת הרכבת בכפר יהושע, 2006"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel%20Valley%20Railway%2C%20Valley%20Train%2C%20Kfar%20Yehoshua%20train%20station%2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jezreel_Valley_Railway,_Valley_Train,_Kfar_Yehoshua_train_station_07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-19",
+   "width": 2816,
+   "height": 2112,
+   "caption": "קירות האבן של תחנת כפר יהושע של רכבת העמק, 2015"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1%D7%AA%D7%97%D7%A0%D7%AA%20%D7%A8%D7%9B%D7%91%D7%AA%20%D7%94%D7%A2%D7%9E%D7%A7%20%D7%91%D7%9B%D7%A4%D7%A8%20%D7%99%D7%94%D7%95%D7%A9%D7%A2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1%D7%AA%D7%97%D7%A0%D7%AA_%D7%A8%D7%9B%D7%91%D7%AA_%D7%94%D7%A2%D7%9E%D7%A7_%D7%91%D7%9B%D7%A4%D7%A8_%D7%99%D7%94%D7%95%D7%A9%D7%A2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ratinsky",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-13",
+   "width": 3888,
+   "height": 2592,
+   "caption": "מבקרים בתחנת רכבת העמק בכפר יהושע, 2014"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kfar-Yehoshua-old-RW-station-854.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kfar-Yehoshua-old-RW-station-854.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2019-01-01",
+   "width": 5297,
+   "height": 2933,
+   "caption": "מתחם תחנת הרכבת ההיסטורית בכפר יהושע לצד הכביש, 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kfar-Yehoshua-old-RW-station-838.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kfar-Yehoshua-old-RW-station-838.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2019-01-01",
+   "width": 4930,
+   "height": 3271,
+   "caption": "מבנה אבן בתחנת הרכבת ההיסטורית בכפר יהושע, 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel%20Valley%20Railway%2C%20Valley%20Train%2C%20Kfar%20Yehoshua%20train%20station%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jezreel_Valley_Railway,_Valley_Train,_Kfar_Yehoshua_train_station_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-19",
+   "width": 2112,
+   "height": 2816,
+   "caption": "דמות של מנהל התחנה בצלאל גורדון ליד הבניין המרכזי בתחנת כפר יהושע, 2015"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jezreel%20Valley%20Railway%2C%20Valley%20Train%2C%20Kfar%20Yehoshua%20train%20station%2030.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jezreel_Valley_Railway,_Valley_Train,_Kfar_Yehoshua_train_station_30.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-19",
+   "width": 2112,
+   "height": 2816,
+   "caption": "דמות במדי רכבת בחצר תחנת כפר יהושע, 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Valley%20train%20kfar%20yehoshua%20station.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Valley_train_kfar_yehoshua_station.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 1047,
+   "height": 660,
+   "caption": "תחנת רכבת העמק בכפר יהושע"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedschasbahn%20Uebersichtskarte-he.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hedschasbahn_Uebersichtskarte-he.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "רוליג",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 734,
+   "height": 1000,
+   "caption": "מפת הרכבת החיג׳אזית בשלהי התקופה העות׳מאנית"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buiding%20the%20Hejaz%20Railway.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buiding_the_Hejaz_Railway.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James Nicholson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1905",
+   "width": 500,
+   "height": 375,
+   "caption": "פועלים בונים את הרכבת החיג׳אזית, בסביבות 1905"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villages%20in%20the%20Hauran%20%28Land%20of%20Gilead%29.%20Daraa.%20A%20Hedjaz%20R.R.%20%28i.e.%2C%20Railroad%29%20junction%20in%20Gilead%20LOC%20matpc.15962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villages_in_the_Hauran_(Land_of_Gilead)._Daraa._A_Hedjaz_R.R._(i.e.,_Railroad)_junction_in_Gilead_LOC_matpc.15962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matson Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1932",
+   "width": 4439,
+   "height": 3247,
+   "caption": "צומת הרכבת החיג׳אזית בדרעא, 1932"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20views.%20Yarmuk%20Valley%20showing%20rail%20crossing%20LOC%20matpc.17037.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Air_views._Yarmuk_Valley_showing_rail_crossing_LOC_matpc.17037.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matson Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s5"
+   ],
+   "date": "1937",
+   "width": 4292,
+   "height": 3217,
+   "caption": "תצלום אוויר של עמק הירמוך ובו מעבר הרכבת, 1937"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0052%D7%9E%D7%A1%D7%99%D7%9C%D7%AA%20%D7%A8%D7%9B%D7%91%D7%AA%20%D7%94%D7%A2%D7%9E%D7%A7%20%D7%9C%D7%99%D7%93%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%90%D7%A9%D7%93%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%20-%D7%93%D7%9C%D7%94%D7%9E%D7%99%D7%94-%20%D7%94%D7%AA%D7%92%D7%9C%D7%94%20%D7%9C%D7%90%D7%97%D7%A8%20%D7%A9%D7%A8%D7%99%D7%A4%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0052%D7%9E%D7%A1%D7%99%D7%9C%D7%AA_%D7%A8%D7%9B%D7%91%D7%AA_%D7%94%D7%A2%D7%9E%D7%A7_%D7%9C%D7%99%D7%93_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%90%D7%A9%D7%93%D7%95%D7%AA_%D7%99%D7%A2%D7%A7%D7%91_-%D7%93%D7%9C%D7%94%D7%9E%D7%99%D7%94-_%D7%94%D7%AA%D7%92%D7%9C%D7%94_%D7%9C%D7%90%D7%97%D7%A8_%D7%A9%D7%A8%D7%99%D7%A4%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "עמוס גל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007-07-27",
+   "width": 1000,
+   "height": 1504,
+   "caption": "מסילת רכבת העמק ליד אשדות יעקב, שהתגלתה לאחר שריפה, 2007"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0071%D7%90%D7%91%D7%9F%20%D7%9E%D7%99%D7%9C%20%D7%91%D7%9E%D7%A1%D7%99%D7%9C%D7%AA%20%D7%A8%D7%9B%D7%91%D7%AA%20%D7%94%D7%A2%D7%9E%D7%A7%20%D7%9C%D7%99%D7%93%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%90%D7%A9%D7%93%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%20-%D7%93%D7%9C%D7%94%D7%9E%D7%99%D7%94-%20%D7%94%D7%AA%D7%92%D7%9C%D7%94%20%D7%9C%D7%90%D7%97%D7%A8%20%D7%A9%D7%A8%D7%99%D7%A4%D7%94.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0071%D7%90%D7%91%D7%9F_%D7%9E%D7%99%D7%9C_%D7%91%D7%9E%D7%A1%D7%99%D7%9C%D7%AA_%D7%A8%D7%9B%D7%91%D7%AA_%D7%94%D7%A2%D7%9E%D7%A7_%D7%9C%D7%99%D7%93_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%90%D7%A9%D7%93%D7%95%D7%AA_%D7%99%D7%A2%D7%A7%D7%91_-%D7%93%D7%9C%D7%94%D7%9E%D7%99%D7%94-_%D7%94%D7%AA%D7%92%D7%9C%D7%94_%D7%9C%D7%90%D7%97%D7%A8_%D7%A9%D7%A8%D7%99%D7%A4%D7%94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "עמוס גל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007-07-27",
+   "width": 1504,
+   "height": 1000,
+   "caption": "אבן מיל במסילת רכבת העמק ליד אשדות יעקב, 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alroy%20spring%20001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alroy_spring_001.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-09-10",
+   "width": 1944,
+   "height": 2592,
+   "caption": "קטע ממסילת רכבת העמק ליד מעיין אלרואי, 2010"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3%20%D7%92%D7%A9%D7%A8%20%D7%94%D7%A8%D7%9B%D7%91%D7%AA%20%D7%9B%D7%A4%D7%A8%20%D7%91%D7%A8%D7%95%D7%9A.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3_%D7%92%D7%A9%D7%A8_%D7%94%D7%A8%D7%9B%D7%91%D7%AA_%D7%9B%D7%A4%D7%A8_%D7%91%D7%A8%D7%95%D7%9A.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eli.berckovitz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-13",
+   "width": 3872,
+   "height": 2592,
+   "caption": "גשר הרכבת בכפר ברוך מעל מעביר מים עתיק של מסילת העמק, 2014"
   }
  ],
  "check": {

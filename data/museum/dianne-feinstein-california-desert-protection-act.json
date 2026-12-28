@@ -177,7 +177,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -239,7 +243,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -293,7 +299,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -348,7 +356,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -398,7 +408,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -627,7 +639,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -681,7 +697,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +744,14 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m13",
+    "m14",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21"
    ]
   }
  ],
@@ -1794,6 +1821,366 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Feinstein%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Senator_Feinstein_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Senate",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 867,
+   "height": 1084,
+   "caption": "הסנאטורית דיאן פיינסטיין, צילום של הסנאט האמריקאי"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cima%20Road-Mojave%20National%20Preserve.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cima_Road-Mojave_National_Preserve.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "InyoCima",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-11-11",
+   "width": 4608,
+   "height": 2592,
+   "caption": "עץ יהושע לצד דרך סימה בשמורה הלאומית מוהאבי, נובמבר 2012"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joshua%20Tree%20National%20Park%202025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_2025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergiy Galyonkin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-12-28",
+   "width": 9520,
+   "height": 6059,
+   "caption": "סלעים ושיחי מדבר בפארק הלאומי ג'ושוע טרי, 2025"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguereberry%20Point%20-%20View%20South%20%283811736781%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aguereberry_Point_-_View_South_(3811736781).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greg Willis from Denver, CO, usa",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005",
+   "width": 1600,
+   "height": 1067,
+   "caption": "הנוף דרומה מנקודת התצפית אגרברי פוינט, מרץ 2005"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlanCranston.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AlanCranston.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 866,
+   "height": 1154,
+   "caption": "אלן קרנסטון, סנאטור מקליפורניה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gopherus%20agassizii.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gopherus_agassizii.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tigerhawkvok",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 3072,
+   "height": 2304,
+   "caption": "צב מדבר שצולם במדבר מוהאבי בדרום קליפורניה, 2008"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DianneFeinstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DianneFeinstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Government of the United States",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 687,
+   "height": 858,
+   "caption": "דיאן פיינסטיין בצילום דיוקן רשמי לצד דגל ארצות הברית"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Diane%20Feinstein%20Cable%20Car.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Diane_Feinstein_Cable_Car.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1978",
+   "width": 350,
+   "height": 450,
+   "caption": "דיאן פיינסטיין, ראש עיריית סן פרנסיסקו, על רכבל רחוב, בין 1978 ל-1988"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DIANNEFEINSTEIN.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DIANNEFEINSTEIN.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nancy Wong",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1097,
+   "height": 1433,
+   "caption": "דיאן פיינסטיין נואמת בעצרת בצ'יינה טאון בסן פרנסיסקו, סוף שנות ה-70"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1983%20San%20Francisco%20mayoral%20recall%20sample%20ballot.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1983_San_Francisco_mayoral_recall_sample_ballot.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "San Francisco, California",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1983-04-26",
+   "width": 404,
+   "height": 553,
+   "caption": "פתק הצבעה לדוגמה במשאל על הדחת ראש העיר פיינסטיין, סן פרנסיסקו, 1983"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dianne%20Feinstein%20Official%20High%20Res%20Photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dianne_Feinstein_Official_High_Res_Photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USGov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 2368,
+   "height": 3000,
+   "caption": "צילום רשמי של דיאן פיינסטיין לפני מדף ספרים"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dianne%20Feinstein%20congressional%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dianne_Feinstein_congressional_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1134,
+   "height": 1431,
+   "caption": "דיוקן קונגרס של דיאן פיינסטיין"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dianne%20Feinstein%2C%20official%20Senate%20photo%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dianne_Feinstein,_official_Senate_photo_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Congress, US Senate Photo/Becky Hammel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2004-11-15",
+   "width": 3786,
+   "height": 5048,
+   "caption": "דיאן פיינסטיין, חברת הסנאט של ארצות הברית, בצילום רשמי"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GW.%20Bush%20shakes%20hands%20with%20A.%20Schwarzenegger%2C%20Oct.%2025%2C%202007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GW._Bush_shakes_hands_with_A._Schwarzenegger,_Oct._25,_2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "White House photo by Eric Draper",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2007-10-25",
+   "width": 515,
+   "height": 365,
+   "caption": "פיינסטיין עם הנשיא בוש והמושל שוורצנגר בראנצ'ו ברנרדו, אוקטובר 2007"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%2C%20Feinstein%2C%20Newsome.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brown,_Feinstein,_Newsome.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Senate",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2008",
+   "width": 2272,
+   "height": 1704,
+   "caption": "דיאן פיינסטיין בין ג'רי בראון לגאווין ניוסום במשרדה בוושינגטון"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dianne%20Feinstein%20with%20the%20Dalai%20Lama.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dianne_Feinstein_with_the_Dalai_Lama.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Office of Senator Dianne Feinstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2003-09-10",
+   "width": 450,
+   "height": 423,
+   "caption": "הסנאטורית פיינסטיין מארחת ארוחת בוקר לדלאי לאמה, ספטמבר 2003"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dianne%20Feinstein%202010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dianne_Feinstein_2010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "jurvetson - Steve Jurvetson",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-03-31",
+   "width": 998,
+   "height": 1475,
+   "caption": "הסנאטורית דיאן פיינסטיין, 2010"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Donald%20Trump%2C%20John%20Cornyn%2C%20Dianne%20Feinstein%2C%20and%20Marco%20Rubio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump,_John_Cornyn,_Dianne_Feinstein,_and_Marco_Rubio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shealeah Craighead",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2018-02-28",
+   "width": 2000,
+   "height": 1333,
+   "caption": "פיינסטיין בפגישה על בטיחות בבתי ספר עם הנשיא טראמפ בבית הלבן, פברואר 2018"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Dianne%20Feinstein%20%2850520709932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Senator_Dianne_Feinstein_(50520709932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Senate Democrats",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2020-10-22",
+   "width": 2008,
+   "height": 2672,
+   "caption": "הסנאטורית דיאן פיינסטיין נואמת, אוקטובר 2020"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CapitolXmasTreeLighting-WashingtonDC-030%20%2851719409875%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CapitolXmasTreeLighting-WashingtonDC-030_(51719409875)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Forest Service, USDA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2021-12-01",
+   "width": 907,
+   "height": 1134,
+   "caption": "פיינסטיין נואמת בהדלקת עץ חג המולד של הקפיטול בוושינגטון, דצמבר 2021"
   }
  ],
  "check": {

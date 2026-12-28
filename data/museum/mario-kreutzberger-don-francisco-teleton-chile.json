@@ -159,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -201,7 +203,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -377,7 +382,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m15",
+    "m16"
    ]
   },
   {
@@ -467,7 +474,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -510,7 +522,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -585,7 +599,12 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6",
+    "m13",
+    "m14",
+    "m18",
+    "m19"
    ]
   },
   {
@@ -640,7 +659,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m17",
+    "m22"
+   ]
   },
   {
    "id": "s10",
@@ -720,7 +743,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1727,6 +1752,383 @@
    ],
    "spoken": "es",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Discurso%20teleton%20chile07.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Discurso_teleton_chile07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raulpt",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2304,
+   "height": 1728,
+   "caption": "דון פרנסיסקו פותח את הטלתון של 2007 בתיאטרון טלתון, סנטיאגו"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telet%C3%B3n%202018%2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Telet%C3%B3n_2018_07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carlos Figueroa Rojas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-30",
+   "width": 2666,
+   "height": 3160,
+   "caption": "דון פרנסיסקו על הבמה בטלתון 2018, סנטיאגו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caso%20teleton%20chile07.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caso_teleton_chile07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raulpt",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1728,
+   "height": 2304,
+   "caption": "דון פרנסיסקו מציג סיפור של שיקום ילד בטלתון 2007"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/25-10-11%20Pdte.%20Pi%C3%B1era%20visita%20al%20Instituto%20de%20Rehabilitaci%C3%B3n%20Infantil%20Telet%C3%B3n.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:25-10-11_Pdte._Pi%C3%B1era_visita_al_Instituto_de_Rehabilitaci%C3%B3n_Infantil_Telet%C3%B3n.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "tu Foto con el Presidente",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-10-25",
+   "width": 1500,
+   "height": 1174,
+   "caption": "נשיא צ'ילה סבסטיאן פיניירה ומריו קרויצברגר בביקור במכון טלתון, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Raisman%2C%20Don%20Francisco%2C%20Virginia%20Carlovich.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Raisman,_Don_Francisco,_Virginia_Carlovich.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elabue",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1965",
+   "width": 1315,
+   "height": 814,
+   "caption": "דון פרנסיסקו עם דוד רייסמן ווירחיניה קרלוביץ' במסעדה בסנטיאגו, 1965"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/02%20Diciembre%202016%2C%20Ministra%20Paula%20Narv%C3%A1ez%20asiste%20a%20ceremonia%20de%20inauguraci%C3%B3n%20de%20Teleton%202016.%20%2831240767582%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:02_Diciembre_2016,_Ministra_Paula_Narv%C3%A1ez_asiste_a_ceremonia_de_inauguraci%C3%B3n_de_Teleton_2016._(31240767582).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ministerio Secretaría General de Gobierno",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-12-02",
+   "width": 1997,
+   "height": 1333,
+   "caption": "לוח הסכומים מעל הבמה בטקס הפתיחה של טלתון 2016"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ministro%20Elizalde%20asiste%20a%20la%20Ceremonia%20Inaugural%20de%20la%20Telet%C3%B3n%20%2815287357903%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ministro_Elizalde_asiste_a_la_Ceremonia_Inaugural_de_la_Telet%C3%B3n_(15287357903).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SEGEGOB",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-11-28",
+   "width": 4928,
+   "height": 3264,
+   "caption": "דון פרנסיסקו לוחץ יד על הבמה בטקס הפתיחה של הטלתון, נובמבר 2014"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Don%20Francisco%20-%20Telet%C3%B3n%202011%20-%20Plaza%20de%20Maip%C3%BA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Don_Francisco_-_Telet%C3%B3n_2011_-_Plaza_de_Maip%C3%BA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jorge Barrios Riquelme",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-03",
+   "width": 1900,
+   "height": 2533,
+   "caption": "דון פרנסיסקו מנחה את מופע הטלתון בכיכר של מאיפו, דצמבר 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homenaje%20a%20Don%20Francisco.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Homenaje_a_Don_Francisco.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "tu Foto con el Presidente",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-12-01",
+   "width": 1618,
+   "height": 1168,
+   "caption": "הנשיא סבסטיאן פיניירה מעניק אות הוקרה לדון פרנסיסקו, 2010"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mario%20Kreutzberger%20y%20Temmy%20Muchnick.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mario_Kreutzberger_y_Temmy_Muchnick.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "tu Foto con el Presidente",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-12-01",
+   "width": 435,
+   "height": 440,
+   "caption": "מריו קרויצברגר וטמי מוצ'ניק, דצמבר 2010"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frei%20en%20la%20Telet%C3%B3n%20%283882229068%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frei_en_la_Telet%C3%B3n_(3882229068).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduardo Frei Ruiz Tagle",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-09-02",
+   "width": 1467,
+   "height": 978,
+   "caption": "ביקור באולם השיקום של מכון טלתון בסנטיאגו, ספטמבר 2009"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voluntarios%20Telet%C3%B3n%20Santiago.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Voluntarios_Telet%C3%B3n_Santiago.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "amduuw",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-11-21",
+   "width": 1200,
+   "height": 1600,
+   "caption": "מתנדבים בשער מכון טלתון בסנטיאגו, 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cena%20lanzamiento%20Telet%C3%B3n%202010%20%285056833009%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cena_lanzamiento_Telet%C3%B3n_2010_(5056833009).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "tu Foto con el Presidente",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-05",
+   "width": 1535,
+   "height": 1165,
+   "caption": "דון פרנסיסקו, משמאל, בארוחת ההשקה של טלתון 2010"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cena%20lanzamiento%20Telet%C3%B3n%202010%20%285056838379%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cena_lanzamiento_Telet%C3%B3n_2010_(5056838379).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "tu Foto con el Presidente",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-06",
+   "width": 1654,
+   "height": 1162,
+   "caption": "דון פרנסיסקו, מימין, עם נשיא צ'ילה בארוחת ההשקה של טלתון 2010"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Don%20Francisco%2C%202008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Don_Francisco,_2008.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guillermo Arce F.",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2008",
+   "width": 1360,
+   "height": 1772,
+   "caption": "מריו קרויצברגר, המוכר כדון פרנסיסקו, אפריל 2008"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafiti%20Teleton%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafiti_Teleton_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rodrigo Fernández",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-06",
+   "width": 3986,
+   "height": 2982,
+   "caption": "ציור הקיר של ילדי הטלתון בשכונת סרו אלגרה בוולפראיסו"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafiti%20Teleton%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafiti_Teleton_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rodrigo Fernández",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-06",
+   "width": 3928,
+   "height": 2902,
+   "caption": "השלט מעל ציור הקיר שילדי הטלתון נתנו לוולפראיסו ב־2005"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo%20Frei%20en%20%22Las%20cuatro%20caras%20de%20la%20moneda%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduardo_Frei_en_%22Las_cuatro_caras_de_la_moneda%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduardo Frei Ruiz Tagle",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-11-25",
+   "width": 1467,
+   "height": 978,
+   "caption": "דון פרנסיסקו עם אדוארדו פריי בתוכנית טלוויזיה, נובמבר 2009"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniela%20Luj%C3%A1n%20no%20Panam%C3%A1%202011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniela_Luj%C3%A1n_no_Panam%C3%A1_2011.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Panama Music",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-02-10",
+   "width": 1024,
+   "height": 683,
+   "caption": "דון פרנסיסקו באולפן טלוויזיה בארצות הברית עם הזמרת דניאלה לוחאן, 2011"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calle%20Mario%20Kreutzberger.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calle_Mario_Kreutzberger.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rec79",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013",
+   "width": 2560,
+   "height": 1920,
+   "caption": "שלט רחוב מריו קרויצברגר בסנטיאגו"
   }
  ],
  "check": {

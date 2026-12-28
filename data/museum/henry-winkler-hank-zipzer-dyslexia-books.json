@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -228,7 +230,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -362,7 +366,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -431,7 +441,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -494,7 +506,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -637,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -750,7 +767,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1746,7 +1765,212 @@
    "date": "2011-09-19"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryWinklerBarbican210624%20%2822%20of%2029%29%20%2853806817447%29%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HenryWinklerBarbican210624_(22_of_29)_(53806817447)_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raph_PH",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2024-06-21",
+   "width": 1546,
+   "height": 2060,
+   "caption": "הנרי וינקלר על הבמה במרכז ברביקן, 21 ביוני 2024"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin%20Oliver%20-%202015%20National%20Book%20Festival%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lin_Oliver_-_2015_National_Book_Festival_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "fourandsixty",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-09-06",
+   "width": 3456,
+   "height": 5184,
+   "caption": "לין אוליבר בפסטיבל הספר הלאומי בוושינגטון, ספטמבר 2015"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20F.%20Winkler%201967.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_F._Winkler_1967.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emerson College",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1967",
+   "width": 963,
+   "height": 676,
+   "caption": "הנרי וינקלר בספר המחזור של מכללת אמרסון, 1967"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Winkler%20%2843968252532%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Winkler_(43968252532).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Super Festivals from Ft. Lauderdale, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-07-27",
+   "width": 621,
+   "height": 875,
+   "caption": "הנרי וינקלר בכנס סופרקון בראלי, 2018"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Winkler%20in%20Baltimore.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Winkler_in_Baltimore.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005-03-24",
+   "width": 2297,
+   "height": 3540,
+   "caption": "הנרי וינקלר בבולטימור, 2005"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin%20Oliver%20-%202015%20National%20Book%20Festival%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lin_Oliver_-_2015_National_Book_Festival_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "fourandsixty",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-09-06",
+   "width": 2574,
+   "height": 3613,
+   "caption": "לין אוליבר עם תג סופרת בפסטיבל הספר הלאומי, ספטמבר 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryWinklerFeb11.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HenryWinklerFeb11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 2218,
+   "height": 1655,
+   "caption": "הנרי וינקלר נואם בטקס הכוכב של אדם סנדלר בהוליווד, פברואר 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry%20Winkler%20Happy%20Days%201976.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henry_Winkler_Happy_Days_1976.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "ABC Television",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1976-10-26",
+   "width": 1083,
+   "height": 1438,
+   "caption": "הנרי וינקלר בתפקיד פונזי, 1976"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Happy%20days%20motorcycle%20richie%20fonzie%201977.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Happy_days_motorcycle_richie_fonzie_1977.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "ABC Television. Uploaded by We hope at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1977-08-23",
+   "width": 1468,
+   "height": 1017,
+   "caption": "וינקלר בתפקיד פונזי עם רון הווארד בסדרה ימים מאושרים, 1977"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mork%20and%20Fonzie%201978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mork_and_Fonzie_1978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ABC",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1979-12-11",
+   "width": 1480,
+   "height": 1126,
+   "caption": "וינקלר בתפקיד פונזי ורובין ויליאמס בתפקיד מורק, 1978"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Happy%20days%20at%20arnolds%201975.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Happy_days_at_arnolds_1975.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "ABC Television Uploaded by We hope at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1975",
+   "width": 877,
+   "height": 663,
+   "caption": "וינקלר (שני מימין) עם חבריו לסדרה ימים מאושרים, 1975"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

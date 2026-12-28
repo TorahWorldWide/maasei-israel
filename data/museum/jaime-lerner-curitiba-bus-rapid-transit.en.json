@@ -143,7 +143,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m16"
    ]
   },
   {
@@ -205,7 +207,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -286,7 +291,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -355,7 +362,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10",
+    "m13",
+    "m18"
+   ]
   },
   {
    "id": "s5",
@@ -418,7 +430,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -498,7 +512,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m14",
+    "m19"
+   ]
   },
   {
    "id": "s7",
@@ -567,7 +586,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -610,7 +632,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m12"
    ]
   },
   {
@@ -659,7 +682,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +753,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1897,6 +1924,347 @@
    ],
    "spoken": "pt",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaime%20Lerner%20May%202004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jaime_Lerner_May_2004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Soares/ABR",
+   "licence": "CC BY 3.0 br",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+   "date": "2004",
+   "width": 2000,
+   "height": 3008,
+   "caption": "Jaime Lerner in an interview at the release of his book \"Acupuntura Urbana\", May 2004"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20161%20RIT.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_161_RIT.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mario Roberto Duran Ortiz Mariordo",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2006-03-23",
+   "width": 1476,
+   "height": 1023,
+   "caption": "A bus at the Tiradentes Square tube station, Curitiba, March 2006"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%2002%202006%20BRT%20Ave%207%20Set%2031.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_02_2006_BRT_Ave_7_Set_31.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-02-23",
+   "width": 1950,
+   "height": 1300,
+   "caption": "The bus corridor on Sete de Setembro Avenue, Curitiba, from the air, February 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expresso%20Biarticulado%20Curitiba.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expresso_Biarticulado_Curitiba.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luan Lenon , cropped and retouched by Morio",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-05-05",
+   "width": 2231,
+   "height": 1005,
+   "caption": "A red bi-articulated bus in Curitiba, May 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linha%20Verde%20Curitiba%20BRT%2002%202013%20Est%20Marechal%20Floriano%205970.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Linha_Verde_Curitiba_BRT_02_2013_Est_Marechal_Floriano_5970.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Duran Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-02-05",
+   "width": 4035,
+   "height": 1600,
+   "caption": "Marechal Floriano station on the Green Line, Curitiba, February 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bus%20Stops%202%20curitiba%20brasil.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bus_Stops_2_curitiba_brasil.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Morio",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-01-03",
+   "width": 2288,
+   "height": 1712,
+   "caption": "A tube-shaped bus stop in Curitiba, January 2006"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20%28Brasil%29%202018-05-31%2014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_(Brasil)_2018-05-31_14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eugenio Hansen, OFS",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-05-31",
+   "width": 3864,
+   "height": 5152,
+   "caption": "A street plaque honouring Mayor Jaime Lerner in Curitiba, photographed in May 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20PublicTransport.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_PublicTransport.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maximilian Dörrbecker",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1690,
+   "height": 1074,
+   "caption": "A map of Curitiba's express and direct bus lines, October 2005"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%2002%202006%20BRT%20Ave%20Marechal%20Floriano%2033.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_02_2006_BRT_Ave_Marechal_Floriano_33.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-02-23",
+   "width": 957,
+   "height": 1435,
+   "caption": "The bus corridor on Marechal Floriano Avenue, Curitiba, from the air, February 2006"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D1%82%D0%BE%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D0%B0%D1%82%D0%B0%D0%B5%D0%B2%203-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D1%82%D0%BE_%D0%98%D0%B3%D0%BE%D1%80%D1%8C_%D0%9A%D0%B0%D1%82%D0%B0%D0%B5%D0%B2_3-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fotofelix59",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-09-12",
+   "width": 1310,
+   "height": 874,
+   "caption": "Jaime Lerner at an economic forum in Perm, Russia, September 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20Trinario%20e%20densidade%2077%2002%202006.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_Trinario_e_densidade_77_02_2006.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-02-23",
+   "width": 1800,
+   "height": 1200,
+   "caption": "High-density building along Curitiba's bus corridors, from the air, February 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Linha%20Verde%20Curitiba%20BRT%2005%202013%20Est%20Marechal%20Floriano%206533.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Linha_Verde_Curitiba_BRT_05_2013_Est_Marechal_Floriano_6533.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-24",
+   "width": 2700,
+   "height": 1800,
+   "caption": "The double-tube stop at Marechal Floriano, with pavement marks for drivers, May 2013"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D1%82%D0%BE%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D0%B0%D1%82%D0%B0%D0%B5%D0%B2%201-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D1%82%D0%BE_%D0%98%D0%B3%D0%BE%D1%80%D1%8C_%D0%9A%D0%B0%D1%82%D0%B0%D0%B5%D0%B2_1-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fotofelix59",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-09-11",
+   "width": 1310,
+   "height": 874,
+   "caption": "Jaime Lerner at Demidkovo, Perm, September 2009"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lerner%26Horovitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lerner%26Horovitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carny",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 975,
+   "height": 623,
+   "caption": "Jaime Lerner talking with Nitzan Horovitz"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20165%20RIT.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_165_RIT.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-03-23",
+   "width": 1800,
+   "height": 1200,
+   "caption": "Passengers and a bus at the Tiradentes Square tube station, Curitiba, March 2006"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curitiba%20Eixos%20e%20densidade%2002%202006%2080.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curitiba_Eixos_e_densidade_02_2006_80.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-02-23",
+   "width": 2429,
+   "height": 1000,
+   "caption": "Towers along a bus corridor in Curitiba, from the air, February 2006"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ligeirinho%20Centro%20C%C3%ADvico%20-%20Boqueir%C3%A3o%2C%20Curitiba%2020260319%20105159.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ligeirinho_Centro_C%C3%ADvico_-_Boqueir%C3%A3o,_Curitiba_20260319_105159.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusmatsuda",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-03-19",
+   "width": 4080,
+   "height": 3060,
+   "caption": "A bus and a tube station in Curitiba, March 2026"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%C3%A9cio%20Neves%20-%20Encontro%20com%20lideran%C3%A7as%20pol%C3%ADticas%20no%20Paran%C3%A1%20-%2019%2005%202014%20%2814242127291%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A%C3%A9cio_Neves_-_Encontro_com_lideran%C3%A7as_pol%C3%ADticas_no_Paran%C3%A1_-_19_05_2014_(14242127291).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aécio Neves from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-05-18",
+   "width": 2835,
+   "height": 1890,
+   "caption": "Former governor Jaime Lerner (centre) with Alvaro Dias, Beto Richa and Aécio Neves"
   }
  ],
  "check": {

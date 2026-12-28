@@ -133,7 +133,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -232,7 +234,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -297,7 +302,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -653,7 +660,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -721,7 +730,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1678,6 +1693,211 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Bergson%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Manuel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 3760,
+   "height": 4793,
+   "caption": "הפילוסוף הצרפתי אנרי ברגסון"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BergsonNitobeIntellectualCooperation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BergsonNitobeIntellectualCooperation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Martin Grandjean",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-02-04",
+   "width": 750,
+   "height": 500,
+   "caption": "מברק מברגסון, נשיא הוועדה לשיתוף פעולה אינטלקטואלי, לאינאזו ניטובה, 1924"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Messieurs%20Tcheng%20Loh%20et%20Henri%20Bergson%20-%20A32348S.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Messieurs_Tcheng_Loh_et_Henri_Bergson_-_A32348S.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1922",
+   "width": 2560,
+   "height": 1899,
+   "caption": "צ'נג לו ואנרי ברגסון באחוזתו של אלבר קאהן בבולון, 9 ביולי 1922"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Bergson.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Bergson.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "A.Gerschel [source? life dates?]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1927",
+   "width": 543,
+   "height": 803,
+   "caption": "אנרי ברגסון, 1927"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monsieur%20Henri%20Bergson%20et%20sa%20fille%20Jeanne%20Bergson%20-%20A10603.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monsieur_Henri_Bergson_et_sa_fille_Jeanne_Bergson_-_A10603.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Auguste",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1917",
+   "width": 1519,
+   "height": 2048,
+   "caption": "אנרי ברגסון ובתו ז'אן בבולון, 17 ביולי 1917"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copie%20de%20Henri%20Bergson%20au%20concours%20g%C3%A9n%C3%A9ral%20de%20math%C3%A9matiques%20%E2%80%93%20Archives%20nationales%20%E2%80%93%20AJ-16-799%20page%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Copie_de_Henri_Bergson_au_concours_g%C3%A9n%C3%A9ral_de_math%C3%A9matiques_%E2%80%93_Archives_nationales_%E2%80%93_AJ-16-799_page_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Archives nationales (France)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1877",
+   "width": 2185,
+   "height": 3277,
+   "caption": "מחברת הבחינה של ברגסון בתחרות הארצית במתמטיקה, 1877"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Henri%20Bergson%2C%2047%20boulevard%20de%20Beaus%C3%A9jour%2C%20Paris%2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Henri_Bergson,_47_boulevard_de_Beaus%C3%A9jour,_Paris_16.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikimedia Commons / Mu",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-13",
+   "width": 1873,
+   "height": 1400,
+   "caption": "לוחית זיכרון על הבית בפריז שבו חי ברגסון ובו מת ב־3 בינואר 1941"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panneau%20Histoire%20de%20Paris%20Henri%20Bergson%2C%2047%20boulevard%20de%20Beaus%C3%A9jour%2C%20Paris%2016e.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Panneau_Histoire_de_Paris_Henri_Bergson,_47_boulevard_de_Beaus%C3%A9jour,_Paris_16e.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Celette",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-03",
+   "width": 5472,
+   "height": 3648,
+   "caption": "הכניסה לבית בשדרות בוסז'ור 47 בפריז, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20BERGSON%20H%20CIM-Garches%202015-09.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HC_BERGSON_H_CIM-Garches_2015-09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ederolland EdR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-23",
+   "width": 2448,
+   "height": 3264,
+   "caption": "קברו של אנרי ברגסון בבית הקברות של גארש, 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bergson%20Panth%C3%A9on.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bergson_Panth%C3%A9on.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Inocybe assumed (based on copyright claims).",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2006",
+   "width": 1591,
+   "height": 582,
+   "caption": "כתובת לזכר אנרי ברגסון על עמוד בפנתאון בפריז, 2006"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Place%20Henri-Bergson%2C%20Paris%208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Place_Henri-Bergson,_Paris_8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikimedia Commons / Mu",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-04-07",
+   "width": 2195,
+   "height": 2290,
+   "caption": "שלט כיכר אנרי ברגסון ברובע השמיני של פריז, 2010"
   }
  ],
  "check": {

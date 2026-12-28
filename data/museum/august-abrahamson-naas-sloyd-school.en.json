@@ -348,7 +348,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -427,7 +429,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -622,7 +626,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -1719,6 +1725,60 @@
    ],
    "spoken": "sv",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D1%82%D1%82%D0%BE%20%D0%A1%D0%B0%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%82%D0%BE_%D0%A1%D0%B0%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 715,
+   "height": 956,
+   "caption": "Otto Salomon, the Swedish educator who created the Swedish system of sloyd"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalomonOtto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SalomonOtto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published in book; photographer's name not mentioned.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 659,
+   "height": 1194,
+   "caption": "Otto Salomon (1849 to 1907), headmaster of the sloyd teachers' seminary at Nääs, Sweden"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Salomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Salomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "newspaper drawing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1891-02-25",
+   "width": 366,
+   "height": 550,
+   "caption": "Otto Salomon, sloyd teacher at Nääs, in an 1891 newspaper drawing"
   }
  ],
  "check": {

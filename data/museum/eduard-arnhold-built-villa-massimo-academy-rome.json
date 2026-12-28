@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -221,7 +223,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m8",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -319,7 +327,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -484,7 +495,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -724,7 +739,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
    ]
   }
  ],
@@ -1712,6 +1732,284 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haupthaus%20Villa%20Massimo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haupthaus_Villa_Massimo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deutsche Akademie Rom Villa Massimo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2005-03-15",
+   "width": 3204,
+   "height": 1572,
+   "caption": "הבניין הראשי של וילה מסימו, האקדמיה הגרמנית ברומא, 2005"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Liebermann%20-%20Bildnis%20des%20Eduard%20Arnhold%201907-1919.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_-_Bildnis_des_Eduard_Arnhold_1907-1919.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1907",
+   "width": 477,
+   "height": 632,
+   "caption": "דיוקן של אדוארד ארנהולד מאת הצייר מקס ליברמן, בין 1907 ל-1919"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Arnhold%20by%20Emil%20Orlik.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Arnhold_by_Emil_Orlik.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlík",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 459,
+   "height": 600,
+   "caption": "אדוארד ארנהולד בתחריט של האמן אמיל אורליק"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Accademia%20Tedesca%20Roma%20Villa%20Massimo%2C%20architect%20Maximilian%20Z%C3%BCrcher%203%20photos%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Accademia_Tedesca_Roma_Villa_Massimo,_architect_Maximilian_Z%C3%BCrcher_3_photos_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Accademia Tedesca Roma Villa Massimo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912",
+   "width": 5100,
+   "height": 7019,
+   "caption": "שלושה תצלומים של מקסימיליאן צירכר, אדריכל וילה מסימו, 1912"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schild%20Johanna%20und%20Eduard%20Arnhold%20Platz%20%28Tierg%29%20Johanna%20Eduard%20Arnhold.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schild_Johanna_und_Eduard_Arnhold_Platz_(Tierg)_Johanna_Eduard_Arnhold.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-05-03",
+   "width": 3950,
+   "height": 1958,
+   "caption": "שלט הרחוב של כיכר יוהנה ואדוארד ארנהולד בברלין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnhold-eduard-und-johanna-exlibris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arnhold-eduard-und-johanna-exlibris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Klinger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1906",
+   "width": 984,
+   "height": 1482,
+   "caption": "תו הספר של אדוארד ויוהנה ארנהולד, מעשה ידי מקס קלינגר, 1906"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex%20Libris%20of%20Eduard%20Arnhold%20MET%20DP822927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ex_Libris_of_Eduard_Arnhold_MET_DP822927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Klinger",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 2505,
+   "height": 3227,
+   "caption": "תו הספר של אדוארד ארנהולד, מעשה ידי מקס קלינגר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nature%20morte%20de%20Paul%20C%C3%A9zanne%20%28Alte%20Nationalgalerie%2C%20Berlin%29%20%2836094529313%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nature_morte_de_Paul_C%C3%A9zanne_(Alte_Nationalgalerie,_Berlin)_(36094529313).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-08-25",
+   "width": 1527,
+   "height": 1200,
+   "caption": "טבע דומם של פול סזאן, מתנת אדוארד ארנהולד לגלריה הלאומית בברלין, 1906"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beim%20Friedensf%C3%BCrsten%20Kaiser%20Wilhelm%20Karikatur%201914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beim_Friedensf%C3%BCrsten_Kaiser_Wilhelm_Karikatur_1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2014-01-07",
+   "width": 1348,
+   "height": 1840,
+   "caption": "קריקטורה מ-1914: הקיסר וילהלם השני והתורמים קופל, ארנהולד וסימון"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschfelder%20Hirsch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hirschfelder_Hirsch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Urosenbaum",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 4272,
+   "height": 2848,
+   "caption": "פסל הצבי בהירשפלדה מאת לואי טואיון, 1912, שנתרם על ידי אדוארד ארנהולד"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Lindenstr%201%20%28Zehld%29%20Eduard%20Arnhold.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Lindenstr_1_(Zehld)_Eduard_Arnhold.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-23",
+   "width": 4695,
+   "height": 3391,
+   "caption": "קבר הכבוד של אדוארד ארנהולד בוואנזה, ברלין, 2011"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Lindenstr%201%20%28Zehld%29%20Eduard%20Arnhold.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Lindenstr_1_(Zehld)_Eduard_Arnhold.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-23",
+   "width": 2365,
+   "height": 3029,
+   "caption": "לוח המצבה של אדוארד ארנהולד בוואנזה, ברלין, 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Lindenstr%201%20%28Zehld%29%20Johanna%20Arnhold.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Lindenstr_1_(Zehld)_Johanna_Arnhold.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-23",
+   "width": 1622,
+   "height": 2368,
+   "caption": "לוח המצבה של יוהנה ארנהולד בוואנזה, ברלין, 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Am%20Gro%C3%9Fen%20Wannsee%2058%20%28Wanns%29%20Eduard%20Arnhold.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Am_Gro%C3%9Fen_Wannsee_58_(Wanns)_Eduard_Arnhold.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-06-08",
+   "width": 2726,
+   "height": 3934,
+   "caption": "שלט זיכרון לאדוארד ויוהנה ארנהולד ברחוב אם גרוסן ואנזה 58, ברלין, 2014"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beilsteins%20Handbuch%20-%20F%C3%B6rderer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beilsteins_Handbuch_-_F%C3%B6rderer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "German Chemical Society",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1918",
+   "width": 3554,
+   "height": 5506,
+   "caption": "רשימת התומכים הכספיים של ספר הכימיה האורגנית של ביילשטיין, 1918"
   }
  ],
  "check": {

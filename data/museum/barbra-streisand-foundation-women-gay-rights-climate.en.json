@@ -155,7 +155,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -420,7 +429,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m5",
+    "m7"
    ]
   },
   {
@@ -569,7 +581,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -704,7 +719,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   }
  ],
@@ -1599,6 +1615,263 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20Gives%20Lecture%20at%20NIH%20%2841776009505%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_Gives_Lecture_at_NIH_(41776009505).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NIH Image Gallery from Bethesda, Maryland, USA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2018-05-15",
+   "width": 1800,
+   "height": 1200,
+   "caption": "Barbra Streisand gives a lecture at the NIH on women's cardiovascular health, 15 May 2018"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Famous%20American%20actress%20and%20singer%20Barbra%20Streisand%20standing%20at%20the%20new%20building%20for%20Jewish%20Studies%20which%20she%20donated%20%28FL45747858%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Famous_American_actress_and_singer_Barbra_Streisand_standing_at_the_new_building_for_Jewish_Studies_which_she_donated_(FL45747858).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeev Ackerman",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1984",
+   "width": 2931,
+   "height": 1899,
+   "caption": "Streisand at the Emanuel Streisand Building for Jewish Studies, which she donated, 2 April 1984"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20with%20Francis%20Collins%20and%20Anthony%20Fauci%20%2827806589237%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_(27806589237)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NIH Image Gallery from Bethesda, Maryland, USA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2018-05-15",
+   "width": 617,
+   "height": 847,
+   "caption": "Barbra Streisand on a visit to the National Institutes of Health, 15 May 2018"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Hadani%20collection%20%28990040219940205171%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990040219940205171)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yosi Aloni",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1984",
+   "width": 1630,
+   "height": 1623,
+   "caption": "Streisand arriving at the opening ceremony of the Streisand building for Jewish studies, 1984"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20and%20James%20Brolin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_and_James_Brolin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "lifescript",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-01-15",
+   "width": 5184,
+   "height": 3456,
+   "caption": "Barbra Streisand and James Brolin at the Clinton Health Matters conference, La Quinta, 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20being%20congratulated%20for%20winning%20Oscar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_being_congratulated_for_winning_Oscar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Don Cormier, Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1969-04-16",
+   "width": 5399,
+   "height": 5420,
+   "caption": "Paramount studio workers greet Streisand the day after she won an Oscar, April 1969"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%201962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_1962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Al Ravenna, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1962",
+   "width": 2166,
+   "height": 2500,
+   "caption": "Barbra Streisand, 1962"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20My%20Name%20is%20Barbra%20television%20special%201965.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_My_Name_is_Barbra_television_special_1965.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "CBS Television",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1965-04-06",
+   "width": 1600,
+   "height": 2160,
+   "caption": "Streisand in a publicity photo for her first television special, My Name Is Barbra, 1965"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20-%201966.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_-_1966.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1965",
+   "width": 1018,
+   "height": 1357,
+   "caption": "Promotional photo of Barbra Streisand, 1965"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streisand%20-%20Gould%201967.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Streisand_-_Gould_1967.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "UPI",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1967",
+   "width": 617,
+   "height": 611,
+   "caption": "Barbra Streisand and Elliott Gould with their baby, Jason, 1967"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%20Allan%20Warren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_Allan_Warren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan warren",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1973",
+   "width": 753,
+   "height": 1234,
+   "caption": "Barbra Streisand in London during the taping of her television special, 1973"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streisand%20-%20Dolly%20signed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Streisand_-_Dolly_signed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Movie studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1969",
+   "width": 999,
+   "height": 1248,
+   "caption": "Barbra Streisand in a signed publicity photo for the film Hello, Dolly!, 1969"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Streisand%20-%20Clear%20Day%201970.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Streisand_-_Clear_Day_1970.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paramount Pictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1970",
+   "width": 770,
+   "height": 979,
+   "caption": "Barbra Streisand in a publicity still for On a Clear Day You Can See Forever, 1970"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra%20Streisand%201975%20television%20special%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barbra_Streisand_1975_television_special_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sentry Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1975",
+   "width": 464,
+   "height": 642,
+   "caption": "Barbra Streisand in a 1975 television special promoting the film Funny Lady"
   }
  ],
  "check": {

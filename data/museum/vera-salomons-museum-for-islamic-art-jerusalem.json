@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -242,7 +244,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -324,7 +328,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -394,7 +401,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6",
+    "m10",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -606,7 +619,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m7",
+    "m8",
+    "m9",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -1632,7 +1657,366 @@
    "date": "2015-05-07"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Islam%20art%20museum1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Islam_art_museum1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adiel lo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-12-12",
+   "width": 3088,
+   "height": 2056,
+   "caption": "המוזיאון לאמנות האסלאם על שם ל\"א מאיר בירושלים, 12 בדצמבר 2008"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarieAntoinetteWatch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MarieAntoinetteWatch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael.vainshtein",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-24",
+   "width": 2721,
+   "height": 4081,
+   "caption": "שעון מארי אנטואנט בירושלים, 24 בספטמבר 2018"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.A%20Mayer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L.A_Mayer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לא ידוע. אני סרקתי את התמונה מן הספר. (Transferred by Matanya /Originally uploaded by רוניתש )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1959",
+   "width": 1059,
+   "height": 1632,
+   "caption": "המזרחן פרופסור ליאו אריה מאיר (1895 עד 1959)"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20%2831965577442%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_(31965577442).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ricardo Tulio Gandelman from Rio de Janeiro, Brazil",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-01-04",
+   "width": 3024,
+   "height": 3024,
+   "caption": "חזית המוזיאון לאמנות האסלאם ברחוב הפלמ\"ח 2 בירושלים, ינואר 2017"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206715.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6715.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 3456,
+   "height": 3862,
+   "caption": "שעוני כיס מאוסף השעונים של מכון ל\"א מאיר בירושלים, 2017"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Islam%20art%20museum2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Islam_art_museum2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adiel lo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-12-12",
+   "width": 4272,
+   "height": 2848,
+   "caption": "בניין המוזיאון לאמנות האסלאם בירושלים, מבט מהרחוב, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206705.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6705.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 5184,
+   "height": 3456,
+   "caption": "שעון כיס פתוח ומעוטר באוסף השעונים של מכון ל\"א מאיר, 2017"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206703.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6703.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 5184,
+   "height": 3456,
+   "caption": "שעון כיס מעוטר בכחול באוסף השעונים של מכון ל\"א מאיר, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DL%20Salomons%2C%20Vanity%20Fair%2C%201908-06-17.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DL_Salomons,_Vanity_Fair,_1908-06-17.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leslie Ward",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1908-06-17",
+   "width": 600,
+   "height": 921,
+   "caption": "קריקטורה של סר דייוויד ליונל סלומונס במגזין וניטי פייר, 17 ביוני 1908"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.%20A.%20Mayer%20Institute%20P4110089.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L._A._Mayer_Institute_P4110089.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror avi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-04-11",
+   "width": 1712,
+   "height": 2288,
+   "caption": "מכון ל\"א מאיר לאמנות האסלאם בשכונת טלביה בירושלים, 11 באפריל 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206708.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6708.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 3456,
+   "height": 5184,
+   "caption": "שעון עומד באוסף השעונים של מכון ל\"א מאיר בירושלים, 2017"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206698.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6698.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 5184,
+   "height": 3456,
+   "caption": "מניפה מצוירת בתצוגת אוסף השעונים של מכון ל\"א מאיר, 2017"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206702.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6702.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 4524,
+   "height": 2927,
+   "caption": "שעונים בתצוגה במכון ל\"א מאיר בירושלים, 24 בנובמבר 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clocks%20at%20the%20L.%20A.%20Mayer%20Institute%20IMG%206710.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clocks_at_the_L._A._Mayer_Institute_IMG_6710.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 2289,
+   "height": 2043,
+   "caption": "שעון כיס על שרשרת באוסף השעונים של מכון ל\"א מאיר, 2017"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Islam%20art%20museum3.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Islam_art_museum3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adiel lo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-12-12",
+   "width": 2056,
+   "height": 3088,
+   "caption": "דגלי המוזיאון לאמנות האסלאם בירושלים, 12 בדצמבר 2008"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20%28479079348%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_(479079348).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ian McKellar from San Francisco, CA, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007-04-27",
+   "width": 3072,
+   "height": 2304,
+   "caption": "המוזיאון לאמנות האסלאם בירושלים, ודגל ישראל תלוי על הקיר, אפריל 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.%20A.%20Mayer%20Institute%20IMG%206696.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L._A._Mayer_Institute_IMG_6696.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-24",
+   "width": 5184,
+   "height": 3456,
+   "caption": "הקירות החיצוניים של מכון ל\"א מאיר בירושלים, 24 בנובמבר 2017"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20memory%20of%20David%20Lionel%20Goldsmid-Stern-Salomons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:In_memory_of_David_Lionel_Goldsmid-Stern-Salomons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JuliaC2006",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2023-05-02",
+   "width": 1024,
+   "height": 768,
+   "caption": "לוחית זיכרון לסר דייוויד סלומונס, מהנדס וראש עיריית טנברידג' ולס, 2023"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookplate%20David%20Lionel%20Salomons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bookplate_David_Lionel_Salomons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1925",
+   "width": 750,
+   "height": 930,
+   "caption": "תווית הספרים האישית של סר דייוויד ליונל סלומונס, לפני 1925"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

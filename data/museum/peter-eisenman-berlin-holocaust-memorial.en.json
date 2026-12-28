@@ -169,7 +169,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -283,7 +286,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -464,7 +470,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -518,7 +527,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -621,7 +632,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5",
+    "m8"
    ]
   },
   {
@@ -733,7 +747,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1813,6 +1830,233 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holocaust-mahnmal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Holocaust-mahnmal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Loulou3945",
+   "licence": "CC BY-SA 1.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "date": "2006-09-23",
+   "width": 800,
+   "height": 600,
+   "caption": "The Holocaust memorial in Berlin, September 2006"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HolocaustMahnmalLuft.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HolocaustMahnmalLuft.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "de:Benutzer:Schreibkraft",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1000,
+   "height": 383,
+   "caption": "The Memorial to the Murdered Jews of Europe from the air, May 2005"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Eisenman%20at%20GSAPP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Eisenman_at_GSAPP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Columbia GSAPP",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-11-18",
+   "width": 2256,
+   "height": 3370,
+   "caption": "Peter Eisenman at Columbia University's architecture school, 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20to%20the%20Murdered%20Jews%20of%20Europe%20aka%20the%20Holocaust%20Memorial%20in%20Berlin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europe_aka_the_Holocaust_Memorial_in_Berlin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Drrcs15",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-05-26",
+   "width": 5472,
+   "height": 3648,
+   "caption": "Concrete blocks at the Memorial to the Murdered Jews of Europe, Berlin, May 2014"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Eisenman%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Eisenman_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "yusunkwon from san francisco, ca",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-07-20",
+   "width": 1600,
+   "height": 1200,
+   "caption": "Peter Eisenman at a table of building models, 2006"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Eisenman%20%28left%29%2C%203%20architects%20%28LOC%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Eisenman_(left),_3_architects_(LOC).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1983",
+   "width": 1024,
+   "height": 693,
+   "caption": "Peter Eisenman (left) with other architects, 1983"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Holocaust-Mahnmal%20in%20Mitte%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Holocaust-Mahnmal_in_Mitte_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NoRud",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-12-25",
+   "width": 4454,
+   "height": 2507,
+   "caption": "The Holocaust memorial in Berlin's Mitte district, December 2014"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20to%20the%20Murdered%20Jews%20of%20Europe%20view%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europe_view_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Drrcs15",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-05-29",
+   "width": 3782,
+   "height": 2588,
+   "caption": "The memorial's concrete blocks and their shadows, May 2014"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Holocaust%20Memorial02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Holocaust_Memorial02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1024,
+   "height": 397,
+   "caption": "Rows of concrete blocks at the Berlin Holocaust memorial"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Wigley%20and%20Peter%20Eisenman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mark_Wigley_and_Peter_Eisenman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Columbia GSAPP",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-09-12",
+   "width": 5027,
+   "height": 3351,
+   "caption": "Peter Eisenman and Mark Wigley at a Columbia University lecture, September 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Eisenman%20and%20Giorgio%20Casati.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Eisenman_and_Giorgio_Casati.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GiCi42",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-26",
+   "width": 2666,
+   "height": 2592,
+   "caption": "Peter Eisenman (right) talks with Giorgio Casati, Milan, 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Eisenman%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Eisenman_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pagalosp",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013",
+   "width": 584,
+   "height": 739,
+   "caption": "Peter Eisenman in Greece, 2013"
   }
  ],
  "check": {

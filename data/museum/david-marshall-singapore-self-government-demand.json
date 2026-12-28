@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -160,7 +162,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -230,7 +241,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -498,7 +514,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -590,7 +608,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -646,7 +666,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -712,7 +734,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1701,7 +1727,334 @@
    "date": "11 July 1958"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Singaporean%20delegation%20at%20the%201956%20constitutional%20talks.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Singaporean_delegation_at_the_1956_constitutional_talks.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Central Office of Information, London",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1956",
+   "width": 2354,
+   "height": 1576,
+   "caption": "דייוויד מרשל, שני משמאל בשורה, עם משלחת סינגפור לשיחות בלונדון, אפריל 1956"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ST3April1955.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ST3April1955.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Straits Times .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1955-04-03",
+   "width": 1000,
+   "height": 1479,
+   "caption": "עמוד השער ב־3 באפריל 1955: הלייבור ניצחה, מרשל יהיה השר הראשי"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1955%20Baling%20Talks.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1955_Baling_Talks.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arkib Negara",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1955-12-28",
+   "width": 800,
+   "height": 552,
+   "caption": "מרשל, טונקו עבדול רחמן וטאן צ'נג לוק בשיחות באלינג, דצמבר 1955"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Saul%20Marshall%2C%201930s%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Saul_Marshall,_1930s_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allen & Gledhill",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1938",
+   "width": 788,
+   "height": 900,
+   "caption": "דיוקן של דייוויד מרשל בפאה ובגלימה של עורך דין"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%2C%201952.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall,_1952.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Ng",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1952",
+   "width": 461,
+   "height": 623,
+   "caption": "דייוויד מרשל עם ג'ון ניקול באולם הזיכרון ויקטוריה, 1952"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Lambda%2C%20Bust%20of%20David%20Marshall%20%281956%29%2C%20School%20of%20Law%2C%20Singapore%20Management%20University%20-%2020150401-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peter_Lambda,_Bust_of_David_Marshall_(1956),_School_of_Law,_Singapore_Management_University_-_20150401-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smuconlaw .",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-01",
+   "width": 2448,
+   "height": 3264,
+   "caption": "פסל ראש של דייוויד מרשל מאת פיטר למבדה, 1956"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%20as%20a%20prisoner-of-war%2C%201944.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall_as_a_prisoner-of-war,_1944.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Marshall Collection, ISEAS Library",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1944",
+   "width": 1224,
+   "height": 1616,
+   "caption": "דייוויד מרשל כשבוי מלחמה תחת הכיבוש היפני, 1944"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%20at%20Nisi-Asibetsu%20camp%20in%20Japan%2C%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall_at_Nisi-Asibetsu_camp_in_Japan,_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://malayacommand.blogspot.com/2012/08/david-marshall-in-b-company-1st.html",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1945",
+   "width": 2544,
+   "height": 1654,
+   "caption": "שבויי מלחמה במחנה ניסי אשיבטסו ביפן, 1945. מרשל עומד במרכז עם מקטרת"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%20with%20%22B%22%20Company%20during%20WWII.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall_with_%22B%22_Company_during_WWII.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://malayacommand.blogspot.com/2012/08/david-marshall-in-b-company-1st.html",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1938",
+   "width": 1256,
+   "height": 1660,
+   "caption": "דייוויד מרשל במדים עם רובה, בתקופת שירותו בפלוגה ב'"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%20leaving%20for%20London%2C%201934.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall_leaving_for_London,_1934.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Optimists",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1934-11-01",
+   "width": 1746,
+   "height": 1144,
+   "caption": "דייוויד מרשל עוזב את סינגפור ללימודים בלונדון, 1934"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%2C%201920s.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall,_1920s.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Marshall Collection, ISEAS Library",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 918,
+   "height": 1460,
+   "caption": "דייוויד מרשל הצעיר עם מחבט טניס, שנות העשרים"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%2C%201934.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall,_1934.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Optimists",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1934-11-01",
+   "width": 710,
+   "height": 994,
+   "caption": "דיוקן של דייוויד מרשל בעיתון שהיה מעורכיו, נובמבר 1934"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%2C%201950.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall,_1950.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Singapore Press Holdings",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1950",
+   "width": 336,
+   "height": 537,
+   "caption": "דייוויד מרשל, 1950"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%2C%20c.%201951.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall,_c._1951.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Straits Times",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1951-01-26",
+   "width": 546,
+   "height": 1034,
+   "caption": "עורך הדין דייוויד מרשל, סביב 1951"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saul%20Nassim%20Marshall.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Saul_Nassim_Marshall.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1953",
+   "width": 780,
+   "height": 1086,
+   "caption": "סול נסים מרשל, בתצלום ללא תאריך מלפני 1953"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smoking%20pipes%20of%20David%20Marshall%2C%20Singapore%20History%20Gallery%2C%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smoking_pipes_of_David_Marshall,_Singapore_History_Gallery,_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Actuall7",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-10-28",
+   "width": 5712,
+   "height": 4284,
+   "caption": "המקטרות של דייוויד מרשל במוזיאון הלאומי של סינגפור"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Straits%20Times%2C%2013%20December%201995.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Straits_Times,_13_December_1995.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Straits Times .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1995-12-13",
+   "width": 1000,
+   "height": 1567,
+   "caption": "עמוד השער של הסטרייטס טיימס ב־13 בדצמבר 1995, עם הידיעה על מותו של מרשל"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Marshall%20Moot%20Court%2C%20School%20of%20Law%2C%20Singapore%20Management%20University%20-%2020161227-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Marshall_Moot_Court,_School_of_Law,_Singapore_Management_University_-_20161227-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smuconlaw",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-12-27",
+   "width": 2448,
+   "height": 3264,
+   "caption": "אולם המשפט המדומה על שם דייוויד מרשל באוניברסיטת הניהול של סינגפור, 2016"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

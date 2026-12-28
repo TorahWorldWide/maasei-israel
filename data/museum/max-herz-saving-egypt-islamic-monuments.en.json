@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -291,7 +293,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -358,7 +365,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -503,7 +518,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -554,7 +572,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -615,7 +636,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -671,7 +696,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s10",
@@ -1737,7 +1764,352 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aqmar%20after%20restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aqmar_after_restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Herz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1907",
+   "width": 3576,
+   "height": 3326,
+   "caption": "The façade of the Aqmar mosque after clearance, photographed by Max Herz, 1907"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Herz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Herz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 342,
+   "height": 498,
+   "caption": "Max Herz, circa 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Herz.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Herz.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1893",
+   "width": 1261,
+   "height": 2117,
+   "caption": "Max Herz, architect of Cairo Street, 1893"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aqmar%20during%20restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aqmar_during_restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gaston Migeon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 2438,
+   "height": 2908,
+   "caption": "The façade of the Aqmar mosque while the booths covering it were being cleared, 1906"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Zuwayla%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bab_Zuwayla_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 466,
+   "height": 751,
+   "caption": "The gate of Bab Zuwayla and its twin minarets, restored by Herz, postcard circa 1920"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bab%20Zuwayla%2C%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bab_Zuwayla,_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1885",
+   "width": 2067,
+   "height": 2889,
+   "caption": "Al-Salih Talai's mosque, with the Bab Zuwayla minarets before restoration behind, c. 1885"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barquq%2C%20fountain.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barquq,_fountain.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 2675,
+   "height": 2066,
+   "caption": "Fountain in Sultan Barquq's mosque, a reconstruction by Herz, postcard circa 1900"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barquq%2C%20dikka.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barquq,_dikka.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 4964,
+   "height": 6327,
+   "caption": "Pulpit in Sultan Barquq's mosque, a reconstruction by Herz, circa 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barquq%20before%20restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barquq_before_restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1880",
+   "width": 4605,
+   "height": 6130,
+   "caption": "Sultan Barquq's madrasa-mosque before restoration, circa 1880"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barqouqy%20mosque%20-%20Moez%20street.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barqouqy_mosque_-_Moez_street.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moh hakem",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-24",
+   "width": 2535,
+   "height": 1690,
+   "caption": "The Barquq mosque on Moez Street, 2016"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arab%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arab_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1905",
+   "width": 3273,
+   "height": 2044,
+   "caption": "The new building of the Arab Museum, postcard circa 1905"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arab%20Museum%20in%20mosque%20of%20al-Hakim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arab_Museum_in_mosque_of_al-Hakim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1895",
+   "width": 3261,
+   "height": 2081,
+   "caption": "The old Arab Museum building in the ruinous mosque of al-Hakim, postcard circa 1895"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gamal%20al-Din%20al-Dahabi%2C%20hall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gamal_al-Din_al-Dahabi,_hall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Herz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1890",
+   "width": 1837,
+   "height": 3332,
+   "caption": "The hall of Gamal al-Din al-Dahabi's mansion after restoration, drawing by Herz, 1890"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Azhar%20after%20restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Azhar_after_restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1900",
+   "width": 811,
+   "height": 506,
+   "caption": "Courtyard of the Azhar mosque after restoration, postcard circa 1900"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Azhar%20before%20restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Azhar_before_restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Chardin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1872",
+   "width": 2433,
+   "height": 3877,
+   "caption": "Courtyard of the Azhar mosque before restoration, drawing by Paul Chardin, 1872"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAIRO.%20-%20The%20Mosques%20of%20Sultan%20Hassan%20and%20El-Rifai%20%28n.d.%29%20-%20front%20-%20TIMEA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAIRO._-_The_Mosques_of_Sultan_Hassan_and_El-Rifai_(n.d.)_-_front_-_TIMEA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. Livadas & Coutsicos",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 941,
+   "height": 599,
+   "caption": "The mosques of Sultan Hassan and El-Rifai in Cairo, postcard"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan-hasan-mosque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sultan-hasan-mosque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Producer ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1976",
+   "width": 800,
+   "height": 559,
+   "caption": "The Sultan Hasan Mosque next to the Al Rifai Mosque, Cairo, 1976"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20Street%20in%20Chicago.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cairo_Street_in_Chicago.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James W. Shepp, Daniel B. Shepp",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1893",
+   "width": 3624,
+   "height": 4824,
+   "caption": "Cairo Street at the World's Columbian Exposition in Chicago, 1893"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staff%20Play%20in%20Cairo%20Street%2C%20World%27s%20Columbian%20Exposition%20%281893%20Chicago%2C%20Ill.%29%20-14595971157.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staff_Play_in_Cairo_Street,_World%27s_Columbian_Exposition_(1893_Chicago,_Ill.)_-14595971157.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1893",
+   "width": 2778,
+   "height": 2020,
+   "caption": "Staff play in Cairo Street at the World's Columbian Exposition, Chicago, 1893"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

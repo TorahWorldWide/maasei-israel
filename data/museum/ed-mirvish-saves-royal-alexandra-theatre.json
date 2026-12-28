@@ -172,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -215,7 +217,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7",
+    "m10",
+    "m12"
    ]
   },
   {
@@ -264,7 +269,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -375,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -423,7 +432,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -568,7 +580,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -628,7 +642,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m11",
+    "m13"
    ]
   },
   {
@@ -699,7 +715,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
    ]
   }
  ],
@@ -1816,6 +1837,308 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed%20Mirvish%20in%202006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Mirvish_in_2006.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Gilabrand at English Wikipedia .",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007",
+   "width": 369,
+   "height": 544,
+   "caption": "אד מירוויש בחגיגת 65 שנות נישואיו, יוני 2006"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Alexandra%20Theatre%2C%20Toronto%2C%20April%2027%202026%20%2801%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Alexandra_Theatre,_Toronto,_April_27_2026_(01).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dillan Payne",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-27",
+   "width": 6894,
+   "height": 4596,
+   "caption": "תיאטרון רויאל אלכסנדרה ברחוב קינג מערב בטורונטו, אפריל 2026"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nm%20royal%20alex.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nm_royal_alex.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nick Moreau",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005",
+   "width": 2048,
+   "height": 1536,
+   "caption": "חזית תיאטרון רויאל אלכסנדרה בטורונטו, 2005"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Miller%2C%20Ed%20Mirvish%2C%20Anne%20Mirvish%2C%20David%20Mirvish%2C%20Urban%20Leadership%20Awards%20luncheon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Miller,_Ed_Mirvish,_Anne_Mirvish,_David_Mirvish,_Urban_Leadership_Awards_luncheon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jose San Juan",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2004-05-26",
+   "width": 1080,
+   "height": 703,
+   "caption": "ראש העיר דייוויד מילר עם אד, אן ודייוויד מירוויש, מלון רויאל יורק, 2004"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HonestEdsTorontoBathurstandBloor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HonestEdsTorontoBathurstandBloor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mikerussell at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2576,
+   "height": 1920,
+   "caption": "חנות הכולבו אונסט אדס בטורונטו מוארת בשעת ערב, 2006"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Alex%20Theatre%2C%20Toronto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Alex_Theatre,_Toronto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dhodges",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2005",
+   "width": 1200,
+   "height": 1600,
+   "caption": "הכניסה המוארת של תיאטרון רויאל אלכסנדרה, ינואר 2005"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinky%20Boots%20-%20Toronto%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kinky_Boots_-_Toronto_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "1Midge1",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-20",
+   "width": 2448,
+   "height": 3264,
+   "caption": "המחזמר קינקי בוטס על שלט תיאטרון רויאל אלכסנדרה, מרץ 2016"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/High%20prices%20bug%20Ed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:High_prices_bug_Ed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allison Felus from Chicago",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-07-04",
+   "width": 1920,
+   "height": 2560,
+   "caption": "שלט הומוריסטי על חנות אונסט אדס: לאד יש בעיה, מחירים גבוהים מציקים לו, 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honest%20Ed%27s%20%2814875026096%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Honest_Ed%27s_(14875026096).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allen Lai from Toronto, Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014",
+   "width": 5097,
+   "height": 2867,
+   "caption": "השלטים הגדולים של חנות אונסט אדס בטורונטו, יוני 2014"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis%20at%20Eds.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elvis_at_Eds.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James 2",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-01-14",
+   "width": 960,
+   "height": 1280,
+   "caption": "פסלי אלביס למכירה על מדף בחנות אונסט אדס בטורונטו, 2006"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycling%20by%20Honest%20Ed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cycling_by_Honest_Ed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "knehcsg",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011",
+   "width": 4672,
+   "height": 3104,
+   "caption": "רוכבת אופניים מול חנות אונסט אדס, אוגוסט 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Vic%20theatre%20London%20Waterloo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Vic_theatre_London_Waterloo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Caroline Ford",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-07-06",
+   "width": 2044,
+   "height": 1640,
+   "caption": "תיאטרון אולד ויק בלונדון, 2006"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princess%20of%20Wales%20Theatre%202009.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Princess_of_Wales_Theatre_2009.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "SimonP",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-04-05",
+   "width": 1536,
+   "height": 2048,
+   "caption": "תיאטרון נסיכת ויילס בטורונטו, אפריל 2009"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princess%20of%20Wales%20Theatre%20%28Unsplash%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Princess_of_Wales_Theatre_(Unsplash).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verne Ho verneho",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-07-18",
+   "width": 3025,
+   "height": 3025,
+   "caption": "תיאטרון נסיכת ויילס בלילה, 2015"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAA%20Ed%20Mirvish%20Theatre%20November%202021%20%28Landscape%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAA_Ed_Mirvish_Theatre_November_2021_(Landscape).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Xander Wu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-11-06",
+   "width": 2560,
+   "height": 1440,
+   "caption": "תיאטרון אד מירוויש בטורונטו, נובמבר 2021"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon-Theatre-Toronto.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canon-Theatre-Toronto.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User: (WT-shared) ぐら at wts wikivoyage",
+   "licence": "CC BY-SA 1.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "date": "2007-06-10",
+   "width": 2136,
+   "height": 2848,
+   "caption": "תיאטרון קנון בטורונטו, 2007"
   }
  ],
  "check": {

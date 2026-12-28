@@ -225,7 +225,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +275,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -389,7 +396,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -499,7 +508,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -670,7 +682,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1458,6 +1477,264 @@
    ],
    "spoken": "ru",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9%20%D0%A1%D1%82%D1%80%D1%83%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20-%20%D0%A1.%20%D0%AF.%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%2C%20%D0%9F.%20%D0%94.%20%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%88%2C%20%D0%94.%20%D0%A0.%20%D0%91%D0%B5%D1%80%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%BD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A1%D1%82%D1%80%D1%83%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2_-_%D0%A1._%D0%AF._%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_%D0%9F._%D0%94._%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%88,_%D0%94._%D0%A0._%D0%91%D0%B5%D1%80%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BE%D0%BD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergey Strunnikov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1942",
+   "width": 628,
+   "height": 417,
+   "caption": "From left: Samuil Marshak, Peretz Markish and David Bergelson, 1942 to 1943"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1.%D0%AF.%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%2C%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%A1.%D0%AF.%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA,_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "неизвестен (фотоателье в Выборге)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1911",
+   "width": 476,
+   "height": 800,
+   "caption": "The poet Samuil Marshak in a studio photo from Vyborg, 1911"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Komsomolskaya-Pravda-77-1941-08-26-all%20%28page%203%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Komsomolskaya-Pravda-77-1941-08-26-all_(page_3_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ф. Кислов, Вайль Григорий Михайлович (под псевдонимом Г. Широков) / ТАСС",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1941-08-26",
+   "width": 3502,
+   "height": 1433,
+   "caption": "Jewish rally participants in Moscow, Marshak among them, Komsomolskaya Pravda, 26 August 1941"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%BE%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%204841-42%20%281937%29%20%D0%A0%D0%B8%D0%BD%D0%B0%20%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D0%B0%D1%8F%2C%20%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%202%20%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_4841-42_(1937)_%D0%A0%D0%B8%D0%BD%D0%B0_%D0%97%D0%B5%D0%BB%D1%91%D0%BD%D0%B0%D1%8F,_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0_2_%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retired electrician",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-11-16",
+   "width": 2000,
+   "height": 2000,
+   "caption": "A 1937 record label: Rina Zelyonaya performs a poem by S. Marshak"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0%20%D0%B5%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B0%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BD%D0%B8%D0%BC%D0%BE%D0%BC%20%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80%20%D0%A4%D1%80%D0%B8%D0%BA%D0%B5%D0%BD%201919%20%D0%B3%D0%BE%D0%B4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0_%D0%B5%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B0%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F_%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0_%D0%BF%D0%BE%D0%B4_%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BD%D0%B8%D0%BC%D0%BE%D0%BC_%D0%94%D0%BE%D0%BA%D1%82%D0%BE%D1%80_%D0%A4%D1%80%D0%B8%D0%BA%D0%B5%D0%BD_1919_%D0%B3%D0%BE%D0%B4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Автор обложки неизвестен",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1919",
+   "width": 1944,
+   "height": 2818,
+   "caption": "Cover of a book Marshak published under the pen name Doctor Friken, Yekaterinodar, 1919"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%BE%D1%81%D0%BA%D0%B0.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D1%81%D0%BA%D0%B0.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Елена Смольянинова",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-29",
+   "width": 3648,
+   "height": 2736,
+   "caption": "A memorial plaque on the house where Samuil Marshak lived, 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%2C%20%D1%83%D0%BB.%D0%A1.%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0%2C%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA,_%D1%83%D0%BB.%D0%A1.%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0,_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olksolo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2024",
+   "width": 3200,
+   "height": 2000,
+   "caption": "The memorial plaque at 4 Samuil Marshak Street, Petrozavodsk, April 2024"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0%20%D0%B8%20%D0%BD%D0%B0%D0%B4%D0%B3%D1%80%D0%BE%D0%B1%D0%B8%D0%B5%20%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0%202025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0_%D0%B8_%D0%BD%D0%B0%D0%B4%D0%B3%D1%80%D0%BE%D0%B1%D0%B8%D0%B5_%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%D0%B0_2025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Svklimkin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-05-30",
+   "width": 5456,
+   "height": 3653,
+   "caption": "The grave of Samuil Marshak at Novodevichy cemetery, Moscow, May 2025"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nekotorye%20toma%20sobrania%20sochinenii%20v%208%20tomah%20Samuila%20Marshaka.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nekotorye_toma_sobrania_sochinenii_v_8_tomah_Samuila_Marshaka.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bekbal",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-05",
+   "width": 3120,
+   "height": 4160,
+   "caption": "Volumes of Samuil Marshak's collected works in eight volumes, Moscow, 1968 to 1972"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87%20%28%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2%D0%B8%D1%87_(%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Гончаренко Алексей Дмитриевич",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1987",
+   "width": 800,
+   "height": 578,
+   "caption": "A 1987 Soviet envelope featuring Samuil Marshak"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%96%D0%B8%D0%BB%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BC%20%D0%BD%D0%B0%20%D1%83%D0%BB.%20%D0%9A%D0%B0%D1%80%D0%BB%D0%B0%20%D0%9C%D0%B0%D1%80%D0%BA%D1%81%D0%B0%2C%2072.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D0%BB%D0%BE%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%BD%D0%B0_%D1%83%D0%BB._%D0%9A%D0%B0%D1%80%D0%BB%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D1%81%D0%B0,_72.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Елена Смольянинова",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-29",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The residential house at 72 Karl Marx Street, Voronezh, 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA%20%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%20%D1%81%D0%BE%D0%B2.%D0%BF%D0%BE%D1%8D%D1%82%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BA_%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB_%D1%81%D0%BE%D0%B2.%D0%BF%D0%BE%D1%8D%D1%82_%D0%B0%D0%B2%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "S. Marshak",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1930",
+   "width": 1768,
+   "height": 694,
+   "caption": "S. Marshak's autograph in his book \"Poems\""
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sobranie%20sochinenii%20Camuila%20Marshaka%20v%204%20tomah.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sobranie_sochinenii_Camuila_Marshaka_v_4_tomah.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bekbal",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-05",
+   "width": 1807,
+   "height": 4096,
+   "caption": "S. Marshak's collected works in four volumes, Moscow, 1990"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petroskoi%2C%20Samuil%20Mar%C5%A1akan%20uuli%C4%8D%C4%8Du%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Petroskoi,_Samuil_Mar%C5%A1akan_uuli%C4%8D%C4%8Du_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olksolo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2024",
+   "width": 2970,
+   "height": 2232,
+   "caption": "A Samuil Marshak Street sign in Russian and Karelian, Petrozavodsk, April 2024"
   }
  ],
  "check": {

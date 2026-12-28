@@ -299,7 +299,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -725,7 +727,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1800,6 +1804,41 @@
    "width": 4162,
    "height": 2500,
    "caption": "The Ducal Palace in Mantua."
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon%20of%20Modena%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leon_of_Modena_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 972,
+   "height": 1294,
+   "caption": "Printed portrait of Rabbi Leon of Modena"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Nambourg.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_Nambourg.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1845",
+   "width": 572,
+   "height": 751,
+   "caption": "The cantor Samuel Naumbourg, 1845"
   }
  ],
  "check": {

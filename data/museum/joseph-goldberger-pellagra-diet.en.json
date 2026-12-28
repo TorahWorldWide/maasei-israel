@@ -221,7 +221,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7"
    ]
   },
   {
@@ -1699,6 +1700,23 @@
    "width": 540,
    "height": 429,
    "caption": "Conrad Elvehjem, president of the University of Wisconsin, receives a medal in 1961."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pellagra%20NIH.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pellagra_NIH.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr James W Babcock (1856-1922)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 347,
+   "height": 444,
+   "caption": "A man suffering from pellagra, with skin lesions on his hands"
   }
  ],
  "check": {

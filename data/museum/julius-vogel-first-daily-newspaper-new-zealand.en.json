@@ -470,7 +470,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -1756,6 +1758,24 @@
    "width": 800,
    "height": 540,
    "caption": "Building the first Parnell railway tunnel in Auckland, New Zealand, about 1873"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Zealand%2C%20Bounty%20Islands%2C%20proclamation%201870.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_Zealand,_Bounty_Islands,_proclamation_1870.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Palmer, Captain of H.M.S. Rosario",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1870",
+   "width": 2060,
+   "height": 984,
+   "caption": "An Otago Daily Times article on the Bounty Islands, 8 September 1870"
   }
  ],
  "check": {

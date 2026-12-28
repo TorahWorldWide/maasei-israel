@@ -147,7 +147,11 @@
       ],
       "media": [
         "m4",
-        "m5"
+        "m5",
+        "m8",
+        "m9",
+        "m10",
+        "m11"
       ]
     },
     {
@@ -1474,6 +1478,80 @@
       "width": 4000,
       "height": 3000,
       "caption": "Crystals of the mineral aragonite (calcium carbonate) from Tazouta, Morocco."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lateral%20meniscus%20damaged%20tibial%20cartilage.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lateral_meniscus_damaged_tibial_cartilage.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Arthroscopist",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2008-04-29",
+      "width": 640,
+      "height": 480,
+      "caption": "A fissure in the tibial cartilage of a knee, seen through an arthroscope, 2008"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patellofemoral%20articulation%20oblique%20view.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Patellofemoral_articulation_oblique_view.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Arthroscopist",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2008-04-29",
+      "width": 640,
+      "height": 480,
+      "caption": "The kneecap and the femoral cartilage, viewed from the side in a knee arthroscopy, 2008"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cartilage%20from%20mouse%20joint.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cartilage_from_mouse_joint.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kevin Mackenzie, University of Aberdeen",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2019-09-12",
+      "width": 2400,
+      "height": 1800,
+      "caption": "Stained section of a mouse knee joint; the cartilage at the edge of the joint is purple"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/T1%20Map%20of%20cartilage.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:T1_Map_of_cartilage.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Michael.durkan",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "width": 479,
+      "height": 536,
+      "caption": "A dGEMRIC T1 map of knee cartilage"
     }
   ],
   "check": {

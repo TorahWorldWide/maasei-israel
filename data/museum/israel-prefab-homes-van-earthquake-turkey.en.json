@@ -185,7 +185,12 @@
     "m2",
     "m3",
     "m4",
-    "m5"
+    "m5",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m12"
    ]
   },
   {
@@ -626,7 +631,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m11"
    ]
   },
   {
@@ -1680,6 +1686,118 @@
    "width": 2048,
    "height": 1360,
    "caption": "The port of Mersin, Turkey, in 2006"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKUT%202011%20Van-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AKUT_2011_Van-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AKUT Search and Rescue Association",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-25",
+   "width": 3872,
+   "height": 2592,
+   "caption": "A rescuer in front of a collapsed building after the Van earthquake, October 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKUT%202011%20Van-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AKUT_2011_Van-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AKUT Search and Rescue Association",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-25",
+   "width": 3872,
+   "height": 2592,
+   "caption": "A rescuer and a dog in the rubble after the Van earthquake, October 2011"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AKUT%202011%20Van-3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AKUT_2011_Van-3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AKUT Search and Rescue Association",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-10-25",
+   "width": 3872,
+   "height": 2592,
+   "caption": "A rescuer on top of a collapsed building after the Van earthquake, October 2011"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/PIA14979/PIA14979~medium.jpg",
+   "source_page": "https://images.nasa.gov/details/PIA14979",
+   "source_name": "NASA",
+   "credit": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "2011",
+   "caption": "The terrain of quake-stricken eastern Turkey, near the city of Van, in a 2011 NASA image"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mersin%20harbor%20from%20the%20west.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mersin_harbor_from_the_west.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nedim Ardoğa",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-03-24",
+   "width": 1110,
+   "height": 832,
+   "caption": "The harbor of Mersin, Turkey, seen from the west, 2014"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C3%BCrkiye%2023-24102011%20depremler.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkiye_23-24102011_depremler.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boğaziçi Üniversitesi, Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü, Ulusal Deprem İzleme Merkezi",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2011",
+   "width": 658,
+   "height": 515,
+   "caption": "Map of the earthquakes in Turkey in the 24 hours between October 23 and 24, 2011"
   }
  ],
  "check": {

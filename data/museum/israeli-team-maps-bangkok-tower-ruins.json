@@ -166,7 +166,10 @@
    "media": [
     "m4",
     "m5",
-    "m6"
+    "m6",
+    "m9",
+    "m10",
+    "m14"
    ]
   },
   {
@@ -389,7 +392,11 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7",
+    "m8",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -582,7 +589,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m10",
+    "m11"
    ]
   },
   {
@@ -729,7 +738,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1776,6 +1787,176 @@
    "width": 843,
    "height": 1124,
    "caption": "נזק לקירות בית החולים המלך צ׳ולאלונגקורן בבנגקוק אחרי רעידת האדמה, 2025"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/250330-F-SS704-1268.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:250330-F-SS704-1268.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Staff Sgt. Matthew J. Wisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2025-03-30",
+   "width": 2048,
+   "height": 1360,
+   "caption": "אנשי צבא ומחלצים אמריקנים ותאילנדים ליד הבניין שקרס בבנגקוק, 30 במרץ 2025"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collapse%20of%20New%20Headquarters%20of%20the%20State%20Audit%20Office%20%28Thailand%29%2020250405%20%28II%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collapse_of_New_Headquarters_of_the_State_Audit_Office_(Thailand)_20250405_(II).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-04-05",
+   "width": 6531,
+   "height": 4354,
+   "caption": "הריסות בניין משרד מבקר המדינה בבנגקוק ומחפרים לידן, 5 באפריל 2025"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/State%20Audit%20Office%20of%20Thailand%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:State_Audit_Office_of_Thailand_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "mapconcierge",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-14",
+   "width": 668,
+   "height": 642,
+   "caption": "בניין משרד מבקר המדינה של תאילנד בזמן הבנייה, דצמבר 2024"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Staff%20BFRD%20and%20volunteer%20rescue%20stand%20at%20fornt%20of%20Collapse%20of%20Thailand%20State%20Audit%20Office%20building%20site.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Staff_BFRD_and_volunteer_rescue_stand_at_fornt_of_Collapse_of_Thailand_State_Audit_Office_building_site.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo by Adirach Toumlamoon ภาพถ่ายโดย อดิราช ท้วมละมูล You’re free to use this image anywhere—just credit me as the author. Feel free to drop me a note ! (สามา",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-28",
+   "width": 4000,
+   "height": 6000,
+   "caption": "צוותי הצלה מול הריסות הבניין בבנגקוק בערב הקריסה, 28 במרץ 2025"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/250331-F-SS704-1023.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:250331-F-SS704-1023.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Staff Sgt. Matthew J. Wisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2025-03-30",
+   "width": 2048,
+   "height": 1368,
+   "caption": "איש צבא ומחלץ מביטים אל תוך ההריסות בבנגקוק, 30 במרץ 2025"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collapse%20of%20New%20Headquarters%20of%20the%20State%20Audit%20Office%20%28Thailand%29%2020250405%20%28IV%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collapse_of_New_Headquarters_of_the_State_Audit_Office_(Thailand)_20250405_(IV).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-04-05",
+   "width": 6695,
+   "height": 4463,
+   "caption": "בטון שבור וברזלים בראש ערמת ההריסות בבנגקוק, 5 באפריל 2025"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collapse%20of%20New%20Headquarters%20of%20the%20State%20Audit%20Office%20%28Thailand%29%2020250405%20%28V%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collapse_of_New_Headquarters_of_the_State_Audit_Office_(Thailand)_20250405_(V).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-04-05",
+   "width": 6636,
+   "height": 4424,
+   "caption": "מחפר עובד בין הריסות הבניין שקרס בבנגקוק, 5 באפריל 2025"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangkok%20USAR%20Tender%20operate%20at%20Collapse%20of%20Thailand%20State%20Audit%20Office%20building%20site.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bangkok_USAR_Tender_operate_at_Collapse_of_Thailand_State_Audit_Office_building_site.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo by Adirach Toumlamoon ภาพถ่ายโดย อดิราช ท้วมละมูล You’re free to use this image anywhere—just credit me as the author. Feel free to drop me a note ! (สามา",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-28",
+   "width": 6000,
+   "height": 4000,
+   "caption": "רכב חילוץ באתר הבניין שקרס בבנגקוק, 28 במרץ 2025"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20Headquarters%20of%20the%20State%20Audit%20Office%20cleanup.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_Headquarters_of_the_State_Audit_Office_cleanup.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arthur Taksin",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-04-18",
+   "width": 5184,
+   "height": 3888,
+   "caption": "פינוי ההריסות באתר הבניין שקרס בבנגקוק, 18 באפריל 2025"
   }
  ],
  "check": {

@@ -227,7 +227,9 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m10",
+    "m14"
    ]
   },
   {
@@ -529,7 +531,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m13",
+    "m15"
    ]
   },
   {
@@ -728,7 +732,10 @@
    ],
    "media": [
     "m7",
-    "m8"
+    "m8",
+    "m11",
+    "m12",
+    "m16"
    ]
   }
  ],
@@ -1846,6 +1853,134 @@
    "width": 3072,
    "height": 4080,
    "caption": "קברם של ז'ורז' ופלור לוינגר בבית הקברות מונפרנס"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marceau%20Harcourt%201946%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marceau_Harcourt_1946_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Harcourt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1946",
+   "width": 487,
+   "height": 650,
+   "caption": "מרסל מרסו, צילום סטודיו מ-1946"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Checkchildrenfromexodus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Checkchildrenfromexodus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אוסף התצלומים הלאומי. אין מידע אודות שם הצלם",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 2048,
+   "height": 3072,
+   "caption": "חיפוש נשק בחפציהם המועטים של ילדי האונייה אקסודוס, 1947"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crew%20on%20the%20President%20Warfield%20%28later%20the%20Exodus%201947%29%20before%20its%20departure%20for%20Europe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crew_on_the_President_Warfield_(later_the_Exodus_1947)_before_its_departure_for_Europe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard Marks",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1946",
+   "width": 1800,
+   "height": 1144,
+   "caption": "ג'ון גראואל, יעקב אורון ואריה קולומייצב על סיפון האונייה שנקראה אחר כך אקסודוס"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20-%201971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_-_1971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1971",
+   "width": 800,
+   "height": 1193,
+   "caption": "מרסל מרסו בתמונת יחסי ציבור, 1971"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Geburtshaus%20Marcel%20Marceau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Geburtshaus_Marcel_Marceau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Katanga",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-11-22",
+   "width": 2999,
+   "height": 3675,
+   "caption": "הבית בשטרסבורג שבו נולד מרסל מרסו, 2023"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Marceau%20%281962%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Marceau_(1962).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harry Pot",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "1962-06-29",
+   "width": 1931,
+   "height": 2574,
+   "caption": "מרסל מרסו בתחנת הרכבת לפני הופעה בהולנד, 29 ביוני 1962"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Der%20Morgen%20Zshurnal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Der_Morgen_Zshurnal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 2974,
+   "height": 4132,
+   "caption": "עיתון יידיש מניו יורק מדווח על פליטי אקסודוס, 26 באוגוסט 1947"
   }
  ],
  "check": {

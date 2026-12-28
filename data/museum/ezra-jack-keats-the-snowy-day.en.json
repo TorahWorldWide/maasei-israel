@@ -172,7 +172,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -1568,6 +1571,43 @@
    "width": 3648,
    "height": 2736,
    "caption": "P.S. 253 Ezra Jack Keats International School in Brighton Beach."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantic%20Avenue%20in%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_in_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1922-01-04",
+   "width": 1024,
+   "height": 580,
+   "caption": "Atlantic Avenue in Brooklyn, looking west from the Sackman Street bridge, 1920s"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/East%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:East_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MMZach",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 500,
+   "height": 375,
+   "caption": "Semi-detached rowhouses on a street in East New York, Brooklyn"
   }
  ],
  "check": {

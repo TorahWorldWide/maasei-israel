@@ -229,7 +229,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m7"
+      ]
     },
     {
       "id": "s3",
@@ -1744,6 +1746,24 @@
       "width": 1600,
       "height": 900,
       "caption": "איור של מעכל ביוגז בצינור פלסטיק: פתח לזבל, מעכל, יציאת גז ויציאת תרכיז"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22%D7%9E%D7%9B%D7%9E%D7%95%D7%A8%D7%AA%22%20-%20%D7%9E%D7%A8%D7%90%D7%94-JNF002689.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%22%D7%9E%D7%9B%D7%9E%D7%95%D7%A8%D7%AA%22_-_%D7%9E%D7%A8%D7%90%D7%94-JNF002689.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Fritz Shlezinger",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "date": "1946",
+      "width": 567,
+      "height": 567,
+      "caption": "חוף הים במכמורת, 1946"
     }
   ],
   "check": {

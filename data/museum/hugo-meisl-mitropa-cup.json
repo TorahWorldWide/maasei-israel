@@ -223,7 +223,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   },
   {
@@ -556,7 +557,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -724,7 +727,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5"
    ]
   }
  ],
@@ -1761,6 +1765,61 @@
    "width": 1436,
    "height": 1915,
    "caption": "קברו של הוגו מייזל"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lazio%201936-37.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lazio_1936-37.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1937-10-24",
+   "width": 600,
+   "height": 397,
+   "caption": "קבוצת לאציו בגומלין גמר גביע אירופה ברומא, 24 באוקטובר 1937"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Football%20at%20the%201912%20Summer%20Olympics%20-%20Austria%20v.s.%20Germany.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Football_at_the_1912_Summer_Olympics_-_Austria_v.s._Germany.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1048,
+   "height": 914,
+   "caption": "אוסטריה נגד גרמניה בטורניר הכדורגל באולימפיאדת 1912"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6bling%20%28Wien%29%20-%20Stadion%20Hohe%20Warte.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Stadion_Hohe_Warte.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.Stadler/Bwag",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-09-22",
+   "width": 5550,
+   "height": 3323,
+   "caption": "אצטדיון הוהה וארטה בווינה, 2025"
   }
  ],
  "check": {

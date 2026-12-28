@@ -162,7 +162,9 @@
       ],
       "media": [
         "m7",
-        "m8"
+        "m8",
+        "m11",
+        "m13"
       ]
     },
     {
@@ -252,7 +254,8 @@
       ],
       "media": [
         "m4",
-        "m6"
+        "m6",
+        "m12"
       ]
     },
     {
@@ -1860,6 +1863,63 @@
       "width": 2000,
       "height": 1326,
       "caption": "Ball-and-stick model of nicotinamide, the amide form of vitamin B3"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bio-Technology%20Building%2C%20Hadassah%20Hospital%2C%20Ein-Kerem%2C%20Jerusalem.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bio-Technology_Building,_Hadassah_Hospital,_Ein-Kerem,_Jerusalem.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mosessco",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2010-10-24",
+      "width": 1024,
+      "height": 683,
+      "caption": "The Bio-Technology Building at Hadassah Ein Kerem, Jerusalem, 2010"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KM%20Transplantat.JPEG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:KM_Transplantat.JPEG",
+      "source_name": "Wikimedia Commons",
+      "credit": "No machine-readable author provided. John Bergenholtz~commonswiki assumed (based on copyright claims).",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2005",
+      "width": 480,
+      "height": 640,
+      "caption": "A bag of bone marrow ready to be used for transplant, December 2005"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Davidson%20Tower%202012.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Davidson_Tower_2012.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "YoavR",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-02-22",
+      "width": 1024,
+      "height": 768,
+      "caption": "Davidson Tower on the Hadassah Ein Kerem campus, Jerusalem, 2012"
     }
   ],
   "check": {

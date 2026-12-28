@@ -309,7 +309,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -569,7 +572,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -717,7 +722,8 @@
     "m4",
     "m6",
     "m7",
-    "m8"
+    "m8",
+    "m9"
    ]
   }
  ],
@@ -1841,6 +1847,81 @@
    "width": 3766,
    "height": 2309,
    "caption": "The Babylonian Jewry Heritage Center, a museum of the Jews who came from Iraq."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iraqi%20jews%20displaced%201951.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iraqi_jews_displaced_1951.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1951",
+   "width": 422,
+   "height": 282,
+   "caption": "Jewish refugees from Iraq to Israel lie among their belongings, 1951"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20winter%20session%20of%20the%20Knesset%20%28FL45829696%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_winter_session_of_the_Knesset_(FL45829696).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Efi Sharir",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1984",
+   "width": 3303,
+   "height": 2080,
+   "caption": "Shlomo Hillel, Speaker of the Knesset, at its first winter session, 22 October 1984"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atya%20Simcha%2C%20June%201988%20%28IH000302907013%2006%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atya_Simcha,_June_1988_(IH000302907013_06).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Itzhak Harari",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1988",
+   "width": 3621,
+   "height": 2433,
+   "caption": "Knesset Speaker Shlomo Hillel shakes hands with Atya Simcha, 13 June 1988"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/18%20Babylonian%20Museum%20Or%20Yehuda%20Israel%20Hanged.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:18_Babylonian_Museum_Or_Yehuda_Israel_Hanged.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אושרה דיין",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-05-18",
+   "width": 1868,
+   "height": 2826,
+   "caption": "The \"Hanged\" panel at the Babylonian Jewry museum in Or Yehuda, 2026"
   }
  ],
  "check": {

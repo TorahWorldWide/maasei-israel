@@ -178,7 +178,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -470,7 +475,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -662,7 +670,8 @@
    "media": [
     "m3",
     "m4",
-    "m5"
+    "m5",
+    "m7"
    ]
   }
  ],
@@ -1686,6 +1695,136 @@
    "width": 9248,
    "height": 5008,
    "caption": "The Dresden junction that was named Emanuel-Goldberg-Platz, May 2025."
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Emanuel%20Goldberg%2C%20Oeserstrasse%205%2C%20Dresden%20%282%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Emanuel_Goldberg,_Oeserstrasse_5,_Dresden_(2).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Bernd Gross",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2018-03-15",
+   "width": 3648,
+   "height": 3648,
+   "caption": "Stolperstein for Emanuel Goldberg at Oeserstrasse 5, Dresden, 2018"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Emanuel%20Goldberg%2C%20Oeserstrasse%205%2C%20Dresden%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Emanuel_Goldberg,_Oeserstrasse_5,_Dresden_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Bernd Gross",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2018-03-15",
+   "width": 3265,
+   "height": 2942,
+   "caption": "Roses around the Stolperstein for Emanuel Goldberg in Dresden, 2018"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolpersteine%20fuer%20Familie%20Goldberg%2C%20Oeserstrasse%205%2C%20Dresden%20RK01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolpersteine_fuer_Familie_Goldberg,_Oeserstrasse_5,_Dresden_RK01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roderich Kahn",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-13",
+   "width": 3728,
+   "height": 1267,
+   "caption": "Stolpersteine for the Goldberg family in Dresden-Loschwitz, 2021"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KinamoN25%205410.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KinamoN25_5410.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tomáš Rasl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-01-15",
+   "width": 2400,
+   "height": 2199,
+   "caption": "A Zeiss Ikon Kinamo N25 film camera on a tripod"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KinamoN25%205400.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KinamoN25_5400.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tomáš Rasl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-01-15",
+   "width": 2400,
+   "height": 1600,
+   "caption": "A Zeiss Ikon Kinamo N25 film camera with its case, film cassettes and filters"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zeiss%20Ikon%201926.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zeiss_Ikon_1926.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1926-09-29",
+   "width": 2810,
+   "height": 1915,
+   "caption": "A share of Zeiss Ikon AG, Dresden, issued 29 September 1926"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Technische%20Sammlungen%20Dresden%2C%20Ernemann-Turm%2C%20Geb%C3%A4udeteile%20F%20und%20E.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Technische_Sammlungen_Dresden,_Ernemann-Turm,_Geb%C3%A4udeteile_F_und_E.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael Schmieder",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-08-14",
+   "width": 2649,
+   "height": 3234,
+   "caption": "The Ernemann Tower and a building with a Zeiss Ikon sign in Dresden, 2011"
   }
  ],
  "check": {

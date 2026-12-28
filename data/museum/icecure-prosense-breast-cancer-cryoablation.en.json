@@ -236,7 +236,8 @@
       ],
       "media": [
         "m2",
-        "m3"
+        "m3",
+        "m4"
       ]
     },
     {
@@ -1574,6 +1575,25 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "A video titled \"Israeli Company Successfully 'Freezes' Breast Cancer Tumors\", from the company's own YouTube channel.",
       "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liquidnitrogen.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Liquidnitrogen.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Cory Doctorow aka gruntzoki on Flickr",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-02-24",
+      "width": 2248,
+      "height": 2248,
+      "caption": "Liquid nitrogen being poured into a container"
     }
   ],
   "check": {

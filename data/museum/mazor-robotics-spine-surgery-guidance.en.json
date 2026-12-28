@@ -164,7 +164,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7"
    ]
   },
   {
@@ -203,7 +204,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -1887,6 +1890,44 @@
    "width": 1093,
    "height": 1473,
    "caption": "Spinal surgery with the Renaissance robotic system, 2012."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Technion%20%E2%80%93%20Israel%20Institute%20of%20Technology19.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Technion_%E2%80%93_Israel_Institute_of_Technology19.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Technion / Israel Istitute of Technology",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-05-31",
+   "width": 5982,
+   "height": 3666,
+   "caption": "The Technion seen from the air, 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Instrumentation%20Surgery%20Posterior.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Instrumentation_Surgery_Posterior.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "BruceBlaus",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-06-08",
+   "width": 768,
+   "height": 1024,
+   "caption": "Medical illustration of posterior instrumentation surgery on the spine"
   }
  ],
  "check": {

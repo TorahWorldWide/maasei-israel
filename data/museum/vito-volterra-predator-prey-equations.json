@@ -446,7 +446,8 @@
     ]
    ],
    "media": [
-    "m5"
+    "m5",
+    "m6"
    ]
   },
   {
@@ -657,7 +658,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -1704,6 +1707,43 @@
    "width": 913,
    "height": 685,
    "caption": "גרף של פתרון מודל הטורף והנטרף של לוטקה וולטרה: שתי האוכלוסיות עולות ויורדות"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lotka-Volterra.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lotka-Volterra.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "it:user:Roberto Zanasi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2006-04-30",
+   "width": 640,
+   "height": 480,
+   "caption": "גרף של מודל לוטקה וולטרה: נטרפים באדום וטורפים בכחול לאורך זמן"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapienza%20entrance%20%2820040201351%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sapienza_entrance_(20040201351).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Melirius",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-07-17",
+   "width": 4288,
+   "height": 2848,
+   "caption": "הכניסה לאוניברסיטת לה ספיינצה ברומא, 2015"
   }
  ],
  "check": {

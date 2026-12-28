@@ -310,7 +310,9 @@
       "media": [
         "m3",
         "m4",
-        "m5"
+        "m5",
+        "m6",
+        "m7"
       ]
     },
     {
@@ -1710,6 +1712,44 @@
       "width": 633,
       "height": 845,
       "caption": "Air pollution monitoring station beside Ahad Ha'am High School in Petah Tikva, Israel, 2023"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20Pollution%20Monitoring%20Station%2C%20Shaftesbury%20Avenue%20-%20panoramio.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Air_Pollution_Monitoring_Station,_Shaftesbury_Avenue_-_panoramio.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "N19±",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2013",
+      "width": 3000,
+      "height": 4000,
+      "caption": "Air pollution monitoring station on Shaftesbury Avenue, December 2013"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20Monitoring%20station%2C%20Reno%2C%20Nevada.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Air_Monitoring_station,_Reno,_Nevada.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "brewbooks",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-10-22",
+      "width": 3052,
+      "height": 2227,
+      "caption": "Air monitoring station on State Street in Reno, Nevada, 2008"
     }
   ],
   "check": {

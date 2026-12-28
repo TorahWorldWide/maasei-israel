@@ -148,7 +148,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -268,7 +270,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -742,7 +746,9 @@
    ],
    "media": [
     "m4",
-    "m6"
+    "m6",
+    "m7",
+    "m10"
    ]
   }
  ],
@@ -1802,6 +1808,79 @@
    "width": 3840,
    "height": 5760,
    "caption": "המצבה של ארנסטין וויליאם רוז בבית הקברות הייגייט בלונדון"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3a52946r%20Susan%20B%20Anthony.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3a52946r_Susan_B_Anthony.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sarony & Co., photographers, 680 Broadway, N.Y. [ca. 1870]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1870",
+   "width": 449,
+   "height": 624,
+   "caption": "סוזן ב. אנתוני קוראת, דיוקן משנת 1870"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Robert%20Owen.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Owen.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Henry Brooke",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1834",
+   "width": 2184,
+   "height": 2600,
+   "caption": "דיוקן של רוברט אוון, ציור מאת ויליאם הנרי ברוק, 1834"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Market%20Square%20in%20Piotrkow%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Market_Square_in_Piotrkow_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Witia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-11",
+   "width": 3116,
+   "height": 1947,
+   "caption": "כיכר השוק בפיוטרקוב טריבונלסקי שבפולין, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SB%20Anthony%20from%20WoC.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SB_Anthony_from_WoC.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1893",
+   "width": 1215,
+   "height": 1600,
+   "caption": "דיוקן של סוזן ב. אנתוני, צולם לפני 1893"
   }
  ],
  "check": {

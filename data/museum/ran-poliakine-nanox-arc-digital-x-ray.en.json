@@ -275,7 +275,8 @@
         "m5",
         "m6",
         "m8",
-        "m9"
+        "m9",
+        "m10"
       ]
     },
     {
@@ -2060,6 +2061,24 @@
       "width": 2658,
       "height": 4118,
       "caption": "A General Electric Coolidge tube with a heated tungsten filament cathode."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Focal%20spot%2C%20extracted%20from%20Military%20roentgenology%20%281944%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Focal_spot,_extracted_from_Military_roentgenology_(1944).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "United States. War Department",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "date": "1944",
+      "width": 2252,
+      "height": 1606,
+      "caption": "A 1944 diagram of the focal spot in an X-ray tube, with the filament and the tungsten target"
     }
   ],
   "check": {

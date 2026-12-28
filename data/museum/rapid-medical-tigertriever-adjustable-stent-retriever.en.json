@@ -226,7 +226,8 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m4"
       ]
     },
     {
@@ -302,7 +303,8 @@
         ]
       ],
       "media": [
-        "m3"
+        "m3",
+        "m5"
       ]
     },
     {
@@ -1784,6 +1786,42 @@
       "width": 475,
       "height": 381,
       "caption": "Illustration of an ischemic stroke: a clot from a neck artery blocks an artery in the brain"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerebral%20angiography%2C%20arteria%20vertebralis%20sinister%20injection.JPG?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cerebral_angiography,_arteria_vertebralis_sinister_injection.JPG",
+      "source_name": "Wikimedia Commons",
+      "credit": "Lipothymia",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "width": 902,
+      "height": 973,
+      "caption": "Cerebral angiography showing the blood vessels at the back of the brain"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200836%20Stroke.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0836_Stroke.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Blausen Medical Communications, Inc.",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "1997",
+      "width": 550,
+      "height": 800,
+      "caption": "Illustration of a stroke, with an enlarged view of a blocked blood vessel in the brain"
     }
   ],
   "check": {

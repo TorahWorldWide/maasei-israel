@@ -175,7 +175,10 @@
         ]
       ],
       "media": [
-        "m1"
+        "m1",
+        "m3",
+        "m5",
+        "m6"
       ]
     },
     {
@@ -290,7 +293,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s4",
@@ -1417,6 +1422,82 @@
         "s7"
       ],
       "spoken": null
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AChimota%20town.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AChimota_town.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kwaku Berko",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-08-04",
+      "width": 4608,
+      "height": 2592,
+      "caption": "A view of Achimota township, 2020"
+    },
+    {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Home-Front--Our-IDF-2018-IZE-253.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Home-Front--Our-IDF-2018-IZE-253.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dr. Zachi Evenor and User:MathKnight",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2018",
+      "width": 5370,
+      "height": 3301,
+      "caption": "Home Front Command rescuers demonstrate saving people trapped under debris, Israel, 2018"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achimota%20market.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Achimota_market.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kwaku Berko",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-08-04",
+      "width": 4608,
+      "height": 2592,
+      "caption": "A market in Achimota, 2020"
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achimota%20Traffic%20light.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Achimota_Traffic_light.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Amuzujoe",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2020-03-05",
+      "width": 6016,
+      "height": 4016,
+      "caption": "Cars at a traffic light in Achimota, 2020"
     }
   ],
   "check": {

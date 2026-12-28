@@ -359,7 +359,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -605,7 +607,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -1785,6 +1790,62 @@
    "width": 726,
    "height": 944,
    "caption": "Arthur Cayley, painted portrait by Lowes Cato Dickinson, 1873 to 1874"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Building%20at%20Lincoln%27s%20Inn%20-%2020090805.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Building_at_Lincoln%27s_Inn_-_20090805.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tognopop",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009-08-05",
+   "width": 2848,
+   "height": 2136,
+   "caption": "A building at Lincoln's Inn in London, 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copley%20Medal%20%28obverse%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Copley_Medal_(obverse).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tiginbeg",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-03",
+   "width": 914,
+   "height": 923,
+   "caption": "A Copley Medal, this one inscribed to John Brinkley and dated 1824"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RMAWoolwich.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RMAWoolwich.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephen Craven",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008",
+   "width": 640,
+   "height": 480,
+   "caption": "The former Royal Military Academy at Woolwich, 2008"
   }
  ],
  "check": {

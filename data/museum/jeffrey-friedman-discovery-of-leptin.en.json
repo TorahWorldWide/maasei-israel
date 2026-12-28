@@ -188,7 +188,9 @@
         ]
       ],
       "media": [
-        "m6"
+        "m6",
+        "m11",
+        "m12"
       ]
     },
     {
@@ -376,7 +378,8 @@
       ],
       "media": [
         "m9",
-        "m10"
+        "m10",
+        "m13"
       ]
     },
     {
@@ -698,7 +701,8 @@
       ],
       "media": [
         "m3",
-        "m8"
+        "m8",
+        "m14"
       ]
     },
     {
@@ -1799,6 +1803,82 @@
       "width": 2000,
       "height": 1000,
       "caption": "Aerial view of the Rockefeller University campus."
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Jackson%20Laboratory.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Jackson_Laboratory.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The Jackson Laboratory",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2009",
+      "width": 1200,
+      "height": 813,
+      "caption": "Aerial view of the Jackson Laboratory on Mount Desert Island, Maine, 2009"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JacksonLabsSign.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:JacksonLabsSign.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Tim1357",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-05-19",
+      "width": 3264,
+      "height": 1840,
+      "caption": "The sign outside the Jackson Laboratory in Bar Harbor, Maine, 2012"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Founders-hall.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Founders-hall.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dmadeo",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2007-08-07",
+      "width": 740,
+      "height": 986,
+      "caption": "Founders Hall at the Rockefeller University in New York, 2007"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Updated%20leptin%E2%80%93melanocortin%20model.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Updated_leptin%E2%80%93melanocortin_model.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Olivier Lavoie, Natalie Jane Michael, Alexandre Caron",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2023",
+      "width": 2128,
+      "height": 1812,
+      "caption": "Diagram from a 2023 review: an updated model of how leptin acts on brain neurons"
     }
   ],
   "check": {

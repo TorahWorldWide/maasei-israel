@@ -187,7 +187,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -405,7 +410,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -634,7 +641,8 @@
     ]
    ],
    "media": [
-    "m4"
+    "m4",
+    "m8"
    ]
   },
   {
@@ -1674,6 +1682,119 @@
    "width": 678,
    "height": 800,
    "caption": "פולקה ברנדוט, רוזן ויסבורג, 1942"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1985-0417-15%2C%20Ravensbr%C3%BCck%2C%20Konzentrationslager.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0417-15,_Ravensbr%C3%BCck,_Konzentrationslager.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1939",
+   "width": 878,
+   "height": 611,
+   "caption": "אסירות בעבודת כפייה במחנה הריכוז רוונסבריק, 1939"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%2009%2015%20KZ%20Ravensbr%C3%BCck%20Siemenslager%20Spulenwickel%20Zeichng%20IMG%202897%20S%20k.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_09_15_KZ_Ravensbr%C3%BCck_Siemenslager_Spulenwickel_Zeichng_IMG_2897_S_k.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Blumensaadt-Pedersen",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1943",
+   "width": 768,
+   "height": 963,
+   "caption": "ציור שציירה בסתר האסירה בלומנסאדט פדרסן: ליפוף סלילים במחנה סימנס, רוונסבריק"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-S72707%2C%20Heinrich%20Himmler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S72707,_Heinrich_Himmler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedrich Franz Bauer",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1942",
+   "width": 544,
+   "height": 796,
+   "caption": "היינריך הימלר, 1942"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Count-Bernadotte-inspects-RKs-hospital-in-Fauske-and-talk-with-a-russian-patient-142353212201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Count-Bernadotte-inspects-RKs-hospital-in-Fauske-and-talk-with-a-russian-patient-142353212201.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 462,
+   "height": 452,
+   "caption": "הרוזן ברנדוט משוחח עם מטופל רוסי בבית חולים של הצלב האדום בפאוסקה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%2009%2015%20Ravensbr%C3%BCck%20Kommandantur%201%20S%20IMG%202194.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_09_15_Ravensbr%C3%BCck_Kommandantur_1_S_IMG_2194.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Karl-Heinz Hochhaus",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015-09-15",
+   "width": 4008,
+   "height": 1816,
+   "caption": "בניין מפקדת מחנה הריכוז רוונסבריק, 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%2009%2015%20KZ%20Ravensbr%C3%BCck%20Lageplan%20gesamt%20beschriftet%20IMG%202567%20S.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_09_15_KZ_Ravensbr%C3%BCck_Lageplan_gesamt_beschriftet_IMG_2567_S.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Karl-Heinz Hochhaus",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015-09-19",
+   "width": 709,
+   "height": 544,
+   "caption": "תוכנית מחנה רוונסבריק, כולל מחנה סימנס ובתי אנשי הס\"ס"
   }
  ],
  "check": {

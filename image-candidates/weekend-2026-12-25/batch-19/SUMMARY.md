@@ -1,6 +1,6 @@
-# Weekend batch 19, run of 2026-12-28 08:28
+# Weekend batch 19, run of 2026-12-28 08:29
 
-Pages: 50 of 51. Images: 1241. Pages this run: 50 in 76.9 minutes. Failures this run: 143.
+Pages: 51 of 51. Images: 1262. Pages this run: 51 in 78.3 minutes. Failures this run: 146.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,14 +54,15 @@ Pages: 50 of 51. Images: 1241. Pages this run: 50 in 76.9 minutes. Failures this
 | andre-citroen-mass-production-cars-france | 32 | 32 | 193 |
 | meir-dizengoff-home-tel-aviv-museum | 31 | 31 | 247 |
 | betty-friedan-national-organization-for-women | 32 | 32 | 483 |
+| rosa-manus-womens-movement-archive | 21 | 21 | 479 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
 | Wikimedia API | 1263 | 92 | 4134 | 0 |  |
-| Commons search | 348 | 278 | 13142 | 0 |  |
-| Wikimedia pictures | 4417 | 129 | 7753 | 3 |  |
+| Commons search | 349 | 279 | 13232 | 0 |  |
+| Wikimedia pictures | 4438 | 129 | 7753 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -222,3 +223,6 @@ Pages: 50 of 51. Images: 1241. Pages this run: 50 in 76.9 minutes. Failures this
 - annie-nathan-meyer-barnard-college: search 'Annie Nathan Meyer': cirrussearch-too-busy-error
 - annie-nathan-meyer-barnard-college: search 'Milbank Hall Barnard College': cirrussearch-too-busy-error
 - betty-friedan-national-organization-for-women: search 'The Feminine Mystique': cirrussearch-too-busy-error
+- rosa-manus-womens-movement-archive: search 'Rosa Manus Aletta Jacobs Carrie Chapman Catt': cirrussearch-too-busy-error
+- rosa-manus-womens-movement-archive: search 'Internationaal Archief voor de Vrouwenbeweging': cirrussearch-too-busy-error
+- rosa-manus-womens-movement-archive: search 'Keizersgracht 264 Amsterdam': cirrussearch-too-busy-error

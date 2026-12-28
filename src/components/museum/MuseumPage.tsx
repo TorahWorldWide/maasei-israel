@@ -693,6 +693,8 @@ function MuseumBody({ page, look, preview, backdrop, bgPreview, wantedEn, note }
   // videos in story order: the stations' own videos first, then the rest
   const allVideos = useMemo(() => {
     const order: string[] = [];
+    // the video chosen to open the page comes first
+    for (const id of page.hero_media ?? []) if (media.get(id)?.kind === "video" && !order.includes(id)) order.push(id);
     for (const st of page.stations) for (const id of st.media ?? []) if (media.get(id)?.kind === "video" && !order.includes(id)) order.push(id);
     for (const m of page.media) if (m.kind === "video" && !order.includes(m.id)) order.push(m.id);
     const want = wantedTracks(L);

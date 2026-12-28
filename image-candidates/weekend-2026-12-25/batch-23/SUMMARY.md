@@ -1,6 +1,6 @@
-# Weekend batch 23, run of 2026-12-28 14:52
+# Weekend batch 23, run of 2026-12-28 15:00
 
-Pages: 40 of 46. Images: 78. Pages this run: 40 in 53.3 minutes. Failures this run: 186.
+Pages: 46 of 46. Images: 78. Pages this run: 46 in 62.2 minutes. Failures this run: 215.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,13 +44,19 @@ Pages: 40 of 46. Images: 78. Pages this run: 40 in 53.3 minutes. Failures this r
 | rick-hodes-spine-patients-ethiopia | 11 | 11 | 694 |
 | rosa-ginossar-won-right-of-women-to-be-lawyers | 0 | 0 | 444 |
 | shmuel-pevzner-evacuates-druskininkai-camp-children | 0 | 0 | 394 |
+| sidney-mendelssohn-south-africa-library | 0 | 0 | 384 |
+| trude-fleischmann-vienna-portrait-studio | 0 | 0 | 364 |
+| rahel-straus-munich-doctor-for-women-and-children | 0 | 0 | 1067 |
+| yaqub-sanu-modern-arabic-theatre-cairo | 0 | 0 | 461 |
+| yeshayahu-drucker-returned-hidden-jewish-children | 0 | 0 | 544 |
+| robert-gamzon-jewish-scouts-hid-youth-in-france | 0 | 0 | 1115 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
 | Wikimedia API | 209 | 11 | 400 | 0 |  |
-| Commons search | 57 | 51 | 3004 | 0 |  |
+| Commons search | 63 | 57 | 3544 | 0 |  |
 | Wikimedia pictures | 78 | 8 | 80 | 0 |  |
 | Openverse | 11 | 1 | 47141 | 0 | asked us to wait 47141 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
@@ -255,3 +261,32 @@ Pages: 40 of 46. Images: 78. Pages this run: 40 in 53.3 minutes. Failures this r
 - shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Druskininkai railway station': cirrussearch-too-busy-error
 - shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Sarapul railway station': cirrussearch-too-busy-error
 - shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Karakulino Udmurtia': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Sidney Mendelssohn bibliographer': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Bultfontein diamond mine Kimberley': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Kimberley synagogue': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Trude Fleischmann photographer': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Photographs by Trude Fleischmann': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Ebendorferstraße Wien': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Carnegie Hall West 56th Street New York': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Goitein Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel-Straus-Straße Karlsruhe': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Heidelberg University old building 1900': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'AKIM Jerusalem': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Yaqub Sanu': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'James Sanua Abou Naddara': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Abou Naddara journal caricature': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Azbakiyya Garden Cairo 19th century': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Qasr al-Nil palace Cairo': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Yeshayahu Drucker': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Zabrze Jewish orphanage': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Zabrze Karłowicza street': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'David Kahane rabbi Polish Army': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Jordanów town': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Isaac Herzog rabbi 1946 children': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Robert Gamzon': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Eclaireurs israelites de France': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Lautrec Tarn village': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Moissac maison des enfants juifs plaque': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Simon Levitte': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Compagnie Marc Haguenau': cirrussearch-too-busy-error

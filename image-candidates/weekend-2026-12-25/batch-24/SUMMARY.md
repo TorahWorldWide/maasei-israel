@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 17:53
+# Weekend batch 24, run of 2026-12-28 18:05
 
-Pages: 20 of 77. Images: 269. Pages this run: 20 in 36.5 minutes. Failures this run: 90.
+Pages: 30 of 77. Images: 461. Pages this run: 30 in 48.7 minutes. Failures this run: 119.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,28 +24,38 @@ Pages: 20 of 77. Images: 269. Pages this run: 20 in 36.5 minutes. Failures this 
 | hisense-babysense-infant-breathing-monitor | 0 | 0 | 480 |
 | olga-taussky-todd-matrix-theory-aircraft-flutter | 0 | 0 | 379 |
 | alexander-grossman-swiss-protective-letters-budapest | 38 | 32 | 1505 |
+| bessie-moses-baltimore-birth-control-clinic | 32 | 32 | 487 |
+| helene-cazes-benatar-casablanca-refugees | 19 | 19 | 754 |
+| rabbi-pesach-bishop-joachim-volos-jews-escape | 32 | 32 | 462 |
+| elly-kadoorie-baghdad-girls-school-eye-hospital | 10 | 10 | 1046 |
+| paul-erdos-gave-away-lecture-earnings | 0 | 0 | 639 |
+| robert-gamzon-jewish-scouts-hid-youth-in-france | 32 | 32 | 1850 |
+| moritz-romberg-first-systematic-neurology-textbook | 2 | 0 | 661 |
+| homebiogas-household-biogas-digester | 32 | 32 | 80 |
+| woundclot-hemostatic-gauze | 32 | 32 | 487 |
+| judah-ibn-tibbon-hebrew-translator | 1 | 1 | 430 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 263 | 22 | 1028 | 0 |  |
-| Commons search | 40 | 35 | 1831 | 0 |  |
-| Wikimedia pictures | 263 | 0 | 0 | 0 |  |
+| Wikimedia API | 342 | 26 | 1178 | 0 |  |
+| Commons search | 58 | 51 | 2625 | 0 |  |
+| Wikimedia pictures | 455 | 2 | 20 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 29 | 0 | 0 | 0 |  |
-| NASA | 29 | 0 | 0 | 0 |  |
-| Wellcome Collection | 29 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 39 | 0 | 0 | 0 |  |
+| NASA | 39 | 0 | 0 | 0 |  |
+| Wellcome Collection | 39 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
 | Cleveland pictures | 0 | 0 | 0 | 0 |  |
 | NASA pictures | 6 | 0 | 0 | 0 |  |
-| Wellcome pictures | 0 | 0 | 0 | 0 |  |
+| Wellcome pictures | 2 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -139,3 +149,32 @@ Pages: 20 of 77. Images: 269. Pages this run: 20 in 36.5 minutes. Failures this 
 - alexander-grossman-swiss-protective-letters-budapest: search 'Glass House Budapest Vadász utca 29': cirrussearch-too-busy-error
 - alexander-grossman-swiss-protective-letters-budapest: search 'Üvegház Budapest Vadász utca': cirrussearch-too-busy-error
 - alexander-grossman-swiss-protective-letters-budapest: search 'Budapest 1944 Jews Vadász utca queue': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Hélène Cazès-Benatar': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Casablanca 1942 harbour ships': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Bou Arfa railway Morocco': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'SS Nyassa Portuguese ship refugees': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Volos synagogue': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Volos Holocaust memorial': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Joachim Alexopoulos Metropolitan of Demetrias': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Pelion village Volos view': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Laura Kadoorie': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Marble Hall Shanghai Children's Palace': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Or-Ahayim Hospital Balat Istanbul': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Kadoorie School Baghdad': cirrussearch-too-busy-error
+- paul-erdos-gave-away-lecture-earnings: search 'Technion Haifa mathematics': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Eclaireurs israelites de France': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Lautrec Tarn village': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Moissac maison des enfants juifs plaque': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Simon Levitte': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Compagnie Marc Haguenau': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Moritz Romberg grave Friedrichswerderscher Friedhof Berlin': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Romberg Gedenktafel Berlin': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Lehrbuch der Nervenkrankheiten des Menschen Romberg': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'WoundClot': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'hemostatic gauze': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'bleeding control gauze': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'cellulose gauze': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Yehuda ibn Tibon statue Granada': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Granada statue Ibn Tibbon': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Lunel Hérault old town': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Sefer ha-Kuzari printed edition': cirrussearch-too-busy-error

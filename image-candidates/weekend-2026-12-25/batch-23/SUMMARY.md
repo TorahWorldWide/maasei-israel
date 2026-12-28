@@ -1,6 +1,6 @@
-# Weekend batch 23, run of 2026-12-28 14:19
+# Weekend batch 23, run of 2026-12-28 14:31
 
-Pages: 10 of 46. Images: 7. Pages this run: 10 in 20.8 minutes. Failures this run: 56.
+Pages: 20 of 46. Images: 11. Pages this run: 20 in 32.5 minutes. Failures this run: 99.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,21 +14,31 @@ Pages: 10 of 46. Images: 7. Pages this run: 10 in 20.8 minutes. Failures this ru
 | adolph-frank-potash-fertilizer-stassfurt | 1 | 0 | 941 |
 | bertha-solomon-married-womens-rights-south-africa | 0 | 0 | 1021 |
 | dorothy-theomin-left-olveston-to-dunedin | 0 | 0 | 613 |
+| eliezer-levi-montefiore-art-gallery-of-new-south-wales | 0 | 0 | 608 |
+| elly-kadoorie-baghdad-girls-school-eye-hospital | 0 | 0 | 614 |
+| emily-siedeberg-first-woman-medical-graduate-new-zealand | 0 | 0 | 614 |
+| arthur-welsh-wright-brothers-instructor-test-pilot | 0 | 0 | 1473 |
+| evelyn-berezin-data-secretary-word-processor | 4 | 4 | 696 |
+| george-koltanowski-popularized-chess-blindfold-shows-daily-column | 0 | 0 | 784 |
+| gregori-warchavchik-brazil-first-modern-house | 0 | 0 | 733 |
+| hannah-stone-birth-control-clinic-one-package | 0 | 0 | 674 |
+| helene-cazes-benatar-casablanca-refugees | 0 | 0 | 624 |
+| hetty-goldman-excavated-halae-eutresis-and-tarsus | 0 | 0 | 613 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 115 | 9 | 365 | 0 |  |
-| Commons search | 20 | 19 | 1126 | 0 |  |
-| Wikimedia pictures | 0 | 0 | 0 | 0 |  |
+| Wikimedia API | 151 | 9 | 365 | 0 |  |
+| Commons search | 31 | 29 | 1816 | 0 |  |
+| Wikimedia pictures | 4 | 0 | 0 | 0 |  |
 | Openverse | 11 | 1 | 47141 | 0 | asked us to wait 47141 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 19 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 19 | 0 | 0 | 0 |  |
-| NASA | 19 | 0 | 0 | 0 |  |
-| Wellcome Collection | 19 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 30 | 0 | 0 | 1 |  |
+| NASA | 29 | 0 | 0 | 0 |  |
+| Wellcome Collection | 29 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -95,3 +105,46 @@ Pages: 10 of 46. Images: 7. Pages this run: 10 in 20.8 minutes. Failures this ru
 - dorothy-theomin-left-olveston-to-dunedin: search 'Olveston House Dunedin interior': cirrussearch-too-busy-error
 - dorothy-theomin-left-olveston-to-dunedin: search 'Dorothy Theomin': cirrussearch-too-busy-error
 - dorothy-theomin-left-olveston-to-dunedin: search 'David Theomin': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eliezer Levi Montefiore': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eliezer Montefiore etching': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Art Gallery of New South Wales 1880s building Domain Sydney': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Fine Arts Annexe Botanic Gardens Sydney Garden Palace': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eccleston Du Faur': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Elly Kadoorie': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Laura Kadoorie': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Marble Hall Shanghai Children's Palace': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Or-Ahayim Hospital Balat Istanbul': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Kadoorie School Baghdad': cirrussearch-too-busy-error
+- emily-siedeberg-first-woman-medical-graduate-new-zealand: search 'Emily Siedeberg': cirrussearch-too-busy-error
+- emily-siedeberg-first-woman-medical-graduate-new-zealand: search 'Emily Siedeberg-McKinnon': cirrussearch-too-busy-error
+- emily-siedeberg-first-woman-medical-graduate-new-zealand: search 'Siedeberg House York Place Dunedin': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Arthur L. Welsh aviator': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Al Welsh Wright brothers pilot 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'College Park Airfield 1912 Army Signal Corps': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Henry H. Arnold Wright Model B 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Huffman Prairie Wright Flying School': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'Evelyn Berezin': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'Redactron Data Secretary': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'IBM MT/ST Magnetic Tape Selectric Typewriter': cirrussearch-too-busy-error
+- george-koltanowski-popularized-chess-blindfold-shows-daily-column: search 'Georges Koltanowski chess': cirrussearch-too-busy-error
+- george-koltanowski-popularized-chess-blindfold-shows-daily-column: search 'Koltanowski blindfold chess': cirrussearch-too-busy-error
+- george-koltanowski-popularized-chess-blindfold-shows-daily-column: search 'Albyn Rooms Edinburgh': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Gregori Warchavchik': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Rua Santa Cruz São Paulo': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Vila Mariana jardim': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Rua Itápolis Pacaembu': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa da Rua Bahia Warchavchik': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Hannah Stone physician birth control': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Margaret Sanger clinic New York 1929': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Birth Control Clinical Research Bureau': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Judge Augustus Noble Hand': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Hélène Cazès-Benatar': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Casablanca 1942 harbour ships': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Bou Arfa railway Morocco': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'SS Nyassa Portuguese ship refugees': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman archaeologist': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman Tarsus excavation': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Halae Theologos Atalanti ancient city': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Eutresis Boeotia archaeological site': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlükule Tarsus mound': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Colophon ancient city Ionia': cirrussearch-too-busy-error

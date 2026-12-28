@@ -16,7 +16,7 @@ They leave this computer only when captions/private.json names a private reposit
       works through company-scripts/captions/QUEUE-2.txt, commits video-captions/ only and pushes it to its
       own branch every 20 pages, then looks for new lists every 10 minutes until the time given.
 A line "run-NAME 10" reads run-NAME.json: 8 results per search, 10 videos read in full. A line "wide-NAME 15" reads the
-same list: 60 results per search, a list of up to 100 videos about the deed by views, the best 15 read in full.
+same list: 60 results per search, a list of up to 40 videos about the deed by views, the best 15 read in full.
 A line "counts-NAME" adds the counts to pages that were finished before they were saved.
 After a restart, finished pages are skipped and a page that was cut off in the middle is done again.
 Input: {slug: {"queries": [..], "ids": [..], "terms": [..]}}   Output: DIR/<slug>.json, DIR/SUMMARY.md
@@ -28,7 +28,7 @@ BASE = ["--ignore-config", "--no-warnings", "--no-progress", "--no-playlist", "-
 REFUSED = re.compile(r"HTTP Error 429|Too Many Requests|not a bot|Sign in to confirm", re.I)
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 COUNTS = ("view_count", "like_count", "comment_count", "channel_follower_count")
-FOUND, LISTED = 60, 100     # results asked for per search, and the most videos that a page's list shows
+FOUND, LISTED = 60, 40     # results asked for per search, and the most videos that a page's list shows
 TIME_UP = "time is up"
 
 
@@ -97,8 +97,14 @@ def wide_list(found, terms, own, off, full):
     good = sorted((x for x in rows.values() if x["matches"] and (
         x["matches"][0] == (terms or [""])[0] or len(x["matches"]) > 1
         or any(not fold(t).isascii() for t in x["matches"]))), key=views)
-    out = good[:LISTED]
-    out += [x for x in rows.values() if x not in out and (x["official"] or x["id"] in own)]
+    # the page's own videos, the five most viewed and the official ones keep a place; the most viewed fill the rest
+    keep = [x for x in rows.values() if x["id"] in own] + good[:5]
+    keep += sorted((x for x in rows.values() if x["official"]), key=views)
+    out = []
+    for x in keep + good:
+        if x not in out:
+            out.append(x)
+    out = out[:max(5, LISTED - len([i for i in own if i not in rows]))]
     if len(out) < full:     # few videos name the deed: the search's own best answers fill up
         out += sorted((x for x in rows.values() if x not in out), key=lambda x: x["rank"])[:full - len(out)]
     best = sorted(out, key=lambda x: (-len(x["matches"]), x["rank"]))

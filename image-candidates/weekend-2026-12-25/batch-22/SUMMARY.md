@@ -1,6 +1,6 @@
 # Weekend batch 22, run of 2026-12-28 13:56
 
-Pages: 50 of 55. Images: 1088. Pages this run: 50 in 124.7 minutes. Failures this run: 173.
+Pages: 55 of 55. Images: 1249. Pages this run: 55 in 124.9 minutes. Failures this run: 173.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,6 +54,11 @@ Pages: 50 of 55. Images: 1088. Pages this run: 50 in 124.7 minutes. Failures thi
 | joseph-goldberger-pellagra-diet | 5 | 5 | 861 |
 | norbert-masur-himmler-ravensbruck-women | 28 | 28 | 844 |
 | operation-ezra-and-nehemiah-iraq-airlift | 28 | 28 | 862 |
+| vito-volterra-predator-prey-equations | 32 | 32 | 972 |
+| yuvali-ship-rescue-vietnamese-boat-refugees | 32 | 32 | 811 |
+| edgar-speyer-saves-the-proms | 32 | 32 | 967 |
+| benjamin-altman-art-bequest-metropolitan-museum | 33 | 32 | 387 |
+| israel-lyons-astronomer-of-the-1773-arctic-voyage | 32 | 32 | 956 |
 
 ## Sites
 
@@ -61,7 +66,7 @@ Pages: 50 of 55. Images: 1088. Pages this run: 50 in 124.7 minutes. Failures thi
 |---|---|---|---|---|---|
 | Wikimedia API | 2690 | 207 | 9594 | 0 |  |
 | Commons search | 681 | 552 | 27040 | 0 |  |
-| Wikimedia pictures | 8800 | 300 | 18894 | 3 |  |
+| Wikimedia pictures | 8813 | 300 | 18894 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -74,7 +79,7 @@ Pages: 50 of 55. Images: 1088. Pages this run: 50 in 124.7 minutes. Failures thi
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 4 | 0 | 0 | 0 |  |
-| NASA pictures | 63 | 0 | 0 | 0 |  |
+| NASA pictures | 64 | 0 | 0 | 0 |  |
 | Wellcome pictures | 30 | 0 | 0 | 0 |  |
 
 ## Failures

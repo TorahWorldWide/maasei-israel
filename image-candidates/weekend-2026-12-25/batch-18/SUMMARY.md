@@ -1,6 +1,6 @@
-# Weekend batch 18, run of 2026-12-28 07:10
+# Weekend batch 18, run of 2026-12-28 07:11
 
-Pages: 50 of 51. Images: 1098. Pages this run: 50 in 71.4 minutes. Failures this run: 164.
+Pages: 51 of 51. Images: 1118. Pages this run: 51 in 71.8 minutes. Failures this run: 168.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,14 +54,15 @@ Pages: 50 of 51. Images: 1098. Pages this run: 50 in 71.4 minutes. Failures this
 | layla-murad-egyptian-musical-cinema | 16 | 16 | 864 |
 | luba-bielicka-blum-warsaw-ghetto-nursing-school | 16 | 16 | 1031 |
 | yeshayahu-drucker-returned-hidden-jewish-children | 0 | 0 | 437 |
+| isaac-mendes-belisario-sketches-of-character-jamaica | 20 | 20 | 442 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
 | Wikimedia API | 907 | 69 | 3127 | 0 |  |
-| Commons search | 259 | 203 | 9254 | 0 |  |
-| Wikimedia pictures | 3147 | 104 | 6323 | 3 |  |
+| Commons search | 260 | 204 | 9274 | 0 |  |
+| Wikimedia pictures | 3167 | 104 | 6323 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -243,3 +244,7 @@ Pages: 50 of 51. Images: 1098. Pages this run: 50 in 71.4 minutes. Failures this
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'David Kahane rabbi Polish Army': cirrussearch-too-busy-error
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'Jordanów town': cirrussearch-too-busy-error
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'Isaac Herzog rabbi 1946 children': cirrussearch-too-busy-error
+- isaac-mendes-belisario-sketches-of-character-jamaica: search 'Isaac Mendes Belisario': cirrussearch-too-busy-error
+- isaac-mendes-belisario-sketches-of-character-jamaica: search 'Belisario Sketches of Character': cirrussearch-too-busy-error
+- isaac-mendes-belisario-sketches-of-character-jamaica: search 'Jonkonnu Jamaica': cirrussearch-too-busy-error
+- isaac-mendes-belisario-sketches-of-character-jamaica: search 'Koo Koo Actor Boy Belisario': cirrussearch-too-busy-error

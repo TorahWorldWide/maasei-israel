@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 18:56
+# Weekend batch 24, run of 2026-12-28 19:01
 
-Pages: 70 of 77. Images: 965. Pages this run: 70 in 99.2 minutes. Failures this run: 236.
+Pages: 77 of 77. Images: 1118. Pages this run: 77 in 104.8 minutes. Failures this run: 262.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -74,14 +74,21 @@ Pages: 70 of 77. Images: 965. Pages this run: 70 in 99.2 minutes. Failures this 
 | david-gur-budapest-false-papers-workshop | 14 | 14 | 340 |
 | beery-levitz-mobileodt-smartphone-colposcope | 0 | 0 | 820 |
 | nano-retina-nr600-artificial-retina | 0 | 0 | 598 |
+| vito-volterra-predator-prey-equations | 23 | 23 | 416 |
+| shmuel-pevzner-evacuates-druskininkai-camp-children | 32 | 32 | 703 |
+| george-lerner-invented-mr-potato-head | 2 | 1 | 524 |
+| rapid-medical-tigertriever-adjustable-stent-retriever | 32 | 32 | 566 |
+| zvi-tabor-solar-collector-coating | 0 | 0 | 383 |
+| arthur-welsh-wright-brothers-instructor-test-pilot | 32 | 32 | 1903 |
+| dorothy-theomin-left-olveston-to-dunedin | 32 | 32 | 728 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
 | Wikimedia API | 674 | 56 | 2586 | 0 |  |
-| Commons search | 124 | 109 | 5480 | 0 |  |
-| Wikimedia pictures | 967 | 12 | 710 | 0 |  |
+| Commons search | 132 | 116 | 5840 | 0 |  |
+| Wikimedia pictures | 1119 | 12 | 710 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -94,7 +101,7 @@ Pages: 70 of 77. Images: 965. Pages this run: 70 in 99.2 minutes. Failures this 
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
 | Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 6 | 0 | 0 | 0 |  |
+| NASA pictures | 7 | 0 | 0 | 0 |  |
 | Wellcome pictures | 2 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -335,3 +342,29 @@ Pages: 70 of 77. Images: 965. Pages this run: 70 in 99.2 minutes. Failures this 
 - nano-retina-nr600-artificial-retina: search 'Nano Retina': cirrussearch-too-busy-error
 - nano-retina-nr600-artificial-retina: search 'artificial retina implant': cirrussearch-too-busy-error
 - nano-retina-nr600-artificial-retina: search 'Rabin Medical Center': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Umberto D'Ancona zoologist': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Lotka-Volterra predator prey graph': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Fiume Rijeka fish market': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Palazzo Corsini Accademia dei Lincei Rome': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Druskininkai 1930s': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Druskininkai railway station': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Sarapul railway station': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Karakulino Udmurtia': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'mechanical thrombectomy': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'stent retriever clot': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'cerebral angiography thrombectomy': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Mr. Potato Head funny face kit': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Hasbro headquarters Pawtucket Rhode Island': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Mr. Potato Head statue Rhode Island': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Harry Zvi Tabor': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Thermosiphon solar water heater': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Flat plate solar collector': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Levi Yissar': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Al Welsh Wright brothers pilot 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'College Park Airfield 1912 Army Signal Corps': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Henry H. Arnold Wright Model B 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Huffman Prairie Wright Flying School': cirrussearch-too-busy-error
+- dorothy-theomin-left-olveston-to-dunedin: search 'Olveston Dunedin': cirrussearch-too-busy-error
+- dorothy-theomin-left-olveston-to-dunedin: search 'Olveston House Dunedin interior': cirrussearch-too-busy-error
+- dorothy-theomin-left-olveston-to-dunedin: search 'Dorothy Theomin': cirrussearch-too-busy-error
+- dorothy-theomin-left-olveston-to-dunedin: search 'David Theomin': cirrussearch-too-busy-error

@@ -142,7 +142,12 @@ export default function Theater({ entries, stats }: TheaterProps) {
   const [featured, setFeatured] = useState<Entry[]>(pool);
   const [ordered, setOrdered] = useState(false);
   useLayoutEffect(() => {
-    setFeatured(personalOrder(pool));
+    const list = personalOrder(pool);
+    // ?show=<slug>: the cinema opens on that deed (a direct link to one screen)
+    const show = new URLSearchParams(window.location.search).get("show");
+    const at = show ? list.findIndex((e) => e.id === `museum-${show}`) : -1;
+    if (at > 0) list.unshift(...list.splice(at, 1));
+    setFeatured(list);
     setIdx(0);
     setOrdered(true);
   }, [pool]);

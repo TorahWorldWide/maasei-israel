@@ -1,6 +1,6 @@
-# Weekend batch 18, run of 2026-12-28 06:38
+# Weekend batch 18, run of 2026-12-28 06:52
 
-Pages: 20 of 51. Images: 460. Pages this run: 20 in 38.6 minutes. Failures this run: 58.
+Pages: 30 of 51. Images: 728. Pages this run: 30 in 53.3 minutes. Failures this run: 89.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,21 +24,31 @@ Pages: 20 of 51. Images: 460. Pages this run: 20 in 38.6 minutes. Failures this 
 | nathan-cassuto-helped-hide-jews-in-florence | 31 | 31 | 1257 |
 | yvonne-hertz-jospa-hid-jewish-children-belgium | 20 | 20 | 362 |
 | mozelle-ezra-calcutta-hospital | 32 | 32 | 397 |
+| ethel-benjamin-first-woman-lawyer-new-zealand | 29 | 29 | 396 |
+| vittorio-sacerdoti-syndrome-k-rome-hospital | 32 | 32 | 385 |
+| marie-schmolka-prague-refugee-aid | 32 | 32 | 340 |
+| lawrence-horace-kadoorie-aid-poor-farmers-hong-kong | 18 | 18 | 755 |
+| adolfo-kaminsky-false-papers | 15 | 15 | 798 |
+| larry-brilliant-smallpox-india | 32 | 32 | 566 |
+| angelo-donati-protecting-jews-italian-occupied-nice | 30 | 30 | 785 |
+| ignatz-steinhart-bequest-san-francisco-aquarium | 32 | 32 | 184 |
+| morris-frank-first-us-guide-dog-school | 16 | 16 | 1093 |
+| moritz-hochschild-jewish-refugees-bolivia | 32 | 32 | 1188 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 805 | 64 | 2942 | 0 |  |
-| Commons search | 203 | 163 | 7464 | 0 |  |
-| Wikimedia pictures | 2502 | 97 | 6253 | 3 |  |
+| Wikimedia API | 855 | 67 | 3040 | 0 |  |
+| Commons search | 232 | 183 | 8253 | 0 |  |
+| Wikimedia pictures | 2789 | 104 | 6323 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 100 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 100 | 0 | 0 | 0 |  |
-| NASA | 100 | 0 | 0 | 0 |  |
-| Wellcome Collection | 100 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 110 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 111 | 0 | 0 | 1 |  |
+| NASA | 110 | 0 | 0 | 0 |  |
+| Wellcome Collection | 110 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -107,3 +117,34 @@ Pages: 20 of 51. Images: 460. Pages this run: 20 in 38.6 minutes. Failures this 
 - yvonne-hertz-jospa-hid-jewish-children-belgium: search 'Wezembeek-Oppem children home': cirrussearch-too-busy-error
 - mozelle-ezra-calcutta-hospital: search 'Ezra Street Kolkata': cirrussearch-too-busy-error
 - mozelle-ezra-calcutta-hospital: search 'Calcutta Medical College Hospital 19th century': cirrussearch-too-busy-error
+- ethel-benjamin-first-woman-lawyer-new-zealand: search 'Dunedin Princes Street 1900': cirrussearch-too-busy-error
+- ethel-benjamin-first-woman-lawyer-new-zealand: search 'Dunedin law courts': cirrussearch-too-busy-error
+- marie-schmolka-prague-refugee-aid: search 'Old-New Synagogue Prague park Maiselova': cirrussearch-too-busy-error
+- lawrence-horace-kadoorie-aid-poor-farmers-hong-kong: search 'Tai Mo Shan Kadoorie Farm terraces': cirrussearch-too-busy-error
+- lawrence-horace-kadoorie-aid-poor-farmers-hong-kong: search 'Kadoorie Brothers Memorial Pavilion': cirrussearch-too-busy-error
+- lawrence-horace-kadoorie-aid-poor-farmers-hong-kong: search 'New Territories Hong Kong farm 1950s': cirrussearch-too-busy-error
+- adolfo-kaminsky-false-papers: search 'Adolfo Kaminsky': cirrussearch-too-busy-error
+- adolfo-kaminsky-false-papers: search 'Rue des Saints-Pères Paris': cirrussearch-too-busy-error
+- adolfo-kaminsky-false-papers: search 'Carte d'identité française 1943': cirrussearch-too-busy-error
+- adolfo-kaminsky-false-papers: search 'Éclaireurs israélites de France': cirrussearch-too-busy-error
+- adolfo-kaminsky-false-papers: search 'Vire Calvados 1944': cirrussearch-too-busy-error
+- larry-brilliant-smallpox-india: search 'Nicole Grasset smallpox': cirrussearch-too-busy-error
+- larry-brilliant-smallpox-india: search 'smallpox eradication India 1974': cirrussearch-too-busy-error
+- larry-brilliant-smallpox-india: search 'smallpox vaccination India bifurcated needle': cirrussearch-too-busy-error
+- larry-brilliant-smallpox-india: search 'Rahima Banu': cirrussearch-too-busy-error
+- angelo-donati-protecting-jews-italian-occupied-nice: search 'Angelo Donati Nice plaque': cirrussearch-too-busy-error
+- angelo-donati-protecting-jews-italian-occupied-nice: search '43 Promenade des Anglais Nice': cirrussearch-too-busy-error
+- angelo-donati-protecting-jews-italian-occupied-nice: search 'Saint-Martin-Vésubie 1943 Jews': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'Morris Frank Buddy Seeing Eye': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'Morris Frank and Buddy statue Morristown': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'The Seeing Eye Morristown New Jersey': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'guide dog German shepherd 1930s': cirrussearch-too-busy-error
+- paul-preuss-climbing-without-artificial-aids: search 'Paul Preuss climber': cirrussearch-too-busy-error
+- paul-preuss-climbing-without-artificial-aids: search 'Totenkirchl Wilder Kaiser': cirrussearch-too-busy-error
+- paul-preuss-climbing-without-artificial-aids: search 'Kleinste Zinne Preußturm': cirrussearch-too-busy-error
+- paul-preuss-climbing-without-artificial-aids: search 'Manndlkogel Gosaukamm': cirrussearch-too-busy-error
+- anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Anna Braude-Hellerowa': cirrussearch-too-busy-error
+- anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Anna Braude Heller': cirrussearch-too-busy-error
+- anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Bersohn and Bauman Children's Hospital Warsaw': cirrussearch-too-busy-error
+- anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Szpital Bersohnów i Baumanów Warszawa': cirrussearch-too-busy-error
+- anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Śliska 51 Warszawa szpital tablica': cirrussearch-too-busy-error

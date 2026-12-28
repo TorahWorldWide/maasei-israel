@@ -210,6 +210,12 @@
       ]
      },
      {
+      "text": "בריאיון מצולם עם בנסון, שאוניברסיטת ברקלי העלתה ב-8 בנובמבר 2012, נאמר שלורנס ראה את הפוטנציאל הגדול של פחמן-14 וביקש מקלווין להמשיך את עבודתם של רובן וקיימן.",
+      "claims": [
+       "c-vid-1"
+      ]
+     },
+     {
       "text": "פחמן-14 נעשה זמין בכמויות גדולות, מתוצרת הנפורד או אוק רידג'.",
       "claims": [
        "c17"
@@ -241,6 +247,12 @@
       "text": "הוא מינה אותו מיד למנהל מעבדת הפוטוסינתזה.",
       "claims": [
        "c20"
+      ]
+     },
+     {
+      "text": "בריאיון שהעלתה אוניברסיטת ברקלי ב-8 בנובמבר 2012 אומר המראיין לבנסון שהוא הצטרף לקבוצה של קלווין ב-1946.",
+      "claims": [
+       "c-vid-2"
       ]
      },
      {
@@ -1582,6 +1594,24 @@
    "quote": "In 1950, a team of researchers at Lawrence Berkeley National Laboratory that included Melvin Calvin, Andrew Benson, and James Bassham became the first to figure out how plants convert carbon dioxide and hydrogen-carrier compounds into glucose.",
    "locator": "body",
    "status": "confirmed"
+  },
+  {
+   "id": "c-vid-1",
+   "text": "לורנס ביקש מקלווין להמשיך את עבודתם של רובן וקיימן, נאמר בריאיון.",
+   "source": "src20",
+   "quote": "Ernest Lawrence, Director of the Radiation Laboratory, saw the great potential of carbon 14, and asked Calvin to continue the work of Ruben and Kamen and apply the isotope in studies of photosynthesis.",
+   "locator": "04:39",
+   "t": 279,
+   "status": "confirmed"
+  },
+  {
+   "id": "c-vid-2",
+   "text": "בנסון הצטרף לקבוצת המחקר של קלווין ב-1946, נאמר בריאיון.",
+   "source": "src20",
+   "quote": "You joined his research group in 1946.",
+   "locator": "04:50",
+   "t": 290,
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1713,6 +1743,15 @@
    "url": "https://www.life.illinois.edu/govindjee/Publications2015/Nonomura_etal_2015_on_Benson.pdf",
    "kind": "academic",
    "date": "2015"
+  },
+  {
+   "id": "src20",
+   "label": "אוניברסיטת ברקלי, שיחה עם אנדרו בנסון, ריאיון מצולם מיוני 2012, באנגלית",
+   "url": "https://www.youtube.com/watch?v=GfQQJ2vR_xE",
+   "kind": "video",
+   "date": "2012-11-08",
+   "channel": "UC Berkeley Rausser College of Natural Resources",
+   "published": "2012-11-08"
   }
  ],
  "media": [
@@ -1904,7 +1943,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 87,
+   "confirmed": 89,
    "w1_fixed": 11
   },
   "w1": {

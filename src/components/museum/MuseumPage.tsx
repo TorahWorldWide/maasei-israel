@@ -10,7 +10,7 @@ import type {
   MuseumSource,
   MuseumStation,
 } from "@/lib/museum";
-import { distinctShots, sized, sourcesOf } from "@/lib/museum";
+import { distinctShots, sized, sourcesOf, videoMoment } from "@/lib/museum";
 import { MxStrings, STRINGS, useS, type MxLang } from "./strings";
 import { useLang } from "@/components/LangProvider";
 import "./museum.css";
@@ -321,15 +321,28 @@ const WJ = String.fromCharCode(0x2060);
 const HEB_PREFIX = new RegExp("(^|[\\s(\"'])([" + String.fromCharCode(0x5d0) + "-" + String.fromCharCode(0x5ea) + "]{1,3})-(?=\\S)", "g");
 const glue = (t: string) => t.replace(HEB_PREFIX, `$1$2-${WJ}`);
 
-function Prose({ paragraphs, numberOf, anchor }: { paragraphs: MuseumParagraph[]; numberOf: (claims: string[]) => number[]; anchor: string }) {
+// A sentence that tells what was said in a video is itself the link to that moment in the video.
+function VideoSentence({ text, moment }: { text: string; moment: { href: string; at: string } }) {
+  const L = useS();
+  return (
+    <a href={moment.href} target="_blank" rel="noopener noreferrer" className="mx-said" title={L.videoAt(moment.at)}>
+      {text}
+      <span className="mx-said-hint">{L.videoAt(moment.at)}</span>
+    </a>
+  );
+}
+
+function Prose({ paragraphs, numberOf, anchor, page }: { paragraphs: MuseumParagraph[]; numberOf: (claims: string[]) => number[]; anchor: string; page: MuseumPageData }) {
   const L = useS();
   return (
     <div className="mx-prose">
       {paragraphs.map((p, i) => (
         <p key={i}>
-          {p.map((s, j) => (
+          {p.map((s, j) => {
+            const moment = videoMoment(page, s.claims);
+            return (
             <Fragment key={j}>
-              {glue(s.text)}
+              {moment ? <VideoSentence text={glue(s.text)} moment={moment} /> : glue(s.text)}
               {/* word joiner: the source number stays on the line of the sentence it belongs to */}
               {numberOf(s.claims).length > 0 && "⁠"}
               {numberOf(s.claims).length > 0 && (
@@ -343,7 +356,8 @@ function Prose({ paragraphs, numberOf, anchor }: { paragraphs: MuseumParagraph[]
                 </span>
               )}{" "}
             </Fragment>
-          ))}
+            );
+          })}
         </p>
       ))}
     </div>
@@ -366,6 +380,12 @@ function SourceList({ sources, anchor, page, claimIds }: { sources: MuseumSource
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className="mx-src-label">
                   <bdi>{s.label}</bdi>
                 </a>
+                {s.channel && (
+                  <span className="mx-src-video">
+                    {L.onChannel} <bdi>{s.channel}</bdi>
+                    {s.published && <>, <time dateTime={s.published}>{L.day(s.published)}</time></>}
+                  </span>
+                )}
                 {s.archive_url && (
                   <a href={s.archive_url} target="_blank" rel="noopener noreferrer" className="mx-src-arch">
                     {L.archived}
@@ -420,6 +440,7 @@ function Disagreement({ d, page }: { d: MuseumDisagreement; page: MuseumPageData
         {d.versions.map((v, i) => {
           const src = sourcesOf(page, v.claims);
           const [who, what] = splitSays(v.says);
+          const moment = videoMoment(page, v.claims);
           return (
             <li key={i} className="mx-dis-card">
               {who && (
@@ -427,7 +448,7 @@ function Disagreement({ d, page }: { d: MuseumDisagreement; page: MuseumPageData
                   <bdi>{who}</bdi>
                 </p>
               )}
-              <p className="mx-dis-says">{what}</p>
+              <p className="mx-dis-says">{moment ? <VideoSentence text={what} moment={moment} /> : what}</p>
               {src.length > 0 && (
                 <p className="mx-dis-src">
                   <span className="mx-dis-src-k">{L.sourceK(src.length)}</span>
@@ -490,7 +511,7 @@ function Station({ st, index, ctx }: { st: MuseumStation; index: number; ctx: Ct
       </header>
       <div className={`mx-st-body ${photos.length ? "mx-st-has-margins" : ""}`} data-n={photos.length}>
         <div className="mx-st-text">
-          <Prose paragraphs={st.paragraphs} numberOf={numberOf} anchor={anchor} />
+          <Prose paragraphs={st.paragraphs} numberOf={numberOf} anchor={anchor} page={ctx.page} />
           {vids.length > 0 && (
             <p className="mx-st-videos">
               {vids.map((v) => (

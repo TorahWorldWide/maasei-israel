@@ -244,3 +244,16 @@
   }
 }
 @keyframes mx-print-hang { from { opacity: 0; translate: 0 16px; } to { opacity: 1; translate: 0 0; } }
+
+/* a sentence that rests on a video: blue, and it opens the video at the moment the thing is said */
+.mx-root .mx-said {
+  color: #7fb0ff;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.mx-root:not([data-look="0"]) .mx-said { color: #1a4fc4; }
+.mx-root .mx-said:hover { text-decoration-thickness: 2px; }
+.mx-root .mx-said:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.mx-root .mx-said-hint { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mx-root .mx-src-video { display: block; font-size: 0.93em; opacity: 0.85; }

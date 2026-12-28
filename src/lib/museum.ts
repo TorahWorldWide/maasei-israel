@@ -25,6 +25,8 @@ export type MuseumClaim = {
   source: string;
   quote: string;
   locator?: string;
+  /** For a claim that rests on a video: the second in the video where it is said. */
+  t?: number;
   status: "confirmed" | "contradicted" | "unverifiable" | "unchecked";
   checker_note?: string;
 };
@@ -36,6 +38,9 @@ export type MuseumSource = {
   archive_url?: string;
   date?: string;
   kind: string;
+  /** For a video source: the channel it was published on, and the day it went up (YYYY-MM-DD). */
+  channel?: string;
+  published?: string;
 };
 
 export type MuseumMedia = {
@@ -104,6 +109,19 @@ export function sourcesOf(page: MuseumPageData, claimIds: string[]): MuseumSourc
     if (s && !out.includes(s)) out.push(s);
   }
   return out;
+}
+
+/** Where a sentence that rests on a video opens: the video itself, at the second the thing is said. */
+export function videoMoment(page: MuseumPageData, claimIds: string[]): { href: string; at: string } | null {
+  for (const id of claimIds) {
+    const c = page.claims.find((x) => x.id === id);
+    if (c?.t === undefined) continue;
+    const s = page.sources.find((x) => x.id === c.source);
+    if (!s || !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(s.url)) continue;
+    const at = `${Math.floor(c.t / 60)}:${String(c.t % 60).padStart(2, "0")}`;
+    return { href: `${s.url}&t=${c.t}s`, at };
+  }
+  return null;
 }
 
 /** A thumbnail of a Commons hot-link at a given width (Special:FilePath honours ?width=). */

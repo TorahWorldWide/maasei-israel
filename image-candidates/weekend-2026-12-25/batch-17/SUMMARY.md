@@ -1,6 +1,6 @@
 # Weekend batch 17, run of 2026-12-28 05:59
 
-Pages: 50 of 51. Images: 1325. Pages this run: 50 in 98.9 minutes. Failures this run: 135.
+Pages: 51 of 51. Images: 1353. Pages this run: 51 in 99.1 minutes. Failures this run: 135.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,6 +54,7 @@ Pages: 50 of 51. Images: 1325. Pages this run: 50 in 98.9 minutes. Failures this
 | otto-komoly-sheltered-jewish-children-budapest | 26 | 26 | 1500 |
 | suskind-pimentel-amsterdam-creche-children-rescue | 31 | 31 | 2201 |
 | tilly-edinger-fossil-brains-paleoneurology | 32 | 32 | 3746 |
+| georges-garel-network-hid-jewish-children | 28 | 28 | 861 |
 
 ## Sites
 
@@ -61,7 +62,7 @@ Pages: 50 of 51. Images: 1325. Pages this run: 50 in 98.9 minutes. Failures this
 |---|---|---|---|---|---|
 | Wikimedia API | 580 | 47 | 2093 | 0 |  |
 | Commons search | 152 | 122 | 5536 | 0 |  |
-| Wikimedia pictures | 2015 | 80 | 5493 | 3 |  |
+| Wikimedia pictures | 2024 | 80 | 5493 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |

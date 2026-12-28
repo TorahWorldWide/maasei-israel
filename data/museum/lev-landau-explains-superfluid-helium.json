@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m23"
  ],
  "glance": [
   {
@@ -229,6 +229,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m14",
     "m15",
     "m16",
@@ -291,6 +292,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m2"
    ]
   },
@@ -633,6 +635,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m7",
     "m8",
     "m9"
@@ -1729,6 +1732,43 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KfODG5REyss",
+   "youtube_id": "KfODG5REyss",
+   "source_page": "https://www.youtube.com/watch?v=KfODG5REyss",
+   "source_name": "Veritasium",
+   "credit": "Veritasium",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של ערוץ המדע וריטסיום על הליום נוזלי, שמספר גם על לב לנדאו ועל מעצרו ב־1938.",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BF_CAu-eE9s",
+   "youtube_id": "BF_CAu-eE9s",
+   "source_page": "https://www.youtube.com/watch?v=BF_CAu-eE9s",
+   "source_name": "Музей «УФТІ. Харків»",
+   "credit": "Музей «УФТІ. Харків»",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט על לב לנדאו, מהערוץ של מוזיאון המכון הפיזיקלי־טכני בחרקיב.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "ru"
+  },
   {
    "id": "m1",
    "kind": "image",

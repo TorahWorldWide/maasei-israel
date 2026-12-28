@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -156,7 +156,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -212,7 +214,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -275,6 +279,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m2",
     "m10",
     "m11"
@@ -428,7 +433,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -1516,6 +1523,43 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Lf4lyL5cWZY",
+   "youtube_id": "Lf4lyL5cWZY",
+   "source_page": "https://www.youtube.com/watch?v=Lf4lyL5cWZY",
+   "source_name": "Bonjour la Chine",
+   "credit": "Bonjour la Chine",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה של הטלוויזיה הסינית בצרפתית על הרופא האוסטרי יעקב רוזנפלד.",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dp58fYY9S_Y",
+   "youtube_id": "dp58fYY9S_Y",
+   "source_page": "https://www.youtube.com/watch?v=dp58fYY9S_Y",
+   "source_name": "Європейський Радіологічний Центр",
+   "credit": "Європейський Радіологічний Центр",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק על רוזנפלד בסדרה ״סיפורי רפואה״ של מרכז רפואי באוקראינה.",
+   "illustrates": [
+    "s1",
+    "s6"
+   ],
+   "role": "deed"
+  },
   {
    "id": "m1",
    "kind": "image",

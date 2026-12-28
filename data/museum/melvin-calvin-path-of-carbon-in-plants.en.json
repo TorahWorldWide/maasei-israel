@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -331,6 +331,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m9",
     "m3"
    ]
   },
@@ -579,7 +581,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -1712,6 +1716,43 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GfQQJ2vR_xE",
+   "youtube_id": "GfQQJ2vR_xE",
+   "source_page": "https://www.youtube.com/watch?v=GfQQJ2vR_xE",
+   "source_name": "UC Berkeley Rausser College of Natural Resources",
+   "credit": "UC Berkeley Rausser College of Natural Resources",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A 2012 conversation with Andrew Benson, who worked with Calvin, on finding the carbon cycle, from UC Berkeley.",
+   "illustrates": [
+    "s4",
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0Mxv_jOvXEQ",
+   "youtube_id": "0Mxv_jOvXEQ",
+   "source_page": "https://www.youtube.com/watch?v=0Mxv_jOvXEQ",
+   "source_name": "YH Ho | Score A* Biology",
+   "credit": "YH Ho | Score A* Biology",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A biology teacher explains the \"lollipop\" experiment of Calvin and his team.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

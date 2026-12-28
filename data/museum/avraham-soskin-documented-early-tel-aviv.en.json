@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -143,6 +143,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m2"
    ]
   },
@@ -297,6 +298,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m1"
    ]
   },
@@ -645,6 +647,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m4",
     "m9"
    ]
@@ -719,7 +722,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1667,6 +1673,77 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mvmydqBsQdA",
+   "youtube_id": "mvmydqBsQdA",
+   "source_page": "https://www.youtube.com/watch?v=mvmydqBsQdA",
+   "source_name": "מוזאונים בישראל - הפורטל הלאומי",
+   "credit": "מוזאונים בישראל - הפורטל הלאומי",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An excerpt from a 1983 Israel Film Service film about Avraham Soskin, Tel Aviv's first photographer.",
+   "illustrates": [
+    "s1",
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5QbVzKwIf-A",
+   "youtube_id": "5QbVzKwIf-A",
+   "source_page": "https://www.youtube.com/watch?v=5QbVzKwIf-A",
+   "source_name": "Varda Peltz",
+   "credit": "Varda Peltz",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "David Grienberg's film about Soskin, on the channel of its editor, Varda Peltz.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DGB0o0u8YJ4",
+   "youtube_id": "DGB0o0u8YJ4",
+   "source_page": "https://www.youtube.com/watch?v=DGB0o0u8YJ4",
+   "source_name": "ItamarGrinberg",
+   "credit": "ItamarGrinberg",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video by photographer Itamar Grinberg on the photo marking 100 years since the plot lottery, after Soskin's picture.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=IRnY16orSZg",
+   "youtube_id": "IRnY16orSZg",
+   "source_page": "https://www.youtube.com/watch?v=IRnY16orSZg",
+   "source_name": "THIS IS TEL AVIV",
+   "credit": "THIS IS TEL AVIV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A short video about Soskin House in Tel Aviv, built in 1933 for the photographer.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

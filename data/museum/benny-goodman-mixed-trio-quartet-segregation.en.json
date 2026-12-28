@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -405,6 +405,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m1"
    ]
   },
@@ -651,6 +652,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m2",
     "m3",
     "m4",
@@ -1666,6 +1668,25 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TdE4QzzTb8g",
+   "youtube_id": "TdE4QzzTb8g",
+   "source_page": "https://www.youtube.com/watch?v=TdE4QzzTb8g",
+   "source_name": "Omnibus With Alistair Cooke",
+   "credit": "Omnibus With Alistair Cooke",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The original trio of Goodman, Wilson and Krupa reunites on the TV show Omnibus, January 25, 1953.",
+   "illustrates": [
+    "s5",
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

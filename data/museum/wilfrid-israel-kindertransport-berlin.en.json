@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -273,7 +273,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s4",
@@ -446,7 +448,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -501,7 +506,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s8",
@@ -588,6 +595,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m4",
     "m5"
    ]
@@ -741,6 +749,8 @@
     ]
    ],
    "media": [
+    "m13",
+    "m12",
     "m7",
     "m8",
     "m9",
@@ -1601,6 +1611,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=T6DhVnBBvwY",
+   "youtube_id": "T6DhVnBBvwY",
+   "source_page": "https://www.youtube.com/watch?v=T6DhVnBBvwY",
+   "source_name": "SousaMendesFdn",
+   "credit": "SousaMendesFdn",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A 2023 session by the Sousa Mendes Foundation on Wilfrid Israel and his part in the Kindertransport.",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GTHpAnwhpyo",
+   "youtube_id": "GTHpAnwhpyo",
+   "source_page": "https://www.youtube.com/watch?v=GTHpAnwhpyo",
+   "source_name": "Docaviv | דוקאביב",
+   "credit": "Docaviv | דוקאביב",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The trailer of the documentary \"The Essential Link\" on Wilfrid Israel, from the Docaviv festival.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=k9BQWMiGCro",
+   "youtube_id": "k9BQWMiGCro",
+   "source_page": "https://www.youtube.com/watch?v=k9BQWMiGCro",
+   "source_name": "Highlight Films Israel",
+   "credit": "Highlight Films Israel",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The trailer of a film on Wilfrid Israel made in 2011-12, from its production company.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=rBHy5Lf9nXQ",
+   "youtube_id": "rBHy5Lf9nXQ",
+   "source_page": "https://www.youtube.com/watch?v=rBHy5Lf9nXQ",
+   "source_name": "zeev bigon",
+   "credit": "zeev bigon",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A film by Shuli Katz and Zeev Bigon on Wilfrid Israel's rescue work.",
+   "illustrates": [
+    "s3",
+    "s8"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QnB6xBi3PeM",
+   "youtube_id": "QnB6xBi3PeM",
+   "source_page": "https://www.youtube.com/watch?v=QnB6xBi3PeM",
+   "source_name": "Lyn Fairly Media",
+   "credit": "Lyn Fairly Media",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Director Yonatan Nir talks about his film on Wilfrid Israel, Santa Barbara festival, 2018.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

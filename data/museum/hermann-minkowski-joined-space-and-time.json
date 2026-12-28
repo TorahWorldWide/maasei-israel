@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -471,6 +471,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m2"
    ]
   },
@@ -546,6 +547,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m2",
     "m5"
    ]
@@ -1578,6 +1580,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zScn3tV9YPU",
+   "youtube_id": "zScn3tV9YPU",
+   "source_page": "https://www.youtube.com/watch?v=zScn3tV9YPU",
+   "source_name": "Physics Videos by Eugene Khutoryansky",
+   "credit": "Physics Videos by Eugene Khutoryansky",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הדמיה שמסבירה את המרחב־זמן של מינקובסקי בתורת היחסות הפרטית.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6C5120wmZmI",
+   "youtube_id": "6C5120wmZmI",
+   "source_page": "https://www.youtube.com/watch?v=6C5120wmZmI",
+   "source_name": "Pursuit of Knowledge",
+   "credit": "Pursuit of Knowledge",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "עשר עובדות על הרמן מינקובסקי, ובהן ההרצאה ״מרחב וזמן״ מ־1908.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

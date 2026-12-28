@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -171,7 +171,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -219,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -677,6 +681,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m7"
    ]
   },
@@ -1609,6 +1614,43 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MrvePmj20eo",
+   "youtube_id": "MrvePmj20eo",
+   "source_page": "https://www.youtube.com/watch?v=MrvePmj20eo",
+   "source_name": "Newsthink",
+   "credit": "Newsthink",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video on the life of Norbert Wiener, from child prodigy to cybernetics.",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QJWDJvbea0M",
+   "youtube_id": "QJWDJvbea0M",
+   "source_page": "https://www.youtube.com/watch?v=QJWDJvbea0M",
+   "source_name": "Biophily2",
+   "credit": "Biophily2",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A recording of Norbert Wiener himself, in his 1950 lecture \"Men, Machines, and the World About Them\".",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

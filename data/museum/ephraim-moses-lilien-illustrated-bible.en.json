@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m25"
  ],
  "glance": [
   {
@@ -173,6 +173,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m9"
    ]
   },
@@ -370,6 +371,8 @@
     ]
    ],
    "media": [
+    "m27",
+    "m25",
     "m16",
     "m17"
    ]
@@ -689,6 +692,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m8",
     "m18",
     "m19",
@@ -1581,6 +1585,61 @@
   }
  ],
  "media": [
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TmTjDlhsV7c",
+   "youtube_id": "TmTjDlhsV7c",
+   "source_page": "https://www.youtube.com/watch?v=TmTjDlhsV7c",
+   "source_name": "אישי רחוב",
+   "credit": "אישי רחוב",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Dr. Amitai Mendelsohn, curator of Israeli art at the Israel Museum, talks about Ephraim Moses Lilien.",
+   "illustrates": [
+    "s1",
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gdRoCkWabUE",
+   "youtube_id": "gdRoCkWabUE",
+   "source_page": "https://www.youtube.com/watch?v=gdRoCkWabUE",
+   "source_name": "אישי רחוב",
+   "credit": "אישי רחוב",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Hava Lilien Givoni of Kibbutz Givat Brenner talks about her grandfather, the artist Ephraim Moses Lilien.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Zq1y-I2i6MM",
+   "youtube_id": "Zq1y-I2i6MM",
+   "source_page": "https://www.youtube.com/watch?v=Zq1y-I2i6MM",
+   "source_name": "Ruth Yurovski",
+   "credit": "Ruth Yurovski",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Dr. Ruth Yurovski explains Lilien's 1906 work \"Allegorical Wedding\".",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

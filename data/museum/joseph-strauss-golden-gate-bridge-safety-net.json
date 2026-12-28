@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m15"
  ],
  "glance": [
   {
@@ -545,6 +545,8 @@
     ]
    ],
    "media": [
+    "m16",
+    "m15",
     "m3",
     "m5"
    ]
@@ -626,6 +628,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m8"
    ]
   },
@@ -1749,6 +1752,43 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KLRCZAXfEa4",
+   "youtube_id": "KLRCZAXfEa4",
+   "source_page": "https://www.youtube.com/watch?v=KLRCZAXfEa4",
+   "source_name": "danieljbmitchell",
+   "credit": "danieljbmitchell",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע על רשת הביטחון שהותקנה בבניית גשר שער הזהב בהוראת המהנדס ג׳וזף שטראוס.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=E8_5xCxmPvI",
+   "youtube_id": "E8_5xCxmPvI",
+   "source_page": "https://www.youtube.com/watch?v=E8_5xCxmPvI",
+   "source_name": "laborvideo",
+   "credit": "laborvideo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי מ־1988 שבו הפועלים שבנו את גשר שער הזהב מספרים על העבודה.",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

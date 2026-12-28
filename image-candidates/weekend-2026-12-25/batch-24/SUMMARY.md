@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 18:17
+# Weekend batch 24, run of 2026-12-28 18:33
 
-Pages: 40 of 77. Images: 574. Pages this run: 40 in 59.9 minutes. Failures this run: 146.
+Pages: 50 of 77. Images: 699. Pages this run: 50 in 76.0 minutes. Failures this run: 178.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,21 +44,31 @@ Pages: 40 of 77. Images: 574. Pages this run: 40 in 59.9 minutes. Failures this 
 | rick-hodes-spine-patients-ethiopia | 0 | 0 | 458 |
 | michael-evenari-negev-ancient-runoff-farms | 32 | 32 | 263 |
 | bertha-solomon-married-womens-rights-south-africa | 32 | 32 | 120 |
+| ecoppia-waterless-solar-panel-cleaning-robots | 0 | 0 | 1120 |
+| trude-fleischmann-vienna-portrait-studio | 0 | 0 | 755 |
+| david-oppenheimer-vancouver-mayor-land | 5 | 5 | 1448 |
+| august-abrahamson-naas-sloyd-school | 32 | 32 | 1177 |
+| lazar-sidelsky-hired-young-nelson-mandela | 9 | 9 | 1660 |
+| sesame-enable-head-controlled-smartphone | 9 | 9 | 1113 |
+| bonus-biogroup-lab-grown-jaw-bone | 12 | 12 | 947 |
+| anna-essinger-moved-school-from-nazi-germany-to-england | 30 | 30 | 1744 |
+| paul-milgrom-spectrum-auctions | 18 | 18 | 845 |
+| ezra-jack-keats-the-snowy-day | 10 | 10 | 966 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 427 | 34 | 1539 | 0 |  |
-| Commons search | 71 | 63 | 3278 | 0 |  |
-| Wikimedia pictures | 571 | 4 | 40 | 0 |  |
+| Wikimedia API | 504 | 41 | 1887 | 0 |  |
+| Commons search | 85 | 76 | 4153 | 0 |  |
+| Wikimedia pictures | 700 | 9 | 680 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
-| NASA | 49 | 0 | 0 | 0 |  |
-| Wellcome Collection | 49 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
+| NASA | 59 | 0 | 0 | 0 |  |
+| Wellcome Collection | 59 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -215,3 +225,35 @@ Pages: 40 of 77. Images: 574. Pages this run: 40 in 59.9 minutes. Failures this 
 - august-abrahamson-naas-sloyd-school: search 'Nääs slöjdlärareseminarium': cirrussearch-too-busy-error
 - august-abrahamson-naas-sloyd-school: search 'Nääs sloyd': cirrussearch-too-busy-error
 - august-abrahamson-naas-sloyd-school: search 'Euphrosyne Abrahamson': cirrussearch-too-busy-error
+- lazar-sidelsky-hired-young-nelson-mandela: search 'Johannesburg 1940s street': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'Giora Livne': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'Sesame Enable': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'head tracking phone': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'touch-free smartphone': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'quadriplegic using smartphone': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Oppenheimer monument Stanley Park Charles Marega': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Stanley Park opening 1888 Vancouver': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Vancouver streetcar 1890': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'August Jack Khahtsahlano': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Capilano waterworks Vancouver 1889': cirrussearch-too-busy-error
+- bonus-biogroup-lab-grown-jaw-bone: search 'Bonus BioGroup': cirrussearch-too-busy-error
+- bonus-biogroup-lab-grown-jaw-bone: search 'tissue engineered bone': cirrussearch-too-busy-error
+- bonus-biogroup-lab-grown-jaw-bone: search 'Matam Haifa': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Ecoppia': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Ketura Sun': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'dusty solar panels': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Arava solar': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Trude Fleischmann photographer': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Photographs by Trude Fleischmann': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Ebendorferstraße Wien': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Carnegie Hall West 56th Street New York': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Herrlingen Landschulheim': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Trench Hall Wem': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Kindertransport Harwich Dovercourt': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'Milgrom Wilson Nobel 2020': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'FCC headquarters': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'spectrum auction': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Ezra Jack Keats': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Ezra Jack Keats statue Prospect Park Peter and Willie': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Imagination Playground Prospect Park': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'The Snowy Day Keats': cirrussearch-too-busy-error

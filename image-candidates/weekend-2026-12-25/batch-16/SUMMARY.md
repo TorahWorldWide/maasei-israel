@@ -1,6 +1,6 @@
-# Weekend batch 16, run of 2026-12-28 03:39
+# Weekend batch 16, run of 2026-12-28 04:20
 
-Pages: 10 of 20. Images: 306. Pages this run: 10 in 26.0 minutes. Failures this run: 42.
+Pages: 20 of 20. Images: 628. Pages this run: 20 in 67.0 minutes. Failures this run: 50.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,26 +14,36 @@ Pages: 10 of 20. Images: 306. Pages this run: 10 in 26.0 minutes. Failures this 
 | myra-hess-wartime-national-gallery-concerts | 39 | 31 | 1431 |
 | ludwig-borchardt-nefertiti-bust-excavation | 32 | 32 | 865 |
 | salman-schocken-jewish-publishing-house-berlin | 32 | 32 | 1441 |
+| moriz-kaposi-describes-the-sarcoma-named-after-him | 32 | 32 | 1284 |
+| wanda-landowska-returns-harpsichord-to-concert-halls | 39 | 32 | 1444 |
+| yaacov-ben-dov-filmed-british-entry-into-jerusalem | 30 | 30 | 1474 |
+| emanuel-lasker-chess-champion-mathematician | 32 | 32 | 204 |
+| edmund-rumpler-teardrop-car | 33 | 32 | 2139 |
+| joseph-joachim-beethoven-violin-concerto-london-1844 | 32 | 31 | 1695 |
+| serge-koussevitzky-founds-tanglewood-music-academy | 32 | 32 | 2371 |
+| leopold-ullstein-founded-ullstein-newspaper-house | 32 | 32 | 2395 |
+| nikolai-rubinstein-founded-moscow-conservatory | 28 | 28 | 2452 |
+| ernesto-cortissoz-cofounds-scadta-airline | 32 | 32 | 2534 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 170 | 14 | 677 | 0 |  |
-| Commons search | 24 | 22 | 1393 | 0 |  |
-| Wikimedia pictures | 435 | 13 | 720 | 0 |  |
+| Wikimedia API | 184 | 15 | 731 | 0 |  |
+| Commons search | 34 | 30 | 1747 | 0 |  |
+| Wikimedia pictures | 636 | 39 | 2750 | 0 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 19 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 19 | 0 | 0 | 0 |  |
-| NASA | 19 | 0 | 0 | 0 |  |
-| Wellcome Collection | 19 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 20 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 20 | 0 | 0 | 0 |  |
+| NASA | 20 | 0 | 0 | 0 |  |
+| Wellcome Collection | 20 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
-| Cleveland pictures | 0 | 0 | 0 | 0 |  |
+| Cleveland pictures | 1 | 0 | 0 | 0 |  |
 | NASA pictures | 0 | 0 | 0 | 0 |  |
 | Wellcome pictures | 5 | 0 | 0 | 0 |  |
 
@@ -81,3 +91,11 @@ Pages: 10 of 20. Images: 306. Pages this run: 10 in 26.0 minutes. Failures this 
 - yaacov-ben-dov-filmed-british-entry-into-jerusalem: search 'Bezalel School Jerusalem Ben-Dov': cirrussearch-too-busy-error
 - yaacov-ben-dov-filmed-british-entry-into-jerusalem: search 'Jabotinsky Jewish Legion uniform': cirrussearch-too-busy-error
 - yaacov-ben-dov-filmed-british-entry-into-jerusalem: search 'Jewish Legion soldiers Jerusalem 1918': cirrussearch-too-busy-error
+- leopold-ullstein-founded-ullstein-newspaper-house: search 'Ullsteinhaus Berlin Tempelhof': cirrussearch-too-busy-error
+- nikolai-rubinstein-founded-moscow-conservatory: search 'Anton and Nikolai Rubinstein': cirrussearch-too-busy-error
+- ernesto-cortissoz-cofounds-scadta-airline: search 'Ernesto Cortissoz': cirrussearch-too-busy-error
+- ernesto-cortissoz-cofounds-scadta-airline: search 'SCADTA Junkers F 13 Colombia': cirrussearch-too-busy-error
+- ernesto-cortissoz-cofounds-scadta-airline: search 'SCADTA hydroplane Magdalena River': cirrussearch-too-busy-error
+- ernesto-cortissoz-cofounds-scadta-airline: search 'SCADTA airmail stamp Colombia': cirrussearch-too-busy-error
+- ernesto-cortissoz-cofounds-scadta-airline: search 'Barranquilla 1920s Paseo Bolívar': cirrussearch-too-busy-error
+- joseph-joachim-beethoven-violin-concerto-london-1844: picture File:Joachim standing.jpg: HTTP 429

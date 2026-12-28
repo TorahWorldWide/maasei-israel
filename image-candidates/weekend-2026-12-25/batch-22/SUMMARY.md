@@ -1,6 +1,6 @@
-# Weekend batch 22, run of 2026-12-28 12:29
+# Weekend batch 22, run of 2026-12-28 12:36
 
-Pages: 10 of 55. Images: 271. Pages this run: 10 in 37.4 minutes. Failures this run: 45.
+Pages: 20 of 55. Images: 570. Pages this run: 20 in 44.6 minutes. Failures this run: 55.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,27 +14,37 @@ Pages: 10 of 55. Images: 271. Pages this run: 10 in 37.4 minutes. Failures this 
 | paul-milgrom-spectrum-auctions | 32 | 32 | 1921 |
 | homebiogas-household-biogas-digester | 32 | 32 | 1945 |
 | jeffrey-friedman-discovery-of-leptin | 32 | 32 | 2042 |
+| mazor-robotics-spine-surgery-guidance | 32 | 32 | 2044 |
+| lauren-guy-utilis-satellite-leak-detection | 33 | 32 | 1253 |
+| sesame-enable-head-controlled-smartphone | 32 | 32 | 2046 |
+| electreon-wireless-charging-road-tel-aviv | 32 | 32 | 1120 |
+| bonus-biogroup-lab-grown-jaw-bone | 32 | 32 | 1213 |
+| cartiheal-agili-c-cartilage-implant | 32 | 32 | 141 |
+| home-front-command-nairobi-building-collapse-rescue | 33 | 32 | 154 |
+| ecoppia-waterless-solar-panel-cleaning-robots | 23 | 23 | 436 |
+| avraham-tamir-tal-ya-dew-trays | 32 | 32 | 449 |
+| hisense-babysense-infant-breathing-monitor | 18 | 18 | 429 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2450 | 193 | 8917 | 0 |  |
-| Commons search | 571 | 463 | 22558 | 0 |  |
-| Wikimedia pictures | 7934 | 243 | 15374 | 3 |  |
+| Wikimedia API | 2533 | 201 | 9350 | 0 |  |
+| Commons search | 583 | 474 | 23023 | 0 |  |
+| Wikimedia pictures | 8085 | 244 | 15384 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 292 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 293 | 0 | 0 | 1 |  |
-| NASA | 292 | 0 | 0 | 0 |  |
-| Wellcome Collection | 292 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 302 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 303 | 0 | 0 | 1 |  |
+| NASA | 302 | 0 | 0 | 0 |  |
+| Wellcome Collection | 302 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 4 | 0 | 0 | 0 |  |
-| NASA pictures | 59 | 0 | 0 | 0 |  |
+| NASA pictures | 60 | 0 | 0 | 0 |  |
 | Wellcome pictures | 27 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -84,3 +94,13 @@ Pages: 10 of 55. Images: 271. Pages this run: 10 in 37.4 minutes. Failures this 
 - bonus-biogroup-lab-grown-jaw-bone: search 'Bonus BioGroup': cirrussearch-too-busy-error
 - bonus-biogroup-lab-grown-jaw-bone: search 'tissue engineered bone': cirrussearch-too-busy-error
 - bonus-biogroup-lab-grown-jaw-bone: search 'Matam Haifa': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Ecoppia': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Ketura Sun': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'dusty solar panels': cirrussearch-too-busy-error
+- ecoppia-waterless-solar-panel-cleaning-robots: search 'Arava solar': cirrussearch-too-busy-error
+- avraham-tamir-tal-ya-dew-trays: search 'Tal-Ya tray': cirrussearch-too-busy-error
+- avraham-tamir-tal-ya-dew-trays: search 'Gan Yoshiya': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'Babysense': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'baby breathing monitor': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'apnea monitor': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'infant movement monitor': cirrussearch-too-busy-error

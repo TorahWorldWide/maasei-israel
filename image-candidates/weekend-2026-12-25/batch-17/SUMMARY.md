@@ -1,6 +1,6 @@
-# Weekend batch 17, run of 2026-12-28 04:49
+# Weekend batch 17, run of 2026-12-28 04:58
 
-Pages: 20 of 51. Images: 537. Pages this run: 20 in 29.2 minutes. Failures this run: 54.
+Pages: 30 of 51. Images: 804. Pages this run: 30 in 38.3 minutes. Failures this run: 80.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,21 +24,31 @@ Pages: 20 of 51. Images: 537. Pages this run: 20 in 29.2 minutes. Failures this 
 | david-oppenheimer-vancouver-mayor-land | 5 | 5 | 503 |
 | bersohn-bauman-families-founded-warsaw-childrens-hospital | 32 | 32 | 507 |
 | oscar-hammerstein-olympia-theatre-longacre-square | 32 | 32 | 1128 |
+| charles-rothschild-284-nature-sites-list | 32 | 32 | 421 |
+| gottfried-merzbacher-tian-shan-ice-lake | 32 | 32 | 1034 |
+| prospero-moise-loria-societa-umanitaria-milan | 32 | 32 | 523 |
+| beate-sirota-gordon-drafted-womens-rights-article-japan-constitution | 32 | 32 | 597 |
+| jules-oppert-helped-decipher-cuneiform | 7 | 7 | 334 |
+| lilly-steinschneider-first-hungarian-woman-pilot | 30 | 30 | 461 |
+| komor-jakab-designed-targu-mures-town-hall-and-palace-of-culture | 32 | 32 | 931 |
+| regina-jonas-first-woman-ordained-rabbi | 32 | 32 | 840 |
+| darius-milhaud-harlem-jazz-ballet | 32 | 32 | 119 |
+| arthur-welsh-wright-brothers-instructor-test-pilot | 6 | 6 | 789 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 430 | 35 | 1656 | 0 |  |
-| Commons search | 78 | 66 | 3189 | 0 |  |
-| Wikimedia pictures | 1188 | 40 | 2751 | 3 |  |
+| Wikimedia API | 502 | 42 | 1870 | 0 |  |
+| Commons search | 93 | 77 | 3680 | 0 |  |
+| Wikimedia pictures | 1483 | 44 | 2791 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
-| NASA | 49 | 0 | 0 | 0 |  |
-| Wellcome Collection | 49 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
+| NASA | 59 | 0 | 0 | 0 |  |
+| Wellcome Collection | 59 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -103,3 +113,29 @@ Pages: 20 of 51. Images: 537. Pages this run: 20 in 29.2 minutes. Failures this 
 - oscar-hammerstein-olympia-theatre-longacre-square: search 'Times Square 1904 Times Building': cirrussearch-too-busy-error
 - charles-rothschild-284-nature-sites-list: search 'Charles Rothschild entomologist': cirrussearch-too-busy-error
 - charles-rothschild-284-nature-sites-list: search 'Charles Rothschild Bungalow': cirrussearch-too-busy-error
+- gottfried-merzbacher-tian-shan-ice-lake: search 'Merzbacher Tian Shan map 1905': cirrussearch-too-busy-error
+- gottfried-merzbacher-tian-shan-ice-lake: search 'Totenkirchl Wilder Kaiser': cirrussearch-too-busy-error
+- prospero-moise-loria-societa-umanitaria-milan: search 'Società Umanitaria Milano': cirrussearch-too-busy-error
+- prospero-moise-loria-societa-umanitaria-milan: search 'Chiostri dell'Umanitaria Milano': cirrussearch-too-busy-error
+- prospero-moise-loria-societa-umanitaria-milan: search 'Quartiere Umanitaria via Solari Milano': cirrussearch-too-busy-error
+- prospero-moise-loria-societa-umanitaria-milan: search 'Cimitero Monumentale Milano reparto israelitico Loria': cirrussearch-too-busy-error
+- beate-sirota-gordon-drafted-womens-rights-article-japan-constitution: search 'Charles L. Kades': cirrussearch-too-busy-error
+- beate-sirota-gordon-drafted-womens-rights-article-japan-constitution: search 'Courtney Whitney MacArthur Government Section': cirrussearch-too-busy-error
+- lilly-steinschneider-first-hungarian-woman-pilot: search 'Steinschneider Lilly pilot 1912': cirrussearch-too-busy-error
+- lilly-steinschneider-first-hungarian-woman-pilot: search 'Karl Illner Etrich Taube Wiener Neustadt': cirrussearch-too-busy-error
+- lilly-steinschneider-first-hungarian-woman-pilot: search 'Rákosmező airfield 1910 air race Budapest': cirrussearch-too-busy-error
+- lilly-steinschneider-first-hungarian-woman-pilot: search 'Flugfeld Wiener Neustadt 1911': cirrussearch-too-busy-error
+- komor-jakab-designed-targu-mures-town-hall-and-palace-of-culture: search 'Palatul Administrativ Târgu Mureș': cirrussearch-too-busy-error
+- komor-jakab-designed-targu-mures-town-hall-and-palace-of-culture: search 'Marosvásárhely városháza': cirrussearch-too-busy-error
+- komor-jakab-designed-targu-mures-town-hall-and-palace-of-culture: search 'Komor Marcell': cirrussearch-too-busy-error
+- komor-jakab-designed-targu-mures-town-hall-and-palace-of-culture: search 'Jakab Dezső architect': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Tiglath-Pileser I prism British Museum': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Expédition scientifique en Mésopotamie Oppert': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Babylon ruins Mesopotamia 19th century': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Victor Place Khorsabad raft Tigris': cirrussearch-too-busy-error
+- regina-jonas-first-woman-ordained-rabbi: search 'Regina Jonas Gedenktafel Krausnickstraße Berlin': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Arthur L. Welsh aviator': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Al Welsh Wright brothers pilot 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'College Park Airfield 1912 Army Signal Corps': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Henry H. Arnold Wright Model B 1911': cirrussearch-too-busy-error
+- arthur-welsh-wright-brothers-instructor-test-pilot: search 'Huffman Prairie Wright Flying School': cirrussearch-too-busy-error

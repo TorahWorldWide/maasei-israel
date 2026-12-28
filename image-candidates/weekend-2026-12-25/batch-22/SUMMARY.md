@@ -1,6 +1,6 @@
-# Weekend batch 22, run of 2026-12-28 13:41
+# Weekend batch 22, run of 2026-12-28 13:56
 
-Pages: 40 of 55. Images: 910. Pages this run: 40 in 109.8 minutes. Failures this run: 139.
+Pages: 50 of 55. Images: 1088. Pages this run: 50 in 124.7 minutes. Failures this run: 173.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,28 +44,38 @@ Pages: 40 of 55. Images: 910. Pages this run: 40 in 109.8 minutes. Failures this
 | ran-poliakine-nanox-arc-digital-x-ray | 30 | 30 | 4279 |
 | idf-medical-delegation-equatorial-guinea-2021 | 30 | 30 | 4101 |
 | salamone-rossi-first-printed-hebrew-polyphonic-songs | 6 | 6 | 776 |
+| moussa-abadi-odette-rosenstock-marcel-network | 26 | 26 | 1610 |
+| otto-meyerhof-muscle-lactic-acid-cycle | 15 | 15 | 917 |
+| solomon-schonfeld-rescued-children-to-britain | 30 | 30 | 781 |
+| sylvester-names-the-matrix | 33 | 32 | 772 |
+| maud-nathan-womens-suffrage-campaign | 0 | 0 | 516 |
+| sydney-kentridge-defended-mandela-treason-trial | 0 | 0 | 513 |
+| samuel-ibn-tibbon-guide-of-the-perplexed-hebrew | 13 | 13 | 1510 |
+| joseph-goldberger-pellagra-diet | 5 | 5 | 861 |
+| norbert-masur-himmler-ravensbruck-women | 28 | 28 | 844 |
+| operation-ezra-and-nehemiah-iraq-airlift | 28 | 28 | 862 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2657 | 205 | 9489 | 0 |  |
-| Commons search | 653 | 533 | 26400 | 0 |  |
-| Wikimedia pictures | 8510 | 293 | 18234 | 3 |  |
+| Wikimedia API | 2690 | 207 | 9594 | 0 |  |
+| Commons search | 681 | 552 | 27040 | 0 |  |
+| Wikimedia pictures | 8800 | 300 | 18894 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 322 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 323 | 0 | 0 | 1 |  |
-| NASA | 322 | 0 | 0 | 0 |  |
-| Wellcome Collection | 322 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 328 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 329 | 0 | 0 | 1 |  |
+| NASA | 328 | 0 | 0 | 0 |  |
+| Wellcome Collection | 328 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 4 | 0 | 0 | 0 |  |
 | NASA pictures | 63 | 0 | 0 | 0 |  |
-| Wellcome pictures | 29 | 0 | 0 | 0 |  |
+| Wellcome pictures | 30 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -208,3 +218,37 @@ Pages: 40 of 55. Images: 910. Pages this run: 40 in 109.8 minutes. Failures this
 - ran-poliakine-nanox-arc-digital-x-ray: picture File:Arquitectura MHP.jpg: HTTP 429
 - ran-poliakine-nanox-arc-digital-x-ray: picture File:Alpha.png: HTTP 429
 - idf-medical-delegation-equatorial-guinea-2021: picture File:Placa del Centro Cultural Hispano-Guineano.jpg: HTTP 429
+- israel-lyons-astronomer-of-the-1773-arctic-voyage: search 'Racehorse and Carcass 1773 ice': cirrussearch-too-busy-error
+- israel-lyons-astronomer-of-the-1773-arctic-voyage: search 'Constantine Phipps 2nd Baron Mulgrave portrait': cirrussearch-too-busy-error
+- israel-lyons-astronomer-of-the-1773-arctic-voyage: search 'A voyage towards the North Pole Phipps 1774 engraving': cirrussearch-too-busy-error
+- israel-lyons-astronomer-of-the-1773-arctic-voyage: search 'Smeerenburg Spitsbergen': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Umberto D'Ancona zoologist': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Lotka-Volterra predator prey graph': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Fiume Rijeka fish market': cirrussearch-too-busy-error
+- vito-volterra-predator-prey-equations: search 'Palazzo Corsini Accademia dei Lincei Rome': cirrussearch-too-busy-error
+- norbert-masur-himmler-ravensbruck-women: search 'Norbert Masur': cirrussearch-too-busy-error
+- norbert-masur-himmler-ravensbruck-women: search 'White Buses Swedish Red Cross 1945': cirrussearch-too-busy-error
+- yuvali-ship-rescue-vietnamese-boat-refugees: search 'Vietnamese boat people South China Sea rescue': cirrussearch-too-busy-error
+- yuvali-ship-rescue-vietnamese-boat-refugees: search 'Menachem Begin Jimmy Carter July 1977 White House': cirrussearch-too-busy-error
+- yuvali-ship-rescue-vietnamese-boat-refugees: search 'Ofakim absorption center': cirrussearch-too-busy-error
+- yuvali-ship-rescue-vietnamese-boat-refugees: search 'Zim Sydney container ship': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'Maud Nathan': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'Mrs. Frederick Nathan suffrage': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'Maud Nathan Budapest 1913': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'International Woman Suffrage Congress Budapest 1913': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'Suffrage parade New York 1912 Fifth Avenue': cirrussearch-too-busy-error
+- maud-nathan-womens-suffrage-campaign: search 'Men's League for Woman Suffrage parade New York': cirrussearch-too-busy-error
+- edgar-speyer-saves-the-proms: search 'Robert Newman Queen's Hall': cirrussearch-too-busy-error
+- edgar-speyer-saves-the-proms: search 'Sea Marge Overstrand': cirrussearch-too-busy-error
+- sydney-kentridge-defended-mandela-treason-trial: search 'Treason Trial South Africa 1956 accused': cirrussearch-too-busy-error
+- sydney-kentridge-defended-mandela-treason-trial: search 'Old Synagogue Pretoria': cirrussearch-too-busy-error
+- sydney-kentridge-defended-mandela-treason-trial: search 'Nelson Mandela 1960 Treason Trial': cirrussearch-too-busy-error
+- sydney-kentridge-defended-mandela-treason-trial: search 'Isie Maisels advocate': cirrussearch-too-busy-error
+- sydney-kentridge-defended-mandela-treason-trial: search 'Bram Fischer': cirrussearch-too-busy-error
+- operation-ezra-and-nehemiah-iraq-airlift: search 'Operation Ezra and Nehemiah': cirrussearch-too-busy-error
+- operation-ezra-and-nehemiah-iraq-airlift: search 'Iraqi Jews 1951 Lod airport': cirrussearch-too-busy-error
+- operation-ezra-and-nehemiah-iraq-airlift: search 'Ma'abarot 1951': cirrussearch-too-busy-error
+- joseph-goldberger-pellagra-diet: search 'Joseph Goldberger pellagra': cirrussearch-too-busy-error
+- joseph-goldberger-pellagra-diet: search 'pellagra patient 1910s': cirrussearch-too-busy-error
+- joseph-goldberger-pellagra-diet: search 'South Carolina cotton mill village Lewis Hine': cirrussearch-too-busy-error
+- joseph-goldberger-pellagra-diet: search '1927 Mississippi flood Red Cross camp': cirrussearch-too-busy-error

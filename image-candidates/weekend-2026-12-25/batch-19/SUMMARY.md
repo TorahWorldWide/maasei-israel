@@ -1,6 +1,6 @@
-# Weekend batch 19, run of 2026-12-28 07:41
+# Weekend batch 19, run of 2026-12-28 07:53
 
-Pages: 20 of 51. Images: 523. Pages this run: 20 in 30.2 minutes. Failures this run: 62.
+Pages: 30 of 51. Images: 702. Pages this run: 30 in 42.2 minutes. Failures this run: 98.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,21 +24,31 @@ Pages: 20 of 51. Images: 523. Pages this run: 20 in 30.2 minutes. Failures this 
 | sidney-mendelssohn-south-africa-library | 29 | 29 | 960 |
 | martin-cooper-motorola-handheld-mobile-phone-first-public-call | 34 | 32 | 528 |
 | lena-kuchler-silberman-zakopane-children-home | 21 | 21 | 497 |
+| anna-essinger-moved-school-from-nazi-germany-to-england | 14 | 14 | 557 |
+| philip-levine-rh-disease-of-newborns | 4 | 4 | 359 |
+| ernst-papanek-homes-for-jewish-refugee-children-near-paris | 18 | 18 | 333 |
+| recha-sternbuch-helped-jews-fleeing-nazi-austria-reach-switzerland | 32 | 32 | 325 |
+| lisa-fittko-led-refugees-over-the-pyrenees | 21 | 21 | 362 |
+| marietta-blau-disintegration-stars-photographic-plates | 13 | 13 | 450 |
+| julia-richman-lower-east-side-schools | 7 | 7 | 512 |
+| paul-eisler-printed-circuit-foil-method | 27 | 27 | 1048 |
+| stefania-wilczynska-warsaw-jewish-orphans-treblinka | 11 | 11 | 632 |
+| avraham-ticho-jerusalem-eye-hospital | 32 | 32 | 1069 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1104 | 81 | 3661 | 0 |  |
-| Commons search | 298 | 236 | 10849 | 0 |  |
-| Wikimedia pictures | 3688 | 106 | 6343 | 3 |  |
+| Wikimedia API | 1148 | 82 | 3665 | 0 |  |
+| Commons search | 312 | 247 | 11462 | 0 |  |
+| Wikimedia pictures | 3869 | 108 | 6363 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 151 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 152 | 0 | 0 | 1 |  |
-| NASA | 151 | 0 | 0 | 0 |  |
-| Wellcome Collection | 151 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 161 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 162 | 0 | 0 | 1 |  |
+| NASA | 161 | 0 | 0 | 0 |  |
+| Wellcome Collection | 161 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -111,3 +121,39 @@ Pages: 20 of 51. Images: 523. Pages this run: 20 in 30.2 minutes. Failures this 
 - lena-kuchler-silberman-zakopane-children-home: search 'Zakopane Chramcówki villa': cirrussearch-too-busy-error
 - lena-kuchler-silberman-zakopane-children-home: search 'Rabka-Zdrój villa': cirrussearch-too-busy-error
 - lena-kuchler-silberman-zakopane-children-home: search 'Długa 38 Kraków': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Herrlingen Landschulheim': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Trench Hall Wem': cirrussearch-too-busy-error
+- anna-essinger-moved-school-from-nazi-germany-to-england: search 'Kindertransport Harwich Dovercourt': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Karl Landsteiner laboratory Rockefeller Institute': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Newark Beth Israel Hospital': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Rh factor hemolytic disease of the newborn': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'blood typing test agglutination': cirrussearch-too-busy-error
+- ernst-papanek-homes-for-jewish-refugee-children-near-paris: search 'Ernst Papanek': cirrussearch-too-busy-error
+- ernst-papanek-homes-for-jewish-refugee-children-near-paris: search 'Villa Helvetia Montmorency': cirrussearch-too-busy-error
+- ernst-papanek-homes-for-jewish-refugee-children-near-paris: search 'Œuvre de secours aux enfants': cirrussearch-too-busy-error
+- ernst-papanek-homes-for-jewish-refugee-children-near-paris: search 'Château de Montintin': cirrussearch-too-busy-error
+- ernst-papanek-homes-for-jewish-refugee-children-near-paris: search 'Montmorency Val-d'Oise': cirrussearch-too-busy-error
+- recha-sternbuch-helped-jews-fleeing-nazi-austria-reach-switzerland: search 'Recha Sternbuch': cirrussearch-too-busy-error
+- lisa-fittko-led-refugees-over-the-pyrenees: search 'Lisa Fittko': cirrussearch-too-busy-error
+- lisa-fittko-led-refugees-over-the-pyrenees: search 'Fittko memorial Banyuls-sur-Mer': cirrussearch-too-busy-error
+- lisa-fittko-led-refugees-over-the-pyrenees: search 'Banyuls-sur-Mer vineyards Pyrenees': cirrussearch-too-busy-error
+- lisa-fittko-led-refugees-over-the-pyrenees: search 'Portbou Passages Dani Karavan': cirrussearch-too-busy-error
+- marietta-blau-disintegration-stars-photographic-plates: search 'Marietta Blau': cirrussearch-too-busy-error
+- marietta-blau-disintegration-stars-photographic-plates: search 'Hafelekar Victor Hess observatory': cirrussearch-too-busy-error
+- marietta-blau-disintegration-stars-photographic-plates: search 'Zertrümmerungssterne nuclear emulsion': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Julia Richman educator': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Julia Richman High School': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Lower East Side school children 1900s': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Educational Alliance building New York': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Hester Street pushcarts New York 1900s': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'New York school lunch 1900s': cirrussearch-too-busy-error
+- paul-eisler-printed-circuit-foil-method: search 'Paul Eisler printed circuit': cirrussearch-too-busy-error
+- paul-eisler-printed-circuit-foil-method: search 'Paul Eisler radio Science Museum London': cirrussearch-too-busy-error
+- paul-eisler-printed-circuit-foil-method: search 'early printed circuit board 1940s': cirrussearch-too-busy-error
+- paul-eisler-printed-circuit-foil-method: search 'proximity fuze printed circuit ceramic': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Stefania Wilczyńska': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Dom Sierot Krochmalna 92 Warsaw': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Janusz Korczak orphanage Warsaw children': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Ein Harod kibbutz 1930s children': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Korczak Treblinka memorial stone': cirrussearch-too-busy-error
+- stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Chłodna 33 Warsaw ghetto': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 18:46
+# Weekend batch 24, run of 2026-12-28 18:56
 
-Pages: 60 of 77. Images: 867. Pages this run: 60 in 89.3 minutes. Failures this run: 200.
+Pages: 70 of 77. Images: 965. Pages this run: 70 in 99.2 minutes. Failures this run: 236.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -64,21 +64,31 @@ Pages: 60 of 77. Images: 867. Pages this run: 60 in 89.3 minutes. Failures this 
 | mazor-robotics-spine-surgery-guidance | 0 | 0 | 419 |
 | rahel-straus-munich-doctor-for-women-and-children | 0 | 0 | 622 |
 | jules-oppert-helped-decipher-cuneiform | 32 | 32 | 143 |
+| gregori-warchavchik-brazil-first-modern-house | 22 | 22 | 502 |
+| evelyn-berezin-data-secretary-word-processor | 0 | 0 | 1389 |
+| philip-levine-rh-disease-of-newborns | 4 | 4 | 435 |
+| joseph-bass-service-andre-hid-jews-southern-france | 11 | 11 | 1277 |
+| sidney-mendelssohn-south-africa-library | 15 | 15 | 1280 |
+| rebecca-reuben-headed-jewish-school-bombay | 32 | 32 | 459 |
+| otto-komoly-sheltered-jewish-children-budapest | 0 | 0 | 316 |
+| david-gur-budapest-false-papers-workshop | 14 | 14 | 340 |
+| beery-levitz-mobileodt-smartphone-colposcope | 0 | 0 | 820 |
+| nano-retina-nr600-artificial-retina | 0 | 0 | 598 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 614 | 50 | 2319 | 0 |  |
-| Commons search | 109 | 97 | 4964 | 0 |  |
-| Wikimedia pictures | 866 | 9 | 680 | 0 |  |
+| Wikimedia API | 674 | 56 | 2586 | 0 |  |
+| Commons search | 124 | 109 | 5480 | 0 |  |
+| Wikimedia pictures | 967 | 12 | 710 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 69 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 69 | 0 | 0 | 0 |  |
-| NASA | 69 | 0 | 0 | 0 |  |
-| Wellcome Collection | 69 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 77 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 77 | 0 | 0 | 0 |  |
+| NASA | 77 | 0 | 0 | 0 |  |
+| Wellcome Collection | 77 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -289,3 +299,39 @@ Pages: 60 of 77. Images: 867. Pages this run: 60 in 89.3 minutes. Failures this 
 - rahel-straus-munich-doctor-for-women-and-children: search 'Rahel-Straus-Straße Karlsruhe': cirrussearch-too-busy-error
 - rahel-straus-munich-doctor-for-women-and-children: search 'Heidelberg University old building 1900': cirrussearch-too-busy-error
 - rahel-straus-munich-doctor-for-women-and-children: search 'AKIM Jerusalem': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Gregori Warchavchik': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Rua Santa Cruz São Paulo': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Vila Mariana jardim': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa Modernista Rua Itápolis Pacaembu': cirrussearch-too-busy-error
+- gregori-warchavchik-brazil-first-modern-house: search 'Casa da Rua Bahia Warchavchik': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'Evelyn Berezin': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'Redactron Data Secretary': cirrussearch-too-busy-error
+- evelyn-berezin-data-secretary-word-processor: search 'IBM MT/ST Magnetic Tape Selectric Typewriter': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Newark Beth Israel Hospital': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Rh factor hemolytic disease of the newborn': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'blood typing test agglutination': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Sidney Mendelssohn bibliographer': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Bultfontein diamond mine Kimberley': cirrussearch-too-busy-error
+- sidney-mendelssohn-south-africa-library: search 'Kimberley synagogue': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Rebecca Reuben': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Sir Elly Kadoorie School Mumbai': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Elly Kadoorie': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Huzurpaga school Pune': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Ottó Komoly': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Komoly Ottó emléktábla Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Friedrich Born Red Cross Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Mérleg utca Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Hotel Ritz Budapest Dunakorzó': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Arrow Cross Budapest October 1944': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'David Gur Hungary Zionist underground': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Glass House Budapest Vadász utca 29': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Üvegház Budapest': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Schutzpass Budapest 1944 Swiss': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Zionist youth movement Hungary 1944': cirrussearch-too-busy-error
+- beery-levitz-mobileodt-smartphone-colposcope: search 'MobileODT': cirrussearch-too-busy-error
+- beery-levitz-mobileodt-smartphone-colposcope: search 'EVA colposcope': cirrussearch-too-busy-error
+- beery-levitz-mobileodt-smartphone-colposcope: search 'visual inspection with acetic acid': cirrussearch-too-busy-error
+- beery-levitz-mobileodt-smartphone-colposcope: search 'colposcopy': cirrussearch-too-busy-error
+- nano-retina-nr600-artificial-retina: search 'Nano Retina': cirrussearch-too-busy-error
+- nano-retina-nr600-artificial-retina: search 'artificial retina implant': cirrussearch-too-busy-error
+- nano-retina-nr600-artificial-retina: search 'Rabin Medical Center': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 20, run of 2026-12-28 09:41
+# Weekend batch 20, run of 2026-12-28 09:46
 
-Pages: 30 of 51. Images: 900. Pages this run: 30 in 71.6 minutes. Failures this run: 61.
+Pages: 40 of 51. Images: 1219. Pages this run: 40 in 76.7 minutes. Failures this run: 61.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,21 +34,31 @@ Pages: 30 of 51. Images: 900. Pages this run: 30 in 71.6 minutes. Failures this 
 | emil-rathenau-founds-german-edison-aeg | 31 | 31 | 2141 |
 | michael-evenari-negev-ancient-runoff-farms | 4 | 4 | 719 |
 | israel-antiquities-authority-rescues-lod-mosaic | 26 | 26 | 863 |
+| national-library-of-israel-open-collections | 32 | 32 | 890 |
+| joseph-papp-free-shakespeare-central-park | 32 | 32 | 948 |
+| judah-magnes-helped-found-hebrew-university | 32 | 32 | 947 |
+| yad-vashem-recovers-five-million-names | 31 | 31 | 881 |
+| maagan-michael-ship-raised-and-reassembled | 32 | 32 | 881 |
+| marie-rambert-founds-british-dance-company | 32 | 32 | 931 |
+| lawrence-halprin-freeway-park-roosevelt-memorial | 32 | 32 | 260 |
+| hipolit-wawelberg-warsaw-technical-school-workers-homes | 32 | 32 | 908 |
+| simon-flexner-meningitis-serum | 32 | 32 | 200 |
+| heritage-council-fights-for-sarona | 32 | 32 | 293 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1633 | 121 | 5457 | 0 |  |
-| Commons search | 430 | 341 | 15969 | 0 |  |
-| Wikimedia pictures | 5602 | 160 | 10423 | 3 |  |
+| Wikimedia API | 1696 | 127 | 5759 | 0 |  |
+| Commons search | 439 | 350 | 16301 | 0 |  |
+| Wikimedia pictures | 5683 | 160 | 10423 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 212 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 213 | 0 | 0 | 1 |  |
-| NASA | 212 | 0 | 0 | 0 |  |
-| Wellcome Collection | 212 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 222 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 223 | 0 | 0 | 1 |  |
+| NASA | 222 | 0 | 0 | 0 |  |
+| Wellcome Collection | 222 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |

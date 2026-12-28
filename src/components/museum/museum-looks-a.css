@@ -487,3 +487,41 @@
     grid-template-areas: "a b c";
   }
 }
+
+/* 28.12 (Tomer): a deed for which no video exists opens on its best picture instead. That picture
+   hangs whole, at its own shape (never cropped), with its caption under it; the rest hang beside it. */
+.mx-root[data-look="a4"][data-novideo] .mx-collage[data-n] {
+  display: grid;
+  height: min(64vh, 580px);
+  grid-template-columns: fit-content(62%) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "a b b"
+    "a c d";
+}
+.mx-root[data-look="a4"][data-novideo] .mx-collage[data-n="3"] { grid-template-areas: "a b b" "a c c"; }
+.mx-root[data-look="a4"][data-novideo] .mx-collage[data-n="2"] { grid-template-areas: "a b b" "a b b"; }
+.mx-root[data-look="a4"][data-novideo] .mx-collage[data-n="1"] { display: flex; justify-content: center; }
+.mx-root[data-look="a4"][data-novideo] .mx-tile.mx-t-a { min-height: 0; height: 100%; }
+.mx-root[data-look="a4"][data-novideo] .mx-tile.mx-t-a img { width: auto; max-width: 100%; height: 100%; margin-inline: auto; object-fit: contain; }
+.mx-root[data-look="a4"][data-novideo] .mx-plate-cap {
+  display: block;
+  max-width: 1180px;
+  margin: 14px auto 0;
+  padding-inline: 16px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--lk-text);
+}
+@media (max-width: 640px) {
+  .mx-root[data-look="a4"][data-novideo] .mx-collage[data-n] {
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 34vw);
+    grid-template-areas: "a a" "b c";
+  }
+  .mx-root[data-look="a4"][data-novideo] .mx-collage[data-n="1"] { display: block; }
+  .mx-root[data-look="a4"][data-novideo] .mx-collage[data-n="2"] { grid-template-areas: "a a" "b b"; }
+  .mx-root[data-look="a4"][data-novideo] .mx-tile.mx-t-a { height: auto; justify-self: center; }
+  .mx-root[data-look="a4"][data-novideo] .mx-tile.mx-t-a img { height: auto; max-height: 68svh; }
+}

@@ -708,7 +708,7 @@ function MuseumBody({ page, look, preview, backdrop, bgPreview, wantedEn, note }
   const videos = page.media.filter((m) => m.kind === "video").length;
 
   return (
-    <main className="mx-root flex-1 w-full" dir={L.dir} lang={L.dir === "ltr" ? "en" : "he"} data-look={look ?? "0"} data-cat={look?.startsWith("a") ? "" : undefined}>
+    <main className="mx-root flex-1 w-full" dir={L.dir} lang={L.dir === "ltr" ? "en" : "he"} data-look={look ?? "0"} data-cat={look?.startsWith("a") ? "" : undefined} data-novideo={videos === 0 && heroImages.length > 0 ? "" : undefined}>
       {/* The entrance wall */}
       <section className="mx-entrance">
         {/* the title comes first, above the photos (Tomer, 23.11) */}

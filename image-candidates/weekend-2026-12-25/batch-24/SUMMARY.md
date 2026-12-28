@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 18:05
+# Weekend batch 24, run of 2026-12-28 18:17
 
-Pages: 30 of 77. Images: 461. Pages this run: 30 in 48.7 minutes. Failures this run: 119.
+Pages: 40 of 77. Images: 574. Pages this run: 40 in 59.9 minutes. Failures this run: 146.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,21 +34,31 @@ Pages: 30 of 77. Images: 461. Pages this run: 30 in 48.7 minutes. Failures this 
 | homebiogas-household-biogas-digester | 32 | 32 | 80 |
 | woundclot-hemostatic-gauze | 32 | 32 | 487 |
 | judah-ibn-tibbon-hebrew-translator | 1 | 1 | 430 |
+| isie-maisels-treason-trial-defence | 0 | 0 | 826 |
+| rosa-ginossar-won-right-of-women-to-be-lawyers | 0 | 0 | 2043 |
+| moussa-abadi-odette-rosenstock-marcel-network | 8 | 8 | 1308 |
+| breezometer-street-level-air-quality | 0 | 0 | 479 |
+| samuel-ibn-tibbon-guide-of-the-perplexed-hebrew | 0 | 0 | 867 |
+| george-koltanowski-popularized-chess-blindfold-shows-daily-column | 9 | 9 | 503 |
+| eliezer-levi-montefiore-art-gallery-of-new-south-wales | 32 | 32 | 186 |
+| rick-hodes-spine-patients-ethiopia | 0 | 0 | 458 |
+| michael-evenari-negev-ancient-runoff-farms | 32 | 32 | 263 |
+| bertha-solomon-married-womens-rights-south-africa | 32 | 32 | 120 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 342 | 26 | 1178 | 0 |  |
-| Commons search | 58 | 51 | 2625 | 0 |  |
-| Wikimedia pictures | 455 | 2 | 20 | 0 |  |
+| Wikimedia API | 427 | 34 | 1539 | 0 |  |
+| Commons search | 71 | 63 | 3278 | 0 |  |
+| Wikimedia pictures | 571 | 4 | 40 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 39 | 0 | 0 | 0 |  |
-| NASA | 39 | 0 | 0 | 0 |  |
-| Wellcome Collection | 39 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
+| NASA | 49 | 0 | 0 | 0 |  |
+| Wellcome Collection | 49 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -178,3 +188,30 @@ Pages: 30 of 77. Images: 461. Pages this run: 30 in 48.7 minutes. Failures this 
 - judah-ibn-tibbon-hebrew-translator: search 'Granada statue Ibn Tibbon': cirrussearch-too-busy-error
 - judah-ibn-tibbon-hebrew-translator: search 'Lunel Hérault old town': cirrussearch-too-busy-error
 - judah-ibn-tibbon-hebrew-translator: search 'Sefer ha-Kuzari printed edition': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Israel Maisels': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Treason Trial South Africa 1956': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Old Synagogue Pretoria': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Bram Fischer': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'רוזה גינוסר': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Rosa Ginzberg lawyer Jerusalem': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Mordecai Ben Hillel Hacohen family': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Ahad Ha'am family Tel Aviv': cirrussearch-too-busy-error
+- moussa-abadi-odette-rosenstock-marcel-network: search 'Place Moussa-et-Odette-Abadi Paris': cirrussearch-too-busy-error
+- moussa-abadi-odette-rosenstock-marcel-network: search 'Paul Rémond évêque de Nice': cirrussearch-too-busy-error
+- breezometer-street-level-air-quality: search 'Haifa bay pollution': cirrussearch-too-busy-error
+- breezometer-street-level-air-quality: search 'smog city': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Samuel ibn Tibbon': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Copenhagen Maimonides Guide for the Perplexed manuscript': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Moreh Nevukhim manuscript Ibn Tibbon': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Maimonides autograph Genizah': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Lunel Hérault medieval': cirrussearch-too-busy-error
+- george-koltanowski-popularized-chess-blindfold-shows-daily-column: search 'Koltanowski blindfold chess': cirrussearch-too-busy-error
+- george-koltanowski-popularized-chess-blindfold-shows-daily-column: search 'Albyn Rooms Edinburgh': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'Oheneba Boachie-Adjei': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'FOCOS Orthopaedic Hospital Ghana': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'kyphoscoliosis spine X-ray': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'August Abrahamson': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs slott': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs slöjdlärareseminarium': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Nääs sloyd': cirrussearch-too-busy-error
+- august-abrahamson-naas-sloyd-school: search 'Euphrosyne Abrahamson': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 17, run of 2026-12-28 04:38
+# Weekend batch 17, run of 2026-12-28 04:49
 
-Pages: 10 of 51. Images: 320. Pages this run: 10 in 18.3 minutes. Failures this run: 11.
+Pages: 20 of 51. Images: 537. Pages this run: 20 in 29.2 minutes. Failures this run: 54.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,21 +14,31 @@ Pages: 10 of 51. Images: 320. Pages this run: 10 in 18.3 minutes. Failures this 
 | bobbie-rosenfeld-olympic-relay-gold-and-womens-sport | 32 | 32 | 770 |
 | albert-julius-kahn-detroit-concrete-factory | 32 | 32 | 29 |
 | alexander-baerwald-designed-first-technion-building | 32 | 32 | 71 |
+| vertov-svilova-kaufman-man-with-a-movie-camera | 13 | 13 | 907 |
+| albert-haydee-samama-chikly-tunisia-first-fiction-film | 19 | 19 | 490 |
+| leon-moisseiff-golden-gate-bridge-engineer | 32 | 32 | 1112 |
+| dora-kallmus-madame-dora-vienna-studio-and-refugee-camps | 20 | 20 | 896 |
+| jakob-polak-persian-medical-terms | 32 | 32 | 738 |
+| florence-prag-kahn-elected-to-congress | 32 | 32 | 1218 |
+| hetty-goldman-excavated-halae-eutresis-and-tarsus | 0 | 0 | 581 |
+| david-oppenheimer-vancouver-mayor-land | 5 | 5 | 503 |
+| bersohn-bauman-families-founded-warsaw-childrens-hospital | 32 | 32 | 507 |
+| oscar-hammerstein-olympia-theatre-longacre-square | 32 | 32 | 1128 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 364 | 31 | 1513 | 0 |  |
-| Commons search | 63 | 53 | 2553 | 0 |  |
-| Wikimedia pictures | 953 | 40 | 2751 | 3 |  |
+| Wikimedia API | 430 | 35 | 1656 | 0 |  |
+| Commons search | 78 | 66 | 3189 | 0 |  |
+| Wikimedia pictures | 1188 | 40 | 2751 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 39 | 0 | 0 | 0 |  |
-| NASA | 39 | 0 | 0 | 0 |  |
-| Wellcome Collection | 39 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
+| NASA | 49 | 0 | 0 | 0 |  |
+| Wellcome Collection | 49 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -50,3 +60,46 @@ Pages: 10 of 51. Images: 320. Pages this run: 10 in 18.3 minutes. Failures this 
 - louis-moreau-gottschalk-creole-songs-concert-piano: search 'Teatro Tacón Havana 19th century': cirrussearch-too-busy-error
 - louis-moreau-gottschalk-creole-songs-concert-piano: search 'Tumba francesa Santiago de Cuba drums': cirrussearch-too-busy-error
 - miguel-najdorf-45-blindfold-chess-games-1947: search 'Erich Eliskases': cirrussearch-too-busy-error
+- vertov-svilova-kaufman-man-with-a-movie-camera: search 'Dziga Vertov': cirrussearch-too-busy-error
+- vertov-svilova-kaufman-man-with-a-movie-camera: search 'Kino-Pravda Rodchenko poster': cirrussearch-too-busy-error
+- vertov-svilova-kaufman-man-with-a-movie-camera: search 'Agit-train October Revolution Kalinin': cirrussearch-too-busy-error
+- albert-haydee-samama-chikly-tunisia-first-fiction-film: search 'Samama Chikli': cirrussearch-too-busy-error
+- albert-haydee-samama-chikly-tunisia-first-fiction-film: search 'Haydée Chikly': cirrussearch-too-busy-error
+- albert-haydee-samama-chikly-tunisia-first-fiction-film: search 'Zohra 1922 film': cirrussearch-too-busy-error
+- albert-haydee-samama-chikly-tunisia-first-fiction-film: search 'Aïn el Ghazal film 1924': cirrussearch-too-busy-error
+- albert-haydee-samama-chikly-tunisia-first-fiction-film: search 'Chikly island Lake of Tunis': cirrussearch-too-busy-error
+- leon-moisseiff-golden-gate-bridge-engineer: search 'Charles Alton Ellis engineer': cirrussearch-too-busy-error
+- dora-kallmus-madame-dora-vienna-studio-and-refugee-camps: search 'Dora Kallmus': cirrussearch-too-busy-error
+- dora-kallmus-madame-dora-vienna-studio-and-refugee-camps: search 'Madame d'Ora photographer': cirrussearch-too-busy-error
+- dora-kallmus-madame-dora-vienna-studio-and-refugee-camps: search 'Atelier d'Ora': cirrussearch-too-busy-error
+- dora-kallmus-madame-dora-vienna-studio-and-refugee-camps: search 'Atelier d'Ora Gustav Klimt': cirrussearch-too-busy-error
+- dora-kallmus-madame-dora-vienna-studio-and-refugee-camps: search 'Atelier d'Ora Benda Wien': cirrussearch-too-busy-error
+- jakob-polak-persian-medical-terms: search 'Jakob Eduard Polak': cirrussearch-too-busy-error
+- jakob-polak-persian-medical-terms: search 'Johann Schlimmer Dar ul-Funun': cirrussearch-too-busy-error
+- jakob-polak-persian-medical-terms: search 'Mořina Czech Republic village': cirrussearch-too-busy-error
+- florence-prag-kahn-elected-to-congress: search 'Florence Kahn congresswoman Harris & Ewing': cirrussearch-too-busy-error
+- florence-prag-kahn-elected-to-congress: search 'Julius Kahn congressman': cirrussearch-too-busy-error
+- florence-prag-kahn-elected-to-congress: search 'Hamilton Field California 1930s': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman archaeologist': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman Tarsus excavation': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Halae Theologos Atalanti ancient city': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Eutresis Boeotia archaeological site': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlükule Tarsus mound': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Colophon ancient city Ionia': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'David Oppenheimer mayor Vancouver': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Oppenheimer monument Stanley Park Charles Marega': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Stanley Park opening 1888 Vancouver': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Vancouver streetcar 1890': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'August Jack Khahtsahlano': cirrussearch-too-busy-error
+- david-oppenheimer-vancouver-mayor-land: search 'Capilano waterworks Vancouver 1889': cirrussearch-too-busy-error
+- bersohn-bauman-families-founded-warsaw-childrens-hospital: search 'Szpital Dziecięcy Bersohnów i Baumanów': cirrussearch-too-busy-error
+- bersohn-bauman-families-founded-warsaw-childrens-hospital: search 'Bersohn and Bauman Children's Hospital Warsaw': cirrussearch-too-busy-error
+- bersohn-bauman-families-founded-warsaw-childrens-hospital: search 'Śliska 51 Warszawa szpital': cirrussearch-too-busy-error
+- bersohn-bauman-families-founded-warsaw-childrens-hospital: search 'Sienna 60 Warszawa': cirrussearch-too-busy-error
+- oscar-hammerstein-olympia-theatre-longacre-square: search 'Hammerstein's Olympia theatre New York 1895': cirrussearch-too-busy-error
+- oscar-hammerstein-olympia-theatre-longacre-square: search 'Longacre Square New York 1890s': cirrussearch-too-busy-error
+- oscar-hammerstein-olympia-theatre-longacre-square: search 'Hammerstein's Victoria Theatre Times Square': cirrussearch-too-busy-error
+- oscar-hammerstein-olympia-theatre-longacre-square: search 'New York Theatre Criterion Theatre Broadway 44th Street': cirrussearch-too-busy-error
+- oscar-hammerstein-olympia-theatre-longacre-square: search 'Times Square 1904 Times Building': cirrussearch-too-busy-error
+- charles-rothschild-284-nature-sites-list: search 'Charles Rothschild entomologist': cirrussearch-too-busy-error
+- charles-rothschild-284-nature-sites-list: search 'Charles Rothschild Bungalow': cirrussearch-too-busy-error

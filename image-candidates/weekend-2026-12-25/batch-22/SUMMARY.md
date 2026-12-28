@@ -1,6 +1,6 @@
-# Weekend batch 22, run of 2026-12-28 13:15
+# Weekend batch 22, run of 2026-12-28 13:41
 
-Pages: 30 of 55. Images: 709. Pages this run: 30 in 83.6 minutes. Failures this run: 111.
+Pages: 40 of 55. Images: 910. Pages this run: 40 in 109.8 minutes. Failures this run: 139.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,28 +34,38 @@ Pages: 30 of 55. Images: 709. Pages this run: 30 in 83.6 minutes. Failures this 
 | israaid-refugee-boats-lesbos | 7 | 7 | 1287 |
 | ernestine-rose-married-womens-property-petition | 32 | 32 | 2515 |
 | breezometer-street-level-air-quality | 33 | 32 | 2775 |
+| georges-loinger-smuggled-children-to-switzerland | 22 | 22 | 2369 |
+| hugo-meisl-mitropa-cup | 21 | 21 | 2336 |
+| israeli-team-maps-bangkok-tower-ruins | 19 | 19 | 2142 |
+| moritz-romberg-first-systematic-neurology-textbook | 14 | 12 | 931 |
+| israel-prefab-homes-van-earthquake-turkey | 28 | 27 | 2236 |
+| operation-moses-secret-airlift-of-ethiopian-jews | 17 | 17 | 1494 |
+| lazar-sidelsky-hired-young-nelson-mandela | 14 | 14 | 1747 |
+| ran-poliakine-nanox-arc-digital-x-ray | 30 | 30 | 4279 |
+| idf-medical-delegation-equatorial-guinea-2021 | 30 | 30 | 4101 |
+| salamone-rossi-first-printed-hebrew-polyphonic-songs | 6 | 6 | 776 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2593 | 201 | 9350 | 0 |  |
-| Commons search | 620 | 505 | 24903 | 0 |  |
-| Wikimedia pictures | 8354 | 279 | 16914 | 3 |  |
+| Wikimedia API | 2657 | 205 | 9489 | 0 |  |
+| Commons search | 653 | 533 | 26400 | 0 |  |
+| Wikimedia pictures | 8510 | 293 | 18234 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 312 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 313 | 0 | 0 | 1 |  |
-| NASA | 312 | 0 | 0 | 0 |  |
-| Wellcome Collection | 312 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 322 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 323 | 0 | 0 | 1 |  |
+| NASA | 322 | 0 | 0 | 0 |  |
+| Wellcome Collection | 322 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 4 | 0 | 0 | 0 |  |
-| NASA pictures | 62 | 0 | 0 | 0 |  |
-| Wellcome pictures | 27 | 0 | 0 | 0 |  |
+| NASA pictures | 63 | 0 | 0 | 0 |  |
+| Wellcome pictures | 29 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -170,3 +180,31 @@ Pages: 30 of 55. Images: 709. Pages this run: 30 in 83.6 minutes. Failures this 
 - israel-prefab-homes-van-earthquake-turkey: search 'Erciş earthquake 2011': cirrussearch-too-busy-error
 - israel-prefab-homes-van-earthquake-turkey: search 'Van earthquake tents container city': cirrussearch-too-busy-error
 - israel-prefab-homes-van-earthquake-turkey: search 'El Al Boeing 747 cargo': cirrussearch-too-busy-error
+- operation-moses-secret-airlift-of-ethiopian-jews: search 'Ethiopian immigrants absorption center 1985': cirrussearch-too-busy-error
+- operation-moses-secret-airlift-of-ethiopian-jews: search 'Memorial Ethiopian Jews Mount Herzl': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Moritz Romberg grave Friedrichswerderscher Friedhof Berlin': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Romberg Gedenktafel Berlin': cirrussearch-too-busy-error
+- moritz-romberg-first-systematic-neurology-textbook: search 'Lehrbuch der Nervenkrankheiten des Menschen Romberg': cirrussearch-too-busy-error
+- lazar-sidelsky-hired-young-nelson-mandela: search 'Johannesburg 1940s street': cirrussearch-too-busy-error
+- moussa-abadi-odette-rosenstock-marcel-network: search 'Place Moussa-et-Odette-Abadi Paris': cirrussearch-too-busy-error
+- moussa-abadi-odette-rosenstock-marcel-network: search 'Paul Rémond évêque de Nice': cirrussearch-too-busy-error
+- otto-meyerhof-muscle-lactic-acid-cycle: search 'Otto Meyerhof Nobel 1922': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Solomon Schonfeld': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Kindertransport children arriving Harwich 1938': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Kindertransport memorial Liverpool Street Station': cirrussearch-too-busy-error
+- sylvester-names-the-matrix: search 'James Joseph Sylvester': cirrussearch-too-busy-error
+- sylvester-names-the-matrix: search 'J. J. Sylvester mathematician portrait': cirrussearch-too-busy-error
+- sylvester-names-the-matrix: search 'Johns Hopkins University Baltimore 19th century': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Samuel ibn Tibbon': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Copenhagen Maimonides Guide for the Perplexed manuscript': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Moreh Nevukhim manuscript Ibn Tibbon': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Maimonides autograph Genizah': cirrussearch-too-busy-error
+- samuel-ibn-tibbon-guide-of-the-perplexed-hebrew: search 'Lunel Hérault medieval': cirrussearch-too-busy-error
+- salamone-rossi-first-printed-hebrew-polyphonic-songs: search 'Salamone Rossi': cirrussearch-too-busy-error
+- salamone-rossi-first-printed-hebrew-polyphonic-songs: search 'Salamone Rossi Hashirim asher lish'lomo': cirrussearch-too-busy-error
+- salamone-rossi-first-printed-hebrew-polyphonic-songs: search 'Vincenzo I Gonzaga Duke of Mantua': cirrussearch-too-busy-error
+- salamone-rossi-first-printed-hebrew-polyphonic-songs: search 'Palazzo Ducale Mantua': cirrussearch-too-busy-error
+- salamone-rossi-first-printed-hebrew-polyphonic-songs: search 'Samuel Naumbourg cantor': cirrussearch-too-busy-error
+- ran-poliakine-nanox-arc-digital-x-ray: picture File:Arquitectura MHP.jpg: HTTP 429
+- ran-poliakine-nanox-arc-digital-x-ray: picture File:Alpha.png: HTTP 429
+- idf-medical-delegation-equatorial-guinea-2021: picture File:Placa del Centro Cultural Hispano-Guineano.jpg: HTTP 429

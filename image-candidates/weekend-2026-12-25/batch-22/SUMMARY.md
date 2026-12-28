@@ -1,6 +1,6 @@
-# Weekend batch 22, run of 2026-12-28 12:36
+# Weekend batch 22, run of 2026-12-28 13:15
 
-Pages: 20 of 55. Images: 570. Pages this run: 20 in 44.6 minutes. Failures this run: 55.
+Pages: 30 of 55. Images: 709. Pages this run: 30 in 83.6 minutes. Failures this run: 111.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,27 +24,37 @@ Pages: 20 of 55. Images: 570. Pages this run: 20 in 44.6 minutes. Failures this 
 | ecoppia-waterless-solar-panel-cleaning-robots | 23 | 23 | 436 |
 | avraham-tamir-tal-ya-dew-trays | 32 | 32 | 449 |
 | hisense-babysense-infant-breathing-monitor | 18 | 18 | 429 |
+| george-lerner-invented-mr-potato-head | 1 | 0 | 662 |
+| woundclot-hemostatic-gauze | 1 | 1 | 1229 |
+| icecure-prosense-breast-cancer-cryoablation | 12 | 12 | 1542 |
+| gamida-cell-omisirge-cord-blood-therapy | 11 | 11 | 1425 |
+| rapid-medical-tigertriever-adjustable-stent-retriever | 24 | 24 | 1429 |
+| ezra-jack-keats-the-snowy-day | 14 | 14 | 1235 |
+| judah-ibn-tibbon-hebrew-translator | 4 | 4 | 979 |
+| israaid-refugee-boats-lesbos | 7 | 7 | 1287 |
+| ernestine-rose-married-womens-property-petition | 32 | 32 | 2515 |
+| breezometer-street-level-air-quality | 33 | 32 | 2775 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2533 | 201 | 9350 | 0 |  |
-| Commons search | 583 | 474 | 23023 | 0 |  |
-| Wikimedia pictures | 8085 | 244 | 15384 | 3 |  |
+| Wikimedia API | 2593 | 201 | 9350 | 0 |  |
+| Commons search | 620 | 505 | 24903 | 0 |  |
+| Wikimedia pictures | 8354 | 279 | 16914 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 302 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 303 | 0 | 0 | 1 |  |
-| NASA | 302 | 0 | 0 | 0 |  |
-| Wellcome Collection | 302 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 312 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 313 | 0 | 0 | 1 |  |
+| NASA | 312 | 0 | 0 | 0 |  |
+| Wellcome Collection | 312 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 4 | 0 | 0 | 0 |  |
-| NASA pictures | 60 | 0 | 0 | 0 |  |
+| NASA pictures | 62 | 0 | 0 | 0 |  |
 | Wellcome pictures | 27 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -104,3 +114,59 @@ Pages: 20 of 55. Images: 570. Pages this run: 20 in 44.6 minutes. Failures this 
 - hisense-babysense-infant-breathing-monitor: search 'baby breathing monitor': cirrussearch-too-busy-error
 - hisense-babysense-infant-breathing-monitor: search 'apnea monitor': cirrussearch-too-busy-error
 - hisense-babysense-infant-breathing-monitor: search 'infant movement monitor': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'Tigertriever': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'mechanical thrombectomy': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'stent retriever clot': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'cerebral angiography thrombectomy': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'WoundClot': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'hemostatic gauze': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'bleeding control gauze': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'cellulose gauze': cirrussearch-too-busy-error
+- ran-poliakine-nanox-arc-digital-x-ray: search 'Nanox ARC': cirrussearch-too-busy-error
+- ran-poliakine-nanox-arc-digital-x-ray: search 'Ran Poliakine': cirrussearch-too-busy-error
+- ernestine-rose-married-womens-property-petition: search 'Ernestine Rose': cirrussearch-too-busy-error
+- ernestine-rose-married-womens-property-petition: search 'Ernestine L. Rose suffragist portrait': cirrussearch-too-busy-error
+- ernestine-rose-married-womens-property-petition: search 'Ernestine Rose grave Highgate Cemetery': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'breast cryoablation': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'cryosurgery probe': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'Caesarea Business Park': cirrussearch-too-busy-error
+- breezometer-street-level-air-quality: search 'Haifa bay pollution': cirrussearch-too-busy-error
+- breezometer-street-level-air-quality: search 'smog city': cirrussearch-too-busy-error
+- idf-medical-delegation-equatorial-guinea-2021: search 'Bata Equatorial Guinea': cirrussearch-too-busy-error
+- idf-medical-delegation-equatorial-guinea-2021: search 'IDF medical delegation Equatorial Guinea': cirrussearch-too-busy-error
+- idf-medical-delegation-equatorial-guinea-2021: search 'IDF Equatorial Guinea 2021': cirrussearch-too-busy-error
+- idf-medical-delegation-equatorial-guinea-2021: search 'Bata hospital': cirrussearch-too-busy-error
+- idf-medical-delegation-equatorial-guinea-2021: search 'Bata Guinea Ecuatorial': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Mr. Potato Head funny face kit': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Hasbro headquarters Pawtucket Rhode Island': cirrussearch-too-busy-error
+- george-lerner-invented-mr-potato-head: search 'Mr. Potato Head statue Rhode Island': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Ezra Jack Keats': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Ezra Jack Keats statue Prospect Park Peter and Willie': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'Imagination Playground Prospect Park': cirrussearch-too-busy-error
+- ezra-jack-keats-the-snowy-day: search 'The Snowy Day Keats': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: picture File:5 6 2008 9.489077E-02 38 6 12 PROTOCOL 800 1 nof.jpg: HTTP 429
+- georges-loinger-smuggled-children-to-switzerland: search 'Georges Loinger': cirrussearch-too-busy-error
+- georges-loinger-smuggled-children-to-switzerland: search 'Annemasse gare': cirrussearch-too-busy-error
+- georges-loinger-smuggled-children-to-switzerland: search 'Annemasse mairie': cirrussearch-too-busy-error
+- georges-loinger-smuggled-children-to-switzerland: search 'Château de la Guette': cirrussearch-too-busy-error
+- hugo-meisl-mitropa-cup: search 'Hugo Meisl': cirrussearch-too-busy-error
+- hugo-meisl-mitropa-cup: search 'Sparta Prague 1927 football team': cirrussearch-too-busy-error
+- hugo-meisl-mitropa-cup: search 'Hugo Meisl grave Zentralfriedhof': cirrussearch-too-busy-error
+- israaid-refugee-boats-lesbos: search 'Refugees arriving Lesbos rubber boat Skala Sikamineas': cirrussearch-too-busy-error
+- israaid-refugee-boats-lesbos: search 'Refugee life jackets Lesbos': cirrussearch-too-busy-error
+- israaid-refugee-boats-lesbos: search 'Volunteers helping refugees Lesbos October 2015': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Yehuda ibn Tibon statue Granada': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Judah ibn Tibbon': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Granada statue Ibn Tibbon': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Lunel Hérault old town': cirrussearch-too-busy-error
+- judah-ibn-tibbon-hebrew-translator: search 'Sefer ha-Kuzari printed edition': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search 'Collapse of State Audit Office building Bangkok 2025': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search '2025 Myanmar earthquake Bangkok building collapse': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search 'State Audit Office building Bangkok rubble rescue': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search 'Israeli rescue team Bangkok 2025': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search 'IDF Home Front Command National Rescue Unit': cirrussearch-too-busy-error
+- israeli-team-maps-bangkok-tower-ruins: search 'Chadchart Sittipunt collapsed building 2025': cirrussearch-too-busy-error
+- israel-prefab-homes-van-earthquake-turkey: search '2011 Van earthquake': cirrussearch-too-busy-error
+- israel-prefab-homes-van-earthquake-turkey: search 'Erciş earthquake 2011': cirrussearch-too-busy-error
+- israel-prefab-homes-van-earthquake-turkey: search 'Van earthquake tents container city': cirrussearch-too-busy-error
+- israel-prefab-homes-van-earthquake-turkey: search 'El Al Boeing 747 cargo': cirrussearch-too-busy-error

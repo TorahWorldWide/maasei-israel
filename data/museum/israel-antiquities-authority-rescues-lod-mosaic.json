@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מה התגלה",
@@ -161,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -269,7 +273,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9",
+    "m16",
+    "m19"
+   ]
   },
   {
    "id": "s4",
@@ -329,7 +338,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -383,7 +395,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -471,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -565,7 +584,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m14",
+    "m15",
+    "m21"
+   ]
   },
   {
    "id": "s8",
@@ -620,7 +645,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -701,7 +729,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1751,7 +1782,398 @@
    "date": "2022-06-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Archeologists.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Archeologists.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Milner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1996",
+   "width": 3072,
+   "height": 2048,
+   "caption": "ארכיאולוגים מטפלים בפסיפס שהתגלה בסלילת כביש בלוד, 16 ביוני 1996"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Lod%20Mosaic%2C%20Israel%20Antiquities%20Authority.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Lod_Mosaic,_Israel_Antiquities_Authority.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 350,
+   "height": 640,
+   "caption": "פסיפס לוד, רשות העתיקות"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod-Mosaic-798.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod-Mosaic-798.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-01-06",
+   "width": 3236,
+   "height": 5376,
+   "caption": "חיות בפסיפס במרכז פסיפס לוד, 2023"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod-Mosaic-891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod-Mosaic-891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-01-06",
+   "width": 5472,
+   "height": 2959,
+   "caption": "בניין מרכז פסיפס לוד, 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/02XX%20Lod%20Mosaik%20Detail%20L%C3%B6win%20und%20S%C3%A4belantilope%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:02XX_Lod_Mosaik_Detail_L%C3%B6win_und_S%C3%A4belantilope_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anagoria",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-26",
+   "width": 4277,
+   "height": 3834,
+   "caption": "לביאה וראם בפסיפס מלוד, תערוכה במוזיאון הישן בברלין, 2014"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/02XX%20Lod%20Mosaic%20Detail%20hare%20and%20dog%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:02XX_Lod_Mosaic_Detail_hare_and_dog_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anagoria",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-26",
+   "width": 4752,
+   "height": 3168,
+   "caption": "ארנבת אוכלת ענבים וכלב ציד בפסיפס מלוד, תערוכה בברלין, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "פסיפס לוד, 11 ביולי 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "דגים בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%285%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(5).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "דגים וספינות בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(7).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "ציפורים בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-289.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-289.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 3460,
+   "height": 3395,
+   "caption": "טביעת רגל משכבה שמתחת לפסיפס לוד, המוזיאון הימי בחיפה, 2018"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-285.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-285.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 4639,
+   "height": 2076,
+   "caption": "שלט במוזיאון הימי בחיפה על ציור ההכנה שמתחת לפסיפס לוד, 2018"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-287.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-287.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 3783,
+   "height": 3477,
+   "caption": "קטע עם שרידי צבע בתצוגת פסיפס לוד, המוזיאון הימי בחיפה, 2018"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic%20340.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic_340.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "McKaby",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-21",
+   "width": 4608,
+   "height": 3456,
+   "caption": "ספינות ודגים בפסיפס לוד, המוזיאון הימי הלאומי בחיפה, 2019"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic%20341.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic_341.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "McKaby",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-21",
+   "width": 4608,
+   "height": 3456,
+   "caption": "יצורי ים בפסיפס לוד, המוזיאון הימי הלאומי בחיפה, 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-281.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-281.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 4832,
+   "height": 2294,
+   "caption": "שברי ציורי קיר בתצוגת פסיפס לוד, המוזיאון הימי בחיפה, 2018"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "חיית טרף וחיה בעלת קרניים בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "דגם שזור וחיות בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%286%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(6).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "כלי בעל ידיות בפסיפס בלוד, יולי 2009"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-280.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-280.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 2365,
+   "height": 5472,
+   "caption": "צילום גדול של פסיפס לוד במוזיאון הימי הלאומי בחיפה, 2018"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-284.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-284.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 5379,
+   "height": 2557,
+   "caption": "תצוגת פסיפס לוד במוזיאון הימי הלאומי בחיפה, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

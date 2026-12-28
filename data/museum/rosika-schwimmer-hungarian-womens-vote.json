@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -320,7 +322,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -434,7 +440,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -698,7 +708,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1704,6 +1719,224 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosika%20Schwimmer%2C%201914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosika_Schwimmer,_1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing (George Harris, 1872-1964 and Martha Ewing Newcome, 1870-1959)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1914",
+   "width": 1224,
+   "height": 1632,
+   "caption": "רוזיקה שווימר, סופרג'יסטית ופציפיסטית הונגרייה, 1914"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Presidential%20table%20during%20the%20Seventh%20congress%20of%20the%20International%20Woman%20Suffrage%20Alliance%20IWSA%20in%20Budapest%201913.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Presidential_table_during_the_Seventh_congress_of_the_International_Woman_Suffrage_Alliance_IWSA_in_Budapest_1913.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913-06-26",
+   "width": 1130,
+   "height": 657,
+   "caption": "שולחן הנשיאות בקונגרס העולמי לזכות הבחירה לנשים, בודפשט, יוני 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilma%20Gl%C3%BCcklich%201872-1927.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vilma_Gl%C3%BCcklich_1872-1927.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912-01-02",
+   "width": 390,
+   "height": 549,
+   "caption": "וילמה גליקליך מחזיקה את כתב העת של איגוד הפמיניסטיות, 1912"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosika%20Schwimmer%2C%20seated%20on%20bench.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosika_Schwimmer,_seated_on_bench.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lackner, Vienna.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 2487,
+   "height": 3594,
+   "caption": "רוזיקה שווימר על ספסל, תצלום של הסטודיו לקנר בווינה"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/6.-Margy-Coit-with-suffragettes-290x455.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:6.-Margy-Coit-with-suffragettes-290x455.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913-01-02",
+   "width": 290,
+   "height": 455,
+   "caption": "מרגי קויט עם צירות נוספות של קונגרס זכות הבחירה בבודפשט, 1913"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosika%20Schwimmer%20LCCN2014697287.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosika_Schwimmer_LCCN2014697287.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1910",
+   "width": 4159,
+   "height": 5723,
+   "caption": "רוזיקה שווימר יושבת בכיסא, חובשת כובע רחב שוליים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SCHWIMMER%2C%20MME.%20ROSIKA.%20PACIFIST%2C%20FROM%20HUNGARY%20LCCN2016865764.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SCHWIMMER,_MME._ROSIKA._PACIFIST,_FROM_HUNGARY_LCCN2016865764.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1914",
+   "width": 7684,
+   "height": 10243,
+   "caption": "רוזיקה שווימר, פציפיסטית מהונגריה, 1914"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosika%20Schwimmer%2C%201927.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosika_Schwimmer,_1927.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York World-Telegram & Sun Newspaper Photograph Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1927-07-07",
+   "width": 454,
+   "height": 619,
+   "caption": "רוזיקה שווימר, פציפיסטית ופמיניסטית הונגרייה, 1927"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/International%20Congress%20of%20Women1915%20%2822785141285%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:International_Congress_of_Women1915_(22785141285).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Flickr Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1915",
+   "width": 4961,
+   "height": 3167,
+   "caption": "קונגרס הנשים הבינלאומי, 1915; רוזיקה שווימר רביעית משמאל"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwimmer%2C%20Ford.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schwimmer,_Ford.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underwood & Underwood (Elmer Underwood, 1859-1947 and Bert Elias Underwood, 1862-1943)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915-12-05",
+   "width": 517,
+   "height": 385,
+   "caption": "רוזיקה שווימר, הנרי פורד ולואיס לוכנר על ספינת השלום, דצמבר 1915"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vredescongressen%2C%20SFA022805044.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vredescongressen,_SFA022805044.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915",
+   "width": 3543,
+   "height": 2627,
+   "caption": "קונגרס הנשים הבינלאומי למען השלום בהאג, 1915"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Vilma%20Gl%C3%BCcklich%2C%20Pension%20Raoul%20Wallenberg%2C%202024%20Budapest.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Vilma_Gl%C3%BCcklich,_Pension_Raoul_Wallenberg,_2024_Budapest.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 1664,
+   "height": 1008,
+   "caption": "לוח זיכרון מזכוכית לווילמה גליקליך בבודפשט, ינואר 2024"
   }
  ],
  "check": {

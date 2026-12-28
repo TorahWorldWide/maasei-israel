@@ -171,7 +171,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3"
    ]
   },
   {
@@ -228,7 +229,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -290,7 +293,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -587,7 +592,22 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -1721,6 +1741,328 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shulov1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shulov1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shlomit Shulov-Barkan",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-05-26",
+   "width": 420,
+   "height": 600,
+   "caption": "אהרן שולוב"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Biblical%20Zoo%201940s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Biblical_Zoo_1940s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Shlezinger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 1199,
+   "height": 668,
+   "caption": "גן החיות התנ\"כי בירושלים בשנות הארבעים, כנראה בשכונת שמואל הנביא"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shulov2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shulov2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shlomit Shulov-Barkan",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-05-26",
+   "width": 507,
+   "height": 598,
+   "caption": "אהרן שולוב ואשתו יוכבד עם נחש גדול על כתפיו"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20Nubian%20ibex.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_Nubian_ibex.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "יעלים נוביים בגן החיות התנ\"כי בירושלים, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dama%20mesopotamica%20Jerusalem%20Biblical%20Zoo041.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dama_mesopotamica_Jerusalem_Biblical_Zoo041.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "user:matanya",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-02-04",
+   "width": 2832,
+   "height": 2128,
+   "caption": "יחמורים פרסיים בגן החיות התנ\"כי בירושלים, 2006"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20lake.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_lake.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "האגם המלאכותי בגן החיות התנ\"כי בירושלים, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20Elephant%20and%20Baby.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asian_Elephant_and_Baby.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "SuperJew",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-01-28",
+   "width": 1600,
+   "height": 1200,
+   "caption": "הפילה תמר והגור גבי בן 13 חודשים, גן החיות התנ\"כי בירושלים, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Addax-Jerusalem-Biblical-Zoo-IZE-481b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Addax-Jerusalem-Biblical-Zoo-IZE-481b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MathKnight and Dr. Zachi Evenor",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-06",
+   "width": 1893,
+   "height": 1505,
+   "caption": "אדקס בגן החיות התנ\"כי בירושלים, 2017"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20Arabian%20oryx.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_Arabian_oryx.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "ראמי סהרה בגן החיות התנ\"כי בירושלים, 2010"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20snake%20exhibit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_snake_exhibit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-10-21",
+   "width": 2592,
+   "height": 1944,
+   "caption": "ילדים מביטים בתצוגת נחשים בגן החיות התנ\"כי בירושלים, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20petting.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_petting.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "ילד בפינת הליטוף של גן החיות התנ\"כי בירושלים, 2010"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/African%20Yard%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:African_Yard_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "מוטיאל",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-21",
+   "width": 2816,
+   "height": 2112,
+   "caption": "החצר האפריקאית בגן החיות התנ\"כי בירושלים, 2016"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20Sculpture%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_Sculpture_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-21",
+   "width": 3648,
+   "height": 2736,
+   "caption": "פסלי חיות של ניקי דה סן פאל בפארק הפסלים של גן החיות התנ\"כי, 2012"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20flamingos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_flamingos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-21",
+   "width": 2592,
+   "height": 1944,
+   "caption": "פלמינגו בגן החיות התנ\"כי בירושלים, 2010"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asian-Elephant-Jerusalem-Jerusalem-Biblical-Zoo-IZE-286.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Asian-Elephant-Jerusalem-Jerusalem-Biblical-Zoo-IZE-286.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MathKnight and Dr. Zachi Evenor",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-09-06",
+   "width": 6020,
+   "height": 4020,
+   "caption": "מתחם הפילים האסייתיים בגן החיות התנ\"כי בירושלים, 2017"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20spider%20monkey.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_spider_monkey.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 2736,
+   "height": 3648,
+   "caption": "קוף עכביש על חבל מעל האגם המלאכותי בגן החיות התנ\"כי, 2010"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Zoo%20train.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Zoo_train.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yoninah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-07",
+   "width": 3648,
+   "height": 2736,
+   "caption": "רכבת המבקרים בגן החיות התנ\"כי בירושלים, 2010"
   }
  ],
  "check": {

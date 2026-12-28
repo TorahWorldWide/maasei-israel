@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -286,7 +288,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -349,7 +353,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -411,7 +417,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -468,7 +476,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -518,7 +529,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -572,7 +586,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -648,7 +666,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -735,7 +756,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1677,7 +1703,285 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballet%20Goes%20To%20the%20Factory-%20Dance%20and%20Entertainment%20Organised%20by%20the%20Council%20For%20the%20Encouragement%20of%20Music%20and%20the%20Arts%2C%20England%2C%201943%20D14039.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ballet_Goes_To_the_Factory-_Dance_and_Entertainment_Organised_by_the_Council_For_the_Encouragement_of_Music_and_the_Arts,_England,_1943_D14039.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ministry of Information Photo Division Photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1943",
+   "width": 800,
+   "height": 532,
+   "caption": "Marie Rambert (left) directs her company in rehearsal at a factory hostel, England, 1943"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballet%20Goes%20To%20the%20Factory-%20Dance%20and%20Entertainment%20Organised%20by%20the%20Council%20For%20the%20Encouragement%20of%20Music%20and%20the%20Arts%2C%20England%2C%201943%20D14038.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ballet_Goes_To_the_Factory-_Dance_and_Entertainment_Organised_by_the_Council_For_the_Encouragement_of_Music_and_the_Arts,_England,_1943_D14038.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ministry of Information Photo Division Photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1943",
+   "width": 765,
+   "height": 800,
+   "caption": "Marie Rambert (centre) demonstrates a new step to dancer Sally Gilmour, England, 1943"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RiteofSpringDancers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RiteofSpringDancers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1913",
+   "width": 1482,
+   "height": 929,
+   "caption": "Marie Rambert (second from left) with dancers of the original Rite of Spring, 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Rambert%20%281959%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marie_Rambert_(1959).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1959",
+   "width": 1004,
+   "height": 1200,
+   "caption": "Marie Rambert in a photo from Theatre Arts magazine, July 1959"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Ballet%20Rambert%20Visiting%20An%20Aircraft%20Factory%20in%20Britain%20TR969.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Ballet_Rambert_Visiting_An_Aircraft_Factory_in_Britain_TR969.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ministry of Information official photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 800,
+   "height": 556,
+   "caption": "Ballet Rambert performs Peter and the Wolf for aircraft factory workers in wartime Britain"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercury%20Theatre%20-%20Ladbroke%20Road%20Notting%20Hill%20Gate%20London%20W11%203BY.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mercury_Theatre_-_Ladbroke_Road_Notting_Hill_Gate_London_W11_3BY.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-24",
+   "width": 2000,
+   "height": 1500,
+   "caption": "The site of the Mercury Theatre, Ladbroke Road, Notting Hill Gate, London, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballet%20Rambert%20blue%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ballet_Rambert_blue_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-24",
+   "width": 1500,
+   "height": 2000,
+   "caption": "Blue plaque at the former home of the Ballet Club and Ballet Rambert, Notting Hill Gate"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SaraLuzita%201948.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SaraLuzita_1948.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://catalogue.nla.gov.au/Record/3426837?lookfor=Sara%20Luzita%20{pi:nla.pic*}&offset=3&max=11",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1948-01-15",
+   "width": 425,
+   "height": 573,
+   "caption": "Sara Luzita in a gala performance with Ballet Rambert, Melbourne, 15 January 1948"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Ashton%20at%20the%20Metropolitan%20Opera%20House%20%281960s%29%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_Ashton_at_the_Metropolitan_Opera_House_(1960s)_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PBS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s7"
+   ],
+   "width": 619,
+   "height": 812,
+   "caption": "Frederick Ashton at the Metropolitan Opera House, 1960s"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Fred.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Fred.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Theindel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-16",
+   "width": 975,
+   "height": 1605,
+   "caption": "A painted portrait of Sir Frederick Ashton"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20lyric%20hammersmith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_lyric_hammersmith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tarquin Binary",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2005",
+   "width": 640,
+   "height": 480,
+   "caption": "The Lyric Theatre in Hammersmith, London, in recent times"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rambert%20by%20Zydower%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rambert_by_Zydower_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "14GTR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-24",
+   "width": 3252,
+   "height": 3142,
+   "caption": "Bronze bust of Marie Rambert by Astrid Zydower, 1970, National Portrait Gallery, London"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rambert%20by%20Zydower%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rambert_by_Zydower_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "14GTR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-24",
+   "width": 2649,
+   "height": 2962,
+   "caption": "The bronze bust of Marie Rambert at the National Portrait Gallery, London, side view"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DAME%20MARIE%20RAMBERT%20-%2019%20Campden%20Hill%20Gardens%20Holland%20Park%20London%20W8%207AX.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DAME_MARIE_RAMBERT_-_19_Campden_Hill_Gardens_Holland_Park_London_W8_7AX.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-27",
+   "width": 1500,
+   "height": 2000,
+   "caption": "The house where Marie Rambert lived, 19 Campden Hill Gardens, London, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Rambert%2019%20Campden%20Hill%20Gardens%20blue%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marie_Rambert_19_Campden_Hill_Gardens_blue_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edwardx",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-05",
+   "width": 1040,
+   "height": 980,
+   "caption": "Blue plaque to Marie Rambert, founder of Ballet Rambert, at her London home"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

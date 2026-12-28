@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -150,7 +152,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -291,7 +297,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -420,7 +431,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -513,7 +526,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -713,7 +728,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1722,7 +1741,229 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EL%20Sukenik%201951.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EL_Sukenik_1951.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Archaeology, the Hebrew University, Jerusalem",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1951",
+   "width": 3056,
+   "height": 2224,
+   "caption": "אליעזר סוקניק עם אחת ממגילות ים המלח, 1951"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20War%20Scroll%20-%20Dead%20Sea%20Scroll.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_War_Scroll_-_Dead_Sea_Scroll.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matson Photo Service - American Colony Jerusalem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-21",
+   "width": 640,
+   "height": 456,
+   "caption": "מגילת המלחמה בתצלום של אריק מטסון"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E%20L%20Sukenik%201951.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E_L_Sukenik_1951.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Eldan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1951-07-30",
+   "width": 2040,
+   "height": 3030,
+   "caption": "הארכאולוג פרופסור אליעזר סוקניק מהאוניברסיטה העברית, יולי 1951"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%97%D7%95%D7%A9%D7%A4%D7%99%20%D7%A8%D7%99%D7%A6%D7%A4%D7%AA%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%A9%D7%9C%D7%98-%D7%90%D7%A1%D7%95%D7%A8%20%D7%9C%D7%94%D7%9B%D7%A0%D7%A1%20%D7%9C%D7%AA%D7%95%D7%9A%20%D7%AA%D7%A2%D7%9C%D7%AA%20%D7%94%D7%97%D7%A4%D7%99%D7%A8%D7%95%D7%AA%20%D7%9C%D7%A6%D7%9C%D7%9D%20%D7%A6%D7%9C%D7%95%D7%9E%D7%99%D7%9D%20%D7%90%D7%95%20btm7438.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%95%D7%A9%D7%A4%D7%99_%D7%A8%D7%99%D7%A6%D7%A4%D7%AA_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%A9%D7%9C%D7%98-%D7%90%D7%A1%D7%95%D7%A8_%D7%9C%D7%94%D7%9B%D7%A0%D7%A1_%D7%9C%D7%AA%D7%95%D7%9A_%D7%AA%D7%A2%D7%9C%D7%AA_%D7%94%D7%97%D7%A4%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%A6%D7%9C%D7%9D_%D7%A6%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%90%D7%95_btm7438.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 694,
+   "height": 453,
+   "caption": "חושפי רצפת בית הכנסת בבית אלפא, סוקניק עומד שני מימין"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%92%D7%99%D7%9C%D7%95%D7%99%20%D7%A8%D7%99%D7%A6%D7%A4%D7%AA%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%91%D7%91%D7%99%D7%AA%20%D7%90%D7%9C%D7%A4%D7%90%20%D7%A4%D7%A8%D7%95%D7%A4%20%D7%9C%D7%99%D7%A4%D7%90%20%D7%A1%D7%95%D7%A7%D7%A0%D7%99%D7%A7%20%D7%9E%D7%A1%D7%91%D7%99%D7%A8%20%D7%9C%D7%A7%D7%94%D7%9C%20%D7%90%D7%AA%20%D7%97%D7%A9%D7%99%D7%91%D7%95%D7%AA%20btm7439.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%92%D7%99%D7%9C%D7%95%D7%99_%D7%A8%D7%99%D7%A6%D7%A4%D7%AA_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%91%D7%91%D7%99%D7%AA_%D7%90%D7%9C%D7%A4%D7%90_%D7%A4%D7%A8%D7%95%D7%A4_%D7%9C%D7%99%D7%A4%D7%90_%D7%A1%D7%95%D7%A7%D7%A0%D7%99%D7%A7_%D7%9E%D7%A1%D7%91%D7%99%D7%A8_%D7%9C%D7%A7%D7%94%D7%9C_%D7%90%D7%AA_%D7%97%D7%A9%D7%99%D7%91%D7%95%D7%AA_btm7439.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 696,
+   "height": 453,
+   "caption": "סוקניק מסביר לקהל את חשיבות גילוי רצפת בית הכנסת בבית אלפא"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%9E%D7%A0%D7%97%D7%9D%20%D7%90%D7%95%D7%A1%D7%99%D7%A9%D7%A7%D7%99%D7%9F%20%28%D7%A2%D7%95%D7%9E%D7%93%20%D7%91%D7%9E%D7%A8%D7%9B%D7%96%29%20%D7%91%D7%A2%D7%AA%20%D7%92%D7%99%D7%9C%D7%95%D7%99%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%A2%D7%AA%D7%99%D7%A7%20%D7%9E%D7%A9%D7%9E%D7%90%D7%9C-%20%D7%A4%D7%A8%D7%95%D7%A4%20btm7547.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%A7%D7%95%D7%A8_%D7%9E%D7%A0%D7%97%D7%9D_%D7%90%D7%95%D7%A1%D7%99%D7%A9%D7%A7%D7%99%D7%9F_(%D7%A2%D7%95%D7%9E%D7%93_%D7%91%D7%9E%D7%A8%D7%9B%D7%96)_%D7%91%D7%A2%D7%AA_%D7%92%D7%99%D7%9C%D7%95%D7%99_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%A2%D7%AA%D7%99%D7%A7_%D7%9E%D7%A9%D7%9E%D7%90%D7%9C-_%D7%A4%D7%A8%D7%95%D7%A4_btm7547.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ביתמונה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 632,
+   "height": 453,
+   "caption": "מנחם אוסישקין, במרכז, מבקר בעת גילוי בית הכנסת העתיק. משמאל: סוקניק"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20ELIEZER%20SUKENIK%20%28R%29%20AND%20PROF.%20AVIGAD%20TAKING%20MEASUREMENT%20ON%20A%20SKETCH%20OF%20A%20MUSAIC%20AT%20THE%20HEBREW%20UNIVERSITY%20IN%20JERUSALEM.%20%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%9D%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%A2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._ELIEZER_SUKENIK_(R)_AND_PROF._AVIGAD_TAKING_MEASUREMENT_ON_A_SKETCH_OF_A_MUSAIC_AT_THE_HEBREW_UNIVERSITY_IN_JERUSALEM._%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%9D_%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%90%D7%9C%D7%99%D7%A2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1935-12-01",
+   "width": 2994,
+   "height": 1900,
+   "caption": "סוקניק (מימין) ואביגד מודדים שרטוט של פסיפס, האוניברסיטה העברית, 1935"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20ELIEZER%20SUKENIK%20WITH%20MR.%20FINKEL%2C%20AN%20AMERICAN%20DONOR%2C%20AT%20THE%20HEBREW%20UNIVERSITY%20CAMPUS%20IN%20JERUSALEM.%20%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8%20%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8%20%D7%A1%D7%95%D7%A7%D7%A0%D7%99%D7%A7%20%28%D7%9E%D7%99%D7%9E%D7%99%D7%9F%29%2C%20%D7%9E%D7%A9%D7%95%D7%97.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._ELIEZER_SUKENIK_WITH_MR._FINKEL,_AN_AMERICAN_DONOR,_AT_THE_HEBREW_UNIVERSITY_CAMPUS_IN_JERUSALEM._%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92_%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%A1%D7%95%D7%A7%D7%A0%D7%99%D7%A7_(%D7%9E%D7%99%D7%9E%D7%99%D7%9F),_%D7%9E%D7%A9%D7%95%D7%97.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1937-10-28",
+   "width": 2048,
+   "height": 3072,
+   "caption": "סוקניק עם התורם האמריקאי פינקל בקמפוס האוניברסיטה העברית, 1937"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20ARCHAEOLOGIST%20PROF.%20ELIEZER%20SUKENIK%20WITH%20THE%20SWEDISH%20CROWN%20PRINCE%20GUSTAV%20ADOLF%20%26%20THE%20SWEDISH%20CONSUL%20AT%20%22NAPOLEON%20HILL%22%20IN%20RAMAT%20GAN.%20%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92%20%D7%A4%D7%A8D67-032.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_ARCHAEOLOGIST_PROF._ELIEZER_SUKENIK_WITH_THE_SWEDISH_CROWN_PRINCE_GUSTAV_ADOLF_%26_THE_SWEDISH_CONSUL_AT_%22NAPOLEON_HILL%22_IN_RAMAT_GAN._%D7%94%D7%90%D7%A8%D7%9B%D7%99%D7%90%D7%95%D7%9C%D7%95%D7%92_%D7%A4%D7%A8D67-032.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1934",
+   "width": 3072,
+   "height": 1605,
+   "caption": "סוקניק עם יורש העצר השוודי גוסטב אדולף והקונסול השוודי, רמת גן, 1934"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20110225%20Israel%200412%20Jerusalem%20%285539903749%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20110225_Israel_0412_Jerusalem_(5539903749).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dan Lundberg",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-02-25",
+   "width": 3309,
+   "height": 2046,
+   "caption": "גג היכל הספר במוזיאון ישראל, שבו שמורות מגילות ים המלח, 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rouleau%20d%27Isa%C3%AFe.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rouleau_d%27Isa%C3%AFe.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olevy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-03-03",
+   "width": 2000,
+   "height": 3008,
+   "caption": "העתק של מגילת ישעיהו המוצג בהיכל הספר, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2014-06%20Israel%20-%20Jerusalem%20014%20%2814754955658%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2014-06_Israel_-_Jerusalem_014_(14754955658).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edmund Gall",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-06-14",
+   "width": 2698,
+   "height": 4047,
+   "caption": "הכניסה להיכל הספר בירושלים, 2014"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

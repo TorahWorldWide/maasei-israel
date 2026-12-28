@@ -144,7 +144,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m7"
    ]
   },
   {
@@ -196,7 +197,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -271,7 +279,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -457,7 +467,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -586,7 +604,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1700,6 +1720,304 @@
     "s1"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit-detention-camp-22515-vehicles.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit-detention-camp-22515-vehicles.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-01-19",
+   "width": 4160,
+   "height": 2336,
+   "caption": "Watchtower, gate and barbed wire at the former British detention camp near Atlit, 2017"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20barracks.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_barracks.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Almog",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2007-10-14",
+   "width": 2016,
+   "height": 1512,
+   "caption": "The prisoners' barracks at the former Atlit detainee camp, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20camp%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_camp_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1945",
+   "width": 2508,
+   "height": 2508,
+   "caption": "Children who survived the Holocaust alight from a train at Atlit camp, July 15, 1945"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1946",
+   "width": 750,
+   "height": 484,
+   "caption": "Atlit camp, 1946"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20Detainee%20Camp%20Sign.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_Detainee_Camp_Sign.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BFF563",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-12-22",
+   "width": 4624,
+   "height": 3468,
+   "caption": "The sign at the entrance to the Atlit detention camp, 2022"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20Former%20Detainee%20Camp%20IMG%202428.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_Former_Detainee_Camp_IMG_2428.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-16",
+   "width": 3456,
+   "height": 2304,
+   "caption": "Gate, fence and huts at the former Atlit detainee camp, 2014"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit-detention-camp-33810.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit-detention-camp-33810.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-01-19",
+   "width": 3744,
+   "height": 2336,
+   "caption": "A model of the camp on display at the former detention camp near Atlit, 2017"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%A8%D7%A9%D7%99%20%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A8%D7%A9%D7%99_%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aviva2Zeevi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-17",
+   "width": 2448,
+   "height": 2448,
+   "caption": "Inscriptions and the tablets of the law carved in a board, former Atlit camp, 2014"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mms%20img-527097688.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mms_img-527097688.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shlomy.akons",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-21",
+   "width": 1024,
+   "height": 768,
+   "caption": "Inscriptions carved into wooden boards at the former Atlit camp, 2014"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20Former%20Detainee%20Camp%20IMG%202457.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_Former_Detainee_Camp_IMG_2457.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror_avi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-16",
+   "width": 3456,
+   "height": 2304,
+   "caption": "A plank wall with carved inscriptions at the former Atlit detainee camp, 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20detention%20camp%20meal-ration%20card%2C%20circa%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_detention_camp_meal-ration_card,_circa_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Government of the British Mandate for Palestine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1947",
+   "width": 1079,
+   "height": 1343,
+   "caption": "A meal-ration card from the Atlit detention camp, circa 1947"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit0198.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit0198.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ori~",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2011-09-06",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The ship Galina at the former Atlit detainee camp, 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%93%D7%92%D7%9D%20%D7%94%D7%90%D7%95%D7%98%D7%95%D7%91%D7%95%D7%A1%20%D7%9C%D7%94%D7%A2%D7%91%D7%A8%D7%AA%20%D7%94%D7%9E%D7%A2%D7%A4%D7%99%D7%9C%D7%99%D7%9D%20%D7%9C%D7%A2%D7%AA%D7%9C%D7%99%D7%AA.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%92%D7%9D_%D7%94%D7%90%D7%95%D7%98%D7%95%D7%91%D7%95%D7%A1_%D7%9C%D7%94%D7%A2%D7%91%D7%A8%D7%AA_%D7%94%D7%9E%D7%A2%D7%A4%D7%99%D7%9C%D7%99%D7%9D_%D7%9C%D7%A2%D7%AA%D7%9C%D7%99%D7%AA.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Limor Noah",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-10-17",
+   "width": 3872,
+   "height": 2592,
+   "caption": "A model of the bus that took immigrants to Atlit, seen through barbed wire, 2014"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlitmuseum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlitmuseum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "israluv",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2007",
+   "width": 768,
+   "height": 1024,
+   "caption": "A path between barbed-wire fences at the immigration museum in Atlit, 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AtlitCamp-BarbedWire.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AtlitCamp-BarbedWire.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Idont",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-02-08",
+   "width": 2508,
+   "height": 1933,
+   "caption": "Barbed wire at the Atlit camp, 2008"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlit%20broadcasting%20station%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atlit_broadcasting_station_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1947",
+   "width": 750,
+   "height": 468,
+   "caption": "Atlit from the air, 1947: the detention camp lies beyond the broadcasting station"
   }
  ],
  "check": {

@@ -180,7 +180,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -437,7 +440,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -658,7 +663,13 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m5",
+    "m6",
+    "m9",
+    "m10",
+    "m11",
+    "m13"
    ]
   },
   {
@@ -714,7 +725,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m15",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1703,6 +1720,269 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Papp%2C%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Papp,_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gotfryd, Bernard, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1982",
+   "width": 3616,
+   "height": 2801,
+   "caption": "ג'וזף פאפ, מרץ 1982"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/30%20years%20of%20progress%2C%201934-1964%20-%20Department%20of%20Parks%20-%20300th%20anniversary%20of%20the%20City%20of%20New%20York%20-%20New%20York%20World%27s%20Fair.%20%281964%29%20%2816477943028%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:30_years_of_progress,_1934-1964_-_Department_of_Parks_-_300th_anniversary_of_the_City_of_New_York_-_New_York_World%27s_Fair._(1964)_(16477943028).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "New York (N.Y.). Department of Parks.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1964",
+   "width": 2862,
+   "height": 2062,
+   "caption": "תיאטרון דלקורט בסנטרל פארק, מתוך ספר של מחלקת הפארקים של ניו יורק, 1964"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare%20in%20the%20Park%20July%202021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shakespeare_in_the_Park_July_2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rhododendrites",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-07-30",
+   "width": 3999,
+   "height": 2298,
+   "caption": "שייקספיר בפארק בתיאטרון דלקורט, יולי 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Awaiting%20Shakespeare%20CP%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Awaiting_Shakespeare_CP_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-07-02",
+   "width": 1596,
+   "height": 1396,
+   "caption": "ממתינים לכרטיסים להצגות שייקספיר בסנטרל פארק, יולי 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delacorte%20Theater%20stage%20The%20Winter%27s%20Tale-2%20July%2031%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Delacorte_Theater_stage_The_Winter%27s_Tale-2_July_31_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SnowFire",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-07-31",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הקהל לפני ההצגה אגדת חורף בתיאטרון דלקורט המחודש, 31 ביולי 2026"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taming%20of%20the%20Shrew%20Shakespeare%20in%20the%20Park%20New%20York%201978%20soft%20contrast.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Taming_of_the_Shrew_Shakespeare_in_the_Park_New_York_1978_soft_contrast.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Acabashi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1978",
+   "width": 6614,
+   "height": 4182,
+   "caption": "התפאורה של אילוף הסוררת, שייקספיר בפארק, תיאטרון דלקורט, 1978"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%20Gersten%20at%20the%20Delacorte%20%28credit%20Cora%20Cahan%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B_Gersten_at_the_Delacorte_(credit_Cora_Cahan).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cora Cahan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1968",
+   "width": 435,
+   "height": 640,
+   "caption": "ברנרד גרסטן, מפיק שותף בפסטיבל שייקספיר של ניו יורק, בתיאטרון דלקורט, 1968"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delacorte%20Theater%20stage%20viewed%20from%20aisle%20M-N.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Delacorte_Theater_stage_viewed_from_aisle_M-N.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This photo was taken by participant/team Lazy Bastards as part of the Commons:Wikis Take Manhattan project on October 4, 2008. This file is licensed under the C",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-10-04",
+   "width": 1536,
+   "height": 2048,
+   "caption": "הבמה והמושבים בתיאטרון דלקורט, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Papp%2040%20E9%20plaque%202025%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Papp_40_E9_plaque_2025_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025",
+   "width": 4000,
+   "height": 3000,
+   "caption": "לוחית זיכרון לג'וזף פאפ, 2025"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Public%20Theatre%20Astor%20Library%20Building%20from%20south.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Public_Theatre_Astor_Library_Building_from_south.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-03-16",
+   "width": 2038,
+   "height": 1691,
+   "caption": "בניין התיאטרון הציבורי, לשעבר ספריית אסטור, 2011"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Moses%20with%20Battery%20Bridge%20model.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Moses_with_Battery_Bridge_model.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.M. Stieglitz, World Telegram staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1939",
+   "width": 1971,
+   "height": 2067,
+   "caption": "רוברט מוזס עם דגם של גשר הבטרי, 1939"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Introduction%20of%20Shakespeare%20in%20the%20Park%20performance%20of%20Twelfth%20Night.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Introduction_of_Shakespeare_in_the_Park_performance_of_Twelfth_Night.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jennifer 8. Lee",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-08-26",
+   "width": 5472,
+   "height": 3648,
+   "caption": "דברי פתיחה לפני הלילה השנים עשר, שייקספיר בפארק, אוגוסט 2025"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lupita%20Nyong%27o%20and%20Sandra%20Oh%20in%202025%20Shakespeare%20in%20the%20Park%20performance%20of%20Twelfth%20Night%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lupita_Nyong%27o_and_Sandra_Oh_in_2025_Shakespeare_in_the_Park_performance_of_Twelfth_Night_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jennifer 8. Lee",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-08-26",
+   "width": 5472,
+   "height": 3648,
+   "caption": "לופיטה ניונגו וסנדרה או בהלילה השנים עשר, שייקספיר בפארק, 2025"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delacorte%20Theater%20stage%20The%20Winter%27s%20Tale-1%20July%2031%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Delacorte_Theater_stage_The_Winter%27s_Tale-1_July_31_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SnowFire",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-07-31",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הבמה לפני הצגת אגדת חורף בתיאטרון דלקורט המחודש, 31 ביולי 2026"
   }
  ],
  "check": {

@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -124,7 +126,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -186,7 +190,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m20",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s3",
@@ -228,7 +237,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m23"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +357,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -386,7 +402,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -457,7 +477,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -512,7 +534,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -583,7 +612,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -710,7 +742,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1644,7 +1678,426 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doris_Ulmann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 700,
+   "height": 914,
+   "caption": "Doris Ulmann beside her camera, self-portrait, around 1910"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulmann%2C%20Appalachian%20couple.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ulmann,_Appalachian_couple.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 756,
+   "height": 1000,
+   "caption": "An older Appalachian couple, photographed by Doris Ulmann"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann%20-%20Southern%20mountaineer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doris_Ulmann_-_Southern_mountaineer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 2376,
+   "height": 3192,
+   "caption": "A Southern mountaineer, photographed by Doris Ulmann around 1928"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20working%20at%20a%20pottery%20wheel%2C%20photograph%20by%20Doris%20Ulmann%20-%20LoC%203a36185u.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_working_at_a_pottery_wheel,_photograph_by_Doris_Ulmann_-_LoC_3a36185u.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1930",
+   "width": 1104,
+   "height": 1465,
+   "caption": "A man working at a pottery wheel, photographed by Doris Ulmann around 1930"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann%2C%20self-portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doris_Ulmann,_self-portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 317,
+   "height": 413,
+   "caption": "Doris Ulmann outdoors under a tree, self-portrait, around 1920"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anner%20Owenby%20with%20guitar%2C%20John%20Jacob%20Niles%20with%20dulcimer%20-%20DPLA%20-%204e2a9a11ad4548eee86ff3979b0e6615.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anner_Owenby_with_guitar,_John_Jacob_Niles_with_dulcimer_-_DPLA_-_4e2a9a11ad4548eee86ff3979b0e6615.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1920",
+   "width": 414,
+   "height": 580,
+   "caption": "Anner Owenby with guitar and John Jacob Niles with dulcimer, from the Doris Ulmann collection"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ainer%20Owenby%20with%20John%20Jacob%20Niles%20and%20dulcimer%20-%20DPLA%20-%20378834412557352b0023d45ef6de5258.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ainer_Owenby_with_John_Jacob_Niles_and_dulcimer_-_DPLA_-_378834412557352b0023d45ef6de5258.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1920",
+   "width": 420,
+   "height": 580,
+   "caption": "Owenby and John Jacob Niles with a dulcimer"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amburgey%20and%20John%20Jacob%20Niles%20with%20Appalachian%20dulcimers%20-%20DPLA%20-%20f247b1af94700043aa0849e5ca6d6b0d.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amburgey_and_John_Jacob_Niles_with_Appalachian_dulcimers_-_DPLA_-_f247b1af94700043aa0849e5ca6d6b0d.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 312,
+   "height": 413,
+   "caption": "Amburgey and John Jacob Niles with Appalachian dulcimers"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Jacob%20Niles-%20portrait%20-%20DPLA%20-%2046e47bc9bd42a8dd794bb4d5a66890b3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Jacob_Niles-_portrait_-_DPLA_-_46e47bc9bd42a8dd794bb4d5a66890b3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 312,
+   "height": 413,
+   "caption": "Portrait of John Jacob Niles"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann%20and%20Julia%20Peterkin%20c.1925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doris_Ulmann_and_Julia_Peterkin_c.1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1925",
+   "width": 383,
+   "height": 435,
+   "caption": "Doris Ulmann (left) with Julia Peterkin, around 1925"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boy%20in%20overalls%20and%20cap%203a36182u.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boy_in_overalls_and_cap_3a36182u.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1930",
+   "width": 1163,
+   "height": 1536,
+   "caption": "A boy in overalls and cap, photographed by Doris Ulmann around 1930"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulmann%20TwoMenAtWork%20MIA%2020002401.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ulmann_TwoMenAtWork_MIA_20002401.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1916",
+   "width": 2261,
+   "height": 3000,
+   "caption": "Two men at work, platinum print by Doris Ulmann, about 1916-1925"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%2C%20by%20Doris%20Ulmann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein,_by_Doris_Ulmann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1931",
+   "width": 870,
+   "height": 1154,
+   "caption": "Albert Einstein photographed by Doris Ulmann, 1931"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/-Old%20Man%20with%20Boy-%20MET%20DP106352.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:-Old_Man_with_Boy-_MET_DP106352.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1920",
+   "width": 2885,
+   "height": 3917,
+   "caption": "An old man with a boy, photographed by Doris Ulmann in the 1920s"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulmann%2C%20Foot%20washing.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ulmann,_Foot_washing.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 350,
+   "height": 456,
+   "caption": "Foot washing, photographed by Doris Ulmann"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/-Bell%20Ringer%20Outside%20a%20Church-%20MET%20DP106370.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:-Bell_Ringer_Outside_a_Church-_MET_DP106370.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1920",
+   "width": 2837,
+   "height": 3812,
+   "caption": "A bell ringer outside a church, photographed by Doris Ulmann in the 1920s"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris%20Ulmann%20photogravure%205t.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Doris_Ulmann_photogravure_5t.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1850",
+   "width": 512,
+   "height": 621,
+   "caption": "A grandmother and a small child, photographed by Doris Ulmann"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Negro%20child%20against%20stone%20wall%2C%20photograph%20by%20Doris%20Ulmann%20-%20LoC%203b08765u.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Negro_child_against_stone_wall,_photograph_by_Doris_Ulmann_-_LoC_3b08765u.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1930",
+   "width": 1175,
+   "height": 1536,
+   "caption": "A child against a stone wall, photographed by Doris Ulmann around 1930"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/-Prison%20Work%20Crew%20%28ca.%209%20Members%29%20Digging%20Trench%20and%201%20Guard-%20MET%20DP106371.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:-Prison_Work_Crew_(ca._9_Members)_Digging_Trench_and_1_Guard-_MET_DP106371.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1929",
+   "width": 3879,
+   "height": 2996,
+   "caption": "A prison work crew digging a trench beside a guard, by Doris Ulmann, 1929-30"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calvin%20Coolidge%20by%20Doris%20Ulmann%2C%20c.%201924%2C%20platinum%20print%2C%20from%20the%20National%20Portrait%20Gallery%20-%20NPG-NPG%2085%2090Coolidge-000001%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calvin_Coolidge_by_Doris_Ulmann,_c._1924,_platinum_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_85_90Coolidge-000001_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1924",
+   "width": 3888,
+   "height": 5146,
+   "caption": "Calvin Coolidge photographed by Doris Ulmann, around 1924"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic%20William%20Goudy%20by%20Doris%20Ulmann%2C%201919%2C%20platinum%20print%2C%20from%20the%20National%20Portrait%20Gallery%20-%20NPG-9300730C%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frederic_William_Goudy_by_Doris_Ulmann,_1919,_platinum_print,_from_the_National_Portrait_Gallery_-_NPG-9300730C_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1919",
+   "width": 6120,
+   "height": 8132,
+   "caption": "Frederic William Goudy photographed by Doris Ulmann, 1919"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf%20Meyer%20LCCN2010650136.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolf_Meyer_LCCN2010650136.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ulmann, Doris, -1934, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1922",
+   "width": 1078,
+   "height": 1536,
+   "caption": "Adolf Meyer photographed by Doris Ulmann, 1922"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulmann%2C%20Cityscape.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ulmann,_Cityscape.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doris Ulmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 1859,
+   "height": 2468,
+   "caption": "Cityscape seen through trees, photographed by Doris Ulmann, 1920"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

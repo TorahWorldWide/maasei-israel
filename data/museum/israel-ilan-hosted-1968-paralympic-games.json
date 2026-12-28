@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מתי",
@@ -183,7 +185,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -243,7 +247,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -323,7 +329,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -401,7 +410,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -487,7 +499,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m4",
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -622,7 +640,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -1642,7 +1663,251 @@
    "date": "2018-12-05"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xx1168%20-%20Tony%20South%20receives%201968%20gold%20medal%20-%203b%20-%20scan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xx1168_-_Tony_South_receives_1968_gold_medal_-_3b_-_scan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968",
+   "width": 2121,
+   "height": 1482,
+   "caption": "לודוויג גוטמן מעניק לטוני סאות' האוסטרלי מדליית זהב בקשתות, תל אביב 1968"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ora%20Goldstein%20paralympics%201968.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ora_Goldstein_paralympics_1968.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willy Goldstein",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "1968",
+   "width": 631,
+   "height": 436,
+   "caption": "אורה גולדשטיין מקבלת מדליית זהב במשחקים הפראלימפיים, תל אביב 1968"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20women%20wheelchair%20basketball%201968.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_women_wheelchair_basketball_1968.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1968",
+   "width": 850,
+   "height": 596,
+   "caption": "נבחרת הנשים של ישראל בכדורסל בכיסאות גלגלים, 1968"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xx1168%20-%20Jeff%20Simonds%20receives%20Paralympic%20silver%20medal%20Tel%20Aviv%20-%203b%20-%20scan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xx1168_-_Jeff_Simonds_receives_Paralympic_silver_medal_Tel_Aviv_-_3b_-_scan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968",
+   "width": 2362,
+   "height": 1612,
+   "caption": "ג'ף סימונדס האוסטרלי מקבל מדליית כסף ב־50 מטר חזה, תל אביב 1968"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Hadani%20collection%20%28990044346000205171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990044346000205171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1969",
+   "width": 3344,
+   "height": 2031,
+   "caption": "שחקני טניס שולחן בכיסאות גלגלים בהכנות למשחקים הפראלימפיים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xx1068%20-%20Jeff%20Simmonds%20on%20tarmac%20prior%20to%20departure%20to%20Tel%20Aviv%20-%203a%20-%20scan%20cleaned%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xx1068_-_Jeff_Simmonds_on_tarmac_prior_to_departure_to_Tel_Aviv_-_3a_-_scan_cleaned_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968",
+   "width": 629,
+   "height": 800,
+   "caption": "ג'ף סימונדס מנופף לפני הטיסה של נבחרת אוסטרליה לתל אביב, אוקטובר 1968"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xx1068%20-%20Jeff%20Simmonds%20carried%20onto%20the%20plane%20-%203a%20-%20scan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xx1068_-_Jeff_Simmonds_carried_onto_the_plane_-_3a_-_scan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Australian Paralympic Committee",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968",
+   "width": 494,
+   "height": 720,
+   "caption": "ג'ף סימונדס נישא בידיים אל המטוס בדרך למשחקים בתל אביב, אוקטובר 1968"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xx1068%20-%201968%20Australian%20Paralympic%20Team%20-%203a%20-%20scan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Xx1068_-_1968_Australian_Paralympic_Team_-_3a_-_scan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Australian Paralympic Committee",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1968-11-17",
+   "width": 1080,
+   "height": 734,
+   "caption": "נבחרת אוסטרליה בבנגקוק, בדרך הביתה מהמשחקים בתל אביב, נובמבר 1968"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheelchair%20basketball%20Israel%201960s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wheelchair_basketball_Israel_1960s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Private collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 3047,
+   "height": 1882,
+   "caption": "שחקני כדורסל בכיסאות גלגלים בישראל עם המאמן ראובן הלר, שנות השישים"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maats%20University%20Stadium%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maats_University_Stadium_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "photographers unknown, PD in Israel after 50 years.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1947",
+   "width": 2408,
+   "height": 1759,
+   "caption": "האצטדיון הלאומי והאוניברסיטאי, שהוקם בשיתוף האוניברסיטה העברית"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Givat%20ram%20stadium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Givat_ram_stadium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adiel lo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-31",
+   "width": 3088,
+   "height": 2056,
+   "caption": "אצטדיון גבעת רם, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Guttmann%201976.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Guttmann_1976.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1976",
+   "width": 866,
+   "height": 867,
+   "caption": "לודוויג גוטמן, מייסד התנועה הפראלימפית, 1976"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baruch%20Hagai.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Baruch_Hagai.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hidro",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-28",
+   "width": 1197,
+   "height": 1724,
+   "caption": "ברוך חגאי במרכז הספורט לנכים, 2013"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -39,7 +39,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Architect",
@@ -246,7 +248,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -353,7 +357,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -446,7 +452,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -680,7 +689,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1589,7 +1608,253 @@
    "date": "2022-05-19"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin-%20Jewish%20Museum%20-%203072.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin-_Jewish_Museum_-_3072.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jorge Royan",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 4368,
+   "height": 2912,
+   "caption": "The Jewish Museum in Berlin, 2007"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libeskind.jewishmuseum.berlin.1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Libeskind.jewishmuseum.berlin.1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 670,
+   "height": 487,
+   "caption": "Walls of Libeskind's Jewish Museum in Berlin"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Festakt%20zur%20Neuer%C3%B6ffnung%20des%20Milit%C3%A4rhistorischen%20Museums%20der%20Bundeswehr%20-%20Daniel%20Libeskind.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Festakt_zur_Neuer%C3%B6ffnung_des_Milit%C3%A4rhistorischen_Museums_der_Bundeswehr_-_Daniel_Libeskind.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bundeswehr-Fotos Wir.Dienen.Deutschland.",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-10-14",
+   "width": 3996,
+   "height": 2669,
+   "caption": "Architect Daniel Libeskind outside the Military History Museum in Dresden, October 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Festakt%20zur%20Neuer%C3%B6ffnung%20des%20Milit%C3%A4rhistorischen%20Museums%20der%20Bundeswehr%2C%20Daniel%20Libeskind.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Festakt_zur_Neuer%C3%B6ffnung_des_Milit%C3%A4rhistorischen_Museums_der_Bundeswehr,_Daniel_Libeskind.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bundeswehr-Fotos Wir.Dienen.Deutschland.",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-10-14",
+   "width": 4557,
+   "height": 2879,
+   "caption": "Daniel Libeskind speaks at the reopening of the military museum in Dresden, October 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Libeskind.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Libeskind.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ishmael Orendain",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-09-29",
+   "width": 1196,
+   "height": 1326,
+   "caption": "Daniel Libeskind in front of his extension to the Denver Art Museum, 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FelixNussbaumHaus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FelixNussbaumHaus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Daniel Libeskind",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1998",
+   "width": 650,
+   "height": 477,
+   "caption": "The Felix Nussbaum Haus in Osnabrück, Germany, a museum designed by Libeskind, 1998"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dresden-MHM-Baustelle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dresden-MHM-Baustelle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Kolossos",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-08-28",
+   "width": 6350,
+   "height": 2426,
+   "caption": "The Military History Museum in Dresden shortly before completion, August 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Contemporary%20Jewish%20Museum%2C%20San%20Francisco%20%2816870725773%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Contemporary_Jewish_Museum,_San_Francisco_(16870725773).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tony Webster from Minneapolis, Minnesota, United States",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-12-13",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The Contemporary Jewish Museum in San Francisco, 2011"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denver%20Art%20Museum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Denver_Art_Museum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stilfehler 23:28, 5 August 2007 (CEST)",
+   "licence": "CC BY-SA 1.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "date": "2007-07-28",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The Denver Art Museum, Colorado, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Ontario%20Museum-Michael%20Lee-Chin%20Crystal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum-Michael_Lee-Chin_Crystal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Staka",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-03-14",
+   "width": 1024,
+   "height": 768,
+   "caption": "The Michael Lee-Chin Crystal at the Royal Ontario Museum, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ImperialWarMuseumNorth01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ImperialWarMuseumNorth01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "width": 1024,
+   "height": 768,
+   "caption": "Imperial War Museum North"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal%20Ontario%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Ontario_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Aviad2001",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007",
+   "width": 2518,
+   "height": 1747,
+   "caption": "The Royal Ontario Museum, old building and new wing, 2007"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denver%20Art%20Gallery%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Denver_Art_Gallery_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Vanbetlehem",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-06-06",
+   "width": 3872,
+   "height": 2592,
+   "caption": "The facade of the Denver Art Museum, 2010"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

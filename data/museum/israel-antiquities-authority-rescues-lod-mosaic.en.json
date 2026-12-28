@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "What was found",
@@ -161,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -269,7 +273,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9",
+    "m16",
+    "m19"
+   ]
   },
   {
    "id": "s4",
@@ -329,7 +338,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -383,7 +395,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -471,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -565,7 +584,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m14",
+    "m15",
+    "m21"
+   ]
   },
   {
    "id": "s8",
@@ -620,7 +645,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -701,7 +729,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1751,7 +1782,398 @@
    "date": "2022-06-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Archeologists.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Archeologists.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Milner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1996",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Archaeologists treat the mosaic uncovered during road construction in Lod, June 16, 1996"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Lod%20Mosaic%2C%20Israel%20Antiquities%20Authority.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Lod_Mosaic,_Israel_Antiquities_Authority.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 350,
+   "height": 640,
+   "caption": "The Lod Mosaic, Israel Antiquities Authority"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod-Mosaic-798.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod-Mosaic-798.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-01-06",
+   "width": 3236,
+   "height": 5376,
+   "caption": "Animals in the mosaic at the Lod Mosaic Center, 2023"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod-Mosaic-891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod-Mosaic-891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-01-06",
+   "width": 5472,
+   "height": 2959,
+   "caption": "The Lod Mosaic Center building, 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/02XX%20Lod%20Mosaik%20Detail%20L%C3%B6win%20und%20S%C3%A4belantilope%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:02XX_Lod_Mosaik_Detail_L%C3%B6win_und_S%C3%A4belantilope_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anagoria",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-26",
+   "width": 4277,
+   "height": 3834,
+   "caption": "Lioness and oryx in the mosaic from Lod, exhibited at the Altes Museum, Berlin, 2014"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/02XX%20Lod%20Mosaic%20Detail%20hare%20and%20dog%20anagoria.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:02XX_Lod_Mosaic_Detail_hare_and_dog_anagoria.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anagoria",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-26",
+   "width": 4752,
+   "height": 3168,
+   "caption": "A hare eating grapes and a hunting dog, mosaic from Lod exhibited in Berlin, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "The mosaic in Lod, July 11, 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Fish in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%285%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(5).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Fish and ships in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(7).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Birds in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-289.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-289.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 3460,
+   "height": 3395,
+   "caption": "A footprint from a layer beneath the Lod mosaic, maritime museum in Haifa, 2018"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-285.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-285.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 4639,
+   "height": 2076,
+   "caption": "Museum label in Haifa about the preparatory drawing beneath the Lod mosaic, 2018"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-287.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-287.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 3783,
+   "height": 3477,
+   "caption": "A fragment with traces of color in the Lod mosaic display, Haifa, 2018"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic%20340.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic_340.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "McKaby",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-21",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Ships and fish in the Lod mosaic, National Maritime Museum, Haifa, 2019"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic%20341.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic_341.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "McKaby",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-21",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Sea creatures in the Lod mosaic, National Maritime Museum, Haifa, 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-281.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-281.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 4832,
+   "height": 2294,
+   "caption": "Fresco fragments in the Lod mosaic display, maritime museum in Haifa, 2018"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "A predator and a horned animal in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Interlaced pattern with animals in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lod%20Mosaic%20%286%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lod_Mosaic_(6).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2009",
+   "width": 2048,
+   "height": 1536,
+   "caption": "A vessel with handles in the mosaic in Lod, July 2009"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-280.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-280.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 2365,
+   "height": 5472,
+   "caption": "A large photo of the Lod mosaic at the National Maritime Museum, Haifa, 2018"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa-maritime-museum-Lod-mosaic-284.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haifa-maritime-museum-Lod-mosaic-284.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bukvoed",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-19",
+   "width": 5379,
+   "height": 2557,
+   "caption": "The Lod mosaic display at the National Maritime Museum, Haifa, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -199,7 +199,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m15"
+   ]
   },
   {
    "id": "s3",
@@ -254,7 +257,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -302,7 +309,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s5",
@@ -506,7 +520,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -594,7 +613,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -731,7 +752,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m16",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1754,6 +1779,331 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Dorrill",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "date": "1947",
+   "width": 731,
+   "height": 922,
+   "caption": "האנק גרינברג במדי פיטסבורג פיירטס בעונת 1947"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Lyerla",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1946-02-21",
+   "width": 693,
+   "height": 656,
+   "caption": "האנק גרינברג, שחקן דטרויט טייגרס, פברואר 1946"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 1024,
+   "height": 808,
+   "caption": "האנק גרינברג עם המחבט במשחק החמישי של הוורלד סירייס, 1940"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forbes%20Field%20exterior.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Forbes_Field_exterior.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1909",
+   "width": 6497,
+   "height": 4892,
+   "caption": "אצטדיון פורבס פילד בפיטסבורג, בערך 1909"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1937%20all%20stars%20crop%20FINAL2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1937_all_stars_crop_FINAL2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 7975,
+   "height": 6006,
+   "caption": "חובטי משחק האולסטאר בוושינגטון, 7 ביולי 1937, גרינברג ראשון מימין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%20and%20Joe%20Louis%201935.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_and_Joe_Louis_1935.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1935",
+   "width": 471,
+   "height": 589,
+   "caption": "האנק גרינברג והמתאגרף במשקל כבד ג'ו לואיס, 1935"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%20Tigers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_Tigers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 1000,
+   "height": 804,
+   "caption": "האנק גרינברג מדטרויט טייגרס חובט בכדור, 1940"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%201957.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_1957.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1957-10-16",
+   "width": 864,
+   "height": 1058,
+   "caption": "האנק גרינברג, מנהל קליבלנד אינדיאנס, במסיבת עיתונאים, אוקטובר 1957"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Babe%20Ruth%20and%20Hank%20Greenberg%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_and_Hank_Greenberg_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Jurkoski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1947-02-25",
+   "width": 864,
+   "height": 711,
+   "caption": "האנק גרינברג בדירתו של בייב רות בניו יורק, פברואר 1947"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%20and%20Eddie%20Mayo%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_and_Eddie_Mayo_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1945-09-11",
+   "width": 1040,
+   "height": 808,
+   "caption": "האנק גרינברג (משמאל) ואדי מאיו מדטרויט טייגרס, ספטמבר 1945"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%20Greenberg%20army%20id%20card%20front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H_Greenberg_army_id_card_front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Army",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2017-04-19",
+   "width": 2000,
+   "height": 1396,
+   "caption": "תעודת הזיהוי של האנק גרינברג מצבא ארצות הברית"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%20in%20Yankees%20Jersey%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_in_Yankees_Jersey_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1943",
+   "width": 527,
+   "height": 998,
+   "caption": "האנק גרינברג במדי ניו יורק יאנקיז במשחק למען איגרות מלחמה, 1943"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greenberg%20being%20sworn%20in.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Greenberg_being_sworn_in.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual Center. (ca. 1974 - 05/15/1984)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1941",
+   "width": 479,
+   "height": 360,
+   "caption": "האנק גרינברג מושבע לצבא עם מתגייסים נוספים, 1941"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HankGreenbergGoudeycard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HankGreenbergGoudeycard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Goudey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1934",
+   "width": 315,
+   "height": 386,
+   "caption": "קלף בייסבול של האנק גרינברג מדטרויט טייגרס, 1934"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%20and%20Caral%20Gimbel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_and_Caral_Gimbel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1946",
+   "width": 997,
+   "height": 784,
+   "caption": "האנק גרינברג ואשתו הראשונה קרל גימבל בלייקלנד, פלורידה"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fans%20entering%20Forbes%20Field.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fans_entering_Forbes_Field.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Co. , publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1900",
+   "width": 9322,
+   "height": 7515,
+   "caption": "אוהדים נכנסים לאצטדיון פורבס פילד בפיטסבורג, בתחילת המאה העשרים"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Forbes%20Field%201910s%20panorama-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Forbes_Field_1910s_panorama-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Co. , publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1900",
+   "width": 9974,
+   "height": 8003,
+   "caption": "המגרש והיציע של פורבס פילד בפיטסבורג, בתחילת המאה העשרים"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hank%20Greenberg%201978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hank_Greenberg_1978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1978-06-23",
+   "width": 706,
+   "height": 939,
+   "caption": "האנק גרינברג בטורניר טניס של ידוענים בלאס וגאס, יוני 1978"
   }
  ],
  "check": {

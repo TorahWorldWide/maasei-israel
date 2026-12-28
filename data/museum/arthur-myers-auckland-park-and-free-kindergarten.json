@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -167,7 +169,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -216,7 +220,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -356,7 +362,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m17",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -485,7 +496,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -591,7 +605,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -625,7 +641,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -667,7 +686,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -708,7 +731,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1613,7 +1643,380 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowd%20in%20Myers%20Park%2C%20Auckland%20%2821509039951%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crowd_in_Myers_Park,_Auckland_(21509039951).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library NZ on The Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2005-08-30",
+   "width": 5104,
+   "height": 3727,
+   "caption": "קהל וילדים על מתקני משחקים בפארק מאיירס באוקלנד, בערך 1917"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Mielziner%20Myers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arthur_Mielziner_Myers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "S P Andrew Ltd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1919",
+   "width": 380,
+   "height": 522,
+   "caption": "דיוקן של ארתור מילצינר מאיירס, חבר הפרלמנט, בערך 1919"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MyersKindergartenNZ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MyersKindergartenNZ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ingolfson at English Wikipedia ( Original text: Uploader. )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006-12-01",
+   "width": 1580,
+   "height": 1200,
+   "caption": "גן הילדים החינמי של מאיירס בפארק מאיירס, אוקלנד, 2006"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Mielziener%20Myers%20Portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arthur_Mielziener_Myers_Portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gaze, Henry Edward, 1874-1953.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 440,
+   "height": 700,
+   "caption": "דיוקן של ארתור מאיירס, ראש עיריית אוקלנד בשנים 1905 עד 1909"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20230218%20135122%20Myers%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20230218_135122_Myers_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prosperosity",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-02-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שדרת דקלים בפארק מאיירס במרכז אוקלנד, פברואר 2023"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20230218%20135436%20Myers%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20230218_135436_Myers_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prosperosity",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-02-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "מדשאה ובניין עם גג רעפים בפארק מאיירס, אוקלנד, פברואר 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auckland%20CBD%20Around%201920-1940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Auckland_CBD_Around_1920-1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raine, William Hall, 1892-1955.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 600,
+   "height": 440,
+   "caption": "מבט על אוקלנד מבית שמעל פארק מאיירס, בין 1920 ל-1940 בערך"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myers%20Park%20November%205%2C%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myers_Park_November_5,_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dennis Sylvester Hurd",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017",
+   "width": 4608,
+   "height": 2592,
+   "caption": "שביל ומדשאות בפארק מאיירס באוקלנד, 5 בנובמבר 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20230218%20135256%20Myers%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20230218_135256_Myers_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prosperosity",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-02-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שלט ומגרש משחקים בפארק מאיירס, אוקלנד, פברואר 2023"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20230218%20135128%20Myers%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20230218_135128_Myers_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prosperosity",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-02-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שביל בין דקלים בפארק מאיירס באוקלנד, פברואר 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myers%20Park%20CBD%20View%20To%20North.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myers_Park_CBD_View_To_North.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ingolfson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-08-25",
+   "width": 1200,
+   "height": 1600,
+   "caption": "מבט צפונה מפארק מאיירס במרכז אוקלנד, 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafton%20Bridge%2C%20Auckland%20%2821500986018%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafton_Bridge,_Auckland_(21500986018).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library NZ on The Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2005-02-19",
+   "width": 6409,
+   "height": 4752,
+   "caption": "הולכי רגל וכרכרות על גשר גרפטון באוקלנד"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafton%20Bridge%2C%20Auckland%2C%20under%20construction%20%2821699041421%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafton_Bridge,_Auckland,_under_construction_(21699041421).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library NZ on The Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2005-04-03",
+   "width": 6379,
+   "height": 4709,
+   "caption": "עבודות על כביש גשר גרפטון באוקלנד בזמן בנייתו, בערך 1910"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafton%20Bridge%20With%20Wood%20Scaffolding.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafton_Bridge_With_Wood_Scaffolding.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Winkelman, Henry, 1860-1931.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1909",
+   "width": 700,
+   "height": 500,
+   "caption": "גשר גרפטון באוקלנד בזמן בנייתו, 1909"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafton%20Bridge%2C%20Auckland%2C%20under%20construction%20%2821474097639%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafton_Bridge,_Auckland,_under_construction_(21474097639).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library NZ on The Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2005-09-20",
+   "width": 5125,
+   "height": 3762,
+   "caption": "אדם צופה בבניית גשר גרפטון באוקלנד, עם פיגומים משני צדי הגיא"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafton%20Bridge%2C%20Auckland%2C%20under%20construction%20%2821041971703%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grafton_Bridge,_Auckland,_under_construction_(21041971703).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Library NZ on The Commons",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2005-09-20",
+   "width": 5140,
+   "height": 3740,
+   "caption": "פיגומים סביב גשר גרפטון באוקלנד בזמן בנייתו"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aucklandtownhall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aucklandtownhall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChewyPineapple",
+   "licence": "CC BY-SA 3.0 nz",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nz/deed.en",
+   "date": "2011-03-24",
+   "width": 1608,
+   "height": 2148,
+   "caption": "בניין עיריית אוקלנד, 2011"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Ministry%201915%E2%80%931919.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Ministry_1915%E2%80%931919.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1919",
+   "width": 2476,
+   "height": 3194,
+   "caption": "חברי הממשלה הלאומית של ניו זילנד, 1915 עד 1919, ובהם א. מ. מאיירס"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From%20Hon.%20Minister%20in%20Charge%20of%20Pensions%2C%20Wellington%201918.%20Subject%20That%20claims%20for%20widows%27%20pensions%20arising%20out%20of%20Influenza%20epidemic%20be%20dealt%20with%20without%20delay%20%28Page%203%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:From_Hon._Minister_in_Charge_of_Pensions,_Wellington_1918._Subject_That_claims_for_widows%27_pensions_arising_out_of_Influenza_epidemic_be_dealt_with_without_delay_(Page_3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Archives New Zealand",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1918-11-27",
+   "width": 900,
+   "height": 1436,
+   "caption": "מכתב של השר הממונה על הקצבאות על תביעות אלמנות אחרי השפעת, נובמבר 1918"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oh%2C%20listen%20to%20the%20band%3B%20the%20new%20concert%20party%20at%20Parliament%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oh,_listen_to_the_band;_the_new_concert_party_at_Parliament_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hiscocks, Ercildoune Frederick, fl 1899-1940s",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912",
+   "width": 3870,
+   "height": 4332,
+   "caption": "קריקטורה מ-1912; למעלה משמאל מאיירס, שר האוצר לשעבר, מוסר שק כסף"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

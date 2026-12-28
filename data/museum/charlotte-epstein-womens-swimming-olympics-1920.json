@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולדה",
@@ -221,7 +223,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -351,7 +355,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -438,7 +444,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -555,7 +565,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -610,7 +625,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9",
+    "m10",
+    "m11",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1648,7 +1670,261 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%201920b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin_1920b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 1484,
+   "height": 2064,
+   "caption": "איילין ריגין לפני דגל ארצות הברית, אולימפיאדת אנטוורפן 1920"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethelda%20Bleibtrey%201920b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethelda_Bleibtrey_1920b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Popperfoto)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 1024,
+   "height": 662,
+   "caption": "אתלדה בלייבטריי במשחקים האולימפיים באנטוורפן, בערך באוגוסט 1920"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethelda%20Bleibtrey%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethelda_Bleibtrey_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Popperfoto)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 687,
+   "height": 1024,
+   "caption": "אתלדה בלייבטריי על שפת המים באולימפיאדת אנטוורפן, בערך באוגוסט 1920"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%20and%20Helen%20Wainwright%20-%20page%20551.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin_and_Helen_Wainwright_-_page_551.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "(2008) The Complete Book of the Olympics (2,008 th ed.), London : Aurum, p. 551 ISBN : 9781845133306 .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 582,
+   "height": 785,
+   "caption": "איילין ריגין והלן ויינרייט, זהב וכסף בקפיצה מקרש קפיצה, 1920"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%20and%20Nils%20Skoglund%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin_and_Nils_Skoglund_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1920",
+   "width": 353,
+   "height": 520,
+   "caption": "איילין ריגין בת ה-14 ונילס סקוגלונד השוודי בן ה-13, אנטוורפן 1920"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boyle%20%26%20Bleibtrey%20%28LOC%29%20%2830727%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boyle_%26_Bleibtrey_(LOC)_(30727).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1738,
+   "height": 2848,
+   "caption": "השחייניות שרלוט בויל ואתלדה בלייבטריי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detail%2C%20Boyle%20%26%20Bleibtrey%20LCCN2014710885%20%28cropped%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Detail,_Boyle_%26_Bleibtrey_LCCN2014710885_(cropped).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1915",
+   "width": 3269,
+   "height": 2618,
+   "caption": "שרלוט בויל ואתלדה בלייבטריי ליד מצלמות על חצובות"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5-9-20%2C%20Miss%20Higgins%20%28i.%20e.%20Aileen%20Riggin%2C%20Ile%20des%20Cygnes%2C%20Paris%29%20-%20btv1b530517982.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:5-9-20,_Miss_Higgins_(i._e._Aileen_Riggin,_Ile_des_Cygnes,_Paris)_-_btv1b530517982.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1920",
+   "width": 6172,
+   "height": 8651,
+   "caption": "איילין ריגין באי הברבורים בפריז, 5 בספטמבר 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%2C%20Olympic%20diving%20champ%2C%20at%20aquatic%20carnival%20of%20the%20Huguenot%20Boat%20Club%2C%20New%20Rochelle%2C%20N.Y.%20LCCN95509432.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin,_Olympic_diving_champ,_at_aquatic_carnival_of_the_Huguenot_Boat_Club,_New_Rochelle,_N.Y._LCCN95509432.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922",
+   "width": 3282,
+   "height": 4096,
+   "caption": "איילין ריגין קופצת למים בקרנבל מים בניו רושל, ניו יורק, 1922"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bleibtrey%20%26%20Kahanamoku%20LCCN2014711097%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bleibtrey_%26_Kahanamoku_LCCN2014711097_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1915",
+   "width": 2107,
+   "height": 3054,
+   "caption": "אתלדה בלייבטריי עם השחיין קהנמוקו"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethelda%20Bleibtrey%201921%20press%20photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethelda_Bleibtrey_1921_press_photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wide World Photos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 888,
+   "height": 1600,
+   "caption": "אתלדה בלייבטריי בתצלום עיתונות משנת 1921"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%2C%201924%20photo%20by%20Keystone%20View.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin,_1924_photo_by_Keystone_View.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keystone View Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1924",
+   "width": 1349,
+   "height": 1653,
+   "caption": "איילין ריגין בתצלום מעיתון, 1924"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%20with%20Arne%20Borg%2C%201930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin_with_Arne_Borg,_1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Times Wide World Photos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1930",
+   "width": 632,
+   "height": 1092,
+   "caption": "איילין ריגין עם השחיין השוודי ארנה בורג בבריכה בשטוקהולם, 1930"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aileen%20Riggin%20on%20board%20the%20SS%20Van%20Buren.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aileen_Riggin_on_board_the_SS_Van_Buren.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1930-03-03",
+   "width": 2415,
+   "height": 3697,
+   "caption": "איילין ריגין על סיפון האונייה פרזידנט ואן ביורן, 1930"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

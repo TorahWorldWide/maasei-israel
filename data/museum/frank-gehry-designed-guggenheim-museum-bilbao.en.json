@@ -287,7 +287,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m6",
+    "m19"
    ]
   },
   {
@@ -335,7 +338,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m14"
    ]
   },
   {
@@ -405,7 +410,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11",
+    "m18"
+   ]
   },
   {
    "id": "s6",
@@ -451,7 +460,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -512,7 +524,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -578,7 +592,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -626,7 +643,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +738,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m12",
+    "m13",
+    "m20",
+    "m21",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1770,6 +1796,386 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20Guggenheim%2C%20Bilbao%20%2831273245344%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Naotake Murayama",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-11-17",
+   "width": 4272,
+   "height": 2848,
+   "caption": "The Guggenheim Museum Bilbao seen from the riverside, 2016"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20Bilbao%20aerial%20view.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Bilbao_aerial_view.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mikel Arrazola",
+   "licence": "CC BY 3.0 es",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/es/deed.en",
+   "date": "2007-05-06",
+   "width": 4256,
+   "height": 2832,
+   "caption": "Aerial view of the Guggenheim Museum Bilbao, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao%2005%202012%20Guggenheim%20Aerial%20Panorama%202007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao_05_2012_Guggenheim_Aerial_Panorama_2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-29",
+   "width": 4900,
+   "height": 1972,
+   "caption": "The Guggenheim on the bank of the Nervion river, seen from the Iberdrola Tower, 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BilGug.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BilGug.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PA",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-10",
+   "width": 4991,
+   "height": 3331,
+   "caption": "The Guggenheim Museum Bilbao across the river, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20Museum%20%281997%29%20Architektur-Detail%20Ost-Ansicht%20-%20Bilbao%20Baskenland%20Spanien%20-%20Foto%20Wolfgang%20Pehlemann%20DSC00345.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Museum_(1997)_Architektur-Detail_Ost-Ansicht_-_Bilbao_Baskenland_Spanien_-_Foto_Wolfgang_Pehlemann_DSC00345.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wolfgang Pehlemann",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2016",
+   "width": 2560,
+   "height": 1700,
+   "caption": "Titanium cladding on the east side of the Guggenheim Museum Bilbao, 2016"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20night%202%20%283804035123%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_night_2_(3804035123).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tony Hisgett from Birmingham, UK",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-08-03",
+   "width": 4026,
+   "height": 3150,
+   "caption": "The Guggenheim Museum Bilbao at night, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20of%20Guggenheim%20Museum%20Bilbao.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Interior_of_Guggenheim_Museum_Bilbao.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Xabier",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-11-19",
+   "width": 3000,
+   "height": 4000,
+   "caption": "Interior of the Guggenheim Museum Bilbao, 2022"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GuggenheimBilbao.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GuggenheimBilbao.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "E. Goergen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-06-17",
+   "width": 2241,
+   "height": 3362,
+   "caption": "Metal and glass walls of the Guggenheim Museum Bilbao, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao-Guggenheim-11%20378.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao-Guggenheim-11_378.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kamahele",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2011",
+   "width": 2133,
+   "height": 1600,
+   "caption": "The curved forms of the Guggenheim Museum Bilbao, 2011"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20museum%20Bilbao%20pond.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_museum_Bilbao_pond.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Phillip Maiwald ( Nikopol )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-10-29",
+   "width": 2592,
+   "height": 3872,
+   "caption": "The museum, its pond and La Salve Bridge in Bilbao, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao%20-%20Guggenheim%2046.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Guggenheim_46.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zarateman",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-03-14",
+   "width": 2048,
+   "height": 1536,
+   "caption": "People on the promenade beside the Guggenheim Museum Bilbao, 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao%20-%20Guggenheim%2045.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Guggenheim_45.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zarateman",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-03-14",
+   "width": 1920,
+   "height": 2560,
+   "caption": "The Guggenheim Museum Bilbao from the water side, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao.Guggenheim06.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao.Guggenheim06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georges Jansoone",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2006-09-15",
+   "width": 960,
+   "height": 1280,
+   "caption": "Walls of the Guggenheim museum in Bilbao, 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao.Koons02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao.Koons02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georges Jansoone",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2006-09-15",
+   "width": 1280,
+   "height": 960,
+   "caption": "Puppy by Jeff Koons at the Guggenheim museum in Bilbao, 2006"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Bibao%20-%20Puppy%20-%20de%20Jeff%20Koons.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Bibao_-_Puppy_-_de_Jeff_Koons.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Archaeodontosaurus",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-09-22",
+   "width": 3532,
+   "height": 2458,
+   "caption": "Puppy by Jeff Koons in Bilbao at night, 2011"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20in%20Bilbao.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_in_Bilbao.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elena.laps",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-09-02",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The Guggenheim Museum Bilbao and the pool beside it, 2016"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao.Guggenheim18.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao.Guggenheim18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georges Jansoone",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2006-09-15",
+   "width": 1280,
+   "height": 960,
+   "caption": "The pool and the bridge by the Guggenheim museum in Bilbao, 2006"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao%20-%20Guggenheim%2090.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Guggenheim_90.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zarateman",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-05-29",
+   "width": 2048,
+   "height": 1536,
+   "caption": "The Guggenheim Museum Bilbao seen past the trees, 2015"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao%20-%20La%20Salve%20Bridge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_La_Salve_Bridge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Didier Descouens",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011",
+   "width": 6048,
+   "height": 4032,
+   "caption": "The Red Arc by Daniel Buren on the bridge by the Guggenheim Museum Bilbao, 2011"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bilbao-Kapoor-11%20326.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bilbao-Kapoor-11_326.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kamahele",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2011",
+   "width": 1600,
+   "height": 2133,
+   "caption": "Tall Tree and the Eye by Anish Kapoor, near the Guggenheim Museum in Bilbao, 2011"
   }
  ],
  "check": {

@@ -361,7 +361,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m11"
    ]
   },
   {
@@ -423,7 +424,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m8"
    ]
   },
   {
@@ -460,7 +463,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -527,7 +532,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -603,7 +610,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m10"
    ]
   },
   {
@@ -722,7 +731,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1794,6 +1806,193 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FDR-Memorial-Waterfall-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FDR-Memorial-Waterfall-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1997",
+   "width": 4400,
+   "height": 5603,
+   "caption": "המפל בחדר השלישי של אנדרטת רוזוולט בוושינגטון"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freeway%20Park%20canyon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freeway_Park_canyon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was KeithTyler at English Wikipedia .",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006",
+   "width": 2048,
+   "height": 1361,
+   "caption": "מים יורדים בין קירות הבטון בפארק פרייוויי, אוקטובר 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20Delano%20Roosevelt%20Memorial%2C%20Washington%2C%20D.C%20LCCN2010630250.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt_Memorial,_Washington,_D.C_LCCN2010630250.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006",
+   "width": 6144,
+   "height": 4096,
+   "caption": "סלעים ומפל באנדרטת רוזוולט בוושינגטון, מאי 2006"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20the%20Franklin%20Delano%20Roosevelt%20Memorial%2C%2015635v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Franklin_Delano_Roosevelt_Memorial,_15635v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1980",
+   "width": 1024,
+   "height": 747,
+   "caption": "מבט מהאוויר על אנדרטת רוזוולט בעונת פריחת הדובדבן, וושינגטון"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freeway%20Park%20geometry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freeway_Park_geometry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was KeithTyler at English Wikipedia .",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006",
+   "width": 800,
+   "height": 600,
+   "caption": "מים זורמים על מדרגות בטון בפארק פרייוויי, אוקטובר 2006"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parkour-04-4-perspective%20corrected.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parkour-04-4-perspective_corrected.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 4288,
+   "height": 2848,
+   "caption": "אימון פארקור על קירות הבטון של פארק פרייוויי בסיאטל, פברואר 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20Delano%20Roosevelt%20Memorial%20%28Washington%29%20%2843428791110%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt_Memorial_(Washington)_(43428791110).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "VillageHero from Ulm, Germany",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018",
+   "width": 5184,
+   "height": 2920,
+   "caption": "כתובת על ארבע החירויות חקוקה באבן באנדרטת רוזוולט, מרץ 2018"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freeway%20Park%20Seattle%2026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Freeway_Park_Seattle_26.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-02-26",
+   "width": 2592,
+   "height": 1944,
+   "caption": "ברזיית בטון בסגנון ברוטליסטי בפארק פרייוויי בסיאטל, 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armon%20Hanatsiv%20IMG%201414.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armon_Hanatsiv_IMG_1414.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror avi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-01-30",
+   "width": 3648,
+   "height": 2736,
+   "caption": "נוף מטיילת ארמון הנציב, 30 בינואר 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armon%20Hanatsiv%20IMG%201487.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armon_Hanatsiv_IMG_1487.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deror avi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-01-30",
+   "width": 2736,
+   "height": 3648,
+   "caption": "מבט מטיילת ארמון הנציב אל שכונות על ההר, ינואר 2009"
   }
  ],
  "check": {

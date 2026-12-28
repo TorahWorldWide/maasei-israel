@@ -298,7 +298,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -551,7 +553,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -631,7 +638,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -709,7 +718,24 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22",
+    "m23",
+    "m24"
    ]
   }
  ],
@@ -1694,6 +1720,437 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dybbuk1922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dybbuk1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922-01-31",
+   "width": 744,
+   "height": 507,
+   "caption": "Hanna Rovina as Leah at the Hebrew premiere of The Dybbuk, Moscow, 31 January 1922"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dybbuk22.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dybbuk22.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922",
+   "width": 500,
+   "height": 682,
+   "caption": "A scene from The Dybbuk, 1922"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HANA%20ROVINA%20THE%20DYBBUK%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HANA_ROVINA_THE_DYBBUK_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 250,
+   "height": 351,
+   "caption": "Hanna Rovina in The Dybbuk"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nahum%20Zemach%20Moskaertheater%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nahum_Zemach_Moskaertheater_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moskaer Theater Habima, Gründer und Direktor Nahum Zemach",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2012-05-27",
+   "width": 459,
+   "height": 640,
+   "caption": "Nahum Zemach, founder and director of the Habima theatre in Moscow"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20ISRAEL%20PRIZE%20WINNER%20ACTRESS%20HANA%20ROBINA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_ISRAEL_PRIZE_WINNER_ACTRESS_HANA_ROBINA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Milner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1929-01-01",
+   "width": 2015,
+   "height": 2996,
+   "caption": "Hanna Rovina in a Habima theatre production, 1929"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20rooms.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_rooms.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006",
+   "width": 1024,
+   "height": 768,
+   "caption": "Hanna Rovina's room at the Habima theatre, with her white costume from The Dybbuk"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20%28997009453629105171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_(997009453629105171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1939",
+   "width": 1968,
+   "height": 2000,
+   "caption": "Hanna Rovina in stage costume, 1939"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20A%20GROUP%20PHOTO%20OF%20ACTORS%20IN%20THE%20HABIMA%20THEATRE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_A_GROUP_PHOTO_OF_ACTORS_IN_THE_HABIMA_THEATRE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1942-04-03",
+   "width": 2919,
+   "height": 2156,
+   "caption": "Group photo of actors of the Habima theatre, 1942"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foundation%20charter%20of%20Habima%20National%20Theatre.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Foundation_charter_of_Habima_National_Theatre.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-03-20",
+   "width": 3120,
+   "height": 4160,
+   "caption": "The foundation charter of the Habima National Theatre"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20P.M.%20DAVID%20BEN%20GURION%20EMBRACING%20HABIMA%20ACTRESS%20HANNA%20ROBINA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_P.M._DAVID_BEN_GURION_EMBRACING_HABIMA_ACTRESS_HANNA_ROBINA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1949-03-03",
+   "width": 3066,
+   "height": 2052,
+   "caption": "David Ben-Gurion embracing Habima actress Hanna Rovina, 1949"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20President%20Zalman%20Shazar%20with%20Habima%20actress%20Hanna%20Rovina.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_President_Zalman_Shazar_with_Habima_actress_Hanna_Rovina.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1949-04-03",
+   "width": 2508,
+   "height": 2508,
+   "caption": "Zalman Shazar shaking hands with Hanna Rovina, 1949"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20DAVID%20BEN%20GURION%20WITH%20HABIMA%20ACTORS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_DAVID_BEN_GURION_WITH_HABIMA_ACTORS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1953-07-02",
+   "width": 2907,
+   "height": 2164,
+   "caption": "Hanna Rovina beside David Ben-Gurion and Education Minister Ben-Zion Dinur, 1953"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sol%20Hurok%20-%20Hanna%20Robina1954.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sol_Hurok_-_Hanna_Robina1954.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Pinn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1954",
+   "width": 2052,
+   "height": 3066,
+   "caption": "Hanna Rovina with Sol Hurok, Tel Aviv, 1954"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20%28997009453628205171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_(997009453628205171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1964",
+   "width": 2000,
+   "height": 2000,
+   "caption": "Hanna Rovina, 1964"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20HAIM%20TOPOL%20WITH%20HANA%20ROBINA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_HAIM_TOPOL_WITH_HANA_ROBINA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1967-11-05",
+   "width": 2155,
+   "height": 2918,
+   "caption": "Hanna Rovina with Haim Topol, Tel Aviv, 1967"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20%28997008136414105171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_(997008136414105171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1948",
+   "width": 1938,
+   "height": 1346,
+   "caption": "Hanna Rovina at a ceremony by a large stone, before a crowd and soldiers, 7 December 1948"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20%28997009325982805171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_(997009325982805171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1951",
+   "width": 1314,
+   "height": 1362,
+   "caption": "Hanna Rovina (left) among guests at an event, 1951"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanna%20Rovina%20%28997009453606505171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanna_Rovina_(997009453606505171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1965",
+   "width": 1922,
+   "height": 2000,
+   "caption": "Hanna Rovina at a gathering with children at set tables, 1965"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20President%20Haim%20Weizman%20speaks%20at%20Habima%20Theatre.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_President_Haim_Weizman_speaks_at_Habima_Theatre.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1949-03-03",
+   "width": 3066,
+   "height": 2052,
+   "caption": "President Chaim Weizmann speaking at the Habima theatre, Tel Aviv, 1949"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robina6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robina6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006",
+   "width": 1024,
+   "height": 768,
+   "caption": "Bookshelves and a portrait in the Hanna Rovina rooms at the Habima theatre"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Habima%20Theatre%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Habima_Theatre_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "StateofIsrael",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-06-03",
+   "width": 3245,
+   "height": 1884,
+   "caption": "The Habima theatre building in Tel Aviv, 2011"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20plaque%20near%20Hanna%20Rovina%20house%20in%20Tel%20Aviv.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_near_Hanna_Rovina_house_in_Tel_Aviv.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2012",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Memorial plaque near Hanna Rovina's house in Tel Aviv, 2012"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hana%20robina%20live.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hana_robina_live.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shannen",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-28",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Graffiti reading \"Hanna Rovina lives\", Tel Aviv, 2016"
   }
  ],
  "check": {

@@ -171,7 +171,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s2",
@@ -246,7 +249,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -321,7 +326,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m14",
+    "m15",
+    "m17"
+   ]
   },
   {
    "id": "s4",
@@ -364,7 +374,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   },
   {
@@ -422,7 +433,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -478,7 +492,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -532,7 +549,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -617,7 +637,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -659,7 +684,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -1675,6 +1704,372 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armin-vambery-in-dervish-dress.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Armin-vambery-in-dervish-dress.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ismeretlen francia vándorfotográfus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1860",
+   "width": 820,
+   "height": 1024,
+   "caption": "ארמין ואמברי לבוש כדרוויש עני, תצלום משנת 1860 בערך"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carte%20vambery-armin.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carte_vambery-armin.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lepeltier.ludovic",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 1856,
+   "height": 999,
+   "caption": "מפת מסעו של ארמין ואמברי במרכז אסיה, עם כיתוב בצרפתית"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kovacs-vambery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kovacs-vambery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mihály Kovács",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1861",
+   "width": 978,
+   "height": 1228,
+   "caption": "ואמברי בציור של מיהאי קובאץ', 1861"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20%C3%81rmin%20V%C3%A1mb%C3%A9ry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_%C3%81rmin_V%C3%A1mb%C3%A9ry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "K. Koller",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1895",
+   "width": 5580,
+   "height": 7716,
+   "caption": "דיוקן של ארמין ואמברי, לא יאוחר משנת 1895"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Tour%20du%20monde%20-%2012%20%28page%20101%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde_-_12_(page_101_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Émile Bayard / Ármin Vámbéry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1893",
+   "width": 1215,
+   "height": 1896,
+   "caption": "מרגל שנשלח אל המחבר, איור של אמיל באיאר לפי ואמברי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Tour%20du%20monde%20-%2012%20%28page%2097%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde_-_12_(page_97_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Émile Bayard / Ármin Vámbéry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1893",
+   "width": 1977,
+   "height": 1185,
+   "caption": "דרווישים נקשבנדים בבוכרה, איור לפי ואמברי"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Tour%20du%20monde-12-p053.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-12-p053.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Émile Bayard",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1866-01-01",
+   "width": 1892,
+   "height": 1212,
+   "caption": "פנים אוהל טורקמני, איור של אמיל באיאר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zichy%20Jen%C5%91%20%C3%A9s%20V%C3%A1mb%C3%A9ry%20%C3%81rmin%201864.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zichy_Jen%C5%91_%C3%A9s_V%C3%A1mb%C3%A9ry_%C3%81rmin_1864.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1864",
+   "width": 800,
+   "height": 588,
+   "caption": "הרוזן ינה זיצ'י וואמברי (יושב, שני מימין) עם מלוויהם, 1864"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%20%C3%81rmin%201905-24.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin_1905-24.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1905",
+   "width": 1197,
+   "height": 1719,
+   "caption": "ארמין ואמברי ליד שולחן עמוס ספרים, 1905"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vambery-Armin-with-wife.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vambery-Armin-with-wife.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hungarian Academy of Sciences",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910-02-02",
+   "width": 5488,
+   "height": 7094,
+   "caption": "ארמין ואמברי ואשתו, 1910"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%20%C3%81rmin%20%281832%20-%201913%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin_(1832_-_1913).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer scanned by Elekes Andor",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1895",
+   "width": 1656,
+   "height": 2439,
+   "caption": "ארמין ואמברי, תצלום משנת 1895 בערך"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cholnoky%20Jen%C5%91%20f%C3%B6ldrajztud%C3%B3s%2C%20Alm%C3%A1sy%20Gy%C3%B6rgy%20%C3%81zsia-kutat%C3%B3%2C%20D%C3%A9chy%20M%C3%B3r%20geogr%C3%A1fus%2C%20L%C3%B3czy%20Lajos%20f%C3%B6ldrajztud%C3%B3s%2C%20V%C3%A1mb%C3%A9ry%20%C3%81rmin%20K%C3%B6z%C3%A9p-%C3%A1zsiai%20utaz%C3%B3%2C%20Sven%20Anders%20Hedin%20sv%C3%A9d%20f%C3%B6ldrajztud%C3%B3s.%20Fortepan%2020681.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cholnoky_Jen%C5%91_f%C3%B6ldrajztud%C3%B3s,_Alm%C3%A1sy_Gy%C3%B6rgy_%C3%81zsia-kutat%C3%B3,_D%C3%A9chy_M%C3%B3r_geogr%C3%A1fus,_L%C3%B3czy_Lajos_f%C3%B6ldrajztud%C3%B3s,_V%C3%A1mb%C3%A9ry_%C3%81rmin_K%C3%B6z%C3%A9p-%C3%A1zsiai_utaz%C3%B3,_Sven_Anders_Hedin_sv%C3%A9d_f%C3%B6ldrajztud%C3%B3s._Fortepan_20681.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 20681 : Adományozó/Donor: Cholnoky Tamás. archive copy at the Wayback Machine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 4501,
+   "height": 3612,
+   "caption": "ואמברי עם החוקר השוודי סוון הדין וארבעה חוקרים נוספים"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Perszepolisz%20romjai%20%28V%C3%A1mb%C3%A9ry%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Perszepolisz_romjai_(V%C3%A1mb%C3%A9ry).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author (illustrator not named in the book)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1867",
+   "width": 1172,
+   "height": 798,
+   "caption": "חורבות פרספוליס, איור מספרו של ואמברי מ-1867"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A8%D7%9E%D7%99%D7%9F%20%D7%95%D7%90%D7%9E%D7%91%D7%A8%D7%99%20%D7%A1%D7%A4%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%9E%D7%99%D7%9F_%D7%95%D7%90%D7%9E%D7%91%D7%A8%D7%99_%D7%A1%D7%A4%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ariesaada",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-10-29",
+   "width": 4284,
+   "height": 5712,
+   "caption": "ספרו של ואמברי על פרס, מוצג בארמון החורף בבוכרה שבאוזבקיסטן"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%20%C3%81rmin%20utaz%C3%A1sai%20%C3%81zsi%C3%A1ban.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin_utaz%C3%A1sai_%C3%81zsi%C3%A1ban.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ferdinand Colon (Ferdinand Columbus, 1488-1539)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1882-01-01",
+   "width": 1369,
+   "height": 1960,
+   "caption": "מודעה הונגרית משנת 1882 לספר על מסעות ואמברי באסיה"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%20%C3%81rmin.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elekes Andor",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-21",
+   "width": 3240,
+   "height": 4320,
+   "caption": "פסל של ואמברי במוזיאון הגאוגרפי ההונגרי בארד"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunajsk%C3%A1%20streda%20-%2005.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dunajsk%C3%A1_streda_-_05.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fojsinek",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2010",
+   "width": 1920,
+   "height": 1440,
+   "caption": "קיר הנצחה לוואמברי בדונסרדהיי, 2010"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunaszerdahely088.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dunaszerdahely088.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Szeder László",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-10-01",
+   "width": 1536,
+   "height": 2048,
+   "caption": "פסל ראש של ואמברי בגימנסיה ההונגרית בדונסרדהיי"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%C3%81rmin%20Belgr%C3%A1drkp24.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry%C3%81rmin_Belgr%C3%A1drkp24.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Csurla Original uploader was Csurla at hu.wikipedia",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2009-08-28",
+   "width": 1848,
+   "height": 2277,
+   "caption": "לוח זיכרון לוואמברי ברציף בלגרד 24 בבודפשט"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%A1mb%C3%A9ry%20%C3%81rmin%20s%C3%ADrja.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V%C3%A1mb%C3%A9ry_%C3%81rmin_s%C3%ADrja.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr Varga József",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 800,
+   "height": 600,
+   "caption": "קברו של ארמין ואמברי בבית הקברות קרפשי בבודפשט"
   }
  ],
  "check": {

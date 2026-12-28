@@ -225,7 +225,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -292,7 +294,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +428,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -472,7 +478,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -540,7 +549,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -594,7 +605,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m8",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +683,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m9",
+    "m10",
+    "m15",
+    "m16"
    ]
   },
   {
@@ -1823,6 +1845,295 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judah%20Leon%20Magnes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Judah_Leon_Magnes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Colony (Jerusalem) Photo Department photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1925",
+   "width": 1300,
+   "height": 1879,
+   "caption": "Judah Leon Magnes, between 1925 and 1934"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20PRESIDENT%20OF%20HEBREW%20UNIVERSITY%20SPEAKING%20DURINGTHE%2010TH%20ANNIVERSARY.%20SITTING%20FRONT%20ROW%20R.TO%20L.%20HAIM%20WEIZMANBRITISH%20HIGH%20COMMISSIONER%20ARTHUR%20WAUCKOP.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_PRESIDENT_OF_HEBREW_UNIVERSITY_SPEAKING_DURINGTHE_10TH_ANNIVERSARY._SITTING_FRONT_ROW_R.TO_L._HAIM_WEIZMANBRITISH_HIGH_COMMISSIONER_ARTHUR_WAUCKOP.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1935",
+   "width": 3072,
+   "height": 2048,
+   "caption": "The president of the Hebrew University speaking at its 10th anniversary, 1935"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%20-%20%D7%A0%D7%90%D7%95%D7%9D%20%D7%9E%D7%92%D7%A0%D7%A1%20%D7%91%D7%A4%D7%AA%D7%99%D7%97%D7%AA%20%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94.-JNF044084.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_%D7%A0%D7%90%D7%95%D7%9D_%D7%9E%D7%92%D7%A0%D7%A1_%D7%91%D7%A4%D7%AA%D7%99%D7%97%D7%AA_%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94.-JNF044084.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יוסף שוייג",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1929",
+   "width": 561,
+   "height": 368,
+   "caption": "Magnes speaking at the opening of the university in Jerusalem, 20 November 1929"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20MAGNES%20HANDING%20THE%20DIPLOMA%20TO%20LEVY%20YOSSEF%20DUVSHANI%20DURING%20THE%203RD%20GRADUATION%20CEREMONY%20AT%20THE%20HEBREW%20UNIVERSITY%20ON%20MOUNT%20SCOPUS%20IN%20JERUSALEM.%20%D7%98%D7%A7%D7%A1D826-002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._MAGNES_HANDING_THE_DIPLOMA_TO_LEVY_YOSSEF_DUVSHANI_DURING_THE_3RD_GRADUATION_CEREMONY_AT_THE_HEBREW_UNIVERSITY_ON_MOUNT_SCOPUS_IN_JERUSALEM._%D7%98%D7%A7%D7%A1D826-002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1934",
+   "width": 3066,
+   "height": 2052,
+   "caption": "Magnes hands a diploma to Levy Yossef Duvshani at the third graduation ceremony, 1934"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20MAGNES%20SPEAKING%20DURING%20THE%203RD%20GRADUATION%20CEREMONY%20AT%20THE%20HEBREW%20UNIVERSITY%20IN%20JERUSALEM.%20%D7%A0%D7%A9%D7%99%D7%90%20%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94%20%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%2C%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8%20%D7%9E%D7%92%D7%A0%D7%A1%2C%20%D7%A0%D7%95%D7%A9%D7%90%20%D7%93%D7%91%D7%A8%D7%99%D7%9D%20%D7%91%D7%98%D7%A7%D7%A1D826-001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._MAGNES_SPEAKING_DURING_THE_3RD_GRADUATION_CEREMONY_AT_THE_HEBREW_UNIVERSITY_IN_JERUSALEM._%D7%A0%D7%A9%D7%99%D7%90_%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA,_%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%9E%D7%92%D7%A0%D7%A1,_%D7%A0%D7%95%D7%A9%D7%90_%D7%93%D7%91%D7%A8%D7%99%D7%9D_%D7%91%D7%98%D7%A7%D7%A1D826-001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934",
+   "width": 3066,
+   "height": 2052,
+   "caption": "Magnes speaking at the Hebrew University's third graduation ceremony, 1934"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judah%20Leon%20Magnes%2C%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Judah_Leon_Magnes,_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Ganan",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1936",
+   "width": 1500,
+   "height": 2040,
+   "caption": "Judah Leon Magnes, 1936"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HEBREW%20UNIVERSITY%20PRESIDENT%20PROF.%20MAGNES%20WITH%20AMERICAN%20DONOR%20FINKEL%20ON%20THE%20CAMPUS%20IN%20JERUSALEM.%20%D7%A0%D7%A9%D7%99%D7%90%20%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94%20%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%2C%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8%20%D7%9E%D7%92%D7%A0%D7%A1%20%28%D7%9E%D7%A9%D7%9E%D7%90%D7%9C%29%2C%20%D7%9E%D7%A9%D7%95%D7%97%D7%97%20%D7%A2D10-123.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HEBREW_UNIVERSITY_PRESIDENT_PROF._MAGNES_WITH_AMERICAN_DONOR_FINKEL_ON_THE_CAMPUS_IN_JERUSALEM._%D7%A0%D7%A9%D7%99%D7%90_%D7%94%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA,_%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%9E%D7%92%D7%A0%D7%A1_(%D7%9E%D7%A9%D7%9E%D7%90%D7%9C),_%D7%9E%D7%A9%D7%95%D7%97%D7%97_%D7%A2D10-123.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1937-10-28",
+   "width": 2048,
+   "height": 3072,
+   "caption": "Magnes (left) with the American donor Finkel on the Jerusalem campus, 1937"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20MAGNES%20SPEAKING%20AT%20THE%20OPENING%20OF%20AHARONSON%20HOUSE%20AT%20THE%20AGRICULTURAL%20FACULTY%20IN%20REHOVOT.%20R.TO%20L.%20VOLCANI%2CPROF.ROTH%2CPROF.CARMON%2C%20PLAOT%2C%20RABIKOVID824-100.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._MAGNES_SPEAKING_AT_THE_OPENING_OF_AHARONSON_HOUSE_AT_THE_AGRICULTURAL_FACULTY_IN_REHOVOT._R.TO_L._VOLCANI,PROF.ROTH,PROF.CARMON,_PLAOT,_RABIKOVID824-100.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1942",
+   "width": 3066,
+   "height": 2052,
+   "caption": "Magnes at the opening of Aharonson House, Faculty of Agriculture, Rehovot, 1942"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnes%20and%20Buber%20testifying%20before%20the%20Anglo-American%20Committee%20of%20Inquiry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnes_and_Buber_testifying_before_the_Anglo-American_Committee_of_Inquiry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The David B. Keidan Collection of Digital Images from the Central Zionist Archives (via Harvard University Library )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1946",
+   "width": 2399,
+   "height": 1676,
+   "caption": "Magnes and Martin Buber testify before the Anglo-American Committee of Inquiry, 1946"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judah%20Leon%20Magnes%20and%20his%20family%2C%201930s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Judah_Leon_Magnes_and_his_family,_1930s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zvi Oron-Orushkes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1930",
+   "width": 1006,
+   "height": 809,
+   "caption": "Magnes (right), his wife Beatrice (left) and their family, 1930s"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20MAGNES%20SPEAKING%20ABOUT%20THE%20ACTIVITIES%20OF%20THE%20HADASSAH%20MEDICAL%20CENTER%20TO%20MRS.%20HENRIETTA%20SZOLD%20%282ND%20FROM%20LEFT%29%20AFTER%20THE%20OPENING%20ON%20MOUNT%20SCOPUS%20IN.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._MAGNES_SPEAKING_ABOUT_THE_ACTIVITIES_OF_THE_HADASSAH_MEDICAL_CENTER_TO_MRS._HENRIETTA_SZOLD_(2ND_FROM_LEFT)_AFTER_THE_OPENING_ON_MOUNT_SCOPUS_IN.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Magnes speaking after the opening of the Hadassah Medical Center on Mount Scopus, 1939"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%98%D7%A7%D7%A1%20%D7%97%D7%A0%D7%95%D7%9B%D7%AA%20%D7%94%D7%9E%D7%A8%D7%9B%D7%96%20%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99%20%D7%94%D7%97%D7%93%D7%A9%20%D7%A9%D7%9C%20%D7%94%D7%93%D7%A1%D7%94%2C%20%D7%94%D7%A8%20%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100lx.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%98%D7%A7%D7%A1_%D7%97%D7%A0%D7%95%D7%9B%D7%AA_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%94%D7%97%D7%93%D7%A9_%D7%A9%D7%9C_%D7%94%D7%93%D7%A1%D7%94,_%D7%94%D7%A8_%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100lx.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 600,
+   "height": 410,
+   "caption": "Henrietta Szold speaks at the Hadassah opening, Magnes seated first from right, 1939"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%98%D7%A7%D7%A1%20%D7%97%D7%A0%D7%95%D7%9B%D7%AA%20%D7%94%D7%9E%D7%A8%D7%9B%D7%96%20%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99%20%D7%94%D7%97%D7%93%D7%A9%20%D7%A9%D7%9C%20%D7%94%D7%93%D7%A1%D7%94%2C%20%D7%94%D7%A8%20%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100m6.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%98%D7%A7%D7%A1_%D7%97%D7%A0%D7%95%D7%9B%D7%AA_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%94%D7%97%D7%93%D7%A9_%D7%A9%D7%9C_%D7%94%D7%93%D7%A1%D7%94,_%D7%94%D7%A8_%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100m6.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 600,
+   "height": 410,
+   "caption": "Salman Schocken, chairman of the university's governors, at the Hadassah opening, 1939"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PROF.%20Y.L.%20MAGNES%2C%20PRESIDENT%20OF%20THE%20HADASSAH%20MEDICAL%20CENTER%20IN%20JERUSALEM.%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8%20%D7%9E%D7%92%D7%A0%D7%A1%2C%20%D7%A0%D7%A9%D7%99%D7%90%20%D7%94%D7%9E%D7%A8%D7%9B%D7%96%20%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99%20%22%D7%94%D7%93%D7%A1%D7%94%22%20%D7%91%D7%94%D7%A8%20%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D824-110.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PROF._Y.L._MAGNES,_PRESIDENT_OF_THE_HADASSAH_MEDICAL_CENTER_IN_JERUSALEM._%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%9E%D7%92%D7%A0%D7%A1,_%D7%A0%D7%A9%D7%99%D7%90_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99_%22%D7%94%D7%93%D7%A1%D7%94%22_%D7%91%D7%94%D7%A8_%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D,_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D824-110.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945-06-05",
+   "width": 2052,
+   "height": 3066,
+   "caption": "Magnes, president of the Hadassah Medical Center in Jerusalem, 1945"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%95%D7%95%D7%A2%D7%99%D7%93%D7%94%20%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA%20%D7%A9%D7%9C%20%22%D7%94%D7%93%D7%A1%D7%94%22%2C%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%2C%20%D7%93%22%D7%A8%20%D7%99%D7%90%D7%A1%D7%A7%D7%99%20%D7%9E%D7%93%D7%91%D7%A8%2C%20%D7%9E%D7%90%D7%96%D7%99%D7%A0%D7%99%D7%9D%20%D7%93%22%D7%A8%20%D7%9E%D7%92%D7%A0%D7%A1%20%D7%95%D7%94%D7%92%D7%91%D7%A8%D7%AA%20%D7%90%D7%92%D7%A8%D7%95%D7%A0-ZKlugerPhotos-00132qi-907170685139236.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%95%D7%95%D7%A2%D7%99%D7%93%D7%94_%D7%94%D7%A9%D7%A0%D7%AA%D7%99%D7%AA_%D7%A9%D7%9C_%22%D7%94%D7%93%D7%A1%D7%94%22,_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D,_%D7%93%22%D7%A8_%D7%99%D7%90%D7%A1%D7%A7%D7%99_%D7%9E%D7%93%D7%91%D7%A8,_%D7%9E%D7%90%D7%96%D7%99%D7%A0%D7%99%D7%9D_%D7%93%22%D7%A8_%D7%9E%D7%92%D7%A0%D7%A1_%D7%95%D7%94%D7%92%D7%91%D7%A8%D7%AA_%D7%90%D7%92%D7%A8%D7%95%D7%A0-ZKlugerPhotos-00132qi-907170685139236.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 1129,
+   "height": 1152,
+   "caption": "Dr Yassky speaks at the Hadassah conference in Jerusalem as Magnes listens, 1945"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20Times--Urges%20Jews%20here%20to%20settle%20in%20Palestine...Rabbi%20Magnes%20Says%20Marvelous%20Progress%20Has%20Been%20Made%20in%20Zionist%20Colonies%20There.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Times--Urges_Jews_here_to_settle_in_Palestine...Rabbi_Magnes_Says_Marvelous_Progress_Has_Been_Made_in_Zionist_Colonies_There.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "The New York Times",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 498,
+   "height": 592,
+   "caption": "New York Times report on a speech by Rabbi Magnes, 19 May 1912"
   }
  ],
  "check": {

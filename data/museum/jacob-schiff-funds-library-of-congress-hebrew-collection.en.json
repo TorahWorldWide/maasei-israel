@@ -178,7 +178,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -293,7 +301,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -413,7 +424,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -576,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -714,7 +729,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1650,6 +1667,224 @@
     "s7"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Jacob%20Schiff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jacob_Schiff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aime Dupont",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2013-06-23",
+   "width": 2086,
+   "height": 3063,
+   "caption": "Portrait of Jacob Schiff"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ephraim%20Deinard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ephraim_Deinard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Schwadron Collection of the National Library of Israel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1929",
+   "width": 329,
+   "height": 473,
+   "caption": "Ephraim Deinard"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Struck%20Grafik%20JMBerlin%20GDR%2087%2021%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_87_21_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Struck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1913",
+   "width": 2027,
+   "height": 2468,
+   "caption": "Jacob Schiff in an etching by Hermann Struck, 1913"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1883%20Deinard%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1883_Deinard_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "R.A.G",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-05",
+   "width": 644,
+   "height": 1100,
+   "caption": "Title page of Ephraim Deinard's book of travels in the Orient, 1883"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gaynor%20%28and%29%20Schiff%20LCCN2014694294.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gaynor_(and)_Schiff_LCCN2014694294.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1913-09-13",
+   "width": 5735,
+   "height": 4147,
+   "caption": "Gaynor raising a shovel, with Schiff standing beside him"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberty%20Bonds%20-%20Public%20Gatherings%20-%20New%20York%20-%204th%20Campaign%20-%20Jacob%20H.%20Schiff%20makes%20stirring%20appeal%20in%20Liberty%20Loan%20address%20-%20NARA%20-%2045493319.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liberty_Bonds_-_Public_Gatherings_-_New_York_-_4th_Campaign_-_Jacob_H._Schiff_makes_stirring_appeal_in_Liberty_Loan_address_-_NARA_-_45493319.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1917",
+   "width": 9182,
+   "height": 6299,
+   "caption": "Jacob Schiff speaking in New York for the fourth Liberty Loan, October 1918"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Schiff%20in%20a%20boardroom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Schiff_in_a_boardroom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1918-08-16",
+   "width": 800,
+   "height": 581,
+   "caption": "Jacob Schiff (lower right corner) with the distributors of Jewish relief funds, 1918"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%27s%20Liberty%20loan%20committee%20LOC%2022362442234.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York%27s_Liberty_loan_committee_LOC_22362442234.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1917",
+   "width": 5747,
+   "height": 4178,
+   "caption": "New York's Liberty Loan Committee, with Jacob Schiff among its members, 1917"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Appleton%2C%20Gaynor%2C%20Schiff%20%26%20Ridder%20LCCN2014694293.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Appleton,_Gaynor,_Schiff_%26_Ridder_LCCN2014694293.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1913",
+   "width": 5722,
+   "height": 4197,
+   "caption": "Jacob Schiff and Mayor Gaynor on the steps of New York City Hall, September 1913"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collier%27s%201921%20Schiff%20Jacob%20Henry.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collier%27s_1921_Schiff_Jacob_Henry.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1921",
+   "width": 463,
+   "height": 785,
+   "caption": "Portrait drawing of Jacob Henry Schiff, published in 1921"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberty%20Loan%20parade%20LOC%2022980570159.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Liberty_Loan_parade_LOC_22980570159.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1917-10-24",
+   "width": 4928,
+   "height": 3359,
+   "caption": "Liberty Loan parade, with Jacob Schiff among the bankers, October 1917"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tafeln%20li.%20Kalonymos%20Wissotzky%20und%20re.%20Jakob%20Schiff%20Technion.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tafeln_li._Kalonymos_Wissotzky_und_re._Jakob_Schiff_Technion.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ulf Heinsohn",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-12",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Memorial plaques to Technion donors Wissotzky and Schiff, old Technion building, Haifa"
   }
  ],
  "check": {

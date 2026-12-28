@@ -469,7 +469,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -727,7 +729,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1564,6 +1568,43 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Even%20Ari%201966-02-01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Even_Ari_1966-02-01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photography department - Government Press Office",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1966-02-01",
+   "width": 730,
+   "height": 973,
+   "caption": "Professor Michael Even Ari lecturing on agricultural problems in the Negev, February 1966"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evenari%20Street%20Ramot%20Beersheva%20IMG%202242.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Evenari_Street_Ramot_Beersheva_IMG_2242.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eddau",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-05-05",
+   "width": 827,
+   "height": 1155,
+   "caption": "Street sign for Prof. Michael Evenari Street in Ramot, Beersheba, 2011"
   }
  ],
  "check": {

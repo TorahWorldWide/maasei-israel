@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Finders",
@@ -149,7 +151,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -206,7 +211,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -504,7 +512,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -618,7 +628,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -686,7 +700,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7",
+    "m8",
+    "m11",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1816,7 +1836,252 @@
    "date": "2000"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JesusBoat.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JesusBoat.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Travellers & Tinkers",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-18",
+   "width": 3716,
+   "height": 2908,
+   "caption": "The Sea of Galilee Boat on a metal frame, Yigal Alon Museum, Kibbutz Ginosar, 2016"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A1%D7%99%D7%A8%D7%94%20%D7%9E%D7%92%D7%99%D7%A0%D7%95%D7%A1%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A1%D7%99%D7%A8%D7%94_%D7%9E%D7%92%D7%99%D7%A0%D7%95%D7%A1%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PiniB",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-03-10",
+   "width": 3065,
+   "height": 2043,
+   "caption": "The boat from Ginosar, 2011"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginosar%20BW%207.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginosar_BW_7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2010-09-19",
+   "width": 3872,
+   "height": 2592,
+   "caption": "The ancient boat at the Yigal Allon Center, Kibbutz Ginosar, 2010"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%2C000%20year-old%20Galilee%20Boat%20%2825891250505%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2,000_year-old_Galilee_Boat_(25891250505).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-03-15",
+   "width": 2988,
+   "height": 5312,
+   "caption": "Lengthwise view of the 2,000-year-old Galilee Boat, Kibbutz Ginosar, 2016"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigal%20Allon%20Center%20-%20Yigal%20Alon%20Museum%2C%20Kibbutz%20Ginnosar%2C%20Sea%20of%20the%20Galilee%2C%20Israel%2007%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigal_Allon_Center_-_Yigal_Alon_Museum,_Kibbutz_Ginnosar,_Sea_of_the_Galilee,_Israel_07_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-11",
+   "width": 700,
+   "height": 450,
+   "caption": "Clay pot, lamp and nails on display at the Yigal Alon Museum, Kibbutz Ginosar, 2015"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginosar%20BW%208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginosar_BW_8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2010-09-19",
+   "width": 3872,
+   "height": 2592,
+   "caption": "A foam-coated exhibit at the Yigal Allon Center, Kibbutz Ginosar, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigal%20Allon%20Center%20-%20Yigal%20Alon%20Museum%2C%20Kibbutz%20Ginnosar%2C%20Sea%20of%20the%20Galilee%2C%20Israel%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigal_Allon_Center_-_Yigal_Alon_Museum,_Kibbutz_Ginnosar,_Sea_of_the_Galilee,_Israel_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-11",
+   "width": 450,
+   "height": 800,
+   "caption": "Chart of the types of wood in the boat, Yigal Alon Museum, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%2C000%20year-old%20Galilee%20Boat%20%2825590673480%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2,000_year-old_Galilee_Boat_(25590673480).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-03-15",
+   "width": 2988,
+   "height": 5312,
+   "caption": "Close view of the Galilee Boat's planks and metal support, Kibbutz Ginosar, 2016"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%2C000%20year-old%20Galilee%20Boat%20%2825891263305%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2,000_year-old_Galilee_Boat_(25891263305).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-03-15",
+   "width": 5312,
+   "height": 2988,
+   "caption": "Visitors beside the Galilee Boat at the museum in Kibbutz Ginosar, 2016"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginosar%20BW%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginosar_BW_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2010-09-19",
+   "width": 3872,
+   "height": 2592,
+   "caption": "The ancient boat in the display hall of the Yigal Allon Center, Kibbutz Ginosar, 2010"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2%2C000%20year-old%20Galilee%20Boat%20%2825891224685%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2,000_year-old_Galilee_Boat_(25891224685).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2016-03-15",
+   "width": 5312,
+   "height": 2988,
+   "caption": "The 2,000-year-old Galilee Boat from the side, Kibbutz Ginosar, 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginnosar%20IL%20Jesusboat%20WV.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginnosar_IL_Jesusboat_WV.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Grauesel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-03-22",
+   "width": 1000,
+   "height": 750,
+   "caption": "The ancient boat in Ginosar, 2010"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigal%20Allon%20Center%20-%20Yigal%20Alon%20Museum%2C%20Kibbutz%20Ginnosar%2C%20Sea%20of%20the%20Galilee%2C%20Israel%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigal_Allon_Center_-_Yigal_Alon_Museum,_Kibbutz_Ginnosar,_Sea_of_the_Galilee,_Israel_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hoshvilim",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-11",
+   "width": 800,
+   "height": 450,
+   "caption": "Yigal Alon Museum panel on the mystery around the 2,000-year-old boat, 2015"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

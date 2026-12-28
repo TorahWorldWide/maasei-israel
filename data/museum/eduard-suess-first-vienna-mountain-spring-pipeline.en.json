@@ -158,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -291,7 +293,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -427,7 +431,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -523,7 +529,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -593,7 +601,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -707,7 +716,14 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m14"
    ]
   }
  ],
@@ -1805,6 +1821,227 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Sue%C3%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Sue%C3%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef Kriehuber",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1869",
+   "width": 1200,
+   "height": 1800,
+   "caption": "Eduard Suess in a lithograph by Josef Kriehuber, 1869"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aqu%C3%A4dukt%20129021%20in%20A-2620%20St.%20Johann%20am%20Steinfelde.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aqu%C3%A4dukt_129021_in_A-2620_St._Johann_am_Steinfelde.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Heilinger",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-22",
+   "width": 6000,
+   "height": 4000,
+   "caption": "Aqueduct of the first Vienna water pipeline in St. Johann am Steinfelde, 2013"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hochquelle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hochquelle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Strauss, artist unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1874",
+   "width": 969,
+   "height": 1190,
+   "caption": "Cover of Eduard Strauss's \"Die Hochquelle\", commemorating Eduard Suess, 1874"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Sue%C3%9F%20Litho.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Sue%C3%9F_Litho.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Kaiser",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1862",
+   "width": 1319,
+   "height": 1979,
+   "caption": "Eduard Suess in a lithograph by Eduard Kaiser, 1862"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Suess00.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Suess00.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1890",
+   "width": 466,
+   "height": 591,
+   "caption": "Geologist Eduard Suess, around 1890"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V79%20D523%20Eduard%20Suess.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V79_D523_Eduard_Suess.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1911",
+   "width": 1226,
+   "height": 1658,
+   "caption": "Portrait of Eduard Suess, published in 1911"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Suess.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_Suess.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Suess",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1916",
+   "width": 2037,
+   "height": 3067,
+   "caption": "Drawn portrait of Eduard Suess, with his signature below"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Suess%20Schwarzenbergplatz%20Wien.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Suess_Schwarzenbergplatz_Wien.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert Ortner",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010",
+   "width": 3000,
+   "height": 2000,
+   "caption": "Bust of Eduard Suess at Schwarzenbergplatz, Vienna, 2010"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D1%8E%D1%81%D1%82%20%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4%D1%83%20%D0%97%D1%8E%D1%81%D1%81%D1%83%20%D0%B2%20%D0%92%D0%B5%D0%BD%D0%B5.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8E%D1%81%D1%82_%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4%D1%83_%D0%97%D1%8E%D1%81%D1%81%D1%83_%D0%B2_%D0%92%D0%B5%D0%BD%D0%B5.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GvozdevN",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-06-06",
+   "width": 2854,
+   "height": 4472,
+   "caption": "The monument to Eduard Suess at Schwarzenbergplatz, Vienna, 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Suess%20-%20Bust%20in%20the%20Aula%20of%20the%20Academy%20of%20Sciences%2C%20Vienna%20-%20hu%20-8512.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Suess_-_Bust_in_the_Aula_of_the_Academy_of_Sciences,_Vienna_-_hu_-8512.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-11",
+   "width": 3107,
+   "height": 4547,
+   "caption": "Bust of Eduard Suess from 1957 in the Academy of Sciences, Vienna"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gro%C3%9Fe%20Mohrengasse%2025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fe_Mohrengasse_25.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ricardalovesmonuments",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2018",
+   "width": 3846,
+   "height": 3024,
+   "caption": "The house where Eduard Suess lived, Grosse Mohrengasse 25, Vienna, 2018"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portraits%20vom%20Internationalen%20Geographenkongress%20in%20Berlin%2C%201899.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portraits_vom_Internationalen_Geographenkongress_in_Berlin,_1899.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographers not credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1899",
+   "width": 1487,
+   "height": 859,
+   "caption": "Suess among portraits from the International Geographical Congress in Berlin, 1899"
   }
  ],
  "check": {

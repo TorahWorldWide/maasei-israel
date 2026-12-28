@@ -155,7 +155,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m8",
+    "m13",
+    "m14"
    ]
   },
   {
@@ -199,7 +203,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +279,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -307,7 +315,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -369,7 +379,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -516,7 +528,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -603,7 +617,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -638,7 +654,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -713,7 +733,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1712,6 +1735,284 @@
    ],
    "spoken": "es",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Camondo%20and%20his%20grandson.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Camondo_and_his_grandson.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1868",
+   "width": 335,
+   "height": 429,
+   "caption": "אברהם-סלומון דה קמונדו ונכדו נסים, פריז, בסביבות 1868"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Salomon%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Salomon_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Joly de Saint François, Abdullah frères",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1868",
+   "width": 298,
+   "height": 481,
+   "caption": "אברהם-סלומון קמונדו, בסביבות 1868"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Salomon%20de%20Camondo%20circa%201860.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Salomon_de_Camondo_circa_1860.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1860",
+   "width": 494,
+   "height": 800,
+   "caption": "אברהם-סלומון דה קמונדו בצילום סטודיו, ככל הנראה סביב 1860"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Salomon%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Salomon_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1860",
+   "width": 2565,
+   "height": 2388,
+   "caption": "אברהם-סלומון דה קמונדו בתחריט מהמאה ה-19"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham-B%C3%A9hor%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham-B%C3%A9hor_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1880",
+   "width": 2192,
+   "height": 2898,
+   "caption": "אברהם-בכור דה קמונדו, בסביבות 1880"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Behor%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Behor_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bonnat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1882",
+   "width": 403,
+   "height": 530,
+   "caption": "אברהם-בכור דה קמונדו בציור של לאון בונה, 1882"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Comte%20Nissim%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Comte_Nissim_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carolus-Duran",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1882",
+   "width": 369,
+   "height": 493,
+   "caption": "הרוזן נסים דה קמונדו בציור של קרולוס-דוראן, 1882"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camondo-stairs-in-Istanbul.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camondo-stairs-in-Istanbul.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edal Anton Lefterov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-05-24",
+   "width": 1500,
+   "height": 2000,
+   "caption": "מדרגות קמונדו באיסטנבול, שבנתה משפחת קמונדו"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C4%B0stanbul%20-%20Kamondo%20Merdivenleri%20-%20Mart%202013.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Kamondo_Merdivenleri_-_Mart_2013.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "VikiPicture",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-04",
+   "width": 3072,
+   "height": 2304,
+   "caption": "מבט אל מדרגות קמונדו מהרחוב, איסטנבול, מרץ 2013"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camondo%20Stairs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camondo_Stairs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-04-17",
+   "width": 2887,
+   "height": 1908,
+   "caption": "העיקולים של מדרגות קמונדו, 2023"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bankalar%20Caddesi%20%C5%9Eubat%202012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bankalar_Caddesi_%C5%9Eubat_2012.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "VikiPicture",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-02-19",
+   "width": 1600,
+   "height": 1200,
+   "caption": "רחוב הבנקים (בנקלר ג'אדסי) באיסטנבול, פברואר 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stemma%20della%20famiglia%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stemma_della_famiglia_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Consulta Araldica, 1868",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1868-08-18",
+   "width": 701,
+   "height": 742,
+   "caption": "סמל האצולה של משפחת קמונדו, שהוענק באיטליה ב-18 באוגוסט 1868"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20Nissim%20de%20Camondo%20genealogie.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Nissim_de_Camondo_genealogie.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chatsam",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-02-05",
+   "width": 3384,
+   "height": 4629,
+   "caption": "לוח אילן היוחסין של משפחת קמונדו במוזיאון נסים דה קמונדו"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B4tel%20de%20Camondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Camondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moonik",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-09-19",
+   "width": 4288,
+   "height": 2848,
+   "caption": "ארמון קמונדו בפריז, נבנה עבור אברהם דה קמונדו בשנים 1874 עד 1875"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20de-CAMONDO%20M%20CIM-Paris-Montmartre%2803%29%202015-04.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HC_de-CAMONDO_M_CIM-Paris-Montmartre(03)_2015-04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ederolland EdR",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-04-28",
+   "width": 2448,
+   "height": 3264,
+   "caption": "קפלת הקבורה של משפחת קמונדו בבית הקברות מונמארטר בפריז"
   }
  ],
  "check": {

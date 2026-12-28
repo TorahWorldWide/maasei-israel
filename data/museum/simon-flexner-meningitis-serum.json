@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -330,7 +332,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -372,7 +377,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -434,7 +441,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -587,7 +597,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -724,7 +736,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1625,7 +1640,153 @@
    "date": "1946-05-03"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V81%20D622%20Simon%20Flexner.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V81_D622_Simon_Flexner.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912",
+   "width": 1637,
+   "height": 2159,
+   "caption": "סיימון פלקסנר, תצלום שפורסם ב־1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meningitis%20-%20Lumbar%20puncture.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meningitis_-_Lumbar_puncture.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown, maybe L.A. Marty, M.D, Kansas City (author of other photographies in this book)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913",
+   "width": 1934,
+   "height": 1462,
+   "caption": "ניקור מותני והזרקת הנסיוב נגד דלקת קרום המוח, תצלום מספר משנת 1913"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pediatrics.%20%281910%29%20%2814581028170%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pediatrics._(1910)_(14581028170).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1910",
+   "width": 2304,
+   "height": 3542,
+   "caption": "איור מ־1910: הזרקת הנסיוב של פלקסנר לחדרי המוח דרך המרפס"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V70%20D191%20Simon%20Flexner.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V70_D191_Simon_Flexner.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 774,
+   "height": 1135,
+   "caption": "סיימון פלקסנר, 1907"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon%20Flexner%2056431240R.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simon_Flexner_56431240R.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berlin Publishing Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1911",
+   "width": 4159,
+   "height": 5811,
+   "caption": "דוקטור סיימון פלקסנר, 1911"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20S.%20Flexner%20LCCN2014702184.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._S._Flexner_LCCN2014702184.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1915",
+   "width": 3322,
+   "height": 4871,
+   "caption": "דוקטור סיימון פלקסנר, 1915"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simon%20flexner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simon_flexner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "author of photograph unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1419,
+   "height": 1536,
+   "caption": "דיוקן של דוקטור סיימון פלקסנר"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rockefeller%20University.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rockefeller_University.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:KaurJmeb",
+   "licence": "CC BY 1.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/1.0",
+   "date": "2006-08-11",
+   "width": 640,
+   "height": 480,
+   "caption": "אוניברסיטת רוקפלר, 2006"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

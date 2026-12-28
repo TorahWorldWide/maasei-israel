@@ -44,7 +44,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -139,7 +141,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s2",
@@ -231,7 +235,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -280,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -418,7 +426,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -503,7 +520,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -565,7 +585,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -654,7 +676,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +749,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1664,7 +1696,405 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore%20von%20Karman%20-%20GPN-2000-001500.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theodore_von_Karman_-_GPN-2000-001500.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NACA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1950-01-01",
+   "width": 2817,
+   "height": 2216,
+   "caption": "Theodore von Kármán beside a blackboard full of formulas"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JanMayen%20with%20cloud%20vortices1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JanMayen_with_cloud_vortices1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Image courtesy of MODIS Rapid Response Project at NASA/GSFC",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2005-05-16",
+   "width": 1200,
+   "height": 1600,
+   "caption": "A von Kármán vortex street in clouds by Jan Mayen island, satellite view, 2005"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Von%20Karman%20and%20JATO%20Team%20-%20GPN-2000-001652.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Von_Karman_and_JATO_Team_-_GPN-2000-001652.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NACA / JPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1940-01-01",
+   "width": 2958,
+   "height": 2397,
+   "caption": "Von Kármán, in a black coat, sketches a plan on an airplane wing as his JATO team looks on"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20von%20K%C3%A1rm%C3%A1n%2C%20posed%20in%20his%20office%20chair.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._von_K%C3%A1rm%C3%A1n,_posed_in_his_office_chair.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL-Caltech",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1957-03-30",
+   "width": 3000,
+   "height": 3795,
+   "caption": "Theodore von Kármán in his office chair, 1957"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Left-right%20Ludwig%20Prandtl%2C%20Theodore%20Von%20Karman%2C%20Tsien%20Hsue-sen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Left-right_Ludwig_Prandtl,_Theodore_Von_Karman,_Tsien_Hsue-sen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Army",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 1080,
+   "height": 703,
+   "caption": "From left: Ludwig Prandtl, Tsien Hsue-sen and Theodore von Kármán, May 1945"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Von%20K%C3%A1rm%C3%A1n%20receives%20National%20Medal%20of%20Science%20%28JFKWHP-AR7727-A%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Von_K%C3%A1rm%C3%A1n_receives_National_Medal_of_Science_(JFKWHP-AR7727-A).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abbie Rowe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1963-02-18",
+   "width": 3000,
+   "height": 2350,
+   "caption": "President Kennedy and von Kármán at the National Medal of Science ceremony, 1963"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Von%20K%C3%A1rm%C3%A1n%20receives%20National%20Medal%20of%20Science%20%28JFKWHP-AR7727-D%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Von_K%C3%A1rm%C3%A1n_receives_National_Medal_of_Science_(JFKWHP-AR7727-D).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abbie Rowe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1963-02-18",
+   "width": 1000,
+   "height": 783,
+   "caption": "Kennedy presents von Kármán with the National Medal of Science in the Rose Garden, 1963"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Von%20K%C3%A1rm%C3%A1n%20receives%20National%20Medal%20of%20Science%20%28JFKWHP-KN-C26778%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Von_K%C3%A1rm%C3%A1n_receives_National_Medal_of_Science_(JFKWHP-KN-C26778).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert L. Knudsen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1963-02-18",
+   "width": 982,
+   "height": 1000,
+   "caption": "Von Kármán speaks after receiving the National Medal of Science, White House, 1963"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore%20von%20K%C3%A1rm%C3%A1n%20230419-F-F3405-0001%20%28restored%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theodore_von_K%C3%A1rm%C3%A1n_230419-F-F3405-0001_(restored).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Air Force",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1959-10-30",
+   "width": 6000,
+   "height": 4987,
+   "caption": "Von Kármán, left, inspects wind tunnel models at Arnold Air Force Base, Tennessee, 1959"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore%20von%20K%C3%A1rm%C3%A1n%20230419-F-F3405-0006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theodore_von_K%C3%A1rm%C3%A1n_230419-F-F3405-0006.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Air Force",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1959-10-30",
+   "width": 6000,
+   "height": 4872,
+   "caption": "Von Kármán looks at a model of an Atlas missile at Arnold Air Force Base, Tennessee, 1959"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugh%20Dryden%20Touring%20Aeronautical%20Research%20Facilities%20in%20Germany%20-%20GPN-2002-000093.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugh_Dryden_Touring_Aeronautical_Research_Facilities_in_Germany_-_GPN-2002-000093.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hugh L. Dryden Papers, Milton S. Eisenhower Library, Johns Hopkins University.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945-05-19",
+   "width": 2613,
+   "height": 1613,
+   "caption": "Dryden, Lockspeiser, von Kármán and Rowe touring research facilities in Germany, 1945"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodor%20von%20K%C3%A1rm%C3%A1n%20sketch%201931.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Theodor_von_K%C3%A1rm%C3%A1n_sketch_1931.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Rudolph Gist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1931",
+   "width": 1500,
+   "height": 1900,
+   "caption": "A 1931 sketch of von Kármán, professor at the California Institute of Technology"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JPL%20Key%20Figures%20-%20GPN-2000-000488.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JPL_Key_Figures_-_GPN-2000-000488.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1960-01-01",
+   "width": 2836,
+   "height": 2235,
+   "caption": "From left: William Pickering, Theodore von Kármán and Frank Malina"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Early%20liquid%20rocket%20motor%20tests%20near%20the%20present%20site%20of%20JPL%20m-49.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Early_liquid_rocket_motor_tests_near_the_present_site_of_JPL_m-49.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1936-11-28",
+   "width": 728,
+   "height": 764,
+   "caption": "Rocket motor test by Caltech students guided by von Kármán, November 28, 1936"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JATO%20Flight%20Test%20Crew%20-%20GPN-2000-001537.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JATO_Flight_Test_Crew_-_GPN-2000-001537.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1941-08-12",
+   "width": 3040,
+   "height": 1959,
+   "caption": "Flight test crew for jet-assisted take-off, including Frank Malina, 1941"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PKZ-helikopter%20ind%C3%ADt%C3%A1s%20el%C5%91tt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PKZ-helikopter_ind%C3%ADt%C3%A1s_el%C5%91tt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1917",
+   "width": 1500,
+   "height": 972,
+   "caption": "The PKZ helicopter, designed by Petróczy, Kármán and Zurovecz, 1917"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20PKZ-helikopter%2050%20m%C3%A9ter%20magass%C3%A1gban.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_PKZ-helikopter_50_m%C3%A9ter_magass%C3%A1gban.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1918",
+   "width": 460,
+   "height": 603,
+   "caption": "The PKZ 2 helicopter at a height of 50 metres, spring 1918"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bell%20X-1%20in%20flight.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bell_X-1_in_flight.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://afftc.edwards.af.mil/history/docs_html/aircraft/x-1_test_program.html archive copy at the Wayback Machine (photo link in first paragraph).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1821,
+   "height": 1462,
+   "caption": "The Bell X-1 in flight"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C3%B3dor%20K%C3%A1rm%C3%A1n%20plaque%20Budapest08.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:T%C3%B3dor_K%C3%A1rm%C3%A1n_plaque_Budapest08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fekist",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-02-09",
+   "width": 1834,
+   "height": 1364,
+   "caption": "Plaque to von Kármán on the house where he was born in Budapest, 2011"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karman%20Todor%20G%C3%B6ttinger%20Gedenktafel.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karman_Todor_G%C3%B6ttinger_Gedenktafel.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stefan Bellini",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-06-25",
+   "width": 2444,
+   "height": 1581,
+   "caption": "Memorial plaque to Theodore von Kármán in Göttingen, 2021"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tacoma%20Narrows%20Bridge%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_Bridge_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lderendi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2009-06-14",
+   "width": 3088,
+   "height": 2056,
+   "caption": "The Tacoma Narrows bridges in 2009: the new one from 2007 and the old one from 1950"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Medal%20of%20Science.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Medal_of_Science.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Science Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2014-06-09",
+   "width": 626,
+   "height": 594,
+   "caption": "The front of the United States National Medal of Science"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

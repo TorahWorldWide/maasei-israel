@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -330,7 +332,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -384,7 +388,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -459,7 +465,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -593,7 +601,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -641,7 +657,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -1610,7 +1628,193 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Lubin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Lubin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Credited to Fotografie Fils d'Alexandria, Rome; restored by uploader",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s9"
+   ],
+   "date": "1919",
+   "width": 1609,
+   "height": 2496,
+   "caption": "David Lubin seated in a chair, a Rome studio portrait, before 1919"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20David%20Lubin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_David_Lubin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 1037,
+   "height": 1467,
+   "caption": "Portrait of David Lubin, no later than 1906"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Lubin%204548.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Lubin_4548.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carlomorino",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-15",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The front of Villa Lubin, inside the Villa Borghese, 2016"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Lubin%204547.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Lubin_4547.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carlomorino",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-15",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Villa Lubin, inside the Villa Borghese, seen from an angle, 2016"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vitorio%20Emanuel%20III.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vitorio_Emanuel_III.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mario Nunes Vais",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1918",
+   "width": 517,
+   "height": 762,
+   "caption": "Vittorio Emanuele III, 1918"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Lubin%204546.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Lubin_4546.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carlomorino",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-15",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Villa Lubin seen through the trees, 2016"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Lubin%204545.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Lubin_4545.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carlomorino",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-15",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Pine trees in front of Villa Lubin, 2016"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lemmo%20Rossi-Scotti%20-%20Il%20trionfo%20di%20Cerere%2C%20detta%20anche%20Europa%2C%20seguita%20dal%20corteggio%20delle%20Nazioni.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lemmo_Rossi-Scotti_-_Il_trionfo_di_Cerere,_detta_anche_Europa,_seguita_dal_corteggio_delle_Nazioni.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lemmo Rossi-Scotti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1908",
+   "width": 1229,
+   "height": 797,
+   "caption": "The Triumph of Ceres, followed by the Court of Nations, by Lemmo Rossi-Scotti, 1908"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo%20Cozza%20-%20L%27agricoltura%20dalle%20epoche%20barbariche%20fino%20ai%20tempi%20della%20Roma%20Imperiale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolfo_Cozza_-_L%27agricoltura_dalle_epoche_barbariche_fino_ai_tempi_della_Roma_Imperiale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lemmo Rossi-Scotti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910",
+   "width": 1233,
+   "height": 539,
+   "caption": "A painting of agriculture from barbaric times to imperial Rome, before 1910"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo%20Cozza%20-%20I%20grandi%20navigatori%2C%20gli%20astronomi%20e%20i%20naturalisti%20dal%20secolo%20XIII%20al%20XVIII%20alla%20scoperta%20del%20mondo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolfo_Cozza_-_I_grandi_navigatori,_gli_astronomi_e_i_naturalisti_dal_secolo_XIII_al_XVIII_alla_scoperta_del_mondo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolfo Cozza",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910",
+   "width": 1235,
+   "height": 805,
+   "caption": "Unfinished work by Adolfo Cozza: navigators, astronomers and naturalists, 1910"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

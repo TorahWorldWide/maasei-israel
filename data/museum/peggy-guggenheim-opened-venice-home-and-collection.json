@@ -219,7 +219,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -281,7 +284,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -391,7 +397,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -504,7 +514,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -552,7 +566,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -632,7 +649,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -713,7 +733,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1756,6 +1779,286 @@
     "s1"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peggy%20Guggenheim%2C%20Lo%20Specchio%20%281958%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peggy_Guggenheim,_Lo_Specchio_(1958).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1958",
+   "width": 1827,
+   "height": 2393,
+   "caption": "פגי גוגנהיים במיטה עם כלביה, 1958"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pal%20Venier%20dei%20Leone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pal_Venier_dei_Leone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abxbay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-02",
+   "width": 3767,
+   "height": 2476,
+   "caption": "ארמון ונייר דיי לאוני, מוזיאון גוגנהיים בוונציה, יוני 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peggy%20Guggenheim%201937.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peggy_Guggenheim_1937.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "archives familiales",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 802,
+   "height": 1724,
+   "caption": "פגי גוגנהיים, 1937"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20Venedig.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Venedig.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 2127,
+   "height": 1313,
+   "caption": "מוזיאון גוגנהיים בוונציה, במבט מהמים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museu%20Guggenheim%20de%20Ven%C3%A8cia.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Museu_Guggenheim_de_Ven%C3%A8cia.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joanbanjo",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 3657,
+   "height": 2728,
+   "caption": "אוסף פגי גוגנהיים בוונציה, אפריל 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fondazione%20Guggenheim%20Venezia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fondazione_Guggenheim_Venezia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maspez",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-10-04",
+   "width": 726,
+   "height": 493,
+   "caption": "ראש אריה מאבן ושם האוסף על קיר מוזיאון גוגנהיים בוונציה, 2023"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guggenheim%20Collection%20Venezia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guggenheim_Collection_Venezia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maspez",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-10-03",
+   "width": 613,
+   "height": 426,
+   "caption": "שלט אבן של אוסף פגי גוגנהיים בוונציה, 2023"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Art%20of%20This%20Century%20advertisement.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Art_of_This_Century_advertisement.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Art of This Century gallery",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1945-03-01",
+   "width": 2627,
+   "height": 1681,
+   "caption": "מודעה של גלריית אמנות המאה הזאת, 1945"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/31%20Mulheres%2C%20Uma%20Exposi%C3%A7%C3%A3o%20de%20Peggy%20Guggenheim%2C%20CCB%2C%20Lisboa%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:31_Mulheres,_Uma_Exposi%C3%A7%C3%A3o_de_Peggy_Guggenheim,_CCB,_Lisboa_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GualdimG",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-16",
+   "width": 1345,
+   "height": 1009,
+   "caption": "התערוכה ״31 נשים, תערוכה של פגי גוגנהיים״ בליסבון, מרץ 2025"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/31%20Mulheres%2C%20Uma%20Exposi%C3%A7%C3%A3o%20de%20Peggy%20Guggenheim%2C%20CCB%2C%20Lisboa%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:31_Mulheres,_Uma_Exposi%C3%A7%C3%A3o_de_Peggy_Guggenheim,_CCB,_Lisboa_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GualdimG",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-16",
+   "width": 1045,
+   "height": 784,
+   "caption": "הכניסה לתערוכה ״31 נשים, תערוכה של פגי גוגנהיים״ בליסבון, 2025"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Study%20for%20Tableau%20III%2C%201914.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Study_for_Tableau_III,_1914.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Piet Mondriaan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 365,
+   "height": 553,
+   "caption": "רישום הכנה של פיט מונדריאן, 1914, אוסף פגי גוגנהיים בוונציה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan%20Gris%20bottle.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Juan_Gris_bottle.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Juan Gris",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 468,
+   "height": 553,
+   "caption": "״בקבוק רום ועיתון״ של חואן גריס, אוסף פגי גוגנהיים בוונציה"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20Ferragamo%20Firenze%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Museo_Ferragamo_Firenze_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manuelarosi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-02-06",
+   "width": 3024,
+   "height": 4032,
+   "caption": "נעל שעוצבה לפגי גוגנהיים ב-1937, מוזיאון פרגמו בפירנצה"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lapide%20cani%20Guggenheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lapide_cani_Guggenheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maspez",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-10-05",
+   "width": 430,
+   "height": 614,
+   "caption": "לוח הזיכרון לכלביה של פגי גוגנהיים, 2023"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20von%20Peggy%20Guggenheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_von_Peggy_Guggenheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "High Contrast",
+   "licence": "CC BY 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "date": "2012",
+   "width": 2900,
+   "height": 2200,
+   "caption": "קברה של פגי גוגנהיים בוונציה, 2012"
   }
  ],
  "check": {

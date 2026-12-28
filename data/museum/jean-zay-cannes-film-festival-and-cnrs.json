@@ -159,7 +159,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -215,7 +221,12 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -716,7 +727,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1738,6 +1754,269 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Zay%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jean_Zay_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1936",
+   "width": 534,
+   "height": 766,
+   "caption": "ז'אן זיי, בסביבות 1936"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabinet%20ministeriel%201937.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cabinet_ministeriel_1937.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2014-04-07",
+   "width": 6610,
+   "height": 4780,
+   "caption": "ז'אן זיי (במרכז) בישיבת הממשלה החדשה של שוטאן במלון מטיניון, 1937"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gouvernement%20L%C3%A9on%20Blum%20-%20mars%201938.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gouvernement_L%C3%A9on_Blum_-_mars_1938.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Manuel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938-03-14",
+   "width": 770,
+   "height": 537,
+   "caption": "ממשלת לאון בלום ביציאה מארמון האליזה, וז'אן זיי בין השרים, 14 במרץ 1938"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maison%20natale%20Jean%20Zay.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maison_natale_Jean_Zay.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Parisette",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-01-21",
+   "width": 1126,
+   "height": 845,
+   "caption": "לוח זיכרון על הבית שבו נולד ז'אן זיי"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germaine%20Tillion%2C%20Genevi%C3%A8ve%20de%20Gaulle-Anthonioz%2C%20Pierre%20Brossolette%20et%20Jean%20Zay%20rentrent%20au%20Panth%C3%A9on%2014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Germaine_Tillion,_Genevi%C3%A8ve_de_Gaulle-Anthonioz,_Pierre_Brossolette_et_Jean_Zay_rentrent_au_Panth%C3%A9on_14.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yann Caradec from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-05-27",
+   "width": 4100,
+   "height": 2803,
+   "caption": "הפנתאון בפריז מואר לכבוד הכנסת ז'אן זיי ושלושה נוספים, 27 במאי 2015"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germaine%20Tillion%2C%20Genevi%C3%A8ve%20de%20Gaulle-Anthonioz%2C%20Pierre%20Brossolette%20et%20Jean%20Zay%20rentrent%20au%20Panth%C3%A9on%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Germaine_Tillion,_Genevi%C3%A8ve_de_Gaulle-Anthonioz,_Pierre_Brossolette_et_Jean_Zay_rentrent_au_Panth%C3%A9on_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "_RoScO_ from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-05-27",
+   "width": 3183,
+   "height": 2115,
+   "caption": "ארבעת הארונות בדרך לפנתאון, ובהם של ז'אן זיי, פריז, 27 במאי 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germaine%20Tillion%2C%20Genevi%C3%A8ve%20de%20Gaulle-Anthonioz%2C%20Pierre%20Brossolette%20et%20Jean%20Zay%20rentrent%20au%20Panth%C3%A9on%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Germaine_Tillion,_Genevi%C3%A8ve_de_Gaulle-Anthonioz,_Pierre_Brossolette_et_Jean_Zay_rentrent_au_Panth%C3%A9on_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "_RoScO_ from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-05-27",
+   "width": 2885,
+   "height": 1917,
+   "caption": "משמר כבוד נושא ארון בטקס ההכנסה לפנתאון, פריז, 27 במאי 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germaine%20Tillion%2C%20Genevi%C3%A8ve%20de%20Gaulle-Anthonioz%2C%20Pierre%20Brossolette%20et%20Jean%20Zay%20rentrent%20au%20Panth%C3%A9on%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Germaine_Tillion,_Genevi%C3%A8ve_de_Gaulle-Anthonioz,_Pierre_Brossolette_et_Jean_Zay_rentrent_au_Panth%C3%A9on_05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yann Caradec from Paris, France",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-05-27",
+   "width": 4488,
+   "height": 3370,
+   "caption": "פנים הפנתאון בערב הכנסת ז'אן זיי ושלושה נוספים, 27 במאי 2015"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Jean%20Zay%20%281904%E2%80%931944%29%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Jean_Zay_(1904%E2%80%931944)_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoine Rex",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-10-17",
+   "width": 4608,
+   "height": 3456,
+   "caption": "קברו הקודם של ז'אן זיי בבית הקברות הגדול באורליאן"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Jean%20Zay%20%281904%E2%80%931944%29%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Jean_Zay_(1904%E2%80%931944)_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoine Rex",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-10-17",
+   "width": 4608,
+   "height": 3456,
+   "caption": "הכתובת על קברו הקודם של ז'אן זיי באורליאן"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orl%C3%A9ans%20-%20lyc%C3%A9e%20Jean-Zay.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_-_lyc%C3%A9e_Jean-Zay.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fab5669",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-12",
+   "width": 2448,
+   "height": 3264,
+   "caption": "תיכון ז'אן זיי באורליאן, 2017"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orl%C3%A9ans%20-%20lyc%C3%A9e%20Jean-Zay%20%2802%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_-_lyc%C3%A9e_Jean-Zay_(02).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fab5669",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-14",
+   "width": 2448,
+   "height": 3264,
+   "caption": "הכניסה המערבית לתיכון ז'אן זיי באורליאן, 2018"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20de%20Jean%20Zay.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monument_de_Jean_Zay.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Griolin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-09",
+   "width": 2736,
+   "height": 3648,
+   "caption": "אנדרטה לזכר ז'אן זיי"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beaumont%20Jean-Zay%200711.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beaumont_Jean-Zay_0711.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Romary",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 2807,
+   "height": 2486,
+   "caption": "לוח הוקרה לז'אן זיי בבית הספר היסודי על שמו בבומון, צרפת"
   }
  ],
  "check": {

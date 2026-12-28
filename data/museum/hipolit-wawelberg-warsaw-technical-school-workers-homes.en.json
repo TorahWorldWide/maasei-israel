@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -205,7 +207,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s3",
@@ -253,7 +259,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -320,7 +328,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -375,7 +385,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -452,7 +465,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m4",
+    "m15",
+    "m17"
    ]
   },
   {
@@ -501,7 +518,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -568,7 +588,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -629,7 +651,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -711,7 +736,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m14",
+    "m18",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1619,6 +1649,391 @@
    ],
    "spoken": "pl",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimierz%20Teofil%20Pochwalski%20-%20Portrait%20of%20Hipolit%20Wawelberg%20-%20MP%201266%20MNW%20-%20National%20Museum%20in%20Warsaw.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kazimierz_Teofil_Pochwalski_-_Portrait_of_Hipolit_Wawelberg_-_MP_1266_MNW_-_National_Museum_in_Warsaw.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kazimierz Pochwalski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1893",
+   "width": 1795,
+   "height": 2500,
+   "caption": "Hipolit Wawelberg in a painting by Kazimierz Pochwalski, 1893"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20-%20Widok%20z%20ulicy%20G%C3%B3rczewskiej.%20Dom%20I-szy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_-_Widok_z_ulicy_G%C3%B3rczewskiej._Dom_I-szy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1904",
+   "width": 3156,
+   "height": 2484,
+   "caption": "The first house of the Wawelberg colony, seen from Górczewska Street, circa 1904"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20-%20Dom%20III-ci.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_-_Dom_III-ci.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1904",
+   "width": 3226,
+   "height": 2578,
+   "caption": "The third house of the Wawelberg colony, circa 1904"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20-%20Pralnia%20i%20k%C4%85piele.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_-_Pralnia_i_k%C4%85piele.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1904",
+   "width": 3080,
+   "height": 2522,
+   "caption": "The laundry and baths of the Wawelberg colony, circa 1904"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20-%20Dom%20I-szy.%20Widok%20z%20podw%C3%B3rza.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_-_Dom_I-szy._Widok_z_podw%C3%B3rza.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1904",
+   "width": 3077,
+   "height": 2552,
+   "caption": "The first house of the Wawelberg colony, seen from the courtyard, circa 1904"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20-%20Dom%20II-gi.%20Widok%20z%20podw%C3%B3rza.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_-_Dom_II-gi._Widok_z_podw%C3%B3rza.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1904",
+   "width": 3121,
+   "height": 2550,
+   "caption": "The second house of the Wawelberg colony, seen from the courtyard, circa 1904"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hipolit%20Wawelberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hipolit_Wawelberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brak danych",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1904",
+   "width": 1781,
+   "height": 2263,
+   "caption": "Hipolit Wawelberg, a portrait published circa 1904"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hipolit%20Wawelberg%20%2854569%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hipolit_Wawelberg_(54569).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=54569 Biesiada Literacka. T. 52, 1901 nr 43 s. 335",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1901",
+   "width": 3166,
+   "height": 3401,
+   "caption": "Hipolit Wawelberg, a printed portrait from 1901"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanis%C5%82aw%20Rotwand%20%2861518%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Rotwand_(61518).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mieczkowski, Jan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1897",
+   "width": 762,
+   "height": 1104,
+   "caption": "Stanisław Rotwand, 1897"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rotvand%20Stanislav%20Matveevich.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rotvand_Stanislav_Matveevich.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "М.Л. Левенсон",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1915",
+   "width": 410,
+   "height": 539,
+   "caption": "Stanisław Rotwand, a photograph from a 1915 book"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zlota%20Ksiega%20przemyslu%20fabrycznego%201899%20%2853832806%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zlota_Ksiega_przemyslu_fabrycznego_1899_(53832806).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2789,
+   "height": 3743,
+   "caption": "A page on Hipolit Wawelberg and Stanisław Rotwand in a book from 1899"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studenci%20Szko%C5%82y%20In%C5%BCynierskiej%20im.%20Hipolita%20Wawelberga%20i%20Stanis%C5%82awa%20Rotwanda%20podczas%20zaj%C4%99%C4%87%20praktycznych%201949.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Studenci_Szko%C5%82y_In%C5%BCynierskiej_im._Hipolita_Wawelberga_i_Stanis%C5%82awa_Rotwanda_podczas_zaj%C4%99%C4%87_praktycznych_1949.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1949",
+   "width": 3500,
+   "height": 2205,
+   "caption": "Students of the Wawelberg and Rotwand engineering school in a practical class, 1949"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Studenci%20Szko%C5%82y%20In%C5%BCynierskiej%20im.%20Hipolita%20Wawelberga%20i%20Stanis%C5%82awa%20Rotwanda%20na%20wyk%C5%82adzie%20ok.%201950.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Studenci_Szko%C5%82y_In%C5%BCynierskiej_im._Hipolita_Wawelberga_i_Stanis%C5%82awa_Rotwanda_na_wyk%C5%82adzie_ok._1950.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1950",
+   "width": 3500,
+   "height": 2240,
+   "caption": "Students of the Wawelberg and Rotwand engineering school at a lecture, circa 1950"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dom%20przy%20ulicy%20Wawelberga%203%20w%20Warszawie%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dom_przy_ulicy_Wawelberga_3_w_Warszawie_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY 3.0 pl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+   "date": "2026-04-25",
+   "width": 7028,
+   "height": 4664,
+   "caption": "The house at 3 Wawelberg Street in Warsaw, April 2026"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budynek%20przy%20ul.%20G%C3%B3rczewskiej%2015A%20w%20Warszawie.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budynek_przy_ul._G%C3%B3rczewskiej_15A_w_Warszawie.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusz Opasiński",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-24",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The building at 15A Górczewska Street in the Wawelberg colony, 2012"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budynek%20przy%20ul.%20G%C3%B3rczewskiej%2015%20w%20Warszawie.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budynek_przy_ul._G%C3%B3rczewskiej_15_w_Warszawie.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusz Opasiński",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-24",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The building at 15 Górczewska Street in the Wawelberg colony, 2012"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budynek%20przy%20ul.%20G%C3%B3rczewskiej%2015%20w%20Warszawie%20%283%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budynek_przy_ul._G%C3%B3rczewskiej_15_w_Warszawie_(3).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusz Opasiński",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-24",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The gateway of the building at 15 Górczewska Street, Warsaw, 2012"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolonia%20Wawelberga%20%28widok%20od%20ul.%20Wawelberga%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolonia_Wawelberga_(widok_od_ul._Wawelberga).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusz Opasiński",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-24",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The Wawelberg colony seen from Wawelberg Street, 2012"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/7-9%20Nevsky%2010%20fromBrLn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:7-9_Nevsky_10_fromBrLn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roobit at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1000,
+   "height": 676,
+   "caption": "The Wawelberg bank building at the end of a street"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/7-9%20Nevsky%2009%20HW.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:7-9_Nevsky_09_HW.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roobit at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 800,
+   "height": 596,
+   "caption": "An entrance of the Wawelberg Bank building"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grob%20Hipolita%20Wawelberga-Grave%20of%20Hipolit%20Wawelberg.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grob_Hipolita_Wawelberga-Grave_of_Hipolit_Wawelberg.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mzungu",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010-05-26",
+   "width": 1920,
+   "height": 2560,
+   "caption": "Grave of Hipolit Wawelberg, 2010"
   }
  ],
  "check": {

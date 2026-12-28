@@ -222,7 +222,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -323,7 +326,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -378,7 +387,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -503,7 +517,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -1785,6 +1803,269 @@
     "s9"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maikafer%20prototype%20Josef%20Ganz%201931.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maikafer_prototype_Josef_Ganz_1931.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1931",
+   "width": 400,
+   "height": 201,
+   "caption": "Josef Ganz in his Maikäfer prototype, built at Adler, 1931"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardie-Ganz%201930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ardie-Ganz_1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1930",
+   "width": 400,
+   "height": 380,
+   "caption": "Josef Ganz in his Ardie-Ganz prototype, built at motorcycle maker Ardie, 1930"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Standard%20Superior%201933.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Standard_Superior_1933.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1933",
+   "width": 400,
+   "height": 201,
+   "caption": "The Standard Superior, a car built according to Josef Ganz's patents, 1933"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Very%20very%20old%20car%20of%20unknown%20brand%20licence%20IT-4100%20pic2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Very_very_old_car_of_unknown_brand_licence_IT-4100_pic2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlfvanBeem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2009-09-27",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Ganz's 1931 Maikäfer prototype at a classic car festival in Zandvoort, 2009"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motor-Kritik%20Nr4%20Mitte%20Februar%201933.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Motor-Kritik_Nr4_Mitte_Februar_1933.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1933",
+   "width": 200,
+   "height": 311,
+   "caption": "Motor-Kritik magazine cover showing the Standard Superior chassis, February 1933"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Standard%20Superior%201934.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Standard_Superior_1934.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1933",
+   "width": 400,
+   "height": 189,
+   "caption": "A Standard Superior, built according to the patents of engineer Josef Ganz"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StandardSuperior.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StandardSuperior.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Da Wikipédia Germânica",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1490,
+   "height": 1055,
+   "caption": "An advertisement for the Standard Superior, priced at 1,590 Reichsmarks"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganz%20Maik%C3%A4fer%20mit%20Tatra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ganz_Maik%C3%A4fer_mit_Tatra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "YPS",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-22",
+   "width": 768,
+   "height": 1024,
+   "caption": "The Ganz Maikäfer in the courtyard of Bad Homburg palace, 2021"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganz%201931%20schr%C3%A4g.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ganz_1931_schr%C3%A4g.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Buch-t",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2010",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The 1931 Ganz car, photographed in 2010"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Very%20very%20old%20car%20of%20unknown%20brand%20licence%20IT-4100%20pic1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Very_very_old_car_of_unknown_brand_licence_IT-4100_pic1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlfvanBeem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2009-09-27",
+   "width": 3200,
+   "height": 2401,
+   "caption": "Rear view of the 1931 Maikäfer prototype, Zandvoort, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bungartz%20Butz%201934.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bungartz_Butz_1934.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganz-volkswagen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1934",
+   "width": 400,
+   "height": 302,
+   "caption": "The Bungartz Butz, built by Bungartz & Co. according to Josef Ganz's patents, 1934"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1946%20Rapid%20Cabriolet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1946_Rapid_Cabriolet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "kitmasterbloke",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-12-02",
+   "width": 4495,
+   "height": 1702,
+   "caption": "A 1946 Rapid Cabriolet in the Swiss National Transport Museum, 2019"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Very%20very%20old%20car%20of%20unknown%20brand%20pic4.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Very_very_old_car_of_unknown_brand_pic4.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlfvanBeem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2009-09-27",
+   "width": 2872,
+   "height": 2151,
+   "caption": "The Rapid car often called the 'Swiss Volkswagen', Zandvoort, 2009"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Very%20very%20old%20car%20of%20unknown%20brand%20pic1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Very_very_old_car_of_unknown_brand_pic1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "AlfvanBeem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2009-09-27",
+   "width": 3329,
+   "height": 2499,
+   "caption": "Another view of Rapid's 'Swiss Volkswagen', Zandvoort, 2009"
   }
  ],
  "check": {

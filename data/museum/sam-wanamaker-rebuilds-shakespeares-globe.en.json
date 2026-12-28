@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -195,7 +197,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -302,7 +307,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -441,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -529,7 +537,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m14",
+    "m17"
    ]
   },
   {
@@ -591,7 +602,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8",
+    "m15",
+    "m16",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -652,7 +669,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -714,7 +733,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1809,6 +1831,306 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Restaurante%20The%20Swan%2C%20Londres%2C%20Inglaterra%2C%202014-08-11%2C%20DD%20113.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Restaurante_The_Swan,_Londres,_Inglaterra,_2014-08-11,_DD_113.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Diego Delso",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-11",
+   "width": 4073,
+   "height": 3212,
+   "caption": "Shakespeare's Globe in London, 2014"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Wanamaker%20-%201977.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Wanamaker_-_1977.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1977",
+   "width": 676,
+   "height": 902,
+   "caption": "Sam Wanamaker in a publicity photo for a BBC TV show, 1977"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Wanamaker%20-%201961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Wanamaker_-_1961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "movie studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1961",
+   "width": 714,
+   "height": 899,
+   "caption": "Publicity photo of Sam Wanamaker"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20plaque%20Sam%20Wanamaker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Blue_plaque_Sam_Wanamaker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oosoom",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-23",
+   "width": 1261,
+   "height": 1219,
+   "caption": "Blue plaque to Sam Wanamaker near the re-created Globe, London, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingrid%20Bergman%20in%20Joan%20of%20Lorraine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ingrid_Bergman_in_Joan_of_Lorraine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author (Keystone Features, Getty Images )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1946",
+   "width": 612,
+   "height": 486,
+   "caption": "Wanamaker, second from right, with Ingrid Bergman in Joan of Lorraine, November 1946"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Southwark%20Cathedral%2C%20Sam%20Wanamaker%20memorial%20tablet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Southwark_Cathedral,_Sam_Wanamaker_memorial_tablet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AndyScott",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-12-02",
+   "width": 1123,
+   "height": 2500,
+   "caption": "Memorial tablet to Sam Wanamaker in Southwark Cathedral"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare%27s%20Globe%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Globe_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Acabashi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-03-22",
+   "width": 3000,
+   "height": 2250,
+   "caption": "Shakespeare's Globe seen from the River Thames, 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollar%20Long%20View%20detail.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hollar_Long_View_detail.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wenceslas Hollar derivative work: Old Moonraker",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2012-06-29",
+   "width": 520,
+   "height": 337,
+   "caption": "The original Globe theatre in a print by Wenceslas Hollar, 1642"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Globe%20Southwark%20street%20plan.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Globe_Southwark_street_plan.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Old Moonraker",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-27",
+   "width": 505,
+   "height": 517,
+   "caption": "Position of the 1599 Globe relative to the modern street plan"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Approaching%20the%20Globe%20Theatre%20-%20geograph.org.uk%20-%203247612.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Approaching_the_Globe_Theatre_-_geograph.org.uk_-_3247612.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anthony O'Neil",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-08-02",
+   "width": 5015,
+   "height": 3788,
+   "caption": "Approaching the Globe Theatre, 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%2C%20UK%20%28August%202014%29%20-%20156.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:London,_UK_(August_2014)_-_156.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Another Believer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-04",
+   "width": 4000,
+   "height": 3000,
+   "caption": "People outside the Globe theatre in London, August 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare%20Globe%20Theater%201%20db.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shakespeare_Globe_Theater_1_db.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dickbauch ( talk · contribs )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-03-10",
+   "width": 1704,
+   "height": 2272,
+   "caption": "Shakespeare's Globe Theatre, London, 2005"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Wanamaker%20Theatre%20at%20the%20Globe%20%2828092258594%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Wanamaker_Theatre_at_the_Globe_(28092258594).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Hudson from United Kingdom",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-08-01",
+   "width": 1920,
+   "height": 1280,
+   "caption": "The stage of the Sam Wanamaker Theatre at the Globe, London, August 1, 2016"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam%20Wanamaker%20Theatre%20at%20the%20Globe%20%2828093918283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sam_Wanamaker_Theatre_at_the_Globe_(28093918283).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Hudson from United Kingdom",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-08-01",
+   "width": 1920,
+   "height": 1280,
+   "caption": "The painted ceiling of the Sam Wanamaker Theatre at the Globe, 2016"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Imaginary%20view%20of%20an%20Elizabethan%20stage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Imaginary_view_of_an_Elizabethan_stage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. Walter Hodges",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1953",
+   "width": 5743,
+   "height": 4960,
+   "caption": "Imagined reconstruction of a play in an Elizabethan theatre, by C. Walter Hodges, 1953"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Globe%20Education%20Centre%20Theatre%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Globe_Education_Centre_Theatre_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oxyman",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2008-04-22",
+   "width": 3648,
+   "height": 2736,
+   "caption": "The Globe Education Centre Theatre on Park Street, 2008"
   }
  ],
  "check": {

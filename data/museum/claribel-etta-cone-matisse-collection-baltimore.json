@@ -171,7 +171,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -245,7 +247,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -442,7 +448,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -490,7 +498,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -702,7 +713,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m10",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1700,6 +1715,208 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cone%20sisters%20with%20Gertrude%20Stein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cone_sisters_with_Gertrude_Stein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1903",
+   "width": 1067,
+   "height": 853,
+   "caption": "קלריבל קון, גרטרוד סטיין ואטה קון, 1903"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claribel%20Cone%2C%20circa%201891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claribel_Cone,_circa_1891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1891-05-09",
+   "width": 2128,
+   "height": 2832,
+   "caption": "קלריבל קון, רופאה בבית החולים של פילדלפיה, 1891 בערך"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Etta%20Cone%2C%20circa%201889.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Etta_Cone,_circa_1889.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1889-06-01",
+   "width": 1287,
+   "height": 2762,
+   "caption": "אטה קון בת 19 בבגדי רכיבה, 1889 בערך"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Cone%20Sisters%20historical%20marker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Cone_Sisters_historical_marker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christopher Busta-Peck",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-03-24",
+   "width": 800,
+   "height": 635,
+   "caption": "שלט זיכרון לאחיות קון ברובע בולטון היל"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlborough%20Apartments%2C%201701%20Eutaw%20Place%2C%20Baltimore%2C%20MD%2021217%20%2832976829615%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marlborough_Apartments,_1701_Eutaw_Place,_Baltimore,_MD_21217_(32976829615).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Baltimore Heritage",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-02-17",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בניין הדירות מרלבורו ברחוב יוטאו פלייס 1701 בבולטימור, 2017"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltimore%20Museum%20of%20Art%20%281929%3B%20John%20Russell%20Pope%2C%20architect%29%2C%2010%20Art%20Museum%20Drive%2C%20Baltimore%2C%20MD%2021218%20%2840330853244%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Baltimore_Museum_of_Art_(1929;_John_Russell_Pope,_architect),_10_Art_Museum_Drive,_Baltimore,_MD_21218_(40330853244).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Baltimore Heritage from Baltimore, MD, USA",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2018-03-25",
+   "width": 4032,
+   "height": 3024,
+   "caption": "המוזיאון לאמנות של בולטימור, מרץ 2018"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postcard%20from%20Etta%20Cone%20to%20Gertrude%20Stein%20in%20Florence%2023%20July%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Postcard_from_Etta_Cone_to_Gertrude_Stein_in_Florence_23_July_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brown Book Company, Asheville, North Carolina",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2011-06-25",
+   "width": 1536,
+   "height": 997,
+   "caption": "גלויה ששלחה אטה קון לגרטרוד סטיין באיטליה, 23 ביולי 1911"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Residence%20of%20Caesar%20Cone%2C%20Greensboro%2C%20North%20Carolina%2C%201903.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Residence_of_Caesar_Cone,_Greensboro,_North_Carolina,_1903.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1903",
+   "width": 966,
+   "height": 757,
+   "caption": "ביתו של סיזר קון בגרינסבורו שבצפון קרוליינה, 1903 בערך"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltimore%20Museum%20of%20Art%20entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Baltimore_Museum_of_Art_entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nrswanson ( talk ) at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 1200,
+   "height": 1600,
+   "caption": "חזית המוזיאון לאמנות של בולטימור, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1baltomuseum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1baltomuseum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "« Maryland stater » « reply » at English Wikipedia.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008",
+   "width": 1402,
+   "height": 769,
+   "caption": "המוזיאון לאמנות של בולטימור במבט מהרחוב, אוגוסט 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weatherspoon%20Art%20Museum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Weatherspoon_Art_Museum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ptncsu12",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014",
+   "width": 3264,
+   "height": 2448,
+   "caption": "מוזיאון ות'רספון לאמנות בגרינסבורו, אפריל 2014"
   }
  ],
  "check": {

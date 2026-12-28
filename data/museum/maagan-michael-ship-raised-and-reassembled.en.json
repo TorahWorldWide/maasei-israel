@@ -159,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -231,7 +233,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m26"
+   ]
   },
   {
    "id": "s3",
@@ -309,7 +313,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -435,7 +442,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s6",
@@ -495,7 +511,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s7",
@@ -623,7 +645,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -691,7 +717,12 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m21",
+    "m22",
+    "m23",
+    "m24",
+    "m25"
    ]
   }
  ],
@@ -1681,6 +1712,463 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hecht%20090710%20Maagan%20Michael%20Boat%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hecht_090710_Maagan_Michael_Boat_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oren Rozen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-09",
+   "width": 1280,
+   "height": 941,
+   "caption": "The ancient ship from Ma'agan Michael on display at the Hecht Museum, Haifa, 2010"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hecht%20090710%20Maagan%20Michael%20Boat%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hecht_090710_Maagan_Michael_Boat_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oren Rozen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-09",
+   "width": 768,
+   "height": 1024,
+   "caption": "The ancient ship seen from above at the Hecht Museum, Haifa, 2010"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20004.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_004.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The ancient ship, with the anchor at right and the pile of schist stones behind, 2010"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20005.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_005.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Part of the ancient ship seen from above, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_002.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The anchor of the ancient ship from Ma'agan Michael"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20003.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_003.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Part of the ship's cargo of stones, including schist"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20012.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_012.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1496,
+   "height": 1472,
+   "caption": "Remains of the mat in which the carpenter's tool kit was found"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20009.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_009.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1726,
+   "height": 1729,
+   "caption": "Lead fishing weights, bronze nails and a shovel from the ship"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20010.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_010.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1764,
+   "height": 2030,
+   "caption": "A whetstone (left) and a shovel (right) from the ship"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20006.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_006.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1379,
+   "height": 1344,
+   "caption": "Remains of ropes, olive pits and a peach pit from the ship"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20007.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_007.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1664,
+   "height": 1498,
+   "caption": "Broken branches that served as padding in the ship"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20015.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_015.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2592,
+   "height": 1493,
+   "caption": "Rope toggles, and below them rods for winding rope or for resting an oar"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20013.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_013.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1900,
+   "height": 1809,
+   "caption": "A violin-shaped box from the ancient ship"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20014.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_014.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1306,
+   "height": 1442,
+   "caption": "A box shaped like an ivy leaf from the ancient ship"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20019.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_019.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 1478,
+   "height": 1536,
+   "caption": "Wine drinking bowls with a pottery jug behind them, from the ship's finds"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20022.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_022.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1471,
+   "height": 1681,
+   "caption": "A cooking pot from the ship, with black ash marks"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20-%20Pitas.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_-_Pitas.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 1355,
+   "height": 2352,
+   "caption": "A pithos restored from fragments found near the base of the mast"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_001.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-15",
+   "width": 2592,
+   "height": 1944,
+   "caption": "A scale model of the ship at a ratio of 1:10"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReplikaMaganMichaelBoat.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReplikaMaganMichaelBoat.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אלכס יפרמוב חיפה",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-12-28",
+   "width": 3000,
+   "height": 1870,
+   "caption": "The replica of the ancient ship on its first sail in Haifa Bay"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReplikaRaisedinIS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReplikaRaisedinIS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אלכס יפרמוב חיפה",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 900,
+   "height": 619,
+   "caption": "The replica ship is hoisted at Israel Shipyards before being lowered into the water"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20-%20replica%20building%20%286%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_-_replica_building_(6).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-07-20",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Building the ship's replica at the naval officers' school in Acre, 2014"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20-%20replica%20building%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_-_replica_building_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-07-20",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Work on the timbers of the ship's replica, Acre, 2014"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%27agan%20Michael%20Ancient%20Ship%20-%20logs%20from%20Pinus%20brutia%20with%20oak%20pins%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ma%27agan_Michael_Ancient_Ship_-_logs_from_Pinus_brutia_with_oak_pins_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-07-20",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Cyprus pine timbers with oak joints for the ship's replica, 2014"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Haifa%2C%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Haifa,_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zvi Roger",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010",
+   "width": 2126,
+   "height": 1535,
+   "caption": "The University of Haifa on Mount Carmel"
   }
  ],
  "check": {

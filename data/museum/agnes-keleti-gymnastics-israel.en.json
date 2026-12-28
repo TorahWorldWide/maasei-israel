@@ -400,7 +400,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -460,7 +462,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s7",
@@ -528,7 +532,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -591,7 +597,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -698,7 +710,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1704,6 +1726,326 @@
     "s1"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%81gnes%20Keleti%201960.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%81gnes_Keleti_1960.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Cohen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1960",
+   "width": 2048,
+   "height": 3052,
+   "caption": "Ágnes Keleti training a student at the Wingate Institute in Israel, 1960"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A8%D7%95%D7%AA%D7%99%20%D7%90%D7%91%D7%9C%D7%A1%2C%20%D7%90%D7%92%D7%A0%D7%A1%20%D7%A7%D7%9C%D7%98%D7%99%2C%20%D7%9E%D7%A8%D7%99%D7%9D%20%D7%A7%D7%90%D7%A8%D7%94.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%95%D7%AA%D7%99_%D7%90%D7%91%D7%9C%D7%A1,_%D7%90%D7%92%D7%A0%D7%A1_%D7%A7%D7%9C%D7%98%D7%99,_%D7%9E%D7%A8%D7%99%D7%9D_%D7%A7%D7%90%D7%A8%D7%94.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 581,
+   "height": 781,
+   "caption": "From left: Ruti Abeles, coach Ágnes Keleti and Miriam Kara, early 1960s"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20k%C3%B6sz%C3%B6nt%C3%A9se%204%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_k%C3%B6sz%C3%B6nt%C3%A9se_4_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-22",
+   "width": 4355,
+   "height": 2907,
+   "caption": "Ágnes Keleti does a split before young gymnasts at her 98th birthday celebration, 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%202021%20RTG%202950%20%28crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2021_RTG_2950_(crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-15",
+   "width": 1674,
+   "height": 2126,
+   "caption": "Ágnes Keleti at the age of 100, January 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20k%C3%B6sz%C3%B6nt%C3%A9se%205%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_k%C3%B6sz%C3%B6nt%C3%A9se_5_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-22",
+   "width": 3259,
+   "height": 2176,
+   "caption": "Keleti in a jacket bearing her name, facing young gymnasts, on her 98th birthday, 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%202021%20RTG%202392.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2021_RTG_2392.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-08",
+   "width": 3216,
+   "height": 2144,
+   "caption": "Jenő Kamuti presents the Fair Play lifetime award to Ágnes Keleti, January 2021"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20otthon%C3%A1ban%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_otthon%C3%A1ban_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-02",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Ágnes Keleti at her home in Budapest, May 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%202020%20RTG%201091.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2020_RTG_1091.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020",
+   "width": 4512,
+   "height": 3008,
+   "caption": "Ágnes Keleti on a boat, August 2020"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%202021%20RTG%202217.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2021_RTG_2217.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-08",
+   "width": 4512,
+   "height": 3007,
+   "caption": "Ágnes Keleti with a cake at the celebration of her 100th birthday, January 2021"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20Kar%C3%A1csony%20Gergellyel%202021%20RTG%202698.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_Kar%C3%A1csony_Gergellyel_2021_RTG_2698.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-11",
+   "width": 4122,
+   "height": 2747,
+   "caption": "Budapest mayor Gergely Karácsony greets Keleti on her 100th birthday, January 2021"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20k%C3%B6sz%C3%B6nt%C3%A9se%202%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_k%C3%B6sz%C3%B6nt%C3%A9se_2_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-22",
+   "width": 3215,
+   "height": 2146,
+   "caption": "Gymnast Krisztián Berki greets Ágnes Keleti on her 98th birthday, 2019"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20k%C3%B6sz%C3%B6nt%C3%A9se%206%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_k%C3%B6sz%C3%B6nt%C3%A9se_6_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-22",
+   "width": 4254,
+   "height": 2840,
+   "caption": "Ágnes Keleti with gymnast Krisztián Berki beside her, at her 98th birthday event, 2019"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20k%C3%B6sz%C3%B6nt%C3%A9se%201%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_k%C3%B6sz%C3%B6nt%C3%A9se_1_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-22",
+   "width": 3209,
+   "height": 2142,
+   "caption": "Ágnes Keleti receives flowers at her 98th birthday celebration, January 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20%E2%80%93%20%C3%89let%20menete%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_%E2%80%93_%C3%89let_menete_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-14",
+   "width": 6016,
+   "height": 4016,
+   "caption": "Ágnes Keleti at the March of the Living torch procession, with Rabbi Péter Kardos, right, 2019"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20%E2%80%93%20Val%C3%B3ra%20v%C3%A1lt%C3%B3%203%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_%E2%80%93_Val%C3%B3ra_v%C3%A1lt%C3%B3_3_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-09",
+   "width": 5293,
+   "height": 3533,
+   "caption": "Ágnes Keleti at a torch run, May 2019"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Keleti%20%C3%81gnes%20%E2%80%93%20Val%C3%B3ra%20v%C3%A1lt%C3%B3%201%20%282019%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_%E2%80%93_Val%C3%B3ra_v%C3%A1lt%C3%B3_1_(2019).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Róth Tamás",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-09",
+   "width": 3332,
+   "height": 4859,
+   "caption": "Ágnes Keleti getting ready for the torch run, May 2019"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wingate%20Institute%20%283144%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wingate_Institute_(3144).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "מוטי טלמור",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-04-03",
+   "width": 4000,
+   "height": 2248,
+   "caption": "Aerial view of the Wingate Institute, 2013"
   }
  ],
  "check": {

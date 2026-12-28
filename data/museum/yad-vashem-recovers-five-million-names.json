@@ -167,7 +167,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m9",
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -466,7 +476,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -601,7 +614,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3"
    ]
   },
   {
@@ -690,7 +704,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1709,6 +1725,250 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yad%20Vashem%20Hall%20of%20Names%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Vashem_Hall_of_Names_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 3264,
+   "height": 2448,
+   "caption": "היכל השמות ביד ושם, דצמבר 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hall%20of%20Names.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hall_of_Names.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jotpe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-13",
+   "width": 4608,
+   "height": 3072,
+   "caption": "תצלומים ומדפים בהיכל השמות ביד ושם, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013%282%29-Aerial-Jerusalem-Yad%20Vashem%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Vashem_View.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Godot13",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-15",
+   "width": 6500,
+   "height": 4967,
+   "caption": "מוזיאון השואה ביד ושם, בתכנון משה ספדיה, ממבט אוויר, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/YadVashemMar042023%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YadVashemMar042023_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-04",
+   "width": 4000,
+   "height": 2668,
+   "caption": "יד ושם ממבט אוויר, מרץ 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eternal%20Flame%20and%20Concentration%20Camp%20Victims%20Memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eternal_Flame_and_Concentration_Camp_Victims_Memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mrbrefast",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-03-22",
+   "width": 3648,
+   "height": 2736,
+   "caption": "שמות מחנות הריכוז וההשמדה סביב אש התמיד, יד ושם, 2009"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem-Yad%20VaShem-44-Tal%20der%20Gemeinden-Baden-2010-gje.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem-Yad_VaShem-44-Tal_der_Gemeinden-Baden-2010-gje.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerd Eichmann",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-03-01",
+   "width": 5184,
+   "height": 3456,
+   "caption": "שמות קהילות חרוטים באבן בבקעת הקהילות ביד ושם, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yad%20Layeled2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Layeled2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 2551,
+   "height": 1906,
+   "caption": "תצלומי ילדים באנדרטת הילדים ביד ושם, 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ExteriorHolocaustHistoryMuseumYadVashemMar112023%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ExteriorHolocaustHistoryMuseumYadVashemMar112023_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-03-11",
+   "width": 4000,
+   "height": 2668,
+   "caption": "מוזיאון תולדות השואה ביד ושם מבחוץ, מרץ 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/YadVashem%20Valley%20of%20the%20Communities%20002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:YadVashem_Valley_of_the_Communities_002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. EdoM assumed (based on copyright claims).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2005",
+   "width": 2288,
+   "height": 1712,
+   "caption": "בקעת הקהילות ביד ושם, 2005"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-2013%282%29-Jerusalem-Yad%20Vashem-Prism%20Skylight%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel-2013(2)-Jerusalem-Yad_Vashem-Prism_Skylight_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Godot13",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-13",
+   "width": 10048,
+   "height": 7169,
+   "caption": "חלון הגג של מוזיאון השואה ביד ושם, 2013"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISR-2015-Jerusalem-Yad%20Vashem-Wagon%20monument%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ISR-2015-Jerusalem-Yad_Vashem-Wagon_monument_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Moshe Safdie (designer), Godot13 (photograph)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-10",
+   "width": 6658,
+   "height": 5000,
+   "caption": "אנדרטת הקרון לזכר המגורשים ביד ושם, 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yad%20Vashem%20entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Vashem_entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "deror avi",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2006",
+   "width": 2288,
+   "height": 1712,
+   "caption": "הכניסה למוזיאון תולדות השואה ביד ושם, 2006"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yad%20Vashem%20BW%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Vashem_BW_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berthold Werner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2008-11-09",
+   "width": 3085,
+   "height": 2056,
+   "caption": "האנדרטה ליאנוש קורצ'אק ביד ושם, יצירת בוריס סקציר, 1978"
   }
  ],
  "check": {

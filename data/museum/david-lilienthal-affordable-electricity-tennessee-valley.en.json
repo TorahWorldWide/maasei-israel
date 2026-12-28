@@ -209,7 +209,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -334,7 +336,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -562,7 +568,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -603,7 +612,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m6",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -670,7 +686,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -725,7 +743,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m19",
+    "m20",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1774,6 +1801,367 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TVA-first-board.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TVA-first-board.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Granville Hunt (photographer)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1933",
+   "width": 1000,
+   "height": 785,
+   "caption": "The first board of the Tennessee Valley Authority, 1933; David Lilienthal is on the right"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Discuss%20sale%20of%20private%20utilities%20in%20TVA%20area.%20Washington%2C%20D.C.%2C%20March%2016.%20Tennessee%20Valley%20Authority%20Director%20David%20E.%20Lillienthal%2C%20%28left%29%20and%20Wendell%20L.%20Wilkie%2C%20President%20of%20the%20LCCN2016873213.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Discuss_sale_of_private_utilities_in_TVA_area._Washington,_D.C.,_March_16._Tennessee_Valley_Authority_Director_David_E._Lillienthal,_(left)_and_Wendell_L._Wilkie,_President_of_the_LCCN2016873213.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1938",
+   "width": 9877,
+   "height": 7951,
+   "caption": "Lilienthal (left) and Wendell Willkie discuss the sale of utilities, Washington, March 1938"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee%20Valley%20Authority%20Director.%20Washington%2C%20D.C.%2C%20March%205.%20A%20new%20informal%20picture%20of%20David%20Lilienthal%2C%20Director%20of%20the%20Tennessee%20Valley%20Authority%2C%203-5-38%20LCCN2016873114.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tennessee_Valley_Authority_Director._Washington,_D.C.,_March_5._A_new_informal_picture_of_David_Lilienthal,_Director_of_the_Tennessee_Valley_Authority,_3-5-38_LCCN2016873114.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938",
+   "width": 7943,
+   "height": 10038,
+   "caption": "David Lilienthal, director of the Tennessee Valley Authority, March 1938"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TVA%20Director%20testifies%20before%20Senate%20Committee.%20Washington%20D.C%20June%2029.%20TVA%20Director%20David%20E.%20Lilienthal%2C%20testifying%20before%20a%20Senate%20Agricultural%20Committee%2C%20today%20answered%20charges%20that%20the%20LCCN2016871927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TVA_Director_testifies_before_Senate_Committee._Washington_D.C_June_29._TVA_Director_David_E._Lilienthal,_testifying_before_a_Senate_Agricultural_Committee,_today_answered_charges_that_the_LCCN2016871927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1937",
+   "width": 10123,
+   "height": 8103,
+   "caption": "Lilienthal testifying before a Senate committee in Washington, June 1937"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hears%20charges%20of%20ousted%20TVA%20Chairman.%20Washington%2C%20D.C.%2C%20May%2025.%20Listeners%20may%20hear%20no%20good%20of%20themselves%2C%20but%2C%20David%20E.%20Lillienthal%2C%20Co-Director%20of%20the%20tennessee%20Valley%20Authority%2C%20certainly%20LCCN2016873642.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hears_charges_of_ousted_TVA_Chairman._Washington,_D.C.,_May_25._Listeners_may_hear_no_good_of_themselves,_but,_David_E._Lillienthal,_Co-Director_of_the_tennessee_Valley_Authority,_certainly_LCCN2016873642.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1938",
+   "width": 10097,
+   "height": 8095,
+   "caption": "Lilienthal listens to Arthur Morgan before the investigating committee, May 1938"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee%20Valley%20Authority%20Director.%20Washington%2C%20D.C.%2C%20March%205.%20A%20new%20informal%20picture%20of%20David%20Lilienthal%2C%20Director%20of%20the%20Tennessee%20Valley%20Authority%2C%203-5-38%20LCCN2016873115.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tennessee_Valley_Authority_Director._Washington,_D.C.,_March_5._A_new_informal_picture_of_David_Lilienthal,_Director_of_the_Tennessee_Valley_Authority,_3-5-38_LCCN2016873115.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1938",
+   "width": 9944,
+   "height": 7985,
+   "caption": "David Lilienthal at a desk, March 1938"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morgan-lilienthal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Morgan-lilienthal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1938-05-26",
+   "width": 906,
+   "height": 775,
+   "caption": "Lilienthal (left) and Harcourt Morgan at the congressional committee sessions, 1938"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arrive%20for%20TVA%20conference%20with%20president.%20Washington%2C%20D.C.%2C%20March%2011.%20Among%20the%20first%20for%20the%20Tennessee%20Valley%20Authority%20Conference%20with%20President%20Roosevelt%20today%20were%20members%20Harcourt%20A.%20LCCN2016873166.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arrive_for_TVA_conference_with_president._Washington,_D.C.,_March_11._Among_the_first_for_the_Tennessee_Valley_Authority_Conference_with_President_Roosevelt_today_were_members_Harcourt_A._LCCN2016873166.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1938",
+   "width": 9903,
+   "height": 7942,
+   "caption": "Harcourt Morgan (left) and Lilienthal arrive to meet President Roosevelt, March 1938"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Harecourt%20Morgan%2C%20left%2C%20vice%20chairman%20of%20T.V.A.%20David%20K.%20Lilienthal%2C%20right%20LCCN2016872901.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._Harecourt_Morgan,_left,_vice_chairman_of_T.V.A._David_K._Lilienthal,_right_LCCN2016872901.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1938",
+   "width": 10055,
+   "height": 7925,
+   "caption": "Harcourt Morgan (left) and David Lilienthal, 1938"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Norris-dam-west-tn1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Norris-dam-west-tn1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brian Stansberry",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-09-01",
+   "width": 2045,
+   "height": 1533,
+   "caption": "Norris Dam in Anderson County, Tennessee, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Sam%20Mynatt%20and%20Arthur%20Roberts%20drilling%20in%20lateral%20test%20shaft%20at%20base%20of%20Norris%20Dam.%22%20-%20NARA%20-%20532680.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Sam_Mynatt_and_Arthur_Roberts_drilling_in_lateral_test_shaft_at_base_of_Norris_Dam.%22_-_NARA_-_532680.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis Hine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 2166,
+   "height": 3000,
+   "caption": "Sam Mynatt and Arthur Roberts drill in a test shaft at the base of Norris Dam, 1933"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Rock-driller%20at%20Norris%20Dam%20site.%22%20-%20NARA%20-%20532673.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Rock-driller_at_Norris_Dam_site.%22_-_NARA_-_532673.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis Hine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 2389,
+   "height": 3000,
+   "caption": "A rock driller at the Norris Dam site, October 1933"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22S.%20P.%20Graves%2C%20instrument%20man%2C%20working%20on%20new%20construction%20bridge%20at%20Norris%20Dam.%22%20-%20NARA%20-%20532685.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22S._P._Graves,_instrument_man,_working_on_new_construction_bridge_at_Norris_Dam.%22_-_NARA_-_532685.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis Hine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 3000,
+   "height": 2167,
+   "caption": "Instrument man S. P. Graves at work on a new bridge at Norris Dam, October 1933"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PalmercarpenterA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PalmercarpenterA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred T. Palmer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1942",
+   "width": 2301,
+   "height": 3000,
+   "caption": "A carpenter at work on Douglas Dam, Tennessee, 1942"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilson%20Dam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilson_Dam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tennessee Valley Authority",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1500,
+   "height": 948,
+   "caption": "Wilson Dam"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%2C%20Wilson%20Dam%2C%20near%20Florence%2C%20Ala.%20%287187233517%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view,_Wilson_Dam,_near_Florence,_Ala._(7187233517).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boston Public Library",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2011-02-11",
+   "width": 1500,
+   "height": 946,
+   "caption": "Postcard: aerial view of Wilson Dam near Florence, Alabama"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Act%20of%20May%2018%2C%201933%20%28Tennessee%20Valley%20Authority%20Act%29%2C%20Public%20Law%2073-17%2C%2048%20STAT%2058%20%2C%20which%20improved%20the%20navigability%20and%20provided%20flood%20control%20of%20the%20Tennessee%20River%3B%20provided%20for%20-%20DPLA%20-%2042f151e28413b6f9c628f9d92b76f777%20%28page%2017%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Act_of_May_18,_1933_(Tennessee_Valley_Authority_Act),_Public_Law_73-17,_48_STAT_58_,_which_improved_the_navigability_and_provided_flood_control_of_the_Tennessee_River;_provided_for_-_DPLA_-_42f151e28413b6f9c628f9d92b76f777_(page_17).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives and Records Administration. Office of the Federal Register. (04/01/1985)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1933",
+   "width": 4520,
+   "height": 6160,
+   "caption": "A page of the Tennessee Valley Authority Act, signed on May 18, 1933"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Groves%20Lilienthal%201946%20HD.4D.005%20%2810347539575%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Groves_Lilienthal_1946_HD.4D.005_(10347539575).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1946-10-01",
+   "width": 3200,
+   "height": 2607,
+   "caption": "General Leslie Groves (left) and Lilienthal in Oak Ridge, Tennessee, October 1946"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20E.%20Lilienthal%2C%20Dr.%20R.F.%20Becker%2C%20Sumner%20Pike%20-1946%20Oak%20Ridge%20%2829424801951%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_E._Lilienthal,_Dr._R.F._Becker,_Sumner_Pike_-1946_Oak_Ridge_(29424801951).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "doe-oakridge 3148-1 DOE photo Ed Westcott 11-4-1946 Oak Ridge Tennessee",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1946",
+   "width": 9405,
+   "height": 7475,
+   "caption": "Robert Bacher, Sumner Pike and Lilienthal on a visit to Oak Ridge, November 1946"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bacher%2C%20Lilienthal%2C%20Pike%2C%20Waymack%20and%20Strauss.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bacher,_Lilienthal,_Pike,_Waymack_and_Strauss.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Alamos National laboratory",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 1363,
+   "height": 1075,
+   "caption": "The five Atomic Energy Commissioners, Lilienthal among them, at Los Alamos, 1947"
   }
  ],
  "check": {

@@ -167,7 +167,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -242,7 +244,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -426,7 +430,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -496,7 +505,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s7",
@@ -550,7 +565,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -1731,6 +1754,341 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20B%27rith%20library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_B%27rith_library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1902",
+   "width": 1487,
+   "height": 975,
+   "caption": "The B'nai B'rith building on HaHabashim Street in Jerusalem"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Chasanowitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Chasanowitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "An unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 1339,
+   "height": 1605,
+   "caption": "Joseph Chasanowitz, one of the founders of the National Library in Jerusalem"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%91%D7%A0%D7%99%D7%99%D7%9F%20%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94%20%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%94%D7%97%D7%93%D7%A9%2C%20%D7%93%D7%A6%D7%9E%D7%91%D7%A8%202023%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%94%D7%A1%D7%A4%D7%A8%D7%99%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%94%D7%97%D7%93%D7%A9,_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2023_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "מקף־עברי",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 5477,
+   "height": 3651,
+   "caption": "The reading hall in the new National Library of Israel complex, December 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20National%20Library%20of%20Israel%20Complex%204%20%28cropped1%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_National_Library_of_Israel_Complex_4_(cropped1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chezki Mozes",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 2828,
+   "height": 1374,
+   "caption": "The new National Library of Israel, with the Knesset and rose park behind, December 2023"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20MAIN%20READING%20ROOM%20IN%20THE%20NATIONAL%20LIBRARY%20OF%20THE%20HEBREW%20UNIVERSITY%20IN%20JERUSALEM.%20%D7%90%D7%95%D7%9C%D7%9D%20%D7%94%D7%A7%D7%A8%D7%99%D7%90%D7%94%20%D7%94%D7%A8%D7%90%D7%A9%D7%99%20%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%94%20%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%91%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94%20%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D10-126.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_MAIN_READING_ROOM_IN_THE_NATIONAL_LIBRARY_OF_THE_HEBREW_UNIVERSITY_IN_JERUSALEM._%D7%90%D7%95%D7%9C%D7%9D_%D7%94%D7%A7%D7%A8%D7%99%D7%90%D7%94_%D7%94%D7%A8%D7%90%D7%A9%D7%99_%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%91%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA_%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D10-126.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1940",
+   "width": 3072,
+   "height": 2048,
+   "caption": "The main reading room of the National Library at the Hebrew University, 1940"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MtScopus%20Wolfsohn%20Library%20building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MtScopus_Wolfsohn_Library_building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1925",
+   "width": 1873,
+   "height": 1473,
+   "caption": "The Wolffsohn Library (left) at the Hebrew University, Mount Scopus"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20MAIN%20READING%20ROON%20IN%20THE%20NATIONAL%20LIBRARY%20OF%20THE%20HEBREW%20UNIVERSITY%20IN%20JERUSALEM.%20%D7%90%D7%95%D7%9C%D7%9D%20%D7%94%D7%A7%D7%A8%D7%99%D7%90%D7%94%20%D7%94%D7%A8%D7%90%D7%A9%D7%99%20%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%94%20%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%91%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94%20%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D10-125.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_MAIN_READING_ROON_IN_THE_NATIONAL_LIBRARY_OF_THE_HEBREW_UNIVERSITY_IN_JERUSALEM._%D7%90%D7%95%D7%9C%D7%9D_%D7%94%D7%A7%D7%A8%D7%99%D7%90%D7%94_%D7%94%D7%A8%D7%90%D7%A9%D7%99_%D7%91%D7%A1%D7%A4%D7%A8%D7%99%D7%94_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%91%D7%90%D7%95%D7%A0%D7%99%D7%91%D7%A8%D7%A1%D7%99%D7%98%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA_%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.D10-125.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1940",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Readers in the main reading room of the National Library, Hebrew University, 1940"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20University%20stamp%201950.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_University_stamp_1950.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Designer: F. Kraus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1950",
+   "width": 482,
+   "height": 757,
+   "caption": "An Israeli stamp showing the Hebrew University library on Mount Scopus, 1950"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reading%20room%20of%20the%20National%20Library%20of%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reading_room_of_the_National_Library_of_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אסף פינצ'וק",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-01-25",
+   "width": 900,
+   "height": 584,
+   "caption": "The Judaica and Oriental reading room at the National Library of Israel, 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardon%20Windows%20JNUL.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ardon_Windows_JNUL.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eran Belinsky ( User:Eranb )",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2004",
+   "width": 1152,
+   "height": 864,
+   "caption": "The Ardon Windows in the Jewish National and University Library, Jerusalem, 2004"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NLI%20building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NLI_building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אסף פינצ'וק",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-01-25",
+   "width": 900,
+   "height": 600,
+   "caption": "The National Library of Israel building, 2011"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NationalLibraryofIsraelJan052023%20-%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NationalLibraryofIsraelJan052023_-_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 4000,
+   "height": 2668,
+   "caption": "The National Library of Israel from above, January 2023"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reading%20room%20at%20National%20Library%20of%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reading_room_at_National_Library_of_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Davidbena",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-08-28",
+   "width": 3648,
+   "height": 2432,
+   "caption": "Bookshelves in a reading room at the National Library of Israel, 1 Kaplan Street, Jerusalem"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8F%20-%20%D0%A7%D0%B8%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%B7%D0%B0%D0%BB%D1%8B.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8F_-_%D0%A7%D0%B8%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B0%D0%BB%D1%8B.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בן נאום",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-12-30",
+   "width": 600,
+   "height": 670,
+   "caption": "The reading rooms at the National Library of Israel, Jerusalem, 2025"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20National%20Library%20of%20Israel%20-%20New%20building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_National_Library_of_Israel_-_New_building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Davidbena",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-08-28",
+   "width": 2432,
+   "height": 3648,
+   "caption": "The front of the new National Library of Israel building, 1 Kaplan Street, Jerusalem"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reading%20room%20of%20the%20National%20Library%20of%20Israel%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reading_room_of_the_National_Library_of_Israel_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אסף פינצ'וק",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-01-25",
+   "width": 900,
+   "height": 528,
+   "caption": "A view over the Judaica and Oriental reading room, 2011"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20hall%20of%20the%20National%20Library%20of%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_hall_of_the_National_Library_of_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אסף פינצ'וק",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-01-25",
+   "width": 900,
+   "height": 617,
+   "caption": "The entrance hall of the National Library of Israel, 2011"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0%20%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8F%20-%20%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B1%D0%B0%D1%88%D0%BD%D1%8F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%98%D0%B7%D1%80%D0%B0%D0%B8%D0%BB%D1%8F_-_%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בן נאום",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-12-30",
+   "width": 474,
+   "height": 659,
+   "caption": "The Tower of Babel sculpture at the National Library of Israel, Jerusalem, 2025"
   }
  ],
  "check": {

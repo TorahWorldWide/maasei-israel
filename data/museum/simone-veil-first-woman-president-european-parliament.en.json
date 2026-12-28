@@ -419,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -527,7 +529,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m4"
    ]
   },
   {
@@ -576,7 +579,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -638,7 +643,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m11",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -706,7 +715,17 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m12",
+    "m13",
+    "m15",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1736,6 +1755,272 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20Veil%20par%20Claude%20Truong-Ngoc%201979.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simone_Veil_par_Claude_Truong-Ngoc_1979.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo Claude TRUONG-NGOC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1979-10-12",
+   "width": 1246,
+   "height": 821,
+   "caption": "Simone Veil presiding over a European Parliament session, Strasbourg, 12 October 1979"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prinses%20Juliana%20begroet%20Simone%20Veil%20%2C%20rechts%20koningin%20Beatrix%2C%20Bestanddeelnr%20931-0501.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prinses_Juliana_begroet_Simone_Veil_,_rechts_koningin_Beatrix,_Bestanddeelnr_931-0501.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1980-09-30",
+   "width": 3692,
+   "height": 2448,
+   "caption": "Princess Juliana greets Simone Veil, with Queen Beatrix at right, The Hague, 1980"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20Veil%20bij%20uitreiking%20Four%20Freedoms%20Awards%20in%20Middelburg%2C%20Bestanddeelnr%20933-0124%20-%20Restoration.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simone_Veil_bij_uitreiking_Four_Freedoms_Awards_in_Middelburg,_Bestanddeelnr_933-0124_-_Restoration.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes / Adam Cuerden",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1984-06-23",
+   "width": 2359,
+   "height": 3559,
+   "caption": "Simone Veil at the Four Freedoms Awards ceremony in Middelburg, June 1984"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantheon%20Veil%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pantheon_Veil_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emmanuel J. Lévy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-07-01",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The coffins of Simone Veil and her husband in the Panthéon, 1 July 2018"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20Veil%2C%20gymnase%20Japy%202008%2002%2027%20n3%20ret.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simone_Veil,_gymnase_Japy_2008_02_27_n3_ret.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marie-Lan Nguyen ( User:Jastrow )",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-02-27",
+   "width": 1882,
+   "height": 2200,
+   "caption": "Simone Veil at a political rally at the Japy Gymnasium, February 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantheon%20Veil%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pantheon_Veil_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joëlle R. Lévy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-07-01",
+   "width": 967,
+   "height": 648,
+   "caption": "Rue Soufflot and the Panthéon before the Veils' transfer there, 1 July 2018"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hommage%20de%20la%20Nation%20%C3%A0%20Madame%20Simone%20Veil.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hommage_de_la_Nation_%C3%A0_Madame_Simone_Veil.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrien Charpentier",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-07-02",
+   "width": 1200,
+   "height": 900,
+   "caption": "Crowds in Paris at the national tribute to Simone Veil"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20Veil02b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simone_Veil02b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roland Godefroy",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1988-05-31",
+   "width": 1289,
+   "height": 2964,
+   "caption": "Simone Veil in Deauville, Normandy, 31 May 1988"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panth%C3%A9on%20-%20J.%20Moulin%20A.Malraux%20Les%20%C3%A9poux%20Veil%20R.%20Cassin%20J.Monnet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_-_J._Moulin_A.Malraux_Les_%C3%A9poux_Veil_R._Cassin_J.Monnet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AntonyB",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2001",
+   "width": 2322,
+   "height": 4128,
+   "caption": "The tomb of the Veils at the far end of a vault in the Panthéon"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9notaphe%20de%20Simone%20Veil%20et%20d%27Antoine%20Veil%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A9notaphe_de_Simone_Veil_et_d%27Antoine_Veil_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Antoine Rex",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-03-21",
+   "width": 4608,
+   "height": 3456,
+   "caption": "The former grave of Simone and Antoine Veil in Montparnasse Cemetery, Paris"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clinton-Linden.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clinton-Linden.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Scull",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2000",
+   "width": 1728,
+   "height": 1152,
+   "caption": "Simone Veil behind Aachen's mayor as Clinton receives the Charlemagne Prize, 2000"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A1%D7%99%D7%9E%D7%95%D7%9F%20%D7%95%D7%99%D7%99%D7%9C%20-%20%D7%A9%D7%9C%D7%98%20%D7%A8%D7%97%D7%95%D7%91.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%9E%D7%95%D7%9F_%D7%95%D7%99%D7%99%D7%9C_-_%D7%A9%D7%9C%D7%98_%D7%A8%D7%97%D7%95%D7%91.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adir Benyamini",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-03-31",
+   "width": 2048,
+   "height": 2046,
+   "caption": "A sign on a street named after Simone Veil, 2024"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libraire%20Simone%20Veil%20avenue%20de%20Versailles.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Libraire_Simone_Veil_avenue_de_Versailles.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Celette",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-08",
+   "width": 2736,
+   "height": 3279,
+   "caption": "A Paris bookshop with magazine covers in tribute to Simone Veil, July 2017"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20Veil%2C%20gymnase%20Japy%202008%2002%2027%20n5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Simone_Veil,_gymnase_Japy_2008_02_27_n5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marie-Lan Nguyen",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-02-27",
+   "width": 2000,
+   "height": 3030,
+   "caption": "Simone Veil at a political rally, February 2008"
   }
  ],
  "check": {

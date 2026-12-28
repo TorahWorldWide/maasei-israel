@@ -157,7 +157,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -207,7 +210,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m11"
    ]
   },
   {
@@ -262,7 +266,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -417,7 +423,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -545,7 +554,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -594,7 +606,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -645,7 +664,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -719,7 +740,13 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m13",
+    "m14",
+    "m18",
+    "m19",
+    "m20",
+    "m21"
    ]
   }
  ],
@@ -1789,6 +1816,374 @@
     "s10"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ein%20hod003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ein_hod003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1953",
+   "width": 3534,
+   "height": 3159,
+   "caption": "מרסל ינקו, אביבה מרגלית, איצ'ה ממבוש ואחרים בעין הוד, 1953"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Janco.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Janco.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Israeli GPO photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1954-05-01",
+   "width": 2048,
+   "height": 3072,
+   "caption": "מרסל ינקו, מאי 1954"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Janco%2C%20dada%20kunstenaar%20en%20burgemeester%2C%20in%20zijn%20atelier%20in%20het%20door%20hem%20g%2C%20Bestanddeelnr%20255-2756.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Janco,_dada_kunstenaar_en_burgemeester,_in_zijn_atelier_in_het_door_hem_g,_Bestanddeelnr_255-2756.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willem van de Poll",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964",
+   "width": 2626,
+   "height": 2655,
+   "caption": "מרסל ינקו בסטודיו שלו בכפר האמנים עין הוד, 1964"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burgemeester%20Marcel%20Janco%20verlaat%20een%20kunstcentrum%20in%20Ein%20Hod.%2C%20Bestanddeelnr%20255-2755.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Burgemeester_Marcel_Janco_verlaat_een_kunstcentrum_in_Ein_Hod.,_Bestanddeelnr_255-2755.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willem van de Poll",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964",
+   "width": 2632,
+   "height": 2664,
+   "caption": "מרסל ינקו יוצא ממרכז אמנות בעין הוד, 1964"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leerlingen%20van%20een%20schildersklas%20worden%20in%20een%20atelier%20begeleid%20door%20o.a.%20de%20bur%2C%20Bestanddeelnr%20255-2763.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leerlingen_van_een_schildersklas_worden_in_een_atelier_begeleid_door_o.a._de_bur,_Bestanddeelnr_255-2763.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willem van de Poll",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964",
+   "width": 2634,
+   "height": 2632,
+   "caption": "שיעור ציור בסטודיו בעין הוד בהדרכת מרסל ינקו ואחרים, 1964"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leerlingen%20van%20een%20schildersklas%20in%20het%20kunstenaarsdorp%20Ein%20Hod.%20Burgemeester%20Ma%2C%20Bestanddeelnr%20255-2759.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leerlingen_van_een_schildersklas_in_het_kunstenaarsdorp_Ein_Hod._Burgemeester_Ma,_Bestanddeelnr_255-2759.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willem van de Poll",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1964",
+   "width": 2614,
+   "height": 2655,
+   "caption": "תלמידי ציור בעין הוד, ומרסל ינקו משוחח עם אחד מהם, 1964"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tzara%2C%20M.%20Janco%2C%20J.%20Janco%2C%20Chapier%2C%20Vinea%20%281912%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tzara,_M._Janco,_J._Janco,_Chapier,_Vinea_(1912).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown/uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1912",
+   "width": 901,
+   "height": 549,
+   "caption": "מרסל ינקו, טריסטן צארה וחבריהם לכתב העת סימבולול, בוקרשט"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janco%20in%20Hula%2C%201938.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Janco_in_Hula,_1938.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1938",
+   "width": 746,
+   "height": 513,
+   "caption": "מרסל ינקו (בחזית, פונה למצלמה) בביצות החולה, 1938"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dada%201917%20Titel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dada_1917_Titel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcel Janco",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1917",
+   "width": 1080,
+   "height": 1287,
+   "caption": "שער כתב העת דאדא, 1917, עם יצירה של מרסל ינקו"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ofakim%20Hadasim%20005-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ofakim_Hadasim_005-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1953",
+   "width": 612,
+   "height": 443,
+   "caption": "מרסל ינקו (שני משמאל) בתערוכת אופקים חדשים, תל אביב, נובמבר 1953"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel%20Janco%20%28Portrait%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcel_Janco_(Portrait).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "סטנלי בטקין",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1980",
+   "width": 400,
+   "height": 265,
+   "caption": "מרסל ינקו, 1980"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janco%20Dada%20Museum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Janco_Dada_Museum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yagasi",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-06-21",
+   "width": 3072,
+   "height": 2304,
+   "caption": "מוזיאון ינקו דאדא בכפר האמנים עין הוד, 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janco%20studio%20002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Janco_studio_002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 1944,
+   "height": 2592,
+   "caption": "כיסא, כן ציור וכובע בסטודיו של מרסל ינקו בעין הוד, 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janco%20studio%20003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Janco_studio_003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2592,
+   "height": 1944,
+   "caption": "שולחן העבודה וציור בסטודיו של מרסל ינקו בעין הוד, 2006"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ein%20hud.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ein_hud.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "מיה כרמלי (Transferred by Matanya /Original uploaded by Nircarmeli )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2011-03-17",
+   "width": 2048,
+   "height": 1536,
+   "caption": "מבט על הכפר עין חוד"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/En%20hod%20dada%20museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:En_hod_dada_museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Use the force",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 2272,
+   "height": 1704,
+   "caption": "הכניסה למוזיאון הדאדא בעין הוד"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2014%20HAIFA%20073.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2014_HAIFA_073.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-11-16",
+   "width": 4227,
+   "height": 2355,
+   "caption": "קיר אריחים של מרסל ינקו ואיצ'ה ממבוש באוניברסיטת חיפה"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0008%20FL135726458-.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0008_FL135726458-.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1959",
+   "width": 1456,
+   "height": 967,
+   "caption": "קיר קרמי של מרסל ינקו"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romanian%20stamp%20of%20Marcel%20Iancu.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Romanian_stamp_of_Marcel_Iancu.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Timbru emis de Poșta Română / Stamp issued by Romanian Post",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2018",
+   "width": 939,
+   "height": 1309,
+   "caption": "בול רומני עם דיוקנו של מרסל ינקו, 2018"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Urmuz%20Marcel%20Iancu.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Urmuz_Marcel_Iancu.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 384,
+   "height": 469,
+   "caption": "רישום של אורמוז בחתימת מרסל ינקו, 1921"
   }
  ],
  "check": {

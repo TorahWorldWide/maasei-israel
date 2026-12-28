@@ -168,7 +168,9 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m18",
+    "m27"
    ]
   },
   {
@@ -223,7 +225,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m17",
+    "m20"
+   ]
   },
   {
    "id": "s3",
@@ -289,7 +295,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s4",
@@ -376,7 +386,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m6",
+    "m12"
    ]
   },
   {
@@ -475,7 +488,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10",
+    "m13",
+    "m14",
+    "m15",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s6",
@@ -553,7 +574,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -639,7 +662,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m11",
+    "m25",
+    "m26"
+   ]
   },
   {
    "id": "s8",
@@ -696,7 +724,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1719,6 +1749,441 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20schatz%20-%20002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_schatz_-_002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The schatz house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 1585,
+   "height": 2445,
+   "caption": "Boris Schatz sitting at the entrance of the Bezalel art school, around 1920"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_011.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 1761,
+   "height": 1024,
+   "caption": "Boris Schatz with the students of the upper class, 1906"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1911",
+   "width": 1489,
+   "height": 1013,
+   "caption": "Registration of new students at the Bezalel carpet workshop, Jerusalem, 1911"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20Schatz%2C%20Ahad%20Ha%27am%20and%20students%20from%20Bezalel%2C%20in%20the%20institution%27s%20garden%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_Schatz,_Ahad_Ha%27am_and_students_from_Bezalel,_in_the_institution%27s_garden_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1912",
+   "width": 2400,
+   "height": 1532,
+   "caption": "Boris Schatz, Ahad Ha'am and Bezalel students in the institution's garden, 1912"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20schatz%20-%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_schatz_-_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The schatz house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1933",
+   "width": 1254,
+   "height": 1852,
+   "caption": "Portrait of Boris Schatz"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shatz%20herzel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shatz_herzel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": ". Original uploader was Talmoryair at he.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 520,
+   "height": 599,
+   "caption": "Boris Schatz in his studio, sculpting the figure of Herzl"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olitzky%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olitzky_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ישראל ב\"ק",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1909",
+   "width": 2714,
+   "height": 1850,
+   "caption": "The graphics department at the Bezalel school"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Class%20photograph%2C%20Bezalel%20Art%20School%2Cjpg%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Class_photograph,_Bezalel_Art_School,jpg%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "חגיתשטרנשוס",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1929-01-01",
+   "width": 1112,
+   "height": 731,
+   "caption": "Class photograph of Bezalel students with Professor Boris Schatz"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 1732,
+   "height": 1036,
+   "caption": "Student card of Shmuel Persov, a Bezalel student, 1906"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Achadd%20Haam%20and%20Schats%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Achadd_Haam_and_Schats_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1911",
+   "width": 783,
+   "height": 1224,
+   "caption": "Ahad Ha'am and Professor Boris Schatz in the Bezalel museum, around 1911"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1908",
+   "width": 1572,
+   "height": 1964,
+   "caption": "On the Bezalel roof, around 1908: Schatz, Ira Jan, Rachel Yanait and Yitzhak Ben-Zvi"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%2C%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel,_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 420,
+   "height": 271,
+   "caption": "Bezalel, 1913"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eighth%20Zionist%20Congress%20participants%2CThe%20Hague%2C%20Netherlands%20%281907%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eighth_Zionist_Congress_participants,The_Hague,_Netherlands_(1907).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NY Bargain Store, Greensburg, Pennsylvania",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1907",
+   "width": 720,
+   "height": 437,
+   "caption": "Delegates to the Eighth Zionist Congress, The Hague, 1907; Boris Schatz is in the third row"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20009-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_009-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 1739,
+   "height": 1853,
+   "caption": "Procession on the fifth anniversary of Herzl's death, Jerusalem, 1909, Schatz in front"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20schatz%20-%20003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_schatz_-_003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The schatz house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1933",
+   "width": 925,
+   "height": 1475,
+   "caption": "Boris Schatz with his famous work Matityahu"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bezalel%20Academy%20of%20Arts%20and%20Design%20Jerusalem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bezalel_Academy_of_Arts_and_Design_Jerusalem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "BezalelArchive",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-20",
+   "width": 3826,
+   "height": 2947,
+   "caption": "The Bezalel Academy campus in central Jerusalem, 2022"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20Memory%20of%20Herzl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:In_Memory_of_Herzl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בוריס שץ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1929",
+   "width": 600,
+   "height": 485,
+   "caption": "Relief in memory of Herzl by Boris Schatz"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Otto%20Warburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Otto_Warburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בוריס שץ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1929",
+   "width": 680,
+   "height": 1062,
+   "caption": "Portrait of Otto Warburg, a relief by Boris Schatz"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/E.%20M.%20Lilien%2C.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:E._M._Lilien,.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1905",
+   "width": 1186,
+   "height": 1475,
+   "caption": "Bookplate for Boris Schatz designed by Ephraim Moses Lilien, 1905"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sofer1912%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sofer1912_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 1033,
+   "height": 1490,
+   "caption": "Scribe, a copper relief by Boris Schatz, 1912"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeremiah%20schatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jeremiah_schatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בוריס שץ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1911",
+   "width": 703,
+   "height": 571,
+   "caption": "Jeremiah, a relief by Boris Schatz, 1911"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20schatz%20-%20004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_schatz_-_004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The schatz house",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1933",
+   "width": 2106,
+   "height": 1427,
+   "caption": "Boris, Olga, Bezalel and Zahara Schatz"
+  },
+  {
+   "id": "m26",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grandmother%20and%20Child%20%284423605228%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grandmother_and_Child_(4423605228).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2008-10-06",
+   "width": 586,
+   "height": 790,
+   "caption": "Grandmother and Child, an oil painting in a copper frame by Boris Schatz"
+  },
+  {
+   "id": "m27",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris%20Schatz%20tel%20aviv%20001.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boris_Schatz_tel_aviv_001.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "בוריס שץ, אמן יהודי, נולד באימפריה הרוסית, 1932-1867",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1894",
+   "width": 1536,
+   "height": 2048,
+   "caption": "A sculpture by Boris Schatz, 1894"
   }
  ],
  "check": {

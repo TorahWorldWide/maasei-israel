@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -164,7 +166,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -209,7 +215,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m12",
+    "m17"
+   ]
   },
   {
    "id": "s3",
@@ -284,7 +294,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -346,7 +360,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -420,7 +436,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -525,7 +543,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -573,7 +593,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -653,7 +676,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -749,7 +774,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m13",
+    "m14",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1779,7 +1809,350 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagan%20large.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sagan_large.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1980",
+   "width": 3678,
+   "height": 2468,
+   "caption": "Carl Sagan with a Viking lander, 1980"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pioneer10-plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer10-plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Designed by Carl Sagan and Frank Drake . Artwork prepared by Linda Salzman Sagan . Photograph by NASA Ames Research Center (NASA-ARC)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1972-02-25",
+   "width": 2891,
+   "height": 2290,
+   "caption": "The Pioneer 10 plaque, engraved on a gold-anodized aluminum plate, 1972"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sounds%20of%20Earth%20-%20GPN-2000-001976.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1977-09-05",
+   "width": 2389,
+   "height": 2388,
+   "caption": "The golden record \"The Sounds of Earth\", carried aboard Voyagers 1 and 2, 1977"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sounds%20of%20Earth%20Record%20Cover%20-%20GPN-2000-001978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1977-09-04",
+   "width": 2215,
+   "height": 2215,
+   "caption": "The cover of the Voyager Golden Record, with a diagram on how to play it, 1977"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GPN-2000-001621-x.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GPN-2000-001621-x.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/HQ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1972-02-25",
+   "width": 960,
+   "height": 591,
+   "caption": "The Pioneer plaque, February 1972"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P-13734B%20Carl%20Sagan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P-13734B_Carl_Sagan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL-Caltech",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 3000,
+   "height": 3090,
+   "caption": "Carl Sagan with Mariner 9's photos of Mars"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Planetary%20society2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Planetary_society2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 1437,
+   "height": 1521,
+   "caption": "Sagan, Bruce Murray, Louis Friedman and Harry Ashmore at the Planetary Society's founding"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astronomer%20Carl%20Sagan%20in%201987.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Astronomer_Carl_Sagan_in_1987.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1987",
+   "width": 3000,
+   "height": 2028,
+   "caption": "Carl Sagan speaks at Cornell University, around 1987"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Murray-sagan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Murray-sagan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1976",
+   "width": 400,
+   "height": 291,
+   "caption": "Bruce Murray and Carl Sagan look at a map of Mars, 1976"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20in%201951%20Allegarooter.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Sagan_in_1951_Allegarooter.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rahway High School",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1951",
+   "width": 581,
+   "height": 730,
+   "caption": "Carl Sagan in the Rahway High School yearbook, 1951"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20in%201954%20Cap%20and%20Gown.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Sagan_in_1954_Cap_and_Gown.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "University of Chicago",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1954",
+   "width": 296,
+   "height": 348,
+   "caption": "Carl Sagan in the University of Chicago yearbook, 1954"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caltech%2011%2012%201971%20symposium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caltech_11_12_1971_symposium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA Jet Propulsion Laboratory/CalTech",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2012-06-07",
+   "width": 480,
+   "height": 359,
+   "caption": "Sagan, Arthur C. Clarke, Ray Bradbury and others at a Caltech symposium, November 1971"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Sagan%20with%20two%20CDC%20employees.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Sagan_with_two_CDC_employees.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1988",
+   "width": 2832,
+   "height": 2352,
+   "caption": "Carl Sagan meets Centers for Disease Control employees in Atlanta, 1988"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://images-assets.nasa.gov/image/ARC-1994-A94-0009-1/ARC-1994-A94-0009-1~medium.jpg",
+   "source_page": "https://images.nasa.gov/details/ARC-1994-A94-0009-1",
+   "source_name": "NASA",
+   "credit": "J. P. Wiens",
+   "licence": "Public domain (NASA)",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "date": "1994",
+   "caption": "Carl Sagan with David Morrison at a conference on circumstellar habitable zones, 1994"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pale%20Blue%20Dot.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Voyager 1",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1990",
+   "width": 453,
+   "height": 614,
+   "caption": "Earth as the \"Pale Blue Dot\", photographed by Voyager 1, 1990"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LAGEOS-FILE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LAGEOS-FILE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Карл Саган",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1976",
+   "width": 3180,
+   "height": 4263,
+   "caption": "Picture letter sealed in the LAGEOS satellite, 1976, credited to Carl Sagan"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pioneer%20Program%20-%20AC82-0178.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pioneer_Program_-_AC82-0178.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/Michael Fornalski",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1982-03-11",
+   "width": 2443,
+   "height": 1594,
+   "caption": "Illustration of the Pioneer spacecraft family, including Pioneer 10 and 11, 1982"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl-sagan-brooklyn.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl-sagan-brooklyn.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Enrique Cornejo",
+   "licence": "CC BY-SA 3.0 cz",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/cz/deed.en",
+   "date": "2007",
+   "width": 2023,
+   "height": 1402,
+   "caption": "A stone dedicated to Carl Sagan at the Brooklyn Botanic Garden, 2007"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SaganGrave%20LakeViewCemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SaganGrave_LakeViewCemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Iowaway",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019",
+   "width": 1599,
+   "height": 1119,
+   "caption": "Carl Sagan's grave in Lake View Cemetery, Ithaca, New York, 2019"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -157,7 +157,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -207,7 +209,11 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m5",
+    "m9",
+    "m11"
    ]
   },
   {
@@ -442,7 +448,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   },
   {
@@ -513,7 +520,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7"
    ]
   },
   {
@@ -584,7 +592,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -728,7 +739,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1769,6 +1785,245 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20Savitsky%20Abzug.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_Savitsky_Abzug.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1970",
+   "width": 1951,
+   "height": 2807,
+   "caption": "חברת הקונגרס בלה אבצוג מניו יורק, שנות השבעים"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Gerald%20R.%20Ford%20Signing%20the%20Proclamation%20on%20Women%27s%20Equality%20Day%201974%20in%20the%20Cabinet%20Room%20-%20NARA%20-%2012082600.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Signing_the_Proclamation_on_Women%27s_Equality_Day_1974_in_the_Cabinet_Room_-_NARA_-_12082600.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1974",
+   "width": 3600,
+   "height": 2433,
+   "caption": "הנשיא פורד חותם על כרזת יום שוויון האישה, אבצוג בין העומדות מאחוריו, 1974"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20Abzug%201971%20%28NO%20HAT%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_Abzug_1971_(NO_HAT).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marion S. Trikosko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1971-01-21",
+   "width": 5043,
+   "height": 3273,
+   "caption": "קרל אלברט משביע את בלה אבצוג בפתיחת הקונגרס ה־92, 1971"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20Abzug%201971-11-30.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_Abzug_1971-11-30.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Warren K. Leffler, U.S. News & World Report Magazine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1971-11-30",
+   "width": 642,
+   "height": 973,
+   "caption": "בלה אבצוג במסיבת עיתונאים של ועידת הנוער הלאומית, 30 בנובמבר 1971"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20Abzug%20%C2%A9Lynn%20Gilbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_Abzug_%C2%A9Lynn_Gilbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lynn Gilbert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1978-05-24",
+   "width": 2126,
+   "height": 1440,
+   "caption": "בלה אבצוג בטלפון ליד שולחן עבודה, ניו יורק, 1978"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Corinne%20Lindy%20Boggs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Corinne_Lindy_Boggs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "taken from http://bioguide.congress.gov/scripts/biodisplay.pl?index=B000592",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 358,
+   "height": 420,
+   "caption": "דיוקן של קורין לינדי בוגס"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Demonstration%20Against%20Harassment%20of%20Non-residents%20by%20Immigration%20Department%2C%20Service%20Employees%20International%20Union%20Local%201199.%20Photos%20by%20Bill%20Andrews.%20Jan%2012%2C%201973%20Slide%205.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Demonstration_Against_Harassment_of_Non-residents_by_Immigration_Department,_Service_Employees_International_Union_Local_1199._Photos_by_Bill_Andrews._Jan_12,_1973_Slide_5.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bill Andrews for the Daily World",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1973-01-12",
+   "width": 5862,
+   "height": 3908,
+   "caption": "בלה אבצוג, מימין, ליד הנואם ס. ד. לוין, 12 בינואר 1973"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koch%20Abzug%20Carter%20photo%20op.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Koch_Abzug_Carter_photo_op.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schumacher, Karl H.,White House Photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1978",
+   "width": 3000,
+   "height": 2044,
+   "caption": "ראש העיר אד קוץ', בלה אבצוג והנשיא ג'ימי קרטר בפגישה, 3 בפברואר 1978"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20on%20New%20York%20City%20street%20corner%20-%20label.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_on_New_York_City_street_corner_-_label.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeffer London",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-02",
+   "width": 2884,
+   "height": 2280,
+   "caption": "רהיט בדמותה של בלה אבצוג, יצירה של ג'ף לונדון, בערך 1974"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Native%20NYers%20Walking%20Tour%20%2833002593943%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Native_NYers_Walking_Tour_(33002593943).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greenwich Village Society for Historic Preservation",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017",
+   "width": 2340,
+   "height": 4160,
+   "caption": "לוחית זיכרון לבלה אבצוג בשדרה החמישית 2 במנהטן, 2017"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abzug%20Way.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abzug_Way.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrew Sachs",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-30",
+   "width": 2764,
+   "height": 2030,
+   "caption": "שלט הרחוב על שם בלה אבצוג בגריניץ' וילג', ניו יורק, 2020"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%20Abzug%20Park%2C%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella_Abzug_Park,_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amalaidea",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-07-10",
+   "width": 2176,
+   "height": 4608,
+   "caption": "פארק בלה אבצוג בשכונת הדסון יארדס במנהטן, 2021"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bella%21%20Documentary%20Film%20Poster%202.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bella!_Documentary_Film_Poster_2.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jllman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-02-23",
+   "width": 2000,
+   "height": 2874,
+   "caption": "כרזת הסרט התיעודי על בלה אבצוג"
   }
  ],
  "check": {

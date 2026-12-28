@@ -489,7 +489,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -546,7 +548,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4",
+    "m7",
+    "m11"
    ]
   },
   {
@@ -630,7 +635,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -686,7 +693,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m6",
+    "m8",
+    "m10"
    ]
   }
  ],
@@ -1743,6 +1754,177 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fred%20Lebow%20Place.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fred_Lebow_Place.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hansbaer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-28",
+   "width": 1513,
+   "height": 2238,
+   "caption": "The Fred Lebow Place sign at East 89th Street and Fifth Avenue, New York, 2019"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2014%20New%20York%20City%20Marathon%20%2815699854511%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2014_New_York_City_Marathon_(15699854511).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steven Pisano from Brooklyn, NY, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014-11-02",
+   "width": 3600,
+   "height": 2444,
+   "caption": "The New York City Marathon on Fourth Avenue in Brooklyn, November 2, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Runners%20waiting%20at%20the%20starting%20village%20of%20the%202017%20New%20York%20City%20Marathon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Runners_waiting_at_the_starting_village_of_the_2017_New_York_City_Marathon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GhostDust",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-05",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Runners wait at the start village of the New York City Marathon, 2017"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%201er%20marathon%20liberte-Benouville.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_1er_marathon_liberte-Benouville.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dave osm",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-12-28",
+   "width": 2631,
+   "height": 1861,
+   "caption": "Plaque in Bénouville: Fred Lebow started the Liberty Marathon there on June 12, 1994"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2005%20New%20York%20City%20Marathon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2005_New_York_City_Marathon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Postdlf",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-11-06",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The 2005 New York City Marathon on Central Park South, near the finish line"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20Marathon%202010%2C%20Finish%20line%2C%20Central%20Park.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Marathon_2010,_Finish_line,_Central_Park.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "www.elbpresse.de",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-11-06",
+   "width": 2592,
+   "height": 1936,
+   "caption": "The finish area of the New York City Marathon in Central Park, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grete%20Waitz%20%28NYC%20Marathon%2C%202010%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grete_Waitz_(NYC_Marathon,_2010).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shannon",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-11-05",
+   "width": 1200,
+   "height": 1600,
+   "caption": "Grete Waitz (left) at the New York City Marathon, 2010"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bench%20at%20Central%20Park%2C%20Bridle%20Path%20near%20Engineers%27%20Gate%2C%20Manhattan%2C%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bench_at_Central_Park,_Bridle_Path_near_Engineers%27_Gate,_Manhattan,_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Deansfa",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-01-09",
+   "width": 3024,
+   "height": 4032,
+   "caption": "A bench in Central Park with the Fred Lebow statue in the background, 2021"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NewYork-Marathon%20Medaille-97.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NewYork-Marathon_Medaille-97.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reinhard Kirchner",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 800,
+   "height": 1246,
+   "caption": "Participant's medal from the 1997 New York City Marathon"
   }
  ],
  "check": {

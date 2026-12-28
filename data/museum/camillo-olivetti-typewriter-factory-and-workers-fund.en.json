@@ -60,7 +60,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -258,7 +260,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -351,7 +355,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -419,7 +428,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -521,7 +533,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -597,7 +612,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -667,7 +684,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -715,7 +734,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1681,7 +1707,290 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camillo%20Olivetti%201920s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camillo_Olivetti_1920s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 744,
+   "height": 1005,
+   "caption": "Camillo Olivetti in the 1920s"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20per%20scrivere%20a%20martelletti%20portacaratteri%20-%20Museo%20scienza%20tecnologia%20Milano%2003126%20dia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03126_dia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1911",
+   "width": 1280,
+   "height": 840,
+   "caption": "An Olivetti typewriter from 1911, designed by Camillo Olivetti"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivetti%20Fabbrica%20Mattoni%20Rossi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olivetti_Fabbrica_Mattoni_Rossi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo obtained thanks to the courtesy of Matteo Olivetti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "width": 1000,
+   "height": 668,
+   "caption": "The red brick factory in Ivrea, Olivetti's first factory"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camillo%20Olivetti%201930s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camillo_Olivetti_1930s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1930",
+   "width": 830,
+   "height": 914,
+   "caption": "Camillo Olivetti seated in a chair, 1930s"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivrea%20Primo%20Stabilimento%20Olivetti.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ivrea_Primo_Stabilimento_Olivetti.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Laurom",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2008",
+   "width": 2048,
+   "height": 1536,
+   "caption": "The first Olivetti typewriter factory in Ivrea, photographed in 2008"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20per%20scrivere%20a%20martelletti%20portacaratteri%20-%20Museo%20scienza%20tecnologia%20Milano%2008919%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_08919_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1914",
+   "width": 1280,
+   "height": 853,
+   "caption": "Rear view of an Olivetti typewriter from 1914"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20per%20scrivere%20a%20martelletti%20portacaratteri%20-%20Museo%20scienza%20tecnologia%20Milano%2008919%2009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_08919_09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1914",
+   "width": 1280,
+   "height": 853,
+   "caption": "The metal cover of an Olivetti typewriter from 1914"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinematismo%20di%20macchina%20per%20scrivere%20-%20Museo%20scienza%20tecnologia%20Milano%2011971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cinematismo_di_macchina_per_scrivere_-_Museo_scienza_tecnologia_Milano_11971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1901",
+   "width": 1280,
+   "height": 853,
+   "caption": "The mechanism of four keys of an Olivetti M1 typewriter, on a display panel"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20per%20scrivere%20a%20martelletti%20portacaratteri%20-%20Museo%20scienza%20tecnologia%20Milano%2003128%20dia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_per_scrivere_a_martelletti_portacaratteri_-_Museo_scienza_tecnologia_Milano_03128_dia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1920",
+   "width": 1280,
+   "height": 907,
+   "caption": "An Olivetti typewriter from 1920, designed by Camillo Olivetti"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabbrica%20%22Mattoni%20Rossi%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fabbrica_%22Mattoni_Rossi%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Davide Mauro",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-25",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The red brick factory building, 2023"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivrea%20Monumento%20Camillo%20Olivetti.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ivrea_Monumento_Camillo_Olivetti.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Laurom",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1536,
+   "height": 2048,
+   "caption": "The monument to Camillo Olivetti in Ivrea in winter, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivrea-fontana%20Camillo%20Olivetti1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ivrea-fontana_Camillo_Olivetti1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Davide Papalini",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-25",
+   "width": 3264,
+   "height": 2448,
+   "caption": "The memorial fountain to Camillo Olivetti in Ivrea, 2010"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20da%20scrivere%20Olivetti%20M40%20-%20Museo%20scienza%20e%20tecnologia%20Milano.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_da_scrivere_Olivetti_M40_-_Museo_scienza_e_tecnologia_Milano.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alessandro Nassiri",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-07-01",
+   "width": 1980,
+   "height": 1320,
+   "caption": "An Olivetti M40 typewriter from a series made between 1938 and 1946"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinematismo%20di%20macchina%20per%20scrivere%20-%20Museo%20scienza%20tecnologia%20Milano%2011974.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cinematismo_di_macchina_per_scrivere_-_Museo_scienza_tecnologia_Milano_11974.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), Olivetti Camillo (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1920",
+   "width": 1280,
+   "height": 853,
+   "caption": "The mechanism of a single key of an Olivetti M20 typewriter, on a display panel"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20contabile%20meccanica%20-%20Museo%20scienza%20tecnologia%20Milano%2008410.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Macchina_contabile_meccanica_-_Museo_scienza_tecnologia_Milano_08410.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olivetti (costruttore), La Pegna Raffaello (progettista)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1930",
+   "width": 1600,
+   "height": 1067,
+   "caption": "An Olivetti accounting machine from 1930, built on the M20 typewriter"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

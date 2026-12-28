@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The deed",
@@ -143,7 +145,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -261,7 +265,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -530,7 +536,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -648,7 +658,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -712,7 +731,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1641,7 +1666,332 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Gernsback.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Gernsback.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No photographer credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1926-07-04",
+   "width": 800,
+   "height": 927,
+   "caption": "Hugo Gernsback, photograph published July 4, 1926"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Modern%20Electrics%20Catalog%201908.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Modern_Electrics_Catalog_1908.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Electro Importing Company. See Catalog of Copyright Entries [1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1907",
+   "width": 692,
+   "height": 918,
+   "caption": "Catalog No. 4 of the Electro Importing Company, 1908"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gernsback%20Television%201928.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gernsback_Television_1928.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Radio News Staff",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928",
+   "width": 770,
+   "height": 570,
+   "caption": "Gernsback watching television in his Manhattan apartment, August 1928"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Modern%20Electrics%201910%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Modern_Electrics_1910_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 650,
+   "height": 896,
+   "caption": "Cover of Modern Electrics, June 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical%20Experimenter%20Aug%201916%20Cover.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Electrical_Experimenter_Aug_1916_Cover.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cover Art by Geroge Wall. Published by Experimenter Publishing Company Inc. 233 Fulton Street, New York, NY. Hugo Gernsback, President; Sidney Gernsback, Treasu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1916",
+   "width": 1275,
+   "height": 1725,
+   "caption": "Cover of The Electrical Experimenter showing the Statue of Liberty, August 1916"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ModernElectrics1912-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ModernElectrics1912-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published by Modern Publishing Company, New York, NY. Hugo Gernsback Publisher.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1912",
+   "width": 650,
+   "height": 993,
+   "caption": "Cover of Modern Electrics, February 1912, with a story written by Gernsback"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio%20News%20Nov%201928%20Cover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Radio_News_Nov_1928_Cover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Radio News staff, unknown illustrator.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928",
+   "width": 850,
+   "height": 1163,
+   "caption": "Radio News cover, November 1928: Gernsback watches a TV broadcast from his station WRNY"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Gernsback%20by%20Bachrach.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Gernsback_by_Bachrach.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bachrach Studios",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 275,
+   "height": 300,
+   "caption": "Portrait of magazine publisher Hugo Gernsback"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Gernsback%20SWS%202911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Gernsback_SWS_2911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Edward Blythe / Stellar Publishing, e.g., Image 0019.jpg of Internet Archive identifier: Science_Wonder_Stories_v01n06_1929-11_bogof39-cape1736",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 578,
+   "height": 786,
+   "caption": "Drawn portrait of Hugo Gernsback, about 1929"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20stories%20192802.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazing_stories_192802.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank R. Paul / Experimenter Publishing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928",
+   "width": 400,
+   "height": 559,
+   "caption": "Cover of Amazing Stories, February 1928"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%BCnchhausen%20Lands%20On%20Mars%20by%20Hugo%20Gernsback%20in%20Amazing%20Stories%20April%201928%20page%2039.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchhausen_Lands_On_Mars_by_Hugo_Gernsback_in_Amazing_Stories_April_1928_page_39.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"Münchhausen Lands On Mars\" by Hugo Gernsback in Amazing Stories magazine April 1928 (page 39).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1928-04-30",
+   "width": 600,
+   "height": 899,
+   "caption": "Illustration for Gernsback's 'Münchhausen Lands On Mars', Amazing Stories, April 1928"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science%20and%20Invention%20Jan%201922%20pg842.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Science_and_Invention_Jan_1922_pg842.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert E. Lacault.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 1200,
+   "height": 1725,
+   "caption": "Science & Invention page, January 1922, on a talk Gernsback gave on radio station WJZ"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science%20and%20Mechanics%20Nov%201931%20cover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Science_and_Mechanics_Nov_1931_cover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank R. Paul, Art Director of Everyday Science and Mechanics , Gernsback Publications",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1931",
+   "width": 2550,
+   "height": 3413,
+   "caption": "Everyday Science and Mechanics cover, November 1931: a Berlin to New York spaceship"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wonder%20stories%20193604.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wonder_stories_193604.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank R. Paul / Stellar Publishing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1936",
+   "width": 400,
+   "height": 570,
+   "caption": "Cover of Wonder Stories, March-April 1936"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science%20fiction%20plus%20195303%20v1%20n1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Science_fiction_plus_195303_v1_n1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gernsback Publications / Frank R. Paul",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1953",
+   "width": 400,
+   "height": 527,
+   "caption": "Cover of Science Fiction Plus, March 1953"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazing%20science%20fiction%20stories%20196009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amazing_science_fiction_stories_196009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ziff-Davis Publishing / Albert Nuetzell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1960",
+   "width": 400,
+   "height": 552,
+   "caption": "Amazing Stories cover, September 1960, announcing a profile of Hugo Gernsback"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Worldcon%202026%20%28LAcon%20V%29%20-%20Martha%20Wells%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Worldcon_2026_(LAcon_V)_-_Martha_Wells_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Xuthoria",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-08-30",
+   "width": 6000,
+   "height": 3376,
+   "caption": "Martha Wells at the Hugo Award ceremony in Anaheim, California, 2026"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/People%20waiting%20hugo%20award%20at%2081st%20Worldcon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:People_waiting_hugo_award_at_81st_Worldcon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MspreilsCN",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023",
+   "width": 3072,
+   "height": 4096,
+   "caption": "People waiting for the Hugo Awards at the 81st Worldcon, 2023"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

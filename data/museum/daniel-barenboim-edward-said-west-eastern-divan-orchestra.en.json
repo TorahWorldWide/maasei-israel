@@ -140,7 +140,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -196,7 +203,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m12"
    ]
   },
   {
@@ -331,7 +339,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m9",
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -372,7 +387,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -725,7 +744,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1790,6 +1811,323 @@
     "s2"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Said%20and%20Daniel%20Barenboim%20in%20Sevilla%2C%202002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_Said_and_Daniel_Barenboim_in_Sevilla,_2002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Barenboim-Said Akademie gGmbH",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 1654,
+   "height": 1116,
+   "caption": "Edward Said and Daniel Barenboim at a meeting in Seville, 2002"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barenboim%20WEDO%20Salzburg%202013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barenboim_WEDO_Salzburg_2013.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WolfD59",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2013-05-20",
+   "width": 4288,
+   "height": 2848,
+   "caption": "The West-Eastern Divan Orchestra with Daniel Barenboim, Salzburg, 2013"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Div%C3%A1n%20Este-Oeste%202005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Div%C3%A1n_Este-Oeste_2005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando Delgado Béjar",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 413,
+   "height": 224,
+   "caption": "The Divan orchestra rehearsing under Daniel Barenboim in Pilas, Seville, July 2005"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/14.01.19-Saludo-1-Barenboim%20%2812039671865%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:14.01.19-Saludo-1-Barenboim_(12039671865).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Junta de Andalucía",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-01-19",
+   "width": 3696,
+   "height": 2456,
+   "caption": "Daniel Barenboim and the orchestra on stage at a concert, January 19, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13.08.02%20Visita%20ensayos%20orquesta%20West-Eastern%20Divan%204%20%289419717333%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13.08.02_Visita_ensayos_orquesta_West-Eastern_Divan_4_(9419717333).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Junta de Andalucía",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-08-02",
+   "width": 3202,
+   "height": 2364,
+   "caption": "A visit to rehearsals of the West-Eastern Divan Orchestra, August 2, 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Barenboim%20y%20la%20orquesta%20west-eastern%20divan%20c%20arnaldo%20colombaroli%200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Barenboim_y_la_orquesta_west-eastern_divan_c_arnaldo_colombaroli_0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GCBA",
+   "licence": "CC BY 2.5 ar",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/ar/deed.en",
+   "date": "2016-07-24",
+   "width": 700,
+   "height": 470,
+   "caption": "Daniel Barenboim and the West-Eastern Divan Orchestra at the Colon Theatre"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Barenboim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Barenboim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 413,
+   "height": 310,
+   "caption": "Daniel Barenboim conducting"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/14.01.19-Saludo-4-Concierto%20Barenboim%20%2812040055164%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:14.01.19-Saludo-4-Concierto_Barenboim_(12040055164).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Junta de Andalucía",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-01-19",
+   "width": 3696,
+   "height": 2456,
+   "caption": "Curtain call at a Barenboim concert, January 19, 2014, under a '10th anniversary' sign"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20and%20Mariam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_and_Mariam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luis Castilla",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 4111,
+   "height": 2879,
+   "caption": "Mariam Said and Daniel Barenboim"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goethe%201819%20West-%C3%B6stlicher%20Divan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goethe_1819_West-%C3%B6stlicher_Divan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "© Foto H.-P.Haack",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-19",
+   "width": 1872,
+   "height": 1588,
+   "caption": "Title pages of the first edition of Goethe's West-Eastern Divan, 1819"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/14.01.19-Saludo-Consejero-Barenboim%20%2812039968193%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:14.01.19-Saludo-Consejero-Barenboim_(12039968193).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Junta de Andalucía",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-01-19",
+   "width": 2944,
+   "height": 2280,
+   "caption": "Manuel Jimenez Barrios greets Daniel Barenboim at a Divan concert, Seville, 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto%20-%20Daniel%20Barenboim%20en%20el%20Colon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Foto_-_Daniel_Barenboim_en_el_Colon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GCBA",
+   "licence": "CC BY 2.5 ar",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/ar/deed.en",
+   "date": "2015-07-24",
+   "width": 700,
+   "height": 506,
+   "caption": "Daniel Barenboim conducting at the Colon Theatre"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Barenboim%20Kid.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Barenboim_Kid.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Eldan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1953-08-01",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Pianist Danny Barenboim, 11, with conductor Eithan Lustig, August 1953"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Barenboim%20-%201958.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Barenboim_-_1958.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hurok Attractions - PR agency",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1958",
+   "width": 540,
+   "height": 714,
+   "caption": "Daniel Barenboim at the piano, age 15, publicity photo, 1958"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barenboim%20Vienna.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barenboim_Vienna.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alkan at English Wikipedia",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008",
+   "width": 2304,
+   "height": 3072,
+   "caption": "Daniel Barenboim after a concert at the Musikverein, Vienna, November 2, 2008"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verleihung%20Konrad-Adenauer-Preis%20der%20Stadt%20K%C3%B6ln%202019%20an%20Daniel%20Barenboim-9447.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Verleihung_Konrad-Adenauer-Preis_der_Stadt_K%C3%B6ln_2019_an_Daniel_Barenboim-9447.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-19",
+   "width": 2960,
+   "height": 3947,
+   "caption": "Daniel Barenboim receiving the City of Cologne's Konrad Adenauer Prize, 2019"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Au%C3%9Fenansicht%20BSA%20Rendering%20hg%20merz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Au%C3%9Fenansicht_BSA_Rendering_hg_merz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "hg merz. Baumwipfel at German Wikipedia",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-11-17",
+   "width": 448,
+   "height": 224,
+   "caption": "Rendering of the exterior of the Barenboim-Said Akademie, 2014"
   }
  ],
  "check": {

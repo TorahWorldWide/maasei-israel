@@ -155,7 +155,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m15",
+    "m16",
+    "m17"
    ]
   },
   {
@@ -217,7 +221,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -278,7 +285,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -358,7 +369,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -661,7 +676,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8",
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -734,7 +754,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1746,6 +1768,325 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave%20of%20Letters%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cave_of_Letters_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "רשות העתיקות של ישראל Israel Antiquities Authority",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1950",
+   "width": 1535,
+   "height": 2362,
+   "caption": "מערת האיגרות בנחל חבר שבמדבר יהודה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cave%20of%20Letters%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cave_of_Letters_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "רשות העתיקות של ישראל Israel Antiquities Authority",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1950",
+   "width": 1500,
+   "height": 1500,
+   "caption": "מבט מאחד מפתחי מערת האיגרות אל נחל חבר"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yigael%20Yadin%2C%20Chief%20of%20General%20Staff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yigael_Yadin,_Chief_of_General_Staff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IDF Spokesperson's Unit photographer",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 599,
+   "height": 800,
+   "caption": "הרמטכ״ל יגאל ידין"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copper%20jars.%20Cave%20of%20Letters%2C%20Nahal%20Hever.%20Israel%20Museum%2C%20Jerusalem.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Copper_jars._Cave_of_Letters,_Nahal_Hever._Israel_Museum,_Jerusalem.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-05",
+   "width": 3200,
+   "height": 2700,
+   "caption": "כדי נחושת ממערת האיגרות בנחל חבר, מוזיאון ישראל"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pouch%20Babatha%27s%20document.%20Israel%20Museum%2C%20Jerusalem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pouch_Babatha%27s_document._Israel_Museum,_Jerusalem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-05",
+   "width": 3500,
+   "height": 1100,
+   "caption": "נרתיק העור שהכיל מסמך של בבתא, ממערת האיגרות, מוזיאון ישראל"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basket.%20Cave%20of%20Letters%2C%20Nahal%20Hever.%20Israel%20Museum%2C%20Jerusalem.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basket._Cave_of_Letters,_Nahal_Hever._Israel_Museum,_Jerusalem.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-05",
+   "width": 2400,
+   "height": 2400,
+   "caption": "סל מזרדים ואספלט ממערת האיגרות, מוזיאון ישראל"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20keys.%20Nahal%20Hever.%20Israel%20Museum%2C%20Jerusalem.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_keys._Nahal_Hever._Israel_Museum,_Jerusalem.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-05",
+   "width": 4000,
+   "height": 3000,
+   "caption": "מפתחות בית מנחל חבר, מוזיאון ישראל בירושלים"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clothes.%20Nahal%20Hever.%20Israel%20Museum%2C%20Jerusalem.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clothes._Nahal_Hever._Israel_Museum,_Jerusalem.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-05",
+   "width": 3000,
+   "height": 4000,
+   "caption": "בגדים ממערת האיגרות בנחל חבר, מוזיאון ישראל"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palm%20Frond%20Basket.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palm_Frond_Basket.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Crispins C. Crispian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-11-10",
+   "width": 2576,
+   "height": 1932,
+   "caption": "סל מכפות תמרים שנמצא במערת האיגרות, מוזיאון ישראל"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Psalm%2023%20Dead%20Sea%20Scrolls.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Psalm_23_Dead_Sea_Scrolls.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KetefHinnomFan",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-09-16",
+   "width": 1800,
+   "height": 1200,
+   "caption": "קטע ממגילות מדבר יהודה עם פרק כ״ג בתהלים"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman%20army%20camp.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Roman_army_camp.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dudi ancient cities",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-08",
+   "width": 1920,
+   "height": 1072,
+   "caption": "מחנה צבא רומי מעל מערת האיגרות, 2023"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IHM%20%D7%A0%D7%97%D7%9C%20%D7%97%D7%91%D7%A8%204.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IHM_%D7%A0%D7%97%D7%9C_%D7%97%D7%91%D7%A8_4.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GorALexeY",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-26",
+   "width": 918,
+   "height": 1600,
+   "caption": "נחל חבר, אוקטובר 2021"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monnaie%20-%20Zuz%2C%20argent%2C%20H%C3%A9rodion%2C%20Jud%C3%A9e%2C%20Simon%20Bar%20Kokhba%20-%20btv1b8498700f%20%281%20of%202%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Zuz,_argent,_H%C3%A9rodion,_Jud%C3%A9e,_Simon_Bar_Kokhba_-_btv1b8498700f_(1_of_2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bar Kochba (....-0135). Autorité émettrice de monnaie Hérodion§cJudée (atelier monétaire). Atelier monétaire",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2842,
+   "height": 2835,
+   "caption": "מטבע כסף של שמעון בר כוכבא, יהודה"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amir%20drori%20and%20yigael%20yadin%20at%20masada.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amir_drori_and_yigael_yadin_at_masada.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1963",
+   "width": 1377,
+   "height": 2142,
+   "caption": "יגאל ידין ואמיר דרורי בחפירות מצדה, 1963"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/7th%20Armored%20Brigade%20%28997009323271705171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:7th_Armored_Brigade_(997009323271705171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boris Carmi",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1950",
+   "width": 1297,
+   "height": 1314,
+   "caption": "הרמטכ״ל ידין, משה דיין והמח״ט יוסף איתן, 1950"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aharon%20Remez%20and%20Yigael%20Yadin%20%28997008136503805171%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aharon_Remez_and_Yigael_Yadin_(997008136503805171).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1950",
+   "width": 1330,
+   "height": 1314,
+   "caption": "אהרון רמז ויגאל ידין עם חיילים, 1950"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur%20Szyk%20%281894-1951%29.%20Bar%20Kochba%20%281927%29%2C%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arthur_Szyk_(1894-1951)._Bar_Kochba_(1927),_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arthur Szyk",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-06-08",
+   "width": 885,
+   "height": 889,
+   "caption": "בר כוכבא בציור של ארתור שיק, 1927"
   }
  ],
  "check": {

@@ -58,7 +58,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "האמן",
@@ -223,7 +225,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -276,7 +283,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -374,7 +383,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -500,7 +511,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -630,7 +643,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -1623,7 +1638,157 @@
    "date": "2008-11-08"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Koo%2C%20Koo%2C%20Or%20Actor-Boy%22%20%28BM%202006%2C0929.48%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Koo,_Koo,_Or_Actor-Boy%22_(BM_2006,0929.48).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Print made by: Isaac Mendez Belisario Published by: Adolphe Duperly",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1837",
+   "width": 1791,
+   "height": 2500,
+   "caption": "קו קו או השחקן, ליתוגרפיה צבועה ביד של בליסריו, קינגסטון, 1837 עד 1838"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Mendes%20Belisario%201795-1849%20Kelly%27s%20Estate.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Mendes_Belisario_1795-1849_Kelly%27s_Estate.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Masa-Yuume",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-13",
+   "width": 1158,
+   "height": 900,
+   "caption": "אחוזת קלי בג'מייקה, ציור של אייזק מנדס בליסריו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20Mendes%20Belisario%20-%20Lady%20Rowe%2C%20Standing%20Small%20Full%20Length%20on%20a%20Terrace%2C%20a%20Moonlit%20Jamaican%20Landscape%20beyond%20-%20B2007.3%20-%20Yale%20Center%20for%20British%20Art.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_Mendes_Belisario_-_Lady_Rowe,_Standing_Small_Full_Length_on_a_Terrace,_a_Moonlit_Jamaican_Landscape_beyond_-_B2007.3_-_Yale_Center_for_British_Art.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Isaac Mendes Belisario",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1835",
+   "width": 1303,
+   "height": 1920,
+   "caption": "ליידי רו על מרפסת מול נוף ג'מייקני לאור ירח, ציור של בליסריו, 1835"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miss%20E.%20Tree.%20In%20the%20character%20of%20Mrs.%20Cregan%2C%20in%20%22Eily%20O%27Connor%22.%20%28BM%201868%2C0808.2052%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Miss_E._Tree._In_the_character_of_Mrs._Cregan,_in_%22Eily_O%27Connor%22._(BM_1868,0808.2052).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Print made by: Isaac Mendez Belisario (also publisher) Printed by: Charles Joseph Hullmandel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1832",
+   "width": 1717,
+   "height": 2500,
+   "caption": "השחקנית אלן טרי בתפקיד גברת קריגן, ליתוגרפיה של בליסריו, 1832"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Duperly%20%281833%29%20Destruction%20of%20the%20Roehampton%20Estate%20January%201832.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Duperly_(1833)_Destruction_of_the_Roehampton_Estate_January_1832.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolphe Duperly",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1833-01-01",
+   "width": 830,
+   "height": 445,
+   "caption": "שרפת אחוזת רוהמפטון בג'מייקה בינואר 1832, הדפס של אדולף דופרלי"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bevis%20Marks%20Synagogue%20-%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bevis_Marks_Synagogue_-_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This picture has been taken by Oleg Yunakov . Contact e-mail: yunakov gmail.com . Image can be used in accordance with the terms of the СС-BY-SA license. Other ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-06-21",
+   "width": 4112,
+   "height": 5482,
+   "caption": "בית הכנסת בוויס מרקס בלונדון, 2026"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bevis%20Marks%20Synagogue%20-%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bevis_Marks_Synagogue_-_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This picture has been taken by Oleg Yunakov . Contact e-mail: yunakov gmail.com . Image can be used in accordance with the terms of the СС-BY-SA license. Other ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-06-21",
+   "width": 3024,
+   "height": 4032,
+   "caption": "הכתובת שער השמים והשנה 1701 מעל שער בית הכנסת בוויס מרקס"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bevis%20Marks%20Synagogue%20-%2011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bevis_Marks_Synagogue_-_11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This picture has been taken by Oleg Yunakov . Contact e-mail: yunakov gmail.com . Image can be used in accordance with the terms of the СС-BY-SA license. Other ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-06-21",
+   "width": 3732,
+   "height": 4976,
+   "caption": "הכניסה והשעון של בית הכנסת בוויס מרקס, 2026"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -231,7 +233,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -311,7 +317,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -507,7 +517,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -598,7 +612,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -712,7 +728,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1623,7 +1642,211 @@
    "date": "2026-10"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salomon%20Heine%2C%20Bankier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salomon_Heine,_Bankier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Friedrich Carl Gröger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2009-11-12",
+   "width": 1788,
+   "height": 1949,
+   "caption": "Banker Salomon Heine, painting by Friedrich Carl Gröger, 1822"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jungfernstieg%20Sprengung%20Haus%20Heine%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jungfernstieg_Sprengung_Haus_Heine_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cornelius Suhr 1781 - 1857",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1044,
+   "height": 632,
+   "caption": "Blowing up Salomon Heine's house in the Hamburg fire, 1842, drawing by Cornelius Suhr"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alte%20B%C3%B6rse%20und%20Rathaus%20Hamburger%20Brand%201842.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alte_B%C3%B6rse_und_Rathaus_Hamburger_Brand_1842.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Suhr (1788-)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1842",
+   "width": 1200,
+   "height": 800,
+   "caption": "Hamburg's old exchange and town hall on the night of the fire, May 5 to 6, 1842"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1-1-7-im-Image%20-5556.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1-1-7-im-Image_-5556.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910",
+   "width": 320,
+   "height": 240,
+   "caption": "The Jewish hospital in Hamburg, picture made before 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Heine%201830.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_Heine_1830.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 300,
+   "height": 400,
+   "caption": "Betty Heine, wife of Salomon Heine, oil painting, about 1830"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenkstein%20f%C3%BCr%20Salomon%20Heine%20am%20Israelitischen%20Krankenhaus%20in%20Hamburg-Alsterdorf.jpg%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenkstein_f%C3%BCr_Salomon_Heine_am_Israelitischen_Krankenhaus_in_Hamburg-Alsterdorf.jpg_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "hh oldman",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013",
+   "width": 2775,
+   "height": 1984,
+   "caption": "Memorial stone to Salomon Heine at the Jewish hospital in Hamburg, made in 1968"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israelitisches%20Krankenhaus%20im%20Orchideenstieg%20in%20Hamburg-Alsterdorf.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israelitisches_Krankenhaus_im_Orchideenstieg_in_Hamburg-Alsterdorf.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claus-Joachim Dickow",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-06-05",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The Jewish hospital building in Alsterdorf, Hamburg, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heine-Haus%20004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heine-Haus_004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schreiben",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-10-15",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The garden house Salomon Heine built on his Hamburg estate in 1832"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heine-Haus%20im%20Heine-Park%20Elbchaussee%2031.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heine-Haus_im_Heine-Park_Elbchaussee_31.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pauli-Pirat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-02-24",
+   "width": 4504,
+   "height": 3378,
+   "caption": "The former garden house in Heine Park, Hamburg, now a branch of the Altona Museum"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kontorh%C3%A4user%20-%20Hamburger%20Hof%20und%20Heine%20Haus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kontorh%C3%A4user_-_Hamburger_Hof_und_Heine_Haus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oxfordian Kissuth",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-06-14",
+   "width": 2677,
+   "height": 1921,
+   "caption": "Heine Haus (right) on Jungfernstieg, Hamburg, built in 1903"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amalie%20Heine%2C%20Cousine%20Heinrich%20Heines.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amalie_Heine,_Cousine_Heinrich_Heines.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "E. Palm",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 452,
+   "height": 554,
+   "caption": "Amalie Heine, daughter of Salomon Heine and cousin of Heinrich Heine"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

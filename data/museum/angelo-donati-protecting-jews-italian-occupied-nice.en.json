@@ -339,7 +339,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -484,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -609,7 +615,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -677,7 +685,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -740,7 +751,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1548,6 +1561,153 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donatiangelohag1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Donatiangelohag1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MSacerdoti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2009",
+   "width": 1269,
+   "height": 1728,
+   "caption": "Angelo Donati in his late years"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Donatiangelotarganizza.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Donatiangelotarganizza.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MSacerdoti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2016-02-04",
+   "width": 3264,
+   "height": 1836,
+   "caption": "Unveiling of the plaque in memory of Angelo Donati in Nice"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.%20140.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P._140.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sivigliano",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-05-09",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Page of a book printed in Paris in 1946, with Donati's card and handwritten greeting"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.%20138.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P._138.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sivigliano",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-05-09",
+   "width": 3024,
+   "height": 4032,
+   "caption": "Telegram about Donati, September 26, 1943, in a book printed in Paris in 1946"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cannes%2C%2019-1-29%2C%20le%20Vulcania%20%28paquebot%20italien%29%20-%20btv1b532086447.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cannes,_19-1-29,_le_Vulcania_(paquebot_italien)_-_btv1b532086447.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1929",
+   "width": 8275,
+   "height": 6054,
+   "caption": "The Italian liner Vulcania at Cannes, January 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giulio%20Cesare%20transatlantico.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giulio_Cesare_transatlantico.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Non indicato",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1934-01-01",
+   "width": 2156,
+   "height": 1344,
+   "caption": "The Italian passenger ship Giulio Cesare, which entered service in 1922"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italy-motonave-Vulcania-1948.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Italy-motonave-Vulcania-1948.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albertomos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1948",
+   "width": 1197,
+   "height": 851,
+   "caption": "The Italian ship Vulcania on a postcard, 1948"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20of%20life.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_of_life.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ccirulli",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-05-27",
+   "width": 1087,
+   "height": 778,
+   "caption": "Sign in Rome for the building where Father Marie-Benoît hid"
   }
  ],
  "check": {

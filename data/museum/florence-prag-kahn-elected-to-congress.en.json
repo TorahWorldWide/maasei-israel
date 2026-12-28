@@ -207,7 +207,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -258,7 +260,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -391,7 +396,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -453,7 +461,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -620,7 +632,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -709,7 +726,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1531,6 +1550,242 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Prag%20Kahn%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Florence_Prag_Kahn_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Portrait Gallery",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 2284,
+   "height": 2862,
+   "caption": "Florence Prag Kahn, member of the US House from California, between 1925 and 1937"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs.%20Julius%20Kahn%20of%20Cal.%2C%2012-3-25%20LCCN2016841480.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mrs._Julius_Kahn_of_Cal.,_12-3-25_LCCN2016841480.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 5246,
+   "height": 4228,
+   "caption": "Florence (Mrs. Julius) Kahn of California on the steps of a building, December 3, 1925"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KAHN%2C%20FLORENCE.%20HONORABLE%20LCCN2016862332%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KAHN,_FLORENCE._HONORABLE_LCCN2016862332_Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1905",
+   "width": 7554,
+   "height": 9249,
+   "caption": "Congresswoman Florence Kahn, studio photograph by Harris & Ewing"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Florence%20Prag%20Kahn%2C%20head-and-shoulders%20portrait%2C%20facing%20front%29%20-%20-Harris%20%26%20Ewing%2C%20Washington%2C%20D.C%20LCCN97510017%20Trim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Florence_Prag_Kahn,_head-and-shoulders_portrait,_facing_front)_-_-Harris_%26_Ewing,_Washington,_D.C_LCCN97510017_Trim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 2496,
+   "height": 3773,
+   "caption": "Portrait of Florence Prag Kahn, Harris & Ewing, Washington, 1914"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reps.%20Kahn%2C%20Hill%20%26%20Norton%2C%201-7-26%20LCCN2016841683.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reps._Kahn,_Hill_%26_Norton,_1-7-26_LCCN2016841683.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1926",
+   "width": 5264,
+   "height": 4233,
+   "caption": "Representatives Kahn, Hill and Norton at a table, January 7, 1926"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Congressman%20on%20Job%20for%20%28...%29%20Special%20Session%20of%20Congress%2C%20Members%20of%20the%20weaker%20sex%20were%20strongly%20represented%20when%20the%20special%20session%20of%20Congress%20opened%20at%20the%20Capitol%20today.%20Seven%20of%20the%20LCCN2016889269.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Congressman_on_Job_for_(...)_Special_Session_of_Congress,_Members_of_the_weaker_sex_were_strongly_represented_when_the_special_session_of_Congress_opened_at_the_Capitol_today._Seven_of_the_LCCN2016889269.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 10008,
+   "height": 7752,
+   "caption": "Seven congresswomen, Florence Kahn among them, at the opening of a special session, 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Congress%2C%20U.S.%20-%20women%20members%20-%20Mrs.%20Julius%20Kahn%20%28Cal.%29%20and%20Mrs.%20E.N.%20Rogers%20%28Mass.%29%20sitting%20in%20the%20new%20women%27s%20cloakroom%20LCCN2002697192.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Congress,_U.S._-_women_members_-_Mrs._Julius_Kahn_(Cal.)_and_Mrs._E.N._Rogers_(Mass.)_sitting_in_the_new_women%27s_cloakroom_LCCN2002697192.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1927",
+   "width": 1316,
+   "height": 1536,
+   "caption": "Florence Kahn and Edith Nourse Rogers in the new women's cloakroom of Congress, January 1927"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miss%20Julius%20Kahn%20%26%20Mrs.%20John%20J.%20Rogers%20LCCN2016841485.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Miss_Julius_Kahn_%26_Mrs._John_J._Rogers_LCCN2016841485.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 5264,
+   "height": 4227,
+   "caption": "Congresswomen Kahn and Rogers at a desk, 1925"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FlorencePKahn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FlorencePKahn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Photo Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1926-05-01",
+   "width": 2543,
+   "height": 2169,
+   "caption": "Florence Kahn at a game between Republicans and Democrats, May 1, 1926"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Unveiling%20of%20Former%20Congresswoman%20Florence%20Kahn%20%283567144874%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_Unveiling_of_Former_Congresswoman_Florence_Kahn_(3567144874).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nancy Pelosi from San Francisco, CA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-05-19",
+   "width": 3825,
+   "height": 2546,
+   "caption": "Nancy Pelosi and Nita Lowey at the unveiling of Florence Kahn's portrait, May 19, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oakland%20Bay%20Bridge%20Western%20Part.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oakland_Bay_Bridge_Western_Part.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChristianSchd",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-11-26",
+   "width": 4211,
+   "height": 2807,
+   "caption": "The western section of the Bay Bridge between San Francisco and Oakland, 2013"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NAS%20Alameda%20NAN2%2047.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NAS_Alameda_NAN2_47.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USN",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1946",
+   "width": 666,
+   "height": 444,
+   "caption": "Naval Air Station Alameda, California, about 1946-1947"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20San%20Francisco%2C%20California%2C%20with%20the%20San%20Francisco-Oakland%20Bay%20Bridge%20in%20the%20distance%20LCCN2011631775.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_San_Francisco,_California,_with_the_San_Francisco-Oakland_Bay_Bridge_in_the_distance_LCCN2011631775.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1980",
+   "width": 6951,
+   "height": 5452,
+   "caption": "San Francisco from the air with the Bay Bridge in the distance, 1980s"
   }
  ],
  "check": {

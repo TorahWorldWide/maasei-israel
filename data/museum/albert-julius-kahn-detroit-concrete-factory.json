@@ -205,7 +205,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m11",
+    "m12"
    ]
   },
   {
@@ -263,7 +265,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -333,7 +337,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s5",
@@ -414,7 +422,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m15"
+   ]
   },
   {
    "id": "s6",
@@ -489,7 +500,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -562,7 +576,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s8",
@@ -665,7 +682,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -713,7 +732,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1761,6 +1783,283 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ausstellung%20150%20Jahre%20Architekt%20Albert%20Kahn%20%28cropped%29.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ausstellung_150_Jahre_Architekt_Albert_Kahn_(cropped).jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1150,
+   "height": 1451,
+   "caption": "האדריכל אלברט קאהן ליד שולחן העבודה, מתוך תערוכה על חייו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned%20Packard%20Automobile%20Factory%20Detroit%20200.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abandoned_Packard_Automobile_Factory_Detroit_200.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert duce",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-10-25",
+   "width": 5250,
+   "height": 3633,
+   "caption": "החלק המערבי של מפעל פקארד הנטוש בדטרויט, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Farm%20Mechanics%201922%20Ford%20Highland%20Park%20cropped.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Farm_Mechanics_1922_Ford_Highland_Park_cropped.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard L. Johnson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1922-02-01",
+   "width": 1491,
+   "height": 583,
+   "caption": "מפעל היילנד פארק של חברת פורד, 1922"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Production.%20Willow%20Run%20bomber%20plant.%208e11142v.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Production._Willow_Run_bomber_plant._8e11142v.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ann Rosener",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1942",
+   "width": 1024,
+   "height": 756,
+   "caption": "חלק ממפעל המפציצים של פורד בווילו ראן שבמישיגן, יולי 1942"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Kahn%2C%20Frida%20Kahlo%20and%20Diego%20Rivera%20%281932%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Kahn,_Frida_Kahlo_and_Diego_Rivera_(1932).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Photographer (Picture date: 1932 August 2)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1932-08-02",
+   "width": 7816,
+   "height": 6344,
+   "caption": "אלברט קאהן עם פרידה קאלו ודייגו ריברה, 1932"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GENERAL%20VIEW%20OF%20AIRFIELD%20AND%20HANGARS%2C%201940-41.%20ALBERT%20KAHN%2C%20INC.%20ARCHITECTS%20%28OF%20HANGARS%20AND%20OPERATIONS%20BUILDING%29.%20VIEW%20FROM%20NORTH%20SHOWING%2C%20FROM%20LEFT%20TO%20RIGHT%2C%20BUILDING%2064%20%28POWER%20HAER%20RI%2C5-KINGN%2C6-162.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GENERAL_VIEW_OF_AIRFIELD_AND_HANGARS,_1940-41._ALBERT_KAHN,_INC._ARCHITECTS_(OF_HANGARS_AND_OPERATIONS_BUILDING)._VIEW_FROM_NORTH_SHOWING,_FROM_LEFT_TO_RIGHT,_BUILDING_64_(POWER_HAER_RI,5-KINGN,6-162.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/pictures/item/ri0347.photos.146532p",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1968",
+   "width": 5000,
+   "height": 3955,
+   "caption": "שדה תעופה והאנגרים שתכננה חברת אלברט קאהן, 1940 עד 1941"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ford%20Engineering%20Laboratory%2C%20Main%20Entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ford_Engineering_Laboratory,_Main_Entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TAPwiki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-08",
+   "width": 3673,
+   "height": 2066,
+   "caption": "הכניסה הראשית למעבדת ההנדסה של פורד, בתכנון אלברט קאהן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20DeMille%20Campbell%20House%20Historic%20Site%20Ann%20Arbor%20Michigan.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_DeMille_Campbell_House_Historic_Site_Ann_Arbor_Michigan.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dwight Burdette",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-12-20",
+   "width": 4752,
+   "height": 2697,
+   "caption": "בית קמפבל באן ארבור שבמישיגן, בתכנון אלברט קאהן, נבנה ב-1899"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BethEl1905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BethEl1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 5114,
+   "height": 4066,
+   "caption": "בית הכנסת בית אל בדטרויט מ-1902, בתכנון חבר הקהילה אלברט קאהן"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Scripps%20Whitcomb%20Conservatory%20%283478836789%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anna_Scripps_Whitcomb_Conservatory_(3478836789).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PDru2014 from Detroit, United States",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-04-26",
+   "width": 3203,
+   "height": 2135,
+   "caption": "חממת אנה סקריפס ויטקומב בדטרויט, 1904, בתכנון אלברט קאהן"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Kahn%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Kahn_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrew Jameson ( talk ) at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-05-10",
+   "width": 1656,
+   "height": 1023,
+   "caption": "ביתו של האדריכל אלברט קאהן ברובע ברש פארק בדטרויט"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Detroitkalesbldg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Detroitkalesbldg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Mikerussell at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1901,
+   "height": 2551,
+   "caption": "בניין קיילס בדטרויט, בתכנון אלברט קאהן, נבנה ב-1914"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20Beth%20El%20Lighthouse%20Cathedral.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Temple_Beth_El_Lighthouse_Cathedral.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrew Jameson at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-01-13",
+   "width": 2286,
+   "height": 1617,
+   "caption": "בית הכנסת השני של קהילת בית אל בדטרויט, 1921, בתכנון אלברט קאהן"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fisherb1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fisherb1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KovacsDaniel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-23",
+   "width": 2612,
+   "height": 4096,
+   "caption": "בניין פישר בדטרויט, 1928, בתכנון משרדו של אלברט קאהן"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ArgonautBuildingDetroit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ArgonautBuildingDetroit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andrew Jameson",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2592,
+   "height": 1944,
+   "caption": "בניין ארגונאוט בדטרויט, בתכנון אלברט קאהן, 1930"
   }
  ],
  "check": {

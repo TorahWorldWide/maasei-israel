@@ -41,7 +41,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "המייסדת",
@@ -226,7 +228,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -314,7 +318,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -378,7 +389,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m4",
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -1331,7 +1349,254 @@
    "date": "2014-10"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ezra%20Building%20of%20Medical%20College%20and%20Hospital%20Kolkata.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ezra_Building_of_Medical_College_and_Hospital_Kolkata.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "চ্যাম্পিয়ন স্টার ১",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-27",
+   "width": 1280,
+   "height": 960,
+   "caption": "בניין עזרא במתחם המכללה הרפואית ובית החולים בכלכותה, 2026"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ezra%20Hospital%2CCalcutta.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ezra_Hospital,Calcutta.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guru-45",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-19",
+   "width": 3472,
+   "height": 2604,
+   "caption": "בניין בית החולים עזרא במתחם המכללה הרפואית בכלכותה, 2014"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Joseph%20Ezra%20Memorial%20Tablet%20-%20Magen%20David%20Synagogue%20-%20Kolkata%202013-03-03%205427.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Joseph_Ezra_Memorial_Tablet_-_Magen_David_Synagogue_-_Kolkata_2013-03-03_5427.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-03-03",
+   "width": 4000,
+   "height": 6016,
+   "caption": "לוח זיכרון לאליאס דוד יוסף עזרא בבית הכנסת מגן דוד בכלכותה, 2013"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DN%20Mitter%20Outdoor%20Eye%20Dispensary.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DN_Mitter_Outdoor_Eye_Dispensary.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "চ্যাম্পিয়ন স্টার ১",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-10-22",
+   "width": 1600,
+   "height": 1200,
+   "caption": "מרפאת העיניים על שם דווארקה נאת מיטר בבניין עזרא, כלכותה, 2026"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calcutta%20Medical%20College%20%26%20Hospital%20main%20entrance%20at%20College%20Street%2C%20Kolkata.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calcutta_Medical_College_%26_Hospital_main_entrance_at_College_Street,_Kolkata.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Billjones94",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-29",
+   "width": 3120,
+   "height": 4160,
+   "caption": "הכניסה הראשית למכללה הרפואית ולבית החולים בכלכותה, 2022"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mchbuilding.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mchbuilding.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Dwaipayanc",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2005-09-26",
+   "width": 1184,
+   "height": 888,
+   "caption": "חזית בניין המכללה הרפואית ובית החולים בכלכותה, 2005"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Medical%20College%20Kolkata%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Medical_College_Kolkata_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "চ্যাম্পিয়ন স্টার ১",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-06",
+   "width": 4000,
+   "height": 3000,
+   "caption": "מבט מלמעלה על המכללה הרפואית ובית החולים בכלכותה, 2026"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magen%20David%20Synagogue%20-%20Kolkata%202013-03-03%205439.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magen_David_Synagogue_-_Kolkata_2013-03-03_5439.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-03-03",
+   "width": 4000,
+   "height": 6016,
+   "caption": "בית הכנסת מגן דוד בכלכותה, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magen%20David%20Synagogue%2001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magen_David_Synagogue_01.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arup1981",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-03",
+   "width": 2592,
+   "height": 1944,
+   "caption": "מגדל בית הכנסת מגן דוד בכלכותה, שנבנה ב-1884"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20-%20Magen%20David%20Synagogue%20-%20Kolkata%202013-03-03%205426.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_-_Magen_David_Synagogue_-_Kolkata_2013-03-03_5426.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-03-03",
+   "width": 5571,
+   "height": 3704,
+   "caption": "הכניסה לבית הכנסת מגן דוד בכלכותה, 2013"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Door%20Top%20Inscription%20-%20Magen%20David%20Synagogue%20-%20Kolkata%202013-03-03%205437.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Door_Top_Inscription_-_Magen_David_Synagogue_-_Kolkata_2013-03-03_5437.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-03-03",
+   "width": 6016,
+   "height": 4000,
+   "caption": "הכתובת העברית מעל דלת בית הכנסת מגן דוד בכלכותה, 2013"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock%20on%20the%20clock%20tower%20of%20the%20Maghen%20David%20Synagogue%20at%20Synagogue%20Street%2CKolkata.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clock_on_the_clock_tower_of_the_Maghen_David_Synagogue_at_Synagogue_Street,Kolkata.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SayantanRoni",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012",
+   "width": 4454,
+   "height": 3660,
+   "caption": "השעון במגדל בית הכנסת מגן דוד בכלכותה, 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magen%20David%20Synagogue%20-%20Courtyard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magen_David_Synagogue_-_Courtyard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Indrajit Das",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-13",
+   "width": 3816,
+   "height": 2460,
+   "caption": "חצר בית הכנסת מגן דוד בכלכותה, 2014"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

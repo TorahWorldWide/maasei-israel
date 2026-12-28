@@ -330,7 +330,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -1657,6 +1659,24 @@
     "s2"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shraga%20weil.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shraga_weil.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was שורשים at Hebrew Wikipedia .",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2010",
+   "width": 1624,
+   "height": 1096,
+   "caption": "Israeli painter Shraga Weil"
   }
  ],
  "check": {

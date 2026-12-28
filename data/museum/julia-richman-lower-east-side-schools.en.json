@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Post",
@@ -343,7 +345,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -378,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -724,7 +730,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1575,7 +1586,119 @@
    "date": "1916"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%2C%20age%2032.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman,_age_32.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bertha Richman Proskauer & Addie Richman Altman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1916",
+   "width": 393,
+   "height": 458,
+   "caption": "Julia Richman at age 32"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%2C%20age%2019.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman,_age_19.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bertha Richman Proskauer & Addie Richman Altman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1916",
+   "width": 422,
+   "height": 561,
+   "caption": "Julia Richman at age 19"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%20HS%202Av%2068%20St%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman_HS_2Av_68_St_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-01-26",
+   "width": 3000,
+   "height": 3499,
+   "caption": "Julia Richman High School, 2013"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%20EC%20317%20E67%20St%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman_EC_317_E67_St_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-01-26",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The 67th Street facade of the Julia Richman Education Complex, 2013"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talent%20Unlimited%20High%20School%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Talent_Unlimited_High_School_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013",
+   "width": 1440,
+   "height": 2560,
+   "caption": "An entrance with a Julia Richman Education Complex sign, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archives%20of%20American%20Art%20-%20Ben%20Knott%20-%202203%20CROPPED.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Archives_of_American_Art_-_Ben_Knott_-_2203_CROPPED.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "[Ben Knott], ca. 1936 / unidentified photographer. Photographic print : 1 item : b&w ; 26 x 20 cm. Federal Art Project , Photographic Division collection, circa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1936",
+   "width": 3085,
+   "height": 3924,
+   "caption": "Benjamin Knotts painting a mural at Julia Richman High School, New York, 1936"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

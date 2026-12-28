@@ -167,7 +167,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -213,7 +216,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -326,7 +330,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -462,7 +469,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -556,7 +566,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -600,7 +614,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m13",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -654,7 +673,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +748,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m17",
+    "m18",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1691,6 +1720,378 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LouisBamberger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LouisBamberger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "2011-12-11",
+   "width": 2314,
+   "height": 2913,
+   "caption": "Louis Bamberger (1855 to 1944)"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CarolineBamberger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CarolineBamberger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011-12-11",
+   "width": 480,
+   "height": 599,
+   "caption": "Caroline Bamberger Frank Fuld, circa 1920"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuld%20Hall%2C%20Institute%20for%20Advanced%20Study%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fuld_Hall,_Institute_for_Advanced_Study,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-23",
+   "width": 2469,
+   "height": 1646,
+   "caption": "Fuld Hall at the Institute for Advanced Study, Princeton, 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%20and%20Abraham%20Flexner%20at%20the%20Institute%20for%20Advanced%20Study.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_and_Abraham_Flexner_at_the_Institute_for_Advanced_Study.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1939-05-22",
+   "width": 450,
+   "height": 311,
+   "caption": "Einstein, Flexner, Hardin and Maass at the laying of the Fuld Hall cornerstone, May 22, 1939"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Founders%27%20Rock%2C%20Institute%20Woods%2C%20Institute%20for%20Advanced%20Study%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Founders%27_Rock,_Institute_Woods,_Institute_for_Advanced_Study,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-23",
+   "width": 2851,
+   "height": 1901,
+   "caption": "Founders' Rock, with a plaque dedicated to Louis Bamberger and his sister, 2023"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Abraham%20Flexner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Picture_of_Abraham_Flexner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "W. M. Hollinger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2013-06-14",
+   "width": 522,
+   "height": 715,
+   "caption": "Abraham Flexner"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein%20oppenheimer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einstein_oppenheimer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Image courtesy of US Govt. Defense Threat Reduction Agency",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1950",
+   "width": 995,
+   "height": 753,
+   "caption": "Albert Einstein and Robert Oppenheimer at the Institute for Advanced Study, circa 1950"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institute%20for%20Advanced%20Study%20Campus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institute_for_Advanced_Study_Campus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanno Rein",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-07",
+   "width": 960,
+   "height": 721,
+   "caption": "The Institute for Advanced Study from the air, August 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OswaldVeblen1915.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OswaldVeblen1915.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown photographer circa 1915",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2013-05-26",
+   "width": 260,
+   "height": 399,
+   "caption": "Mathematician Oswald Veblen, circa 1915"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IAS%20Princeton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IAS_Princeton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eecc",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2005-05-21",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The back of Fuld Hall, 2005"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Institute%20For%20Advanced%20Study%2C%20viewed%20from%20Einstein%20Drive%2C%20Princeton%2C%20New%20Jersey%2C%20USA%20June%2019th%2C%202010%20-%20panoramio%20-%20Gary%20Miotla.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Institute_For_Advanced_Study,_viewed_from_Einstein_Drive,_Princeton,_New_Jersey,_USA_June_19th,_2010_-_panoramio_-_Gary_Miotla.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gary Miotla",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010",
+   "width": 1307,
+   "height": 1230,
+   "caption": "The entrance of Fuld Hall at the Institute for Advanced Study, 2010"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olden%20Manor%2C%2097%20Olden%20Lane%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olden_Manor,_97_Olden_Lane,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-30",
+   "width": 2966,
+   "height": 1977,
+   "caption": "Olden Manor on the grounds of the Institute for Advanced Study, 2023"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einsteins%20Office%2CThe%20Institute%20For%20Advanced%20Study%2C%20Princeton%2C%20New%20Jersey%2C%20USA%20June%2019th%2C%202010%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einsteins_Office,The_Institute_For_Advanced_Study,_Princeton,_New_Jersey,_USA_June_19th,_2010_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gary Miotla",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010",
+   "width": 3610,
+   "height": 2684,
+   "caption": "The door of Albert Einstein's office at the Institute for Advanced Study, 2010"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Institute%20For%20Advanced%20Study%2C%20Princeton%2C%20New%20Jersey%2C%20USA%20June%2019th%2C%202010%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Institute_For_Advanced_Study,_Princeton,_New_Jersey,_USA_June_19th,_2010_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gary Miotla",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010",
+   "width": 3648,
+   "height": 2734,
+   "caption": "A sitting room at the Institute for Advanced Study, 2010"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aflexner21.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aflexner21.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1895-01-15",
+   "width": 349,
+   "height": 412,
+   "caption": "Abraham Flexner as a young man, 1895"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20%26%20Neumann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_%26_Neumann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010-08-23",
+   "width": 2429,
+   "height": 1441,
+   "caption": "Oppenheimer and von Neumann at the dedication of the Institute's computer, October 1952"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IAS%20machine%20at%20Smithsonian.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IAS_machine_at_Smithsonian.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1995",
+   "width": 640,
+   "height": 427,
+   "caption": "The computer created at the Institute in the 1940s, at the Smithsonian"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Founders%27%20Walk%2C%20Institute%20Woods%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Founders%27_Walk,_Institute_Woods,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-23",
+   "width": 3677,
+   "height": 2451,
+   "caption": "The Founders' Walk in the Institute Woods, Princeton, 2023"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Institute%20Woods%20from%20Fuld%20Hall%2C%20Institute%20for%20Advanced%20Study%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_of_the_Institute_Woods_from_Fuld_Hall,_Institute_for_Advanced_Study,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-23",
+   "width": 3163,
+   "height": 1779,
+   "caption": "The Institute Woods and grounds seen from Fuld Hall, 2023"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institute%20Pond%2C%20Institute%20for%20Advanced%20Study%2C%20Princeton%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institute_Pond,_Institute_for_Advanced_Study,_Princeton,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zeete",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-07-23",
+   "width": 4032,
+   "height": 2268,
+   "caption": "The Institute Pond by the Institute Woods, Princeton, 2023"
   }
  ],
  "check": {

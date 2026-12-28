@@ -162,7 +162,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m11",
+    "m17"
+   ]
   },
   {
    "id": "s2",
@@ -325,7 +330,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -391,7 +398,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -489,7 +498,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -707,7 +718,14 @@
    "media": [
     "m2",
     "m1",
-    "m3"
+    "m3",
+    "m9",
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16"
    ]
   }
  ],
@@ -1693,6 +1711,263 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%96%D7%9C%D7%9E%D7%9F%20%D7%A9%D7%95%D7%A7%D7%9F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%96%D7%9C%D7%9E%D7%9F_%D7%A9%D7%95%D7%A7%D7%9F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred Bernheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1954",
+   "width": 293,
+   "height": 441,
+   "caption": "דיוקן של זלמן שוקן, צילום: אלפרד ברנהיים"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ein%20j%C3%BCdisches%20Lesebuch%20Schocken%201931%20Titel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ein_j%C3%BCdisches_Lesebuch_Schocken_1931_Titel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1931",
+   "width": 618,
+   "height": 1117,
+   "caption": "שער הספר \"מקראה יהודית\" של גלצר ושטראוס, הוצאת שוקן, ברלין, 1931"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flavius%20Josephus%20Das%20Haus%20des%20Herodes%201936%20Titel.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flavius_Josephus_Das_Haus_des_Herodes_1936_Titel.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 399,
+   "height": 665,
+   "caption": "שער הספר \"בית הורדוס\" מאת יוסף בן מתתיהו, הוצאת שוקן, ברלין, 1936"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaufhaus%20Schocken%20in%20Chemnitz%202014.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaufhaus_Schocken_in_Chemnitz_2014.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Altsachse",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-02-10",
+   "width": 2753,
+   "height": 2333,
+   "caption": "בית הכולבו שוקן לשעבר בקמניץ, 2014, לפני פתיחתו כמוזיאון לארכאולוגיה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20Limastr%2029%20%28Zehld%29%20Salman%20Schocken.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_Limastr_29_(Zehld)_Salman_Schocken.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2023-03-23",
+   "width": 2184,
+   "height": 2212,
+   "caption": "אבן נגף לזכר זלמן שוקן ברחוב לימה 29, צלנדורף, ברלין"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZALMAN%20SCHOKEN%20SPEAKING%20OF%20THE%20HEBREW%20UNIVERSITY.%20L.TO%20R.%20PROF.%20HAIM%20WEIZMAN%2C%20DR.%20MOSHE%20GLICKSON%2C%20PROF.%20VOLCANI%2C%20THE%20POET%20SHAUL%20TSHERNIHOVSKY%20%26%20JUDGE%20.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ZALMAN_SCHOKEN_SPEAKING_OF_THE_HEBREW_UNIVERSITY._L.TO_R._PROF._HAIM_WEIZMAN,_DR._MOSHE_GLICKSON,_PROF._VOLCANI,_THE_POET_SHAUL_TSHERNIHOVSKY_%26_JUDGE_.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1936-01-22",
+   "width": 3072,
+   "height": 2048,
+   "caption": "זלמן שוקן נואם בארוחת ערב לכבוד ידידי האוניברסיטה העברית, תל אביב, 1936"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%98%D7%A7%D7%A1%20%D7%97%D7%A0%D7%95%D7%9B%D7%AA%20%D7%94%D7%9E%D7%A8%D7%9B%D7%96%20%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99%20%D7%94%D7%97%D7%93%D7%A9%20%D7%A9%D7%9C%20%D7%94%D7%93%D7%A1%D7%94%2C%20%D7%94%D7%A8%20%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100m6.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%98%D7%A7%D7%A1_%D7%97%D7%A0%D7%95%D7%9B%D7%AA_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%A8%D7%A4%D7%95%D7%90%D7%99_%D7%94%D7%97%D7%93%D7%A9_%D7%A9%D7%9C_%D7%94%D7%93%D7%A1%D7%94,_%D7%94%D7%A8_%D7%94%D7%A6%D7%95%D7%A4%D7%99%D7%9D-ZKlugerPhotos-00100m6.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1939",
+   "width": 600,
+   "height": 410,
+   "caption": "זלמן שוקן נואם בחנוכת המרכז הרפואי של הדסה בהר הצופים, 1939"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salman%20Schocken%20Margonin%20Geburtshaus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salman_Schocken_Margonin_Geburtshaus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 4164,
+   "height": 3202,
+   "caption": "הבית שבו נולד זלמן שוקן במרגונין"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20%28997009157600905171.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157600905171.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1957",
+   "width": 2584,
+   "height": 2456,
+   "caption": "הכניסה לספריית שוקן בירושלים, דצמבר 1957"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20%28997009157600805171.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157600805171.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1957",
+   "width": 2584,
+   "height": 2584,
+   "caption": "אולם הקריאה בספריית שוקן בירושלים, דצמבר 1957"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20%28997009157600605171.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157600605171.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benno Rothenberg",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1957",
+   "width": 2587,
+   "height": 2463,
+   "caption": "חדר המדרגות בספריית שוקן בירושלים, דצמבר 1957"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%A1%D7%A4%D7%A8%D7%99%D7%AA%20%D7%A9%D7%95%D7%A7%D7%9F%20%D7%91%D7%A8%D7%97%D7%95%D7%91%20%D7%91%D7%9C%D7%A4%D7%95%D7%A8%206%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%A1%D7%A4%D7%A8%D7%99%D7%AA_%D7%A9%D7%95%D7%A7%D7%9F_%D7%91%D7%A8%D7%97%D7%95%D7%91_%D7%91%D7%9C%D7%A4%D7%95%D7%A8_6_%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Orron100",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-29",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הכניסה לספריית שוקן ברחוב בלפור 6 בירושלים, 2024"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibliotheksstempel%20der%20Schocken-Sammlung.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bibliotheksstempel_der_Schocken-Sammlung.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1365,
+   "height": 1689,
+   "caption": "חותמת הספרייה של אוסף שוקן"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haus%20in%20Oelsnitz%20Erzgebirge%202H1A2836WI.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haus_in_Oelsnitz_Erzgebirge_2H1A2836WI.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kora27",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-08-22",
+   "width": 3590,
+   "height": 3379,
+   "caption": "בניין שעל חזיתו השם שוקן, אולסניץ שבהרי העפרות, סקסוניה, 2023"
   }
  ],
  "check": {

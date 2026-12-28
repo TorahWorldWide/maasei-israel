@@ -170,7 +170,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m12"
    ]
   },
   {
@@ -219,7 +221,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m8",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s3",
@@ -267,7 +276,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -389,7 +401,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -463,7 +478,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -546,7 +563,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s8",
@@ -654,7 +676,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s10",
@@ -724,7 +750,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1777,6 +1807,390 @@
     "s1"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Schwarz%20Tel%20aviv%20musem007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Schwarz_Tel_aviv_musem007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ולטר צדק",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1936-09-24",
+   "width": 1885,
+   "height": 1352,
+   "caption": "Meir Dizengoff's coffin lying in the Tel Aviv Museum, September 24, 1936"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meir%20Dizengoff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meir_Dizengoff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910-12-01",
+   "width": 2071,
+   "height": 3039,
+   "caption": "Meir Dizengoff, mayor of Tel Aviv"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZinaDizenghof22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ZinaDizenghof22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zvi Oron-Orushkes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "date": "1920",
+   "width": 846,
+   "height": 1199,
+   "caption": "Zina Dizengoff, edited version of a 1920s photograph"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20ind%20mus.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_ind_mus.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amit A.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s10"
+   ],
+   "date": "2007-10-21",
+   "width": 1382,
+   "height": 1843,
+   "caption": "Independence Hall in Tel Aviv, 2007"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Independence%20hall%20Tel%20Aviv.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Independence_hall_Tel_Aviv.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sputnikcccp at en.wikipedia / Later version(s) were uploaded by Epson291 at en.wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1584,
+   "height": 1188,
+   "caption": "Inside Dizengoff's house, where the State of Israel was declared"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TelAviv-Founding.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TelAviv-Founding.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avraham Soskin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 1457,
+   "height": 998,
+   "caption": "The Ahuzat Bayit lottery for building plots on the dunes north of Jaffa, April 11, 1909"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dizingoff%20couple.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dizingoff_couple.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1936",
+   "width": 894,
+   "height": 512,
+   "caption": "Zina and Meir Dizengoff"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20aviv%20Museum%20193800005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tel_aviv_Museum_193800005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-11-27",
+   "width": 5400,
+   "height": 3987,
+   "caption": "Pages from a 1938 book on the Tel Aviv Museum, with a portrait of Meir Dizengoff"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dizengoff%20tomb.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dizengoff_tomb.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Eman assumed (based on copyright claims).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2006",
+   "width": 800,
+   "height": 600,
+   "caption": "The grave of Zina and Meir Dizengoff in Trumpeldor Cemetery, Tel Aviv, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Bar-Zohar%2C%20Ben-Gurion%27s%20biograph%2C%20lecturing%20in%20the%20Independence%20Hall%20of%20Israel.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Bar-Zohar,_Ben-Gurion%27s_biograph,_lecturing_in_the_Independence_Hall_of_Israel.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Timor Britva",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-23",
+   "width": 3888,
+   "height": 2592,
+   "caption": "Michael Bar-Zohar lecturing in Independence Hall, 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Mayor%20Meir%20Dizengoff%20on%20a%20Horse%20in%20Tel%20-Aviv.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Statue_of_Mayor_Meir_Dizengoff_on_a_Horse_in_Tel_-Aviv.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "avishai teicher User:Avi1111",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2009-05-28",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Statue of Meir Dizengoff on a horse, Rothschild Boulevard, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Churchill%20visiting%20Dizengoff.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Churchill_visiting_Dizengoff.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tel Aviv Municipality",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1921",
+   "width": 594,
+   "height": 860,
+   "caption": "Winston Churchill and Meir Dizengoff in Tel Aviv, March 1921"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein%20visiting%20Dizengoff.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einstein_visiting_Dizengoff.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo of History Book",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1925",
+   "width": 1764,
+   "height": 1136,
+   "caption": "Albert Einstein visiting Meir Dizengoff in Tel Aviv"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%9C%D7%95%D7%A8%D7%93%20%D7%90%D7%A8%D7%AA%D7%95%D7%A8%20%D7%92%27%D7%99%D7%99%D7%9E%D7%A1%20%D7%91%D7%9C%D7%A4%D7%95%D7%A8%20%28%D7%9E%D7%A9%D7%9E%D7%90%D7%9C%29%20%D7%91%D7%92%D7%99%D7%9E%D7%A0%D7%A1%D7%99%D7%94%20%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94%20%D7%91%D7%A2%D7%99%D7%A8%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%2C%20%D7%99%D7%97%D7%93%20%D7%A2%D7%9D%20%D7%A8%D7%90%D7%A9%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20%D7%9E%D7%90%D7%99%D7%A8%20%D7%93%D7%99%D7%96%D7%A0%D7%92%D7%95-JNF009692.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9C%D7%95%D7%A8%D7%93_%D7%90%D7%A8%D7%AA%D7%95%D7%A8_%D7%92%27%D7%99%D7%99%D7%9E%D7%A1_%D7%91%D7%9C%D7%A4%D7%95%D7%A8_(%D7%9E%D7%A9%D7%9E%D7%90%D7%9C)_%D7%91%D7%92%D7%99%D7%9E%D7%A0%D7%A1%D7%99%D7%94_%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94_%D7%91%D7%A2%D7%99%D7%A8_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91,_%D7%99%D7%97%D7%93_%D7%A2%D7%9D_%D7%A8%D7%90%D7%A9_%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91_%D7%9E%D7%90%D7%99%D7%A8_%D7%93%D7%99%D7%96%D7%A0%D7%92%D7%95-JNF009692.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "קקל",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1925",
+   "width": 600,
+   "height": 398,
+   "caption": "Lord Balfour (left) and Meir Dizengoff at the Herzliya Gymnasium, March 26, 1925"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meir%20Dizengoff%20and%20Gustaf%20VI%20Adolf%20of%20Sweden%2C%201932.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meir_Dizengoff_and_Gustaf_VI_Adolf_of_Sweden,_1932.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Almog",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1932",
+   "width": 709,
+   "height": 520,
+   "caption": "Meir Dizengoff and Gustaf Adolf of Sweden at the Levant Fair, Tel Aviv, 1932"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meir%20Dizengoff-Shapira1934.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Meir_Dizengoff_and_Avraham_Shapira_leadinf_the_Purim_Adloyada_in_Tel_Aviv_(D826-121).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1934-03-02",
+   "width": 2919,
+   "height": 2156,
+   "caption": "Meir Dizengoff and Avraham Shapira leading the Purim parade, Tel Aviv, March 1934"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20MAYOR%20OF%20TEL%20AVIV%2C%20MEIR%20DIZENGOFF.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_MAYOR_OF_TEL_AVIV,_MEIR_DIZENGOFF.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1935-03-01",
+   "width": 2665,
+   "height": 2020,
+   "caption": "Meir Dizengoff at the head of the Purim parade in Tel Aviv, March 1935"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20MAYOR%20OF%20TEL%20AVIV%20MEIR%20DIZENGOFF%20DELIVERING%20A%20SPEECH%20DURING%20THE%20OPENING%20CEREMONY%20OF%20%22KING%20GEORGE%22%20STREET%20IN%20TEL%20AVIV.%20%D7%98%D7%A7%D7%A1%20%D7%97%D7%A0%D7%95%D7%9B%D7%AA%20%D7%A8%D7%97%D7%95%D7%91%20%22%D7%A7%D7%99%D7%A0%D7%92%20%D7%92%27%D7%95%D7%A8%D7%92%27%22D22-011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_MAYOR_OF_TEL_AVIV_MEIR_DIZENGOFF_DELIVERING_A_SPEECH_DURING_THE_OPENING_CEREMONY_OF_%22KING_GEORGE%22_STREET_IN_TEL_AVIV._%D7%98%D7%A7%D7%A1_%D7%97%D7%A0%D7%95%D7%9B%D7%AA_%D7%A8%D7%97%D7%95%D7%91_%22%D7%A7%D7%99%D7%A0%D7%92_%D7%92%27%D7%95%D7%A8%D7%92%27%22D22-011.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1935-06-06",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Meir Dizengoff speaking at the opening of King George Street, Tel Aviv, June 6, 1935"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TEL%20AVIV%20MAYOR%20MEIR%20DIZENGOFF%2C%20WALKING%20ALONG%20%22KING%20GEORGE%22%20STREET%20IN%20TEL%20AVIV%20AFTER%20THE%20DEDICATION%20CEREMONY.%20%D7%A8%D7%90%D7%A9%20%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%2C%20%D7%9E%D7%90%D7%99%D7%A8%20%D7%93%D7%99%D7%96%D7%99%D7%A0%D7%92%D7%95%D7%A3%2C%20%D7%9E%D7%A1%D7%99%D7%99%D7%A8%20D22-013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TEL_AVIV_MAYOR_MEIR_DIZENGOFF,_WALKING_ALONG_%22KING_GEORGE%22_STREET_IN_TEL_AVIV_AFTER_THE_DEDICATION_CEREMONY._%D7%A8%D7%90%D7%A9_%D7%A2%D7%99%D7%A8%D7%99%D7%99%D7%AA_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91,_%D7%9E%D7%90%D7%99%D7%A8_%D7%93%D7%99%D7%96%D7%99%D7%A0%D7%92%D7%95%D7%A3,_%D7%9E%D7%A1%D7%99%D7%99%D7%A8_D22-013.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1935-06-06",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Meir Dizengoff walking on King George Street, Tel Aviv, after its opening, June 1935"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Funeral%20of%20Meir%20Dizengoff.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Funeral_of_Meir_Dizengoff.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Public domain Public domain false false This work is from the Matson (G. Eric and Edith) Photograph collection at the Library of Congress . According to the Lib",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1936-09-24",
+   "width": 4551,
+   "height": 3357,
+   "caption": "The funeral of Meir Dizengoff in Tel Aviv, September 1936"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Dizengoff%20funeral%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Dizengoff_funeral_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1936-09-24",
+   "width": 3072,
+   "height": 2048,
+   "caption": "Mourners at Meir Dizengoff's funeral, among them Dov Hoz and Moshe Sharett, 1936"
   }
  ],
  "check": {

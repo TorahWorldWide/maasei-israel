@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -306,7 +308,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -762,7 +768,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1656,7 +1666,119 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20letter%20of%20protection.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1944",
+   "width": 1000,
+   "height": 1340,
+   "caption": "כתב חסות שהנפיק קרל לוץ, 1944"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shining%20a%20light%20on%20the%20quiet%20heroes%20of%20the%20Holocaust%20%287737814%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shining_a_light_on_the_quiet_heroes_of_the_Holocaust_(7737814).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Army USAG-RP by [null Courtesy]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2023",
+   "width": 681,
+   "height": 546,
+   "caption": "קרל לוץ, סגן הקונסול השווייצרי בבודפשט, ליד שולחן כתיבה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20fortepan%20105824.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_fortepan_105824.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 105824 : Adományozó/Donor: ARCHIV FÜR ZEITGESCHICHTE ETH ZÜRICH / AGNES HIRSCHI /.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944",
+   "width": 762,
+   "height": 1163,
+   "caption": "הדיפלומט השווייצרי קרל לוץ, 1944"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss%20Schutzpass%2029%20April%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Swiss legation in Budapest, signed by Carl Lutz.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1944-04-29",
+   "width": 681,
+   "height": 1024,
+   "caption": "דרכון חסות של הנציגות השווייצרית בבודפשט, 29 באפריל 1944"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CarlLuztFotoThalerTamas.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CarlLuztFotoThalerTamas.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thaler Tamas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-15",
+   "width": 1280,
+   "height": 625,
+   "caption": "לוח זיכרון לקרל לוץ ברובע המצודה בבודפשט"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BudapestMemorialJustes001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BudapestMemorialJustes001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Perline",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 1712,
+   "height": 2288,
+   "caption": "אנדרטה לחסידי אומות העולם בפארק ראול ולנברג בבודפשט, 2006"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

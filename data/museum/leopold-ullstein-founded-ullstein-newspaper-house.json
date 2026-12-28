@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -138,7 +140,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -192,7 +196,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -453,7 +460,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -523,7 +532,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m8",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -572,7 +587,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -1509,7 +1528,229 @@
    "date": "2020"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Ullstein%20by%20Oscar%20Begas%2C%201882.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold_Ullstein_by_Oscar_Begas,_1882.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oscar Begas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1882",
+   "width": 1518,
+   "height": 1936,
+   "caption": "לאופולד אולשטיין בציור של אוסקר בגאס, 1882"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edel%20Berliner%20Morgenpost%201901.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edel_Berliner_Morgenpost_1901.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edmund Edel (1863-1934)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1901",
+   "width": 424,
+   "height": 617,
+   "caption": "כרזת פרסומת לעיתון ברלינר מורגנפוסט, 1901"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Ullsteinhaus%2C%20Kochstra%C3%9Fe%2023-24%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Ullsteinhaus,_Kochstra%C3%9Fe_23-24_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbeaknnt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2012-01-25",
+   "width": 820,
+   "height": 768,
+   "caption": "חזית בית אולשטיין ברחוב קוכשטראסה 23-24 בברלין, מכתב עת לאדריכלות"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BZ%20Werbeplakat1904.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BZ_Werbeplakat1904.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edmund Edel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1904",
+   "width": 650,
+   "height": 961,
+   "caption": "כרזת פרסומת לעיתון הברלינאי ב.צ. אם מיטאג, 1904"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-H0801-0500-001%2C%20Berlin%2C%20Zeitungsauto%20des%20Ullstein-Verlages.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H0801-0500-001,_Berlin,_Zeitungsauto_des_Ullstein-Verlages.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1925",
+   "width": 800,
+   "height": 523,
+   "caption": "מכונית משלוחים של בית העיתונים אולשטיין בברלין, בסביבות 1925"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%BCdischer%20Friedhof%20Sch%C3%B6nhauser%20Allee%20Berlin%20Nov.2016%20-%2030.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Sch%C3%B6nhauser_Allee_Berlin_Nov.2016_-_30.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 4160,
+   "height": 3120,
+   "caption": "קברו של לאופולד אולשטיין בבית הקברות היהודי בשנהאוזר אלה, ברלין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Ullstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold_Ullstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christiane Altzweig",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1634,
+   "height": 3813,
+   "caption": "דמות של לאופולד אולשטיין עשויה עיסת נייר"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DieDame1912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DieDame1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ullstein-Verlag",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1911",
+   "width": 556,
+   "height": 850,
+   "caption": "שער כתב העת די דאמה של הוצאת אולשטיין, 1911/1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Ullsteinhaus%2C%20Kochstra%C3%9Fe%2023-24%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Ullsteinhaus,_Kochstra%C3%9Fe_23-24_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbeaknnt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2012-01-23",
+   "width": 517,
+   "height": 768,
+   "caption": "עיטורי אבן בבית העסק של אולשטיין בברלין, מתוך כתב עת לאדריכלות"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold-Ullstein-Realschule%20F%C3%BCrth%20Dezember%202013%2004.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold-Ullstein-Realschule_F%C3%BCrth_Dezember_2013_04.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aarp65",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-02",
+   "width": 4000,
+   "height": 3000,
+   "caption": "בית הספר על שם לאופולד אולשטיין בפירט, דצמבר 2013"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabst%C3%A4tte%20Trakehner%20Allee%201%20%28Westend%29%20Franz%20Ullstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabst%C3%A4tte_Trakehner_Allee_1_(Westend)_Franz_Ullstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-04-22",
+   "width": 5290,
+   "height": 3486,
+   "caption": "קברו של פרנץ אולשטיין בשכונת וסטאנד בברלין, 2015"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Friedrichstra%C3%9Fe%2C%20Friedrichsgymnasium%2C%20Ullstein%20Buchverlage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Friedrichstra%C3%9Fe,_Friedrichsgymnasium,_Ullstein_Buchverlage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-04",
+   "width": 1860,
+   "height": 2087,
+   "caption": "משרדי הוצאת הספרים אולשטיין ברחוב פרידריך בברלין, 2009"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

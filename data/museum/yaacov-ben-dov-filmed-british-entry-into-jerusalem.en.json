@@ -151,7 +151,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -190,7 +192,12 @@
    "media": [
     "m1",
     "m2",
-    "m4"
+    "m4",
+    "m18",
+    "m19",
+    "m20",
+    "m21",
+    "m22"
    ]
   },
   {
@@ -240,7 +247,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s4",
@@ -368,7 +384,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -499,7 +517,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -572,7 +592,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m23",
+    "m24"
+   ]
   },
   {
    "id": "s9",
@@ -714,7 +739,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m25"
+   ]
   }
  ],
  "disagreements": [
@@ -1730,6 +1757,383 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaakov%20ben%20dov.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yaakov_ben_dov.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ranbar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2011-10-02",
+   "width": 338,
+   "height": 448,
+   "caption": "Yaacov Ben-Dov looking through a camera"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ya%27ackov%20Ben-Dov%20004-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ya%27ackov_Ben-Dov_004-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1933",
+   "width": 723,
+   "height": 1024,
+   "caption": "Portrait of Yaacov Ben-Dov in a light hat"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/00Ya%27ackov%20Ben-Dov.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:00Ya%27ackov_Ben-Dov.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1712,
+   "height": 2213,
+   "caption": "Yaacov Ben-Dov's logo: a camera on a tripod facing walls and a tower"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Postcard%20-%20Jewish%20Battalions.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Postcard_-_Jewish_Battalions.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown (published by J Bendow)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917",
+   "width": 871,
+   "height": 551,
+   "caption": "Postcard of the Jewish Battalions, published by J. Bendow, Jerusalem, 1917 or 1918"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaackov%20Ben-Dov%20004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yaackov_Ben-Dov_004.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1920",
+   "width": 2074,
+   "height": 3245,
+   "caption": "Ben-Dov postcard with a photo of High Commissioner Herbert Samuel, around 1920"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaackov%20Ben-Dov%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yaackov_Ben-Dov_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 953,
+   "height": 611,
+   "caption": "Ben-Dov postcard: the wedding of Edwin Samuel, the High Commissioner's son, to Hadassah, 1921"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.0064-2%20size.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A.0064-2_size.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב, ישראלי, יליד האימפריה הרוסית, 1968-1882",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1894",
+   "width": 1049,
+   "height": 656,
+   "caption": "The Bezalel lithography workshop in Jerusalem, photographed by Yaacov Ben-Dov"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1914%20Bezalel%20trip%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1914_Bezalel_trip_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 6466,
+   "height": 4089,
+   "caption": "Bezalel students and teachers at Bittir railway station, photographed by Ben-Dov, 1914"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1914%20Bezalel%20trip%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1914_Bezalel_trip_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 1439,
+   "height": 1373,
+   "caption": "Bezalel students and teachers on a trip, photographed by Yaacov Ben-Dov, 1914"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1914%20Bezalel%20trip%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1914_Bezalel_trip_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1914",
+   "width": 4072,
+   "height": 6437,
+   "caption": "Bezalel students on a trip below a large rock, photographed by Yaacov Ben-Dov, 1914"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaackov%20Ben-Dov%20005-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yaackov_Ben-Dov_005-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 4790,
+   "height": 2941,
+   "caption": "The hall of Bezalel works in the national museum, postcard by Yaacov Ben-Dov, 1920"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaackov%20Ben-Dov%20006-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yaackov_Ben-Dov_006-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920",
+   "width": 4585,
+   "height": 2939,
+   "caption": "The Hirszenberg hall in the national museum, postcard by Yaacov Ben-Dov, 1920"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shmuel%20Ben%20David%20011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Shmuel_Ben_David_011.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1926",
+   "width": 2563,
+   "height": 1793,
+   "caption": "Cover of a Bezalel postcard set by Shmuel Ben David, published by Yaacov Ben-Dov, 1926"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Committee%20of%20the%20Hebrew%20Language%2C%20Jerusalem%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Committee_of_the_Hebrew_Language,_Jerusalem_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1026,
+   "height": 756,
+   "caption": "The first Committee of the Hebrew Language, Jerusalem, photographed by Ben-Dov, 1912"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%27nai%20B%27rith%20library.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%27nai_B%27rith_library.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 1487,
+   "height": 975,
+   "caption": "The B'nai B'rith building on HaHabashim Street, Jerusalem, photographed by Ben-Dov"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0001%20FL19167153.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0001_FL19167153.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1980",
+   "width": 635,
+   "height": 800,
+   "caption": "The Herzl cedar, a glass negative photo by Yaacov Ben-Dov, around 1918"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20aviv%2075%20years001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tel_aviv_75_years001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעקב בן דב",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1915",
+   "width": 3723,
+   "height": 3053,
+   "caption": "Yosef Haim Brenner with Chaya Broida, photographed by Yaacov Ben-Dov"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaim%20Chissin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chaim_Chissin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1916",
+   "width": 600,
+   "height": 893,
+   "caption": "Chaim Chissin in Ottoman uniform, photographed by Yaacov Ben-Dov, around 1916"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haula%20swamps%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haula_swamps_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1923",
+   "width": 5906,
+   "height": 4134,
+   "caption": "The Hula swamps, photographed by Yaacov Ben-Dov, 1923"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merhavia.%201922%20%28id.15219743%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Merhavia._1922_(id.15219743).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922",
+   "width": 1190,
+   "height": 776,
+   "caption": "A tree-lined path in Merhavia, photographed by Yaacov Ben-Dov, 1922"
+  },
+  {
+   "id": "m25",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dov%20Kimhi%2C%20David%20Avisar%2C%20Yehuda%20Burla%2C%20Josef%20Joel%20Rivlin%2C%20Aviezer%20Yellin%20%26%20Moshe%20Carmon%20in%20Jerusalem%2C%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dov_Kimhi,_David_Avisar,_Yehuda_Burla,_Josef_Joel_Rivlin,_Aviezer_Yellin_%26_Moshe_Carmon_in_Jerusalem,_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ya'ackov Ben-Dov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1930",
+   "width": 4096,
+   "height": 2537,
+   "caption": "Writers and teachers in Jerusalem, photographed by Yaacov Ben-Dov, 1930s"
   }
  ],
  "check": {

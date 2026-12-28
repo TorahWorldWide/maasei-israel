@@ -57,7 +57,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -233,7 +235,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -544,7 +548,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +614,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -1597,7 +1605,63 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Hague%20battler%20favors%20Ludlow%20Amendment.%20Washington%2C%20D.C.%2C%20May%2010.%20New%20York%20Attorney%20Morris%20Ernst%2C%20writer%20and%20lawyer%20who%20battled%20Mayor%20Hague%20in%20civil%20liberty%20cases%2C%20appeared%20as%20witness%20LCCN2016875615.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Hague_battler_favors_Ludlow_Amendment._Washington,_D.C.,_May_10._New_York_Attorney_Morris_Ernst,_writer_and_lawyer_who_battled_Mayor_Hague_in_civil_liberty_cases,_appeared_as_witness_LCCN2016875615.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1939",
+   "width": 9961,
+   "height": 7994,
+   "caption": "Attorney Morris Ernst at a Senate subcommittee hearing in Washington, 1939"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Sanger%20talks%20about%20birth%20control%2C%20Los%20Angeles%2C%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Sanger_talks_about_birth_control,_Los_Angeles,_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times, restored by Adam Cuerden",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1936",
+   "width": 3144,
+   "height": 3656,
+   "caption": "Margaret Sanger in Los Angeles, April 1936"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1917%20Edition%20of%20Family%20Limitations.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1917_Edition_of_Family_Limitations.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Margaret Sanger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917",
+   "width": 346,
+   "height": 470,
+   "caption": "Page about a contraceptive device from a booklet by Margaret Sanger, 1917"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

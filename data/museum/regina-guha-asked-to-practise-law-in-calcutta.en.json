@@ -157,7 +157,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -207,7 +209,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -256,7 +259,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -310,7 +318,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -382,7 +392,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -468,7 +483,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -572,7 +590,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -736,7 +756,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1638,6 +1660,243 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Regina%20Guha%20sitting%20%28cropped%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Regina_Guha_sitting_(cropped).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s1"
+   ],
+   "date": "1919-01-15",
+   "width": 1114,
+   "height": 1454,
+   "caption": "Regina Guha in a sari, a 1919 photo from her niece's family collection"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Regina%20Guha%20at%20her%20graduation.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Regina_Guha_at_her_graduation.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1916-04-05",
+   "width": 507,
+   "height": 707,
+   "caption": "Regina Guha in her Calcutta University graduation outfit, 1916"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calcutta%20ei05-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calcutta_ei05-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G41rn8",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2005",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The High Court building in Calcutta, 2005"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eardley%20Norton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eardley_Norton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 605,
+   "height": 800,
+   "caption": "The barrister Eardley Norton"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calcutta.%20High%20Court%20seen%20from%20Eden%20Garden%20LCCN2017658185.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calcutta._High_Court_seen_from_Eden_Garden_LCCN2017658185.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photoglob Co., publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1890",
+   "width": 7520,
+   "height": 5844,
+   "caption": "The Calcutta High Court seen from Eden Garden, 1890"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelia%20Sorabji%201889.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_1889.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1889",
+   "width": 1084,
+   "height": 1241,
+   "caption": "Cornelia Sorabji in an 1889 illustration"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelia%20Sorabji.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1954",
+   "width": 650,
+   "height": 450,
+   "caption": "Cornelia Sorabji (1866-1954)"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelia%20Sorabji%20at%20the%201924%20Braemar%20Gathering.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_at_the_1924_Braemar_Gathering.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1924",
+   "width": 856,
+   "height": 1090,
+   "caption": "Cornelia Sorabji at the Braemar Gathering in Scotland, September 1924"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelia%20Sorabji%20bust%20in%20Lincoln%27s%20Inn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_bust_in_Lincoln%27s_Inn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jamesfranklingresham",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-06-20",
+   "width": 683,
+   "height": 1024,
+   "caption": "A bust of Cornelia Sorabji in Lincoln's Inn, London, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashutosh%20Mukherjee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ashutosh_Mukherjee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rabindranath Tagore",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1188,
+   "height": 1622,
+   "caption": "A portrait of Ashutosh Mukherjee"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice%20Ashutosh%20Mukherjee%20C.S.I.1911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Justice_Ashutosh_Mukherjee_C.S.I.1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andhra Patrika editors",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911-04-12",
+   "width": 933,
+   "height": 1261,
+   "caption": "Justice Ashutosh Mukherjee, 1911"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nalini%20Ranjan%20Chatterjee%20with%20Ashutosh%20Mukherjee.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nalini_Ranjan_Chatterjee_with_Ashutosh_Mukherjee.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1924",
+   "width": 3065,
+   "height": 2157,
+   "caption": "Ashutosh Mukherjee (front row, third from left) in a group photo"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hari%20Singh%20Gour%2C%20vice-chancelier%20de%20l%27Universit%C3%A9%20de%20Delhi%20-%20btv1b531593705.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hari_Singh_Gour,_vice-chancelier_de_l%27Universit%C3%A9_de_Delhi_-_btv1b531593705.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1926",
+   "width": 8498,
+   "height": 6141,
+   "caption": "Hari Singh Gour, 1926"
   }
  ],
  "check": {

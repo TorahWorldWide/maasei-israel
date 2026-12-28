@@ -167,7 +167,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -234,7 +237,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -303,7 +307,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -508,7 +514,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -556,7 +564,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -715,7 +726,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1586,6 +1600,171 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lilan%20helen%20montague%20cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lilan_helen_montague_cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was derived from: Lilian Helen Montagu.jpg :",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2012-01-18",
+   "width": 1171,
+   "height": 1731,
+   "caption": "לילי מונטגיו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaders%20in%20the%20World%20Union%20for%20Progressive%20Judaism%20from%20The%20American%20Hebrew%2C%20July%2030%2C%201926.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leaders_in_the_World_Union_for_Progressive_Judaism_from_The_American_Hebrew,_July_30,_1926.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1926-07-30",
+   "width": 653,
+   "height": 284,
+   "caption": "לילי מונטגיו, יושבת במרכז, עם ראשי האיחוד העולמי ליהדות מתקדמת, 1926"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lily%20Montagu%20%281926%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lily_Montagu_(1926).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Guardian (London, England)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1926-09-20",
+   "width": 747,
+   "height": 1162,
+   "caption": "כתבה על לילי מונטגיו בעיתון הגרדיאן, 20 בספטמבר 1926"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20montagu%20mw119915.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_montagu_mw119915.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sir (John) Benjamin Stone",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014-01-18",
+   "width": 469,
+   "height": 622,
+   "caption": "סמואל מונטגיו, הברון סוויית'לינג הראשון, 1898"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dean%20Street%20-%20Old%20Compton%20Street%20corner.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dean_Street_-_Old_Compton_Street_corner.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philafrenzy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-13",
+   "width": 4000,
+   "height": 3000,
+   "caption": "רחוב דין פינת רחוב אולד קומפטון בלונדון, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Place%2C%20London.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Place,_London.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philafrenzy",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-24",
+   "width": 4000,
+   "height": 3000,
+   "caption": "רחוב אלפרד פלייס בלונדון, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harris%20%26%20Ewing%20-%20Emmeline%20Pethick-Lawrence%20%28Cropped%20image%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Harris_%26_Ewing_-_Emmeline_Pethick-Lawrence_(Cropped_image).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1915",
+   "width": 1780,
+   "height": 2328,
+   "caption": "הפעילה אמלין פתיק לורנס, בין 1915 ל-1923"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lord%20Swathling%20LCCN2014682756.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lord_Swathling_LCCN2014682756.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 4218,
+   "height": 5853,
+   "caption": "לורד סוויית'לינג, בתצלום של סוכנות הידיעות ביין"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Place%20-%20geograph.org.uk%20-%206747792.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Place_-_geograph.org.uk_-_6747792.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "N Chadwick",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-11-28",
+   "width": 1024,
+   "height": 685,
+   "caption": "אלפרד פלייס בלונדון, נובמבר 2019"
   }
  ],
  "check": {

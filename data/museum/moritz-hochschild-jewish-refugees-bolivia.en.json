@@ -183,7 +183,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -241,7 +245,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m7",
+    "m9"
    ]
   },
   {
@@ -324,7 +330,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -478,7 +487,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -520,7 +531,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -582,7 +595,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -662,7 +679,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -729,7 +748,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -1890,6 +1911,261 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hochschild.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Hochschild.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Revista Caras y Caretas (Argentina)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1939",
+   "width": 485,
+   "height": 651,
+   "caption": "Mining magnate Moritz Hochschild in an Argentine magazine, September 1939"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jewish%20Children%20of%20the%20Miraflores%20Kindergarten.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jewish_Children_of_the_Miraflores_Kindergarten.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944-12-31",
+   "width": 900,
+   "height": 570,
+   "caption": "Jewish children of the Miraflores kindergarten in La Paz, Bolivia, around 1944"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr%20Moritz%20Hochschild%20and%20Dr%20A%20Blum%20after%20their%20release%20from%20captivity%20La%20Paz%20Bolivia%20%281026463%20F82651%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr_Moritz_Hochschild_and_Dr_A_Blum_after_their_release_from_captivity_La_Paz_Bolivia_(1026463_F82651).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert Monden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1944-12-31",
+   "width": 2000,
+   "height": 1280,
+   "caption": "Moritz Hochschild and A. Blum after their release from captivity, La Paz, 1944"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Littmann%20Hochschild%20the%20bishop%20of%20Potosi%20and%20the%20mayor%20of%20Potosi%20Potosi%20Bolivia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Littmann_Hochschild_the_bishop_of_Potosi_and_the_mayor_of_Potosi_Potosi_Bolivia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1940-12-31",
+   "width": 484,
+   "height": 311,
+   "caption": "Littmann, Hochschild, the bishop and the mayor of Potosi, Bolivia, 1940"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20Laboratorio%20M%20Hochschild%20%26%20CIA%20Potosi%20Bolivia%20Street%20Scenes%20in%201932%20%281026476%20F82664%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_of_Laboratorio_M_Hochschild_%26_CIA_Potosi_Bolivia_Street_Scenes_in_1932_(1026476_F82664).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1932-12-31",
+   "width": 2000,
+   "height": 1347,
+   "caption": "The laboratory of M. Hochschild & Cia in Potosi, Bolivia, 1932"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz%20Hochshild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moritz_Hochshild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 362,
+   "height": 430,
+   "caption": "Portrait of Moritz Hochschild, undated"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1026470%20F82658.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1026470_F82658.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Irene Bran",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1962-12-31",
+   "width": 2000,
+   "height": 1561,
+   "caption": "Moritz Hochschild in Lima, Peru, around 1962"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germ%C3%A1n%20Busch%20-%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Germ%C3%A1n_Busch_-_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "анонимная работа",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1939",
+   "width": 434,
+   "height": 686,
+   "caption": "Germán Busch, president of Bolivia, in uniform"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/36%20-%20Germ%C3%A1n%20Busch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:36_-_Germ%C3%A1n_Busch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luis Walpher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1954",
+   "width": 6122,
+   "height": 9211,
+   "caption": "Germán Busch, 36th president of Bolivia, painting from 1954"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20ricco.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cerro_ricco.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mhwater at Dutch Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2002",
+   "width": 1800,
+   "height": 1200,
+   "caption": "The Cerro Rico mountain near Potosi, Bolivia, summer 2002"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yungas%20Bolivia%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yungas_Bolivia_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Das Morton",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-18",
+   "width": 3000,
+   "height": 2000,
+   "caption": "Green slopes in the Yungas region of Bolivia, 2022"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yungas%20Bolivia%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yungas_Bolivia_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Das Morton",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-18",
+   "width": 3000,
+   "height": 2000,
+   "caption": "Mountain view with banana plants in the Yungas region of Bolivia, 2022"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coroico%2C%20panoramic%20view..JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coroico,_panoramic_view..JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Vladimir Iván",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-27",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Panoramic view of Coroico, Bolivia, 2013"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20patch%20of%20mid%20winter%20sun%20over%20La%20Paz%20Bolivia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_patch_of_mid_winter_sun_over_La_Paz_Bolivia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roderick Peel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019",
+   "width": 6000,
+   "height": 4000,
+   "caption": "A view over the city of La Paz, Bolivia, 2019"
   }
  ],
  "check": {

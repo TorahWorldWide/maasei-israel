@@ -300,7 +300,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -360,7 +362,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -490,7 +494,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -697,7 +703,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m15",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1552,6 +1570,252 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAS%20Steinhart%20Aquarium.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAS_Steinhart_Aquarium.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WolfmanSF",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-01-18",
+   "width": 2136,
+   "height": 1424,
+   "caption": "Part of the Philippine coral reef exhibit at the Steinhart Aquarium, San Francisco, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CA%20Academy%20of%20Sciences%20sign.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CA_Academy_of_Sciences_sign.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-04-15",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Sign at the California Academy of Sciences listing the Steinhart Aquarium, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAS%20Steinhart%20Aquarium%20small%20coral%20tank.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAS_Steinhart_Aquarium_small_coral_tank.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WolfmanSF",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-01-18",
+   "width": 4272,
+   "height": 2672,
+   "caption": "A small coral exhibit at the Steinhart Aquarium, San Francisco, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAS%20Steinhart%20Aquarium%20giant%20clams%20%28Tridacna%20spp.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAS_Steinhart_Aquarium_giant_clams_(Tridacna_spp.).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WolfmanSF",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-11-28",
+   "width": 2848,
+   "height": 3600,
+   "caption": "Giant clams with open shells at the Steinhart Aquarium, San Francisco, 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albino%20American%20Alligator%20CAS%20right%20side.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albino_American_Alligator_CAS_right_side.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-04-15",
+   "width": 2288,
+   "height": 1712,
+   "caption": "An albino American alligator in the Swamp exhibit, Steinhart Aquarium, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alligator%20Snapping%20Turtle%20CAS%203.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alligator_Snapping_Turtle_CAS_3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-04-15",
+   "width": 3264,
+   "height": 2448,
+   "caption": "An alligator snapping turtle in the Swamp exhibit, Steinhart Aquarium, 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CAS-Aquarium-Giant%20Sea%20Pen.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CAS-Aquarium-Giant_Sea_Pen.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Coro",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-12-07",
+   "width": 2048,
+   "height": 1360,
+   "caption": "Giant sea pens at the Steinhart Aquarium, San Francisco, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3%20Waxy%20Monkey%20Leaf%20Frogs%20CAS.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:3_Waxy_Monkey_Leaf_Frogs_CAS.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "BrokenSphere",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-04-15",
+   "width": 2448,
+   "height": 3264,
+   "caption": "Waxy monkey leaf frogs at the Steinhart Aquarium, San Francisco, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CaliforniaAcademyOfSciencesAquarium2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CaliforniaAcademyOfSciencesAquarium2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Buzzlovestravel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-13",
+   "width": 4032,
+   "height": 3024,
+   "caption": "The aquarium at the California Academy of Sciences, San Francisco, 2019"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Barton%20Warren%20Evermann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Barton_Warren_Evermann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s7"
+   ],
+   "date": "1902",
+   "width": 291,
+   "height": 384,
+   "caption": "Barton Warren Evermann, director of the California Academy of Sciences"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/California-06239%20-%20California%20Academy%20of%20Sciences%20%2820449900470%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:California-06239_-_California_Academy_of_Sciences_(20449900470).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dennis G. Jarvis",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-08-07",
+   "width": 1920,
+   "height": 1080,
+   "caption": "The California Academy of Sciences seen from the de Young Museum, 2015"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DeYoung%20Nov2006%20013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DeYoung_Nov2006_013.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gary Minnaert ( Minnaert ))",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2006-11-24",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The new California Academy of Sciences in Golden Gate Park, November 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/California%20Academy%20of%20Sciences%20San%20Francisco%20December%202016%20HDR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:California_Academy_of_Sciences_San_Francisco_December_2016_HDR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "King of Hearts",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016",
+   "width": 5320,
+   "height": 3800,
+   "caption": "The California Academy of Sciences, San Francisco, December 2016"
   }
  ],
  "check": {

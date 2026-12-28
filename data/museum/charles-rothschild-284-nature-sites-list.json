@@ -151,7 +151,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -195,7 +198,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -277,7 +285,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9",
+    "m11",
+    "m15",
+    "m16",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s4",
@@ -635,7 +651,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -717,7 +736,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m10",
+    "m14",
+    "m17"
    ]
   }
  ],
@@ -1635,6 +1657,343 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Rothschild%20%281877-1923%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Rothschild_(1877-1923).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sir Hubert von Herkomer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1908",
+   "width": 507,
+   "height": 800,
+   "caption": "צ'ארלס רוטשילד, דיוקן מאת הוברט פון הרקומר, 1908"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Rothschild%20Bungalow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charles_Rothschild_Bungalow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verbcatcher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-20",
+   "width": 6240,
+   "height": 4160,
+   "caption": "הבקתה שבנה צ'ארלס רוטשילד ב-1911 בשמורת וודוולטון פן"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mere%20at%20Woodwalton%20Fen%20-%20geograph.org.uk%20-%202655136.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mere_at_Woodwalton_Fen_-_geograph.org.uk_-_2655136.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keith Edkins",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-10-18",
+   "width": 1024,
+   "height": 768,
+   "caption": "אגם קטן בוודוולטון פן, 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/010177280%20edited.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:010177280_edited.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louise Allan / The Natural History Museum",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2017-01-12",
+   "width": 2661,
+   "height": 8048,
+   "caption": "פרעוש הדבר על זכוכית מיקרוסקופ, נאסף בסודאן ב-1901"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NHMUK010177265%20The%20plague%20flea%20-%20Xenopsylla%20cheopis%20cheopis%20%28Rothschild%2C%201903%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NHMUK010177265_The_plague_flea_-_Xenopsylla_cheopis_cheopis_(Rothschild,_1903).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Olha Schedrina / The Natural History Museum",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2016-12-14",
+   "width": 3255,
+   "height": 2989,
+   "caption": "פרעוש הדבר, זכר ממרוקו, מוזיאון הטבע בלונדון"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Commemorative%20Stone%20at%20Chapel%2C%20Ashton%2C%20E%20Northants.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Commemorative_Stone_at_Chapel,_Ashton,_E_Northants.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wehha",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-21",
+   "width": 1920,
+   "height": 1200,
+   "caption": "אבן לזכר צ'ארלס רוטשילד ליד הקפלה בכפר אשטון, אנגליה"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drove%20with%20molehills%2C%20Woodwalton%20Fen%20NNR%20-%20geograph.org.uk%20-%20678520.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drove_with_molehills,_Woodwalton_Fen_NNR_-_geograph.org.uk_-_678520.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keith Edkins",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-02-05",
+   "width": 640,
+   "height": 480,
+   "caption": "שביל ירוק ותלוליות חפרפרות בשמורת וודוולטון פן, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drove%20and%20Ditch%2C%20Woodwalton%20Fen%20NNR%20-%20geograph.org.uk%20-%20678526.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drove_and_Ditch,_Woodwalton_Fen_NNR_-_geograph.org.uk_-_678526.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keith Edkins",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-02-05",
+   "width": 640,
+   "height": 480,
+   "caption": "שביל ותעלת מים בשמורת וודוולטון פן, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kingfisher1%20%2815387621218%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kingfisher1_(15387621218).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "AJC1",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-10-19",
+   "width": 1200,
+   "height": 1800,
+   "caption": "שלדג גמדי בוודוולטון פן, 2014"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wicken-Fen-Hide.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wicken-Fen-Hide.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr Border at English Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2005",
+   "width": 3008,
+   "height": 2000,
+   "caption": "ויקן פן, אוקטובר 2005. באופק אחד ממסתורי הצפייה"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rattenfloh%20inf.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rattenfloh_inf.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Necrophorus at German Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2004",
+   "width": 700,
+   "height": 451,
+   "caption": "פרעוש חולדות נגוע בחיידק הדבר"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puce%20rat%20adulte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Puce_rat_adulte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 700,
+   "height": 751,
+   "caption": "פרעוש חולדות בוגר, נקבה"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grazing%20horses%20on%20Woodwalton%20Fen%20-%20geograph.org.uk%20-%202654418.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grazing_horses_on_Woodwalton_Fen_-_geograph.org.uk_-_2654418.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Keith Edkins",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-10-18",
+   "width": 1024,
+   "height": 768,
+   "caption": "סוסים רועים בוודוולטון פן, 2011"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20large%20pond%20with%20reeds%20near%20Higney%20wood%20-%20geograph.org.uk%20-%201706872.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_large_pond_with_reeds_near_Higney_wood_-_geograph.org.uk_-_1706872.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael Trolove",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-02-11",
+   "width": 3648,
+   "height": 2736,
+   "caption": "בריכה גדולה וקנים בוודוולטון פן, 2010"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bog%20oaks%2C%20Woodwalton%20Fen%2C%20Cambs%20-%20geograph.org.uk%20-%20257736.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bog_oaks,_Woodwalton_Fen,_Cambs_-_geograph.org.uk_-_257736.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rodney Burton",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-10-06",
+   "width": 640,
+   "height": 480,
+   "caption": "גזעי עצים עתיקים מאדמת הכבול בוודוולטון פן, 2006"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fields%20in%20The%20Great%20Fen%20Project%20-%20geograph.org.uk%20-%201707669.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fields_in_The_Great_Fen_Project_-_geograph.org.uk_-_1707669.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michael Trolove",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-02-11",
+   "width": 3648,
+   "height": 2736,
+   "caption": "שדות מוצפים במיזם הפן הגדול, אזור וודוולטון פן, 2010"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/4566.reed%20warbler%20holding%20food.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:4566.reed_warbler_holding_food.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Furrfu at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004",
+   "width": 900,
+   "height": 600,
+   "caption": "קנית בוויקן פן, 2004"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wicken%20Fen%20-%208%20December%202013%20-%20Wicken%20Fen%20-%2015.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wicken_Fen_-_8_December_2013_-_Wicken_Fen_-_15.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andy Mabbett",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-08",
+   "width": 2000,
+   "height": 3008,
+   "caption": "מגדל תצפית בשמורת ויקן פן, דצמבר 2013"
   }
  ],
  "check": {

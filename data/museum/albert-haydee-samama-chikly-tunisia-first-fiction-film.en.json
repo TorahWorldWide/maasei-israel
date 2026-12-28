@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The makers",
@@ -137,7 +139,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -207,7 +212,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -262,7 +271,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -337,7 +349,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -584,7 +599,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -658,7 +675,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -701,7 +721,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1625,7 +1647,175 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From%20Albert%20Samama%20Chikly%27s%201922%20film%20Zohra%20written%20by%20Hayd%C3%A9e%20Chikly.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:From_Albert_Samama_Chikly%27s_1922_film_Zohra_written_by_Hayd%C3%A9e_Chikly.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Samama Chikly died 1932",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s9"
+   ],
+   "date": "1922",
+   "width": 1452,
+   "height": 977,
+   "caption": "A frame from Albert Samama Chikly's film Zohra, 1922"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From%20Albert%20Samama%20Chikly%27s%201922%20film%20Zohra%20written%20by%20and%20starring%20gis%20daughter.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:From_Albert_Samama_Chikly%27s_1922_film_Zohra_written_by_and_starring_gis_daughter.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Samama Chikly died 1932",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1922",
+   "width": 1638,
+   "height": 1047,
+   "caption": "A scene by a tent in the film Zohra, 1922"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Samama%20Chikly%27s%201922%20film%20Zohra%20written%20by%20and%20starring%20Hayd%C3%A9e%20Chikly.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Samama_Chikly%27s_1922_film_Zohra_written_by_and_starring_Hayd%C3%A9e_Chikly.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Samama Chikly died 1932",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s9"
+   ],
+   "date": "1922",
+   "width": 1638,
+   "height": 1047,
+   "caption": "A woman in a scene from the film Zohra, 1922"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haydee%20Tamzali.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haydee_Tamzali.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s8"
+   ],
+   "date": "1922",
+   "width": 323,
+   "height": 604,
+   "caption": "Actress Haydée Tamzali, 1922"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Samama-Chikli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Samama-Chikli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "date": "1934",
+   "width": 461,
+   "height": 604,
+   "caption": "Albert Samama Chikly, a pioneer of Tunisian cinema"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samama%20Chikli%20atelier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samama_Chikli_atelier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1933",
+   "width": 640,
+   "height": 413,
+   "caption": "Tunisian filmmaker Albert Samama Chikly in his workshop"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%AAche%20au%20thon%20Samama-Chikli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P%C3%AAche_au_thon_Samama-Chikli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 604,
+   "height": 428,
+   "caption": "Filming the tuna fishing film in Tunisia, 1910, with the camera in the foreground"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Samama%20bekijkt%20een%20skelet%20met%20een%20r%C3%B6ntgentoestel%2C%20RP-F-2016-105-45.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Samama_bekijkt_een_skelet_met_een_r%C3%B6ntgentoestel,_RP-F-2016-105-45.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1895",
+   "width": 3390,
+   "height": 5320,
+   "caption": "Albert Samama viewing a skeleton with an X-ray device, Tunis, about 1895 to 1898"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samama%20Chickli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samama_Chickli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1933",
+   "width": 640,
+   "height": 413,
+   "caption": "Portrait of Tunisian filmmaker Albert Samama Chikly in a hat"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

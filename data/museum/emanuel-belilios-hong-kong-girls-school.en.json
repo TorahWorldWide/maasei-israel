@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -162,7 +164,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -548,7 +552,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -707,7 +713,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1533,7 +1546,155 @@
    "date": "2016-03-22"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel%20Raphael%20Belilios.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emanuel_Raphael_Belilios.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Original Photo Author: Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1905",
+   "width": 1394,
+   "height": 1850,
+   "caption": "Emanuel Raphael Belilios, before 1905"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belilios1897.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belilios1897.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Kevinhksouth at Chinese Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006",
+   "width": 600,
+   "height": 384,
+   "caption": "The Belilios girls' school building in Hong Kong, 1897"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20Tin%20Hau%20Temple%20Road%20Belilios%20Public%20School%20Evening%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_Tin_Hau_Temple_Road_Belilios_Public_School_Evening_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "LHEvening",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1280,
+   "height": 960,
+   "caption": "Belilios Public School on Tin Hau Temple Road, Hong Kong"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20Tin%20Hau%20Temple%20Road%20Belilios%20Public%20School%20Evening%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_Tin_Hau_Temple_Road_Belilios_Public_School_Evening_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "LHEvening",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1280,
+   "height": 960,
+   "caption": "The Belilios name in Chinese and English above the school gate in Hong Kong"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20Tin%20Hau%20Temple%20Road%20Belilios%20Public%20School%20Evening%205a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_Tin_Hau_Temple_Road_Belilios_Public_School_Evening_5a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LHEvening",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1280,
+   "height": 960,
+   "caption": "The Belilios Public School name on the building wall, Tin Hau Temple Road"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belilios%20Public%20School.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belilios_Public_School.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Baycrest",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2005",
+   "width": 1024,
+   "height": 768,
+   "caption": "Belilios Public School in Hong Kong, 2005"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belilios%20Public%20School%20%28Hong%20Kong%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belilios_Public_School_(Hong_Kong).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mk2010",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-07-28",
+   "width": 3593,
+   "height": 2695,
+   "caption": "Belilios Public School, Hong Kong, seen from King's Road, 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Belilios%20Public%20School%2016-09-2022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Belilios_Public_School_16-09-2022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LN9267",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-16",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Belilios Public School in Tin Hau, Hong Kong, 2022"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

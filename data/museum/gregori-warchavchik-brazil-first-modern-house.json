@@ -346,7 +346,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -467,7 +472,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -716,7 +723,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1638,6 +1647,118 @@
    ],
    "spoken": "pt",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20da%20Rua%20Santa%20Cruz%2C%20S%C3%A3o%20Paulo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_da_Rua_Santa_Cruz,_S%C3%A3o_Paulo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miajf1993",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-17",
+   "width": 850,
+   "height": 608,
+   "caption": "הבית שתכנן גרגורי ורשבצ'יק ברחוב סנטה קרוז, סאו פאולו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gregori%20Warchavchik%2C%20Fundo%20Correio%20da%20Manh%C3%A3.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gregori_Warchavchik,_Fundo_Correio_da_Manh%C3%A3.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1966",
+   "width": 2448,
+   "height": 2117,
+   "caption": "חזית הבית של גרגורי ורשבצ'יק בלילה, מארכיון העיתון קוריו דה מניה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Modernista%2C%20Gregori%20Warchavchik%20%285878588264%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_Modernista,_Gregori_Warchavchik_(5878588264).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arte Fora do Museu",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-06-23",
+   "width": 3504,
+   "height": 2336,
+   "caption": "הבית המודרני של ורשבצ'יק ברחוב סנטה קרוז 325, סאו פאולו, 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20modernista%20III.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_modernista_III.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "FlaviaC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 640,
+   "height": 480,
+   "caption": "הבית המודרני ברחוב סנטה קרוז, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klabin%20family.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Klabin_family.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1900",
+   "width": 468,
+   "height": 621,
+   "caption": "משפחת קלבין: ברטה ומאוריסיו עם ילדיהם ג'ני, לואיזה, מינה ועמנואל"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guaruja.SP.Asturias.SobreAsOndas.Warchavick.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Guaruja.SP.Asturias.SobreAsOndas.Warchavick.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KikoCorreia",
+   "licence": "CC BY-SA 2.5 br",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/br/deed.en",
+   "date": "2008",
+   "width": 640,
+   "height": 457,
+   "caption": "חוף אסטוריאס בגוארוז'ה ובו בית האבן, עבודה של ורשבצ'יק, 2008"
   }
  ],
  "check": {

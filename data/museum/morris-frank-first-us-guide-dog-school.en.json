@@ -315,7 +315,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -389,7 +391,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -443,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -1574,6 +1580,60 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mfrankbuddy2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mfrankbuddy2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1928",
+   "width": 2100,
+   "height": 2304,
+   "caption": "Morris Frank crossing a busy New York street with his guide dog, Buddy, 1928"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris%20Frank%20with%20his%20guide%20dog.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Morris_Frank_with_his_guide_dog.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1928-06-12",
+   "width": 436,
+   "height": 687,
+   "caption": "Morris Frank and his guide dog Buddy on the way from Switzerland to Nashville, June 1928"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dorothy%20Harrison%20Eustis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dorothy_Harrison_Eustis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1904",
+   "width": 726,
+   "height": 933,
+   "caption": "Dorothy Harrison Eustis"
   }
  ],
  "check": {

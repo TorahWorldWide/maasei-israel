@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Opened",
@@ -148,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -202,7 +206,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -323,7 +329,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -379,7 +390,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -439,7 +453,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -539,7 +557,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -613,7 +634,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -695,7 +721,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1583,7 +1612,248 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammerstein%27s%20Olympia%2C%20New%20York%20City.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hammerstein%27s_Olympia,_New_York_City.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Byron Company (New York, N. Y.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1898",
+   "width": 1400,
+   "height": 1064,
+   "caption": "Hammerstein's Olympia in Longacre Square, now Times Square, 1898"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammerstein%27s%20Olympia%2C%20Longacre%20%28Times%29%20Square%2C%20Manhattan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hammerstein%27s_Olympia,_Longacre_(Times)_Square,_Manhattan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Byron Company (New York, N. Y.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "date": "1895",
+   "width": 1400,
+   "height": 830,
+   "caption": "Hammerstein's Olympia entertainment complex in Longacre Square, 1895"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20Hammerstein%20001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oscar_Hammerstein_001.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marceau",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "1906",
+   "width": 1970,
+   "height": 2972,
+   "caption": "Portrait of Oscar Hammerstein I, around 1906"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympic%20Music%20Theatre%20N.Y.%20circa%201900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olympic_Music_Theatre_N.Y._circa_1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "date": "1900",
+   "width": 5080,
+   "height": 4216,
+   "caption": "Night lights at the Olympia theater, 1900"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OlympiaNY.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:OlympiaNY.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1062,
+   "height": 714,
+   "caption": "Drawing of the Olympia building from the New York Times, November 24, 1895"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammerstein%27s%20Olympia%2C%20Broadway%20and%2044th%20Street%2C%20New%20York%20City.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hammerstein%27s_Olympia,_Broadway_and_44th_Street,_New_York_City.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert L. Bracklow (1849-1919)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s8"
+   ],
+   "date": "1895",
+   "width": 1399,
+   "height": 947,
+   "caption": "The Olympia on the east side of Longacre Square, between 1895 and 1899"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Broadway%2C%20Manhattan%2C%20view%20south%20from%20Times%20Square.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Broadway,_Manhattan,_view_south_from_Times_Square.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Co.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8",
+    "s10"
+   ],
+   "date": "1908",
+   "width": 9302,
+   "height": 7228,
+   "caption": "The former Olympia building in Times Square, looking south down Broadway, 1908"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%2C%20West%2040%27s%2C%20east%20of%207th%20Avenue%2C%20Manhattan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view,_West_40%27s,_east_of_7th_Avenue,_Manhattan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Byron Company (New York, N. Y.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1904",
+   "width": 1000,
+   "height": 614,
+   "caption": "View from above, with the former Olympia building at lower left, around 1904"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Longacre%20Square%2C%20Manhattan%2C%20subway%20excavation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Longacre_Square,_Manhattan,_subway_excavation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Unknown photographer photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1901",
+   "width": 1257,
+   "height": 976,
+   "caption": "Subway excavation in Longacre Square, December 4, 1901"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20Hammerstein%20I%20at%20the%20Manhattan%20Opera%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oscar_Hammerstein_I_at_the_Manhattan_Opera_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Byron Company (New York, N. Y.)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 1200,
+   "height": 897,
+   "caption": "Oscar Hammerstein, left, at the Manhattan Opera House, between 1906 and 1910"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20Hammerstein%20I%20and%20Cleofonte%20Campanini.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oscar_Hammerstein_I_and_Cleofonte_Campanini.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1908",
+   "width": 5290,
+   "height": 3338,
+   "caption": "Oscar Hammerstein I, left, with conductor Cleofonte Campanini, 1908"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20Rigny%20and%20Tety%20Langy%20holding%20dogs%2C%20D%27Alveres%20and%20brother%2C%20Oscar%20and%20Stella%20Hammerstein%20LCCN2014684602.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_Rigny_and_Tety_Langy_holding_dogs,_D%27Alveres_and_brother,_Oscar_and_Stella_Hammerstein_LCCN2014684602.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1910",
+   "width": 5716,
+   "height": 4209,
+   "caption": "Oscar and Stella Hammerstein, right, with De Rigny, Tety Langy and others, 1910"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar%20Hammerstein%27s%20London%20Opera%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oscar_Hammerstein%27s_London_Opera_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Krehbiel, Henry Edward, 1854-1923",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1919",
+   "width": 3232,
+   "height": 2244,
+   "caption": "Oscar Hammerstein's London Opera House, from a book published in 1919"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

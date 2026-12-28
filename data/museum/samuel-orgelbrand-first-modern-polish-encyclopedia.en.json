@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Publisher",
@@ -159,7 +161,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -193,7 +197,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -249,7 +255,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -304,7 +312,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -414,7 +425,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -606,7 +619,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -700,7 +715,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1529,7 +1551,225 @@
    "date": "2013-04"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drukarnia%20w%20zak%C5%82adzie%20Orgelbranda%20%2843481%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drukarnia_w_zak%C5%82adzie_Orgelbranda_(43481).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=43481 Przyjaciel Dzieci : pismo tygodniowe. R. 2, 1862 nr 68 s. 229",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1862",
+   "width": 5980,
+   "height": 4035,
+   "caption": "The printing hall at Orgelbrand's works, illustration from 1862"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Orgelbrand.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_Orgelbrand.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 486,
+   "height": 640,
+   "caption": "Portrait of Samuel Orgelbrand"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zecernia%20w%20zak%C5%82adzie%20Orgelbranda%20%2843480%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zecernia_w_zak%C5%82adzie_Orgelbranda_(43480).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=43480 Przyjaciel Dzieci : pismo tygodniowe. R. 2, 1862 nr 68 s. 228",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "date": "1862",
+   "width": 5891,
+   "height": 3846,
+   "caption": "The typesetting room at Orgelbrand's works, illustration from 1862"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dom%20Wasilewskiego%2C%20p%C3%B3%C5%BAniej%20dr%20Malcza%2C%20nast%C4%99pnie%20S.%20Orgelbranda%20%2861557%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dom_Wasilewskiego,_p%C3%B3%C5%BAniej_dr_Malcza,_nast%C4%99pnie_S._Orgelbranda_(61557).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=61557 Tygodnik Illustrowany. 1897 nr 39, s. 759",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1897",
+   "width": 1756,
+   "height": 1273,
+   "caption": "The Wasilewski house, later S. Orgelbrand's, in a picture published in 1897"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teodor%20Tripplin%20Wycieczki%20title%20page.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Teodor_Tripplin_Wycieczki_title_page.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Publisher: Samuel Orgelbrand (1810–1868)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2018-08-15",
+   "width": 1747,
+   "height": 2717,
+   "caption": "Title page of Tripplin's book on the Tatra mountains, published by Orgelbrand, Warsaw 1856"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orgelbrand%20vol12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orgelbrand_vol12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 715,
+   "height": 1024,
+   "caption": "Title page of volume 12 of S. Orgelbrand's Universal Encyclopedia"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wystawa%20wyrob%C3%B3w%20metalowych%20w%20siedzibie%20cyrku%20na%20ul.%20Ordynackiej%20-%20Maszyna%20do%20lania%20czcionek%20S.%20Orgelbranda%20Syn%C3%B3w%20%2860668%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wystawa_wyrob%C3%B3w_metalowych_w_siedzibie_cyrku_na_ul._Ordynackiej_-_Maszyna_do_lania_czcionek_S._Orgelbranda_Syn%C3%B3w_(60668).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=60668 Tygodnik Illustrowany. 1895, nr 27 (1863), s. 5",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1895",
+   "width": 947,
+   "height": 994,
+   "caption": "Type casting machine of the firm S. Orgelbrand's Sons, 1895"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamie%C5%84%20pami%C4%85tkowy%20Skwer%20Samuela%20Orgelbranda%20w%20Warszawie.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kamie%C5%84_pami%C4%85tkowy_Skwer_Samuela_Orgelbranda_w_Warszawie.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY-SA 3.0 pl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "date": "2013-05-30",
+   "width": 4532,
+   "height": 3033,
+   "caption": "Memorial stone to Samuel Orgelbrand in Orgelbrand Square, Warsaw, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20Orgelbrand%20gr%C3%B3b.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_Orgelbrand_gr%C3%B3b.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Grzegorz Petka",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2009-04-17",
+   "width": 1944,
+   "height": 2592,
+   "caption": "Samuel Orgelbrand's grave in the Jewish cemetery on Okopowa Street, Warsaw"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Skwer%20Samuela%20Orgelbranda%20w%20Warszawie.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Skwer_Samuela_Orgelbranda_w_Warszawie.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mateusz Opasiński",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-02",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The square named after Samuel Orgelbrand in Warsaw, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Analiza.spektralna.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Analiza.spektralna.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1898",
+   "width": 640,
+   "height": 920,
+   "caption": "Colour plate on spectral analysis from the Orgelbrand encyclopedia, 1898"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1903-Syberia-AltajBajkal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1903-Syberia-AltajBajkal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Samuel Orgelbrand",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1903",
+   "width": 2833,
+   "height": 1888,
+   "caption": "Map of the Altai and Lake Baikal region from the Orgelbrand encyclopedia, 1903"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -57,7 +57,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -171,7 +173,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -281,7 +285,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -343,7 +350,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -405,7 +415,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -528,7 +540,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s8",
@@ -579,7 +595,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -646,7 +666,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -718,7 +740,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1613,7 +1639,283 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C.%20Liebermann%201885.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C._Liebermann_1885.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1885",
+   "width": 913,
+   "height": 1399,
+   "caption": "Chemist Carl Liebermann, 1885"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Liebermann%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Liebermann_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1880",
+   "width": 1088,
+   "height": 1376,
+   "caption": "Portrait of Carl Liebermann with his signature, Berlin, about 1880"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Graebe%201860-07-13.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Graebe_1860-07-13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LeonardoWeiss",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1860-07-13",
+   "width": 1118,
+   "height": 1716,
+   "caption": "Carl Graebe as a young man, July 1860"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Graebe%201890s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Graebe_1890s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1890",
+   "width": 667,
+   "height": 890,
+   "caption": "Carl Graebe, 1890s"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C.%20Liebermann%20ca1905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C._Liebermann_ca1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbekannt, Berlin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1905",
+   "width": 1725,
+   "height": 2317,
+   "caption": "Carl Liebermann, about 1905"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Fechner%20-%20Portrait%20Carl%20Liebermann%20%281842-1914%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilhelm_Fechner_-_Portrait_Carl_Liebermann_(1842-1914).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wilhelm Fechner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1905",
+   "width": 1762,
+   "height": 2424,
+   "caption": "Portrait of the chemist Carl Liebermann by Wilhelm Fechner, about 1905"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubia%20tinctorum%20flowers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubia_tinctorum_flowers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carstor",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-09-16",
+   "width": 1524,
+   "height": 1660,
+   "caption": "Flowers of the madder plant, Rubia tinctorum, at Jena Botanical Garden, Germany, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krapp%2090%20Tage%20alt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Krapp_90_Tage_alt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bellelay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-04",
+   "width": 1070,
+   "height": 1052,
+   "caption": "Young madder plant grown from seed, 90 days old, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Caro%20ca1900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_Caro_ca1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Basf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1900",
+   "width": 941,
+   "height": 1305,
+   "caption": "Heinrich Caro, about 1900"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Henry%20Perkin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:William_Henry_Perkin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1906",
+   "width": 2057,
+   "height": 2624,
+   "caption": "William Henry Perkin, 1906"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sir%20William%20Henry%20Perkin%20%281838%20%E2%80%93%201907%29%2C%20chemist%20Wellcome%20M0000153.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Henry_Perkin_(1838_%E2%80%93_1907),_chemist_Wellcome_M0000153.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/4f/4b/31e12393a52c4dd960c33405946f.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0000153.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2828,
+   "height": 3893,
+   "caption": "Portrait of the English chemist Sir William Henry Perkin"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal%20Tar%20Colour%20Works%20at%20Greenford%20in%201858%20%26%201873.%20Wellcome%20M0014185.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coal_Tar_Colour_Works_at_Greenford_in_1858_%26_1873._Wellcome_M0014185.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/a0/8c/cfb66153caaa580c34255b31e96c.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0014185.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 4961,
+   "height": 2154,
+   "caption": "The Perkin brothers' coal tar colour works at Greenford in 1858 and 1873"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caro-heinrich-gesammelte-reden-und-vortraege-leipzig-spamer-1913-vorsatz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caro-heinrich-gesammelte-reden-und-vortraege-leipzig-spamer-1913-vorsatz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "anonym",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1910",
+   "width": 889,
+   "height": 1675,
+   "caption": "Photograph of Heinrich Caro, before 1910"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Heinrich%20Caro%20C8%20Mannheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Heinrich_Caro_C8_Mannheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Constantin Groß",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 1200,
+   "height": 900,
+   "caption": "Plaque where the house of Heinrich Caro stood in Mannheim, 2008"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurt%2C%20Hauptfriedhof%2C%20Grab%20Carl%20Graebe.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Hauptfriedhof,_Grab_Carl_Graebe.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karsten Ratzke",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-09-03",
+   "width": 3264,
+   "height": 4928,
+   "caption": "Grave of Carl Graebe in the main cemetery in Frankfurt, 2015"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

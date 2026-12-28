@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -369,7 +371,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -431,7 +435,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -552,7 +558,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -730,7 +740,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1727,7 +1743,192 @@
    "date": "1945-04-12"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20passport%20issued%20to%20a%20Jewish%20refugee%20who%20was%20admitted%20to%20Manila%20in%201938.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_passport_issued_to_a_Jewish_refugee_who_was_admitted_to_Manila_in_1938.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Huddyhuddy",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-08-21",
+   "width": 1251,
+   "height": 2023,
+   "caption": "דרכון גרמני של פליט יהודי שהורשה להיכנס למנילה ב-1938"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel%20L.%20Quezon%20%28November%201942%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Manuel_L._Quezon_(November_1942).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farm Security Administration - Office of War Information",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1942",
+   "width": 3382,
+   "height": 4350,
+   "caption": "נשיא הפיליפינים מנואל קסון, נובמבר 1942"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20M.%20Wise%20Temple%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_M._Wise_Temple_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farragutful",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 3813,
+   "height": 4779,
+   "caption": "בית הכנסת על שם אייזק מ' וייז בסינסינטי, אוהיו, 2023"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1940%20Philippine%20Cabinet%20meeting.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1940_Philippine_Cabinet_meeting.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philippines Magazine",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1940",
+   "width": 2837,
+   "height": 2056,
+   "caption": "ישיבת ממשלת הפיליפינים עם הנשיא קסון, דצמבר 1940"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quezon%20Roosevelt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Quezon_Roosevelt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Army Signal Corps Original uploader was Emir214 at tl.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1942",
+   "width": 541,
+   "height": 430,
+   "caption": "הנשיא קסון ומשפחתו עם פרנקלין רוזוולט בוושינגטון, מאי 1942"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguinaldo%20and%20Quezon%20in%201935.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aguinaldo_and_Quezon_in_1935.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1935",
+   "width": 500,
+   "height": 392,
+   "caption": "אמיליו אגינלדו (משמאל) ומנואל קסון (מימין) במערכת הבחירות של 1935"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e2%20285-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e2_285-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1906",
+   "width": 687,
+   "height": 942,
+   "caption": "בית הכנסת בני ישורון בסינסינטי, איור מאנציקלופדיית ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EXTERIOR%2C%20WEST%20FRONT%20-%20Isaac%20M.%20Wise%20Temple%2C%20Eighth%20and%20Plum%20Streets%2C%20Cincinnati%2C%20Hamilton%20County%2C%20OH%20HABS%20OHIO%2C31-CINT%2C12-4.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EXTERIOR,_WEST_FRONT_-_Isaac_M._Wise_Temple,_Eighth_and_Plum_Streets,_Cincinnati,_Hamilton_County,_OH_HABS_OHIO,31-CINT,12-4.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Boucher, Jack E. Related names: Wilson, James Keyes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1971",
+   "width": 3602,
+   "height": 5000,
+   "caption": "החזית המערבית של בית הכנסת וייז בסינסינטי, 1971"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20closeup%20view%20of%20the%20fa%C3%A7ade%20and%20white%20alabaster%20Mud%C3%A9jar%20Window%20of%20The%20Isaac%20M.%20Wise%20Temple%20or%20Plum%20Street%20Temple%20located%20at%20720%20Plum%20Street%20in%20Cincinnati%2C%20Ohio%2C%20U.S.A.%20%282023%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_closeup_view_of_the_fa%C3%A7ade_and_white_alabaster_Mud%C3%A9jar_Window_of_The_Isaac_M._Wise_Temple_or_Plum_Street_Temple_located_at_720_Plum_Street_in_Cincinnati,_Ohio,_U.S.A._(2023).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stch2022",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-09-18",
+   "width": 1944,
+   "height": 2592,
+   "caption": "החלון העגול בחזית בית הכנסת ברחוב פלאם בסינסינטי, 2023"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac%20M.%20Wise%20Temple%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isaac_M._Wise_Temple_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farragutful",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023",
+   "width": 3518,
+   "height": 5338,
+   "caption": "דלת הכניסה של בית הכנסת וייז בסינסינטי, 2023"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

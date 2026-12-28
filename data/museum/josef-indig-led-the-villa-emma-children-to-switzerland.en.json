@@ -218,7 +218,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m10"
    ]
   },
   {
@@ -336,7 +338,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -430,7 +434,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -498,7 +504,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -749,7 +759,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5",
+    "m11",
+    "m12"
    ]
   }
  ],
@@ -1786,6 +1799,193 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Emma%20-%20Nonantola%201945.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Emma_-_Nonantola_1945.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1945",
+   "width": 1200,
+   "height": 808,
+   "caption": "Villa Emma in Nonantola, Italy, 1945"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Emma%20%28Nonantola%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Emma_(Nonantola).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Provincia di Modena",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2019",
+   "width": 534,
+   "height": 339,
+   "caption": "The front of Villa Emma, Nonantola, 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo-di-nonantola-piano-terra.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Museo-di-nonantola-piano-terra.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alessandro.Mazzini",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-26",
+   "width": 4752,
+   "height": 3168,
+   "caption": "Exhibition on the Jewish children of Villa Emma, 1942-1943, in a Nonantola tower, 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbazia%20di%20nonantola%2000.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola_00.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-19",
+   "width": 2592,
+   "height": 1944,
+   "caption": "Nonantola Abbey, 2009"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RehaFreier1964.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RehaFreier1964.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Etan J. Tal",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1964",
+   "width": 625,
+   "height": 1008,
+   "caption": "Recha Freier, founder of Youth Aliyah, around 1964"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbazia%20di%20nonantola%2C%20absidi.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_absidi.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-20",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The apses of Nonantola Abbey seen from the garden, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbazia%20di%20nonantola%2C%20lato%20nord.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abbazia_di_nonantola,_lato_nord.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-20",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The north side of Nonantola Abbey, 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Fasanenstr%2079-80%20%28Charl%29%20Recha%20Freier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Fasanenstr_79-80_(Charl)_Recha_Freier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-06-08",
+   "width": 1207,
+   "height": 905,
+   "caption": "Memorial plaque to Recha Freier on Fasanenstraße, Berlin, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%20%D7%94%D7%A4%D7%9C%D7%9E%D7%97%20%D7%9C%D7%91%D7%A0%D7%99%20%D7%94%D7%A0%D7%95%D7%A2%D7%A8%20%D7%94%D7%97%D7%9C%D7%95%D7%A6%D7%99%20%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94%20-%20%D7%A0%D7%95%D7%A0%D7%A0%D7%98%D7%95%D7%9C%D7%94%28%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94%29-%20%D7%95%D7%99%D7%9C%D7%94%20%D7%90%D7%9E%D7%94%20%D7%9E%D7%99%D7%90%D7%A8-%D7%97%D7%95%D7%95%D7%AA%D7%94%D7%9B-151272.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99_%D7%94%D7%A4%D7%9C%D7%9E%D7%97_%D7%9C%D7%91%D7%A0%D7%99_%D7%94%D7%A0%D7%95%D7%A2%D7%A8_%D7%94%D7%97%D7%9C%D7%95%D7%A6%D7%99_%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94_-_%D7%A0%D7%95%D7%A0%D7%A0%D7%98%D7%95%D7%9C%D7%94(%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94)-_%D7%95%D7%99%D7%9C%D7%94_%D7%90%D7%9E%D7%94_%D7%9E%D7%99%D7%90%D7%A8-%D7%97%D7%95%D7%95%D7%AA%D7%94%D7%9B-151272.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1945",
+   "width": 1200,
+   "height": 823,
+   "caption": "Members of a farm training group outside Villa Emma after the war, 1945-46"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%20%D7%94%D7%A4%D7%9C%D7%9E%D7%97%20%D7%9C%D7%91%D7%A0%D7%99%20%D7%94%D7%A0%D7%95%D7%A2%D7%A8%20%D7%94%D7%97%D7%9C%D7%95%D7%A6%D7%99%20%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94%20-%20%D7%A0%D7%95%D7%A0%D7%A0%D7%98%D7%95%D7%9C%D7%94%28%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94%29-%20%D7%95%D7%99%D7%9C%D7%94%20%D7%90%D7%9E%D7%94%20%D7%9E%D7%99%D7%90%D7%A8-%D7%97%D7%95%D7%95%D7%AA%D7%94%D7%9B-151278.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99_%D7%94%D7%A4%D7%9C%D7%9E%D7%97_%D7%9C%D7%91%D7%A0%D7%99_%D7%94%D7%A0%D7%95%D7%A2%D7%A8_%D7%94%D7%97%D7%9C%D7%95%D7%A6%D7%99_%D7%91%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94_-_%D7%A0%D7%95%D7%A0%D7%A0%D7%98%D7%95%D7%9C%D7%94(%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94)-_%D7%95%D7%99%D7%9C%D7%94_%D7%90%D7%9E%D7%94_%D7%9E%D7%99%D7%90%D7%A8-%D7%97%D7%95%D7%95%D7%AA%D7%94%D7%9B-151278.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1945",
+   "width": 1200,
+   "height": 839,
+   "caption": "Training group members at the gate of the Villa Emma estate after the war, 1945-46"
   }
  ],
  "check": {

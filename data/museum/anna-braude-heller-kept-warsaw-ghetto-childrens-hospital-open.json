@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -235,7 +237,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -345,7 +349,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -487,7 +493,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -534,7 +544,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -608,7 +621,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -710,7 +725,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1717,7 +1734,140 @@
    "date": "2016"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunger%20Disease%20Clinical%20Research%20in%20Famine%20Performed%20in%20the%20Warsaw%20Ghetto%20in%201942%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hunger_Disease_Clinical_Research_in_Famine_Performed_in_the_Warsaw_Ghetto_in_1942_05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s4"
+   ],
+   "date": "1942",
+   "width": 2410,
+   "height": 3384,
+   "caption": "ד\"ר אנה בראודה הלר במחקר הרעב של רופאים יהודים בגטו ורשה, 1942"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Braude-Heller%20Choroba%20g%C5%82odowa.%20Badania%20kliniczne%20nad%20g%C5%82odem%20wykonane%20w%20getcie%20warszawskim%20z%20roku%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anna_Braude-Heller_Choroba_g%C5%82odowa._Badania_kliniczne_nad_g%C5%82odem_wykonane_w_getcie_warszawskim_z_roku_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anna Braude-Helelrowa (1888-1943)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1946",
+   "width": 1547,
+   "height": 2362,
+   "caption": "העמוד הראשון במאמרה של אנה בראודה הלר בספר \"מחלת הרעב\", ורשה, 1946"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tablica%20pamiatkowa%20Anna%20Braude-Hellerowa.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tablica_pamiatkowa_Anna_Braude-Hellerowa.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY-SA 3.0 pl",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10",
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "date": "2012-07-28",
+   "width": 2950,
+   "height": 4243,
+   "caption": "לוח זיכרון לאנה בראודה הלר על בניין בית החולים לשעבר ברחוב שליסקה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20101I-134-0791-29A%2C%20Polen%2C%20Ghetto%20Warschau%2C%20Ghettomauer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Knobloch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 796,
+   "height": 505,
+   "caption": "חומת גטו ורשה בכיכר שער הברזל, 24 במאי 1941"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obwieszczenie%20w%20sprawie%20utworzenia%20dzielnicy%20%C5%BCydowskiej%20ma%20terenie%20m.%20Warszawy%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Obwieszczenie_w_sprawie_utworzenia_dzielnicy_%C5%BCydowskiej_ma_terenie_m._Warszawy_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Leist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1940-10-18",
+   "width": 7292,
+   "height": 7904,
+   "caption": "ההודעה על הקמת הרובע היהודי בוורשה, 18 באוקטובר 1940"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umschlagplatz%20-%20The%20ghetto%20tram.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Umschlagplatz_-_The_ghetto_tram.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shabbat Goy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-27",
+   "width": 1023,
+   "height": 746,
+   "caption": "אנדרטת אומשלגפלאץ בוורשה, ומימין בניין ששימש בית חולים במלחמה, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruin%20Warsaw%20Ghetto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruin_Warsaw_Ghetto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Saifunny",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-21",
+   "width": 3057,
+   "height": 1822,
+   "caption": "בניין הרוס בשטח גטו ורשה, 2014"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

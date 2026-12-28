@@ -46,7 +46,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -140,7 +142,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -260,7 +264,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m12",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -346,7 +355,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -400,7 +411,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -481,7 +496,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -536,7 +553,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m5",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -617,7 +639,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -698,7 +722,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1583,7 +1611,289 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Caro%20ca1900.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_Caro_ca1900.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Basf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s9"
+   ],
+   "date": "1900",
+   "width": 941,
+   "height": 1305,
+   "caption": "Heinrich Caro, around 1900"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reflections%20in%20a%20flask%20of%20Methylene%20Blue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reflections_in_a_flask_of_Methylene_Blue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amanda Slater, Flickr user amandabhslater",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-10-22",
+   "width": 1156,
+   "height": 1541,
+   "caption": "A laboratory flask filled with methylene blue, 2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Graebe%201890s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Graebe_1890s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (Mondadori Publishers)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "date": "1890",
+   "width": 667,
+   "height": 890,
+   "caption": "Carl Graebe, 1890s"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bleu%20de%20m%C3%A9thyl%C3%A8ne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bleu_de_m%C3%A9thyl%C3%A8ne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WikiProfPC",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-01-16",
+   "width": 4000,
+   "height": 2664,
+   "caption": "Methylene blue swirling in a laboratory flask, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B%C5%82%C4%99kit%20metylenowy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B%C5%82%C4%99kit_metylenowy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam001d",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-07-15",
+   "width": 2249,
+   "height": 1535,
+   "caption": "A sample of methylene blue as a powder, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Henry%20Perkin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:William_Henry_Perkin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 2057,
+   "height": 2624,
+   "caption": "William Henry Perkin, 1906"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubia%20tinctorum%20flowers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubia_tinctorum_flowers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carstor",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-09-16",
+   "width": 1524,
+   "height": 1660,
+   "caption": "Flowers of the madder plant, Rubia tinctorum, Jena Botanical Garden, Germany, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Ehrlich%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Blum",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1916",
+   "width": 2376,
+   "height": 3696,
+   "caption": "Paul Ehrlich"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Heinrich%20Caro%20C8%20Mannheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Heinrich_Caro_C8_Mannheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Constantin Groß",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 1200,
+   "height": 900,
+   "caption": "Memorial plaque for Heinrich Caro on a house in Mannheim, Germany, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HCaro-Grab.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HCaro-Grab.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Phaeton1",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1158,
+   "height": 1200,
+   "caption": "Caro's grave in Mannheim"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal%20Tar%20Colour%20Works%20at%20Greenford%20in%201858%20%26%201873.%20Wellcome%20M0014185.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coal_Tar_Colour_Works_at_Greenford_in_1858_%26_1873._Wellcome_M0014185.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/a0/8c/cfb66153caaa580c34255b31e96c.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0014185.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 4961,
+   "height": 2154,
+   "caption": "The dye works of W. H. Perkin and his brother at Greenford in 1858 and 1873"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Graebe%201860-07-13.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Graebe_1860-07-13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LeonardoWeiss",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1860-07-13",
+   "width": 1118,
+   "height": 1716,
+   "caption": "Carl Graebe, 1860"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sir%20William%20Henry%20Perkin%20%281838%20%E2%80%93%201907%29%2C%20chemist%20Wellcome%20M0000153.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_William_Henry_Perkin_(1838_%E2%80%93_1907),_chemist_Wellcome_M0000153.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/4f/4b/31e12393a52c4dd960c33405946f.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0000153.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2828,
+   "height": 3893,
+   "caption": "Portrait of the English chemist Sir William Henry Perkin"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Methyleenblauw.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Methyleenblauw.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Capaccio",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-05-30",
+   "width": 1163,
+   "height": 416,
+   "caption": "The chemical structure of methylene blue"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krapp%2090%20Tage%20alt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Krapp_90_Tage_alt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bellelay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-04",
+   "width": 1070,
+   "height": 1052,
+   "caption": "A young madder plant grown from seed, 2013"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

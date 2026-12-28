@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -296,7 +298,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -341,7 +345,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -671,7 +679,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -733,7 +746,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1777,7 +1792,179 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gisi%20Fleischmann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gisi_Fleischmann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fleischmann family archive",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-06-23",
+   "width": 300,
+   "height": 469,
+   "caption": "דיוקן של גיזי פליישמן, מארכיון המשפחה"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Gizela%20Fleischmannova.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Gizela_Fleischmannova.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-27",
+   "width": 3030,
+   "height": 2931,
+   "caption": "אבן נגף לזכר גיזלה פליישמן: גורשה ב־1944 לסרד ולאושוויץ ונרצחה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KZ%20Sere%C4%8F%20-%20Holocaust-Museum%20-%20Transportwaggon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KZ_Sere%C4%8F_-_Holocaust-Museum_-_Transportwaggon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-15",
+   "width": 5964,
+   "height": 3938,
+   "caption": "אחד מקרונות הבקר ששימשו לגירוש יהודי סלובקיה, מוזיאון השואה בסרד"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KZ%20Sered%20barracks%2C%202017%20%2801%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KZ_Sered_barracks,_2017_(01).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bratislavsky kraj",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-03-28",
+   "width": 2000,
+   "height": 1331,
+   "caption": "צריפי מחנה הריכוז לשעבר בסרד שבמערב סלובקיה, 2017"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holocaust%20museum%20Sered%20Slovakia%20entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Holocaust_museum_Sered_Slovakia_entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Szombat78",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2022-01-23",
+   "width": 3468,
+   "height": 4624,
+   "caption": "מצבת זיכרון עם המילה ״זכור״ בכניסה למוזיאון השואה בסרד, 2022"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KZ%20Sere%C4%8F%20-%20Holocaust-Museum%20-%20Namen%20der%20Ermordeten.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KZ_Sere%C4%8F_-_Holocaust-Museum_-_Namen_der_Ermordeten.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-15",
+   "width": 5796,
+   "height": 3654,
+   "caption": "לוחות עם שמות הנרצחים במוזיאון השואה בסרד, 2017"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holocaust%20museum%2C%20Sered%2C%20Slovakia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Holocaust_museum,_Sered,_Slovakia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Szombat78",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-01-23",
+   "width": 4624,
+   "height": 3468,
+   "caption": "מבט אל הצריפים במוזיאון השואה בסרד, ינואר 2022"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holocaust-Museum%20KZ%20Sere%C4%8F.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Holocaust-Museum_KZ_Sere%C4%8F.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-15",
+   "width": 3860,
+   "height": 5916,
+   "caption": "מסדרון התצוגה במוזיאון השואה בסרד, 2017"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sere%C4%8F%20m%C3%BAzeum%20holokaustu%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sere%C4%8F_m%C3%BAzeum_holokaustu_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ľuboš Repta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-08-05",
+   "width": 3456,
+   "height": 2304,
+   "caption": "הצריף החמישי במוזיאון השואה בסרד, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

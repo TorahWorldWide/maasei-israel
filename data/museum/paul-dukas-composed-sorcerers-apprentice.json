@@ -140,7 +140,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -229,7 +231,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -316,7 +321,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -400,7 +408,8 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -474,7 +483,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -534,7 +545,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -589,7 +604,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -649,7 +667,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -1572,6 +1593,262 @@
     "s4"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Dukas%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Own work",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 380,
+   "height": 380,
+   "caption": "המלחין הצרפתי פול דיקא"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tovenaarsleerling%20S%20Barth.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tovenaarsleerling_S_Barth.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ferdinand Barth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1882",
+   "width": 3300,
+   "height": 3640,
+   "caption": "איור לבלדה שוליית הקוסם של גתה, פרדיננד בארת, 1882"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dukas%20Theme%20Broom.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dukas_Theme_Broom.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Szalax",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-12-30",
+   "width": 866,
+   "height": 270,
+   "caption": "תווי נושא המטאטא בבסון, מתוך שוליית הקוסם של דיקא"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dukas%20composition%20class.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dukas_composition_class.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1929-01-01",
+   "width": 1055,
+   "height": 769,
+   "caption": "פול דיקא וכיתת ההלחנה שלו סביב הפסנתר, 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Dukas%20-%20btv1b8417357b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_-_btv1b8417357b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1890",
+   "width": 1504,
+   "height": 2024,
+   "caption": "פול דיקא עומד בחדר ליד חלון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Dukas%20-%20btv1b8417391c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_-_btv1b8417391c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1934",
+   "width": 2952,
+   "height": 3920,
+   "caption": "פול דיקא חובש כומתה, 1934"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Dukas%20-%20btv1b84173773.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Dukas_-_btv1b84173773.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1500",
+   "width": 2128,
+   "height": 2856,
+   "caption": "דיוקן של פול דיקא במסגרת סגלגלה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1827%20Goethes%20Werke%2001%20217.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1827_Goethes_Werke_01_217.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Wolfgang Goethe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1827",
+   "width": 1375,
+   "height": 2010,
+   "caption": "העמוד הראשון של הבלדה שוליית הקוסם בכתבי גתה, 1827"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Peri%20%28Dukas%29%20by%20L.%20Bakst%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Peri_(Dukas)_by_L._Bakst_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911",
+   "width": 776,
+   "height": 1147,
+   "caption": "תלבושת לדמות הפרי בבלט של דיקא, רישום של לאון בקסט, 1911"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bakst%20La%20P%C3%A9ri%20costume%20of%20Iskender.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bakst_La_P%C3%A9ri_costume_of_Iskender.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léon Bakst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1922",
+   "width": 2451,
+   "height": 3322,
+   "caption": "תלבושת לדמות איסקנדר בבלט לה פרי, לאון בקסט, 1922"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dukas%20-%20Fanfare%20pour%20pr%C3%A9c%C3%A9der%20La%20P%C3%A9ri%20mes.1-4.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dukas_-_Fanfare_pour_pr%C3%A9c%C3%A9der_La_P%C3%A9ri_mes.1-4.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Flopinot2012",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-04-08",
+   "width": 2073,
+   "height": 474,
+   "caption": "תווי הפתיחה של הפנפרה לבלט לה פרי מאת דיקא"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lezing%20Franse%20compoist%20Olivier%20Messiaen%20in%20Koninklijk%20Conservatorium%20in%20Den%20Haa%2C%20Bestanddeelnr%20933-8262.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lezing_Franse_compoist_Olivier_Messiaen_in_Koninklijk_Conservatorium_in_Den_Haa,_Bestanddeelnr_933-8262.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1986-11-27",
+   "width": 2427,
+   "height": 3640,
+   "caption": "המלחין אוליבייה מסיאן בהרצאה בהאג, 27 בנובמבר 1986"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Paul%20Dukas%2C%2084%20rue%20du%20Ranelagh%2C%20Paris%2016e.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Paul_Dukas,_84_rue_du_Ranelagh,_Paris_16e.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thank you to indicate this credit line next to the image in case of reuse: Credit: Polymagou - CC BY-SA I'd appreciate if you could send a message on my user ta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-05-09",
+   "width": 3660,
+   "height": 2790,
+   "caption": "לוח זיכרון על הבית שבו גר ומת פול דיקא בפריז"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20Paul%20Dukas.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_Paul_Dukas.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Didier Descouens",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-03-04",
+   "width": 2592,
+   "height": 1944,
+   "caption": "מקום כד האפר של פול דיקא בבית הקברות פר לשז בפריז"
   }
  ],
  "check": {

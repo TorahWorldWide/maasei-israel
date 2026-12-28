@@ -142,7 +142,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -197,7 +199,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6"
    ]
   },
   {
@@ -252,7 +255,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -320,7 +325,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -377,7 +384,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -460,7 +471,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -532,7 +545,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -713,7 +728,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1594,6 +1611,159 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zertr%C3%BCmmerungsterne.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zertr%C3%BCmmerungsterne.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reculet",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-12-26",
+   "width": 2087,
+   "height": 2811,
+   "caption": "A disintegration star in photographic emulsion, with a diagram of its eight particle tracks"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sketch%20of%20Marietta%20Blau%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sketch_of_Marietta_Blau_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reculet",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-11-07",
+   "width": 676,
+   "height": 960,
+   "caption": "Sketch of the physicist Marietta Blau"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertha-Wambacher.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hertha-Wambacher.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 600,
+   "height": 433,
+   "caption": "Hertha Wambacher at the Radium Institute, about 1925"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20251022%20Hesshuette%20mit%20teleskop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20251022_Hesshuette_mit_teleskop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eva Fessler, University of Innsbruck",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-10-22",
+   "width": 4321,
+   "height": 3073,
+   "caption": "The Victor Franz Hess measuring station on the Hafelekar above Innsbruck, October 2025"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institut%20f%C3%BCr%20Radiumforschung%20Wien%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institut_f%C3%BCr_Radiumforschung_Wien_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Bernd Gross",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-17",
+   "width": 3000,
+   "height": 3276,
+   "caption": "The Institute for Radium Research in Vienna, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GuentherZ%202007-05-05%202878%20Wien06%20Rahlgasse%20Marietta%20Blau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GuentherZ_2007-05-05_2878_Wien06_Rahlgasse_Marietta_Blau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GuentherZ",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-05-05",
+   "width": 600,
+   "height": 461,
+   "caption": "Plaque for Marietta Blau at the school where she graduated, Vienna, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum%20Optical%20Ground%20Station%20Marietta%20Blau%20with%20Victor%20Franz%20Hess%20Observatory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Quantum_Optical_Ground_Station_Marietta_Blau_with_Victor_Franz_Hess_Observatory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Evacreateva Eva Fessler / University of Innsbruck",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-05-04",
+   "width": 5472,
+   "height": 3648,
+   "caption": "The Marietta Blau optical ground station and the Hess observatory, Hafelekar, May 2026"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quantum%20Optical%20Ground%20Station%20Marietta%20Blau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Quantum_Optical_Ground_Station_Marietta_Blau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Evacreateva Eva Fessler / University of Innsbruck",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-05-04",
+   "width": 3648,
+   "height": 5472,
+   "caption": "The open dome of the Marietta Blau optical ground station, May 2026"
   }
  ],
  "check": {

@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -267,7 +269,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -520,7 +524,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m5",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -662,7 +672,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -716,7 +728,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1720,7 +1744,313 @@
    "date": "2015-05-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House056.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House056.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 4320,
+   "height": 2432,
+   "caption": "The entrance to Ticho House in Jerusalem, 2012"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Ticho.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anna_Ticho.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "סטנלי בטקין",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1978",
+   "width": 400,
+   "height": 265,
+   "caption": "Anna Ticho, 1978"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tycho%20House%20Jerusalem%20Avney%20Moreshet%20b78eb672.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tycho_House_Jerusalem_Avney_Moreshet_b78eb672.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shlomo Spitzer (שלמה שפיצר)",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2026-10-16",
+   "width": 4000,
+   "height": 1844,
+   "caption": "Visitors in front of Ticho House in Jerusalem, 2026"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%98%D7%99%D7%9B%D7%95.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%A2%D7%A8_%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%9C%D7%91%D7%99%D7%AA_%D7%98%D7%99%D7%9B%D7%95.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi elispur",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-11",
+   "width": 6016,
+   "height": 4000,
+   "caption": "The entrance gate of Ticho House, 2013"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%91%D7%99%D7%9C%20%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C%20%D7%90%D7%9C%20%D7%91%D7%99%D7%AA%20%D7%98%D7%99%D7%9B%D7%95%20%D7%94%D7%A0%D7%9E%D7%A6%D7%90%20%D7%90%D7%97%D7%A8%D7%99%20%D7%A9%D7%A2%D7%A8%20%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%91%D7%99%D7%9C_%D7%94%D7%9E%D7%95%D7%91%D7%99%D7%9C_%D7%90%D7%9C_%D7%91%D7%99%D7%AA_%D7%98%D7%99%D7%9B%D7%95_%D7%94%D7%A0%D7%9E%D7%A6%D7%90_%D7%90%D7%97%D7%A8%D7%99_%D7%A9%D7%A2%D7%A8_%D7%94%D7%9B%D7%A0%D7%99%D7%A1%D7%94.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi elispur",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-11",
+   "width": 6016,
+   "height": 4000,
+   "caption": "The path leading to Ticho House, 2013"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20ticho%20house%2004.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_ticho_house_04.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-08",
+   "width": 4320,
+   "height": 2432,
+   "caption": "A display room in Ticho House, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20ticho%20house%2003.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_ticho_house_03.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-08",
+   "width": 4320,
+   "height": 2379,
+   "caption": "Hanukkah lamps, books and objects in a display case at Ticho House, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House029.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House029.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 3948,
+   "height": 2421,
+   "caption": "A Hanukkah lamp with two lions at Ticho House, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tich%20hanukiah%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tich_hanukiah_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bachrach44",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007",
+   "width": 1920,
+   "height": 2560,
+   "caption": "A Hanukkah lamp at Ticho House, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Menora%2C%20Italy%2017-18%20Ce.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Menora,_Italy_17-18_Ce.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "יעל י",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012",
+   "width": 2990,
+   "height": 1332,
+   "caption": "A lamp from Italy, 17th or 18th century, on display at Ticho House, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House039.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House039.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 4320,
+   "height": 2432,
+   "caption": "Pictures and a grand piano in the gallery of Ticho House, 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House041.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House041.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 4236,
+   "height": 2358,
+   "caption": "The gallery rooms of Ticho House, 2012"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20ticho%20house%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_ticho_house_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-08",
+   "width": 4241,
+   "height": 2322,
+   "caption": "Pictures hanging in a room at Ticho House, 2015"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House060.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House060.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 4320,
+   "height": 2432,
+   "caption": "A stone path in the garden of Ticho House, 2012"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ticho%20House058.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ticho_House058.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Talmoryair",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-10-02",
+   "width": 4320,
+   "height": 2432,
+   "caption": "Trees and a walkway in the garden of Ticho House, 2012"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tycho%20House%20Jerusalem%20Avney%20Moreshet%20fc83819c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tycho_House_Jerusalem_Avney_Moreshet_fc83819c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shlomo Spitzer (שלמה שפיצר)",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2026-10-16",
+   "width": 4000,
+   "height": 1844,
+   "caption": "A blue information sign by an entrance to Ticho House, 2026"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

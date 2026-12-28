@@ -149,7 +149,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -198,7 +202,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -294,7 +300,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s5",
@@ -419,7 +430,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -524,7 +536,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -590,7 +604,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m14",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s10",
@@ -711,7 +730,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1508,6 +1530,297 @@
    ],
    "spoken": "da",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pauline%20Jacobson%20and%20Heinrich%20Hirschsprung%20-%201864.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pauline_Jacobson_and_Heinrich_Hirschsprung_-_1864.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1864",
+   "width": 2464,
+   "height": 3197,
+   "caption": "Pauline Jacobson and Heinrich Hirschsprung in their wedding photo, Copenhagen, 1864"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peder%20Severin%20Kr%C3%B8yer%20-%20The%20Hirschsprung%20family%20portrait.%20From%20the%20left%20Ivar%2C%20Aage%2C%20Heinrich%2C%20Oscar%2C%20Robert%2C%20Pauline%20and%20Ell...%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Kr%C3%B8yer_-_The_Hirschsprung_family_portrait._From_the_left_Ivar,_Aage,_Heinrich,_Oscar,_Robert,_Pauline_and_Ell..._-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peder Severin Krøyer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1881",
+   "width": 2422,
+   "height": 1971,
+   "caption": "The Hirschsprung family, painted by Peder Severin Krøyer, 1881"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Hirschsprung%20by%20Peder%20Severin%20Kr%C3%B8yer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_Hirschsprung_by_Peder_Severin_Kr%C3%B8yer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peder Severin Krøyer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1898",
+   "width": 4453,
+   "height": 4890,
+   "caption": "Heinrich Hirschsprung, painted by Peder Severin Krøyer, 1898"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Den%20Hirschsprungske%20Samling%20-%20DSC07321.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_-_DSC07321.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-07",
+   "width": 4320,
+   "height": 3240,
+   "caption": "The entrance of the Hirschsprung Collection in Copenhagen, 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschsprungske%20Samling.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hirschsprungske_Samling.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mahlum",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2007-10-13",
+   "width": 1800,
+   "height": 520,
+   "caption": "Front of the Hirschsprung Collection, Copenhagen, by architect Hermann Storck, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Hirschsprung.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_Hirschsprung.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J. Petersen & Søn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 2765,
+   "height": 3874,
+   "caption": "Heinrich Hirschsprung, tobacco manufacturer, philanthropist and art collector"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinrich%20Hirschsprung%20with%20artist%20friends.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heinrich_Hirschsprung_with_artist_friends.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Curman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1888",
+   "width": 350,
+   "height": 264,
+   "caption": "A gathering at Heinrich Hirschsprung's summer residence in Skodsborg, 1888"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kr%C3%B8yer%20Family%20and%20Hirschsprung%20Family%20at%20Skagen%20-%201893.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kr%C3%B8yer_Family_and_Hirschsprung_Family_at_Skagen_-_1893.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1893",
+   "width": 3501,
+   "height": 2164,
+   "caption": "The Hirschsprungs visiting Marie and Peder Severin Krøyer in Skagen, July 1893"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschsprung%20summerhouse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hirschsprung_summerhouse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Curman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1888",
+   "width": 823,
+   "height": 1024,
+   "caption": "The garden pavilion at Heinrich Hirschsprung's summer residence, Skodsborg, 1888"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschsprung%20Tobacco%20Factory%20-%20Copenhagen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hirschsprung_Tobacco_Factory_-_Copenhagen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1889",
+   "width": 2280,
+   "height": 1508,
+   "caption": "The Hirschsprung tobacco factory in Copenhagen, built in 1866"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.M.%20Hirschsprung%20%26%20S%C3%B8nner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A.M._Hirschsprung_%26_S%C3%B8nner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1850",
+   "width": 448,
+   "height": 231,
+   "caption": "The A.M. Hirschsprung & Sønner tobacco shop front, a 19th century illustration"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrea%20Hirschsprung%20n%C3%A9e%20Hertz.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Petrea_Hirschsprung_n%C3%A9e_Hertz.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Christian Jensen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1876",
+   "width": 668,
+   "height": 823,
+   "caption": "Petrea Hirschsprung, née Hertz, painted by Hans Christian Jensen, 1876"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschsprungske%20Samling%20SO.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hirschsprungske_Samling_SO.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mahlum",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2007-10-13",
+   "width": 1345,
+   "height": 445,
+   "caption": "The Hirschsprung Collection, the side facing Østre Anlæg park, 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Den%20Hirschsprungske%20Samling%20-%20DSC07325.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_-_DSC07325.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-07",
+   "width": 4320,
+   "height": 3240,
+   "caption": "The relief in the gable of the Hirschsprung Collection building, 2012"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Den%20Hirschsprungske%20Samling%20-%20DSC07319.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_-_DSC07319.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-07",
+   "width": 4320,
+   "height": 3240,
+   "caption": "The Hirschsprung Collection building and its arched window, 2012"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Den%20Hirschsprungske%20Samling%20in%20%C3%98stre%20Anl%C3%A6g%2C%2010.08.2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_in_%C3%98stre_Anl%C3%A6g,_10.08.2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Liberaler Humanist",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016-08-10",
+   "width": 5031,
+   "height": 3354,
+   "caption": "The Hirschsprung Collection among the trees of Østre Anlæg park, 2016"
   }
  ],
  "check": {

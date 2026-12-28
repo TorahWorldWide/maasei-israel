@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -342,7 +344,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -444,7 +448,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -505,7 +511,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -568,7 +576,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -628,7 +638,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -704,7 +716,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1626,7 +1643,174 @@
    "date": "2019-08-23"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Traube.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Traube.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 882,
+   "height": 1212,
+   "caption": "הרופא לודוויג טראובה"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Traube.%20Lithograph%20by%20G.%20Engelbach.%20Wellcome%20V0005887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Traube._Lithograph_by_G._Engelbach._Wellcome_V0005887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/image/V0005887.html Wellcome Collection gallery (2018-03-31): https://wellcomecollection.org/works/ut7sw7kj CC-BY-4.0",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "width": 2350,
+   "height": 2944,
+   "caption": "לודוויג טראובה בתחריט אבן של ג' אנגלבך, ומתחתיו חתימתו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20August%20Wunderlich%20-%20Foto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_August_Wunderlich_-_Foto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wilhelm Höffert (1832–1901)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1877",
+   "width": 2096,
+   "height": 2720,
+   "caption": "קרל אוגוסט וונדרליך, צילום של וילהלם הפרט, לפני 1877"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%BCdischer%20Friedhof%20Sch%C3%B6nhauser%20Allee%20Berlin%20Nov.2016%20-%2013.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Sch%C3%B6nhauser_Allee_Berlin_Nov.2016_-_13.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Z thomas",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 3120,
+   "height": 4160,
+   "caption": "קברם של לודוויג וקורה טראובה בבית הקברות היהודי בברלין, 2016"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schoenlein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schoenlein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1850",
+   "width": 399,
+   "height": 508,
+   "caption": "יוהאן לוקאס שנליין, בערך 1850"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChariteBerlinLageplan1900%20crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChariteBerlinLageplan1900_crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1900",
+   "width": 3225,
+   "height": 1449,
+   "caption": "מפת הבניינים של בית החולים שריטה בברלין, 1900"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allgemeine%20Poliklinik%20%E2%80%93%20Traube%2C%20Vienna%2C%202019.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Allgemeine_Poliklinik_%E2%80%93_Traube,_Vienna,_2019.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eva Maria Mandl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-03",
+   "width": 3200,
+   "height": 2400,
+   "caption": "לוח לזכר לודוויג טראובה בחזית הפוליקליניקה הכללית בווינה, 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alter%20j%C3%BCdischer%20Friedhof%20Sch%C3%B6nhauser%20Allee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alter_j%C3%BCdischer_Friedhof_Sch%C3%B6nhauser_Allee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Renya66",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-20",
+   "width": 3203,
+   "height": 3000,
+   "caption": "בית הקברות היהודי הישן ברחוב שנהאוזר אלה בברלין, 2014"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Charite%20Hospital.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016_Charite_Hospital.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "INTERRAILS",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016",
+   "width": 930,
+   "height": 532,
+   "caption": "בית החולים שריטה בברלין אחרי השיפוץ, 2016"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

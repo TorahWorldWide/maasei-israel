@@ -287,7 +287,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -460,7 +463,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -553,7 +558,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -645,7 +654,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -740,7 +751,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6",
+    "m8",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1827,6 +1845,209 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millie%20Dresselhaus%20%288050499922%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Millie_Dresselhaus_(8050499922).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s9"
+   ],
+   "date": "2012-09-28",
+   "width": 801,
+   "height": 533,
+   "caption": "מילי דרסלהאוס נואמת, 28 בספטמבר 2012"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Types%20of%20Carbon%20Nanotubes.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Types_of_Carbon_Nanotubes.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "User Mstroeck on en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1984,
+   "height": 1840,
+   "caption": "תרשים של סוגי ננו צינוריות פחמן: זיגזג, כורסה וכיראלית"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barack%20Obama%20greets%20Burton%20Richter%20and%20Mildred%20Dresselhaus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barack_Obama_greets_Burton_Richter_and_Mildred_Dresselhaus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Official White House Photo by Pete Souza",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s9"
+   ],
+   "date": "2012-05-07",
+   "width": 4096,
+   "height": 2731,
+   "caption": "הנשיא אובמה עם מילדרד דרסלהאוס, בעלה ג'ין ואחרים, 7 במאי 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millie%20Dresselhaus%20%288050499770%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Millie_Dresselhaus_(8050499770).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2012-09-28",
+   "width": 533,
+   "height": 801,
+   "caption": "מילי דרסלהאוס, מקבלת פרס על מפעל חיים, 28 בספטמבר 2012"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CNX%20Chem%2018%2004%20Nanotube.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CNX_Chem_18_04_Nanotube.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "OpenStax",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2016-05-18",
+   "width": 1200,
+   "height": 640,
+   "caption": "איור מספר כימיה: יריעת פחמן וננו צינורית פחמן"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Millie%20Dresselhaus%20%288050499874%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Millie_Dresselhaus_(8050499874).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ENERGY.GOV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2012-09-28",
+   "width": 801,
+   "height": 533,
+   "caption": "מילי דרסלהאוס צוחקת, 28 בספטמבר 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fullerene%20c540.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fullerene_c540.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "by Brian0918",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2005",
+   "width": 665,
+   "height": 725,
+   "caption": "איור של פולרן, מולקולה של 540 אטומי פחמן"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buckycolumn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buckycolumn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raywhitby ( talk ) ( Uploads )",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-08-11",
+   "width": 2272,
+   "height": 1704,
+   "caption": "עמוד עשוי ננו צינוריות פחמן שנדחק מתוך מזרק, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Medal%20of%20Science.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Medal_of_Science.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Science Foundation",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2014-06-09",
+   "width": 626,
+   "height": 594,
+   "caption": "מדליית המדע הלאומית של ארצות הברית"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IEEE%20Medal%20of%20Honor.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IEEE_Medal_of_Honor.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tiginbeg",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-03",
+   "width": 1874,
+   "height": 1920,
+   "caption": "מדליית הכבוד של ארגון מהנדסי החשמל והאלקטרוניקה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/130715-M-EV637-081%20%289294499637%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:130715-M-EV637-081_(9294499637).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aaron Hostutler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2013",
+   "width": 4928,
+   "height": 3280,
+   "caption": "הכניסה למעבדת לינקולן של המכון הטכנולוגי של מסצ'וסטס, 2013"
   }
  ],
  "check": {

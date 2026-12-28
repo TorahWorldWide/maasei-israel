@@ -154,7 +154,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -213,7 +215,12 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -281,7 +288,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -363,7 +372,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -492,7 +504,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -528,7 +542,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -576,7 +592,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -647,7 +666,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -695,7 +717,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1821,6 +1845,201 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rom%2C%20das%20Krankenhaus%20Fatebenefratelli.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rom,_das_Krankenhaus_Fatebenefratelli.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dguendel",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015-01-28",
+   "width": 2551,
+   "height": 1701,
+   "caption": "בית החולים פאטבנפרטלי ברומא, 2015"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni-Borromeo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giovanni-Borromeo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Template:Fabio-Staffetta",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 384,
+   "height": 504,
+   "caption": "הרופא האיטלקי ג'ובאני בורומאו, חסיד אומות העולם"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isola%20Tiberina%2C%20Roma%20%284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isola_Tiberina,_Roma_(4).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "European Commission",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2021-04-04",
+   "width": 5464,
+   "height": 3640,
+   "caption": "האי טיברינה ברומא בצילום מרחפן, 4 באפריל 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Chiesa%20di%20San%20Giovanni%20Calibita%20-%20Fatebenefratelli%20%28Rome%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016_Chiesa_di_San_Giovanni_Calibita_-_Fatebenefratelli_(Rome).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jordiferrer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-05",
+   "width": 2592,
+   "height": 1944,
+   "caption": "כנסיית סן ג'ובאני קליביטה, פאטבנפרטלי, רומא, 2016"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20101I-568-1537-02A%2C%20Italien%2C%20Rom%2C%20Fallschirmj%C3%A4ger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-568-1537-02A,_Italien,_Rom,_Fallschirmj%C3%A4ger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benschel",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1943",
+   "width": 800,
+   "height": 536,
+   "caption": "צנחנים גרמנים ברומא, ספטמבר 1943"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10582%20-%20Rome%20-%20Isola%20Tiberina%20%283506227507%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10582_-_Rome_-_Isola_Tiberina_(3506227507).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-05-06",
+   "width": 800,
+   "height": 600,
+   "caption": "נהר הטיבר לצד האי טיברינה ברומא, 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10579%20-%20Rome%20-%20Isola%20Tiberina%20%283506227167%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10579_-_Rome_-_Isola_Tiberina_(3506227167).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-05-06",
+   "width": 800,
+   "height": 600,
+   "caption": "בנייני האי טיברינה ברומא, 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ponte%20Cestio%20and%20Basilica%20di%20San%20Bartolomeo%20all%27Isola.%20Roma%2C%20Italy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ponte_Cestio_and_Basilica_di_San_Bartolomeo_all%27Isola._Roma,_Italy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ввласенко",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-04-24",
+   "width": 4288,
+   "height": 2668,
+   "caption": "גשר צ'סטיו ובזיליקת סן ברתולומאו באי טיברינה, רומא, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10573%20-%20Rome%20-%20Isola%20Tiberina%20%283506225997%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10573_-_Rome_-_Isola_Tiberina_(3506225997).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "xiquinhosilva",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-05-06",
+   "width": 800,
+   "height": 600,
+   "caption": "קצה האי טיברינה וגשר מעל הטיבר, רומא, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20isola%20tiberina%20and%20weir.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2016_isola_tiberina_and_weir.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jordiferrer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-05",
+   "width": 2592,
+   "height": 1944,
+   "caption": "האי טיברינה ומפל המים שלידו, רומא, 2016"
   }
  ],
  "check": {

@@ -205,7 +205,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5",
+    "m10",
+    "m19"
    ]
   },
   {
@@ -256,7 +259,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m13",
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -314,7 +324,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m14",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -376,7 +391,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m12",
+    "m15"
+   ]
   },
   {
    "id": "s6",
@@ -513,7 +532,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -721,7 +742,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1635,6 +1659,338 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Serge%20Koussevitzky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Serge_Koussevitzky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service photo (John Garo)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 2529,
+   "height": 3666,
+   "caption": "דיוקן של המנצח סרג' קוסביצקי"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konssevitzky%20LCCN2014718820.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Konssevitzky_LCCN2014718820.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 3268,
+   "height": 4727,
+   "caption": "סרג' קוסביצקי על סיפון אונייה"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Koussewitsky%20LCCN2014716509.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Koussewitsky_LCCN2014716509.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 3753,
+   "height": 5141,
+   "caption": "סרג' קוסביצקי עם קונטרבס"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Sterl%20Kussewitzky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Sterl_Kussewitzky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Sterl",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 2585,
+   "height": 1905,
+   "caption": "קוסביצקי מנצח על תזמורת, ציור של רוברט שטרל, 1910"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20hauptkatalog%200169428%20Konzert-Studie%20mit%20dem%20Dirigenten%20Sergei%20Alexandrowitsch%20Kussewitzky.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0169428_Konzert-Studie_mit_dem_Dirigenten_Sergei_Alexandrowitsch_Kussewitzky.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Sterl / Manfred Thonig",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1912-04-28",
+   "width": 1600,
+   "height": 1209,
+   "caption": "קוסביצקי מנצח, מחקר בצבעי שמן של רוברט שטרל, אפריל 1912"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20hauptkatalog%200169431%20Konzert-Studie%20II%20%28Der%20Dirigent%20Sergei%20Alexandrowitsch%20Kussewitzky%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0169431_Konzert-Studie_II_(Der_Dirigent_Sergei_Alexandrowitsch_Kussewitzky).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Sterl",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912-05-23",
+   "width": 1600,
+   "height": 1285,
+   "caption": "קוסביצקי מנצח בניז'ני נובגורוד, רישום בגיר של רוברט שטרל, 23 במאי 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20hauptkatalog%200169430%20Konzert-Studie%20I%20%28Der%20Dirigent%20Sergei%20Alexandrowitsch%20Kussewitzky%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_hauptkatalog_0169430_Konzert-Studie_I_(Der_Dirigent_Sergei_Alexandrowitsch_Kussewitzky).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Sterl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1912-05-21",
+   "width": 1600,
+   "height": 1098,
+   "caption": "קוסביצקי מנצח בסימבירסק, רישום בגיר של רוברט שטרל, 21 במאי 1912"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Serge%20Koussevitzky%20by%20Adolf%20Isaevich%20Gornstein%20-%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Serge_Koussevitzky_by_Adolf_Isaevich_Gornstein_-_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Адольф Исаевич (Абрам Исаакович) Горнштейн (1872—1926)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 623,
+   "height": 800,
+   "caption": "סרג' קוסביצקי בצילום משנת 1909"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kousewitzky.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kousewitzky.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 350,
+   "height": 466,
+   "caption": "סרג' קוסביצקי, שנות העשרים"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georg%20Schn%C3%A9evoigt%20and%20Serge%20Koussevitzky%201935%20%284543A%3B%20JOKAHBL3B%20F15-1%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georg_Schn%C3%A9evoigt_and_Serge_Koussevitzky_1935_(4543A;_JOKAHBL3B_F15-1).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hugo Sundström",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1935",
+   "width": 6571,
+   "height": 4660,
+   "caption": "סרג' קוסביצקי והמנצח גאורג שנפויגט בהלסינקי, 9 בספטמבר 1935"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Metzl%2C%20Tatiana%20%26%20Alexandr%20Scriabine%2C%20Nikisch%2C%20Shalapine%2C%20Kusevitsky%2C%20Berlin%2014mar1910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Metzl,_Tatiana_%26_Alexandr_Scriabine,_Nikisch,_Shalapine,_Kusevitsky,_Berlin_14mar1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910-03-14",
+   "width": 800,
+   "height": 567,
+   "caption": "מפגש בברלין, 1910, בין הנוכחים סקריאבין, שאליאפין וסרג' ונטליה קוסביצקי"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/25%201926June%20large%20edited.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:25_1926June_large_edited.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1926",
+   "width": 929,
+   "height": 1200,
+   "caption": "כרזה לקונצרט של קוסביצקי באופרה של פריז, 3 ביוני 1926"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seiji%20Ozawa%20Hall%20%28exterior%29%2C%20Tanglewood%2C%20Lenox%2C%20Massachusetts.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seiji_Ozawa_Hall_(exterior),_Tanglewood,_Lenox,_Massachusetts.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-07-29",
+   "width": 2560,
+   "height": 1920,
+   "caption": "אולם סייג'י אוזאווה בטנגלווד, לנוקס, מסצ'וסטס, 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Symphony%20hall%20boston.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Symphony_hall_boston.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "mooogmonster",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-02-05",
+   "width": 1024,
+   "height": 768,
+   "caption": "אולם הסימפוניה של בוסטון, 2006"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard%20Bernstein%20by%20Jack%20Mitchell%20%28high%20quality%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack Mitchell",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1977-12-01",
+   "width": 2544,
+   "height": 3200,
+   "caption": "לאונרד ברנשטיין, 1977"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aaron%20Copland%20in%201962.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aaron_Copland_in_1962.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CBS Television",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1962-09-07",
+   "width": 723,
+   "height": 953,
+   "caption": "המלחין אהרון קופלנד, 1962"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kusewicki-Karr-tablica.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kusewicki-Karr-tablica.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bonio",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-09-23",
+   "width": 3264,
+   "height": 2448,
+   "caption": "לוח זיכרון בוורוצלב לקונצרטים של קוסביצקי וגארי קאר"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N.%20Koussevitzky%20by%20V.%20Serov%20%281910%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:N._Koussevitzky_by_V._Serov_(1910).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "В. Серов",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910",
+   "width": 1531,
+   "height": 1780,
+   "caption": "נטליה קוסביצקי, ציור של ולנטין סרוב, 1910"
   }
  ],
  "check": {

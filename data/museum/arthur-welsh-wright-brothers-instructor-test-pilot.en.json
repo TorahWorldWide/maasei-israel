@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -316,7 +318,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -370,7 +374,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -520,7 +526,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -574,7 +582,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -1723,7 +1733,79 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20William%20Beatty%20and%20Arthur%20L.%20Welsh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_William_Beatty_and_Arthur_L._Welsh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1912",
+   "width": 981,
+   "height": 706,
+   "caption": "Al Welsh (left) and G.W. Beatty seated in an airplane, around 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A.L.%20Welch%20in%20right%20biplane%20LCCN2014688264.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A.L._Welch_in_right_biplane_LCCN2014688264.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 5885,
+   "height": 4272,
+   "caption": "Arthur L. Welsh at the controls of a Wright biplane"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wright%20Model%20C%20quarter%20view%20%2810480%20A.S.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wright_Model_C_quarter_view_(10480_A.S.).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 873,
+   "height": 576,
+   "caption": "A Wright Model C airplane on the ground"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arkansas%20City%20Daily%20Traveler%20on%20December%2023%2C%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arkansas_City_Daily_Traveler_on_December_23,_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1912-12-23",
+   "width": 547,
+   "height": 2096,
+   "caption": "List of aviators killed in 1912, Al Welsh among them, Arkansas City newspaper, Dec. 23, 1912"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -175,7 +175,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -219,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -291,7 +295,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -494,7 +500,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -579,7 +587,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -625,7 +635,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -686,7 +699,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +745,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m9"
    ]
   }
  ],
@@ -1732,6 +1750,207 @@
    ],
    "spoken": "ru",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Rubinstein%20-%20Pianiste%20-%20btv1b10219333b.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nicolas_Rubinstein_-_Pianiste_-_btv1b10219333b.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luckhardt, Fritz (18..-19..? ; photographe). Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1872",
+   "width": 1168,
+   "height": 1895,
+   "caption": "הפסנתרן ניקולאי רובינשטיין, 1872"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas%20Rubinstein%20-%20Pianiste%20-%20btv1b10219334s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nicolas_Rubinstein_-_Pianiste_-_btv1b10219334s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bibliothèque nationale de France",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1872",
+   "width": 1157,
+   "height": 1635,
+   "caption": "ניקולאי רובינשטיין יושב ליד הפסנתר, 1872"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rubinstein%20N%20%26%20A%20Postcard-1910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rubinstein_N_%26_A_Postcard-1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown Photograf",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 652,
+   "height": 834,
+   "caption": "ניקולאי ואנטון רובינשטיין בגלויה מראשית המאה העשרים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gribkov-Rubinstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gribkov-Rubinstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergei Gribkov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1870",
+   "width": 966,
+   "height": 1200,
+   "caption": "ציור דיוקן של ניקולאי רובינשטיין מאת סרגיי גריבקוב, שנות ה-70 של המאה ה-19"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolai%20Rubinstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nikolai_Rubinstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1866",
+   "width": 409,
+   "height": 500,
+   "caption": "תצלום דיוקן של ניקולאי רובינשטיין במסגרת אליפטית"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Goldenweiser%20with%20students%20of%20Moscow%20Conservatory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Goldenweiser_with_students_of_Moscow_Conservatory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Главархив Москвы",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1912",
+   "width": 1600,
+   "height": 1148,
+   "caption": "הפסנתרן אלכסנדר גולדנווייזר עם סטודנטים של הקונסרבטוריון של מוסקבה, 1912"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/0363%2025th%20of%20July%202016%20in%20Moscow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:0363_25th_of_July_2016_in_Moscow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rakoon",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-07-25",
+   "width": 4948,
+   "height": 3280,
+   "caption": "מתחם הקונסרבטוריון של מוסקבה בלילה, יולי 2016"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cz%C5%82onkowie%20honorowi%20W.T.M.%20-%20J%C3%B3zef%20Brzowski%3B%20Oskar%20Kolberg%3B%20J%C3%B3zefina%20z%20Reszk%C3%B3w%20Kronenbergowa%3B%20Antoni%20Rubinstein%3B%20Miko%C5%82aj%20Rubinstein%20%2861287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cz%C5%82onkowie_honorowi_W.T.M._-_J%C3%B3zef_Brzowski;_Oskar_Kolberg;_J%C3%B3zefina_z_Reszk%C3%B3w_Kronenbergowa;_Antoni_Rubinstein;_Miko%C5%82aj_Rubinstein_(61287).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://mbc.cyfrowemazowsze.pl/dlibra/docmetadata?id=61287 Tygodnik Illustrowany. 1896 nr 12 s. 221",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1896",
+   "width": 1741,
+   "height": 1903,
+   "caption": "עמוד משנת 1896 עם דיוקנאות חברי כבוד, בהם ניקולאי ואנטון רובינשטיין"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RubinsteinNG%20deathbed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RubinsteinNG_deathbed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://goskatalog.ru/portal/#/collections?id=47583643",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1881",
+   "width": 800,
+   "height": 545,
+   "caption": "ניקולאי רובינשטיין על ערש דווי, 1881"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ngrubinstein%20grave.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ngrubinstein_grave.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alton",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2112,
+   "height": 2816,
+   "caption": "המצבה של ניקולאי רובינשטיין בבית הקברות נובודוויצ'י במוסקבה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/History%20of%20music%20by%20mos.ru%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:History_of_music_by_mos.ru_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Главархив Москвы",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1979",
+   "width": 1739,
+   "height": 2493,
+   "caption": "המצבות של סרגיי טנייב ושל ניקולאי רובינשטיין בנובודוויצ'י, מוסקבה, 1979"
   }
  ],
  "check": {

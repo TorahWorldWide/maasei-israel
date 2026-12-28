@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -141,7 +143,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -283,7 +287,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -421,7 +430,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -489,7 +501,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -583,7 +597,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -638,7 +656,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -707,7 +728,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1596,7 +1619,232 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epaulette%2010c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Epaulette_10c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Baugniet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2006",
+   "width": 457,
+   "height": 525,
+   "caption": "הבול הראשון של 10 סנטים בבלגיה, 1849"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epaulette%2020c.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Epaulette_20c.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Baugniet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2006",
+   "width": 457,
+   "height": 529,
+   "caption": "בול 20 סנטים כחול, המכונה אפולט"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob%20Wiener.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacob_Wiener.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s9"
+   ],
+   "date": "1899",
+   "width": 240,
+   "height": 324,
+   "caption": "החרט ויוצר המדליות הבלגי יעקב וינר (1815 עד 1899)"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glockengasse%20Synagogue%20medal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Glockengasse_Synagogue_medal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques Wiener",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1861",
+   "width": 1013,
+   "height": 1024,
+   "caption": "מדליית ארד לחנוכת בית הכנסת בגלוקנגאסה, 1861, צד קדמי"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Glockengasse%20Synagogue%20medal%2C%20reverse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Glockengasse_Synagogue_medal,_reverse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques Wiener",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1861",
+   "width": 1021,
+   "height": 1024,
+   "caption": "הצד האחורי של מדליית בית הכנסת בגלוקנגאסה, 1861"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erection%20of%20the%20Church%20of%20Laeken%2C%201854%20%28Church%20of%20St.%20Mary%2C%20Notre%20Dame%29%2C%20in%20Memory%20of%20Queen%20Louise%20d%27Orleans%20MET%2064585.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erection_of_the_Church_of_Laeken,_1854_(Church_of_St._Mary,_Notre_Dame),_in_Memory_of_Queen_Louise_d%27Orleans_MET_64585.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacob Wiener / Léopold Wiener",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1854",
+   "width": 1992,
+   "height": 1992,
+   "caption": "מדליה להקמת הכנסייה בלאקן, לזכר המלכה לואיז, 1854"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erection%20of%20the%20Church%20of%20Laeken%2C%201854%20%28Church%20of%20St.%20Mary%2C%20Notre%20Dame%29%2C%20in%20Memory%20of%20Queen%20Louise%20d%27Orleans%20MET%2064584.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erection_of_the_Church_of_Laeken,_1854_(Church_of_St._Mary,_Notre_Dame),_in_Memory_of_Queen_Louise_d%27Orleans_MET_64584.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léopold Wiener / Jacob Wiener",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1854",
+   "width": 1992,
+   "height": 1992,
+   "caption": "דיוקן אישה על מדליית הכנסייה בלאקן, לזכר המלכה לואיז, 1854"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwijding%20Isra%C3%ABlisch%20mannen-%20en%20vrouwenhuis%20Den%20Haag%2C%201841%20%28a%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inwijding_Isra%C3%ABlisch_mannen-_en_vrouwenhuis_Den_Haag,_1841_(a).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacob Wiener (médailleur) (1815-1899)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1841",
+   "width": 953,
+   "height": 955,
+   "caption": "מדליה של וינר לחנוכת בית יהודי לגברים ולנשים בהאג, 1841"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwijding%20Isra%C3%ABlisch%20mannen-%20en%20vrouwenhuis%20Den%20Haag%2C%201841%20%28b%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inwijding_Isra%C3%ABlisch_mannen-_en_vrouwenhuis_Den_Haag,_1841_(b).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacob Wiener (médailleur) (1815-1899)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1841",
+   "width": 953,
+   "height": 955,
+   "caption": "כתובת הוקרה למ״י ון חיך במדליה של וינר, האג, 1841"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lettre%20Belgique%201849.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lettre_Belgique_1849.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vddbert",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1854-07-31",
+   "width": 2638,
+   "height": 1685,
+   "caption": "מכתב בלגי עם בול, מאנטוורפן, 31 ביולי 1854"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erepenning%20van%20de%20Antwerpse%20kruisboogmaatschappij%20Willem%20Tell%20%28Guillaume%20Tell%29%20aan%20de%20exposerende%20kunstenaars%20van%20het%20driejaarlijks%20Salon.%201846%20barcode%20800000090041%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erepenning_van_de_Antwerpse_kruisboogmaatschappij_Willem_Tell_(Guillaume_Tell)_aan_de_exposerende_kunstenaars_van_het_driejaarlijks_Salon._1846_barcode_800000090041_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wiener, Jacques, 1815-1899",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1846",
+   "width": 2848,
+   "height": 2848,
+   "caption": "מדליה של וינר לאגודת יורי הקשת וילהלם טל באנטוורפן, 1846"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erepenning%20van%20de%20Antwerpse%20kruisboogmaatschappij%20Willem%20Tell%20%28Guillaume%20Tell%29%20aan%20de%20exposerende%20kunstenaars%20van%20het%20driejaarlijks%20Salon.%201846%20barcode%20800000090041.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erepenning_van_de_Antwerpse_kruisboogmaatschappij_Willem_Tell_(Guillaume_Tell)_aan_de_exposerende_kunstenaars_van_het_driejaarlijks_Salon._1846_barcode_800000090041.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wiener, Jacques, 1815-1899",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1846",
+   "width": 2848,
+   "height": 2848,
+   "caption": "הצד השני של המדליה משנת 1846, מוקדש לאמנים שהציגו בתערוכה"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

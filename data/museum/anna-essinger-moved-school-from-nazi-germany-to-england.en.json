@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -194,7 +196,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m4",
+    "m7"
    ]
   },
   {
@@ -514,7 +518,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -721,7 +727,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1678,6 +1687,120 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bunce%20Court%20-%20geograph.org.uk%20-%20213855.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bunce_Court_-_geograph.org.uk_-_213855.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Penny Mayes",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-08-01",
+   "width": 385,
+   "height": 267,
+   "caption": "Bunce Court, 17th century house, home of Anna Essinger's school from 1933, seen in 2006"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herrlingen%20-%20Landschulheim%20%282007%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Herrlingen_-_Landschulheim_(2007).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SchorSch",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "2007",
+   "width": 2352,
+   "height": 1684,
+   "caption": "The former Landschulheim Herrlingen boarding school, now an apartment building, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulm%20Essinger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ulm_Essinger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cholo Aleman",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-04-30",
+   "width": 2736,
+   "height": 3648,
+   "caption": "Memorial panel to Anna Essinger at her birthplace in Ulm, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20to%20Anna%20Essinger%2C%20Bunce%20Court%20-%20geograph.org.uk%20-%206990842.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_to_Anna_Essinger,_Bunce_Court_-_geograph.org.uk_-_6990842.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "pam fray",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-10-14",
+   "width": 480,
+   "height": 640,
+   "caption": "Plaque to Anna Essinger at Bunce Court, 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Herrlingen.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Herrlingen.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfi.B.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-01-26",
+   "width": 2304,
+   "height": 1728,
+   "caption": "Sign at the former Herrlingen school, founded by Anna Essinger in 1926, seen in 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bushaltestelle%20%22Herrlingen%20Anna-Essinger-Stra%C3%9Fe%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bushaltestelle_%22Herrlingen_Anna-Essinger-Stra%C3%9Fe%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wittighausen",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-10-30",
+   "width": 1267,
+   "height": 2252,
+   "caption": "The Anna-Essinger-Straße bus stop in Herrlingen, 2023"
   }
  ],
  "check": {

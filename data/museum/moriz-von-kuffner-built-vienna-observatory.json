@@ -142,7 +142,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m17",
+    "m18"
+   ]
   },
   {
    "id": "s2",
@@ -293,7 +297,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5",
+    "m15"
    ]
   },
   {
@@ -359,7 +366,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -434,7 +444,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -498,7 +511,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m10",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -592,7 +610,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -738,7 +759,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1730,6 +1753,322 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner%20Observatory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner_Observatory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Raab ( User:Vesta )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-05-12",
+   "width": 862,
+   "height": 768,
+   "caption": "הבניין הראשי של מצפה הכוכבים קופנר בווינה, 2006"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20von%20Kuffner%2C%20portrait1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_von_Kuffner,_portrait1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 426,
+   "height": 503,
+   "caption": "מוריץ פון קופנר, בסביבות 1890"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte%20-%20das%20Heliometer-1133-6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte_-_das_Heliometer-1133-6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-16",
+   "width": 2236,
+   "height": 3497,
+   "caption": "ההליומטר של מצפה קופנר בווינה, שנבנה ב-1893"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner%20Observatory%20Vienna.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner_Observatory_Vienna.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Raab ( User:Vesta )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-08-23",
+   "width": 1024,
+   "height": 730,
+   "caption": "מצפה קופנר בווינה: הבניין הראשי משמאל וכיפת ההליומטר מימין, 2008"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte%20-%20Der%20Meridiankreis-1123-6.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte_-_Der_Meridiankreis-1123-6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-16",
+   "width": 2227,
+   "height": 1835,
+   "caption": "מעגל המרידיאן, מכשיר מדידה במצפה קופנר בווינה, 2015"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heliometer%20-%20Kuffner%20Observatory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heliometer_-_Kuffner_Observatory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otto Lueger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1904",
+   "width": 630,
+   "height": 1033,
+   "caption": "ההליומטר של מצפה קופנר באיור שפורסם ב-1904"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte%20-%20Plattenmessapparat-1153-7.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte_-_Plattenmessapparat-1153-7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-16",
+   "width": 3615,
+   "height": 3388,
+   "caption": "מכשיר משנת 1893 למדידת מיקומי כוכבים בלוחות צילום, מצפה קופנר"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte%20-%20Der%20Vertikalkreis-1163.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte_-_Der_Vertikalkreis-1163.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-16",
+   "width": 3093,
+   "height": 5071,
+   "caption": "המעגל האנכי, מכשיר משנת 1893 במצפה קופנר בווינה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte%20Wien%20Heliometer%202015%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte_Wien_Heliometer_2015_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Werner ( Tsui )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015-11-16",
+   "width": 5100,
+   "height": 3400,
+   "caption": "קצה העינית של ההליומטר במצפה קופנר, 2015"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erinnerungstafel%20f%C3%BCr%20Moritz%20von%20Kuffner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erinnerungstafel_f%C3%BCr_Moritz_von_Kuffner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-12-27",
+   "width": 2785,
+   "height": 3173,
+   "caption": "לוח הזיכרון למוריץ פון קופנר, 2018"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20schwarzschild.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_schwarzschild.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Not mentioned",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 599,
+   "height": 873,
+   "caption": "הפיזיקאי הגרמני קרל שוורצשילד"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20von%20Kuffner%2C%20portrait2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_von_Kuffner,_portrait2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown artist Unknown artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 356,
+   "height": 478,
+   "caption": "דיוקן של מוריץ פון קופנר"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner%20Observatory%20-%20Helimoeter%20Dome.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner_Observatory_-_Helimoeter_Dome.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Raab ( User:Vesta )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-09-22",
+   "width": 675,
+   "height": 768,
+   "caption": "כיפת ההליומטר במבט מהבניין הראשי של מצפה קופנר, 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner-Sternwarte-Heliometertrakt%201003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner-Sternwarte-Heliometertrakt_1003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-11-16",
+   "width": 2098,
+   "height": 3111,
+   "caption": "כיפת ההליומטר של מצפה קופנר בלילה, 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuffner%20Observatory%20-%20Two%20Domes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kuffner_Observatory_-_Two_Domes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "H. Raab ( User:Vesta )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-09-22",
+   "width": 1024,
+   "height": 768,
+   "caption": "שתי הכיפות של מצפה קופנר בווינה, 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais%20Kufner%20Ottakringerstra%C3%9Fe%20118-120.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palais_Kufner_Ottakringerstra%C3%9Fe_118-120.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erich Schmid",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 2848,
+   "height": 2136,
+   "caption": "ארמון קופנר ברחוב אוטקרינגר בווינה, 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brauerei%20Ottakring%20Ansicht%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brauerei_Ottakring_Ansicht_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Ledl",
+   "licence": "CC BY-SA 3.0 at",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2015-06-25",
+   "width": 4504,
+   "height": 5494,
+   "caption": "מבשלת הבירה אוטקרינגר בווינה, 2015"
   }
  ],
  "check": {

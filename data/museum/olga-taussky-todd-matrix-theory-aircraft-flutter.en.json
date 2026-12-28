@@ -44,7 +44,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -237,7 +239,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -616,7 +621,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -696,7 +703,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1489,7 +1498,84 @@
    "date": "2007-06-25"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olga%20Taussky-Todd.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olga_Taussky-Todd.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs, Erlangen",
+   "licence": "CC BY-SA 2.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "date": "1932",
+   "width": 310,
+   "height": 400,
+   "caption": "Mathematician Olga Taussky-Todd in Göttingen, 1932"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denkmal%20Olga%20Taussky-Todd.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Denkmal_Olga_Taussky-Todd.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sandra Folie",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-09-22",
+   "width": 3024,
+   "height": 3024,
+   "caption": "Memorial to Olga Taussky-Todd in the Arkadenhof of the University of Vienna"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olga%20Taussky%20Todd%20Ruth%20Moufang.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olga_Taussky_Todd_Ruth_Moufang.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Konrad Jacobs",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "1932",
+   "width": 400,
+   "height": 282,
+   "caption": "Olga Taussky-Todd, left, and mathematician Ruth Moufang, 1932"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caltech%20Entrance.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Caltech_Entrance.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canon.vs.nikon",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-28",
+   "width": 2000,
+   "height": 596,
+   "caption": "The Caltech campus entrance in Pasadena, California, September 2012"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

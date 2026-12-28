@@ -248,7 +248,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -359,7 +362,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -600,7 +604,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -665,7 +671,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -737,7 +745,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1702,6 +1718,230 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Friedan%201960.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_Friedan_1960.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Palumbo , World Telegram staff photographer. Restored by Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1960",
+   "width": 2884,
+   "height": 3695,
+   "caption": "The American feminist and writer Betty Friedan, 1960"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Billington%3B%20Betty%20Naomi%20Goldstein%20Friedan%20%281921-2006%29%3B%20Barbara%20Ireton%20%281932-1998%29%3B%20and%20Marguerite%20Rawalt%20%281895-1989%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Billington;_Betty_Naomi_Goldstein_Friedan_(1921-2006);_Barbara_Ireton_(1932-1998);_and_Marguerite_Rawalt_(1895-1989).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution from United States Uploaded by Magnus Manske",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1968",
+   "width": 2000,
+   "height": 1582,
+   "caption": "Betty Friedan (second from left) with Billington, Barbara Ireton, Marguerite Rawalt, 1968"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1970s%20women%27s%20strike%20poster%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1970s_women%27s_strike_poster_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yanker Poster Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1971",
+   "width": 658,
+   "height": 849,
+   "caption": "Poster for the Women's Strike of August 26, with a march and a rally in Bryant Park"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20M.%20Sacks%2C%20Pauli%20Murray%2C%20Dr.%20Mary%20Bunting%3B%20Alma%20Lutz%2C%20and%20Betty%20Friedan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_M._Sacks,_Pauli_Murray,_Dr._Mary_Bunting;_Alma_Lutz,_and_Betty_Friedan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1973",
+   "width": 450,
+   "height": 478,
+   "caption": "Betty Friedan (seated, right) with Pauli Murray (standing, center), Alma Lutz and others"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Naomi%20Goldstein%20Friedan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_Naomi_Goldstein_Friedan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution from United States",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-03-13",
+   "width": 2373,
+   "height": 2941,
+   "caption": "Portrait of Betty Friedan from the Smithsonian Institution Archives"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelmina%20Drucker-prijs%20uitgereikt%20aan%20Amerikaanse%20Dolle%20Mina%20in%20Shaffy-theat%2C%20Bestanddeelnr%20924-2172.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilhelmina_Drucker-prijs_uitgereikt_aan_Amerikaanse_Dolle_Mina_in_Shaffy-theat,_Bestanddeelnr_924-2172.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Verhoeff / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-01-28",
+   "width": 2382,
+   "height": 3639,
+   "caption": "Betty Friedan (right) and Nel Tegelaar at the Wilhelmina Drucker Prize, Amsterdam, January 1971"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelmina%20Drucker-prijs%20uitgereikt%20aan%20Amerikaanse%20Dolle%20Mina%20in%20Shaffy-theat%2C%20Bestanddeelnr%20924-2173.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilhelmina_Drucker-prijs_uitgereikt_aan_Amerikaanse_Dolle_Mina_in_Shaffy-theat,_Bestanddeelnr_924-2173.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bert Verhoeff / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1971-01-28",
+   "width": 2382,
+   "height": 3639,
+   "caption": "Betty Friedan (right) talking with Nel Tegelaar, Amsterdam, January 28, 1971"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20friedan%20%C2%A9Lynn%20Gilbert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_friedan_%C2%A9Lynn_Gilbert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lynn Gilbert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-08-06",
+   "width": 2700,
+   "height": 3965,
+   "caption": "Betty Friedan in her home, 1978"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Friedan%20at%20USC%2C%201986.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_Friedan_at_USC,_1986.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mary Frampton, Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1986-03-01",
+   "width": 5277,
+   "height": 5332,
+   "caption": "Betty Friedan during a visit to the University of Southern California, 1986"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty%20Friedan%20LOC.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty_Friedan_LOC.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard Gotfryd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1987-06-04",
+   "width": 1024,
+   "height": 695,
+   "caption": "Betty Friedan at home in New York City, June 1987"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10.ElectionProtest.USSC.WDC.11December2000%20%2822355412552%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10.ElectionProtest.USSC.WDC.11December2000_(22355412552).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elvert Barnes",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2000-12-11",
+   "width": 6975,
+   "height": 4725,
+   "caption": "A National Organization for Women sign at a protest outside the US Supreme Court, 2000"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Betty-Friedan-Ring%20-%20Neu-Ulm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Betty-Friedan-Ring_-_Neu-Ulm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reutlingendorf",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-30",
+   "width": 4080,
+   "height": 3060,
+   "caption": "Street sign for Betty-Friedan-Ring in Neu-Ulm, 2024"
   }
  ],
  "check": {

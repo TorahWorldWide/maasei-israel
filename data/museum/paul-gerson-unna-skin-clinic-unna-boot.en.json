@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -150,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -307,7 +311,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -362,7 +369,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -479,7 +488,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -580,7 +591,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -648,7 +661,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -717,7 +734,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1566,7 +1585,193 @@
    "kind": "company"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gerson%20Unna%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Gerson_Unna_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 1146,
+   "height": 1464,
+   "caption": "Paul Gerson Unna looking through a microscope"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional-Unnas-Boot-with-multiple-layers-for-compression%20W640.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Traditional-Unnas-Boot-with-multiple-layers-for-compression_W640.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ruth Bush - Kellie Brown - Christopher Latz",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015",
+   "width": 640,
+   "height": 479,
+   "caption": "A traditional Unna's boot with multiple layers for compression"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gerson%20Unna%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Gerson_Unna_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 1980,
+   "height": 2634,
+   "caption": "Paul Gerson Unna holding a hat, published in 1929"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gerson%20Unna%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Gerson_Unna_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1929",
+   "width": 1165,
+   "height": 1806,
+   "caption": "Portrait of Paul Gerson Unna, published in 1929"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chronic%20leg%20ulcers%20care.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chronic_leg_ulcers_care.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luciana Patrícia Fernandes Abbade et al.",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020",
+   "width": 640,
+   "height": 273,
+   "caption": "Unna's boot (far left) beside other kinds of compression for the leg"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gerson%20Unna%20%28Foto%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Gerson_Unna_(Foto).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 1696,
+   "height": 2675,
+   "caption": "Unna's picture in a dermatology weekly, in his memory, 1929"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz%20N%C3%B6lken%2C%20Oscar%20Troplowitz%2C%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Franz_N%C3%B6lken,_Oscar_Troplowitz,_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Nölken",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1916",
+   "width": 1200,
+   "height": 1555,
+   "caption": "Oscar Troplowitz, painted by Franz Nölken, 1916"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beiersdorf%20AG%20Verwaltung%20Unnastra%C3%9Fe%2048%20in%20Hamburg-Eimsb%C3%BCttel%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beiersdorf_AG_Verwaltung_Unnastra%C3%9Fe_48_in_Hamburg-Eimsb%C3%BCttel_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pauli-Pirat",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-11",
+   "width": 4504,
+   "height": 3378,
+   "caption": "The Beiersdorf headquarters at Unnastraße 48, Hamburg, 2020"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hamburg-Eimsb%C3%BCttel%20Unnastra%C3%9Fe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hamburg-Eimsb%C3%BCttel_Unnastra%C3%9Fe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hinnerk11",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-02-14",
+   "width": 5184,
+   "height": 3456,
+   "caption": "Street sign of Unnastraße in Eimsbüttel, Hamburg, 2020"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20PaulGerson%20Unna%20FriedhofOhlsdorf%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_PaulGerson_Unna_FriedhofOhlsdorf_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vitavia",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-13",
+   "width": 3330,
+   "height": 4527,
+   "caption": "The grave of Paul Gerson Unna in Ohlsdorf Cemetery, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

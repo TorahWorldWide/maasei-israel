@@ -350,7 +350,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -617,7 +619,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -699,7 +704,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1496,6 +1503,81 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AIU%20Bagdad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AIU_Bagdad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "D. Gazala",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1850",
+   "width": 524,
+   "height": 398,
+   "caption": "Girls' School of the Alliance Israélite Universelle in Baghdad, 19th century"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kadoorie%20marble%20hall%20shanghai%202004%2011%2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kadoorie_marble_hall_shanghai_2004_11_16.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rolf Müller ( User:Rolfmueller )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004-11-16",
+   "width": 1360,
+   "height": 1024,
+   "caption": "Marble Hall, the former mansion of the Kadoorie family in Shanghai, 2004"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinagoga%20Kadoorie12.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Kadoorie12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bricking",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-02-05",
+   "width": 632,
+   "height": 737,
+   "caption": "The front of the Kadoorie Synagogue, 2013"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinagoga%20Kadoorie1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Kadoorie1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bricking",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-02-04",
+   "width": 1024,
+   "height": 666,
+   "caption": "The Kadoorie Synagogue seen from the side, 2013"
   }
  ],
  "check": {

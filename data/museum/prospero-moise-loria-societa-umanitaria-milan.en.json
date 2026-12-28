@@ -158,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -448,7 +450,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -577,7 +581,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19",
+    "m20",
+    "m22"
+   ]
   },
   {
    "id": "s9",
@@ -663,7 +673,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -703,7 +719,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1731,6 +1755,364 @@
    ],
    "spoken": "it",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prospero%20Moise%20Loira.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prospero_Moise_Loira.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Utente:Paolobon140",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014",
+   "width": 417,
+   "height": 599,
+   "caption": "Prospero Moisè Loria"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prospero%20Mois%C3%A8%20Loria%2C%20busto%20all%27Umanitaria%20LU05377.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prospero_Mois%C3%A8_Loria,_busto_all%27Umanitaria_LU05377.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lalupa",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-05",
+   "width": 1536,
+   "height": 1536,
+   "caption": "Bust of the founder, Prospero Moisè Loria, in the Umanitaria garden, Milan, 2021"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iscrizioni%20in%20via%20Solari%2040%20-%20Milano.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iscrizioni_in_via_Solari_40_-_Milano.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo from Milano, Italia",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-01-28",
+   "width": 1024,
+   "height": 768,
+   "caption": "Inscription on the gate of the Umanitaria workers' quarter, via Solari 40, Milan, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20quartiere%20popolare%20via%20Solari%20Balcone%20originale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_quartiere_popolare_via_Solari_Balcone_originale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolobon140",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-09",
+   "width": 4368,
+   "height": 2912,
+   "caption": "An original balcony at the first workers' quarter in via Solari, Milan, 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20quartiere%20popolare%20via%20Solari%20Balaustra%20di%20balcone%20originale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_quartiere_popolare_via_Solari_Balaustra_di_balcone_originale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolobon140",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-09",
+   "width": 4368,
+   "height": 2912,
+   "caption": "An original balcony railing at the first workers' quarter in via Solari, Milan, 2014"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20quartiere%20popolare%20via%20Solari%20Bocciofila.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_quartiere_popolare_via_Solari_Bocciofila.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolobon140",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-09",
+   "width": 4368,
+   "height": 2912,
+   "caption": "The bowls club yard at the first workers' quarter in via Solari, Milan, 2014"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primo%20quartiere%20popolare%20via%20Solari%20Bocca%20di%20lupo%20originale.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Primo_quartiere_popolare_via_Solari_Bocca_di_lupo_originale.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolobon140",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-09",
+   "width": 4368,
+   "height": 2912,
+   "caption": "An original vent opening at the first workers' quarter in via Solari, Milan, 2014"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC01485%20-%20Umanitaria%2C%20Milano%20-%20Chiostro%20grande.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC01485_-_Umanitaria,_Milano_-_Chiostro_grande.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.dallorto",
+   "licence": "CC BY-SA 2.5 it",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/it/deed.en",
+   "date": "2006",
+   "width": 2816,
+   "height": 2112,
+   "caption": "The large cloister of the former monastery housing the Umanitaria, Milan, 2006"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC01488%20-%20Umanitaria%2C%20Milano%20-%20Chiostro%20grande.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC01488_-_Umanitaria,_Milano_-_Chiostro_grande.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.dallorto",
+   "licence": "CC BY-SA 2.5 it",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/it/deed.en",
+   "date": "2006",
+   "width": 2816,
+   "height": 2112,
+   "caption": "The garden of the large cloister at the Umanitaria, Milan, November 2006"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC01481%20-%20Umanitaria%2C%20Milano%20-%20Chiostro%20delle%20statue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC01481_-_Umanitaria,_Milano_-_Chiostro_delle_statue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.dallorto",
+   "licence": "CC BY-SA 2.5 it",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/it/deed.en",
+   "date": "2006",
+   "width": 2816,
+   "height": 2112,
+   "caption": "The cloister of the statues in the Umanitaria's former Franciscan monastery, Milan, 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Monti%20-%20Servizio%20fotografico%20%28Milano%2C%201963%29%20-%20BEIC%206340515.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Milano,_1963)_-_BEIC_6340515.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo Monti",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1963",
+   "width": 1039,
+   "height": 1280,
+   "caption": "A covered walk in the Umanitaria cloister, Milan, 1963"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC01520%20-%20Umanitaria%2C%20Milano%20-%20Chiostro%20grande.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC01520_-_Umanitaria,_Milano_-_Chiostro_grande.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.dallorto",
+   "licence": "CC BY-SA 2.5 it",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/it/deed.en",
+   "date": "2006",
+   "width": 2816,
+   "height": 2112,
+   "caption": "The vaulted ceiling of the large cloister at the Umanitaria, Milan, 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC01486%20-%20Umanitaria%2C%20Milano%20-%20Chiostro%20grande.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DSC01486_-_Umanitaria,_Milano_-_Chiostro_grande.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.dallorto",
+   "licence": "CC BY-SA 2.5 it",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/it/deed.en",
+   "date": "2006",
+   "width": 2112,
+   "height": 2816,
+   "caption": "A tree in the large cloister of the Umanitaria, Milan, November 2006"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Monti%20-%20Servizio%20fotografico%20%28Milano%2C%201963%29%20-%20BEIC%206355961.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Milano,_1963)_-_BEIC_6355961.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo Monti",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1963",
+   "width": 1280,
+   "height": 1214,
+   "caption": "Exhibition of the evening graphics course at the Umanitaria school, Milan, 1963"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Monti%20-%20Servizio%20fotografico%20-%20BEIC%206346574.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_-_BEIC_6346574.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo Monti",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1280,
+   "height": 974,
+   "caption": "Graphic works by students of the Umanitaria school, Milan, 1964"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo%20Monti%20-%20Servizio%20fotografico%20%28Milano%2C%201964%29%20-%20BEIC%206355978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Milano,_1964)_-_BEIC_6355978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo Monti",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1964",
+   "width": 1280,
+   "height": 1014,
+   "caption": "Lettering at the Umanitaria school's evening graphics course exhibition, Milan, 1964"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prima%20esposizione%20%28Milan%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Prima_esposizione_(Milan).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2012-04-02",
+   "width": 664,
+   "height": 440,
+   "caption": "Poster for the first Lombardy regional exhibition of decorative arts, Milan, 1919"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milano%20-%20Societ%C3%A0%20Umanitaria%200339.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milano_-_Societ%C3%A0_Umanitaria_0339.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Phyrexian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 5568,
+   "height": 3712,
+   "caption": "A building of the Società Umanitaria in Milan, December 2024"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milano%20-%20Societ%C3%A0%20Umanitaria%200340.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milano_-_Societ%C3%A0_Umanitaria_0340.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Phyrexian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024",
+   "width": 5568,
+   "height": 3712,
+   "caption": "The sculpture of emigrants at the Società Umanitaria, Milan, December 2024"
   }
  ],
  "check": {

@@ -172,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -420,7 +422,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -483,7 +490,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m11"
    ]
   },
   {
@@ -524,7 +533,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -647,7 +660,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -716,7 +731,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1709,6 +1727,223 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20with%20a%20Movie%20Camera%20by%20Dziga%20Vertov.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_with_a_Movie_Camera_by_Dziga_Vertov.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1929",
+   "width": 640,
+   "height": 480,
+   "caption": "A cameraman on top of a giant camera, frame from \"Man with a Movie Camera\", 1929"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20kaufman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mikhail_kaufman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eleazar Langman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1924",
+   "width": 692,
+   "height": 548,
+   "caption": "Mikhail Kaufman beside a movie camera"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yelizaveta%20Svilova.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yelizaveta_Svilova.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s10"
+   ],
+   "date": "1929",
+   "width": 960,
+   "height": 720,
+   "caption": "Editor Elizaveta Svilova in a frame from the film, 1929"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Kaufman%20%28Dziga%20Vertov%29%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Kaufman_(Dziga_Vertov)_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mikhail Kaufman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1913",
+   "width": 432,
+   "height": 619,
+   "caption": "David Kaufman (Dziga Vertov), photographed by his brother Mikhail, 1913"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail%20kaufman%20on%20train.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mikhail_kaufman_on_train.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1929",
+   "width": 692,
+   "height": 548,
+   "caption": "Mikhail Kaufman mounting a camera on a train, 1929"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20with%20a%20movie%20camera%201929%202.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_2.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1929",
+   "width": 487,
+   "height": 400,
+   "caption": "An eye inside a camera lens, a still from the film, 1929"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20with%20a%20movie%20camera%201929%203.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_3.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1929",
+   "width": 485,
+   "height": 400,
+   "caption": "A cameraman with a tripod above the city rooftops, a still from the film, 1929"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man%20with%20a%20movie%20camera%201929%201.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Man_with_a_movie_camera_1929_1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1929",
+   "width": 487,
+   "height": 400,
+   "caption": "A cameraman on top of an iron structure, a still from the film, 1929"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B4%D1%80%20%D1%96%D0%B7%20%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83%20%D0%9B%D1%8E%D0%B4%D0%B8%D0%BD%D0%B0%20%D1%96%D0%B7%20%D0%BA%D1%96%D0%BD%D0%BE%D0%B0%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%BC%20%D1%80%D0%B5%D0%B6%D0%B8%D1%81%D0%B5%D1%80%D0%B0%20%D0%94%D0%B7%D0%B8%D0%B3%D0%B8%20%D0%92%D0%B5%D1%80%D1%82%D0%BE%D0%B2%D0%B0%201929.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B4%D1%80_%D1%96%D0%B7_%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83_%D0%9B%D1%8E%D0%B4%D0%B8%D0%BD%D0%B0_%D1%96%D0%B7_%D0%BA%D1%96%D0%BD%D0%BE%D0%B0%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%BC_%D1%80%D0%B5%D0%B6%D0%B8%D1%81%D0%B5%D1%80%D0%B0_%D0%94%D0%B7%D0%B8%D0%B3%D0%B8_%D0%92%D0%B5%D1%80%D1%82%D0%BE%D0%B2%D0%B0_1929.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Михайло Кауфман, Дзига Вертов",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2013-09-24",
+   "width": 512,
+   "height": 384,
+   "caption": "The camera crew filming horse carriages in the street, a frame from the film, 1929"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%202012%20Ljudyna%20z%20kinoaparatom.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamp_2012_Ljudyna_z_kinoaparatom.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Укрпошта",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2013-01-20",
+   "width": 815,
+   "height": 361,
+   "caption": "Ukrainian postage stamps about the film \"Man with a Movie Camera\""
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82%20%D0%BA%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%83%20%C2%AB%D0%AD%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D0%B7%D0%BC%20%28%D0%A1%D0%B8%D0%BC%D1%84%D0%BE%D0%BD%D0%B8%D1%8F%20%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81%D0%B0%29%C2%BB.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82_%D0%BA_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%AD%D0%BD%D1%82%D1%83%D0%B7%D0%B8%D0%B0%D0%B7%D0%BC_(%D0%A1%D0%B8%D0%BC%D1%84%D0%BE%D0%BD%D0%B8%D1%8F_%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81%D0%B0)%C2%BB.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Неизвестный художник (не указан в выходных данных плаката; отсутствует авторская монограмма или подпись)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1931",
+   "width": 3867,
+   "height": 2742,
+   "caption": "Poster for Dziga Vertov's film \"Enthusiasm (Symphony of Donbass)\", 1931"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SS%20Lenin%20Man%20with%20a%20Movie%20Camera.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SS_Lenin_Man_with_a_Movie_Camera.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dziga Vertov",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1929-01-07",
+   "width": 654,
+   "height": 482,
+   "caption": "A model of the passenger ship \"Lenin\" on display, a still from the film, 1929"
   }
  ],
  "check": {

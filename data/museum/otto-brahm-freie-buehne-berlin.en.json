@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -226,7 +228,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -487,7 +491,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -575,7 +583,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -683,7 +693,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -734,7 +750,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1597,7 +1615,209 @@
    "date": "1890-08-06"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Brahm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Brahm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicola Perscheid",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1912",
+   "width": 1656,
+   "height": 2324,
+   "caption": "Otto Brahm by Nicola Perscheid, 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20brahm%20critic%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otto_brahm_critic_1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1905",
+   "width": 391,
+   "height": 521,
+   "caption": "Critic and theatre manager Otto Brahm, circa 1905"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerhart%20Hauptmann%20Vor%20Sonnenaufgang%201889.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gerhart_Hauptmann_Vor_Sonnenaufgang_1889.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Verein freie Bühne & Hans Meery",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1889",
+   "width": 1230,
+   "height": 2275,
+   "caption": "Freie Bühne association playbill for Hauptmann's \"Vor Sonnenaufgang\", 1889"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Lessing-Theater%20Hauptdarsteller%20%28BerlLeben%201904-09%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Lessing-Theater_Hauptdarsteller_(BerlLeben_1904-09).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unbekannte Fotografen der Epoche.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1904",
+   "width": 911,
+   "height": 741,
+   "caption": "Leading actors of Berlin's Lessing Theater under Otto Brahm's direction, 1904"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Schumannstra%C3%9Fe%2C%20Deutsches%20Theater%2C%20B%C3%BCste%20Otto%20Brahm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Schumannstra%C3%9Fe,_Deutsches_Theater,_B%C3%BCste_Otto_Brahm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-08",
+   "width": 1597,
+   "height": 2558,
+   "caption": "Bust of Otto Brahm by Eberhard Bachmann outside the Deutsches Theater, Berlin"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerhart%20Hauptmann%20nobel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gerhart_Hauptmann_nobel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913",
+   "width": 280,
+   "height": 396,
+   "caption": "Gerhart Hauptmann, winner of the 1912 Nobel Prize in Literature"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20deutsches%20theater%20kammerspiele.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_deutsches_theater_kammerspiele.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 544,
+   "height": 351,
+   "caption": "The Deutsches Theater and Kammerspiele in Berlin on an old postcard"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Schumannstrasse%2012-13A%2C%20Deutsches%20Theater%20und%20Kammerspiele%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Schumannstrasse_12-13A,_Deutsches_Theater_und_Kammerspiele_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 3507,
+   "height": 2301,
+   "caption": "The Deutsches Theater and Kammerspiele on Schumannstrasse, Berlin, April 2011"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Allers%20Spree%2022%20Vor%20der%20Premiere%20%28Deutsches%20Theater%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Allers_Spree_22_Vor_der_Premiere_(Deutsches_Theater).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Wilhelm Allers",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1889",
+   "width": 1338,
+   "height": 1834,
+   "caption": "Vestibule of the Deutsches Theater at a premiere, drawing by C. W. Allers, 1889"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berliner%20Gedenktafel%20Gerhart%20Hauptmann%20Schl%C3%BCterstra%C3%9Fe%2078%2C%20Berlin-Charlottenburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berliner_Gedenktafel_Gerhart_Hauptmann_Schl%C3%BCterstra%C3%9Fe_78,_Berlin-Charlottenburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikinaut",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-09-08",
+   "width": 1684,
+   "height": 1186,
+   "caption": "Memorial plaque for Gerhart Hauptmann at Schlüterstrasse 78, Berlin"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/August%20Gaul%20-%20Gerhart%20Hauptmann.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:August_Gaul_-_Gerhart_Hauptmann.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ablakok",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-01-30",
+   "width": 450,
+   "height": 600,
+   "caption": "Bronze head of Gerhart Hauptmann by August Gaul, 1917"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -266,7 +268,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -395,7 +406,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -481,7 +494,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -728,7 +744,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1672,7 +1692,272 @@
    "date": "1941-03-28"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GoldenGateBridge-001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rich Niewiroski Jr.",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007-01-01",
+   "width": 3264,
+   "height": 2448,
+   "caption": "גשר שער הזהב וסן פרנסיסקו בשקיעה, מבט מגבעות מרין, 2007"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architect%20and%20engineer%20%281933%29%20%2814779495394%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Architect_and_engineer_(1933)_(14779495394).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1933",
+   "width": 2110,
+   "height": 1552,
+   "caption": "תמונה מורכבת של גשר שער הזהב מכתב עת לאדריכלות ולהנדסה, 1933"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Gate%20Bridge%20architecture%2017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_architecture_17.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tewy",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2006-07-19",
+   "width": 2272,
+   "height": 1704,
+   "caption": "לוח מתכת על גשר שער הזהב, 2006"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan%20Bridge%202007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge_2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Original uploader was Dav5nyc at en.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 1080,
+   "height": 719,
+   "caption": "גשר מנהטן במבט מברוקלין, ספטמבר 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn%20and%20Manhattan%20Bridge%2C%20New%20York%20City%20Skyline%2C%20New%20York%2C%20photo%20by%20Irving%20Underhill%2C%201916%20%2825236094020%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brooklyn_and_Manhattan_Bridge,_New_York_City_Skyline,_New_York,_photo_by_Irving_Underhill,_1916_(25236094020).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1916",
+   "width": 2998,
+   "height": 2256,
+   "caption": "גשר ברוקלין וגשר מנהטן בניו יורק, 1916"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridges%2C%20proposed%20or%20building%2C%20to%20ease%20the%20crush%20on%20Manhattan%20Island.%20LOC%203798328040.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bridges,_proposed_or_building,_to_ease_the_crush_on_Manhattan_Island._LOC_3798328040.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1907-04-28",
+   "width": 2118,
+   "height": 3126,
+   "caption": "עמוד עיתון מאפריל 1907 על גשרים מתוכננים ובבנייה למנהטן"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan%20Bridge%20Across%20East%20River%20%287237217160%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge_Across_East_River_(7237217160).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ken Lund from Reno, Nevada, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-05-17",
+   "width": 4000,
+   "height": 3000,
+   "caption": "גשר מנהטן מעל האיסט ריבר, ניו יורק, 2012"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan%20Bridge%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007-02-18",
+   "width": 2459,
+   "height": 1087,
+   "caption": "גשר מנהטן בניו יורק במבט מגבוה, 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adams%20Street%20beneath%20the%20Manhattan%20Bridge%2C%20Dumbo%2C%20Brooklyn%2C%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adams_Street_beneath_the_Manhattan_Bridge,_Dumbo,_Brooklyn,_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian David",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-17",
+   "width": 4896,
+   "height": 7344,
+   "caption": "רחוב אבן מתחת לגשר מנהטן בשכונת דמבו, ברוקלין"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2012%20Ben%20Franklin%20Bridge%20and%20Race%20Street%20Pier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2012_Ben_Franklin_Bridge_and_Race_Street_Pier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-03-08",
+   "width": 2304,
+   "height": 1728,
+   "caption": "גשר בנג'מין פרנקלין בפילדלפיה, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin%20Franklin%20Bridge%20-%20Philadelphia%20%282642880132%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_-_Philadelphia_(2642880132).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reading Tom from Reading, UK",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-06-09",
+   "width": 2592,
+   "height": 1944,
+   "caption": "על גשר בנג'מין פרנקלין, בין פילדלפיה לקמדן, 2006"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tacoma%20Narrows%20Bridge%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_Bridge_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lderendi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009-06-14",
+   "width": 3088,
+   "height": 2056,
+   "caption": "הגשרים במצרי טקומה ב-2009: משמאל החדש מ-2007, מימין הישן מ-1950"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20photo%20of%20the%20Tacoma%20Narrows%20Bridge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_the_Tacoma_Narrows_Bridge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dllu",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-03",
+   "width": 7366,
+   "height": 4920,
+   "caption": "תצלום אוויר של הגשר במצרי טקומה, מדינת וושינגטון, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridge%20at%20a%20Distance%20%2821452155750%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bridge_at_a_Distance_(21452155750).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ben Brooks from Fife WA, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-07-27",
+   "width": 3888,
+   "height": 2592,
+   "caption": "הגשרים במצרי טקומה במבט מחוף טיטלו, 2012"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

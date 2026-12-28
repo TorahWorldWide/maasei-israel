@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "הרופאה",
@@ -227,7 +229,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -326,7 +330,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -710,7 +717,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1564,7 +1573,81 @@
    "date": "2020"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Sanger%20talks%20about%20birth%20control%2C%20Los%20Angeles%2C%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Sanger_talks_about_birth_control,_Los_Angeles,_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times, restored by Adam Cuerden",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1936",
+   "width": 3144,
+   "height": 3656,
+   "caption": "מרגרט סנגר, לוס אנג'לס, 1936"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth%20Con%20Rev%201918.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Birth_Con_Rev_1918.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cornelia Barns",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1918",
+   "width": 3394,
+   "height": 4347,
+   "caption": "שער כתב העת לפיקוח על הילודה, פברואר ומרץ 1918, עם איור של קורנליה בארנס"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colleges%20and%20Universities%20-%20Goucher%20College%20-%20Patriotic%20activities%20of%20the%20girls%20at%20Goucher%20college%2C%20Baltimore%2C%20Maryland.%20One%20of%20the%20college%20%22four%20minute%20men%22%20speeches%20given%20in%20a%20corner%20of%20the%20dining-room%20-%20NARA%20-%2026426186.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-_Goucher_College_-_Patriotic_activities_of_the_girls_at_Goucher_college,_Baltimore,_Maryland._One_of_the_college_%22four_minute_men%22_speeches_given_in_a_corner_of_the_dining-room_-_NARA_-_26426186.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1917",
+   "width": 8074,
+   "height": 5404,
+   "caption": "סטודנטיות במכללת גאוצ'ר בבולטימור, 1918"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth%20Control%20Review%201919.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Birth_Control_Review_1919.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Margaret Sanger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1919",
+   "width": 233,
+   "height": 320,
+   "caption": "שער כתב העת לפיקוח על הילודה, יולי 1919: איך נשנה את החוק?"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -177,7 +177,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18",
+    "m22"
+   ]
   },
   {
    "id": "s2",
@@ -258,7 +261,13 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m6",
+    "m7",
+    "m12",
+    "m17",
+    "m23"
    ]
   },
   {
@@ -307,7 +316,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -343,7 +355,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -406,7 +423,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m14",
+    "m15",
+    "m21"
+   ]
   },
   {
    "id": "s6",
@@ -528,7 +551,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -650,7 +676,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -1629,6 +1657,408 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014716775.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014716775.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1900",
+   "width": 3753,
+   "height": 5091,
+   "caption": "ונדה לנדובסקה עומדת ליד כלי נגינה בעל שתי מקלדות"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20we%20lwowie.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_we_lwowie.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Koncern Ilustrowany Kurier Codzienny - Archiwum Ilustracji",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1937",
+   "width": 378,
+   "height": 426,
+   "caption": "ונדה לנדובסקה בקונצרט בלבוב, 1937"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014716776.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014716776.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 3690,
+   "height": 5072,
+   "caption": "ונדה לנדובסקה יושבת עם תווים ליד כלי מקלדת"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PleyelGrandModeleDeConcert.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PleyelGrandModeleDeConcert.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gérard Janot",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2010-05-28",
+   "width": 1536,
+   "height": 2048,
+   "caption": "צ'מבלו פלייל מדגם הקונצרטים הגדול, פריז 1927, במוזיאון כלי הנגינה בברלין"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20concert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_concert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leonid Pasternak",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1907",
+   "width": 2080,
+   "height": 1480,
+   "caption": "קונצרט של ונדה לנדובסקה במוסקבה, ציור של לאוניד פסטרנק, 1907"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014716978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014716978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1900",
+   "width": 3722,
+   "height": 5097,
+   "caption": "ונדה לנדובסקה מנגנת בכלי מקלדת"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Propri%C3%A9t%C3%A9%20de%20Wanda%20Landowska%20%C3%A0%20Saint-Leu-la-For%C3%AAt%20%28Val-d%27Oise%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Propri%C3%A9t%C3%A9_de_Wanda_Landowska_%C3%A0_Saint-Leu-la-For%C3%AAt_(Val-d%27Oise).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gaylussac8937",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-01",
+   "width": 3024,
+   "height": 4032,
+   "caption": "ביתה של ונדה לנדובסקה בסן-לה-לה-פורה שבצרפת, צולם ב-2022"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20sur%20sa%20maison%2C%20au%20154%2C%20rue%20du%20G%C3%A9n%C3%A9ral-de-Gaulle%2C%20%C3%A0%20Saint-Leu-la-For%C3%AAt..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_sur_sa_maison,_au_154,_rue_du_G%C3%A9n%C3%A9ral-de-Gaulle,_%C3%A0_Saint-Leu-la-For%C3%AAt..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gaylussac8937",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-01",
+   "width": 4032,
+   "height": 3024,
+   "caption": "לוח זיכרון בביתה של לנדובסקה בסן-לה-לה-פורה: כאן גרה מ-1925 עד 1940"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20and%20Chopin%27s%20piano%20LCCN2014716982.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_and_Chopin%27s_piano_LCCN2014716982.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1925",
+   "width": 3703,
+   "height": 5078,
+   "caption": "ונדה לנדובסקה ליד הפסנתר של שופן"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20L.%20Wroblewski%2C%20right%2C%20Polish%20minister%20to%20the%20U.S.%2C%20with%20Madame%20Wanda%20Landowski%2C%20Polish%20singer%2C%20at%20White%20House%20LCCN2016893026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._L._Wroblewski,_right,_Polish_minister_to_the_U.S.,_with_Madame_Wanda_Landowski,_Polish_singer,_at_White_House_LCCN2016893026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1924",
+   "width": 7752,
+   "height": 10008,
+   "caption": "ונדה לנדובסקה עם שגריר פולין ורובלבסקי בבית הלבן, 1924"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wanda%20Louise%20Landowska%20by%20Emil%20Orlik%2C%201917%2C%20etching%2C%20from%20the%20National%20Portrait%20Gallery%20-%20NPG-NPG%2095%2068.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wanda_Louise_Landowska_by_Emil_Orlik,_1917,_etching,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_68.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Orlik",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1917",
+   "width": 6241,
+   "height": 8069,
+   "caption": "ונדה לנדובסקה בתחריט של אמיל אורליק, 1917"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wanda%20Landowska%2C%201953.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wanda_Landowska,_1953.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NYWTS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1953",
+   "width": 398,
+   "height": 500,
+   "caption": "ונדה לנדובסקה עם אוזניות, 1953"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis%20Poulenc%20%26%20Wanda%20Landowska.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Francis_Poulenc_%26_Wanda_Landowska.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unattributed",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 512,
+   "height": 718,
+   "caption": "ונדה לנדובסקה ליד המקלדת והמלחין פרנסיס פולנק עומד לצידה"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis%20Poulenc%20and%20Wanda%20Landowska.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Francis_Poulenc_and_Wanda_Landowska.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1930",
+   "width": 705,
+   "height": 542,
+   "caption": "ונדה לנדובסקה והמלחין פרנסיס פולנק ליד שולחן, 1930"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/16th%20Century%20Harpsichord%2C%20an%20early%20favourite%20of%20Wanda%20Landowska.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:16th_Century_Harpsichord,_an_early_favourite_of_Wanda_Landowska.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aldercraft at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1975",
+   "width": 1829,
+   "height": 2289,
+   "caption": "צ'מבלו עם מכסה מצויר מהאוסף של לנדובסקה, צולם ב-1975"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Musique%20Ancienne%20Wanda%20Landowska.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Musique_Ancienne_Wanda_Landowska.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gérard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-03",
+   "width": 1368,
+   "height": 2212,
+   "caption": "שער הספר \"מוזיקה עתיקה\" מאת ונדה לנדובסקה"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Danse%20polonaise%20-%20estampe%20-%20GA%20%28George%20Auriol%29%20%28monogr.%29%20-%20btv1b105063041.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Danse_polonaise_-_estampe_-_GA_(George_Auriol)_(monogr.)_-_btv1b105063041.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Auriol, George (1863-1938). Lithographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1901",
+   "width": 4530,
+   "height": 6190,
+   "caption": "עטיפת התווים של \"ריקוד פולני\" לפסנתר מאת לנדובסקה, איור של ז'ורז' אוריול, 1901"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014717778.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014717778.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 3003,
+   "height": 4353,
+   "caption": "ונדה לנדובסקה בכובע ובצעיף ארוך"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014717779.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014717779.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1900",
+   "width": 2940,
+   "height": 4290,
+   "caption": "ונדה לנדובסקה, משמאל, עם אישה נוספת"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014716979.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014716979.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 3690,
+   "height": 5047,
+   "caption": "ונדה לנדובסקה ליד שיחים, בגלימה כהה"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20LCCN2014716980.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_LCCN2014716980.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 3690,
+   "height": 5078,
+   "caption": "דיוקן של ונדה לנדובסקה בישיבה, במבט מהצד"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Landowska%20plays%20piano.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Landowska_plays_piano.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-02-21",
+   "width": 2376,
+   "height": 3656,
+   "caption": "שני צילומים של ונדה לנדובסקה מנגנת בפסנתר"
   }
  ],
  "check": {

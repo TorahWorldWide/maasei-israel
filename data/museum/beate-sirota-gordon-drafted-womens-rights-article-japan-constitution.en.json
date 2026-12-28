@@ -152,7 +152,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -267,7 +271,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -572,7 +578,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -714,7 +724,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m9",
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1659,6 +1675,225 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beate%20Sirota%20Gordon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beate_Sirota_Gordon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joel Neville Anderson from New York & Rochester, NY, USA; cropped by Beyond My Ken ( talk ) 02:43, 3 January 2013 (UTC)",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011",
+   "width": 1520,
+   "height": 1985,
+   "caption": "Beate Sirota Gordon at the Japan Society, New York, November 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sirota%20Family%20and%20the%2020th%20Century%20at%20the%20Japan%20Society.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Sirota_Family_and_the_20th_Century_at_the_Japan_Society.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joel Neville Anderson from New York & Rochester, NY, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011",
+   "width": 5184,
+   "height": 3456,
+   "caption": "Beate Sirota Gordon, Robert A. Fish and Allan Evans in a discussion after a screening, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nihon%20Kenpo02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nihon_Kenpo02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Japanese government",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1946",
+   "width": 1500,
+   "height": 1190,
+   "caption": "The original Constitution of Japan, 1946, with the signatures and the Imperial seal"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enforcement%20of%20new%20Constitution%20stamp.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Enforcement_of_new_Constitution_stamp.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Japan Post",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1947-05-03",
+   "width": 643,
+   "height": 376,
+   "caption": "Two Japanese stamps marking the enforcement of the Constitution, May 1947"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginza-d%C5%8Dri%20hoisted%20the%20Rising%20Sun%20Flag%20to%20celebrate%20the%20programation%20of%20the%20new%20Japanese%20Constitution%20-%201946.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ginza-d%C5%8Dri_hoisted_the_Rising_Sun_Flag_to_celebrate_the_programation_of_the_new_Japanese_Constitution_-_1946.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tadahiko Hayashi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1946",
+   "width": 1856,
+   "height": 1852,
+   "caption": "Ginza street in Tokyo with flags raised to celebrate the new Constitution, 1946"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deputy%20Secretary%20Sherman%20Honors%20Beate%20Sirota%20Gordon%20%2851325339755%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Sherman_Honors_Beate_Sirota_Gordon_(51325339755).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Department of State from United States",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2021-07-20",
+   "width": 4096,
+   "height": 2304,
+   "caption": "Ceremony in Beate Sirota Gordon's honor by the \"Sirota Gordon Tower\" sign, Tokyo, 2021"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deputy%20Secretary%20Sherman%20Honors%20Beate%20Sirota%20Gordon%20%2851323609457%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Sherman_Honors_Beate_Sirota_Gordon_(51323609457).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Department of State from United States",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2021-07-20",
+   "width": 4096,
+   "height": 2304,
+   "caption": "Memorial ceremony for Beate Sirota Gordon at U.S. Mission Japan, Tokyo, July 2021"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deputy%20Secretary%20Sherman%20Honors%20Beate%20Sirota%20Gordon%20%2851325074044%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Sherman_Honors_Beate_Sirota_Gordon_(51325074044).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Department of State from United States",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2021-07-20",
+   "width": 4096,
+   "height": 2304,
+   "caption": "Participants in the ceremony honoring Beate Sirota Gordon, Tokyo, July 20, 2021"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Sirota%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Sirota_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1940",
+   "width": 1444,
+   "height": 2183,
+   "caption": "Leo Sirota, 1940"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kishi%20and%20sirota%20circa%201930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kishi_and_sirota_circa_1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 1200,
+   "height": 857,
+   "caption": "Koichi Kishi, left, and Leo Sirota, circa 1930"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fujita%20and%20Sirota.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fujita_and_Sirota.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1940",
+   "width": 556,
+   "height": 667,
+   "caption": "Japanese pianist Haruko Fujita and her teacher, Leo Sirota, circa 1940"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DN%20Tower%2021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DN_Tower_21.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wiiii",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-12-01",
+   "width": 2000,
+   "height": 1600,
+   "caption": "The Dai-ichi Mutual Life Insurance head office, Yurakucho, Tokyo, 2008"
   }
  ],
  "check": {

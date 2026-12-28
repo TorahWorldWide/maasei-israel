@@ -44,7 +44,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -149,7 +151,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -197,7 +201,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -259,7 +265,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -328,7 +336,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -383,7 +394,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -506,7 +519,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -549,7 +565,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -640,7 +658,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -1863,7 +1883,196 @@
    "date": "2008"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Solomonova%20Stern%20%281878-1968%29%20%288492388852%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Solomonova_Stern_(1878-1968)_(8492388852).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smithsonian Institution from United States",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2011-10-12",
+   "width": 1468,
+   "height": 2000,
+   "caption": "הביוכימאית לינה שטרן, 1929"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Stern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Stern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1910",
+   "width": 1078,
+   "height": 1539,
+   "caption": "לינה סולומונובנה שטרן (1878 עד 1968)"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/10.1371%20journal.pbio.0050169.g001-O.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:10.1371_journal.pbio.0050169.g001-O.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dan Ferber",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007-06-12",
+   "width": 450,
+   "height": 466,
+   "caption": "רשת נימי דם המזינה תאי מוח, ודופנותיה חוסמות רעלנים מן הדם"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protective%20barriers%20of%20the%20brain.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Protective_barriers_of_the_brain.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stolp HB, Liddelow SA, Sá-Pereira I, Dziegielewska KM and Saunders NR",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-23",
+   "width": 567,
+   "height": 768,
+   "caption": "איור של המחסומים המגינים על המוח, ובהם מחסום דם מוח"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astrocyte%20endothel%20interaction%2001.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Astrocyte_endothel_interaction_01.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kuebi = Armin Kübelbeck",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 3156,
+   "height": 2578,
+   "caption": "תרשים של הקשר בין תא אסטרוציט לדופן כלי הדם במחסום דם מוח"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Komsomolskaya-Pravda-77-1942-05-26-all%20%28page%203%20crop%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Komsomolskaya-Pravda-77-1942-05-26-all_(page_3_crop).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Правообладатель - АО \"ИД \"Комсомольская правда\"",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1942-05-26",
+   "width": 2529,
+   "height": 1204,
+   "caption": "כנס של נציגי העם היהודי בעיתון קומסומולסקאיה פראבדה, 26 במאי 1942"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Prechistenka%2010%2C%20Jewish%20Antifascist%20Committee%20plaque%2C%20Sept%202025%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moscow,_Prechistenka_10,_Jewish_Antifascist_Committee_plaque,_Sept_2025_05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retired electrician",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-09-06",
+   "width": 1728,
+   "height": 2436,
+   "caption": "לוח זיכרון לוועד היהודי האנטי פשיסטי ברחוב פרצ'יסטנקה 10 במוסקבה, 2025"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Prechistenka%2010%2C%20Jewish%20Antifascist%20Committee%20plaque%2C%20Sept%202025%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moscow,_Prechistenka_10,_Jewish_Antifascist_Committee_plaque,_Sept_2025_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retired electrician",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-09-06",
+   "width": 4200,
+   "height": 2800,
+   "caption": "חזית הבית ברחוב פרצ'יסטנקה 10 במוסקבה עם לוח הזיכרון לוועד, 2025"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/100elles%2020190625%20Boulevard%20Lina%20Stern%20-%20Boulevard%20du%20Pont-d%27Arve%20124758.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:100elles_20190625_Boulevard_Lina_Stern_-_Boulevard_du_Pont-d%27Arve_124758.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Suzy1919",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-25",
+   "width": 2268,
+   "height": 4032,
+   "caption": "שלט רחוב זמני על שם לינה שטרן בז'נווה, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lina%20Stern%20Signatur%201929.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lina_Stern_Signatur_1929.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Autograph",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1929",
+   "width": 752,
+   "height": 380,
+   "caption": "חתימתה של לינה שטרן, 1929"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

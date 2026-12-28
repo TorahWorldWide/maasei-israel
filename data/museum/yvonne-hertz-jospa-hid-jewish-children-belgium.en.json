@@ -159,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -237,7 +239,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -345,7 +349,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -416,7 +422,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m8"
    ]
   },
   {
@@ -640,7 +648,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -1765,6 +1777,139 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertz%20en%20Yvonne%20Have%20Jospa-Groisman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hertz_en_Yvonne_Have_Jospa-Groisman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Merijn Van de Pol",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-27",
+   "width": 600,
+   "height": 900,
+   "caption": "Hertz and Yvonne Jospa"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9e%20Geulen%20on%20Rue%20Neuve%20in%20Brussels%20in%20May%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9e_Geulen_on_Rue_Neuve_in_Brussels_in_May_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 1250,
+   "height": 1790,
+   "caption": "Andrée Geulen on Rue Neuve, Brussels, on her way to rescue two children, May 1944"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yvonne%20N%C3%A8vejean.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yvonne_N%C3%A8vejean.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Merijn Van de Pol",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-27",
+   "width": 1768,
+   "height": 2577,
+   "caption": "Yvonne Nèvejean"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort%20Breendonk%20entrance%20%28DSCF0597%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fort_Breendonk_entrance_(DSCF0597).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Trougnouf (Benoit Brummer)",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-09-15",
+   "width": 4331,
+   "height": 2601,
+   "caption": "The entrance of Fort Breendonk in Willebroek, Belgium, 2018"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort.028%20-%20Breendonk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fort.028_-_Breendonk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando Losada Rodríguez",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-08-05",
+   "width": 5152,
+   "height": 3864,
+   "caption": "Memorial sign at the Fort Breendonk concentration camp site, Belgium, 2018"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-06-19%2014-56-36%20ILCE-7CM2%20DSCIR8029.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2025-06-19_14-56-36_ILCE-7CM2_DSCIR8029.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miguel Discart & Kiri Karma (Photos Vrac)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-06-19",
+   "width": 3944,
+   "height": 7008,
+   "caption": "Barred window at Fort Breendonk, once a Nazi prison camp, 2025"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A0%D7%93%D7%A8%D7%94%20%D7%92%D7%9C%D7%9F-%D7%94%D7%A8%D7%A9%D7%A7%D7%95%D7%91%D7%99%D7%A6%27%D7%99%2C%202010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A0%D7%93%D7%A8%D7%94_%D7%92%D7%9C%D7%9F-%D7%94%D7%A8%D7%A9%D7%A7%D7%95%D7%91%D7%99%D7%A6%27%D7%99,_2010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yossishussman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-09-14",
+   "width": 248,
+   "height": 405,
+   "caption": "Andrée Geulen-Herscovici, 2010"
   }
  ],
  "check": {

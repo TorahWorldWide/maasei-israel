@@ -232,7 +232,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -1722,6 +1725,42 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aid%20to%20refugees%20planned%20at%20White%20House.%20Washington%2C%20D.C.%2C%20April%2013.%20Experts%20on%20the%20refugee%20problem%20shown%20leaving%20the%20White%20House%20today%20after%20conferring%20with%20President%20Roosevelt%2C%20the%20group%20LCCN2016873395.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aid_to_refugees_planned_at_White_House._Washington,_D.C.,_April_13._Experts_on_the_refugee_problem_shown_leaving_the_White_House_today_after_conferring_with_President_Roosevelt,_the_group_LCCN2016873395.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938",
+   "width": 10080,
+   "height": 8095,
+   "caption": "מומחים לבעיית הפליטים יוצאים מפגישה עם הנשיא רוזוולט, 13 באפריל 1938"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Messersmith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Messersmith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. M. Bell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938-09-19",
+   "width": 908,
+   "height": 1200,
+   "caption": "ג'ורג' מסרסמית', ספטמבר 1938"
   }
  ],
  "check": {

@@ -44,7 +44,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -153,7 +155,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -258,7 +263,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -642,7 +649,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -1580,7 +1589,81 @@
    "date": "2000"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A2%D7%95%D7%92%D7%9F%20-%20%D7%94%D7%92%D7%91%D7%A8%D7%AA%20%D7%A8%D7%91%D7%A7%D7%94%20%D7%A8%D7%90%D7%95%D7%91%D7%9F%2C%20%D7%9E%D7%A0%D7%94%D7%9C%D7%AA%20%D7%91%D7%99%D7%94%22%D7%A1%20%D7%A2%22%D7%A9%20%D7%9B%D7%93%D7%95%D7%A8%D7%99%20%D7%9C%D7%91%D7%A0%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%91%D7%91%D7%95%D7%9E%D7%91%D7%99%2C%20%D7%91%D7%90%D7%94%20%D7%9C%D7%A8%D7%90%D7%95%D7%AA%20%D7%90%D7%AA%20%D7%94%D7%A7%D7%9E%D7%AA%20%D7%94%D7%99%D7%A9%D7%95%D7%91%20%D7%94%D7%97%D7%93%D7%A9%20%22%D7%94%D7%A2%D7%95-JNF007002.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A2%D7%95%D7%92%D7%9F_-_%D7%94%D7%92%D7%91%D7%A8%D7%AA_%D7%A8%D7%91%D7%A7%D7%94_%D7%A8%D7%90%D7%95%D7%91%D7%9F,_%D7%9E%D7%A0%D7%94%D7%9C%D7%AA_%D7%91%D7%99%D7%94%22%D7%A1_%D7%A2%22%D7%A9_%D7%9B%D7%93%D7%95%D7%A8%D7%99_%D7%9C%D7%91%D7%A0%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%91%D7%91%D7%95%D7%9E%D7%91%D7%99,_%D7%91%D7%90%D7%94_%D7%9C%D7%A8%D7%90%D7%95%D7%AA_%D7%90%D7%AA_%D7%94%D7%A7%D7%9E%D7%AA_%D7%94%D7%99%D7%A9%D7%95%D7%91_%D7%94%D7%97%D7%93%D7%A9_%22%D7%94%D7%A2%D7%95-JNF007002.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Csasznik",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1947",
+   "width": 398,
+   "height": 600,
+   "caption": "Rebecca Reuben, head of the Bombay school, visiting the new settlement HaOgen, August 1947"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bene%20Israel%20girls.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bene_Israel_girls.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2014-06-04",
+   "width": 480,
+   "height": 360,
+   "caption": "Rebecca Reuben, seated in the middle, with a Hebrew class at a girls' school, circa 1913"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beni-israel-india-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beni-israel-india-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Encyclopedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1901",
+   "width": 521,
+   "height": 331,
+   "caption": "A Bene Israel family in Bombay, late 19th or early 20th century"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bene%20Israel%20Teachers%20%289144927872%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bene_Israel_Teachers_(9144927872).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SMU Central University Libraries",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1855",
+   "width": 768,
+   "height": 1000,
+   "caption": "Bene Israel teachers in India, circa 1855 to 1862"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -215,7 +215,12 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m6",
+    "m7",
+    "m8",
+    "m10"
    ]
   },
   {
@@ -481,7 +486,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -633,7 +640,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -730,7 +740,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1643,6 +1656,175 @@
     "s2"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nieuwlande%20Verzetsmonument%2002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nieuwlande_Verzetsmonument_02.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerardus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10",
+    "s9"
+   ],
+   "date": "2009-06-07",
+   "width": 2112,
+   "height": 2816,
+   "caption": "אנדרטת ההתנגדות בניוולנדה, מאת פאול הולסקמפ, 1985"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Verzetsheld%20J.%20Post%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Verzetsheld_J._Post_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agaath",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-04-19",
+   "width": 1156,
+   "height": 1839,
+   "caption": "איש ההתנגדות ההולנדי יוהנס פוסט, תמונה משלט זיכרון"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brugstraat%20Nieuwlande.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brugstraat_Nieuwlande.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rinimi",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "2014-04-04",
+   "width": 3605,
+   "height": 2592,
+   "caption": "אנדרטת מלחמה ברחוב ברוחסטראט בניוולנדה, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World%20War%20II%20Memorial%20Nieuwlande.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:World_War_II_Memorial_Nieuwlande.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Marcel Hospers",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 1600,
+   "caption": "אנדרטת מלחמת העולם השנייה בניוולנדה, שהוקמה ב-1995"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20voor%20Johannes%20Post.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monument_voor_Johannes_Post.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frits Pentenga",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-02-11",
+   "width": 2318,
+   "height": 2474,
+   "caption": "האנדרטה ליוהנס פוסט, 2012"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20Johannes%20Post.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_Johannes_Post.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harvey Kneeslapper",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-08-09",
+   "width": 2992,
+   "height": 2992,
+   "caption": "קברו של איש ההתנגדות יוהנס פוסט בבלומנדאל, 2024"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boerderij%20BUR%20MON%20ZORG%2014-1%20-%20Nieuwlande%20-%2020476373%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Boerderij_BUR_MON_ZORG_14-1_-_Nieuwlande_-_20476373_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1200,
+   "height": 900,
+   "caption": "שרטוט אדריכלי של בית חווה בניוולנדה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalerpeel%20Dalerend%20De%20Kleine%20Staarman%20Veenontginningen%20Waterretentiegebied%20Nieuwlande%2012%2006%2003%20905000.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dalerpeel_Dalerend_De_Kleine_Staarman_Veenontginningen_Waterretentiegebied_Nieuwlande_12_06_03_905000.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Characea",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-10-09",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שביל לצד חורשה באזור דאלרפיל וניוולנדה, 2021"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalerpeel%20Dalerend%20De%20Kleine%20Staarman%20Veenontginningen%20Waterretentiegebied%20Nieuwlande.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dalerpeel_Dalerend_De_Kleine_Staarman_Veenontginningen_Waterretentiegebied_Nieuwlande.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Characea",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-10-09",
+   "width": 4032,
+   "height": 3024,
+   "caption": "תעלת מים ושדות באזור דאלרפיל וניוולנדה, 2021"
   }
  ],
  "check": {

@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -170,7 +172,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -212,7 +216,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21",
+    "m22",
+    "m23"
+   ]
   },
   {
    "id": "s3",
@@ -301,7 +309,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +363,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -420,7 +436,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m20"
+   ]
   },
   {
    "id": "s6",
@@ -493,7 +512,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -549,7 +571,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m4",
+    "m11",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -627,7 +656,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -691,7 +724,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +766,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1566,7 +1606,436 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khan%20Tengri%2087%20%28202%29%20%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(202)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jaan Künnap",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1987",
+   "width": 1600,
+   "height": 941,
+   "caption": "Lake Merzbacher in the Tian Shan, 1987"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottfried%20Merzbacher.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottfried_Merzbacher.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "date": "1926",
+   "width": 332,
+   "height": 478,
+   "caption": "A portrait of Gottfried Merzbacher"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teilung%20des%20Inyltschek-Gletscher.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Teilung_des_Inyltschek-Gletscher.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1906",
+   "width": 4470,
+   "height": 1741,
+   "caption": "The Inylchek glacier dividing into two arms, photo by Merzbacher, dated 1906"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Merzbacher%20from%20the%20ISS.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Merzbacher_from_the_ISS.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "date": "2009-10-12",
+   "width": 3072,
+   "height": 2098,
+   "caption": "Lake Merzbacher from the International Space Station, 2009"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blick%20auf%20die%20S%C3%BCdumwallung%20des%20Inyltschek-Tals.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_S%C3%BCdumwallung_des_Inyltschek-Tals.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 4510,
+   "height": 1507,
+   "caption": "The southern wall of the Inylchek valley, photo by Merzbacher, dated 1906"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teil%20des%20zentralen%20Tian-Schan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Teil_des_zentralen_Tian-Schan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s8"
+   ],
+   "date": "1906",
+   "width": 17480,
+   "height": 2884,
+   "caption": "A panorama of part of the central Tian Shan by Gottfried Merzbacher, 1906"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pik%20Nikolai%20Michailowitsch.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pik_Nikolai_Michailowitsch.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "date": "1906",
+   "width": 3193,
+   "height": 2241,
+   "caption": "Nikolai Mikhailovich Peak, photo by Gottfried Merzbacher, dated 1906"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pik%20Semenow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pik_Semenow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 1516,
+   "height": 1166,
+   "caption": "Semenov Peak, photo by Gottfried Merzbacher, dated 1906"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kartenskizze%20des%20Tian-Schan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kartenskizze_des_Tian-Schan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s3"
+   ],
+   "date": "1906",
+   "width": 3232,
+   "height": 1840,
+   "caption": "A sketch map of the Tian Shan by Gottfried Merzbacher, 1906"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%BCckkehr%20des%20Forschungsreisenden%20Ltn.%20Wilhelm%20Filchner%2C%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:R%C3%BCckkehr_des_Forschungsreisenden_Ltn._Wilhelm_Filchner,_1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jaeger & Goergen, München",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1905",
+   "width": 1600,
+   "height": 1244,
+   "caption": "Merzbacher (second from right) at the return of explorer Wilhelm Filchner, 1905"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khan%20Tengri%2087%20%28205%29%20%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(205)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jaan Künnap",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1987",
+   "width": 1600,
+   "height": 1015,
+   "caption": "Ice at Lake Merzbacher in the Tian Shan, 1987"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khan%20Tengri%2087%20%28206%29%20%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(206)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jaan Künnap",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1987",
+   "width": 1600,
+   "height": 1038,
+   "caption": "Ice below the cliffs at Lake Merzbacher, 1987"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Merzbacher%20Lake%20after%20Outburst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julia Neelmeijer",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2012-03-10",
+   "width": 2592,
+   "height": 1944,
+   "caption": "Lake Merzbacher after an outburst, central Tian Shan"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inylchek%20with%20Merzbacher%20Lake%20after%20Outburst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inylchek_with_Merzbacher_Lake_after_Outburst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julia Neelmeijer",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2012-03-10",
+   "width": 2304,
+   "height": 3072,
+   "caption": "The Inylchek glacier with Lake Merzbacher after an outburst"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Merzbacher.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Merzbacher.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "sodmy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 500,
+   "height": 375,
+   "caption": "Lake Merzbacher in the Tian Shan, a lake dammed by a glacier"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inylchek.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inylchek.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Contributors @ OpenStreetMap - OpenCycleMap - Watzmann",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1294,
+   "height": 654,
+   "caption": "A map of the Inylchek glacier in the central Tian Shan"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Khan%20Tengri%2C%20Southern%20Inylchek%20Glacier%2C%20Tien%20Shan%20%E2%80%94%20Golden%20Hour.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Khan_Tengri,_Southern_Inylchek_Glacier,_Tien_Shan_%E2%80%94_Golden_Hour.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maryliflower",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-01",
+   "width": 5383,
+   "height": 3589,
+   "caption": "Khan Tengri, seen from the Southern Inylchek Glacier, 2021"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central%20Tian%20Shan%20mountains.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Central_Tian_Shan_mountains.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chen Zhao",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-07-19",
+   "width": 3192,
+   "height": 2358,
+   "caption": "The central Tian Shan from the air, with Khan Tengri in the center, 2009"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chan%20Tengri.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chan_Tengri.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vit Orava",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-07-25",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Khan Tengri from the northern base camp, 2014"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20melting%20glacier%20surface%20on%20South%20Engilchek%20Glacier%2C%20Central%20Tian%20Shan%2C%20Kyrgyzstan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maryliflower",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-01",
+   "width": 5814,
+   "height": 3876,
+   "caption": "The South Inylchek Glacier from a helicopter, 2021"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karte%20der%20Rosengartengruppe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karte_der_Rosengartengruppe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1884",
+   "width": 2835,
+   "height": 3821,
+   "caption": "A map of the Rosengarten group by Gottfried Merzbacher, 1884"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgian%20Military%20Road%20at%20Sioni.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Georgian_Military_Road_at_Sioni.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2011-07-13",
+   "width": 778,
+   "height": 641,
+   "caption": "The Georgian Military Road at Sioni, photo by Gottfried Merzbacher"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Nizharadze%20and%20his%20relatives%20%28Merzbacher%2C%201901%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Nizharadze_and_his_relatives_(Merzbacher,_1901).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gottfried Merzbacher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2011-07-10",
+   "width": 905,
+   "height": 1079,
+   "caption": "Gabriel Nizharadze and his relatives, photo by Merzbacher, 1901"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

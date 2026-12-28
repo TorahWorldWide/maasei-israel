@@ -210,7 +210,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5",
+    "m6"
    ]
   },
   {
@@ -316,7 +319,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -379,7 +384,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -566,7 +577,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -639,7 +653,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -1555,6 +1571,231 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlterRhein1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AlterRhein1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "böhringer friedrich",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006-11-26",
+   "width": 3008,
+   "height": 2000,
+   "caption": "The Old Rhine near Diepoldsau, on the Austrian-Swiss border, 2006"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gr%C3%BCninger%20vermutlich%20im%20Jahr%201939.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Gr%C3%BCninger_vermutlich_im_Jahr_1939.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1930",
+   "width": 360,
+   "height": 480,
+   "caption": "Paul Grüninger in St. Gallen, probably in 1939"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sankt%20Gallen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sankt_Gallen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schaffhausen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2008-09-11",
+   "width": 2944,
+   "height": 1945,
+   "caption": "View of St. Gallen, 2008"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenkort%20Am%20Rohr%20Lustenau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenkort_Am_Rohr_Lustenau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reutlingendorf",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-15",
+   "width": 8160,
+   "height": 6120,
+   "caption": "Sign at the Am Rohr memorial site in Lustenau, 2024"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alter%20Rhein.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alter_Rhein.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tschubby",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-12",
+   "width": 1476,
+   "height": 1894,
+   "caption": "Map of the Old Rhine between Switzerland and Austria"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Marie%20Musy%20CE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jean-Marie_Musy_CE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chancellerie Fribourg",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-12-11",
+   "width": 628,
+   "height": 758,
+   "caption": "Portrait of Swiss politician Jean-Marie Musy"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20the%20Living%20Quarters.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bedřich Fritta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1941",
+   "width": 1181,
+   "height": 835,
+   "caption": "Drawing from the Theresienstadt ghetto by Bedřich Fritta, 1941 to 1944"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GravePaulAndAliceGrueninger-AuCemetery%20RomanDeckert01012025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GravePaulAndAliceGrueninger-AuCemetery_RomanDeckert01012025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "RomanDeckert",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-01",
+   "width": 3152,
+   "height": 4568,
+   "caption": "The grave of Paul Grüninger and his wife Alice, 2025"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20f%C3%BCr%20Paul%20Gr%C3%BCninger%20-%20Au%20SG.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Paul_Gr%C3%BCninger_-_Au_SG.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reutlingendorf",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-15",
+   "width": 8160,
+   "height": 6120,
+   "caption": "Plaque for Paul Grüninger on his former home in Au, 2024"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehemaliges%20Wohnhaus%20Paul%20Gr%C3%BCninger%20Au%20SG.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehemaliges_Wohnhaus_Paul_Gr%C3%BCninger_Au_SG.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Reutlingendorf",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-15",
+   "width": 6120,
+   "height": 8160,
+   "caption": "The former home of Paul Grüninger, 2024"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20plaque%20to%20Paul%20Gr%C3%BCninger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_to_Paul_Gr%C3%BCninger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-15",
+   "width": 3120,
+   "height": 4160,
+   "caption": "Memorial sign for Paul Grüninger on the street named after him in Petah Tikva, 2022"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albeuve-Musy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albeuve-Musy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roland Zumbuehl",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-05",
+   "width": 1200,
+   "height": 800,
+   "caption": "Monument with a bust of Jean-Marie Musy in Albeuve, 2011"
   }
  ],
  "check": {

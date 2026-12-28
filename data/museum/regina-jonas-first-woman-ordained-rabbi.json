@@ -147,7 +147,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -218,7 +221,8 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -279,7 +283,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +350,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -418,7 +429,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -654,7 +667,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -722,7 +737,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1665,6 +1684,212 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReginaJonas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReginaJonas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Regina Jonas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1939",
+   "width": 470,
+   "height": 722,
+   "caption": "רגינה יונאס, האישה הראשונה שהוסמכה לרבנות"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max%20Dienemann%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max_Dienemann_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1910",
+   "width": 437,
+   "height": 600,
+   "caption": "מקס דינמן, בסביבות 1910"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Tucholskystrasse%209%2C%20Leo-Baeck-Haus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Tucholskystrasse_9,_Leo-Baeck-Haus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-04-12",
+   "width": 1296,
+   "height": 1896,
+   "caption": "בית ליאו בק בברלין, שנבנה ב-1907 כבית הספר הגבוה למדעי היהדות"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReginaJonasbirth.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReginaJonasbirth.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Imperial State of Germany, Berlin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1902-08-04",
+   "width": 3232,
+   "height": 4792,
+   "caption": "תעודת הלידה של רגינה יונאס, ברלין, אוגוסט 1902"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/In%20the%20Living%20Quarters.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:In_the_Living_Quarters.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bedřich Fritta",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1941",
+   "width": 1181,
+   "height": 835,
+   "caption": "ציור של בדז'יך פריטה מגטו טרזיינשטט: \"במגורים\""
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReginaJonas1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReginaJonas1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Brueckels",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2006",
+   "width": 967,
+   "height": 1235,
+   "caption": "דיוקן וציטוט על לוח הזיכרון לרגינה יונאס, רחוב קראוסניק 6, ברלין"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ReginaJonas2%20min.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ReginaJonas2_min.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Brueckels",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2006",
+   "width": 952,
+   "height": 1320,
+   "caption": "לוח הזיכרון לרגינה יונאס ברחוב קראוסניק 6 בברלין, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Synagoge%20Rykestrasse%20Eingang.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Synagoge_Rykestrasse_Eingang.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mazbln",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-09-09",
+   "width": 1536,
+   "height": 2048,
+   "caption": "הכניסה לבית הכנסת ברחוב ריקה בברלין, 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Regina-Jonas-Weg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Regina-Jonas-Weg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Offenbacherjung",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-06-20",
+   "width": 1013,
+   "height": 600,
+   "caption": "שלט הרחוב על שם רגינה יונאס, 2017"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Max-Dienemann-Weg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Max-Dienemann-Weg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Offenbacherjung",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-06-20",
+   "width": 1585,
+   "height": 721,
+   "caption": "שלט הרחוב על שם מקס דינמן באופנבאך, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Regina%20Jonas%20Str%20Kottbusser%20Str%20%28Kreuz%29%20Regina%20Jonas.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Regina_Jonas_Str_Kottbusser_Str_(Kreuz)_Regina_Jonas.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2026-12-03",
+   "width": 2481,
+   "height": 7091,
+   "caption": "עמוד מידע על רגינה יונאס בקרויצברג, ברלין"
   }
  ],
  "check": {

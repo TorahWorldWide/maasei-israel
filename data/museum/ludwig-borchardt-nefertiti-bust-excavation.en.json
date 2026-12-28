@@ -133,7 +133,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -190,7 +192,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m14",
+    "m16",
+    "m20"
    ]
   },
   {
@@ -234,7 +239,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -283,7 +290,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -375,7 +385,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -477,7 +490,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -518,7 +534,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m12",
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -622,7 +642,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -721,7 +743,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m17",
+    "m19",
+    "m21",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1699,6 +1727,381 @@
    ],
    "spoken": "de",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo-of-the-bust-of-Nefertiti-taken-1912-document-of-the-official-division-of-finds-%C2%A9-Deutsche-Orient-Gesellschaft-DOG-Homa-Nasab-for-MuseumViews%20%281%29%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photo-of-the-bust-of-Nefertiti-taken-1912-document-of-the-official-division-of-finds-%C2%A9-Deutsche-Orient-Gesellschaft-DOG-Homa-Nasab-for-MuseumViews_(1)_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo-of-the-bust-of-Nefertiti-taken-1912-document-of-the-official-division-of-finds-©-Deutsche-Orient-Gesellschaft-DOG-Homa-Nasab-for-MuseumViews.jpg",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-12-06",
+   "width": 729,
+   "height": 960,
+   "caption": "The bust of Nefertiti in a 1912 photograph from the division of finds"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20borchardt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_borchardt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Max Liebermann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 287,
+   "height": 360,
+   "caption": "Ludwig Borchardt in an oil painting by Max Liebermann"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amarna-Haus-des-Thutmosis-2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amarna-Haus-des-Thutmosis-2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Didia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 900,
+   "height": 599,
+   "caption": "Remains of the sculptor Thutmose's workshop in Amarna, where the Nefertiti bust was found"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nofretete%20Neues%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philip Pikart",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-11-08",
+   "width": 1282,
+   "height": 1877,
+   "caption": "The bust of Nefertiti in the Neues Museum, Berlin, 2009"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nefertiti%20altes%20Museum2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nefertiti_altes_Museum2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gunnar Bach Pedersen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2007",
+   "width": 834,
+   "height": 1159,
+   "caption": "The bust of Nefertiti seen from its left side, 2007"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nefertiti%20bust%20%28right%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nefertiti_bust_(right).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Magnus Manske",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1408,
+   "height": 1925,
+   "caption": "The right side of the Nefertiti bust, Berlin, December 2005"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nefertiti%20%28Nofretete%20in%20Berlin%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nefertiti_(Nofretete_in_Berlin).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Giovanni from Firenze, Italy",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-04-17",
+   "width": 2848,
+   "height": 4256,
+   "caption": "The bust of Nefertiti seen from the front, Berlin, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nefertiti%20bust%20%28back%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nefertiti_bust_(back).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Magnus Manske",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-12-28",
+   "width": 532,
+   "height": 800,
+   "caption": "The back of the Nefertiti bust, Berlin, December 2005"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20nefertiti1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Queen_nefertiti1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. F. Cinquepalmi assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2003",
+   "width": 1200,
+   "height": 1600,
+   "caption": "Close-up of the face on the bust of Nefertiti"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20James%20Simon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_James_Simon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1895",
+   "width": 667,
+   "height": 700,
+   "caption": "James Simon, Berlin entrepreneur and patron of the arts, around 1895"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nofretete%20Neues%20Museum%20Place.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum_Place.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Xenon 77 assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 1000,
+   "height": 665,
+   "caption": "The room in Berlin's Neues Museum where the Nefertiti bust is displayed, November 2009"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Small%20aten%20temple.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Small_aten_temple.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:User:Markh",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-03-24",
+   "width": 863,
+   "height": 567,
+   "caption": "The Small Temple of the Aten at Akhetaten, 2005"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/GD-EG-Caire-Mus%C3%A9e066.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e066.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Personal picture of Gérard Ducher.",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2006",
+   "width": 1600,
+   "height": 1200,
+   "caption": "Stela of Akhenaten and his family, in the Cairo museum"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhenaten%2C%20Nefertiti%20and%20their%20children.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Akhenaten,_Nefertiti_and_their_children.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "myself ( Gerbil from de.wikipedia)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2006",
+   "width": 2592,
+   "height": 1944,
+   "caption": "A house altar showing Akhenaten, Nefertiti and three of their daughters"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neues%20Museum%20Berlin%20EP1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Neues_Museum_Berlin_EP1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gryffindor stitched by Marku1988",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 4330,
+   "height": 2246,
+   "caption": "Exterior of the Neues Museum in Berlin, October 2009"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20B%20145%20Bild-F014916-0034%2C%20Berlin%2C%20Staatsbesuch%20Vizepr%C3%A4sident%20von%20Zypern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F014916-0034,_Berlin,_Staatsbesuch_Vizepr%C3%A4sident_von_Zypern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Wegmann",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1963",
+   "width": 800,
+   "height": 501,
+   "caption": "Guests view the Nefertiti bust at the Dahlem museum during a state visit, West Berlin, 1963"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-06-20%20Germany%2C%20Berlin%2C%20Neues%20Museum%20DSC%201497%20DxO.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2026-06-20_Germany,_Berlin,_Neues_Museum_DSC_1497_DxO.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Laurens R. Krol",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-06-20",
+   "width": 4542,
+   "height": 3028,
+   "caption": "Visitors pass the bust of Nefertiti in the Neues Museum, Berlin, 2026"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Egypte%20louvre%20173.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Egypte_louvre_173.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guillaume Blanchard , July 2004, Fujifilm S6900 ;",
+   "licence": "CC BY-SA 1.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "date": "2004",
+   "width": 446,
+   "height": 800,
+   "caption": "Akhenaten and Nefertiti, painted limestone statuette in the Louvre"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6nigin%20Nofretete%20Gipsabguss%20Unbemalt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigin_Nofretete_Gipsabguss_Unbemalt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sven Wolter - mediaeclipse.de/photo",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "2009-10-21",
+   "width": 540,
+   "height": 1000,
+   "caption": "An unpainted plaster copy of the Nefertiti bust, Berlin, 2009"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust%20of%20Nefertiti%20at%20the%20Neues%20Museum%2C%20Berlin.stl?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bust_of_Nefertiti_at_the_Neues_Museum,_Berlin.stl",
+   "source_name": "Wikimedia Commons",
+   "credit": "Original artist unknown, 3-D render made by https://www.myminifactory.com/users/Scan%20The%20World",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-10-14",
+   "width": 5120,
+   "height": 2880,
+   "caption": "A 3D computer render of the bust of Nefertiti"
   }
  ],
  "check": {

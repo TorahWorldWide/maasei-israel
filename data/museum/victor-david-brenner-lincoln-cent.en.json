@@ -43,7 +43,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -148,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -196,7 +200,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -238,7 +244,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m13",
+    "m14",
+    "m15",
+    "m17",
+    "m18",
+    "m20",
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s4",
@@ -292,7 +309,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -385,7 +405,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -546,7 +569,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -616,7 +642,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -690,7 +719,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1579,7 +1611,408 @@
    "date": "2015-02-20"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/V.D.%20Brenner%20LCCN2014683744.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:V.D._Brenner_LCCN2014683744.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 4260,
+   "height": 5860,
+   "caption": "V. D. Brenner, photographed by the Bain News Service"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor%20David%20Brenner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Victor_David_Brenner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1909",
+   "width": 787,
+   "height": 1161,
+   "caption": "Victor David Brenner seated in a studio-like setting, 1909"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20Lincoln%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_Lincoln_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner for plaque, Wehwalt took the image",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1907",
+   "width": 1248,
+   "height": 1589,
+   "caption": "Brenner's 1907 Lincoln plaque, which served as the basis for the Lincoln cent"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1909-S%20VDB%20Lincoln%20cent%20reverse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1909-S_VDB_Lincoln_cent_reverse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Coin: Victor David Brenner, Image by Lost Dutchman Rare Coins",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1909",
+   "width": 1120,
+   "height": 1104,
+   "caption": "Reverse of a 1909-S cent, with the initials V.D.B. at the bottom"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lincoln%2C%20Bronze%20Plaque%20by%20Victor%20Brenner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln,_Bronze_Plaque_by_Victor_Brenner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner (plaque); Heritage Auctions (image)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1908",
+   "width": 2465,
+   "height": 3150,
+   "caption": "Bronze plaque of Abraham Lincoln by Victor Brenner, circa 1908"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20One%20Cent%20Obv.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:US_One_Cent_Obv.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Mint",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2014-02-10",
+   "width": 2000,
+   "height": 2000,
+   "caption": "Obverse of a United States cent dated 2013, with Lincoln's portrait"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarsCuriosityRover-Penny-20131002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MarsCuriosityRover-Penny-20131002.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2013",
+   "width": 1607,
+   "height": 1196,
+   "caption": "A 1909 cent on the Curiosity rover's calibration target on Mars, October 2, 2013"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%20incused%20VDB.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_incused_VDB.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Cline",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2015-07-01",
+   "width": 1084,
+   "height": 1036,
+   "caption": "Red arrows mark where Brenner's initials appear on a 2015 cent"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lincoln%20Plaque%20%28Northfield%20Mount%20Hermon%20School%29%20-%20DSC07400.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lincoln_Plaque_(Northfield_Mount_Hermon_School)_-_DSC07400.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner, sculptor",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2013-06-07",
+   "width": 3648,
+   "height": 5472,
+   "caption": "Brenner's 1907 bronze portrait of Lincoln at Northfield Mount Hermon School"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lincoln%20Plaque%20%28Northfield%20Mount%20Hermon%20School%29%20-%20DSC07397.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lincoln_Plaque_(Northfield_Mount_Hermon_School)_-_DSC07397.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner, sculptor",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2013-06-07",
+   "width": 3648,
+   "height": 5472,
+   "caption": "Plaque with the Gettysburg Address and Brenner's Lincoln portrait, Massachusetts"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20Abraham%20Lincoln%2C%20half-length%20portrait%2C%20seated%2C%20right%20profile%20LCCN2013648775.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_Abraham_Lincoln,_half-length_portrait,_seated,_right_profile_LCCN2013648775.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Berger, Anthony, photographer; Brady National Photographic Art Gallery (Washington, D.C.), photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 1020,
+   "height": 1536,
+   "caption": "President Abraham Lincoln in right profile, photographed by Anthony Berger"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BRENNER%2C%20Victor%20David%20%28signed%20check%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BRENNER,_Victor_David_(signed_check).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of American History",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2014-08-15",
+   "width": 4000,
+   "height": 1800,
+   "caption": "A check for one cent signed by Victor David Brenner, 1923"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Clovis%20Delacour%20MET%20AW%2007%20125%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Clovis_Delacour_MET_AW_07_125_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1899",
+   "width": 4000,
+   "height": 3340,
+   "caption": "Plaquette of Clovis Delacour by Brenner, 1899"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anita%20Stuart%20MET%20AW%2007%20125%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anita_Stuart_MET_AW_07_125_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1899",
+   "width": 2722,
+   "height": 2786,
+   "caption": "Plaquette of Anita Stuart by Brenner, 1899"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20B.%20Fulde%20MET%20AW%2007%20125%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_B._Fulde_MET_AW_07_125_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1900",
+   "width": 3139,
+   "height": 2891,
+   "caption": "Medal of Edward B. Fulde by Brenner, 1900"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charities%20and%20Correction%20Medal%20MET%20AW%2098%2010%201-001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Charities_and_Correction_Medal_MET_AW_98_10_1-001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1898",
+   "width": 2800,
+   "height": 2636,
+   "caption": "Charities and Correction Medal by Brenner, 1898"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amerigo%20Vespucci%20MET%20AW%2004%2021%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci_MET_AW_04_21_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1903",
+   "width": 2523,
+   "height": 1924,
+   "caption": "Plaquette of Amerigo Vespucci by Brenner, 1903"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20Prince%20Henry%20of%20Prussia%201902.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_Prince_Henry_of_Prussia_1902.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1902",
+   "width": 766,
+   "height": 816,
+   "caption": "Brenner's medal marking the visit of Prince Henry of Prussia, 1902"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20New%20York%20Public%20Library%20Seal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_New_York_Public_Library_Seal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1909",
+   "width": 729,
+   "height": 942,
+   "caption": "Seal of the New York Public Library, designed by Brenner"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20Carl%20Schurz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_Carl_Schurz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1909",
+   "width": 802,
+   "height": 1148,
+   "caption": "Portrait medallion of Carl Schurz by Brenner"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20Charles%20Eliot%20Norton.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_Charles_Eliot_Norton.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1909",
+   "width": 775,
+   "height": 1079,
+   "caption": "Bust of Charles Eliot Norton by Brenner"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenner%20John%20Paul%20Jones.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenner_John_Paul_Jones.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor David Brenner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1909",
+   "width": 812,
+   "height": 599,
+   "caption": "Medal in honor of John Paul Jones, designed by Brenner"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

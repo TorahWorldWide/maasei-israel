@@ -338,7 +338,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -381,7 +383,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -435,7 +440,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -498,7 +507,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -548,7 +561,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -642,7 +657,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -1687,6 +1705,220 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laila%20Mourad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laila_Mourad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.pinterest.com/pin/637259416071261435/",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1179,
+   "height": 1714,
+   "caption": "לילה מוראד בשנות הארבעים"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ModernEgypt%2C%20Poster%20of%20Yahya%20el%20hub%2C%20COV%20319.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ModernEgypt,_Poster_of_Yahya_el_hub,_COV_319.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Movie studio which produced the film",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1938",
+   "width": 2050,
+   "height": 1740,
+   "caption": "כרזת הסרט יחי האהבה, 1938"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leyla%20Mourad%20and%20Anwar%20Wagdi%20-%20Habib%20el%20Rouh%20%28Darling%20of%20the%20Soul%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leyla_Mourad_and_Anwar_Wagdi_-_Habib_el_Rouh_(Darling_of_the_Soul).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1950",
+   "width": 546,
+   "height": 334,
+   "caption": "לילה מוראד ואנוור ואגדי בסרט חביב אל רוח, בערך 1950"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%BA%D8%B2%D9%84%20%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D8%BA%D8%B2%D9%84_%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1949",
+   "width": 403,
+   "height": 292,
+   "caption": "לילה מוראד (מימין) ושחקנים מאחורי הקלעים של ע'זל אל בנאת, 1949"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leila%20Mourad%20by%20Armand%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leila_Mourad_by_Armand_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Armand",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1950",
+   "width": 397,
+   "height": 613,
+   "caption": "לילה מוראד בצילום של ארמאן, שנות החמישים"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leila%20Mourad%20by%20Armand%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leila_Mourad_by_Armand_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Armand",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1950",
+   "width": 396,
+   "height": 614,
+   "caption": "לילה מוראד בצילום סטודיו של ארמאן, שנות החמישים"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leila%20Mourad%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leila_Mourad_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "[1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1950",
+   "width": 600,
+   "height": 772,
+   "caption": "לילה מוראד, 1950"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Layla--murad2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Layla--murad2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Transferred from en.wikipedia to Commons by User:Alexknight12 using CommonsHelper .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 599,
+   "height": 600,
+   "caption": "לילה מוראד עם יוסף והבי"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laila%20Murad%20watching%20President%20Muhammed%20Naguib%20Photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laila_Murad_watching_President_Muhammed_Naguib_Photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1953",
+   "width": 550,
+   "height": 309,
+   "caption": "לילה מוראד מביטה בתמונה של הנשיא מוחמד נגיב, בערך 1953"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laila%20Murad%20letter%2027-10-1952.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laila_Murad_letter_27-10-1952.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1952-10-27",
+   "width": 1110,
+   "height": 1260,
+   "caption": "מכתב בעניין לילה מוראד, 27 באוקטובר 1952"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laila%20Murad%20converting%20to%20Islam%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laila_Murad_converting_to_Islam_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1947",
+   "width": 620,
+   "height": 330,
+   "caption": "לילה מוראד בעת התאסלמותה, 1947"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anwar%20Wagdi%20%28b-w%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anwar_Wagdi_(b-w).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1955",
+   "width": 375,
+   "height": 500,
+   "caption": "השחקן המצרי אנוור ואגדי"
   }
  ],
  "check": {

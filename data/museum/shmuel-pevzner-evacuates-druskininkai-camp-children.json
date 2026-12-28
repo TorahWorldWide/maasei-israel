@@ -509,7 +509,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -701,7 +705,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m6"
    ]
   }
  ],
@@ -1653,6 +1659,101 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20220625%20Kama%20river%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20220625_Kama_river_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-06-25",
+   "width": 1920,
+   "height": 1080,
+   "caption": "נהר הקאמה, יוני 2022"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Kama%27.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%27Kama%27.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Apollinary Vasnetsov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1895",
+   "width": 1600,
+   "height": 900,
+   "caption": "נהר הקאמה, ציור מאת אפולינרי וסנצוב, 1895"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20210911%20%D0%91%D0%B5%D1%80%D0%B5%D0%B3%20%D0%9A%D0%B0%D0%BC%D1%8B.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20210911_%D0%91%D0%B5%D1%80%D0%B5%D0%B3_%D0%9A%D0%B0%D0%BC%D1%8B.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dmi2002",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-09-11",
+   "width": 4608,
+   "height": 3456,
+   "caption": "גדת נהר הקאמה, ספטמבר 2021"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kibutz%20Gesher%20%281%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kibutz_Gesher_(1).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-11-19",
+   "width": 4608,
+   "height": 3456,
+   "caption": "קיבוץ גשר שבעמק הירדן, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/6-0048-001%20Old%20Gesher%2C%2014-3-15%20-%20981.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:6-0048-001_Old_Gesher,_14-3-15_-_981.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dorontalmi",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-14",
+   "width": 1926,
+   "height": 1284,
+   "caption": "מבט מבעד לחלון באתר גשר הישנה, 2015"
   }
  ],
  "check": {

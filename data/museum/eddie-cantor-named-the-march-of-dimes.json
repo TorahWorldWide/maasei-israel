@@ -167,7 +167,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -233,7 +235,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s3",
@@ -315,7 +325,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2"
    ]
   },
   {
@@ -391,7 +402,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -458,7 +471,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m5"
    ]
   },
   {
@@ -567,7 +582,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -619,7 +636,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -717,7 +737,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1819,6 +1841,275 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantor%20%26%20Temple-FDR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cantor_%26_Temple-FDR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1937",
+   "width": 4345,
+   "height": 5642,
+   "caption": "שירלי טמפל ואדי קנטור חותכים עוגת יום הולדת לנשיא רוזוולט, ינואר 1937"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%201945.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_1945.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Radio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1945-08-23",
+   "width": 731,
+   "height": 937,
+   "caption": "אדי קנטור בתמונת יחסי ציבור לתוכנית הרדיו שלו, 1945"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bert%20Gordon%20Eddie%20Cantor%20NBC.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bert_Gordon_Eddie_Cantor_NBC.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Radio. The photo was cropped by someone else initially, but \"NBC\" can be seen on the right side where the crop was made, along with \"Earl\", which would have",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 398,
+   "height": 566,
+   "caption": "אדי קנטור וברט גורדון ליד המיקרופון בתוכנית רדיו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%20Billboard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_Billboard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1945",
+   "width": 1540,
+   "height": 2295,
+   "caption": "אדי קנטור"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basil%20O%20Connor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basil_O_Connor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 497,
+   "height": 697,
+   "caption": "בזיל או'קונור"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron%20Lung%20%28PSF%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Iron_Lung_(PSF).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pearson Scott Foresman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2019-06-08",
+   "width": 3116,
+   "height": 2659,
+   "caption": "איור של אדם שוכב בריאת ברזל שעוזרת לו לנשום"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Jessel%20and%20Eddie%20Cantor%2C%20circa%201913.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Jessel_and_Eddie_Cantor,_circa_1913.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1913",
+   "width": 478,
+   "height": 597,
+   "caption": "ג'ורג' ג'סל ואדי קנטור בצעירותם, בערך 1913"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddiecantorportrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddiecantorportrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2942,
+   "height": 4171,
+   "caption": "השחקן אדי קנטור"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%20-%201933.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_-_1933.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Goldwyn Studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1933",
+   "width": 700,
+   "height": 833,
+   "caption": "אדי קנטור בתמונת יחסי ציבור לסרט \"שערוריות רומיות\", 1933"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%20and%20Samuel%20Goldwyn%2C%20embroiled%20in%20legal%20suit%20against%20Warner%20Bros.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_and_Samuel_Goldwyn,_embroiled_in_legal_suit_against_Warner_Bros.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Daily News",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1934",
+   "width": 6200,
+   "height": 4960,
+   "caption": "אדי קנטור (משמאל) והמפיק סמואל גולדווין, בערך 1934"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%20and%20daughters%20ad%20postcard%201926.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_and_daughters_ad_postcard_1926.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Millerkins children's shoes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1926-10-20",
+   "width": 554,
+   "height": 810,
+   "caption": "אדי קנטור ושלוש מחמש בנותיו, גלויה מ-1926"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20Cantor%20Midnight%20Rounders.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_Cantor_Midnight_Rounders.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lee and Schubert",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 736,
+   "height": 960,
+   "caption": "עלון פרסום להצגה \"מידנייט ראונדרס\" בכיכוב אדי קנטור"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kid%20Boots%20FilmPoster.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kid_Boots_FilmPoster.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paramount Pictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1926",
+   "width": 1977,
+   "height": 1547,
+   "caption": "כרזת הסרט \"קיד בוטס\" בכיכוב אדי קנטור, 1926"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20cantor%20television%201952.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_cantor_television_1952.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Television Uploaded by We hope at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1952",
+   "width": 1143,
+   "height": 1493,
+   "caption": "אדי קנטור בתמונת יחסי ציבור לתוכנית הטלוויזיה שאירח, 1952"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eddie%20and%20Ida%20Cantor%201952.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eddie_and_Ida_Cantor_1952.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "NBC Radio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1952-01-25",
+   "width": 550,
+   "height": 715,
+   "caption": "אדי ואיידה קנטור חוזרים ממסע באירופה, 1952"
   }
  ],
  "check": {

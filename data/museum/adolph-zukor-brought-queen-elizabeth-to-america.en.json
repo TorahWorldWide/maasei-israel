@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The film",
@@ -170,7 +172,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m19",
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -329,7 +336,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -384,7 +393,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -452,7 +463,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -528,7 +541,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -603,7 +618,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -690,7 +710,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8",
+    "m9",
+    "m10",
+    "m12",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -733,7 +760,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1704,7 +1736,390 @@
    "date": "2011-01-07"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Amours%20de%20la%20reine%20%C3%89lisabeth.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Les_Amours_de_la_reine_%C3%89lisabeth.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Mercanton",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 730,
+   "height": 482,
+   "caption": "Scene from Les Amours de la reine Elisabeth, directed by Louis Mercanton, 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Famous Players Film Company, photograph by Apeda Studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913-05-17",
+   "width": 1659,
+   "height": 2460,
+   "caption": "Adolph Zukor in a Famous Players Film Company photograph, 1913"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Frohman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Frohman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "date": "1907-10-19",
+   "width": 385,
+   "height": 532,
+   "caption": "American theatrical producer Daniel Frohman, 1907"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Members%20of%20the%20Famous%20Players-Lasky%20Corporation-%20left%20to%20right-%20Jesse%20L.%20Lasky%2C%20Adolph%20Zukor%2C%20Samuel%20Goldwyn%2C%20Cecil%20B.%20DeMlle%20and%20Al%20Kaufman%20LCCN2007678306.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Members_of_the_Famous_Players-Lasky_Corporation-_left_to_right-_Jesse_L._Lasky,_Adolph_Zukor,_Samuel_Goldwyn,_Cecil_B._DeMlle_and_Al_Kaufman_LCCN2007678306.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1916",
+   "width": 6499,
+   "height": 5159,
+   "caption": "Lasky, Zukor, Goldwyn, DeMille and Kaufman of Famous Players-Lasky, 1916"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zukor%27s%20wedding%2C%201897.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zukor%27s_wedding,_1897.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1897",
+   "width": 752,
+   "height": 930,
+   "caption": "Adolph Zukor and Lottie Kaufman at their wedding, 1897"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20by%20Apeda%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_by_Apeda_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolph Zukor, Paramount Pictures, Skydance",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922",
+   "width": 1633,
+   "height": 1975,
+   "caption": "Adolph Zukor at a desk, 1922"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Modern%20Musketeer%20%281917%29%20-%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Modern_Musketeer_(1917)_-_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artcraft Pictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917-12-15",
+   "width": 774,
+   "height": 610,
+   "caption": "Zukor, actor Douglas Fairbanks and director Allan Dwan, 1917"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20-%20Jun%201920%20EH%20Cartoon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_-_Jun_1920_EH_Cartoon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lew Merrell (artist)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1920-06-19",
+   "width": 608,
+   "height": 814,
+   "caption": "Cartoon attacking Zukor's control of the film business, June 1920"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1921",
+   "width": 509,
+   "height": 689,
+   "caption": "Promotional photo of Adolph Zukor, 1921"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20-%20Dec%201922%20ETR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_-_Dec_1922_ETR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1922-12-23",
+   "width": 560,
+   "height": 737,
+   "caption": "Adolph Zukor, president of Famous Players-Lasky, December 1922"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anger%20Wolfberg%20Arbuckle%20Zukor%20Schanck%20Newman%20-%20Mar%201919%20MPW.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anger_Wolfberg_Arbuckle_Zukor_Schanck_Newman_-_Mar_1919_MPW.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1919-03-15",
+   "width": 588,
+   "height": 353,
+   "caption": "Zukor, Roscoe Arbuckle and film exhibitors in Kansas City, 1919"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wid%27s%20Year%20Book%201921%20%281921%29%20%2814776880534%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wid%27s_Year_Book_1921_(1921)_(14776880534).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive Book Images",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1921",
+   "width": 1798,
+   "height": 2448,
+   "caption": "Zukor among film company heads in Wid's Year Book, 1921"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1919%20Movies%20Paramount-Artcraft%20Ad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1919_Movies_Paramount-Artcraft_Ad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Don O'Brien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1919",
+   "width": 1200,
+   "height": 1663,
+   "caption": "Advertisement for Paramount-Artcraft pictures, September 1919"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1927",
+   "width": 360,
+   "height": 440,
+   "caption": "Zukor (left) with Paramount's director in Spain, about 1927"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20anniversary%201936.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_anniversary_1936.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Acme Newspictures",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1936-12-04",
+   "width": 1210,
+   "height": 946,
+   "caption": "Dinner marking Zukor's 25th anniversary in the film industry, 1936"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zukor%20at%20the%20mike%20%28Paramount%29%20LCCN2016872580.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zukor_at_the_mike_(Paramount)_LCCN2016872580.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1937",
+   "width": 7942,
+   "height": 10021,
+   "caption": "Adolph Zukor at the microphone, 1937"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dinner%20to%20Adolph%20Zukor%2C%20Hotel%20Australia%2C%20Sydney%2C%20August%201939%20-%20photographer%20Sam%20Hood%20%287731481566%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dinner_to_Adolph_Zukor,_Hotel_Australia,_Sydney,_August_1939_-_photographer_Sam_Hood_(7731481566).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "State Library of New South Wales collection",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1939",
+   "width": 1400,
+   "height": 1051,
+   "caption": "Dinner for Adolph Zukor at the Hotel Australia, Sydney, August 1939"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20graumans.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_graumans.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NativeForeigner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2010-03-17",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Adolph Zukor's signature in concrete at Grauman's Chinese Theatre"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricse%20Sheperd%20Well.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ricse_Sheperd_Well.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ramirez HUN",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2007-08-04",
+   "width": 1800,
+   "height": 1702,
+   "caption": "Shepherd statue over the well Zukor gave his native village of Ricse, 2007"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricse%20Sheperd%20Well%20Inscription.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ricse_Sheperd_Well_Inscription.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ramirez HUN",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2007-08-04",
+   "width": 1280,
+   "height": 1068,
+   "caption": "Inscription on the well Zukor gave Ricse: 1928, renovated in 1987"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20Zukor%20eml%C3%A9kt%C3%A1bla%20%282016%29%2C%202017%20M%C3%A1t%C3%A9szalka.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_Zukor_eml%C3%A9kt%C3%A1bla_(2016),_2017_M%C3%A1t%C3%A9szalka.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017",
+   "width": 1052,
+   "height": 676,
+   "caption": "Plaque for Adolph Zukor on the synagogue in Mateszalka, Hungary, 2017"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

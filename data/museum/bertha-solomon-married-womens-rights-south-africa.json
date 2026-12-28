@@ -58,7 +58,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "תפקיד",
@@ -419,7 +421,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -1638,7 +1642,27 @@
    "date": "1969-08-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bertha%20Solomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bertha_Solomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Standard Encyclopaedia of Southern Africa",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-09-04",
+   "width": 437,
+   "height": 591,
+   "caption": "דיוקן של ברתה סולומון"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -221,7 +221,13 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -727,7 +733,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1762,6 +1770,139 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolfo%20Kaminsky%20tombe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolfo_Kaminsky_tombe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ManoSolo13241324",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-02-18",
+   "width": 3072,
+   "height": 4080,
+   "caption": "הקבר של אדולפו קמינסקי בבית הקברות פר לשז, 2025"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-B10919%2C%20Frankreich%2C%20Internierungslager%20Drancy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B10919,_Frankreich,_Internierungslager_Drancy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wisch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 791,
+   "height": 530,
+   "caption": "הכניסה למחנה דראנסי בצרפת, אוגוסט 1941"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-B10917%2C%20Frankreich%2C%20Internierungslager%20Drancy%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B10917,_Frankreich,_Internierungslager_Drancy_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wisch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 522,
+   "height": 800,
+   "caption": "יהודים שנעצרו בפריז בחלונות מחנה המעצר דראנסי, אוגוסט 1941"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-B10920%2C%20Frankreich%2C%20Paris%2C%20festgenommene%20Juden%20im%20Lager.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B10920,_Frankreich,_Paris,_festgenommene_Juden_im_Lager.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wisch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 792,
+   "height": 537,
+   "caption": "יהודים שנעצרו בפריז מרוכזים במחנה איסוף, אוגוסט 1941"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-S69243%2C%20Frankreich%2C%20Konzentrationslager%20Drancy%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S69243,_Frankreich,_Konzentrationslager_Drancy_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 795,
+   "height": 547,
+   "caption": "יהודים כלואים במחנה דראנסי, צרפת, 1941"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-S69244%2C%20Internierungslager%20Drancy%20in%20Frankreich%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S69244,_Internierungslager_Drancy_in_Frankreich_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 796,
+   "height": 538,
+   "caption": "עורכי דין יהודים שהוחזקו במחנה דראנסי, 1941"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1er%20jour%20de%20l%27an%201943%20au%20camp%20de%20Drancy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1er_jour_de_l%27an_1943_au_camp_de_Drancy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques Gotko",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1943",
+   "width": 576,
+   "height": 703,
+   "caption": "ציור בצבעי מים של ז'אק גוטקו מהיום הראשון של 1943 במחנה דראנסי"
   }
  ],
  "check": {

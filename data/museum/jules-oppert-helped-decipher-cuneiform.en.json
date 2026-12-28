@@ -542,7 +542,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -597,7 +599,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -659,7 +663,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -707,7 +713,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1699,6 +1708,95 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Oppert%20par%20E.Pirou.JPEG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jules_Oppert_par_E.Pirou.JPEG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eugène Pirou",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1883",
+   "width": 798,
+   "height": 1328,
+   "caption": "Jules Oppert, photographed by Eugène Pirou, 1883"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius%20N.%20Oppert%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Julius_N._Oppert_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Norden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 414,
+   "height": 609,
+   "caption": "Orientalist Jules Oppert wearing medals, 19th century"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20de%20Jules%20Oppert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Photographie_de_Jules_Oppert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1850",
+   "width": 337,
+   "height": 445,
+   "caption": "Jules Oppert, a 19th century photograph from the Rémy Oppert collection"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Oppert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jules_Oppert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 470,
+   "height": 583,
+   "caption": "Jules Oppert, philologist and scholar of the ancient Near East"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20de%20Jules%20Oppert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_de_Jules_Oppert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. Lion",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1950",
+   "width": 341,
+   "height": 374,
+   "caption": "Portrait of Jules Oppert by B. Lion, from the Rémy Oppert collection"
   }
  ],
  "check": {

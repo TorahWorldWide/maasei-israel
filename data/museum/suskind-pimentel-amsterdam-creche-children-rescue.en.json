@@ -186,7 +186,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -261,7 +267,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -307,7 +314,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -566,7 +575,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -761,7 +772,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1688,6 +1706,269 @@
    ],
    "spoken": "nl",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%C3%ABtte%20Henriquez%20Pimentel%20%281876-1943%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri%C3%ABtte_Henriquez_Pimentel_(1876-1943).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1943",
+   "width": 1853,
+   "height": 2835,
+   "caption": "Henriëtte Henriquez Pimentel (1876-1943)"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollandsche%20schouwburg%20dutch%20theatre-Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hollandsche_schouwburg_dutch_theatre-Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Yair Haklai",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-08-22",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The Hollandsche Schouwburg theatre building in Amsterdam, 2011"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Walter%20S%C3%BCskind%20%28Bergen%20op%20Zoom%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Walter_S%C3%BCskind_(Bergen_op_Zoom).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FrankOverman",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-06-08",
+   "width": 1617,
+   "height": 1585,
+   "caption": "Memorial stone for Walter Süskind in Bergen op Zoom, 2025"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brug%20237%2C%202018%2C%20plaquette.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brug_237,_2018,_plaquette.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ceescamel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-21",
+   "width": 5312,
+   "height": 2988,
+   "caption": "Plaque to Walter Süskind on the bridge named after him in Amsterdam, 2018"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burgemeester%20Polak%20en%20prof.%20V.d.%20Hulst%20bij%20de%20plaquette%2C%20Bestanddeelnr%20932-4331.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Burgemeester_Polak_en_prof._V.d._Hulst_bij_de_plaquette,_Bestanddeelnr_932-4331.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1982-12-10",
+   "width": 3651,
+   "height": 2424,
+   "caption": "Mayor Polak and Johan van Hulst by a plaque for the help given to Jewish children, 1982"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hulst%2C%20J.W.%20van%20-%20SFA008007111.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hulst,_J.W._van_-_SFA008007111.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Collectie SPAARNESTAD PHOTO/NA/Anefo/Fotograaf onbekend",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "1999",
+   "width": 2442,
+   "height": 3722,
+   "caption": "Portrait of Professor Johan van Hulst"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20T%20Rooswinkel%2C%20Afb%20010005001651.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001651.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "A. T. Rooswinkel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1892",
+   "width": 1305,
+   "height": 1998,
+   "caption": "The Amsterdam theatre in 1892, before it was renamed Hollandsche Schouwburg"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaquette%20onthuld%20ter%20nagedachtenis%20van%20Walter%20Suskind%20nieuwe%20houten%20brug%20over%20N%2C%20Bestanddeelnr%20925-8434.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaquette_onthuld_ter_nagedachtenis_van_Walter_Suskind_nieuwe_houten_brug_over_N,_Bestanddeelnr_925-8434.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1972-08-30",
+   "width": 3684,
+   "height": 2451,
+   "caption": "Süskind's brother at the unveiling of the bridge plaque in Amsterdam, 30 August 1972"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaquette%20onthuld%20ter%20nagedachtenis%20van%20Walter%20Suskind%20nieuwe%20houten%20brug%20over%20N%2C%20Bestanddeelnr%20925-8433.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaquette_onthuld_ter_nagedachtenis_van_Walter_Suskind_nieuwe_houten_brug_over_N,_Bestanddeelnr_925-8433.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1972-08-30",
+   "width": 3684,
+   "height": 2451,
+   "caption": "Chief Rabbi Schuster at the unveiling of the Süskind plaque, Amsterdam, 1972"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Walter%20S%C3%BCskindbrug%20%2830300452285%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Walter_S%C3%BCskindbrug_(30300452285).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016",
+   "width": 5184,
+   "height": 3456,
+   "caption": "The Walter Süskind Bridge in Amsterdam, 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nieuwe%20brug%20over%20Nieuwe%20Herengracht%20bij%20Amstel%20%28nr.%20237%20Amsterdam%2C%20brug%20vanaf%20Ni%2C%20Bestanddeelnr%20925-2851.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nieuwe_brug_over_Nieuwe_Herengracht_bij_Amstel_(nr._237_Amsterdam,_brug_vanaf_Ni,_Bestanddeelnr_925-2851.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "W. Punt for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1972-01-05",
+   "width": 3675,
+   "height": 2448,
+   "caption": "The new bridge over the Nieuwe Herengracht in Amsterdam, January 1972"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Westerbork%20deportation.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Westerbork_deportation.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Preslauer, hold prisoner in camp Westerbork. The work has been made as forced labour, ordered by SS Camp Commander Albert Gemmeker . [ 2 ] [ 3 ]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1944",
+   "width": 663,
+   "height": 474,
+   "caption": "Deportation of prisoners by freight train from the Westerbork camp, the Netherlands"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Hollandsche%20Schouwburg%2C%20Asd-poster%20%28C%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2025_Hollandsche_Schouwburg,_Asd-poster_(C).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ceescamel",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2025-07-12",
+   "width": 3468,
+   "height": 4624,
+   "caption": "Wartime remembrance photos in a display case at the Hollandsche Schouwburg, 2025"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20-%20Hollandsche%20Schouwburg%20%2830003730670%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Hollandsche_Schouwburg_(30003730670).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016",
+   "width": 5184,
+   "height": 3456,
+   "caption": "Facade of the Hollandsche Schouwburg, a memorial site in Amsterdam, 2016"
   }
  ],
  "check": {

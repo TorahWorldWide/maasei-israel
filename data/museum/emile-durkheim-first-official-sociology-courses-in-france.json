@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "המינוי",
@@ -311,7 +313,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -487,7 +491,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -591,7 +600,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -651,7 +663,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -708,7 +724,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1575,7 +1595,248 @@
    "date": "2019-06"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Sorbonne.%20Cours%20d%27Emile%20Durkheim%20dans%20l%27amphith%C3%A9%C3%A2tre%20Guizot.%20RBA%203%3D%20163-1.%20Pi%C3%A8ce%2094.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:La_Sorbonne._Cours_d%27Emile_Durkheim_dans_l%27amphith%C3%A9%C3%A2tre_Guizot._RBA_3%3D_163-1._Pi%C3%A8ce_94.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 3272,
+   "height": 2096,
+   "caption": "הקורס של פרופסור דורקהיים בסורבון בפריז, גלויה"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89mile%20Durkheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1918",
+   "width": 1059,
+   "height": 1440,
+   "caption": "אמיל דורקהיים"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Suicide%2C%20Durkheim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Suicide,_Durkheim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Internet Archive , Zyephyrus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2015-09-11",
+   "width": 342,
+   "height": 599,
+   "caption": "שער הספר ההתאבדות מאת אמיל דורקהיים"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Rules%20of%20the%20Sociological%20Method.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Rules_of_the_Sociological_Method.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1919",
+   "width": 939,
+   "height": 1494,
+   "caption": "כריכת הספר כללי המתודה הסוציולוגית, מהדורה צרפתית משנת 1919"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Durkheim%2C%20Le%20Suicide%2C%20planche%20II.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Durkheim,_Le_Suicide,_planche_II.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emile Durkheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2014-11-01",
+   "width": 867,
+   "height": 964,
+   "caption": "מפת ההתאבדויות בצרפת לפי מחוזות, מתוך ספרו של דורקהיים"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Durkheim%2C%20Le%20Suicide%2C%20planche%20III.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Durkheim,_Le_Suicide,_planche_III.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emile Durkheim",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2014-11-01",
+   "width": 739,
+   "height": 889,
+   "caption": "מפת ההתאבדויות במרכז אירופה, מתוך ספרו של דורקהיים"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.Mauss%201872-1950.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M.Mauss_1872-1950.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Société des Amis du Centre d'Études Sociologiques (SACES)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1950",
+   "width": 2543,
+   "height": 3285,
+   "caption": "דיוקן של מרסל מוס"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A9lestin%20Bougl%C3%A9%201924.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%A9lestin_Bougl%C3%A9_1924.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1924",
+   "width": 340,
+   "height": 440,
+   "caption": "הסוציולוג הצרפתי סלסטן בוגלה, 1924"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20buste%20d%27%C3%89mile%20Durkheim%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_buste_d%27%C3%89mile_Durkheim_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Baudelot",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2005-03-16",
+   "width": 2592,
+   "height": 1944,
+   "caption": "פסל ראש וכתפיים של אמיל דורקהיים, צולם בשנת 2005"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20buste%20d%27%C3%89mile%20Durkheim%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_buste_d%27%C3%89mile_Durkheim_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Baudelot",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2005-03-16",
+   "width": 2592,
+   "height": 1944,
+   "caption": "פניו של אמיל דורקהיים בפסל, מבט מקרוב"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20%C3%89mile%20Durkheim%20260%20rue%20Saint-Jacques%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_%C3%89mile_Durkheim_260_rue_Saint-Jacques_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Celette",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-06-27",
+   "width": 2115,
+   "height": 1870,
+   "caption": "לוח זיכרון לדורקהיים ברחוב סן ז'אק 260 בפריז"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P1010459%20Paris%20V%20Rue%20Saint-Jacques%20n.260%20Emile%20Durkheim%20reductwk.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P1010459_Paris_V_Rue_Saint-Jacques_n.260_Emile_Durkheim_reductwk.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mbzt",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 918,
+   "height": 1500,
+   "caption": "הכניסה לבניין ברחוב סן ז'אק 260 בפריז, 2011"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave%20of%20%C3%89mile%20Durkheim%20in%20Montparnasse%20Cemetery.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grave_of_%C3%89mile_Durkheim_in_Montparnasse_Cemetery.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FULBERT",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-12-13",
+   "width": 3024,
+   "height": 4032,
+   "caption": "קברו של אמיל דורקהיים בבית הקברות מונפרנאס בפריז, 2021"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

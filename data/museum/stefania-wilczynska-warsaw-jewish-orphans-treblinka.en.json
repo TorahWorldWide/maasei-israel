@@ -150,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -265,7 +267,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -326,7 +330,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -428,7 +434,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -632,7 +640,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -727,7 +737,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1803,6 +1817,136 @@
    ],
    "spoken": "pl",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefania%20Wilczy%C5%84ska%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stefania_Wilczy%C5%84ska_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1927",
+   "width": 1260,
+   "height": 1600,
+   "caption": "Stefania Wilczyńska, 1927"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krochmalna%20Street%20orphanage.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Krochmalna_Street_orphanage.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "date": "1940",
+   "width": 480,
+   "height": 368,
+   "caption": "The Jewish orphanage at 92 Krochmalna Street, Warsaw, circa 1935"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Janusz%20Korczak%20-%20Nasz%20Dom%20-%201920-28.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Janusz_Korczak_-_Nasz_Dom_-_1920-28.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1920",
+   "width": 825,
+   "height": 449,
+   "caption": "Staff and children of the Nasz Dom orphanage, with Wilczyńska and Korczak, 1920-1928"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefania%20Wilczy%C5%84ska%20gr%C3%B3b%20symb..JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stefania_Wilczy%C5%84ska_gr%C3%B3b_symb..JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sławomir Pastuszka",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-10",
+   "width": 2372,
+   "height": 3386,
+   "caption": "Symbolic grave of Stefania Wilczyńska, Jewish cemetery, Warsaw, 2015"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefania%20Wilczynska%208.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stefania_Wilczynska_8.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cezary p",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008",
+   "width": 1730,
+   "height": 2600,
+   "caption": "Stefania Wilczyńska's name on the symbolic grave in Warsaw, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%AA%20%D7%94%D7%A0%D7%A6%D7%97%D7%94%20%D7%9C%D7%99%D7%90%D7%A0%D7%95%D7%A9%20%D7%A7%D7%95%D7%A8%D7%A6%27%D7%90%D7%A7%20%D7%91%D7%99%D7%A2%D7%A8%20%D7%99%D7%94%D7%93%D7%95%D7%AA%20%D7%A4%D7%95%D7%9C%D7%99%D7%9F%20%D7%91%D7%94%D7%A8%20%D7%94%D7%A8%D7%95%D7%97.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%AA_%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%99%D7%90%D7%A0%D7%95%D7%A9_%D7%A7%D7%95%D7%A8%D7%A6%27%D7%90%D7%A7_%D7%91%D7%99%D7%A2%D7%A8_%D7%99%D7%94%D7%93%D7%95%D7%AA_%D7%A4%D7%95%D7%9C%D7%99%D7%9F_%D7%91%D7%94%D7%A8_%D7%94%D7%A8%D7%95%D7%97.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אבישי טייכר . The original uploader was Avi1111 at Hebrew Wikipedia .",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2008",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Memorial to Korczak and Wilczyńska, Polish Jewry Forest, Har HaRuach, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pa%C5%84stwowa%20Szko%C5%82a%20Handlowa%20M%C4%99ska%20im.%20J.%20i%20M.%20Roesler%C3%B3w%20w%20Warszawie%20ul.%20Ch%C5%82odna%2033.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pa%C5%84stwowa_Szko%C5%82a_Handlowa_M%C4%99ska_im._J._i_M._Roesler%C3%B3w_w_Warszawie_ul._Ch%C5%82odna_33.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nieznany/unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 2291,
+   "height": 3055,
+   "caption": "The Roesler commercial school building at 33 Chłodna Street, Warsaw, before 1929"
   }
  ],
  "check": {

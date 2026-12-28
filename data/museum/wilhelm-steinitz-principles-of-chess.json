@@ -144,7 +144,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -218,7 +220,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8",
+    "m10",
+    "m14",
+    "m17"
    ]
   },
   {
@@ -274,7 +280,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -354,7 +362,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -408,7 +419,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -530,7 +546,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -585,7 +604,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -636,7 +658,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -704,7 +729,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m19"
+   ]
   }
  ],
  "disagreements": [
@@ -1561,6 +1589,325 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20William-4%20-%20DPLA%20-%209eeab9ac335135c24b69ab7e36fc5354%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_William-4_-_DPLA_-_9eeab9ac335135c24b69ab7e36fc5354_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schumann, Fritz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 2151,
+   "height": 2590,
+   "caption": "וילהלם שטייניץ בתצלום של פריץ שומאן"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Zukertort%20%28l%29%20en%20Wilhelm%20Steinitz%20%28r%29%2C%20WK%20schaken%2C%20New%20Orleans%201886.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johannes_Zukertort_(l)_en_Wilhelm_Steinitz_(r),_WK_schaken,_New_Orleans_1886.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Andre Engels at Dutch Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1886",
+   "width": 438,
+   "height": 430,
+   "caption": "איור של צוקרטורט (משמאל) ושטייניץ על אליפות העולם, ניו אורלינס, 1886"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/International%20Chess%20Magazine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:International_Chess_Magazine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "scanned this from the booklet",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1888",
+   "width": 1881,
+   "height": 2427,
+   "caption": "כריכת כתב העת הבינלאומי לשחמט בעריכת שטייניץ, כרך 4, 1888"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20Wilhelm%201883%20-%20DPLA%20-%2071346d3993a39f8e3e36b7ba3efd93ee.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_Wilhelm_1883_-_DPLA_-_71346d3993a39f8e3e36b7ba3efd93ee.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lilienthal (New Orleans, Louisiana)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1883",
+   "width": 2426,
+   "height": 3253,
+   "caption": "וילהלם שטייניץ, 1883"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%20and%20New%20Orleans%20Chess%20Amateurs%20-%20DPLA%20-%2080cdecc0fceebcbe9a1c5a27ffeb532e.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz_and_New_Orleans_Chess_Amateurs_-_DPLA_-_80cdecc0fceebcbe9a1c5a27ffeb532e.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 5991,
+   "height": 4751,
+   "caption": "שטייניץ ליד לוח השחמט עם שחמטאים חובבים מניו אורלינס"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker-Steinitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker-Steinitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 424,
+   "height": 300,
+   "caption": "לסקר ושטייניץ משחקים שחמט מול קהל"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz1866.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz1866.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 352,
+   "height": 416,
+   "caption": "שטייניץ הצעיר ליד לוח שחמט, 1866"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20William-3%20-%20DPLA%20-%20a443d8b5004ce65f28e3456f10994d78.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_William-3_-_DPLA_-_a443d8b5004ce65f28e3456f10994d78.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Cleveland Public Library as part of a cooperation project. The donation was facilitated by the Digital Public ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1892",
+   "width": 3568,
+   "height": 4446,
+   "caption": "דיוקן מודפס של שטייניץ, 1892"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20William%20%22-1%22%20-%20DPLA%20-%2079f72c9fe0b37b9e127787239e4385e2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_William_%22-1%22_-_DPLA_-_79f72c9fe0b37b9e127787239e4385e2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 1471,
+   "height": 2448,
+   "caption": "כרטיס צילום עם דיוקנו של שטייניץ"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20William-6%20-%20DPLA%20-%2014aa7ef9477056e77578e1aca30a7e8d%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_William-6_-_DPLA_-_14aa7ef9477056e77578e1aca30a7e8d_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Cleveland Public Library as part of a cooperation project. The donation was facilitated by the Digital Public ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 4442,
+   "height": 5614,
+   "caption": "דיוקן של וילהלם שטייניץ"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zukertort%2C%20Johannes%20Hermann%20%22-1%22%20-%20DPLA%20-%20178f6bd2074f2347becb2e4ebeabd45b%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zukertort,_Johannes_Hermann_%22-1%22_-_DPLA_-_178f6bd2074f2347becb2e4ebeabd45b_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Cleveland Public Library as part of a cooperation project. The donation was facilitated by the Digital Public ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 2272,
+   "height": 2836,
+   "caption": "השחמטאי יוהנס הרמן צוקרטורט"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%201883%20chess%20tournament.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:London_1883_chess_tournament.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edward Henry Corbould",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1883-05-05",
+   "width": 676,
+   "height": 859,
+   "caption": "איורים מטורניר השחמט הבינלאומי בלונדון, עם צוקרטורט ושטייניץ למעלה, 1883"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anderssen%2C%20Adolf%20%22-5%22%20-%20DPLA%20-%209ca464339f18b3d8be87fccc68c3ee73%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anderssen,_Adolf_%22-5%22_-_DPLA_-_9ca464339f18b3d8be87fccc68c3ee73_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Cleveland Public Library as part of a cooperation project. The donation was facilitated by the Digital Public ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 3281,
+   "height": 3570,
+   "caption": "דיוקן השחמטאי אדולף אנדרסן"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JHBlackburne%20c1890.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JHBlackburne_c1890.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 275,
+   "height": 375,
+   "caption": "השחמטאי ג'וזף הנרי בלקברן, בסביבות 1890"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm%20Steinitz%20plaque.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wilhelm_Steinitz_plaque.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "photographer: Manka sculptor: Vladimír Oppl (2003)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007",
+   "width": 1408,
+   "height": 1504,
+   "caption": "לוחית לזכר וילהלם שטייניץ ברובע יוזפוב בפראג, 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebhuhn%20Wien%20Steinitz.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rebhuhn_Wien_Steinitz.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFHund",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2015-08-23",
+   "width": 2463,
+   "height": 3693,
+   "caption": "הבית בגולדשמידגאסה 6 בווינה, שבו גר שטייניץ בצעירותו, 2015"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/American%20Chess%20Bulletin%20Vol.%2001%20-%20DPLA%20-%2071c5a7f02c22f16608e340e82662bab6%20%28page%20156%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:American_Chess_Bulletin_Vol._01_-_DPLA_-_71c5a7f02c22f16608e340e82662bab6_(page_156).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "File URL IIIF manifest Catalog record",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1904",
+   "width": 848,
+   "height": 1260,
+   "caption": "עמוד מעלון השחמט האמריקני עם לסקר, מרשל, ינובסקי ושטייניץ, 1904"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamps%20of%20Tajikistan%2C%20035-02.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stamps_of_Tajikistan,_035-02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Post of Tajikistan",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2002",
+   "width": 227,
+   "height": 321,
+   "caption": "בול של טג'יקיסטן עם דיוקנו של וילהלם שטייניץ"
   }
  ],
  "check": {

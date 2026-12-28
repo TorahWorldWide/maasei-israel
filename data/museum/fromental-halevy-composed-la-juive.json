@@ -159,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -219,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -282,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +430,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -612,7 +620,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m8",
+    "m9",
+    "m10",
+    "m12",
+    "m14",
+    "m15",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -660,7 +679,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -1579,6 +1600,280 @@
     "s10"
    ],
    "role": "deed"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fromental%20Elie%20Halevy00.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fromental_Elie_Halevy00.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Étienne Carjat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1860",
+   "width": 2800,
+   "height": 3600,
+   "caption": "המלחין פרומנטל הלוי בתצלום של אטיין קארז'ה, 1860"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fromental%20Hal%C3%A9vy%20by%20Carjat.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fromental_Hal%C3%A9vy_by_Carjat.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Étienne Carjat",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1860",
+   "width": 3200,
+   "height": 4800,
+   "caption": "קריקטורה של המלחין פרומנטל הלוי מאת אטיין קארז'ה, 1860"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madeleine%20Nottes%20%22la%20juive%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Madeleine_Nottes_%22la_juive%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LGLou",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-11-30",
+   "width": 2550,
+   "height": 3506,
+   "caption": "הסופרן מדלן נוטס בתפקיד רחה באופרה \"היהודייה\""
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithograph%20of%20Jacques-Fran%C3%A7ois-Fromental-%C3%89lie%20Hal%C3%A9vy.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lithograph_of_Jacques-Fran%C3%A7ois-Fromental-%C3%89lie_Hal%C3%A9vy.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "E. H. Schroeder",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1831-02-16",
+   "width": 649,
+   "height": 760,
+   "caption": "ליתוגרפיה של פרומנטל הלוי, 1831"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FromentalHal%C3%A9vy%20-cropped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FromentalHal%C3%A9vy_-cropped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artist: François-Séraphin Delpech (1778–1825). Publisher: Grégoire et Deneux",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1825",
+   "width": 2800,
+   "height": 2800,
+   "caption": "דיוקן מודפס של המלחין פרומנטל הלוי בצעירותו"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier%20Nadar%20-%20Jacques%20Fromental%20Hal%C3%A9vy%20%281799-1862%29%2C%20Komponist%20%28Zeno%20Fotografie%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Jacques_Fromental_Hal%C3%A9vy_(1799-1862),_Komponist_(Zeno_Fotografie).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Nadar",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1855",
+   "width": 1000,
+   "height": 1362,
+   "caption": "פרומנטל הלוי בתצלום מהסטודיו של נדאר, בסביבות 1855"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustrirte%20Zeitung%20%281843%29%2002%20012%202%20F%20Hal%C3%A9vy.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Illustrirte_Zeitung_(1843)_02_012_2_F_Hal%C3%A9vy.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Jacob Weber (Hrsg.), 1803–1880",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1843-07-08",
+   "width": 390,
+   "height": 642,
+   "caption": "איור של הלוי שפורסם בעיתון \"אילוסטרירטה צייטונג\", יולי 1843"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galerie%20des%20compositeurs%20dramatiques%20modernes%20-%20Nicolas-Eustache%20Maurin%20%28d.%201850%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Galerie_des_compositeurs_dramatiques_modernes_-_Nicolas-Eustache_Maurin_(d._1850).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "After Nicolas Eustache Maurin",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1844",
+   "width": 850,
+   "height": 678,
+   "caption": "מלחינים שפעלו בפריז ב-1844, גלויה מ-1880 לפי הציור המקורי"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Fromental%20Hal%C3%A9vy%20by%20Charles%20Geoffroy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_Fromental_Hal%C3%A9vy_by_Charles_Geoffroy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles-Michel Geoffroy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1860-05-01",
+   "width": 640,
+   "height": 808,
+   "caption": "דיוקן מודפס של פרומנטל הלוי מאת שארל ז'ופרואה"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fromenthal%20halevy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fromenthal_halevy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Étienne-Gabriel Bocourt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 464,
+   "height": 598,
+   "caption": "דיוקן מודפס של פרומנטל הלוי מאת בוקור, המאה ה-19"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buste%20Halevy%20Palais%20Garnier%20Paris%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buste_Halevy_Palais_Garnier_Paris_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-11",
+   "width": 5184,
+   "height": 3456,
+   "caption": "פסל הראש של הלוי בחזית האופרה גרנייה בפריז, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20Fromenthal%20Hal%C3%A9vy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monument_Fromenthal_Hal%C3%A9vy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henri Linton",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1850",
+   "width": 606,
+   "height": 516,
+   "caption": "חנוכת האנדרטה להלוי בבית הקברות מונמארטר, איור בעיתון מ-1864"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20de%20ville%20paris131.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hotel_de_ville_paris131.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Léonie Halévy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1850",
+   "width": 2304,
+   "height": 3072,
+   "caption": "פסלו של פרומנטל הלוי על בניין עיריית פריז"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Image%20coindre%20victor%20quadrille%20sur%20le%20juif%20errant%20de%20f.%20halevy.%20pour%20le%20piano%20g.32315%201264157.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Image_coindre_victor_quadrille_sur_le_juif_errant_de_f._halevy._pour_le_piano_g.32315_1264157.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Coindre",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1852-04-23",
+   "width": 3000,
+   "height": 2356,
+   "caption": "שער תווי ריקוד לפסנתר לפי \"היהודי הנודד\" של הלוי, 1852"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halevy%20Salle%20poirel%201504106.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Halevy_Salle_poirel_1504106.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "G.Garitan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-12-03",
+   "width": 2547,
+   "height": 1936,
+   "caption": "תבליט דיוקן של הלוי באולם פוארל בננסי, 2022"
   }
  ],
  "check": {

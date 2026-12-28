@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -237,7 +239,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -355,7 +359,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m5",
+    "m6",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -410,7 +421,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -485,7 +498,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -626,7 +641,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1419,7 +1436,178 @@
    "date": "1879"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosetta%20triumphs%20at%20asteroid%20Lutetia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosetta_triumphs_at_asteroid_Lutetia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ESA 2010 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-07-10",
+   "width": 2103,
+   "height": 2078,
+   "caption": "Asteroid Lutetia in a close-up image from the Rosetta spacecraft, July 2010"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hind-Goldschmidt-Luther%20medal.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hind-Goldschmidt-Luther_medal.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "cropped from File:Medal Luther Goldschmidt Hind.jpg The Illustrated London News ‏volume LV page 372 , date: October 9, 1869 https://babel.hathitrust.org/cgi/pt?",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1869-10-09",
+   "width": 850,
+   "height": 840,
+   "caption": "Drawing of a French medal, 1869: Hind, Hermann Goldschmidt (middle) and Luther"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Goldschmidt%20Retrato%20masculino.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Goldschmidt_Retrato_masculino.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hermann Goldschmidt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s5"
+   ],
+   "date": "1841",
+   "width": 691,
+   "height": 862,
+   "caption": "Portrait of a man, oil painting by Hermann Goldschmidt, 1841"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutetia%202415sd.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lutetia_2415sd.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adriano Lolli",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-08-20",
+   "width": 2748,
+   "height": 1836,
+   "caption": "Motion of the asteroid Lutetia among the stars, seen from Earth, 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutetia%2031052010%20Rosetta%20NAVCAM-A.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lutetia_31052010_Rosetta_NAVCAM-A.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ESA",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-06-09",
+   "width": 1080,
+   "height": 869,
+   "caption": "Asteroid Lutetia from 53 million kilometres away, taken by Rosetta, May 2010"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2821%29%20Lutetia%20VLTSPHERE.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:(21)_Lutetia_VLTSPHERE.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "P. Vernazza, M. Ferrais, L. Jorda, J. Hanuš, B. Carry, M. Marsset, M. Brož, R. Fetick, M. Viikinkoski, F. Marchis, F. Vachier, A. Drouard, T. Fusco, M. Birlan, ",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2021-10-12",
+   "width": 580,
+   "height": 600,
+   "caption": "Asteroid Lutetia imaged with the Very Large Telescope, August 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nysa%20size%20comparison%20with%20Ida%20and%20Lutetia.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nysa_size_comparison_with_Ida_and_Lutetia.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nrco0e",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-08-11",
+   "width": 3600,
+   "height": 1800,
+   "caption": "Size comparison of the asteroids Ida, Nysa and Lutetia"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Predicting%20the%20size%20and%20shape%20of%20an%20asteroid%20at%20a%20distance%20%28ann1068a%29.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Predicting_the_size_and_shape_of_an_asteroid_at_a_distance_(ann1068a).tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rosetta OSIRIS team, Dr. Holger Sierks, Dr. Benoit Carry (Paris Observatory), Dr. William Merline (SwRI).",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2010",
+   "width": 9417,
+   "height": 10130,
+   "caption": "Images of the asteroid Lutetia, left, beside a computer model of its shape, right, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s%20impression%20of%20the%20asteroid%20Lutetia%20making%20a%20close%20approach%20to%20a%20planet%20in%20the%20early%20Solar%20System%20%28eso1144b%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_the_asteroid_Lutetia_making_a_close_approach_to_a_planet_in_the_early_Solar_System_(eso1144b).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ESO/M. Kornmesser and Nick Risinger ( skysurvey.org )",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2011",
+   "width": 3600,
+   "height": 2400,
+   "caption": "Artist's impression of the asteroid Lutetia passing close to a young planet"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

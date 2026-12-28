@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -182,7 +184,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -250,7 +260,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -384,7 +398,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -446,7 +462,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -498,7 +516,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -1521,7 +1541,243 @@
    "date": "2003"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frontispiece%20%282%29%20in%20English%20Fairy%20Tales.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frontispiece_(2)_in_English_Fairy_Tales.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1892",
+   "width": 1846,
+   "height": 2518,
+   "caption": "Childe Rowland faces the Elf King, illustration in \"English Fairy Tales\", 1892"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Page%20117%20illustration%20in%20English%20Fairy%20Tales.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Page_117_illustration_in_English_Fairy_Tales.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1892",
+   "width": 1903,
+   "height": 2538,
+   "caption": "\"Jack with his invisible coat\", illustration in \"English Fairy Tales\", 1892"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Page%20118%20illustration%20in%20English%20Fairy%20Tales.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Page_118_illustration_in_English_Fairy_Tales.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Ryland",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1892",
+   "width": 1544,
+   "height": 760,
+   "caption": "Farmyard birds, illustration by Henry Ryland in \"English Fairy Tales\", 1892"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20and%20the%20Beanstalk%20TP%20and%20Frontispiece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jack_and_the_Beanstalk_TP_and_Frontispiece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HappyDayAgain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1807",
+   "width": 700,
+   "height": 500,
+   "caption": "Title page and frontispiece of the first published \"Jack and the Beanstalk\", 1807"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Three%20little%20pigs%201904%20straw%20house.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Three_little_pigs_1904_straw_house.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "L. Leslie Brooke",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1904",
+   "width": 1918,
+   "height": 2440,
+   "caption": "The wolf blows down the straw house, illustration by L. Leslie Brooke, 1904"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halliwell-Phillipps%2C%20James%20Orchard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Halliwell-Phillipps,_James_Orchard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ernest Edwards",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1863",
+   "width": 328,
+   "height": 418,
+   "caption": "James Orchard Halliwell, 1863"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Celtic%20Fairy%20Tales-1892-0005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Celtic_Fairy_Tales-1892-0005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1892",
+   "width": 2475,
+   "height": 3825,
+   "caption": "Title page of Joseph Jacobs's \"Celtic Fairy Tales\", 1892"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map%20in%20Transactions%20of%20the%20Second%20International%20Folk-Congress.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Map_in_Transactions_of_the_Second_International_Folk-Congress.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1891",
+   "width": 2752,
+   "height": 2465,
+   "caption": "Joseph Jacobs's map \"Folk-Tale Europe\", 1891"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Celtic%20Fairy%20Tales%20MET%20DP330561.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Celtic_Fairy_Tales_MET_DP330561.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John D. Batten / Joseph Jacobs",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1895",
+   "width": 2698,
+   "height": 3875,
+   "caption": "Connla and the Fairy Maiden, by John D. Batten, in \"Celtic Fairy Tales\", 1895"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Legend%20of%20Knockmany%20-%20Illustration%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Legend_of_Knockmany_-_Illustration_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John D. Batten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1892",
+   "width": 420,
+   "height": 317,
+   "caption": "John D. Batten's drawing for \"A Legend of Knockmany\" in \"Celtic Fairy Tales\", 1892"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Europa%27s%20Fairy%20Book-1912-0001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Europa%27s_Fairy_Book-1912-0001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 2060,
+   "height": 3152,
+   "caption": "Cover of Jacobs's book of European fairy tales, 1912"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Europa%27s%20Fairy%20Book-1912-0006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Europa%27s_Fairy_Book-1912-0006.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 1877,
+   "height": 2959,
+   "caption": "\"The Marshal tells how he killed the Dragon\", from \"Europa's Fairy Book\", 1912"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aesop%20in%20Bayeux.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aesop_in_Bayeux.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Jacobs",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1889",
+   "width": 666,
+   "height": 791,
+   "caption": "Three of Aesop's fables on the Bayeux Tapestry, drawing credited to Joseph Jacobs, 1889"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

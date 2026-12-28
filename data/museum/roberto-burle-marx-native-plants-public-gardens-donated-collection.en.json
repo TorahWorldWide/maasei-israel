@@ -205,7 +205,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m20",
+    "m21"
    ]
   },
   {
@@ -347,7 +349,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -415,7 +419,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -482,7 +489,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -524,7 +535,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -572,7 +590,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -667,7 +687,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -729,7 +753,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1683,6 +1709,346 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Burle%20Marx%201981.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Roberto_Burle_Marx_1981.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "aroid from San Luis Obispo, CA, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-09-28",
+   "width": 547,
+   "height": 800,
+   "caption": "Landscape designer Roberto Burle Marx, 1981"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%ADtio%20Roberto%20Burle%20Marx%2027.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_27.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Halley Pacheco de Oliveira",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-15",
+   "width": 3888,
+   "height": 2592,
+   "caption": "Pond and plants at the Sítio Roberto Burle Marx, Rio de Janeiro, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%ADtio%20Roberto%20Burle%20Marx%2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Roberto_Burle_Marx_08.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Halley Pacheco de Oliveira",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-15",
+   "width": 3888,
+   "height": 2592,
+   "caption": "Arched building in the garden of the Sítio Roberto Burle Marx, 2009"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burle%20Marx%20%281955%29.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Burle_Marx_(1955).tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1955",
+   "width": 1616,
+   "height": 2381,
+   "caption": "Burle Marx, 1955"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Top%20Down%20View%20of%20Copacabana%20Mosaic%20and%20Palm%20Trees%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Donatas Dabravolskas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-04-09",
+   "width": 3962,
+   "height": 2641,
+   "caption": "The Copacabana wave mosaic and palm trees from above, 2021"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cal%C3%A7ad%C3%A3o%20de%20Copacabana%20-%20Rio%20de%20Janeiro%20%282%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_de_Copacabana_-_Rio_de_Janeiro_(2).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Allan Fraga",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-03-08",
+   "width": 3840,
+   "height": 2880,
+   "caption": "The Copacabana beach promenade, Rio de Janeiro, 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CalcadaoCopacabana.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CalcadaoCopacabana.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andréa Farias Farias",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-08-26",
+   "width": 800,
+   "height": 533,
+   "caption": "The Copacabana promenade by Burle Marx, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave%20wercklei.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Agave_wercklei.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zimbres",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 2112,
+   "height": 2816,
+   "caption": "Agave wercklei at the Burle Marx House, Rio de Janeiro, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina%20da%20Gl%C3%B3ria%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marina_da_Gl%C3%B3ria_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rodrigo Soldon from Rio de Janeiro, Brazil",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-10-30",
+   "width": 3264,
+   "height": 2448,
+   "caption": "Marina da Glória, Rio de Janeiro, seen from a downtown building, 2009"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AterroDoFlamengo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AterroDoFlamengo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Luis Rizo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2005-05-20",
+   "width": 2048,
+   "height": 1536,
+   "caption": "Sign with a map of Flamengo Park, Rio de Janeiro, 2005"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pra%C3%A7a%20C%C3%ADvica%20%28Pra%C3%A7a%20dos%20Cristais%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_C%C3%ADvica_(Pra%C3%A7a_dos_Cristais).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guillermo Arévalo Aucahuasi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-14",
+   "width": 2304,
+   "height": 1728,
+   "caption": "The Plaza of Crystals in Brasília, designed by Roberto Burle Marx, 2010"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/16-10-2015%20Pal%C3%A1cio%20do%20Jaburu%20%2822131155023%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:16-10-2015_Pal%C3%A1cio_do_Jaburu_(22131155023).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Michel Temer",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2015-10-16",
+   "width": 4928,
+   "height": 3264,
+   "caption": "A rhea in the Burle Marx garden in front of the Jaburu Palace, October 2015"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venezuela%20-%20Caracas%20-%20Parque%20del%20Este%20%2858%29-Venezuela%20-%20Caracas%20-%20Parque%20del%20Este%20%2872%29-4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Venezuela_-_Caracas_-_Parque_del_Este_(58)-Venezuela_-_Caracas_-_Parque_del_Este_(72)-4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paolo Costa Baldi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-12-11",
+   "width": 5498,
+   "height": 2039,
+   "caption": "The southern lake in Parque del Este, Caracas, Venezuela, 2011"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20del%20este%20caracas%20venezuela%202008.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parque_del_este_caracas_venezuela_2008.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheiber Borrego",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 800,
+   "height": 550,
+   "caption": "Parque del Este, Caracas, Venezuela, 2008"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Itamaraty%20Palace%20interior%20room%2012.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Itamaraty_Palace_interior_room_12.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "mishmoshimoshi",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-01-24",
+   "width": 1134,
+   "height": 850,
+   "caption": "The modernist interior garden of the Itamaraty Palace, Brasília"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Itamaraty%20andre%20brito%202008.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Itamaraty_andre_brito_2008.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andre Brito - Professor e Designer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2008-04-21",
+   "width": 2576,
+   "height": 1932,
+   "caption": "The Itamaraty Palace in Brasília and the pool in front of it, 2008"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acervo%20-%20Congresso%20Nacional%20%2851330992610%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acervo_-_Congresso_Nacional_(51330992610).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agência Senado from Brasilia, Brazil",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2021-07-22",
+   "width": 4145,
+   "height": 2763,
+   "caption": "Tapestry by Roberto Burle Marx, 1973, at Brazil's National Congress"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acervo%20art%C3%ADstico%20do%20Pal%C3%A1cio%20do%20Planalto%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acervo_art%C3%ADstico_do_Pal%C3%A1cio_do_Planalto_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "José Cruz/Agência Brasil",
+   "licence": "CC BY 3.0 br",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+   "date": "2016-01-27",
+   "width": 4928,
+   "height": 3280,
+   "caption": "Panel by Burle Marx in the Planalto Palace, Brasília, 2016"
   }
  ],
  "check": {

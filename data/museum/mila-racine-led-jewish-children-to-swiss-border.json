@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -157,7 +159,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -327,7 +331,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -630,7 +636,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -1684,7 +1693,65 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mila%20Racine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mila_Racine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s4"
+   ],
+   "date": "2018-08-16",
+   "width": 393,
+   "height": 535,
+   "caption": "מילה רסין, חברת הצבא היהודי ותנועת הנוער הציוני"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1985-0417-15%2C%20Ravensbr%C3%BCck%2C%20Konzentrationslager.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0417-15,_Ravensbr%C3%BCck,_Konzentrationslager.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1939",
+   "width": 878,
+   "height": 611,
+   "caption": "אסירות בעבודת פרך במחנה הריכוז רוונסבריק, 1939"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%2009%2015%20KZ%20Ravensbr%C3%BCck%20Texled%20Weberei%20IMG%203054.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2015_09_15_KZ_Ravensbr%C3%BCck_Texled_Weberei_IMG_3054.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr. Karl-Heinz Hochhaus",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2015-09-15",
+   "width": 606,
+   "height": 435,
+   "caption": "אסירות עובדות במפעל האריגה במחנה רוונסבריק"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -126,7 +126,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -414,7 +416,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -516,7 +520,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -612,7 +621,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -682,7 +695,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1787,6 +1804,214 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007Computex%20e21Forum-MartinCooper.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rico Shen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 2304,
+   "height": 3072,
+   "caption": "Martin Cooper with a DynaTAC prototype from 1973, Taipei, June 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Cooper%2C%20Two%20Antennas%2C%20October%202010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Martin_Cooper,_Two_Antennas,_October_2010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GS200",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 1860,
+   "height": 1644,
+   "caption": "Martin Cooper standing in front of two antennas"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorola%20DynaTAC%208000X.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_8000X.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avicente05",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-12-02",
+   "width": 650,
+   "height": 583,
+   "caption": "The Motorola DynaTAC 8000X mobile phone"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DynaTAC8000X.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DynaTAC8000X.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Redrum0486",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 399,
+   "height": 977,
+   "caption": "A Motorola DynaTAC 8000X from 1984 with an early British Telecom badge"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilton%20NY%20sunny%20low%20jeh.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hilton_NY_sunny_low_jeh.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jim.henderson",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2010",
+   "width": 3084,
+   "height": 3168,
+   "caption": "The Hilton hotel seen across Sixth Avenue, New York, July 2010"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorola%20DynaTAC%20and%20Samsung%20Galaxy%20Note%20Edge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Umut Çolak",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2021-11-22",
+   "width": 6000,
+   "height": 4000,
+   "caption": "A Motorola DynaTAC beside a Samsung Galaxy Note Edge, 2021"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007Computex%20e21Forum%20Maloney%20Cooper.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum_Maloney_Cooper.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rico Shen",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 2304,
+   "height": 1728,
+   "caption": "Sean Maloney (left) and Martin Cooper, 2007"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Cooper%20and%20Arlene%20Harris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Martin_Cooper_and_Arlene_Harris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeffrey J Schwartz",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-04-05",
+   "width": 620,
+   "height": 620,
+   "caption": "Martin Cooper and Arlene Harris, 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/53rd%20St%206th%20Av%20td%2024%20-%20Hilton%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:53rd_St_6th_Av_td_24_-_Hilton_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tdorante10",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 5472,
+   "height": 3648,
+   "caption": "The Midtown Hilton at Sixth Avenue and 53rd Street, New York, April 2018"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/53rd%20St%206th%20Av%20td%2009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:53rd_St_6th_Av_td_09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tdorante10",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 5472,
+   "height": 3648,
+   "caption": "Taxis on Sixth Avenue, across from the Midtown Hilton, New York, March 2018"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Medal%20of%20Technology%20and%20Innovation.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Medal_of_Technology_and_Innovation.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mico Kaufman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1984",
+   "width": 360,
+   "height": 356,
+   "caption": "The National Medal of Technology and Innovation"
   }
  ],
  "check": {

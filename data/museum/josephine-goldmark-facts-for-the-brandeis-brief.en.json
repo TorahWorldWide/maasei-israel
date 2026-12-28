@@ -399,7 +399,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -525,7 +528,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -657,7 +661,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -705,7 +711,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -1731,6 +1743,172 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JosephineClaraGoldmark1912.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JosephineClaraGoldmark1912.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "No photographer credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1912-10-01",
+   "width": 472,
+   "height": 658,
+   "caption": "Josephine Clara Goldmark, photograph published in October 1912"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandeis%20office%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brandeis_office_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1916",
+   "width": 467,
+   "height": 453,
+   "caption": "Louis Brandeis (center) in his law offices in Boston, January 1916"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandeisl%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brandeisl_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1916",
+   "width": 2011,
+   "height": 2681,
+   "caption": "Louis Brandeis, about 1916"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BRANDEIS%2C%20LOUIS%20D.%20JUSTICE%20LCCN2016857621.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BRANDEIS,_LOUIS_D._JUSTICE_LCCN2016857621.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1905",
+   "width": 8139,
+   "height": 10339,
+   "caption": "Justice Louis D. Brandeis holding a document"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Image%20of%20Triangle%20Shirtwaist%20Factory%20fire%20on%20March%2025%20-%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Image_of_Triangle_Shirtwaist_Factory_fire_on_March_25_-_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1911",
+   "width": 675,
+   "height": 884,
+   "caption": "The Triangle Shirtwaist Factory fire, March 25, 1911"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds%20fill%20the%20street%20and%20watch%20as%20the%20Asch%20Building%2C%20location%20of%20the%20Triangle%20Waist%20Company%2C%20burns%2C%20March%2025%2C%201911%20%285279143669%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crowds_fill_the_street_and_watch_as_the_Asch_Building,_location_of_the_Triangle_Waist_Company,_burns,_March_25,_1911_(5279143669).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 4971,
+   "height": 3273,
+   "caption": "Crowds fill the street as the Triangle factory building burns, March 25, 1911"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crowds%20gather%20to%20mourn%20Triangle%20fire%20victims%20the%20day%20after%20the%20tragedy%2C%20March%2026%2C%201911%20%285279080747%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crowds_gather_to_mourn_Triangle_fire_victims_the_day_after_the_tragedy,_March_26,_1911_(5279080747).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 5670,
+   "height": 4296,
+   "caption": "Crowds mourn the victims of the Triangle fire, March 26, 1911"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20newspaper%20photograph%20of%20an%20internal%20staircase%20in%20the%20Asch%20Building%20after%20the%20Triangle%20fire%20%285279144863%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_newspaper_photograph_of_an_internal_staircase_in_the_Asch_Building_after_the_Triangle_fire_(5279144863).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 2893,
+   "height": 3787,
+   "caption": "Internal staircase in the Asch Building after the Triangle fire, newspaper photo, 1911"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20cartoon%20referring%20to%20the%20Triangle%20fire%20depicts%20a%20factory%20owner%2C%20his%20coat%20bedecked%20with%20the%20dollar%20signs%2C%20holding%20a%20door%20closed%20while%20workers%20shut%20inside%20struggle%20to%20escape%20amid%20flames%20and%20smoke.%20%285279750340%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_cartoon_referring_to_the_Triangle_fire_depicts_a_factory_owner,_his_coat_bedecked_with_the_dollar_signs,_holding_a_door_closed_while_workers_shut_inside_struggle_to_escape_amid_flames_and_smoke._(5279750340).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kheel Center",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-10-04",
+   "width": 4230,
+   "height": 3556,
+   "caption": "Cartoon on the Triangle fire: a factory owner holds a door shut on workers, 1911"
   }
  ],
  "check": {

@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "הכנר",
@@ -154,7 +156,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s2",
@@ -410,7 +416,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -522,7 +530,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -584,7 +597,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -647,7 +662,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -721,7 +740,19 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m20",
+    "m21",
+    "m22",
+    "m23"
+   ]
   }
  ],
  "disagreements": [
@@ -1665,7 +1696,422 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Menzel%201853%20Joseph%20Joachim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Menzel_1853_Joseph_Joachim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolph von Menzel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1854",
+   "width": 1525,
+   "height": 1932,
+   "caption": "יוזף יואכים מנגן בכינור, ציור בגיר צבעוני מאת אדולף פון מנצל, 1854"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanover-Square-Rooms.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hanover-Square-Rooms.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Hosmer Shepherd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1830",
+   "width": 599,
+   "height": 411,
+   "caption": "אולמות הנובר סקוור בלונדון, איור מאת תומס הוסמר שפרד, בערך 1830"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolph%20von%20Menzel%20-%20Joseph%20Joachim%20%2B%20Clara%20Schumann%20%28Zeichnung%201854%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Adolph_von_Menzel_-_Joseph_Joachim_%2B_Clara_Schumann_(Zeichnung_1854).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolph von Menzel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1854",
+   "width": 1600,
+   "height": 1337,
+   "caption": "יואכים בכינור וקלרה שומאן בפסנתר, רפרודוקציה של ציור של מנצל מ-1854"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joachim%20by%20K%C3%BChnel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joachim_by_K%C3%BChnel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eduard Kühnel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1851",
+   "width": 1800,
+   "height": 2200,
+   "caption": "יוזף יואכים בצעירותו, דיוקן מאת אדוארד קינל"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%20%28photo%20by%20Julius%20Allgeyer%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim_(photo_by_Julius_Allgeyer).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julius Allgeyer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 2000,
+   "height": 2997,
+   "caption": "יוזף יואכים עם כינורו, תצלום מאת יוליוס אלגאייר"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Lamplight%20Study-%20Herr%20Joachim%20by%20George%20Frederick%20Watts.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_Lamplight_Study-_Herr_Joachim_by_George_Frederick_Watts.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Frederic Watts",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1868",
+   "width": 605,
+   "height": 768,
+   "caption": "יוזף יואכים מנגן, ציור מאת ג'ורג' פרדריק ווטס, 1868"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herr%20Joseph%20Joachim%2C%201868%20%287643162442%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Herr_Joseph_Joachim,_1868_(7643162442).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Media Museum from UK",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2012-07-25",
+   "width": 2000,
+   "height": 1563,
+   "caption": "תצלום של יוזף יואכים מ-1868 באלבום של הצלמת קמרון"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%20%28photo%20by%20Reutlinger%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim_(photo_by_Reutlinger).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "either Charles Reutlinger (1816-1880?) or Léopold-Émile Reutlinger (1863-1937)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 955,
+   "height": 1398,
+   "caption": "יוזף יואכים, תצלום מהסטודיו של רויטלינגר בפריז"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%20e%20Amalie%20Weiss.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim_e_Amalie_Weiss.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Transferred from en.wikipedia to Commons by Magog the Ogre using CommonsHelper . Original : private collection .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 466,
+   "height": 814,
+   "caption": "יוזף יואכים ואמליה וייס"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Gartenlaube%20%281873%29%20b%20611.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1873)_b_611.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "various",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1808,
+   "height": 1432,
+   "caption": "יוזף ואמליה יואכים, איור מכתב העת די גרטנלאובה, 1873"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%20Quartet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim_Quartet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unattributed",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 4672,
+   "height": 3624,
+   "caption": "רביעיית יואכים בקונצרט: האליר, וירט, יואכים והאוסמן"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joachim%20Quartett.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joachim_Quartett.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ferdinand Schmutzer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1904",
+   "width": 723,
+   "height": 492,
+   "caption": "רביעיית יואכים, תחריט מאת פרדיננד שמוצר, 1904"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 656,
+   "height": 1072,
+   "caption": "יוזף יואכים יושב עם כינורו, גלויה עם הכיתוב פרופ' יואכים"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%2C%201904.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim,_1904.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Singer Sargent",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1904",
+   "width": 848,
+   "height": 1024,
+   "caption": "יוזף יואכים, ציור שמן מאת ג'ון סינגר סרג'נט, 1904"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%2C%20by%20Philip%20Alexius%20de%20L%C3%A1szl%C3%B3%2C%201903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim,_by_Philip_Alexius_de_L%C3%A1szl%C3%B3,_1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Philip de László",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1903",
+   "width": 821,
+   "height": 1000,
+   "caption": "יוזף יואכים, ציור מאת פיליפ דה לאסלו, 1903"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Ernst%20Forberg%20-%20Portrait%20des%20Violinisten%20Joseph%20Joachim%2C%201899.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Ernst_Forberg_-_Portrait_des_Violinisten_Joseph_Joachim,_1899.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Ernst Forberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1899",
+   "width": 1066,
+   "height": 1600,
+   "caption": "הכנר יוזף יואכים, תצריב מאת קרל ארנסט פורברג, 1899"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Joachim%27s%20birthplace%20in%20Kittsee%20-%20Austria%20%28former%20Hungarian%20Kingdom%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Joachim%27s_birthplace_in_Kittsee_-_Austria_(former_Hungarian_Kingdom).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zsujan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-27",
+   "width": 4160,
+   "height": 3120,
+   "caption": "בית הולדתו של יוזף יואכים בקיטזה שבאוסטריה אחרי שיפוץ, 2019"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JJ%27s%20memorial%20plaque%20on%20his%20birthplace%20in%20Kittsee%20-%20Austria%20%28former%20Hungarian%20Kingdom%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JJ%27s_memorial_plaque_on_his_birthplace_in_Kittsee_-_Austria_(former_Hungarian_Kingdom).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zsujan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-27",
+   "width": 3120,
+   "height": 4160,
+   "caption": "לוח זיכרון ליוזף יואכים על בית הולדתו בקיטזה שבאוסטריה"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%A9nz%C3%BCgyminiszt%C3%A9rium%2C%20Joachim%20J%C3%B3zsef%20eml%C3%A9kt%C3%A1bla%2C%202019%20Lip%C3%B3tv%C3%A1ros.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:P%C3%A9nz%C3%BCgyminiszt%C3%A9rium,_Joachim_J%C3%B3zsef_eml%C3%A9kt%C3%A1bla,_2019_Lip%C3%B3tv%C3%A1ros.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2019",
+   "width": 792,
+   "height": 589,
+   "caption": "לוח בבודפשט המציין את הופעתו הראשונה של יואכים ב-17 במרץ 1839"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canon%20Allegretto%20-%20Joseph%20Joachim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canon_Allegretto_-_Joseph_Joachim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joseph Joachim (1831–1907), Austrian/Hungarian/German violinist, conductor, composer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2015-02-28",
+   "width": 1945,
+   "height": 1269,
+   "caption": "קנון בכתב ידו של יוזף יואכים, ברלין, 29 בדצמבר 1892"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20F%C3%BCrstenbrunner%20Weg%2069%20%28West%29%20Joseph%20und%20Amalie%20Joachim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_F%C3%BCrstenbrunner_Weg_69_(West)_Joseph_und_Amalie_Joachim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-10-11",
+   "width": 2827,
+   "height": 1777,
+   "caption": "קבר הכבוד של יוזף ואמליה יואכים בברלין, 2010"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Joseph-Joachim-Platz%20%28Grunew%29%20Joseph%20Joachim.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Joseph-Joachim-Platz_(Grunew)_Joseph_Joachim.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-19",
+   "width": 1851,
+   "height": 1392,
+   "caption": "שלט זיכרון בכיכר יוזף יואכים בשכונת גרונוולד בברלין, 2009"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DBPB%201969%20347%20Adolph%20von%20Menzel%20Joseph%20Joachim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DBPB_1969_347_Adolph_von_Menzel_Joseph_Joachim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolph von Menzel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009",
+   "width": 720,
+   "height": 840,
+   "caption": "בול ברלינאי מ-1969 עם דיוקן יואכים, לציון 100 שנה לבית הספר למוזיקה"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

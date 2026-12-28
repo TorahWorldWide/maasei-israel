@@ -205,7 +205,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -266,7 +269,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m9"
    ]
   },
   {
@@ -405,7 +410,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -447,7 +457,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -510,7 +523,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -615,7 +632,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -678,7 +697,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -736,7 +757,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1582,6 +1606,286 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90299%20%D7%A0%D7%AA%D7%9F%20%D7%A7%D7%90%D7%A1%D7%95%D7%98%D7%95.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90299_%D7%A0%D7%AA%D7%9F_%D7%A7%D7%90%D7%A1%D7%95%D7%98%D7%95.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "אביעד 299",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 776,
+   "height": 1134,
+   "caption": "נתן קאסוטו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%20%D7%A7%D7%90%D7%A1%D7%95%D7%98%D7%95%20%D7%91%D7%9E%D7%99%D7%9C%D7%90%D7%A0%D7%95.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%A7%D7%90%D7%A1%D7%95%D7%98%D7%95_%D7%91%D7%9E%D7%99%D7%9C%D7%90%D7%A0%D7%95.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-01-04",
+   "width": 677,
+   "height": 1128,
+   "caption": "משפחת קאסוטו במילאנו, 1942"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Via%20de%27%20pucci%206%2C%20pietra%20d%27inciampo%20di%20nathan%20cassuto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Via_de%27_pucci_6,_pietra_d%27inciampo_di_nathan_cassuto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Francesco Bini",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-03-17",
+   "width": 1464,
+   "height": 1392,
+   "caption": "אבן הנגף לזכר נתן קאסוטו ברחוב פוצ'י בפירנצה, שבו נעצר ב-26.11.1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firenze%20synagoga%202009.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Firenze_synagoga_2009.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "דני",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2009",
+   "width": 1142,
+   "height": 1434,
+   "caption": "בית הכנסת הגדול של פירנצה, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elia%20Dalla%20Costa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elia_Dalla_Costa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dmitri Kessel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1958",
+   "width": 826,
+   "height": 1096,
+   "caption": "הקרדינל אליה דלה קוסטה, אוקטובר 1958"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Complessivo%20Pietre%20d%27inciampo%20a%20Firenze%2C%20Via%20dei%20Pucci%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Complessivo_Pietre_d%27inciampo_a_Firenze,_Via_dei_Pucci_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bradipo Lento",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-03-06",
+   "width": 4499,
+   "height": 857,
+   "caption": "אבני נגף ברחוב פוצ'י: משמאל נתן קאסוטו, ולצידו ארבע אבנים למשפחת לסקר"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinagoga%20di%20firenze%2C%20lapide.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sinagoga_di_firenze,_lapide.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "sailko",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2008-09-07",
+   "width": 2048,
+   "height": 1536,
+   "caption": "לוח זיכרון עם שמות בחצר בית הכנסת של פירנצה, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20Florence%20ext.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_Florence_ext.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 331,
+   "height": 462,
+   "caption": "בית הכנסת של פירנצה בתמונה ישנה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20firenze%20sinagoga.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_firenze_sinagoga.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Ventura",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 327,
+   "height": 608,
+   "caption": "שער הכניסה לבית הכנסת של פירנצה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beit%20Haknesset%20IMG%204635.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beit_Haknesset_IMG_4635.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Own work",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-10",
+   "width": 2736,
+   "height": 3648,
+   "caption": "הקשתות בחזית בית הכנסת הגדול של פירנצה, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Via%20de%27%20pucci%2C%20casa%20con%20stemma%20carnesecchi%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Via_de%27_pucci,_casa_con_stemma_carnesecchi_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2021-03-19",
+   "width": 3456,
+   "height": 5184,
+   "caption": "בית ברחוב פוצ'י בפירנצה, 2021"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Veduta%20da%20palazzo%20pucci%2C%20verso%20via%20de%27%20pucci.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Veduta_da_palazzo_pucci,_verso_via_de%27_pucci.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014-05-24",
+   "width": 3456,
+   "height": 2304,
+   "caption": "מבט מגג ארמון פוצ'י בפירנצה לכיוון רחוב פוצ'י, 2014"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elia%20Dalla%20Costa%20-%20Palazzo%20Vescovile%20-%20Padova.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elia_Dalla_Costa_-_Palazzo_Vescovile_-_Padova.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Giuseppe Mincato",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 800,
+   "height": 1200,
+   "caption": "דיוקן של אליה דלה קוסטה בארמון הבישוף בפדובה, מאת ג'וזפה מינקאטו"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Malmantile%2C%20eremo%20di%20Lecceto%20-%20Busto%20del%20cardinale%20Elia%20Dalla%20Costa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Malmantile,_eremo_di_Lecceto_-_Busto_del_cardinale_Elia_Dalla_Costa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pufui PcPifpef",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-10",
+   "width": 3432,
+   "height": 4169,
+   "caption": "פסל ראש וחזה של הקרדינל אליה דלה קוסטה במנזר לצ'טו"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Duomo%20di%20firenze%2C%20tomba%20del%20cardinale%20elia%20dalla%20costa.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Duomo_di_firenze,_tomba_del_cardinale_elia_dalla_costa.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "sailko",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-06-21",
+   "width": 3528,
+   "height": 2280,
+   "caption": "מצבת הקרדינל אליה דלה קוסטה בקתדרלה של פירנצה, 2013"
   }
  ],
  "check": {

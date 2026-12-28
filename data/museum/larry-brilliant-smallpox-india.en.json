@@ -143,7 +143,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -409,7 +412,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -685,7 +691,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -735,7 +743,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1678,6 +1694,232 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20in%202023%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_in_2023_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christopher Michel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-10-25",
+   "width": 7362,
+   "height": 10964,
+   "caption": "Larry Brilliant, 2023"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahima%20Banu.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahima_Banu.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CDC/ World Health Organization Stanley O. Foster M.D., M.P.H.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1975",
+   "width": 1382,
+   "height": 2130,
+   "caption": "Two-year-old Rahima Banu, a smallpox patient in Bangladesh, 1975"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20-%20Photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_-_Photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cashinj",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-05-11",
+   "width": 2848,
+   "height": 4288,
+   "caption": "Portrait of Larry Brilliant, 2006"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamshedpur%28Tatanagar%29%20railway%20station%20main%20entrance%20-%20panoramio%20-%20devx.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jamshedpur(Tatanagar)_railway_station_main_entrance_-_panoramio_-_devx.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "devx",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 1024,
+   "height": 768,
+   "caption": "Main entrance of Tatanagar railway station in Jamshedpur, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatanagar%20025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tatanagar_025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gryphusone",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2008-07-15",
+   "width": 640,
+   "height": 480,
+   "caption": "A long-distance express train at Tatanagar Junction, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20at%20Spotlight%20Health%20Aspen%20Ideas%20Festival%202015%20-%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_at_Spotlight_Health_Aspen_Ideas_Festival_2015_-_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bluerasberry",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-26",
+   "width": 4160,
+   "height": 3120,
+   "caption": "Larry Brilliant at the Aspen Ideas Festival, 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%2C%20Jakaya%20Kikwete%2C%20Bruce%20McNamer%20at%20TEDGlobal%202007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant,_Jakaya_Kikwete,_Bruce_McNamer_at_TEDGlobal_2007.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erik (HASH) Hersman from Orlando",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-06-07",
+   "width": 2256,
+   "height": 1496,
+   "caption": "Larry Brilliant, left, with Tanzanian President Jakaya Kikwete, Arusha, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20in%202023%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_in_2023_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christopher Michel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-10-25",
+   "width": 7848,
+   "height": 10464,
+   "caption": "Larry Brilliant, photographed by Christopher Michel, 2023"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Larry%20Brilliant%20%283007695104%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dr._Larry_Brilliant_(3007695104).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JD Lasica from Pleasanton, CA, US",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-11-08",
+   "width": 1920,
+   "height": 1080,
+   "caption": "Dr. Larry Brilliant speaking on stage, November 2008"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20of%20Google%20Foundation%20laughs%20at%20Yossi%20Vardi%27s%20jokes%20%282218343921%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_of_Google_Foundation_laughs_at_Yossi_Vardi%27s_jokes_(2218343921).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Scoble from Half Moon Bay, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2008-01-25",
+   "width": 4256,
+   "height": 2832,
+   "caption": "Larry Brilliant laughing at Yossi Vardi's jokes, 2008"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LarryBrilliantJI1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LarryBrilliantJI1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joi Ito",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2009-04-20",
+   "width": 3826,
+   "height": 2574,
+   "caption": "Larry Brilliant, 2009"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Brilliant%20at%20Vintage%20TED.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Larry_Brilliant_at_Vintage_TED.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Steve Jurvetson",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-09-13",
+   "width": 2596,
+   "height": 1623,
+   "caption": "Larry Brilliant at Vintage TED, 2019"
   }
  ],
  "check": {

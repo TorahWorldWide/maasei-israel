@@ -288,7 +288,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -362,7 +364,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m10",
+    "m17",
+    "m19",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -410,7 +418,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9",
+    "m16",
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -458,7 +471,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -587,7 +603,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m18"
+   ]
   },
   {
    "id": "s9",
@@ -665,7 +684,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -715,7 +738,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1736,6 +1766,367 @@
    ],
    "spoken": "es",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Placa%20fundadores%20Scadta%202%20parque%20Funadores%20Barranquilla.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Placa_fundadores_Scadta_2_parque_Funadores_Barranquilla.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-17",
+   "width": 960,
+   "height": 1280,
+   "caption": "לוח שמו של ארנסטו קורטיסוז בפארק המייסדים בברנקייה, 2026"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensamble%20hidroaviones%20Junkers%20F13%20de%20Scadta.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ensamble_hidroaviones_Junkers_F13_de_Scadta.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mauricio Umana",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2012-11-19",
+   "width": 640,
+   "height": 436,
+   "caption": "הרכבת מטוסי הים יונקרס במוסכי סקאדטה, אוגוסט 1920"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hangar%20SCADTA%201922%20%2851312094238%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hangar_SCADTA_1922_(51312094238).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mauricio Umana from Miami, US",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2021-07-14",
+   "width": 5020,
+   "height": 3588,
+   "caption": "המוסך של סקאדטה בווראנייו, 1922"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hellmuth%20von%20Krohn%20en%20Girardot.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hellmuth_von_Krohn_en_Girardot.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mauricio Umana",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2010-05-25",
+   "width": 644,
+   "height": 452,
+   "caption": "הטייס הלמוט פון קרון מגיע לעיר חירארדוט שעל נהר המגדלנה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martires-8junio1924-bocasdeceniza.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Martires-8junio1924-bocasdeceniza.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1924-06-24",
+   "width": 618,
+   "height": 420,
+   "caption": "תמונת זיכרון לחללי בוקאס דה סניסה, 8 ביוני 1924"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1924-junio-6%20lugaraccidente%20%2840742347633%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1924-junio-6_lugaraccidente_(40742347633).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "maumana",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-04-26",
+   "width": 1849,
+   "height": 1124,
+   "caption": "מקום התרסקות המטוס טולימה של סקאדטה בברנקייה, 8 ביוני 1924"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SCADTA%20Junkers%20W%2034%20%22Magdalena%22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SCADTA_Junkers_W_34_%22Magdalena%22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "date": "1920",
+   "width": 1955,
+   "height": 1261,
+   "caption": "מטוס הים מגדלנה של סקאדטה על גדת נהר, שנות העשרים"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Los%20Fundadores%20-%20Bulevar%20Carrera%2054%20-%20Monumento%20fundadores%20SCADTA.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parque_Los_Fundadores_-_Bulevar_Carrera_54_-_Monumento_fundadores_SCADTA.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tecsie (Augusto Sisa)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-29",
+   "width": 5184,
+   "height": 3456,
+   "caption": "האנדרטה למייסדי סקאדטה בפארק המייסדים בברנקייה, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MonumentoMartiresAviacionBarranquilla.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MonumentoMartiresAviacionBarranquilla.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-03-04",
+   "width": 960,
+   "height": 1280,
+   "caption": "האנדרטה לחללי התעופה בפארק המייסדים בברנקייה, 2024"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pista%20del%20Aeropuerto%20Internacional%20Ernesto%20Cortissoz%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pista_del_Aeropuerto_Internacional_Ernesto_Cortissoz_-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "jorgegomez117",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 927,
+   "height": 660,
+   "caption": "מסלול הנחיתה של נמל התעופה הבינלאומי ארנסטו קורטיסוז, 2007"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/30%20mar%2008%20-%20Torre%20de%20Control%20Aeropuerto%20Ernesto%20Cortissoz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:30_mar_08_-_Torre_de_Control_Aeropuerto_Ernesto_Cortissoz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2008-03-30",
+   "width": 1200,
+   "height": 1600,
+   "caption": "מגדל הפיקוח של נמל התעופה ארנסטו קורטיסוז, 2008"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A320-Avianca.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A320-Avianca.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jcolombia2007",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009-02-11",
+   "width": 800,
+   "height": 600,
+   "caption": "מטוס של חברת אוויאנקה בנמל התעופה ארנסטו קורטיסוז, 2009"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salas%20de%20espera%20del%20Cortissoz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Salas_de_espera_del_Cortissoz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Grupo Aeroportuario del Caribe S.A.S.",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-06-20",
+   "width": 700,
+   "height": 409,
+   "caption": "אולם המתנה מחודש בנמל התעופה ארנסטו קורטיסוז, 2018"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz%20Hammer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fritz_Hammer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mauricio Umana",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-04-26",
+   "width": 1200,
+   "height": 1741,
+   "caption": "פריץ האמר, הטייס הראשי של סקאדטה"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Werner%20K%C3%A4mmerer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Werner_K%C3%A4mmerer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maumana",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-11-17",
+   "width": 615,
+   "height": 799,
+   "caption": "פסל ראשו של ורנר קמרר, שחזור דיגיטלי מתצלום ישן"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crew%20Atlantico-Pacifico%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crew_Atlantico-Pacifico_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mauricio Umana",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2019-02-03",
+   "width": 960,
+   "height": 811,
+   "caption": "הצוות של סירות התעופה אטלנטיקו ופסיפיקו בברנקייה, 1925"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Placa%20fundadores%20Scadta%205%20parque%20Funadores%20Barranquilla.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Placa_fundadores_Scadta_5_parque_Funadores_Barranquilla.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-17",
+   "width": 960,
+   "height": 1280,
+   "caption": "לוח שמו של אלברטו טיטיין, ממייסדי סקאדטה, בברנקייה, 2026"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Placa%20fundadores%20Scadta%203%20parque%20Funadores%20Barranquilla.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Placa_fundadores_Scadta_3_parque_Funadores_Barranquilla.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-17",
+   "width": 960,
+   "height": 1280,
+   "caption": "לוח שמו של ורנר קמרר, ממייסדי סקאדטה, בברנקייה, 2026"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bquilla%20-%2018%20ago%202007%20133.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bquilla_-_18_ago_2007_133.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jdvillalobos",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-08-18",
+   "width": 1600,
+   "height": 1200,
+   "caption": "הבניין הישן של חברת אוויאנקה, 2007"
   }
  ],
  "check": {

@@ -152,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -294,7 +296,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -344,7 +348,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -1658,6 +1665,81 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AddisView.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AddisView.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DaneyWiki",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-10-30",
+   "width": 2048,
+   "height": 1366,
+   "caption": "Skyline of Addis Ababa seen from Sheger Park, 2020"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Addis%20Ababa%20from%20the%20air.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_from_the_air.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sneedicture",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-02-05",
+   "width": 3000,
+   "height": 4000,
+   "caption": "Addis Ababa from the air, February 2022"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Addis%20Ababa%20September%202022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_September_2022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mjr74",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-09-06",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Addis Ababa during the rainy season, September 2022"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pott%27s%20disease%20in%20a%20mummy%20of%20a%20priest%20of%20Ammon%2C%2021st%20Dynasty%20Wellcome%20M0019338.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pott%27s_disease_in_a_mummy_of_a_priest_of_Ammon,_21st_Dynasty_Wellcome_M0019338.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/35/28/1ef597bc23cb704dd40ca9a4976c.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0019338.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2556,
+   "height": 4265,
+   "caption": "Mummy of a priest with Pott's disease, its spine protruding, 21st Dynasty"
   }
  ],
  "check": {

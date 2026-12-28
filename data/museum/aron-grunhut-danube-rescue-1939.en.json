@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -154,7 +156,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -694,7 +698,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1679,7 +1690,140 @@
    "date": "2017-03-30"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Aron%20Gr%C3%BCnhut%20Bratislava.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Aron_Gr%C3%BCnhut_Bratislava.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "P Janoviček",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-03",
+   "width": 2736,
+   "height": 3648,
+   "caption": "Memorial plaque to Aron Grünhut on Heydukova Street, Bratislava, 2016"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aron%20Gr%C3%BCnhut.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aron_Gr%C3%BCnhut.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Martin Mózer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-03",
+   "width": 1235,
+   "height": 1664,
+   "caption": "Portrait of Aron Grünhut, in an image that looks like a negative"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orthodox%20Synagogue%2C%20Heydukova%20street%2C%20Bratislava.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orthodox_Synagogue,_Heydukova_street,_Bratislava.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kelovy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-06-27",
+   "width": 2816,
+   "height": 2112,
+   "caption": "The Orthodox synagogue on Heydukova Street, Bratislava, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava%20Orthodoxe%20Synagoge%20562.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bratislava_Orthodoxe_Synagoge_562.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2019-02-18",
+   "width": 3264,
+   "height": 4896,
+   "caption": "Front of the Orthodox synagogue on Heydukova Street, 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava%20Orthodoxe%20Synagoge%20564.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bratislava_Orthodoxe_Synagoge_564.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2019-02-18",
+   "width": 4896,
+   "height": 3264,
+   "caption": "The row of columns of the Orthodox synagogue in Bratislava, 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava%20Heydukova%20ulica%20tabula%20na%20budove%20synagogy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bratislava_Heydukova_ulica_tabula_na_budove_synagogy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Zelizňák",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-09-09",
+   "width": 1063,
+   "height": 1130,
+   "caption": "Information sign about the synagogue on Heydukova Street, Bratislava, 2010"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava%20tabula%20Heydukova%20ulica.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bratislava_tabula_Heydukova_ulica.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Zelizňák",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-09-19",
+   "width": 1858,
+   "height": 2658,
+   "caption": "Memorial tablet on Heydukova Street, Bratislava, 2010"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

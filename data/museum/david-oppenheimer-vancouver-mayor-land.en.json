@@ -252,7 +252,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -635,7 +637,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -732,7 +737,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1660,6 +1667,80 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20David.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_David.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wadds. Bros. Studio",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1896",
+   "width": 1130,
+   "height": 1249,
+   "caption": "David Oppenheimer, mayor of Vancouver from 1888 to 1891"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DavidOppenheimer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DavidOppenheimer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bobanny",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2007-08-03",
+   "width": 889,
+   "height": 1200,
+   "caption": "Statue of David Oppenheimer, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20Park%20%285674465960%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_Park_(5674465960).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guilhem Vellut from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-04-30",
+   "width": 3648,
+   "height": 2736,
+   "caption": "Oppenheimer Park in spring, 2011"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20Park%202026.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_Park_2026.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canmenwalker",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026",
+   "width": 4032,
+   "height": 3024,
+   "caption": "Oppenheimer Park, 2026"
   }
  ],
  "check": {

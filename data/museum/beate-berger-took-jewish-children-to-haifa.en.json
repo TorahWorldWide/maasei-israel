@@ -695,7 +695,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1629,6 +1631,25 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krayon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Krayon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Omer berner",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014",
+   "width": 4928,
+   "height": 3264,
+   "caption": "Kiryat Bialik seen from the air, 2014"
   }
  ],
  "check": {

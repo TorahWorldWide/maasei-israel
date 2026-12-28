@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Name",
@@ -213,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -282,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -659,7 +665,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1587,7 +1595,64 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahel%20straus%201905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rahel_straus_1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1905",
+   "width": 765,
+   "height": 1200,
+   "caption": "Rahel Goitein, later Straus, as a medical student at Heidelberg, around 1905"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karlsruhe%20-%20Neustadt%20-%20Rahel%20-%20Straus%20-%20Str.%20-%20panoramio.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Neustadt_-_Rahel_-_Straus_-_Str._-_panoramio.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Baden de",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014",
+   "width": 1280,
+   "height": 904,
+   "caption": "Rahel-Straus-Straße in Karlsruhe"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lessing-Gymnasium%20Karlsruhe2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lessing-Gymnasium_Karlsruhe2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Voskos",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-02-11",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The Lessing-Gymnasium high school in Karlsruhe, 2011"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

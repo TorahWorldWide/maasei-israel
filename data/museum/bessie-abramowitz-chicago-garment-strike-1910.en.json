@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -168,7 +170,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -240,7 +244,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -309,7 +316,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -481,7 +491,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -568,7 +580,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -672,7 +688,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1718,7 +1738,224 @@
    "date": "2023-09"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bessie%20Abramowitz%20Hillman.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bessie_Abramowitz_Hillman.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1910",
+   "width": 480,
+   "height": 861,
+   "caption": "Bessie Abramowitz, around 1910"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bessie%20Abramowitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bessie_Abramowitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amalgamated Clothing Workers of America",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1922",
+   "width": 2699,
+   "height": 3000,
+   "caption": "Bessie Abramowitz, 1922"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industries%20of%20War%20-%20Uniforms%20-%20Coats%20%26%20Breeches%20-%20INDUSTRIES%20OF%20WAR%2C%20UNIFORMS%2C%20COATS%2C%20ETC.%20Partial%20view%20of%20one%20of%20Hart%20Schaffner%20%26%20Marx%20tailoring%20sections%20at%20work%20on%20trousers%20for%20War%20Department%20-%20NARA%20-%2045490356.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Uniforms_-_Coats_%26_Breeches_-_INDUSTRIES_OF_WAR,_UNIFORMS,_COATS,_ETC._Partial_view_of_one_of_Hart_Schaffner_%26_Marx_tailoring_sections_at_work_on_trousers_for_War_Department_-_NARA_-_45490356.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1917",
+   "width": 9243,
+   "height": 6193,
+   "caption": "A Hart Schaffner & Marx tailoring section at work on army trousers, 1917 to 1918"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industries%20of%20War%20-%20Uniforms%20-%20Coats%20%26%20Breeches%20-%20MANUFACTURING%20UNIFORMS%20FOR%20the%20War%20Department%20at%20the%20Plant%20of%20the%20Hart%2C%20Schaffner%20%26%20Marx%20Co.%2C%20Chicago%2C%20Ill.%20Cutting%20trousers%20-%20NARA%20-%2045490418.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Uniforms_-_Coats_%26_Breeches_-_MANUFACTURING_UNIFORMS_FOR_the_War_Department_at_the_Plant_of_the_Hart,_Schaffner_%26_Marx_Co.,_Chicago,_Ill._Cutting_trousers_-_NARA_-_45490418.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1917",
+   "width": 9243,
+   "height": 6193,
+   "caption": "Cutting trousers at the Hart, Schaffner & Marx plant in Chicago, 1917 to 1918"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industries%20of%20War%20-%20Uniforms%20-%20Coats%20%26%20Breeches%20-%20INDUSTRIES%20OF%20WAR%2C%20UNIFORMS%2C%20COATS%2C%20ETC.%20Hart%20Schaffner%20%26%20Marx%20trousers%20pressers%20working%20on%20garments%20for%20War%20Department%20-%20NARA%20-%2045490342.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Uniforms_-_Coats_%26_Breeches_-_INDUSTRIES_OF_WAR,_UNIFORMS,_COATS,_ETC._Hart_Schaffner_%26_Marx_trousers_pressers_working_on_garments_for_War_Department_-_NARA_-_45490342.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1917",
+   "width": 9243,
+   "height": 6193,
+   "caption": "Hart Schaffner & Marx trousers pressers at work, 1917 to 1918"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industries%20of%20War%20-%20Uniforms%20-%20Coats%20%26%20Breeches%20-%20MANUFACTURING%20UNIFORMS%20FOR%20the%20War%20Department%20at%20the%20Plant%20of%20the%20Hart%2C%20Schaffner%20%26%20Marx%20Co.%2C%20Chicago%2C%20Ill.%20Inspection%20of%20trousers%20for%20War%20Department%20-%20NARA%20-%2045490420.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Uniforms_-_Coats_%26_Breeches_-_MANUFACTURING_UNIFORMS_FOR_the_War_Department_at_the_Plant_of_the_Hart,_Schaffner_%26_Marx_Co.,_Chicago,_Ill._Inspection_of_trousers_for_War_Department_-_NARA_-_45490420.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917",
+   "width": 9243,
+   "height": 6193,
+   "caption": "Inspecting army trousers at Hart, Schaffner & Marx, Chicago, 1917 to 1918"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Industries%20of%20War%20-%20Uniforms%20-%20Coats%20%26%20Breeches%20-%20INDUSTRIES%20OF%20WAR%2C%20UNIFORMS%2C%20COATS%2C%20ETC.%20Section%20of%20employees%27%20lunch%20room%2C%20Hart%20Schaffner%20%26%20Marx%2C%20tailoring%20division%20-%20NARA%20-%2045490368.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Industries_of_War_-_Uniforms_-_Coats_%26_Breeches_-_INDUSTRIES_OF_WAR,_UNIFORMS,_COATS,_ETC._Section_of_employees%27_lunch_room,_Hart_Schaffner_%26_Marx,_tailoring_division_-_NARA_-_45490368.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author or not provided",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1917",
+   "width": 9243,
+   "height": 6193,
+   "caption": "The employees' lunch room at Hart Schaffner & Marx, 1917 to 1918"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Union%20Label%2C%20Amalgamated%20Clothing%20Workers%20of%20America%2C%201919.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Union_Label,_Amalgamated_Clothing_Workers_of_America,_1919.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amalgamated Clothing Workers of America",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1919",
+   "width": 2622,
+   "height": 1428,
+   "caption": "Union label of the Amalgamated Clothing Workers of America, 1919"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HSM%20overcoat%20%281904%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HSM_overcoat_(1904).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1904-01-29",
+   "width": 684,
+   "height": 1492,
+   "caption": "Advertisement for a Hart Schaffner & Marx overcoat, 1904"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hart%20Schaffner%20and%20Marx%20Clothes%20%283092752793%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hart_Schaffner_and_Marx_Clothes_(3092752793).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miami U. Libraries - Digital Collections",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1900",
+   "width": 799,
+   "height": 507,
+   "caption": "Trade card for Hart Schaffner and Marx clothes, circa 1900"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Both%20sides.%20Washington%2C%20D.C.%2C%20Oct.%2011.%20Sidney%20Hillman%2C%20President%20of%20the%20Amalgamated%20Clothing%20workers%2C%20and%20Donald%20Nelson%2C%20%28right%29%20Chairman%20of%20the%20First%20Industry%20Committee%20under%20the%20new%20LCCN2016874129.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Both_sides._Washington,_D.C.,_Oct._11._Sidney_Hillman,_President_of_the_Amalgamated_Clothing_workers,_and_Donald_Nelson,_(right)_Chairman_of_the_First_Industry_Committee_under_the_new_LCCN2016874129.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1938",
+   "width": 10106,
+   "height": 8130,
+   "caption": "Clothing workers' president Sidney Hillman with Donald Nelson, Washington, 1938"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Before%20the%20opening%20gong.%20Washington%2C%20D.C.%20March%208.%20Big%20three%20of%20the%20Labor%20Nonpartisan%20League%20pictured%20just%20before%20the%20gong%20sounded%20to%20open%20the%20convention%20of%20the%20League%20in%20Washington%20today.%20LCCN2016871312.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Before_the_opening_gong._Washington,_D.C._March_8._Big_three_of_the_Labor_Nonpartisan_League_pictured_just_before_the_gong_sounded_to_open_the_convention_of_the_League_in_Washington_today._LCCN2016871312.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harris & Ewing, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1937",
+   "width": 9995,
+   "height": 8019,
+   "caption": "John L. Lewis, Sidney Hillman and George L. Berry, Washington, 8 March 1937"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

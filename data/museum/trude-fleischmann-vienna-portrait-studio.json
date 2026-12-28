@@ -263,7 +263,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -450,7 +452,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -1598,6 +1602,42 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trude%20Fleischmann%20%281895%E2%80%931990%29%20a.%201930%20%C2%A9%20Annie%20%28Anna%29%20Schulz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trude_Fleischmann_(1895%E2%80%931990)_a._1930_%C2%A9_Annie_(Anna)_Schulz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anna (Anni, Annie) Schulz (1897–1943) http://sammlungenonline.albertina.at/?query=/record/ccid=[ADD2A4C20C6243218F5F4D6A0D712AEB]&label=Bio-Bibliografie%20zur%2",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1931",
+   "width": 1448,
+   "height": 1602,
+   "caption": "טרודה פליישמן ליד מצלמה, בתצלום של אנה שולץ, לפני 1931"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claire%20Bauroff%20Binder.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Claire_Bauroff_Binder.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Binder",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 367,
+   "height": 384,
+   "caption": "קלייר באורוף בתצלום של אלכסנדר בינדר, 1925"
   }
  ],
  "check": {

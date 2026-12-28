@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -180,7 +182,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -305,7 +309,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -425,7 +431,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -509,7 +522,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -726,7 +743,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1622,7 +1642,247 @@
    "date": "1987"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigismund%20Mohr.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigismund_Mohr.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1893",
+   "width": 536,
+   "height": 680,
+   "caption": "דיוקן של זיגיסמונד מוהר"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apres-midi%20d%20ete%20sur%20la%20terrasse%20Dufferin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apres-midi_d_ete_sur_la_terrasse_Dufferin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis-Prudent Vallée",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1880",
+   "width": 450,
+   "height": 532,
+   "caption": "אחר צהריים של קיץ בטיילת דאפרין בקוויבק, בערך 1880"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scierie%20chute%20Montmorency%201887.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Scierie_chute_Montmorency_1887.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1887",
+   "width": 760,
+   "height": 248,
+   "caption": "מפלי מונמורנסי והמנסרה שלידם, בערך 1887"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebec%20-%20Chutes%20de%20Montmorency.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Quebec_-_Chutes_de_Montmorency.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Christophe BENOIST",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-08-05",
+   "width": 5801,
+   "height": 3867,
+   "caption": "מפלי מונמורנסי בקוויבק, אוגוסט 2018"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quebec%20-%20Terrasse%20Dufferin%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Quebec_-_Terrasse_Dufferin_05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Selbymay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-11",
+   "width": 4681,
+   "height": 3054,
+   "caption": "טיילת דאפרין מול שאטו פרונטנאק בקוויבק, אפריל 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigismund%20Mohr%20%281927-1893%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigismund_Mohr_(1927-1893).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-03",
+   "width": 2000,
+   "height": 1500,
+   "caption": "לוח זיכרון לזיגיסמונד מוהר ברחוב סנט אורסול 1 בקוויבק, 2018"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigismund%20Mohr%20-%201%20rue%20Sainte-Ursule%20%28La%20Cit%C3%A9-Limoilou%29%20Quebec%20QC.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigismund_Mohr_-_1_rue_Sainte-Ursule_(La_Cit%C3%A9-Limoilou)_Quebec_QC.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-03",
+   "width": 2000,
+   "height": 1500,
+   "caption": "רחוב סנט אורסול בקוויבק, ומשמאל בית מספר 1 שבו גר מוהר, 2018"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20du%20Premier%20bureau%20central%20a%20Quebec.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_du_Premier_bureau_central_a_Quebec.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeangagnon",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-12-27",
+   "width": 3864,
+   "height": 5152,
+   "caption": "לוח במקום מרכזיית הטלפון הראשונה בקוויבק, שמוהר היה מנהלה הראשון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/12%20phot.%20st%C3%A9r%C3%A9oscopiques%20du%20Qu%C3%A9bec%2C%20dont%20les%20navires%20Qu%C3%A9bec%2C%20Montr%C3%A9al%20et%20Magnet%2C%20par%20J.%20G.%20Parks%2C%20phot.%20%C3%A0%20Montr%C3%A9al.%20Don%20J.%20Jackson%20en%201887%20-%20btv1b532464748%20%2823%20of%2024%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:12_phot._st%C3%A9r%C3%A9oscopiques_du_Qu%C3%A9bec,_dont_les_navires_Qu%C3%A9bec,_Montr%C3%A9al_et_Magnet,_par_J._G._Parks,_phot._%C3%A0_Montr%C3%A9al._Don_J._Jackson_en_1887_-_btv1b532464748_(23_of_24).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Parks, James George (1836-1895). Photographe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1887",
+   "width": 2153,
+   "height": 1122,
+   "caption": "מפלי מונמורנסי בתצלום סטריאוסקופי של ג'יימס ג'ורג' פארקס"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chute%20Montmorency%20BAnQ%20P560S1P1028.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chute_Montmorency_BAnQ_P560S1P1028.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Livernois",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 2076,
+   "height": 3153,
+   "caption": "מפלי מונמורנסי בזרימה חזקה, בערך 1900"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chute%20Montmorency%20BAnQ%20P560S1P208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chute_Montmorency_BAnQ_P560S1P208.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Studio Livernois",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900",
+   "width": 1871,
+   "height": 2485,
+   "caption": "מפלי מונמורנסי במבט מן החוף, בערך 1900"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PSM%20V49%20D016%20Falls%20of%20montmorency.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PSM_V49_D016_Falls_of_montmorency.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1896",
+   "width": 1581,
+   "height": 1799,
+   "caption": "מפלי מונמורנסי בתמונה שפורסמה ב־1896"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1910%20Chateau%20Frontenac%20view.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1910_Chateau_Frontenac_view.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1912",
+   "width": 960,
+   "height": 629,
+   "caption": "שאטו פרונטנאק ומטיילים לפניו, 1912"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

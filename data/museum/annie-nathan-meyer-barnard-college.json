@@ -153,7 +153,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -215,7 +217,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -278,7 +282,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -384,7 +389,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -451,7 +458,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9",
+    "m10",
+    "m11",
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -513,7 +526,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -620,7 +636,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -696,7 +714,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1679,6 +1700,240 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trustees%20Meyer%20Nathan%20ca1885.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trustees_Meyer_Nathan_ca1885.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Not known @ upload",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "2014-03-04",
+   "width": 1204,
+   "height": 1650,
+   "caption": "אנני נתן מאייר בצעירותה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annie%20Nathan%20Meyer%2C%20The%20World%27s%20Congress%20of%20Representative%20Women%2C%20v.%201%2C%201894.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Annie_Nathan_Meyer,_The_World%27s_Congress_of_Representative_Women,_v._1,_1894.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not named.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 589,
+   "height": 660,
+   "caption": "אנני נתן מאייר, דיוקן מפרסום משנת 1894"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trustees%20Meyer%20Nathan%2025.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trustees_Meyer_Nathan_25.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Not known @ upload",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2014-03-04",
+   "width": 1798,
+   "height": 2404,
+   "caption": "דיוקן של אנני נתן מאייר בכובע"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trustees%20Meyer%20Annie%20Nathan%201920.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trustees_Meyer_Annie_Nathan_1920.tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Not known @ upload",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2014-03-04",
+   "width": 3250,
+   "height": 5394,
+   "caption": "אנני נתן מאייר, תצלום בעמידה"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20A.P.%20Barnard%20cph.3a00878.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_A.P._Barnard_cph.3a00878.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Kurtz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 828,
+   "height": 1251,
+   "caption": "פרדריק ברנרד, נשיא קולומביה קולג'"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Columbia%20Univ.%20commencement%2C%20academic%20procession%20of%20Barnard%20girls%2C%20New%20York%20LCCN2014680519.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Columbia_Univ._commencement,_academic_procession_of_Barnard_girls,_New_York_LCCN2014680519.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 5797,
+   "height": 4291,
+   "caption": "סטודנטיות ברנרד בתהלוכת הסיום של אוניברסיטת קולומביה, ניו יורק"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barnard%20Girls%20of%201907%20LCCN2014681601.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barnard_Girls_of_1907_LCCN2014681601.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1907",
+   "width": 5528,
+   "height": 7085,
+   "caption": "סטודנטיות של ברנרד, 1907"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milbank-hall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milbank-hall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Americasroof",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 2784,
+   "height": 1802,
+   "caption": "אולם מילבנק בניו יורק, 2009"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BarnardMilbank01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BarnardMilbank01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shintashi",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008",
+   "width": 768,
+   "height": 1024,
+   "caption": "אולם מילבנק במכללת ברנרד, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22BARNARD%20COLLEGE%22%20%22MILBANK%20HALL%22%20%22FISKE%20HALL%22%20%22BRINCKERHOFF%20HALL%22%20%22BROOKS%20HALL%22%20%22ATHLETIC%20FIELD%22%20%22OXFORD%20HALL%22%20%22RUGBY%20HALL%22%20%22CAMBRIDGE%20HALL%22%20%22CONCORD%20HALL%22%20map%20in%201916%2C%20from-%20Bromley%20Manhattan%20Plate%20132%20publ.%201916%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22BARNARD_COLLEGE%22_%22MILBANK_HALL%22_%22FISKE_HALL%22_%22BRINCKERHOFF_HALL%22_%22BROOKS_HALL%22_%22ATHLETIC_FIELD%22_%22OXFORD_HALL%22_%22RUGBY_HALL%22_%22CAMBRIDGE_HALL%22_%22CONCORD_HALL%22_map_in_1916,_from-_Bromley_Manhattan_Plate_132_publ._1916_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George W. Bromley and Walter S. Bromley",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1916",
+   "width": 1440,
+   "height": 2542,
+   "caption": "מכללת ברנרד במפת מנהטן מתוך אטלס של ברומלי, 1916"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hurston%2C%20Zora%20Neale%204%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hurston,_Zora_Neale_4_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1946-07-18",
+   "width": 2463,
+   "height": 3569,
+   "caption": "זורה ניל הרסטון בצילום של קארל ואן וכטן, 1946"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collier%27s%201921%20Schiff%20Jacob%20Henry.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Collier%27s_1921_Schiff_Jacob_Henry.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1921",
+   "width": 463,
+   "height": 785,
+   "caption": "ציור דיוקן של איש הכספים והנדבן יעקב שיף, פורסם ב-1921"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Augustus%20Porter%20Bernard%20cph.3b31295.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frederick_Augustus_Porter_Bernard_cph.3b31295.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1897",
+   "width": 726,
+   "height": 1131,
+   "caption": "פרדריק ברנרד, הנשיא העשירי של קולומביה, הדפס מ-1897"
   }
  ],
  "check": {

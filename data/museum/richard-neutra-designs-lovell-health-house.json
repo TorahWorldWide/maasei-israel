@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "האדריכל",
@@ -141,7 +143,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -395,7 +401,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -469,7 +478,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -537,7 +549,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m5",
+    "m7",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -728,7 +746,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1570,7 +1592,288 @@
    "date": "2020-02-25"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20House%2C%20Los%20Angeles%2C%20California.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_House,_Los_Angeles,_California.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בית הבריאות של לוול ברחוב דנדי 4616 בלוס אנג'לס, 2008"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "חלונות גבוהים ופינת ישיבה בתוך בית לוול, 2019"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20J.%20Neutra%20holding%20photograph%20of%20Beard%20House.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_J._Neutra_holding_photograph_of_Beard_House.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Los Angeles Times",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1935",
+   "width": 4075,
+   "height": 5276,
+   "caption": "ריצ'רד נויטרה בכיסא שעיצב, עם צילום של בית בירד, 1935"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 3024,
+   "height": 4032,
+   "caption": "עמודים ומרפסת בחוץ בבית לוול, 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%206.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_6.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "חלל המגורים בבית לוול, 2019"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "בית לוול בין העצים על המדרון, 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "מרפסת פתוחה בבית לוול, 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20House%2C%20Richard%20Neutra%2C%20Architect%201929.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_House,_Richard_Neutra,_Architect_1929.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MichaelJLocke",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007",
+   "width": 1531,
+   "height": 1025,
+   "caption": "בית לוול של האדריכל ריצ'רד נויטרה, 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20House%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_House_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ikkoskinen",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-12-03",
+   "width": 1500,
+   "height": 1125,
+   "caption": "בית לוול בין צמחי הגן, 2006"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%205.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Codera23",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "בית לוול במבט לאורך המרפסת, 2019"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20Health%20House%20Dundee%20Drive%20HABS%20CAL%2C19-LOSAN%2C66-.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_Health_House_Dundee_Drive_HABS_CAL,19-LOSAN,66-.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 640,
+   "height": 503,
+   "caption": "שרטוט של בית לוול והמדרון במבט מלמעלה מדרום מערב"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20%28Health%29%20House%2C%204616%20Dundee%20Drive%2C%20Los%20Angeles%2C%20Los%20Angeles%20County%2C%20CA%20HABS%20CAL%2C19-LOSAN%2C66-%20%28sheet%208%20of%209%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_(Health)_House,_4616_Dundee_Drive,_Los_Angeles,_Los_Angeles_County,_CA_HABS_CAL,19-LOSAN,66-_(sheet_8_of_9).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Neutra, Richard J",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1933",
+   "width": 9626,
+   "height": 7584,
+   "caption": "שרטוט חתכים של בית לוול מהסקר האמריקאי של מבנים היסטוריים"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovell%20%28Health%29%20House%2C%204616%20Dundee%20Drive%2C%20Los%20Angeles%2C%20Los%20Angeles%20County%2C%20CA%20HABS%20CAL%2C19-LOSAN%2C66-%20%28sheet%201%20of%209%29.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovell_(Health)_House,_4616_Dundee_Drive,_Los_Angeles,_Los_Angeles_County,_CA_HABS_CAL,19-LOSAN,66-_(sheet_1_of_9).tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Neutra, Richard J",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 9644,
+   "height": 7584,
+   "caption": "גיליון התיעוד הראשון של בית לוול, עם מפת מיקום"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard%20J.%20Neutra%20-%20Wie%20baut%20Amerika%2C%20Stuttgart%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Richard_J._Neutra_-_Wie_baut_Amerika,_Stuttgart_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Julius Hoffmann Verlag, Stuttgart",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1927",
+   "width": 658,
+   "height": 839,
+   "caption": "כריכת ספרו של נויטרה על הבנייה באמריקה, שטוטגרט, 1927"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel%20and%20Betti%20Neutra%20grave%2C%20Vienna%2C%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Samuel_and_Betti_Neutra_grave,_Vienna,_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eva Maria Mandl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-16",
+   "width": 3456,
+   "height": 4608,
+   "caption": "קבר הוריו של נויטרה, סמואל ובטי, בחלקה היהודית הישנה בווינה, 2017"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

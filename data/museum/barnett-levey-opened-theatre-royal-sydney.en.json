@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -201,7 +203,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -493,7 +497,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -1658,7 +1664,45 @@
    "date": "2008-12"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barnett-Levey.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barnett-Levey.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sardaka ( talk ) 09:46, 26 December 2008 (UTC)",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-08-08",
+   "width": 2816,
+   "height": 2112,
+   "caption": "Plaque dedicated to Barnett Levey on the site of his Waverley House"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Sir%20Richard%20Bourke%201874.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Richard_Bourke_1874.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arthur Levett Jackson (1834-1888)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2010-12-29",
+   "width": 635,
+   "height": 1000,
+   "caption": "Portrait of Sir Richard Bourke by Arthur Levett Jackson, dated 1874"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

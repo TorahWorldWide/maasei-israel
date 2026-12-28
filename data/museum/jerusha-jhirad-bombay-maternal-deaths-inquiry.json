@@ -47,7 +47,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -145,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -207,7 +211,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -315,7 +321,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s5",
@@ -381,7 +393,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -1583,7 +1602,246 @@
    "date": "unknown (2012 volume)"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cama%20Hospital.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cama_Hospital.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1888",
+   "width": 1503,
+   "height": 1095,
+   "caption": "בית החולים קאמה בבומביי, 1887"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2008%20Mumbai%20terror%20attack%20Cama%20Hospital%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2008_Mumbai_terror_attack_Cama_Hospital_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nicholas ( Nichalp )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-12-03",
+   "width": 2592,
+   "height": 1944,
+   "caption": "הכניסה האחורית של בית החולים קאמה במומבאי, 2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Hardinge%20Medical%20College%20and%20Hospital%2C%20Delhi%3B%20nurses%20on%20Wellcome%20V0029215.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Hardinge_Medical_College_and_Hospital,_Delhi;_nurses_on_Wellcome_V0029215.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/d2/93/415998d88580666f73d16e0a98ba.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0029215.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2964,
+   "height": 2370,
+   "caption": "אחיות במחלקה בבית החולים ליידי הארדינג בדלהי, 1921"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Hardinge%20Medical%20College%20and%20Hospital%2C%20Delhi%3B%20road%20lead%20Wellcome%20V0029212.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Hardinge_Medical_College_and_Hospital,_Delhi;_road_lead_Wellcome_V0029212.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/db/6d/1545840f99e09776dea231814d28.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0029212.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2952,
+   "height": 2374,
+   "caption": "דרך אל מבנה בבית החולים ליידי הארדינג בדלהי, 1921"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Hardinge%20Medical%20College%20and%20Hospital%2C%20Delhi%3B%20aerial%20vi%20Wellcome%20V0029214.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Hardinge_Medical_College_and_Hospital,_Delhi;_aerial_vi_Wellcome_V0029214.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/c9/7c/7f6fb3f81b631f768612273cf06c.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0029214.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2953,
+   "height": 2406,
+   "caption": "מבט מלמעלה על בית החולים ליידי הארדינג בדלהי, 1921"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Hardinge%20Medical%20College%20and%20Hospital%2C%20Delhi%3B%20road%20lead%20Wellcome%20V0029208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Hardinge_Medical_College_and_Hospital,_Delhi;_road_lead_Wellcome_V0029208.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/88/04/c09489563584673adc3fb0e5d542.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0029208.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3012,
+   "height": 2454,
+   "caption": "דרך בין מבני בית החולים ליידי הארדינג בדלהי, 1921"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Front%20surgical%20ward%2C%20New%20Hospital%20for%20Women%2C%20London%20Wellcome%20L0019503.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Front_surgical_ward,_New_Hospital_for_Women,_London_Wellcome_L0019503.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/12/e0/2624bcd4b2b91d57519e6156ad8e.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0019503.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1668,
+   "height": 1158,
+   "caption": "מחלקה כירורגית בבית החולים החדש לנשים בלונדון"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20Hall%2C%20New%20Hospital%20for%20Women%2C%20London%20Wellcome%20L0019500.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_Hall,_New_Hospital_for_Women,_London_Wellcome_L0019500.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/78/25/51ccc11357ca78c632ed64e9e12c.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0019500.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 6226,
+   "height": 4754,
+   "caption": "אולם הכניסה של בית החולים החדש לנשים בלונדון"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dispensary%2C%20New%20Hospital%20for%20Women%2C%20London%20Wellcome%20L0019502.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dispensary,_New_Hospital_for_Women,_London_Wellcome_L0019502.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/9c/18/6aaf28eb47ada1e4ed2f4980a6ae.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0019502.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1650,
+   "height": 1152,
+   "caption": "בית המרקחת של בית החולים החדש לנשים בלונדון"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20Garrett%20Anderson%20Hospital%20%2802%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Garrett_Anderson_Hospital_(02).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Doyle of London",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-03-24",
+   "width": 4412,
+   "height": 3138,
+   "caption": "בניין בית החולים אליזבת גארט אנדרסון בלונדון, 2022"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20Garrett%20Anderson%20Hospital%20plaque.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Garrett_Anderson_Hospital_plaque.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Megalit",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-10-24",
+   "width": 4000,
+   "height": 3000,
+   "caption": "לוחית על בניין בית החולים אליזבת גארט אנדרסון לשעבר, 2020"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beni-israel-india-2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beni-israel-india-2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jewish Encyclopedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1901",
+   "width": 521,
+   "height": 331,
+   "caption": "משפחה מקהילת בני ישראל בבומביי, סביב 1900"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bene%20Israel%20Teachers%20%289144927872%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bene_Israel_Teachers_(9144927872).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SMU Central University Libraries",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1855",
+   "width": 768,
+   "height": 1000,
+   "caption": "מורים מקהילת בני ישראל בהודו, בסביבות 1855 עד 1862"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

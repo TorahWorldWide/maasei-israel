@@ -222,7 +222,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m6"
    ]
   },
   {
@@ -265,7 +267,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m23"
+   ]
   },
   {
    "id": "s4",
@@ -408,7 +413,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -469,7 +476,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -530,7 +540,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s8",
@@ -604,7 +625,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20",
+    "m21"
+   ]
   },
   {
    "id": "s9",
@@ -696,7 +720,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11",
+    "m22"
+   ]
   }
  ],
  "disagreements": [
@@ -1711,6 +1739,414 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "lachrimae72",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2017-03-05",
+   "width": 2048,
+   "height": 1345,
+   "caption": "בית המפל במיל ראן, פנסילבניה, מעל המים הזורמים"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%2C%20also%20known%20as%20the%20Edgar%20J.%20Kaufmann%2C%20Sr.%2C%20residence%2C%20Pennsylvania%2C%20by%20Carol%20M.%20Highsmith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater,_also_known_as_the_Edgar_J._Kaufmann,_Sr.,_residence,_Pennsylvania,_by_Carol_M._Highsmith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carol M. Highsmith",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007",
+   "width": 7230,
+   "height": 4746,
+   "caption": "בית המפל בין עצי היער בפנסילבניה, אוגוסט 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FallingwaterCantilever570320cv.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FallingwaterCantilever570320cv.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack E Boucher , HABS staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1985",
+   "width": 967,
+   "height": 674,
+   "caption": "המרפסת המערבית של הסלון מעל ראש המפל, מרץ 1985"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%2C%20Stewart%20Township%2C%20Fayette%20County%2C%20Pennsylvania%20-%2020211018%20-%2006%20-%20terraces.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater,_Stewart_Township,_Fayette_County,_Pennsylvania_-_20211018_-_06_-_terraces.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andre Carrotflower",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-10-18",
+   "width": 3833,
+   "height": 2875,
+   "caption": "מבט על המרפסות הזיזיות של בית המפל, אוקטובר 2021"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20DSC05639.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05639.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-05-17",
+   "width": 3648,
+   "height": 5472,
+   "caption": "בית המפל והמפלים שמתחתיו, מאי 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Falling%20water%20-%20panoramio%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Falling_water_-_panoramio_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "R london",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014",
+   "width": 5184,
+   "height": 3456,
+   "caption": "אנשים על המרפסות של בית המפל, ספטמבר 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20ob%C3%BDvac%C3%AD%20pokoj.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_ob%C3%BDvac%C3%AD_pokoj.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sakul9",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-11-25",
+   "width": 5869,
+   "height": 3301,
+   "caption": "הסלון של בית המפל עם הריהוט המקורי, נובמבר 2023"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20DSC05600.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05600.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-05-17",
+   "width": 5472,
+   "height": 3648,
+   "caption": "גרם מדרגות יורד מבית המפל אל הנחל, מאי 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%2020200718%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_20200718_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "fuzheado",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2020-07-18",
+   "width": 4032,
+   "height": 3024,
+   "caption": "בית המפל במבט מגובה הנחל, יולי 2020"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wrightfallingwater.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wrightfallingwater.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sxenko",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007-10-18",
+   "width": 1948,
+   "height": 2929,
+   "caption": "בית המפל מעל הסלעים, ואנשים על המרפסת העליונה, אוקטובר 2007"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20Living%20Room%20from%20Kitchen%20-%20HABS%20PA%2C26-OHPY.V%2C1-48.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_Living_Room_from_Kitchen_-_HABS_PA,26-OHPY.V,1-48.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack E Boucher , HABS staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1985",
+   "width": 986,
+   "height": 687,
+   "caption": "הסלון של בית המפל במבט מהמטבח, 1985"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20-%20Fallingwater%20interior%205.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_Fallingwater_interior_5.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lykantrop",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2007-04-04",
+   "width": 3264,
+   "height": 2448,
+   "caption": "פנים בית המפל עם רצפת אבן ותקרה מוארת, אפריל 2007"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20ob%C3%BDvac%C3%AD%20pokoj%206.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_ob%C3%BDvac%C3%AD_pokoj_6.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sakul9",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-11-25",
+   "width": 5972,
+   "height": 3358,
+   "caption": "פתח מזוגג בסלון של בית המפל, נובמבר 2023"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20-%20Fallingwater%20interior%204.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_Fallingwater_interior_4.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lykantrop",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2007-04-04",
+   "width": 3264,
+   "height": 2448,
+   "caption": "שולחן ליד החלונות בחדר עם קירות אבן בבית המפל, אפריל 2007"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20Southwest%20corner%20of%20Guest%20Bedroom%20-%20HABS%20PA%2C26-OHPY.V%2C1-60.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_Southwest_corner_of_Guest_Bedroom_-_HABS_PA,26-OHPY.V,1-60.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack E Boucher , HABS staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1985",
+   "width": 660,
+   "height": 946,
+   "caption": "שולחן כתיבה מובנה מעץ אגוז בחדר האורחים של בית המפל, 1985"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20Dressing%20Room%20fireplace.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_Dressing_Room_fireplace.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack E. Boucher, HABS photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1985",
+   "width": 666,
+   "height": 952,
+   "caption": "אח מאבן וחלונות מהרצפה לתקרה בחדר ההלבשה, 1985"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20-%20Gallery%20at%20stair%20to%20below%20-%20HABS%20PA%2C26-OHPY.V%2C1-80.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_Gallery_at_stair_to_below_-_HABS_PA,26-OHPY.V,1-80.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack E Boucher , HABS staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1985",
+   "width": 668,
+   "height": 957,
+   "caption": "קיר אבן בין הגלריה לחדר המדרגות בבית המפל, 1985"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank%20Lloyd%20Wright%20-%20Fallingwater%20exterior%2015.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_Fallingwater_exterior_15.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lykantrop",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2007-04-04",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בריכה חיצונית בבית המפל, אפריל 2007"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eritak",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011",
+   "width": 4000,
+   "height": 3000,
+   "caption": "מבט צד והכניסה לבית המפל, יוני 2011"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20sulla%20cascata%2C%20di%20frank%20lloyd%20wright%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_sulla_cascata,_di_frank_lloyd_wright_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sailko",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2016-11-07",
+   "width": 3456,
+   "height": 2304,
+   "caption": "חזית חיצונית של בית המפל, נובמבר 2016"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FallingwaterPathway.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:FallingwaterPathway.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Surfsupusa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2007-08-25",
+   "width": 3648,
+   "height": 2736,
+   "caption": "השביל המוביל לכניסה לבית המפל, אוגוסט 2007"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater%20%2814176825958%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fallingwater_(14176825958).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jonathan Lin from Singapore, xinjiapore",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-05-20",
+   "width": 3008,
+   "height": 2000,
+   "caption": "קורות מעל השביל שלצד בית המפל, מאי 2014"
   }
  ],
  "check": {

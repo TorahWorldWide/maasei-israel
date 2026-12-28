@@ -204,7 +204,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -334,7 +337,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s5",
@@ -397,7 +405,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -480,7 +490,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -540,7 +555,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -687,7 +707,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1676,6 +1699,327 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palatul%20Culturii%20%28Targu%20Mures%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palatul_Culturii_(Targu_Mures).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rsocol",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-05-26",
+   "width": 2272,
+   "height": 1704,
+   "caption": "ארמון התרבות בטרגו מורש, רומניה, 2007"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Music%20Hall%20Palace%20of%20Culture%20Targu%20Mures.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Music_Hall_Palace_of_Culture_Targu_Mures.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Palaceofculture",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-03-21",
+   "width": 3679,
+   "height": 2493,
+   "caption": "אולם הקונצרטים בארמון התרבות בטרגו מורש, 2017"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H%C3%B3dolat%20Hung%C3%A1ri%C3%A1nak.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H%C3%B3dolat_Hung%C3%A1ri%C3%A1nak.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sie",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-07-23",
+   "width": 2272,
+   "height": 1704,
+   "caption": "הפסיפס בחזית ארמון התרבות בטרגו מורש, 2009"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulturpalota%20Vasarhely.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kulturpalota_Vasarhely.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Istvánka ( talk · contribs )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 640,
+   "height": 480,
+   "caption": "ארמון התרבות בטרגו מורש והמגדל שלידו"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Culture%20Palace%2C%20Targu%20Mures%2C%20Romania%20%285681876980%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Culture_Palace,_Targu_Mures,_Romania_(5681876980).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "yeowatzup",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-04-22",
+   "width": 3888,
+   "height": 2592,
+   "caption": "דמות בוויטראז' בארמון התרבות בטרגו מורש, 2011"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Culture%20Palace%2C%20Targu%20Mures%2C%20Romania%20%285681879250%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Culture_Palace,_Targu_Mures,_Romania_(5681879250).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "yeowatzup",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-04-22",
+   "width": 2592,
+   "height": 3888,
+   "caption": "דמות וכוכבים בוויטראז' בארמון התרבות בטרגו מורש, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Culture%20Palace%2C%20Targu%20Mures%2C%20Romania%20%285681310039%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Culture_Palace,_Targu_Mures,_Romania_(5681310039).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "yeowatzup",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-04-22",
+   "width": 3888,
+   "height": 2592,
+   "caption": "פרט מוויטראז' בארמון התרבות בטרגו מורש, 2011"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cultural%20Palace%20in%20T%C3%A2rgu%20Mure%C5%9F%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cultural_Palace_in_T%C3%A2rgu_Mure%C5%9F_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "A.G. (a friend of nat.u toronto )",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-01-23",
+   "width": 3072,
+   "height": 2304,
+   "caption": "אולם עם חלונות ויטראז' בארמון התרבות בטרגו מורש, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cultural%20Palace%20in%20T%C3%A2rgu%20Mure%C5%9F%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cultural_Palace_in_T%C3%A2rgu_Mure%C5%9F_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "A.G. (a friend of nat.u toronto )",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-01-23",
+   "width": 3072,
+   "height": 2304,
+   "caption": "תקרה מצוירת בארמון התרבות בטרגו מורש, 2008"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulturpalota%2C%20Marosv%C3%A1s%C3%A1rhely%20-%202013.07.11.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kulturpalota,_Marosv%C3%A1s%C3%A1rhely_-_2013.07.11.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Derzsi Elekes Andor",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-07-11",
+   "width": 4320,
+   "height": 3240,
+   "caption": "ארמון התרבות בטרגו מורש, 11 ביולי 2013"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9ldomborm%C5%B1vek%20a%20Kult%C3%BArpalot%C3%A1n.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%A9ldomborm%C5%B1vek_a_Kult%C3%BArpalot%C3%A1n.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Halmágyi Zsolt",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2006-08-17",
+   "width": 3504,
+   "height": 2336,
+   "caption": "ראשי טלקי, שני בני בויאי ומנטוביץ' מגולפים על ארמון התרבות, 2006"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kult%C3%BArpalota%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kult%C3%BArpalota_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sie",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-10",
+   "width": 2272,
+   "height": 1704,
+   "caption": "הצד הדרום מזרחי של ארמון התרבות בטרגו מורש, 2009"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kult%C3%BArpalota%20felirat.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kult%C3%BArpalota_felirat.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sie",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2006-12-28",
+   "width": 800,
+   "height": 600,
+   "caption": "הכתובת 'ארמון התרבות' ברומנית ובהונגרית על קיר הבניין, 2006"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marosvasarhely-Targu%20Mures.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marosvasarhely-Targu_Mures.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Seresbalint",
+   "licence": "CC BY-SA 3.0 ro",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
+   "date": "2011-09-26",
+   "width": 1288,
+   "height": 1936,
+   "caption": "גילופי אבן בחזית ארמון התרבות בטרגו מורש, 2011"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ArchiveKulturpalotaMarosvasarhely.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ArchiveKulturpalotaMarosvasarhely.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kulja",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 799,
+   "height": 507,
+   "caption": "קבוצה במדים על הבמה בארמון התרבות, 23 בדצמבר 1940"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cultural%20Palace%20in%20T%C3%A2rgu%20Mure%C5%9F%203.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cultural_Palace_in_T%C3%A2rgu_Mure%C5%9F_3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "A.G. (a friend of nat.u toronto )",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2008-01-23",
+   "width": 3072,
+   "height": 2304,
+   "caption": "ארמון התרבות בטרגו מורש מבעד לעצים"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marosv%C3%A1s%C3%A1rhely%20panor%C3%A1ma%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marosv%C3%A1s%C3%A1rhely_panor%C3%A1ma_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sie",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-10",
+   "width": 9014,
+   "height": 1471,
+   "caption": "תמונה רחבה של מרכז העיר טרגו מורש, 2009"
   }
  ],
  "check": {

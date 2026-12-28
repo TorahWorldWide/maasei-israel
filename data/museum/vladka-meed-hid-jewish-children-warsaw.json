@@ -205,7 +205,9 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m8",
+    "m12"
    ]
   },
   {
@@ -269,7 +271,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -315,7 +319,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -429,7 +436,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -649,7 +660,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -733,7 +746,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1820,6 +1835,174 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladka%20Meed.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vladka_Meed.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1943",
+   "width": 1383,
+   "height": 1986,
+   "caption": "ולדקה מיד, ילידת ורשה בשם פייגלה פלטל, בערך 1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/False%20ID%20of%20Vladka%20Meed.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:False_ID_of_Vladka_Meed.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1943",
+   "width": 2979,
+   "height": 2199,
+   "caption": "תעודת הזהות המזויפת של ולדקה מיד, 1943"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladka%20Meed%20%282005%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vladka_Meed_(2005).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scott Chacon",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2005-07-21",
+   "width": 480,
+   "height": 640,
+   "caption": "ולדקה מיד, יולי 2005"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20101I-134-0791-29A%2C%20Polen%2C%20Ghetto%20Warschau%2C%20Ghettomauer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Knobloch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 796,
+   "height": 505,
+   "caption": "חומת גטו ורשה בכיכר שער הברזל, 24 במאי 1941"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obwieszczenie%20w%20sprawie%20utworzenia%20dzielnicy%20%C5%BCydowskiej%20ma%20terenie%20m.%20Warszawy%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Obwieszczenie_w_sprawie_utworzenia_dzielnicy_%C5%BCydowskiej_ma_terenie_m._Warszawy_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Leist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1940-10-18",
+   "width": 7292,
+   "height": 7904,
+   "caption": "הודעה על הקמת רובע יהודי בוורשה, בחתימת לודוויג לייסט, אוקטובר 1940"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zegota%28Rada%20Pomocy%20Zydom%291946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zegota(Rada_Pomocy_Zydom)1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Polska Agencja Prasowa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1946",
+   "width": 1024,
+   "height": 732,
+   "caption": "חברי ז'גוטה באירוע רשמי בוורשה, אפריל 1946"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tablica%20%C5%BBegota%20ul.%20%C5%BBurawia%2024.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tablica_%C5%BBegota_ul._%C5%BBurawia_24.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY-SA 3.0 pl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "date": "2012-12-29",
+   "width": 2843,
+   "height": 3663,
+   "caption": "לוח זיכרון למזכירות ז'גוטה ברחוב ז'ורביה 24 בוורשה"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marine%20flasher.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marine_flasher.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 2232,
+   "height": 1851,
+   "caption": "האונייה האמריקאית מרין פלאשר, 1945"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruin%20Warsaw%20Ghetto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruin_Warsaw_Ghetto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Saifunny",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-21",
+   "width": 3057,
+   "height": 1822,
+   "caption": "חורבת בניין בשטח גטו ורשה, אוקטובר 2014"
   }
  ],
  "check": {

@@ -277,7 +277,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m21"
+   ]
   },
   {
    "id": "s4",
@@ -339,7 +344,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -424,7 +433,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -536,7 +548,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m20",
+    "m22"
+   ]
   },
   {
    "id": "s8",
@@ -610,7 +627,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m12",
+    "m13",
+    "m16"
+   ]
   },
   {
    "id": "s9",
@@ -685,7 +708,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m14",
+    "m15"
    ]
   }
  ],
@@ -1589,6 +1614,376 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20Ballet%20at%20Stern%20Grove.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Ballet_at_Stern_Grove.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James Bachleda",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-09-03",
+   "width": 1280,
+   "height": 853,
+   "caption": "הבלט של סן פרנסיסקו מופיע בסטרן גרוב, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robert%20W.%20Kerrigan%2C%20Photographer%20August%2018%2C%201936%20VIEW%20TOWARDS%20FRONT%20SOUTH%20ELEVATION%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20HABS%20CAL%2C38-SANFRA%2C2-1.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robert_W._Kerrigan,_Photographer_August_18,_1936_VIEW_TOWARDS_FRONT_SOUTH_ELEVATION_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_HABS_CAL,38-SANFRA,2-1.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1936",
+   "width": 5000,
+   "height": 3574,
+   "caption": "חזית פונדק הטרוקדרו בסטרן גרוב, 18 באוגוסט 1936"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trocadero%20Clubhouse%2C%20Stern%20Grove.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trocadero_Clubhouse,_Stern_Grove.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matt Biddulph from UK",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-01-03",
+   "width": 5616,
+   "height": 3744,
+   "caption": "בית הטרוקדרו בין העצים בסטרן גרוב, 2015"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20grove%202022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_grove_2022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "CarmenEsparzaAmoux",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-08-14",
+   "width": 4010,
+   "height": 2573,
+   "caption": "קהל בסטרן גרוב, אוגוסט 2022"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20Grove%20%284427380925%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_Grove_(4427380925).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Ramirez from Honolulu, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-02-17",
+   "width": 2385,
+   "height": 1200,
+   "caption": "הבמה בסטרן גרוב, 2010"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20Grove%20%284428145226%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_Grove_(4428145226).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daniel Ramirez from Honolulu, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-02-17",
+   "width": 3264,
+   "height": 2448,
+   "caption": "אזור הישיבה בסטרן גרוב, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trocadero%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trocadero_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1920-01-01",
+   "width": 778,
+   "height": 486,
+   "caption": "פונדק הטרוקדרו בסן פרנסיסקו, בערך 1920"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robt.%20W.%20Kerrigan%2C%20Photographer%20August%2018%2C%201936%20DETAIL%20OF%20FRONT%20DOOR%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20County%20HABS%20CAL%2C38-SANFRA%2C2-4.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robt._W._Kerrigan,_Photographer_August_18,_1936_DETAIL_OF_FRONT_DOOR_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_County_HABS_CAL,38-SANFRA,2-4.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1936",
+   "width": 3564,
+   "height": 5000,
+   "caption": "דלת הכניסה של פונדק הטרוקדרו, 18 באוגוסט 1936"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robert%20W.%20Kerrigan%2C%20Photographer%20August%2024%2C%201936%20DETAIL%20OF%20BAR%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20CA%20HABS%20CAL%2C38-SANFRA%2C2-7.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robert_W._Kerrigan,_Photographer_August_24,_1936_DETAIL_OF_BAR_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,2-7.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1936",
+   "width": 4993,
+   "height": 3576,
+   "caption": "הבר בפונדק הטרוקדרו, 24 באוגוסט 1936"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20-%20California%20-%20Stern%20Grove%20-%20Pete%20Seeger%20in%20Why%20Folk%20Music%20-%201978.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_California_-_Stern_Grove_-_Pete_Seeger_in_Why_Folk_Music_-_1978.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Roger469 assumed (based on copyright claims).",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2005",
+   "width": 884,
+   "height": 614,
+   "caption": "פיט סיגר מופיע בסטרן גרוב, 1978"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20Grove%20Festival%20in%202006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_Grove_Festival_in_2006.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Egan Snow",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2006-06-18",
+   "width": 2048,
+   "height": 1365,
+   "caption": "הקהל בהופעה של סאו ז'ורז'י בפסטיבל סטרן גרוב, יוני 2006"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stern%20Grove%20Festival%20in%202010.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stern_Grove_Festival_in_2010.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ethan Bloch",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-07-18",
+   "width": 2048,
+   "height": 1536,
+   "caption": "הקהל בפסטיבל סטרן גרוב, יולי 2010"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ThundercatSternGrove2021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ThundercatSternGrove2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MMiller324",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-08",
+   "width": 1039,
+   "height": 1620,
+   "caption": "המוזיקאי ת'אנדרקט בפסטיבל סטרן גרוב, 2021"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20Summer%20112%20-%20Flickr%20-%20GregTheBusker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Summer_112_-_Flickr_-_GregTheBusker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greg Schechter from San Francisco, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-06-17",
+   "width": 1600,
+   "height": 1200,
+   "caption": "קהל מול הבמה בפסטיבל סטרן גרוב, יוני 2007"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Francisco%20Summer%20110%20-%20Flickr%20-%20GregTheBusker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Francisco_Summer_110_-_Flickr_-_GregTheBusker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Greg Schechter from San Francisco, USA",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-06-17",
+   "width": 1600,
+   "height": 1200,
+   "caption": "קהל בין העצים בפסטיבל סטרן גרוב, יוני 2007"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robert%20W.%20Kerrigan%2C%20Photographer%20August%2018%2C%201936%20SIDE%20VIEW%20%28EAST%29%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20HABS%20CAL%2C38-SANFRA%2C2-2.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robert_W._Kerrigan,_Photographer_August_18,_1936_SIDE_VIEW_(EAST)_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_County,_HABS_CAL,38-SANFRA,2-2.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1936",
+   "width": 5000,
+   "height": 3582,
+   "caption": "הצד המזרחי של פונדק הטרוקדרו, 18 באוגוסט 1936"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robert%20W.%20Kerrigan%2C%20Photographer%20August%2018%2C%201936%20REAR%20VIEW%20%28NORTH%29%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20HABS%20CAL%2C38-SANFRA%2C2-3.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robert_W._Kerrigan,_Photographer_August_18,_1936_REAR_VIEW_(NORTH)_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_County,_HABS_CAL,38-SANFRA,2-3.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1936",
+   "width": 5000,
+   "height": 3562,
+   "caption": "פונדק הטרוקדרו מאחור, 18 באוגוסט 1936"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20Robert%20W.%20Kerrigan%2C%20Photographer%20August%2024%2C%201936%20INTERIOR%20DETAIL%20WEST%20WALL%20OF%20SOCIAL%20HALL%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20HABS%20CAL%2C38-SANFRA%2C2-6.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Robert_W._Kerrigan,_Photographer_August_24,_1936_INTERIOR_DETAIL_WEST_WALL_OF_SOCIAL_HALL_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_HABS_CAL,38-SANFRA,2-6.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1936",
+   "width": 5000,
+   "height": 3602,
+   "caption": "האח בקיר המערבי של האולם החברתי בפונדק הטרוקדרו, 24 באוגוסט 1936"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%20R.%20W.%20Kerrigan%2C%20Photographer%20August%2018%2C%201936%20STAIR%20AND%20BANNISTER%20DETAIL%20-%20Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20HABS%20CAL%2C38-SANFRA%2C2-5.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_R._W._Kerrigan,_Photographer_August_18,_1936_STAIR_AND_BANNISTER_DETAIL_-_Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_HABS_CAL,38-SANFRA,2-5.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1936",
+   "width": 3549,
+   "height": 5000,
+   "caption": "המדרגות והמעקה בפונדק הטרוקדרו, 18 באוגוסט 1936"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trocadero%20Inn%2C%20Sigmund%20Stern%20Grove%2C%20San%20Francisco%2C%20San%20Francisco%20County%2C%20CA%20HABS%20CAL%2C38-SANFRA%2C2-%20%28sheet%201%20of%2012%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trocadero_Inn,_Sigmund_Stern_Grove,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-SANFRA,2-_(sheet_1_of_12).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Related names: Greene, William H",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1933",
+   "width": 9338,
+   "height": 7168,
+   "caption": "תוכניות הקומות של פונדק הטרוקדרו"
   }
  ],
  "check": {

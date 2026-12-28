@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -179,7 +181,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -243,7 +247,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -299,7 +306,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -421,7 +430,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -535,7 +547,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -671,7 +685,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -728,7 +745,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m9",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1484,7 +1506,190 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bonnier%201854.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Bonnier_1854.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "date": "1854",
+   "width": 1231,
+   "height": 1984,
+   "caption": "Albert Bonnier, 1854"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bonnier%20SPA5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Bonnier_SPA5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://portrattarkiv.se/details/sj9PGLAlnmUAAAAAABhjnQ",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1274,
+   "height": 897,
+   "caption": "Albert Bonnier in a detail of a painting from the 1840s, on a printed page"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bonnier%20SPA8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Bonnier_SPA8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://portrattarkiv.se/details/TNQaWo324IAAAAAAAADgSA",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1488,
+   "height": 1053,
+   "caption": "A portrait of Albert Bonnier beside a printed obituary"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lybeck%20Albert%20Bonnier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lybeck_Albert_Bonnier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bertil Lybeck",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1937",
+   "width": 2394,
+   "height": 3007,
+   "caption": "Albert Bonnier, by the artist Bertil Lybeck, 1937"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20och%20Betty%20med%20barnen%20Jenny.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_och_Betty_med_barnen_Jenny.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1800",
+   "width": 1245,
+   "height": 1306,
+   "caption": "Albert and Betty Bonnier with their children"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/August%20Strindberg%20%28Bj%C3%B6rkman%201912%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:August_Strindberg_(Bj%C3%B6rkman_1912).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "possibly by Herman Anderson (1856−?)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1912",
+   "width": 1310,
+   "height": 1820,
+   "caption": "August Strindberg, from the frontispiece of a 1912 volume of his plays"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Otto%20Bonnier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Otto_Bonnier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5",
+    "s9"
+   ],
+   "width": 510,
+   "height": 693,
+   "caption": "A portrait of Karl Otto Bonnier"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Otto%20Bonnier%20i%20Hvar%208%20dag%201931.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Otto_Bonnier_i_Hvar_8_dag_1931.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Atelier Jaeger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1931",
+   "width": 532,
+   "height": 768,
+   "caption": "Karl Otto Bonnier on the cover of the magazine Hvar 8 Dag, 1931"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Otto%20Bonnier%20x%20David%20Edstr%C3%B6m.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Otto_Bonnier_x_David_Edstr%C3%B6m.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Edström",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2020-05-03",
+   "width": 1749,
+   "height": 3022,
+   "caption": "A bust of Karl Otto Bonnier by the sculptor David Edström"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Otto%20och%20Lisen%20med%20barnen%20p%C3%A5%201890-talet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Otto_och_Lisen_med_barnen_p%C3%A5_1890-talet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1890",
+   "width": 1286,
+   "height": 1758,
+   "caption": "Karl Otto and Lisen Bonnier with their children, in the 1890s"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

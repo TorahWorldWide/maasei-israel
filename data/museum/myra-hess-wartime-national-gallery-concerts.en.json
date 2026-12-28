@@ -136,7 +136,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -204,7 +209,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -709,7 +718,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m9",
+    "m10"
    ]
   }
  ],
@@ -1616,6 +1628,189 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Kenneth%20Clark%20conducting.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Kenneth_Clark_conducting.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1940-01-01",
+   "width": 876,
+   "height": 1388,
+   "caption": "Sir Kenneth Clark conducts the \"Toy\" Symphony at the National Gallery, New Year's Day 1940"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Hess%20%28Musical%20Digest%201924%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myra_Hess_(Musical_Digest_1924).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not credited.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1924",
+   "width": 776,
+   "height": 732,
+   "caption": "Myra Hess at the piano, in a picture published in 1924"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Hess.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myra_Hess.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Frank Dietmar at German Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1937-04-06",
+   "width": 287,
+   "height": 420,
+   "caption": "Myra Hess in front of a British flag, April 1937"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Hess%20-%20Radio%20Guide%201935.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myra_Hess_-_Radio_Guide_1935.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer not credited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1935",
+   "width": 815,
+   "height": 1256,
+   "caption": "Myra Hess in Radio Guide, January 1935"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Hess%20-%20Feb%201923%20Shadowland.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myra_Hess_-_Feb_1923_Shadowland.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1923",
+   "width": 439,
+   "height": 566,
+   "caption": "Pianist Myra Hess, from the February 1923 issue of Shadowland"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MyraHess1921.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MyraHess1921.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "No photographer credited.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1921-10-01",
+   "width": 234,
+   "height": 320,
+   "caption": "Myra Hess, from a 1921 publication"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20van%20Myra%20Hess%2C%20RP-F-F00667-AY.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_van_Myra_Hess,_RP-F-F00667-AY.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1900",
+   "width": 4974,
+   "height": 4228,
+   "caption": "A printed Dutch leaflet with a portrait of Myra Hess, from the Rijksmuseum collection"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Myra%20Hess%20-%2048%20Wildwood%20Road%20Barnet%20NW11.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Myra_Hess_-_48_Wildwood_Road_Barnet_NW11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-22",
+   "width": 2000,
+   "height": 1500,
+   "caption": "48 Wildwood Road, London, the house where Myra Hess lived, 2015"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame%20Myra%20Hess%201890-1965%20pianist%20lived%20here.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dame_Myra_Hess_1890-1965_pianist_lived_here.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Spudgun67",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-02-22",
+   "width": 1500,
+   "height": 2000,
+   "caption": "The blue plaque to Dame Myra Hess on her London home, erected in 1987"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Clark%20PBS%201971.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kenneth_Clark_PBS_1971.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PBS",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1971",
+   "width": 995,
+   "height": 1286,
+   "caption": "Kenneth Clark in a PBS publicity photo, 1971"
   }
  ],
  "check": {

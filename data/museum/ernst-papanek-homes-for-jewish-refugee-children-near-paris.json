@@ -152,7 +152,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -391,7 +394,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -590,7 +598,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -744,7 +754,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1732,6 +1745,175 @@
    ],
    "spoken": "de",
    "role": "deed"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20congres%20van%20de%20SAI%20te%20Amsterdam%20Dr%20Ernst%20Papanek%20namens%20de%20Amerikaanse%20soc%2C%20Bestanddeelnr%20915-5133.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_congres_van_de_SAI_te_Amsterdam_Dr_Ernst_Papanek_namens_de_Amerikaanse_soc,_Bestanddeelnr_915-5133.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harry Pot for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1963-09-10",
+   "width": 3648,
+   "height": 2406,
+   "caption": "ד\"ר ארנסט פפאנק נואם בקונגרס הסוציאליסטי באמסטרדם, ספטמבר 1963"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Papanek%20Kinder%20von%20Montmorency%201983%20Einband.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Papanek_Kinder_von_Montmorency_1983_Einband.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1983",
+   "width": 805,
+   "height": 1419,
+   "caption": "כריכת הספר \"ילדי מונמורנסי\" של ארנסט פפאנק, 1983"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Het%20congres%20van%20de%20SAI%20te%20Amsterdam%20Ernst%20Papanek%2C%20Bestanddeelnr%20915-5137.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Het_congres_van_de_SAI_te_Amsterdam_Ernst_Papanek,_Bestanddeelnr_915-5137.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harry Pot for Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1963-09-10",
+   "width": 3648,
+   "height": 2374,
+   "caption": "ארנסט פפאנק ליד המיקרופון בקונגרס באמסטרדם, 10 בספטמבר 1963"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MS%20St.%20Louis%20HAPAG%20Postcard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MS_St._Louis_HAPAG_Postcard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 1587,
+   "height": 1010,
+   "caption": "האונייה סנט לואיס על גלויה שנשלחה ב-1931"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MS%20St.%20Louis%20Commemorative%20Project%20%286807171001%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MS_St._Louis_Commemorative_Project_(6807171001).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Embassy Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-02-02",
+   "width": 903,
+   "height": 602,
+   "caption": "הרברט קרלינר, ניצול האונייה סנט לואיס (באמצע), באירוע זיכרון באוטווה, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MS%20St.%20Louis%20Commemorative%20Project%20%286807170993%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:MS_St._Louis_Commemorative_Project_(6807170993).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Embassy Canada",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-02-02",
+   "width": 835,
+   "height": 557,
+   "caption": "השגריר ג'ייקובסון משוחח עם הרברט קרלינר, ניצול האונייה סנט לואיס, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Bei%20den%20St%20Pauli%20Landungsbr%C3%BCcken%20%28Hamburg%29%20St%20Louis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Bei_den_St_Pauli_Landungsbr%C3%BCcken_(Hamburg)_St_Louis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-12",
+   "width": 3130,
+   "height": 2649,
+   "caption": "לוח זיכרון לאונייה סנט לואיס במזחי סנט פאולי בהמבורג, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-05-12%20Ernst-Papanek-Hof.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2020-05-12_Ernst-Papanek-Hof.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rosso Robot",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-12",
+   "width": 4608,
+   "height": 3456,
+   "caption": "בניין המגורים על שם ארנסט פפאנק בווינה, 2020"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-06-05%20Gemeindebau%20Ernst-Papanek-Hof%20plaque%20about%20Ernst%20Papanek.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2020-06-05_Gemeindebau_Ernst-Papanek-Hof_plaque_about_Ernst_Papanek.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rosso Robot",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-06-05",
+   "width": 4608,
+   "height": 3456,
+   "caption": "לוח על שם ד\"ר ארנסט פפאנק בבניין מגורים בווינה, 2020"
   }
  ],
  "check": {

@@ -184,7 +184,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -375,7 +377,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -644,7 +649,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -719,7 +726,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1678,6 +1687,97 @@
    ],
    "spoken": "ar",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ya%CA%BBq%C5%ABb%20%E1%B9%A2an%C5%AB%CA%BB.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ya%CA%BBq%C5%ABb_%E1%B9%A2an%C5%AB%CA%BB.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1911",
+   "width": 1980,
+   "height": 2721,
+   "caption": "המחזאי והעיתונאי המצרי יעקוב סנוע, 1911"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu-Naddara%20Zarqa%2C.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abu-Naddara_Zarqa,.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://en.wikipedia.org/wiki/Yaqub_Sanu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1878",
+   "width": 2000,
+   "height": 1582,
+   "caption": "קריקטורה מתוך 'אבו נדארה זרקא': הפירמידות מוצעות למכירה פומבית, 1878"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20SANUA%20J%20CIM-Paris-Montpar%202014-11.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HC_SANUA_J_CIM-Paris-Montpar_2014-11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ederolland",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-11-27",
+   "width": 2448,
+   "height": 3264,
+   "caption": "קברו של יעקוב סנוע בבית הקברות מונפרנאס בפריז, 2014"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isma%27il%20Pasha.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Isma%27il_Pasha.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1860",
+   "width": 723,
+   "height": 914,
+   "caption": "איסמעיל פאשה, הח'דיו של מצרים"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expo%20univ%201867%20Le%20Ismail-Pache%2C%20vice-roi%20d%27%C3%89gypte%20par%20Maria%20Chenu.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Expo_univ_1867_Le_Ismail-Pache,_vice-roi_d%27%C3%89gypte_par_Maria_Chenu.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Maria Chenu, illustratrice",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1867",
+   "width": 3744,
+   "height": 5305,
+   "caption": "איסמעיל פאשה, המשנה למלך של מצרים, איור של מריה שני, 1867"
   }
  ],
  "check": {

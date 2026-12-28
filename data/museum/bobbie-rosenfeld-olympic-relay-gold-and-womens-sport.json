@@ -182,7 +182,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -263,7 +265,8 @@
     "m1",
     "m2",
     "m3",
-    "m4"
+    "m4",
+    "m6"
    ]
   },
   {
@@ -306,7 +309,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m14"
+   ]
   },
   {
    "id": "s4",
@@ -350,7 +356,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s5",
@@ -509,7 +521,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -725,7 +740,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1846,6 +1864,243 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympische%20Spelen%201928%20te%20Amsterdam%2C%20SFA222004016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olympische_Spelen_1928_te_Amsterdam,_SFA222004016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nationaal Archief (Spaarnestad Photo)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1928-09-01",
+   "width": 2075,
+   "height": 1875,
+   "caption": "רביעיית השליחות של קנדה, אמסטרדם 1928: בל, קוק, סמית ורוזנפלד"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny%20Bobbie%20Rosenfeld%20with%20trophies%20and%20medals%2C%20circa%201928.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fanny_Bobbie_Rosenfeld_with_trophies_and_medals,_circa_1928.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1928",
+   "width": 804,
+   "height": 1104,
+   "caption": "בובי רוזנפלד עם גביע ומדליות, בערך 1928"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethel%20Smith%20Fanny%20Rosenfeld%201928%20Olympics.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethel_Smith_Fanny_Rosenfeld_1928_Olympics.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 2320,
+   "height": 1436,
+   "caption": "אתל סמית (משמאל) ובובי רוזנפלד לידה בריצת 100 מטר, אמסטרדם 1928"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sport%2C%20SFA008002025.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sport,_SFA008002025.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 3444,
+   "height": 2559,
+   "caption": "הזינוק לגמר 100 מטר לנשים באמסטרדם, 1928. רוזנפלד ראשונה משמאל"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Athletics%20at%20the%201928%20Summer%20Olympics%2C%20final%20100%20m%20women.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Athletics_at_the_1928_Summer_Olympics,_final_100_m_women.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 1000,
+   "height": 753,
+   "caption": "גמר ריצת 100 מטר לנשים באולימפיאדת אמסטרדם, 1928"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sport%2C%20SFA006003543.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sport,_SFA006003543.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 2299,
+   "height": 1651,
+   "caption": "רוזנפלד ואליזבת רובינסון (879) במקצה השביעי של ריצת 100 מטר, 1928"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Equipe%20olympique%20canadienne%20femmes%20%28de%20g.%20%C3%A0%20d.%29%20Ethel%20Catherwood%2C%20Fanny%20Rosenfeld%2C%20Ethel%20Smith%2C%20Jane%20Bell%2C%20Myrtle%20Cook%20%2812%20ao%C3%BBt%201928%2C%20stade%20de%20Colombes%29%20-%20btv1b532037119.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Equipe_olympique_canadienne_femmes_(de_g._%C3%A0_d.)_Ethel_Catherwood,_Fanny_Rosenfeld,_Ethel_Smith,_Jane_Bell,_Myrtle_Cook_(12_ao%C3%BBt_1928,_stade_de_Colombes)_-_btv1b532037119.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 8762,
+   "height": 6297,
+   "caption": "חמש אתלטיות קנדיות, ורוזנפלד ביניהן, באצטדיון קולומב, 12 באוגוסט 1928"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sport%2C%20SFA006003567.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sport,_SFA006003567.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1928",
+   "width": 2308,
+   "height": 1702,
+   "caption": "מירטל קוק, אתל סמית ופאני רוזנפלד מחכות לזינוק, אמסטרדם 1928"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fanny%20Bobbie%20Rosenfeld%2C%20Track.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fanny_Bobbie_Rosenfeld,_Track.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1928",
+   "width": 612,
+   "height": 494,
+   "caption": "בובי רוזנפלד בתנוחת זינוק במדי מועדון פטרסון, סוף שנות העשרים"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sport%2C%20SFA006003564.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sport,_SFA006003564.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1928",
+   "width": 2299,
+   "height": 1696,
+   "caption": "אתלטיות קנדיות עם הגברים, אמסטרדם 1928. רוזנפלד ראשונה משמאל"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadas%20gulljenter%20fra%20de%20Olympiske%20Leker%20i%20Amsterdam%20%281928%29%20%2814481713236%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canadas_gulljenter_fra_de_Olympiske_Leker_i_Amsterdam_(1928)_(14481713236).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Municipal Archives of Trondheim from Trondheim, Norway",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1930",
+   "width": 3378,
+   "height": 5906,
+   "caption": "כרטיס אספנות נורווגי עם האתלטיות של קנדה מאמסטרדם 1928, בערך 1930"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/201708%20Bobby%20Rosenfeld%20Park%20fountain%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:201708_Bobby_Rosenfeld_Park_fountain_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ziko",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-03",
+   "width": 4000,
+   "height": 3000,
+   "caption": "המזרקה בפארק בובי רוזנפלד, 2017"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bobbie%20Rosenfeld%20Park%20from%20CN%20Tower%2C%20Toronto%2C%20Ontario%2C%202026-06-28.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bobbie_Rosenfeld_Park_from_CN_Tower,_Toronto,_Ontario,_2026-06-28.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chris Woodrich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-06-28",
+   "width": 5253,
+   "height": 3502,
+   "caption": "פארק בובי רוזנפלד בטורונטו, מבט ממגדל סי אן, 2026"
   }
  ],
  "check": {

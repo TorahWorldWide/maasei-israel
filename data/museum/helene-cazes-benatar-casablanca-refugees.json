@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -162,7 +164,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -505,7 +509,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -1573,7 +1580,63 @@
    "date": "2024-03-08"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/80-G-19918%20%2817077617531%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:80-G-19918_(17077617531).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2015-04-07",
+   "width": 2275,
+   "height": 1414,
+   "caption": "אוניית המערכה הצרפתית ז'אן בר פגועה בנמל קזבלנקה בימי הפלישה האמריקאית"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/80-G-19921%20%2816870955287%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:80-G-19921_(16870955287).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Museum of the U.S. Navy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2015-04-07",
+   "width": 1409,
+   "height": 2220,
+   "caption": "האונייה הצרפתית פורטוס פגועה בנמל קזבלנקה בימי הפלישה האמריקאית"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca-port.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casablanca-port.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Niels Johannes",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018",
+   "width": 5872,
+   "height": 3853,
+   "caption": "אוניות בנמל קזבלנקה, 2018"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

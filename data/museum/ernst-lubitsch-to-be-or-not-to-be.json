@@ -152,7 +152,13 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -262,7 +268,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -346,7 +354,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m15"
+   ]
   },
   {
    "id": "s5",
@@ -394,7 +405,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -528,7 +542,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -589,7 +606,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -1621,6 +1640,260 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/To%20Be%20or%20Not%20to%20Be%20%281942%20film%20poster%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:To_Be_or_Not_to_Be_(1942_film_poster).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"©1942 by the United Artists Corporation \"",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1942",
+   "width": 1960,
+   "height": 2931,
+   "caption": "כרזת הסרט להיות או לא להיות להקרנה בארצות הברית, 1942"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lombard%20in%20To%20Be%20or%20Not%20to%20Be%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lombard_in_To_Be_or_Not_to_Be_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United Artists",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1942-03-24",
+   "width": 1176,
+   "height": 880,
+   "caption": "קרול לומברד (מימין) בתמונת פרסום לסרט להיות או לא להיות, 1942"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Binder%20-%20Ernst%20Lubitsch%20um%201920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_Binder_-_Ernst_Lubitsch_um_1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Binder",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 1059,
+   "height": 1476,
+   "caption": "ארנסט לוביטש בתצלום של אלכסנדר בינדר, לפני 1920"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Lubitsch%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Lubitsch_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (George Grantham Bain collection)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1922",
+   "width": 2100,
+   "height": 2990,
+   "caption": "הבמאי הגרמני ארנסט לוביטש, לא יאוחר מ-1922"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Lubitsch%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Lubitsch_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown / staff photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1922",
+   "width": 506,
+   "height": 690,
+   "caption": "הבמאי ארנסט לוביטש במגזין פוטופליי, דצמבר 1922"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Lubitsch%20-%20May%201921%20EH.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Lubitsch_-_May_1921_EH.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1921-05-21",
+   "width": 366,
+   "height": 679,
+   "caption": "הבמאי ארנסט לוביטש בעיתון קולנוע, מאי 1921"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Lubitsch%20and%20wife.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Lubitsch_and_wife.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown (George Grantham Bain collection)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2015-01-02",
+   "width": 4800,
+   "height": 6317,
+   "caption": "ארנסט לוביטש ואשתו הלנה קראוס"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20and%20Elsa%20Einstein%20with%20Ernst%20Lubitsch%2C%20Warren%20Pinney%2C%20Martha%20%28far%20left%2C%20Untermyer%E2%80%99s%20house-maid%29%2C%20and%20unidentified%20others%3B%20Palm%20Springs%2C%20California%20%283507159509%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_and_Elsa_Einstein_with_Ernst_Lubitsch,_Warren_Pinney,_Martha_(far_left,_Untermyer%E2%80%99s_house-maid),_and_unidentified_others;_Palm_Springs,_California_(3507159509).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2009-05-05",
+   "width": 642,
+   "height": 500,
+   "caption": "אלברט ואלזה איינשטיין עם ארנסט לוביטש ואחרים, פאלם ספרינגס, פברואר 1933"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carole%20Lombard%20still.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carole_Lombard_still.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Metro-Goldwy-Mayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2010",
+   "width": 565,
+   "height": 595,
+   "caption": "דיוקן אולפן של השחקנית קרול לומברד"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carole%20Lombard%20in%20Indianapolis%20V%20for%20Victory.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carole_Lombard_in_Indianapolis_V_for_Victory.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United News",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1942-01-15",
+   "width": 700,
+   "height": 574,
+   "caption": "קרול לומברד באינדיאנפוליס במסע למכירת איגרות מלחמה, 15 בינואר 1942"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carole%20Lombard%20Grave.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carole_Lombard_Grave.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arthur Dark",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-04-19",
+   "width": 2448,
+   "height": 2736,
+   "caption": "מקום קבורתה של קרול לומברד בבית העלמין פורסט לון בגלנדייל, 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix-Bressart-and-Greta-Garbo-in-Ninotchka-352129764256.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix-Bressart-and-Greta-Garbo-in-Ninotchka-352129764256.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1940",
+   "width": 991,
+   "height": 757,
+   "caption": "פליקס ברסארט וגרטה גרבו עם שחקנים נוספים בסרט נינוצ'קה, 1939"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann%20Thimig%20and%20Felix%20Bressart%20-%20Die%20Privatsekret%C3%A4rin%20%281931%29%20%2852706260023%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann_Thimig_and_Felix_Bressart_-_Die_Privatsekret%C3%A4rin_(1931)_(52706260023).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/photos/truusbobjantoo/52706260023",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 3362,
+   "height": 2172,
+   "caption": "הרמן תימיג ופליקס ברסארט בסרט המזכירה הפרטית, 1931"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Benny%20group%20photo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jack_Benny_group_photo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Astuteowl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1940",
+   "width": 759,
+   "height": 599,
+   "caption": "ג'ק בני וצוות תוכנית הרדיו שלו, שנות הארבעים"
   }
  ],
  "check": {

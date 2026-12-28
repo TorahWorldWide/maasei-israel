@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "שם בלידה",
@@ -142,7 +144,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -204,7 +210,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -477,7 +486,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -500,7 +511,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -601,7 +614,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m4",
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -668,7 +685,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -1679,7 +1701,264 @@
    "date": "2019-12-13"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20Kaposi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_Kaposi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1890",
+   "width": 984,
+   "height": 1392,
+   "caption": "מוריץ קפוזי, בסביבות 1890"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaposi%20M%C3%B3r.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaposi_M%C3%B3r.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fritz Luckhardt (1843–1894); see here",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1894",
+   "width": 426,
+   "height": 550,
+   "caption": "מוריץ קפוזי בתצלום של פריץ לוקהרט, לפני 1894"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hofrath%20Professor%20Moriz%20Kaposi%201902%20L%C3%B6wy.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hofrath_Professor_Moriz_Kaposi_1902_L%C3%B6wy.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef Löwy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1902",
+   "width": 1140,
+   "height": 1403,
+   "caption": "פרופסור מוריץ קפוזי בתצלום של יוזף לווי, 1902 או קודם לכן"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20Kaposi%2C%20seated%20third%20from%20left%2C%20front%20row%20Wellcome%20V0028632.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_Kaposi,_seated_third_from_left,_front_row_Wellcome_V0028632.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/26/b5/f9a71d86868721a606ef60c93bce.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0028632.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3307,
+   "height": 2246,
+   "caption": "מוריץ קפוזי יושב שלישי משמאל בשורה הקדמית בתצלום קבוצתי"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund.%20Wellcome%20V0028483.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sigmund._Wellcome_V0028483.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/57/c0/a3ce49239cb09f24e3754eaa2b4c.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0028483.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 648,
+   "height": 486,
+   "caption": "מוריץ קפוזי, משמאל, לצד תצלום של אדם שנרשם בשם זיגמונד"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20Kaposi%20%281837-1902%29%2C%20physician%2C%20Nr.%20118%2C%20bust%20%28marble%29%20in%20the%20Arkadenhof%20of%20the%20University%20of%20Vienna-2998.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_Kaposi_(1837-1902),_physician,_Nr._118,_bust_(marble)_in_the_Arkadenhof_of_the_University_of_Vienna-2998.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-29",
+   "width": 3648,
+   "height": 5472,
+   "caption": "פסל השיש של מוריץ קפוזי מאת יוהנס בנק, אוניברסיטת וינה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moriz%20Kaposi%20%281837-1902%29%2C%20physician%2C%20Nr.%20118%2C%20bust%20%28marble%29%20in%20the%20Arkadenhof%20of%20the%20University%20of%20Vienna-2752-HDR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Moriz_Kaposi_(1837-1902),_physician,_Nr._118,_bust_(marble)_in_the_Arkadenhof_of_the_University_of_Vienna-2752-HDR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hubertl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-03-29",
+   "width": 2697,
+   "height": 5472,
+   "caption": "פסל קפוזי על כנו בחצר הארקדות של אוניברסיטת וינה. הפסל נחנך ב-1908"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaposi%20grave%2C%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaposi_grave,_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Papergirl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-08",
+   "width": 3888,
+   "height": 5184,
+   "caption": "הקבר של מוריץ קפוזי ומשפחתו בבית הקברות דבלינג בווינה, 2016"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20Familie%20Kaposi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_Familie_Kaposi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HeinzLW",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-01-12",
+   "width": 2575,
+   "height": 3608,
+   "caption": "הפסל בקבר משפחת קפוזי, בית הקברות דבלינג בווינה, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien09%20Alserstrasse028%202017-02-18%20GuentherZ%200225%20GD%20Kaposi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien09_Alserstrasse028_2017-02-18_GuentherZ_0225_GD_Kaposi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GuentherZ",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2017-02-18",
+   "width": 2992,
+   "height": 2000,
+   "caption": "לוח הזיכרון לקפוזי ברחוב אלזר 28 בווינה, 2017"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20von%20Hebra%20%281816-1880%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ferdinand_von_Hebra_(1816-1880).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 691,
+   "height": 953,
+   "caption": "פרדיננד פון הברה (1816 עד 1880)"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20von%20Hebra%20%281816-1880%29%20young.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ferdinand_von_Hebra_(1816-1880)_young.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 829,
+   "height": 827,
+   "caption": "פרדיננד פון הברה בצעירותו"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krankenhaus%20IG%20Geb%C3%A4ude%2C%20Eingang%2C%202021%20Kaposv%C3%A1r.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Krankenhaus_IG_Geb%C3%A4ude,_Eingang,_2021_Kaposv%C3%A1r.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2021",
+   "width": 1409,
+   "height": 1879,
+   "caption": "הכניסה לבניין ההנהלה של בית החולים על שם קפוזי מור בקפושוואר, 2021"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaposv%C3%A1ri%20k%C3%B3rh%C3%A1z%20sz%C3%BCl%C3%A9szet-n%C5%91gy%C3%B3gy%C3%A1szat%20%C3%A9p%C3%BClete.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaposv%C3%A1ri_k%C3%B3rh%C3%A1z_sz%C3%BCl%C3%A9szet-n%C5%91gy%C3%B3gy%C3%A1szat_%C3%A9p%C3%BClete.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zerind at Hungarian Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2010-04-30",
+   "width": 553,
+   "height": 738,
+   "caption": "בניין היולדות והנשים של בית החולים בקפושוואר, 2010"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -239,7 +239,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -479,7 +486,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -703,7 +714,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1677,6 +1690,193 @@
    ],
    "spoken": "fr",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StrassenschildFittko.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StrassenschildFittko.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ben AlHürxe",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-07-08",
+   "width": 4032,
+   "height": 3024,
+   "caption": "שלט הרחוב על שם ליזה פיטקו ברובע אירופהסיטי, 2024"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HISTORICAL%20PHOTOS%20-%20Varian%20Fry%20and%20Marc%20Chagall.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HISTORICAL_PHOTOS_-_Varian_Fry_and_Marc_Chagall.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "IRCDECOMMS",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-08",
+   "width": 1776,
+   "height": 1392,
+   "caption": "וריאן פריי, מימין, ומארק שאגאל"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eraikina%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eraikina_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avidalurre",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021",
+   "width": 4032,
+   "height": 3024,
+   "caption": "צריף עץ בגורס, 2021"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eraikina.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eraikina.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avidalurre",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021",
+   "width": 3024,
+   "height": 4032,
+   "caption": "פנים צריף עץ בגורס, 2021"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Gurs%20Plan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Gurs_Plan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 1370,
+   "height": 847,
+   "caption": "תוכנית מחנה גורס, 1940"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Gurs%20panneau%20m%C3%A9moriel%201980.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Gurs_panneau_m%C3%A9moriel_1980.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claude Truong-Ngoc",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1980",
+   "width": 2013,
+   "height": 1433,
+   "caption": "שלט זיכרון במחנה גורס ובו מספרי הכלואים, 1980"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurs%20tombes-3.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gurs_tombes-3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean Michel Etchecolonea",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-11-22",
+   "width": 2592,
+   "height": 1944,
+   "caption": "קברים יהודיים במחנה גורס, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Horst%20Rosenthal%20Petit%20guide%202%20Visitez%20Gurs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Horst_Rosenthal_Petit_guide_2_Visitez_Gurs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Horst Rosenthal",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1942",
+   "width": 773,
+   "height": 575,
+   "caption": "דף מחוברת מאוירת של הורסט רוזנטל על מחנה גורס, 1942"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20f%C3%BCr%20Varian%20Fry%20%281907-1967%29%2C%20Varian-Fry-Stra%C3%9Fe%20%28Berlin%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_f%C3%BCr_Varian_Fry_(1907-1967),_Varian-Fry-Stra%C3%9Fe_(Berlin).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-05-05",
+   "width": 1140,
+   "height": 807,
+   "caption": "לוח זיכרון לווריאן פריי ברחוב הנושא את שמו בברלין, 2018"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Varian%20Fry%20tree.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Varian_Fry_tree.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ehud Amir",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-27",
+   "width": 1536,
+   "height": 2048,
+   "caption": "העץ שניטע ביד ושם לכבוד וריאן פריי, חסיד אומות העולם"
   }
  ],
  "check": {

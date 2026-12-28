@@ -139,7 +139,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -235,7 +237,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -491,7 +497,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -615,7 +623,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -696,7 +708,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11"
+   ]
   }
  ],
  "disagreements": [
@@ -1516,6 +1531,196 @@
    ],
    "spoken": "zh",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tai%20Ping%20Founding%20Directors%201978.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tai_Ping_Founding_Directors_1978.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "RayTaiPing",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1978-03-22",
+   "width": 1527,
+   "height": 1019,
+   "caption": "Lawrence and Horace Kadoorie among the directors of the Tai Ping company, 1978"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KAAA%20gate%20sign%20in%20Lantau%20Island.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KAAA_gate_sign_in_Lantau_Island.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "方畢可",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-02-20",
+   "width": 6000,
+   "height": 4000,
+   "caption": "Kadoorie Agricultural Aid Association gate in San Shek Wan, Lantau Island, 2021"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Shek%20Wan%2C%20Lantau%20North%207.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:San_Shek_Wan,_Lantau_North_7.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Minghong",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2009-01-01",
+   "width": 4000,
+   "height": 3000,
+   "caption": "Building marked KAAA in San Shek Wan, 2009"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mau%20Ping%2006.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mau_Ping_06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Underwaterbuffalo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022",
+   "width": 2592,
+   "height": 1944,
+   "caption": "Concrete marked \"1957\" and \"KAAA\" in Mau Ping, 2022"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20KFBG%20TheNormanWrightMemorialChickenDisplay.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_KFBG_TheNormanWrightMemorialChickenDisplay.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chong Fat",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-03",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The Norman Wright memorial chicken display at Kadoorie Farm, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20KFBG%20FarmMuseum%20Farmshop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_KFBG_FarmMuseum_Farmshop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chong Fat",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-03",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The farm museum and shop at Kadoorie Farm, 2008"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20KFBG%20GreenHouses.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_KFBG_GreenHouses.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chong Fat",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-03",
+   "width": 1600,
+   "height": 1200,
+   "caption": "Greenhouses at Kadoorie Farm and Botanic Garden, 2008"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK%20KFBG%20ConservationBldg%20Offices.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HK_KFBG_ConservationBldg_Offices.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chong Fat",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008-07-03",
+   "width": 1600,
+   "height": 1200,
+   "caption": "The conservation building and offices at Kadoorie Farm, 2008"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Horace%20Kadoorie%20memorial%20-%20Hillier%20Gardens%20-%20Romsey%2C%20Hampshire%2C%20England%20-%20DSC04987.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Horace_Kadoorie_memorial_-_Hillier_Gardens_-_Romsey,_Hampshire,_England_-_DSC04987.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-06-03",
+   "width": 5472,
+   "height": 3648,
+   "caption": "Memorial to Sir Horace Kadoorie at Hillier Gardens, Romsey, England, 2016"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hkadoorie-grave.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hkadoorie-grave.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bubbha at English Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2008",
+   "width": 772,
+   "height": 689,
+   "caption": "The grave of Horace Kadoorie"
   }
  ],
  "check": {

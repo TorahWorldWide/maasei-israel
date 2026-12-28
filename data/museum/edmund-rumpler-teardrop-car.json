@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -167,7 +169,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -227,7 +231,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -278,7 +284,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -366,7 +375,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -430,7 +441,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -479,7 +494,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -571,7 +590,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m12",
+    "m13",
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -641,7 +666,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -716,7 +743,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9"
+   ]
   }
  ],
  "disagreements": [
@@ -1572,7 +1602,341 @@
    "date": "2006-12-21"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Een%20nieuw%20Duits%20automodel%20de%20Tropfen%20te%20zien%20op%20de%20autotentoonstelling%20in%20Berlijn%2C%20Duitsland%2C%201%2C%20SFA022809950.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Een_nieuw_Duits_automodel_de_Tropfen_te_zien_op_de_autotentoonstelling_in_Berlijn,_Duitsland,_1,_SFA022809950.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1921",
+   "width": 3536,
+   "height": 2417,
+   "caption": "מכונית הטיפה בתערוכת המכוניות בברלין, 1921"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hellmuth%20Hirth.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hellmuth_Hirth.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "1911",
+   "width": 510,
+   "height": 522,
+   "caption": "אדמונד רומפלר (מימין) לצד הלמוט הירט במרוץ הטיסה בגרמניה, 1911"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RumplerTropfenwagenModellAva1921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RumplerTropfenwagenModellAva1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1921",
+   "width": 1440,
+   "height": 1055,
+   "caption": "דגם של מכונית הטיפה לבדיקות במנהרת הרוח בגטינגן, 1921"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler%20Tropfenwagen%20Front.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler_Tropfenwagen_Front.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robotriot",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-06-17",
+   "width": 4272,
+   "height": 2848,
+   "caption": "מכונית הטיפה של רומפלר משנת 1923 במוזיאון הטכנולוגיה בברלין"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20260210%20Rumpler-Tropfenwagen%20von%201923%20Deutsches%20Technikmuseum%20Berlin%20anagoria.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20260210_Rumpler-Tropfenwagen_von_1923_Deutsches_Technikmuseum_Berlin_anagoria.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "anagoria",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2026-02-10",
+   "width": 12000,
+   "height": 6752,
+   "caption": "מבט מהצד על מכונית הטיפה משנת 1923, מוזיאון הטכנולוגיה בברלין"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler-Tropfenwagen%20-%20Frontansicht%20%28Deutsches%20Museum%20Verkehrszentrum%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler-Tropfenwagen_-_Frontansicht_(Deutsches_Museum_Verkehrszentrum).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Mattes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009",
+   "width": 2304,
+   "height": 3072,
+   "caption": "חזית מכונית הטיפה של רומפלר במוזיאון התחבורה במינכן"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler-Tropfenwagen%20-%20Heck%20-%20Verkehrszentrum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler-Tropfenwagen_-_Heck_-_Verkehrszentrum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mattes",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 2304,
+   "height": 3072,
+   "caption": "הזנב המחודד של מכונית הטיפה של רומפלר, מבט מאחור"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eingelenk-Pendelachse%201.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eingelenk-Pendelachse_1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edmund Rumpler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1921",
+   "width": 2316,
+   "height": 1355,
+   "caption": "שרטוט של אדמונד רומפלר להנעת הסרן האחורי ברכב, 1921"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler-Tropfenwagen%20blau%20-%20vorne%20links%20-%20Verkehrszentrum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler-Tropfenwagen_blau_-_vorne_links_-_Verkehrszentrum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Mattes",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 2816,
+   "height": 2112,
+   "caption": "מכונית טיפה כחולה של רומפלר, צולמה באוגוסט 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler%20Tropfenwagen%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler_Tropfenwagen_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "MartinHansV",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "2007",
+   "width": 782,
+   "height": 646,
+   "caption": "צדה האחורי של מכונית הטיפה של רומפלר, המוזיאון הגרמני, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumpler-Tropfenwagen%20-%20rechte%20T%C3%BCr%20-%20Verkehrszentrum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rumpler-Tropfenwagen_-_rechte_T%C3%BCr_-_Verkehrszentrum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mattes",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2009",
+   "width": 2304,
+   "height": 3072,
+   "caption": "הדלת הימנית הפתוחה של מכונית הטיפה של רומפלר, 2009"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20Museum%20of%20Technology%2C%20Berlin%202017%20290.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_Museum_of_Technology,_Berlin_2017_290.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-04",
+   "width": 5184,
+   "height": 3456,
+   "caption": "מכונית הטיפה של רומפלר במוזיאון הטכנולוגיה בברלין, 2017"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20Museum%20of%20Technology%2C%20Berlin%202017%20292.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_Museum_of_Technology,_Berlin_2017_292.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-04",
+   "width": 5184,
+   "height": 3456,
+   "caption": "מבט אחורי על מכונית הטיפה במוזיאון הטכנולוגיה בברלין, 2017"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benz%20Tropfenwagen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benz_Tropfenwagen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alexander Youngblood",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-04-19",
+   "width": 1280,
+   "height": 960,
+   "caption": "מכונית הטיפה של בנץ משנת 1923"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benz%20Teardrop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Benz_Teardrop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1000,
+   "height": 773,
+   "caption": "מכונית מרוץ של בנץ בצורת טיפה עם מנוע אחורי, 1923"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinando%20Minoia%20at%20the%201923%20Italian%20Grand%20Prix.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ferdinando_Minoia_at_the_1923_Italian_Grand_Prix.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1923",
+   "width": 6928,
+   "height": 4808,
+   "caption": "פרדיננדו מינויה במכונית הטיפה של בנץ בגרנד פרי של איטליה, 1923"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Tempelhofer%20Feld%20%28Temph%29%20Geschichtspfad%20Tempelhofer%20Feld-Der%20erste%20Flughafen3%20%28cropped%202%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Tempelhofer_Feld_(Temph)_Geschichtspfad_Tempelhofer_Feld-Der_erste_Flughafen3_(cropped_2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image has been extracted from another file",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1925",
+   "width": 2198,
+   "height": 2992,
+   "caption": "אדלר (משמאל) עם רומפלר, בונה המטוסים, מאי 1925"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Dernburgstr%209%20Elias%20Edmund%20Rumpler.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Dernburgstr_9_Elias_Edmund_Rumpler.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-07-20",
+   "width": 826,
+   "height": 622,
+   "caption": "לוח זיכרון לאדמונד רומפלר ברחוב דרנבורג 9 בברלין"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

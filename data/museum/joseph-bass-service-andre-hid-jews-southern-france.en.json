@@ -405,7 +405,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -501,7 +503,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -1652,6 +1659,100 @@
     "s2"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Trocm%C3%A9%2C%20Roger%20Darcissac%2C%20Edourd%20Theis%20-%20mars%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Trocm%C3%A9,_Roger_Darcissac,_Edourd_Theis_-_mars_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author , no author disclosure",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1943",
+   "width": 900,
+   "height": 1231,
+   "caption": "André Trocmé, Roger Darcissac and Edouard Theis after their captivity, March 1943"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Chambon-sur-Lignon%20%2813879456943%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chambon-sur-Lignon_(13879456943).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeanne Menjoulet from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019",
+   "width": 4608,
+   "height": 3072,
+   "caption": "Rue de la Poste in Le Chambon-sur-Lignon"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20of%20life.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:House_of_life.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ccirulli",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-05-27",
+   "width": 1087,
+   "height": 778,
+   "caption": "Sign in Rome about Father Marie-Benoît, who sheltered persecuted Jews, 2014"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andre%20and%20magda%20trocme%20tree.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Andre_and_magda_trocme_tree.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ehud Amir",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-17",
+   "width": 1536,
+   "height": 2048,
+   "caption": "The tree planted at Yad Vashem honoring André and Magda Trocmé, 2015"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Chambon-sur-Lignon%20%28Haute-Loire%2C%20Fr%29%20mairie.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chambon-sur-Lignon_(Haute-Loire,_Fr)_mairie.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Havang(nl)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2010-06-12",
+   "width": 4000,
+   "height": 3000,
+   "caption": "The town hall of Le Chambon-sur-Lignon, 2010"
   }
  ],
  "check": {

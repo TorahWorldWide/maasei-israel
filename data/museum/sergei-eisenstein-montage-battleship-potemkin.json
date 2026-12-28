@@ -185,7 +185,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -242,7 +245,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -305,7 +310,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -380,7 +388,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -432,7 +443,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m7"
    ]
   },
   {
@@ -502,7 +514,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9",
+    "m10",
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -554,7 +572,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -624,7 +644,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -702,7 +724,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21",
+    "m22"
+   ]
   },
   {
    "id": "s10",
@@ -745,7 +770,15 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m4",
+    "m10",
+    "m15",
+    "m18",
+    "m19",
+    "m20",
+    "m23",
+    "m24"
    ]
   }
  ],
@@ -1676,6 +1709,390 @@
    ],
    "spoken": "es",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Eisenstein%20portrait%201928.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sergei_Eisenstein_portrait_1928.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "date": "1928",
+   "width": 2708,
+   "height": 1854,
+   "caption": "סרגיי אייזנשטיין עורך את הסרט \"אוקטובר\", 1928"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Odessastepsbaby.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Odessastepsbaby.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergei Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 912,
+   "height": 720,
+   "caption": "התינוק בעגלה המידרדרת במדרגות אודסה, מתוך \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Eisenstein%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sergei_Eisenstein_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1074,
+   "height": 1600,
+   "caption": "סרגיי אייזנשטיין במוסקבה, תחילת שנות ה-20"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Battleship%20Potemkin-Ship%20portrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin-Ship_portrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SM Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1925",
+   "width": 1023,
+   "height": 785,
+   "caption": "האונייה ותותחיה, מתוך הסרט \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potemkin-still3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Potemkin-still3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SM Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 500,
+   "height": 336,
+   "caption": "אישה מול שורת חיילים על המדרגות, מתוך \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potemkin-still2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Potemkin-still2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SM Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1925",
+   "width": 518,
+   "height": 392,
+   "caption": "אישה נושאת ילד בזרועותיה, מתוך הסרט \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eisenstein%20Potemkin%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenstein_Potemkin_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergei Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s10"
+   ],
+   "date": "1925",
+   "width": 345,
+   "height": 450,
+   "caption": "השחקנית נ. פולטבצבה בסרט \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20Potemkin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vintage_Potemkin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Not mentioned on poster",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1925",
+   "width": 3541,
+   "height": 5000,
+   "caption": "כרזה מקורית של הסרט \"אוניית הקרב פוטיומקין\", 1925"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail-einsenstein-0713-01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mikhail-einsenstein-0713-01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Amadalvarez",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "date": "2007",
+   "width": 558,
+   "height": 800,
+   "caption": "סרגיי אייזנשטיין הילד עם הוריו, מיכאיל ואשתו, 1900"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20memorial%20plaque%20Eisenstein%20in%20Riga.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_memorial_plaque_Eisenstein_in_Riga.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Smig",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2006",
+   "width": 2272,
+   "height": 1704,
+   "caption": "לוח זיכרון לסרגיי אייזנשטיין בריגה"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96%20%D1%81%D1%85%D0%BE%D0%B4%D0%B8%2011.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%82%D1%8C%D0%BE%D0%BC%D0%BA%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D1%96_%D1%81%D1%85%D0%BE%D0%B4%D0%B8_11.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oleksandr Malyon",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-08-16",
+   "width": 5018,
+   "height": 3165,
+   "caption": "מדרגות פוטיומקין באודסה, 2020"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vertical%20montage.%20Eisenstein.%20p.1.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vertical_montage._Eisenstein._p.1.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Алексей Константинович",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2014-12-05",
+   "width": 819,
+   "height": 341,
+   "caption": "תרשים של עריכת שלושה שוטים בסרט אילם"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduard%20Tisse%201940s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eduard_Tisse_1940s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1940",
+   "width": 524,
+   "height": 638,
+   "caption": "הצלם אדוארד טיסה, שנות ה-40"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eisenstein%20Tisse%20Aleksandrov%20Disney.webp?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenstein_Tisse_Aleksandrov_Disney.webp",
+   "source_name": "Wikimedia Commons",
+   "credit": "w:RIA Novosti",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1930-06-01",
+   "width": 640,
+   "height": 660,
+   "caption": "מימין: טיסה, וולט דיסני, אייזנשטיין ואלכסנדרוב, 1930"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sadanji%20Ichikawa%20II%20and%20Sergei%20Eisenstein.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sadanji_Ichikawa_II_and_Sergei_Eisenstein.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "『芸術新潮』平成十一年五月号 / Geijutsu Shinchō May 1999 issue",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1928",
+   "width": 738,
+   "height": 551,
+   "caption": "אייזנשטיין עם שחקן הקבוקי היפני סדנג'י איצ'יקאווה השני, מוסקבה, 1928"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eisenstein%20Zimnii.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenstein_Zimnii.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergei Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2013-05-14",
+   "width": 480,
+   "height": 347,
+   "caption": "תמונה מתוך סרטו של אייזנשטיין \"אוקטובר\""
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eisenstein%20general%20line%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eisenstein_general_line_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergei Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1929",
+   "width": 416,
+   "height": 302,
+   "caption": "תמונה מתוך סרטו של אייזנשטיין \"הקו הכללי\", 1929"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevski3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nevski3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sergey Eisenstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1938",
+   "width": 640,
+   "height": 463,
+   "caption": "ניקולאי צ'רקסוב בתפקיד הראשי בסרטו של אייזנשטיין \"אלכסנדר נבסקי\", 1938"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Eisenstein%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sergei_Eisenstein_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1940",
+   "width": 2623,
+   "height": 3356,
+   "caption": "סרגיי אייזנשטיין, בסביבות 1940"
+  },
+  {
+   "id": "m23",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5110-0024-reverse.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RR5110-0024R_100-%D0%BB%D0%B5%D1%82%D0%B8%D0%B5_%D1%81%D0%BE_%D0%B4%D0%BD%D1%8F_%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%A1.%D0%9C._%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%D0%B0.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Central Bank of Russia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1998-01-23",
+   "width": 1035,
+   "height": 1035,
+   "caption": "מטבע רוסי לציון 100 שנה להולדת אייזנשטיין, 1998"
+  },
+  {
+   "id": "m24",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sergei%20Mikhailovich%20Eisenstein%20sculptural%20bust%20in%20Lichtburg%20Essen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sergei_Mikhailovich_Eisenstein_sculptural_bust_in_Lichtburg_Essen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FrizenPetrPinkhas",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-07-17",
+   "width": 720,
+   "height": 1280,
+   "caption": "פסל ראשו של אייזנשטיין בקולנוע ליכטבורג באסן, מאת ילנה קוסובה"
   }
  ],
  "check": {

@@ -193,7 +193,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -262,7 +264,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s4",
@@ -316,7 +320,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -409,7 +415,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -506,7 +515,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -647,7 +658,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ]
   },
   {
@@ -723,7 +735,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   }
  ],
  "disagreements": [
@@ -1628,6 +1642,100 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabier%20Irma%20Stern.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arabier_Irma_Stern.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "af:Irma Stern",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s6"
+   ],
+   "date": "1939",
+   "width": 1380,
+   "height": 1417,
+   "caption": "\"ערבי\", ציור של אירמה שטרן, 1939"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irma%20Stern%20Cape%20Town%20exhibition-news%20item.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irma_Stern_Cape_Town_exhibition-news_item.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4",
+    "s3"
+   ],
+   "date": "1922",
+   "width": 780,
+   "height": 1024,
+   "caption": "ידיעה בעיתון על התערוכה של אירמה שטרן בקייפטאון, 1922"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irma%20Stern%20Museum.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irma_Stern_Museum.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Axxter99",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-11-04",
+   "width": 5184,
+   "height": 3456,
+   "caption": "מוזיאון אירמה שטרן, ביתה והסטודיו של הציירת, 2022"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Irma%20Stern%20Congo%201943%20cover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Irma_Stern_Congo_1943_cover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author (Fotograf GodeNehler )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1943",
+   "width": 4880,
+   "height": 5902,
+   "caption": "כריכת הספר \"קונגו\" מאת אירמה שטרן, פרטוריה, 1943"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Jahresmappe%20der%20K%C3%BCnstlergruppe%20Br%C3%BCcke%20von%201912.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Jahresmappe_der_K%C3%BCnstlergruppe_Br%C3%BCcke_von_1912.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Otto Mueller / photo by Holger Plickert (WMDE)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1912",
+   "width": 4065,
+   "height": 4965,
+   "caption": "עטיפת התיק השנתי של קבוצת \"די בריקה\" לשנת 1912, עם עבודות של מקס פכשטיין"
   }
  ],
  "check": {

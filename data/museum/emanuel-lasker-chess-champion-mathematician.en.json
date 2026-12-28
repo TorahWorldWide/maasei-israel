@@ -45,7 +45,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -127,7 +129,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -194,7 +199,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -261,7 +269,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -321,7 +333,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m8",
+    "m11",
+    "m14",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -444,7 +463,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13",
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -487,7 +510,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -541,7 +566,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -615,7 +642,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s10",
@@ -1694,7 +1723,353 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VPK-2020-207-2%201%20Lasker-ONLINE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:VPK-2020-207-2_1_Lasker-ONLINE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Eugene",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1908",
+   "width": 1550,
+   "height": 2000,
+   "caption": "World chess champion Emanuel Lasker, photographed by Frank Eugene, 1908"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-14194%2C%20Emanuel%20Lasker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14194,_Emanuel_Lasker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1933",
+   "width": 545,
+   "height": 776,
+   "caption": "Emanuel Lasker at a chessboard, January 1933"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker-Steinitz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker-Steinitz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 424,
+   "height": 300,
+   "caption": "Lasker and Steinitz playing chess in front of spectators"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank Eugene",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1907",
+   "width": 522,
+   "height": 625,
+   "caption": "Emanuel Lasker (left) and his brother Berthold at a chessboard, 1907"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ELasker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ELasker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1894-06-02",
+   "width": 2980,
+   "height": 3200,
+   "caption": "Drawing of chess player Emanuel Lasker, 1894"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steinitz%2C%20William-4%20-%20DPLA%20-%209eeab9ac335135c24b69ab7e36fc5354%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steinitz,_William-4_-_DPLA_-_9eeab9ac335135c24b69ab7e36fc5354_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schumann, Fritz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 2151,
+   "height": 2590,
+   "caption": "Portrait of chess player William Steinitz"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker%2C%20Emanuel%20%22-8%22%20-%20DPLA%20-%20aa442dc47950f347989fadd72f31d04c%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker,_Emanuel_%22-8%22_-_DPLA_-_aa442dc47950f347989fadd72f31d04c_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Cleveland Public Library as part of a cooperation project. The donation was facilitated by the Digital Public ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 4313,
+   "height": 5187,
+   "caption": "Portrait of Emanuel Lasker wearing pince-nez glasses"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker-tarrasch2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker-tarrasch2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1908",
+   "width": 468,
+   "height": 407,
+   "caption": "Lasker against Tarrasch in the championship match, 1908"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emanuel%20Lasker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emanuel_Lasker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Trans-Ocean News Service",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1920",
+   "width": 1500,
+   "height": 1956,
+   "caption": "Portrait of Emanuel Lasker"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botvinnik-Lasker%201936.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Botvinnik-Lasker_1936.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 563,
+   "height": 270,
+   "caption": "Botvinnik and Lasker at the chessboard in front of an audience, 1936"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Contestants%20at%20the%20Hastings%201895%20International%20Chess%20Tournament.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Contestants_at_the_Hastings_1895_International_Chess_Tournament.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Horace F. Cheshire",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1896",
+   "width": 800,
+   "height": 384,
+   "caption": "Contestants at the Hastings international chess tournament, 1895"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-00457%2C%20Emanuel%20Lasker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00457,_Emanuel_Lasker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1929",
+   "width": 546,
+   "height": 800,
+   "caption": "Emanuel Lasker, former world chess champion, 19 March 1929"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20102-00459%2C%20Emanuel%20Lasker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00459,_Emanuel_Lasker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1929",
+   "width": 550,
+   "height": 796,
+   "caption": "Emanuel Lasker sitting at a chessboard, 19 March 1929"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Schlechter%2C%20Carl%201896%20-%20DPLA%20-%20832da5245429c37f5e2ffcdf1fa3b902%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Schlechter,_Carl_1896_-_DPLA_-_832da5245429c37f5e2ffcdf1fa3b902_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schumann, Fritz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1896",
+   "width": 312,
+   "height": 430,
+   "caption": "Portrait of Austrian chess master Carl Schlechter, 1896"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barlinek%20tablica%20Laskera.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barlinek_tablica_Laskera.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kapitel",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013",
+   "width": 1300,
+   "height": 1028,
+   "caption": "Plaque commemorating Emanuel Lasker on Chmielna Street in Barlinek, 2013"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barlinek%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Barlinek_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Staszek99",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-03-03",
+   "width": 4288,
+   "height": 3216,
+   "caption": "View of Barlinek and its lake, 2012"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker%20Buch%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker_Buch_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lear 21",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-03-09",
+   "width": 3245,
+   "height": 2546,
+   "caption": "Lasker's chess textbook, 1928 edition, in an exhibition in Berlin"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lasker%27s%20Chess%20Magazine%20cover.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lasker%27s_Chess_Magazine_cover.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "[1]",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1904",
+   "width": 403,
+   "height": 600,
+   "caption": "A cover of Lasker's Chess Magazine"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laskers%20chess%20magazine%20January%201905%20Volume%201%20page%20121.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laskers_chess_magazine_January_1905_Volume_1_page_121.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "w:Emanuel Lasker",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1905",
+   "width": 1349,
+   "height": 1905,
+   "caption": "A page from Lasker's Chess Magazine, January 1905"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

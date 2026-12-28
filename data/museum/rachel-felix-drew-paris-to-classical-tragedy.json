@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "שם הולדת",
@@ -148,7 +150,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s2",
@@ -217,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -265,7 +271,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +362,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -476,7 +487,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s7",
@@ -537,7 +550,16 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m7",
+    "m8",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -591,7 +613,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s9",
@@ -625,7 +649,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -699,7 +726,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m17",
+    "m18"
+   ]
   }
  ],
  "disagreements": [
@@ -1572,7 +1603,370 @@
    "date": "2007"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20par%20Edouard%20Dubufe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rachel_par_Edouard_Dubufe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edouard Louis Dubufe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1850",
+   "width": 1447,
+   "height": 1733,
+   "caption": "השחקנית רשל בציור של אדואר דובוף, 1850"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bajazet%2C%20trag%C3%A9die%20de%20Jean%20Racine%2C%20btv1b6400641n.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bajazet,_trag%C3%A9die_de_Jean_Racine,_btv1b6400641n.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hautecœur Martinet (éditeur)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1838",
+   "width": 859,
+   "height": 1383,
+   "caption": "תלבושת של רשל בתפקיד רוקסאן במחזה בז'אזה מאת ראסין, 1838"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.lle%20Rachel%20F%C3%A9lix%20Soci%C3%A9taire%20du%20Th%C3%A9%C3%A2tre%20Fran%C3%A7ais%2C%20r%C3%B4le%20de%20Roxane%20dans%20Bajazet%20%28BM%201859%2C0709.1549%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M.lle_Rachel_F%C3%A9lix_Soci%C3%A9taire_du_Th%C3%A9%C3%A2tre_Fran%C3%A7ais,_r%C3%B4le_de_Roxane_dans_Bajazet_(BM_1859,0709.1549).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Print made by: Pierre Louis Grevedon (Henri Grevedon) Printed by: Lemercier & Cie (Lemercier Benard et Cie) Published by: Goupil (Rittner & Goupil)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1838",
+   "width": 746,
+   "height": 1000,
+   "caption": "רשל פליקס בתפקיד רוקסאן במחזה בז'אזה, ליתוגרפיה של גרבדון, 1838"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Mlle%20Rachel%20by%20William%20Etty%20YORAG%20988FXD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mlle_Rachel_by_William_Etty_YORAG_988FXD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "William Etty",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1841",
+   "width": 3444,
+   "height": 4641,
+   "caption": "דיוקן של מדמואזל רשל מאת ויליאם אטי, בין 1841 ל-1845"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M.elle%20Rachel%20%28BM%201901%2C1022.751%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M.elle_Rachel_(BM_1901,1022.751).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Print made by: Marie Alexandre Alophe After: Auguste Charpentier Printed by: Petit & Bertauts Published by: Pierre Joseph Challamel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1840",
+   "width": 1928,
+   "height": 2500,
+   "caption": "מדמואזל רשל בשמלה שחורה, ליתוגרפיה משנת 1840"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel-F%C3%A9lix.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rachel-F%C3%A9lix.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown Martinet-Hautecoeur, éditeur",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1842",
+   "width": 1656,
+   "height": 2602,
+   "caption": "תלבושת של רשל בתפקיד שימן במחזה אל סיד מאת קורניי, 1842"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustrirte%20Zeitung%20%281843%29%2009%20139%201%20Beauvallet%20als%20Holofernes%20und%20Dem%20Rachel%20in%20der%20Rolle%20der%20Judith.PNG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Illustrirte_Zeitung_(1843)_09_139_1_Beauvallet_als_Holofernes_und_Dem_Rachel_in_der_Rolle_der_Judith.PNG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Jacob Weber (Hrsg.), 1803–1880",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1843-08-26",
+   "width": 787,
+   "height": 660,
+   "caption": "בובאלה בתפקיד הולופרנס ורשל בתפקיד יהודית, עיתון גרמני, 1843"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Rachel%20dans%20Lady%20Macbeth%22%2C%20Charles%20Louis%20M%C3%BBller%2C%201849%20-%20Mus%C3%A9e%20d%27Art%20et%20d%27Histoire%20du%20Juda%C3%AFsme.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Rachel_dans_Lady_Macbeth%22,_Charles_Louis_M%C3%BBller,_1849_-_Mus%C3%A9e_d%27Art_et_d%27Histoire_du_Juda%C3%AFsme.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Louis Müller",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1849",
+   "width": 569,
+   "height": 800,
+   "caption": "רשל בתפקיד ליידי מקבת, ציור של שארל לואי מילר, 1849"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elisabeth%20Rachel%20F%C3%A9lix%20by%20Edmond-Aim%C3%A9-Florentin%20Geffroy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elisabeth_Rachel_F%C3%A9lix_by_Edmond-Aim%C3%A9-Florentin_Geffroy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edmond Geffroy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1855",
+   "width": 1516,
+   "height": 2250,
+   "caption": "רשל בתפקיד הקיסרית יקטרינה הראשונה במחזה הצארינה, ציור של ז'פרואה, 1855"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20Felix.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rachel_Felix.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Josef Kriehuber",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1850",
+   "width": 800,
+   "height": 1201,
+   "caption": "רשל פליקס, ליתוגרפיה של יוזף קריהובר, 1850"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotoreproductie%20schilderij%20Rachel%20in%20de%20rol%20van%20Roxane%20in%20Bajazet%2C%20acte%20II%2C%20scene%20II%2C%20RP-F-F25550-G.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fotoreproductie_schilderij_Rachel_in_de_rol_van_Roxane_in_Bajazet,_acte_II,_scene_II,_RP-F-F25550-G.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1850",
+   "width": 3012,
+   "height": 3886,
+   "caption": "תצלום של ציור: רשל בתפקיד רוקסאן במערכה השנייה של בז'אזה"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mlle.%20Rachel%20dans%20Cleopatre%20%28NYPL%20b13476047-424474%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mlle._Rachel_dans_Cleopatre_(NYPL_b13476047-424474).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scan by NYPL",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1861",
+   "width": 3336,
+   "height": 4801,
+   "caption": "הדפס של מדמואזל רשל בתלבושת מן המחזה קלאופטרה"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9r%C3%B4me%20-%20Portrait%20de%20la%20trag%C3%A9dienne%20Rachel%20en%20buste%2C%20costume%20antique%2C%20RF%206890%2C%20Recto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:G%C3%A9r%C3%B4me_-_Portrait_de_la_trag%C3%A9dienne_Rachel_en_buste,_costume_antique,_RF_6890,_Recto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Léon Gérôme",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 512,
+   "height": 768,
+   "caption": "רשל בתלבושת עתיקה, רישום של ז'אן לאון ז'רום"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dames%20soci%C3%A9taires%20de%20la%20Com%C3%A9die-Fran%C3%A7aise.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dames_soci%C3%A9taires_de_la_Com%C3%A9die-Fran%C3%A7aise.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faustin Besson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1855",
+   "width": 489,
+   "height": 650,
+   "caption": "שחקניות הקומדי פרנסז, ובהן רשל, בתלבושות תפקידיהן, ציור מ-1855"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Com%C3%A9die%20Fran%C3%A7aise%20mur%20Palais%20Royal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Com%C3%A9die_Fran%C3%A7aise_mur_Palais_Royal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jebulon",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-25",
+   "width": 3010,
+   "height": 2019,
+   "caption": "קיר הקומדי פרנסז בפאלה רויאל, רחוב מונפנסייה, פריז, 2012"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfaueninsel%20Mlle%20Rachel%20K.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pfaueninsel_Mlle_Rachel_K.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The sculptor was Bernhard Afinger . Photograph by Manfred Brueckels.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2007",
+   "width": 930,
+   "height": 1255,
+   "caption": "אנדרטת שיש לשחקנית רשל באי הטווסים בברלין"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Rachel%20%28division%207%29.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Rachel_(division_7).JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Touron66",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-03",
+   "width": 3672,
+   "height": 4896,
+   "caption": "הקבר של רשל בבית הקברות פר לשז בפריז, חלקה 7, 2014"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A9daille%2C%20Rachel%2C%20Joseph%20Pingret%20-%20revers.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:M%C3%A9daille,_Rachel,_Joseph_Pingret_-_revers.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arnold Joseph Pingret",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1858",
+   "width": 5775,
+   "height": 4318,
+   "caption": "גב מדליה לזכר רשל פליקס מאת ז'וזף פנגרה, 1858"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e15%20206-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e15_206-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1906",
+   "width": 525,
+   "height": 625,
+   "caption": "איור של רשל פליקס מן האנציקלופדיה היהודית של ברוקהאוז ואפרון"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elisa%20Rachel%20F%C3%A9lix.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elisa_Rachel_F%C3%A9lix.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 516,
+   "height": 768,
+   "caption": "דיוקן מצויר של אליזה רשל פליקס, ללא תאריך"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

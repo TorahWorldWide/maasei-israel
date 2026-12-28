@@ -157,7 +157,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s2",
@@ -264,7 +266,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -383,7 +387,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -449,7 +455,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -503,7 +511,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s8",
@@ -709,7 +719,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6",
+    "m7",
+    "m10"
+   ]
   }
  ],
  "disagreements": [
@@ -1830,6 +1845,141 @@
    ],
    "spoken": "sv",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bildnis%20von%20Dora%20Kallmus%20von%20Oskar%20Stocker.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bildnis_von_Dora_Kallmus_von_Oskar_Stocker.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JüdischeGemeindeGraz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-10-23",
+   "width": 1600,
+   "height": 942,
+   "caption": "ציור דיוקן של דורה קלמוס מאת אוסקר שטוקר, מרכז הקהילה היהודית בגראץ, 2019"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Museum%2C%20Vienna%2C%20September%202018%20%2810%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold_Museum,_Vienna,_September_2018_(10).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ardfern",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-12",
+   "width": 2560,
+   "height": 1920,
+   "caption": "תערוכה על דורה קלמוס, מאדאם ד'אורה, במוזיאון לאופולד בווינה, 2018"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haus%20Doranna%20%28Frohnleiten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Haus_Doranna_(Frohnleiten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-11-14",
+   "width": 1664,
+   "height": 2504,
+   "caption": "בית דוראנה בפרונלייטן, 2020"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Dora%20Philippine%20Kallmus%20%28Frohnleiten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Dora_Philippine_Kallmus_(Frohnleiten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-11-14",
+   "width": 1458,
+   "height": 1470,
+   "caption": "אבן נגף לזכר דורה פיליפינה קלמוס בפרונלייטן, 2020"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolpersteine%20in%20Frohnleiten%202%20%28Frohnleiten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolpersteine_in_Frohnleiten_2_(Frohnleiten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-11-14",
+   "width": 2504,
+   "height": 1664,
+   "caption": "אבני הנגף לזכר אנה ודורה קלמוס בפרונלייטן, 2020"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elektra%2C%20Albertina.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Elektra,_Albertina.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TurkArtWriting",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-12",
+   "width": 2279,
+   "height": 2971,
+   "caption": "\"אלקטרה\", עבודת קיר של בירגיט גרשופף לפי צילום של מאדאם ד'אורה מ-1915"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frohnleiten%20-%20Altstadt.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frohnleiten_-_Altstadt.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.Stadler/Bwag ( talk / email )",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-09-22",
+   "width": 5000,
+   "height": 2970,
+   "caption": "העיר העתיקה של פרונלייטן, 2024"
   }
  ],
  "check": {

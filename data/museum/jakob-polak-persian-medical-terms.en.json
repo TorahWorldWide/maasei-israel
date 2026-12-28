@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -261,7 +263,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -396,7 +402,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6",
+    "m9",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -550,7 +561,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -617,7 +630,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -699,7 +715,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1630,7 +1648,211 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Eduard%20Polak%20-%20Arzt%20und%20Ethnograph.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Eduard_Polak_-_Arzt_und_Ethnograph.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 500,
+   "height": 795,
+   "caption": "The physician and ethnographer Jakob Eduard Polak (1818-1891)"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Eduard%20Polak%20-%20Arzt%20und%20Ethnograph%20%282%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Eduard_Polak_-_Arzt_und_Ethnograph_(2).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nach einer Zeichnung von S. M. Nassr-Eddin Schah",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1854",
+   "width": 500,
+   "height": 811,
+   "caption": "Jakob Eduard Polak, after a drawing by Naser al-Din Shah, 1854"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AF%D8%A7%D8%B1%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%A7%D8%B1%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Neda alipour",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-10-04",
+   "width": 3872,
+   "height": 2592,
+   "caption": "The front of the Dar al-Fonun building, 2018"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AmirKabir%20naghashbashi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AmirKabir_naghashbashi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Painting: Muhammad Ibrahim Naghashbashi (? - 1851), Photo: Monfie in 2013",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1849",
+   "width": 1500,
+   "height": 2000,
+   "caption": "Amir Kabir in a painting by Muhammad Ibrahim Naghashbashi, 1849"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naser%20al-Din%20Shah%20Qajar%2C%20close%20up%2C%20with%20slight%20smile%20by%20Nadar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Naser_al-Din_Shah_Qajar,_close_up,_with_slight_smile_by_Nadar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nadar / Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1873",
+   "width": 2470,
+   "height": 3240,
+   "caption": "Naser al-Din Shah Qajar, Shah of Persia, photographed by Nadar"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Classroom%20of%20Ali%20ibn%20Zain-ul-Abedin%20Hamedani%20at%20the%20Dar-ul-fonun.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Classroom_of_Ali_ibn_Zain-ul-Abedin_Hamedani_at_the_Dar-ul-fonun.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Abu Turab Ghaffari",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1887",
+   "width": 944,
+   "height": 1543,
+   "caption": "Ali ibn Zayn al-Abedin Hamadani's class at Dar al-Fonun, illustration from 1887"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Eduard%20Polak%20grave%2C%20Vienna%2C%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Eduard_Polak_grave,_Vienna,_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eva Maria Mandl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-28",
+   "width": 3888,
+   "height": 5184,
+   "caption": "Grave of Jakob Eduard Polak in the old Jewish section of Vienna's Central Cemetery"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20al%20fonon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dar_al_fonon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shahriard60",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-21",
+   "width": 1836,
+   "height": 2940,
+   "caption": "The main door of the Dar al-Fonun school, 2016"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20ul-Funun%2013635%20PhotoT.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dar_ul-Funun_13635_PhotoT.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sadegh Nik'gostar",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2019-12-28",
+   "width": 1050,
+   "height": 700,
+   "caption": "Tile decoration above the gate of Dar al-Fonun, 2019"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20alfonoon%20001%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dar_alfonoon_001_%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "نادر مظلومی",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-10-07",
+   "width": 3040,
+   "height": 4048,
+   "caption": "The entrance of Dar al-Fonun seen from the side, 2020"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar%20ul-Funun%202043.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dar_ul-Funun_2043.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GTVM92",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-12-14",
+   "width": 908,
+   "height": 1210,
+   "caption": "A blue tile inscription above a door at Dar al-Fonun, 2019"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

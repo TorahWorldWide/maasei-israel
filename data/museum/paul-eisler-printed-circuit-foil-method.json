@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -307,7 +309,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -471,7 +478,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -525,7 +540,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -1669,7 +1686,233 @@
    "kind": "museum"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Radio%20circuito%20impreso.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Radio_circuito_impreso.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georgi Dalakov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-15",
+   "width": 262,
+   "height": 386,
+   "caption": "מכשיר רדיו המתואר כראשון שפעל עם מעגלים מודפסים"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Etched%20in%20Ferric%20Chloride%20at%20Home.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Etched_in_Ferric_Chloride_at_Home.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Greig from Weybridge, UK",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-02-29",
+   "width": 3888,
+   "height": 2592,
+   "caption": "צריבת מעגל מודפס בברזל כלורי, הדגמה ביתית מ-2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20board%20with%20protective%20layer%20ready%20for%20etching.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Circuit_board_with_protective_layer_ready_for_etching.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tinux",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-12-07",
+   "width": 2821,
+   "height": 1518,
+   "caption": "שכבת מגן על נחושת לפני צריבה, לוח מעגלים שהוכן ב-2021"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20board%20after%20manual%20etching.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Circuit_board_after_manual_etching.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tinux",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2021-12-07",
+   "width": 3264,
+   "height": 2448,
+   "caption": "לוח מעגלים אחרי הצריבה: הנחושת החשופה נעלמה, 2021"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laser-iron%20PCB%201%20-%20toner%20on%20copper%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laser-iron_PCB_1_-_toner_on_copper_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retired electrician",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-08-12",
+   "width": 2761,
+   "height": 1962,
+   "caption": "תבנית של מעגל מודפסת בטונר על לוח נחושת, הכנה ביתית מ-2024"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laser-iron%20PCB%202%20-%20etched%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Laser-iron_PCB_2_-_etched_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Retired electrician",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-08-13",
+   "width": 3476,
+   "height": 2507,
+   "caption": "לוח מעגלים ביתי אחרי הצריבה, 2024"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2EtchedBoardsOneFullyEtchedOnePartial.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2EtchedBoardsOneFullyEtchedOnePartial.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Klaus - Günter Leiss ( Klaus_Leiss )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-08-17",
+   "width": 1097,
+   "height": 788,
+   "caption": "שני לוחות מעגלים בתמיסת צריבה: אחד גמור ואחד באמצע, 2006"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuit%20board%20successfully%20etched.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Circuit_board_successfully_etched.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Filip Dominec",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006-03-28",
+   "width": 1600,
+   "height": 1200,
+   "caption": "לוח מעגלים שהצריבה שלו הושלמה, 2006"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1920s%20TRF%20radio%20manufactured%20by%20Signal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1920s_TRF_radio_manufactured_by_Signal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Armstrong1113149",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 3088,
+   "height": 2128,
+   "caption": "רדיו משנות ה-20 שחלקיו מחוברים בחוטים על לוח עץ"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antique%20Radio%20Coils.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Antique_Radio_Coils.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dave H. Original uploader was Ozguy89 at en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2008",
+   "width": 1890,
+   "height": 1702,
+   "caption": "סלילים, קבל וחיווט בתוך מכשיר רדיו משנות ה-30"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19K1%20IF%20stages.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:19K1_IF_stages.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bob Andersen",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2010-06-17",
+   "width": 2816,
+   "height": 2112,
+   "caption": "חיווט בתוך טלוויזיה של מוטורולה, בערך 1949"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammond%20A-100%20wires-3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hammond_A-100_wires-3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Brandon Daniel from Sunnyvale, CA, USA",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2005-11-03",
+   "width": 1280,
+   "height": 856,
+   "caption": "סבך חוטים בחיווט מנקודה לנקודה בתוך מכשיר של המונד"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

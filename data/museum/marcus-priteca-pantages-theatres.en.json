@@ -149,7 +149,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -332,7 +334,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -404,7 +413,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -582,7 +595,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m7",
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -644,7 +661,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -686,7 +705,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s10",
@@ -1689,6 +1710,284 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20B%20Marcus%20Priteca%2C%20circa%201916%20%28MOHAI%2011006%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_B_Marcus_Priteca,_circa_1916_(MOHAI_11006).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Williams",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1916",
+   "width": 536,
+   "height": 700,
+   "caption": "Architect Benjamin Marcus Priteca, around 1916"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollywood%20Pantages%20Theatre%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hollywood_Pantages_Theatre_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008",
+   "width": 2256,
+   "height": 2457,
+   "caption": "The Pantages Theatre on Hollywood Boulevard, Los Angeles, 2008"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coliseum%20Theatre%20construction%2C%20November%2012%2C%201915%20%28SEATTLE%201612%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coliseum_Theatre_construction,_November_12,_1915_(SEATTLE_1612).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1915",
+   "width": 768,
+   "height": 531,
+   "caption": "The Coliseum Theatre, Seattle, designed by Priteca, under construction, November 12, 1915"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle%20Langston%2001%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle_Langston_01_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-01-31",
+   "width": 2429,
+   "height": 1565,
+   "caption": "The former Bikur Cholim synagogue in Seattle, designed by Priteca, 2007"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Orpheum%20exterior%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Orpheum_exterior_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack Lindsay",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1946",
+   "width": 2338,
+   "height": 3000,
+   "caption": "The front of the Orpheum Theatre in Vancouver, around 1946"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollywoodptheater.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hollywoodptheater.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Blahmemucus",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 389,
+   "height": 519,
+   "caption": "The lit sign of the Pantages Theater in Hollywood"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crystal%20Pool%20natatorium%2C%202035%202nd%20Ave%20at%20Lenora%20St%2C%20Seattle%20%28CURTIS%20456%29.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Crystal_Pool_natatorium,_2035_2nd_Ave_at_Lenora_St,_Seattle_(CURTIS_456).jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Asahel Curtis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1916",
+   "width": 766,
+   "height": 614,
+   "caption": "The Crystal Pool swimming hall in Seattle, designed by Priteca, 1916"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle%20Langston%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle_Langston_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-01-31",
+   "width": 2592,
+   "height": 1944,
+   "caption": "A corner of the former Bikur Cholim synagogue building, Seattle, 2007"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transverse%20section%20of%20the%20Coliseum%20Theater%20building%2C%20Seattle%2C%201915%20%28MOHAI%2013251%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Transverse_section_of_the_Coliseum_Theater_building,_Seattle,_1915_(MOHAI_13251).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. Marcus Priteca",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1915",
+   "width": 1200,
+   "height": 1078,
+   "caption": "Transverse section of the Coliseum Theater, Seattle, drawn by Priteca, 1915"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Longitudinal%20section%20of%20the%20Coliseum%20Theater%20building%2C%20Seattle%2C%201915%20%28MOHAI%2013266%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Longitudinal_section_of_the_Coliseum_Theater_building,_Seattle,_1915_(MOHAI_13266).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. Marcus Priteca",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1915",
+   "width": 1200,
+   "height": 1059,
+   "caption": "Longitudinal section of the Coliseum Theater, Seattle, drawn by Priteca, 1915"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle%20Coliseum%20Theater%2009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle_Coliseum_Theater_09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-09-23",
+   "width": 2592,
+   "height": 1944,
+   "caption": "Terracotta ornament on the outside of the Coliseum Theater, Seattle, 2007"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle%20-%20Cristalla%2005A.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle_-_Cristalla_05A.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-12-04",
+   "width": 1880,
+   "height": 1805,
+   "caption": "Terracotta detail from the walls of the Crystal Pool, Seattle, designed by Priteca, 2007"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle-Alhadeff-Sanctuary-3604.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seattle-Alhadeff-Sanctuary-3604.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "User:Vmenkov",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-04-10",
+   "width": 2560,
+   "height": 1920,
+   "caption": "Temple de Hirsch Sinai, Seattle, designed by Priteca with two others, 2007"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hollywood%20Pantages%20Theatre%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hollywood_Pantages_Theatre_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008",
+   "width": 2448,
+   "height": 3264,
+   "caption": "View along Hollywood Boulevard to the Pantages Theatre sign, 2008"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Dahlia%20Film%20Shoot.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Black_Dahlia_Film_Shoot.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:User:Detroit.bus",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2005",
+   "width": 600,
+   "height": 450,
+   "caption": "The Black Dahlia film shoot in front of the Pantages Theater, Hollywood, June 2005"
   }
  ],
  "check": {

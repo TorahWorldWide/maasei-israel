@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -202,7 +204,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -236,7 +240,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -284,7 +291,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -446,7 +456,18 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m19"
+   ]
   },
   {
    "id": "s7",
@@ -526,7 +547,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -582,7 +605,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -673,7 +698,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -735,7 +762,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1632,7 +1661,353 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich.%20Lithograph%20by%20T.%20H.%20Maguire%2C%201849.%20Wellcome%20V0006129.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich._Lithograph_by_T._H._Maguire,_1849._Wellcome_V0006129.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/image/V0006129.html Wellcome Collection gallery (2018-03-31): https://wellcomecollection.org/works/as2dqc5h CC-BY-4.0",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "width": 2362,
+   "height": 3294,
+   "caption": "Nathaniel Wallich in a lithograph by T. H. Maguire, 1849"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich.%20Mezzotint%2C%201833%2C%20after%20J.%20Lucas.%20Wellcome%20V0006128.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich._Mezzotint,_1833,_after_J._Lucas._Wellcome_V0006128.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/15/1f/10c916d4a8fa58a937f71b368f2b.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0006128.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2479,
+   "height": 3138,
+   "caption": "Nathaniel Wallich in an 1833 mezzotint after J. Lucas"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantae%20Asiaticae%20Rariores%20-%20plate%20001%20-%20Amherstia%20nobilis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plantae_Asiaticae_Rariores_-_plate_001_-_Amherstia_nobilis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wallich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1830",
+   "width": 1845,
+   "height": 2847,
+   "caption": "Amherstia nobilis, plate 1 of Wallich's Plantae Asiaticae Rariores, 1830"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich.%20Lithograph%20by%20E.%20U.%20Eddis%2C%201830.%20Wellcome%20V0006127.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich._Lithograph_by_E._U._Eddis,_1830._Wellcome_V0006127.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/image/V0006127.html Wellcome Collection gallery (2018-03-31): https://wellcomecollection.org/works/ntx2uap5 CC-BY-4.0",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "width": 2362,
+   "height": 3163,
+   "caption": "Nathaniel Wallich in a lithograph by E. U. Eddis, 1830"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2a%20Nathaniel%20Wallich%20-%20Plantae%20Asiaticae%20Rariores%20-%20vol.%20II%20title%201%20%281831%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2a_Nathaniel_Wallich_-_Plantae_Asiaticae_Rariores_-_vol._II_title_1_(1831).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wallich (1786-1854)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1831",
+   "width": 2217,
+   "height": 3357,
+   "caption": "Title page of volume II of Wallich's Plantae Asiaticae Rariores, 1831"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wallich%20Grant.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wallich_Grant.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Colesworthey Grant (died 1880)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1881",
+   "width": 342,
+   "height": 550,
+   "caption": "Nathaniel Wallich at a table, drawn by Colesworthey Grant"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acharya%20Jagadish%20Chandra%20Bose%20Indian%20Botanic%20Garden%20-%20Howrah%202011-01-08%209801.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acharya_Jagadish_Chandra_Bose_Indian_Botanic_Garden_-_Howrah_2011-01-08_9801.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Biswarup Ganguly",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-01-08",
+   "width": 4288,
+   "height": 2848,
+   "caption": "A building in the botanic garden at Howrah, once the East India Company's Garden, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amorphophallus%20napalensis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amorphophallus_napalensis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wallich, N. (1786 - 1854)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1830",
+   "width": 5068,
+   "height": 7491,
+   "caption": "Amorphophallus napalensis, an illustration from Wallich's book"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantae%20Asiaticae%20Rariores%20-%20plate%20012%20-%20Melanorrhoea%20usitata.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plantae_Asiaticae_Rariores_-_plate_012_-_Melanorrhoea_usitata.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wallich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1830",
+   "width": 2004,
+   "height": 2628,
+   "caption": "Melanorrhoea usitata, plate 12 of Wallich's Plantae Asiaticae Rariores, 1830"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich00.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich00.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WALLICH%2C%20Nathaniel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1830",
+   "width": 534,
+   "height": 760,
+   "caption": "Saurauia nepalensis, a plate from Wallich's Plantae Asiaticae Rariores"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolkata%20botanical%20garden%20pathway.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kolkata_botanical_garden_pathway.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeroje at English Wikipedia .",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 1200,
+   "height": 1600,
+   "caption": "A path in the Kolkata botanical garden, summer 2005"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich03.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WALLICH%2C%20Nathaniel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 576,
+   "height": 892,
+   "caption": "A Dillenia, a plate from Wallich's Plantae Asiaticae Rariores"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathaniel%20Wallich05.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Wallich05.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "WALLICH%2C%20Nathaniel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 576,
+   "height": 916,
+   "caption": "A Curcuma, a plate from Wallich's Plantae Asiaticae Rariores"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhaphidophora%20glauca%20as%20Pothos%20glaucus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rhaphidophora_glauca_as_Pothos_glaucus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vishnupersaud",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1831",
+   "width": 5134,
+   "height": 6814,
+   "caption": "Rhaphidophora glauca, drawn by Vishnupersaud, 1831"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantae%20Plate293.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plantae_Plate293.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vishnupersaud",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 693,
+   "height": 999,
+   "caption": "Jackia ornata, drawn by Vishnupersaud for Wallich's Plantae Asiaticae Rariores"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantae%20Asiaticae%20Rariores%20-%20plate%20004%20-%20Hibiscus%20Lindlei.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plantae_Asiaticae_Rariores_-_plate_004_-_Hibiscus_Lindlei.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wallich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 1917,
+   "height": 2745,
+   "caption": "Hibiscus Lindlei, plate 4 of Wallich's Plantae Asiaticae Rariores, 1830"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinalia%20leucantha%20as%20Eria%20alba%20-%20Nathaniel%20Wallich%20-%20Plantae%20Asiaticae%20Rariores%20-%20vol.%20II%20plate%20197%20%281831%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pinalia_leucantha_as_Eria_alba_-_Nathaniel_Wallich_-_Plantae_Asiaticae_Rariores_-_vol._II_plate_197_(1831).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wallich (1786-1854)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1831",
+   "width": 2473,
+   "height": 3331,
+   "caption": "The orchid Pinalia leucantha, from Wallich's Plantae Asiaticae Rariores, 1831"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apostasia%20wallichii.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Apostasia_wallichii.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nathaniel Wolff Wallich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1830",
+   "width": 2480,
+   "height": 3608,
+   "caption": "The orchid Apostasia wallichii, an illustration by Wallich, 1830"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaempferia%20elegans%20Wallich%20vol1%2027.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kaempferia_elegans_Wallich_vol1_27.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "\"Image courtesy Missouri Botanical Garden. http://www.botanicus.org \".",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-10-22",
+   "width": 1912,
+   "height": 2690,
+   "caption": "Kaempferia elegans, plate 27 in volume I of Wallich's book, 1830"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

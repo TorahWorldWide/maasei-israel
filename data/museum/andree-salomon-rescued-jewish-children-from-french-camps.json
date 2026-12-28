@@ -235,7 +235,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m17"
+   ]
   },
   {
    "id": "s4",
@@ -297,7 +303,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -376,7 +384,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -418,7 +428,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m12",
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s7",
@@ -516,7 +531,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -578,7 +595,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m11",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1675,6 +1697,306 @@
    ],
    "spoken": "fr",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20of%20Rivesaltes%205%20October%201942.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_of_Rivesaltes_5_October_1942.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tracy Strong",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1942-10-05",
+   "width": 768,
+   "height": 427,
+   "caption": "עצורים במחנה ריבסאלט ממתינים לשילוחם, 5 באוקטובר 1942, צילום: טרייסי סטרונג"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Rivesaltes%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Rivesaltes_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown 1942",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2012-03-04",
+   "width": 920,
+   "height": 640,
+   "caption": "מחנה ריבסאלט במצבו המקורי, 1942"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chabannes%20Creuse%20France%20Jewish%20children%20hidden%20Holocaust.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chabannes_Creuse_France_Jewish_children_hidden_Holocaust.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emmanuel Dyan",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2012-08-22",
+   "width": 2048,
+   "height": 1536,
+   "caption": "טירת שבאן, בית ילדים שארגון אוז\"ה הפעיל בין 1940 ל-1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Horst%20Rosenthal%20Petit%20guide%202%20Visitez%20Gurs.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Horst_Rosenthal_Petit_guide_2_Visitez_Gurs.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Horst Rosenthal",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1942",
+   "width": 773,
+   "height": 575,
+   "caption": "ציור של הורסט רוזנטל מתוך \"מדריך קטן במחנה גירס\", 1942"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Gurs%20Plan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Gurs_Plan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1940",
+   "width": 1370,
+   "height": 847,
+   "caption": "תוכנית של מחנה גירס, 1940"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eraikina%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eraikina_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avidalurre",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021",
+   "width": 4032,
+   "height": 3024,
+   "caption": "צריף עץ בגירס, אוגוסט 2021"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eraikina.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eraikina.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avidalurre",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021",
+   "width": 3024,
+   "height": 4032,
+   "caption": "פנים של צריף עץ בגירס, אוגוסט 2021"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Gurs%20panneau%20m%C3%A9moriel%201980.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Gurs_panneau_m%C3%A9moriel_1980.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Claude Truong-Ngoc",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1980",
+   "width": 2013,
+   "height": 1433,
+   "caption": "שלט זיכרון באתר מחנה ההסגר גירס, 1980"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurs%20tombes-3.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gurs_tombes-3.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean Michel Etchecolonea",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-11-22",
+   "width": 2592,
+   "height": 1944,
+   "caption": "קברים יהודיים במחנה גירס, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Rivesaltes%20-%20St%C3%A8le%20comm%C3%A9morative%20des%20fils%20et%20filles%20des%20d%C3%A9port%C3%A9s%20juifs%20de%20France%2019.2.2008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Rivesaltes_-_St%C3%A8le_comm%C3%A9morative_des_fils_et_filles_des_d%C3%A9port%C3%A9s_juifs_de_France_19.2.2008.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christophe Neff",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-02-19",
+   "width": 3459,
+   "height": 3863,
+   "caption": "אבן זיכרון לקורבנות היהודים של מחנה ריבסאלט, 2008"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camps%20de%20Rivesaltes%2016-05%20MH-PO%206811.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camps_de_Rivesaltes_16-05_MH-PO_6811.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meria Geoian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-19",
+   "width": 5616,
+   "height": 3744,
+   "caption": "שרידי מבנה במחנה ריבסאלט, מאי 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camps%20de%20Rivesaltes%2016-05%20MH-PO%206796.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camps_de_Rivesaltes_16-05_MH-PO_6796.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meria Geoian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-15",
+   "width": 4932,
+   "height": 3288,
+   "caption": "מחנה ריבסאלט ואתר הזיכרון, מאי 2016"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camps%20de%20Rivesaltes%2016-05%20MH-PO%206797.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camps_de_Rivesaltes_16-05_MH-PO_6797.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meria Geoian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-15",
+   "width": 5247,
+   "height": 3498,
+   "caption": "הכניסה למחנה ריבסאלט ולאתר הזיכרון, מאי 2016"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Ribesaltes.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Ribesaltes.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "gilles chiroleu from perpignan, france",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006-09-21",
+   "width": 640,
+   "height": 445,
+   "caption": "פנים של צריף הרוס במחנה ריבסאלט, 2006"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camp%20de%20Rivesaltes%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camp_de_Rivesaltes_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LucasD",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-14",
+   "width": 3456,
+   "height": 2304,
+   "caption": "חורבות במחנה ריבסאלט, אוגוסט 2016"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camps%20de%20Rivesaltes%2016-05%20MH-PO%206816.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Camps_de_Rivesaltes_16-05_MH-PO_6816.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Meria Geoian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-19",
+   "width": 3646,
+   "height": 3646,
+   "caption": "תוכנית של אגף ו' במחנה ריבסאלט"
   }
  ],
  "check": {

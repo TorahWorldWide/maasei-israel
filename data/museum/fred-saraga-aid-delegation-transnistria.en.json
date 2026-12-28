@@ -61,7 +61,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -158,7 +160,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -209,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s3",
@@ -352,7 +360,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -415,7 +426,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -477,7 +490,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -559,7 +575,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -636,7 +654,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -733,7 +753,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1654,7 +1676,175 @@
    "date": "9 July 1943"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transnisteria%20orphans%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Transnisteria_orphans_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "שם היוצר אינו ידוע. מזמין התמונה הוא כנראה פרדי שרגא. התמונה צולמה בבוקרשט ב-1944 ועל כן היא עתה נחלת הכלל",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8",
+    "s7"
+   ],
+   "date": "1944-01-01",
+   "width": 560,
+   "height": 355,
+   "caption": "Orphans of Transnistria with Freddy Șaraga and Hana Kave in Bucharest, 1944"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fred%20Saraga.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fred_Saraga.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לרמי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1955",
+   "width": 334,
+   "height": 378,
+   "caption": "Fred Șaraga, 1955"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copii%20din%20Transnistria%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Copii_din_Transnistria_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown/uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1943",
+   "width": 793,
+   "height": 1112,
+   "caption": "A starving Jewish child deported to Transnistria by the Romanian government, 1943"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copii%20din%20Transnistria%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Copii_din_Transnistria_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown/uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6",
+    "s5"
+   ],
+   "date": "1943",
+   "width": 390,
+   "height": 528,
+   "caption": "Two starving Jewish children deported to Transnistria, 1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yitzhak%20Artzi%20%2800330368%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yitzhak_Artzi_(00330368).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Knesset photographer",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1984",
+   "width": 417,
+   "height": 532,
+   "caption": "Yitzhak Artzi, member of the Knesset from 1984 to 1988"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D-na%20Maria%20Mare%C5%9Fal%20Antonescu%2C%20d.%20prof.%20Mihai%20Antonescu%2C%20vice-pre%C5%9Fedintele%20Consiliului%20de%20Mini%C5%9Ftri%2C%20d.%20prof.%20G.%20Alexeanu%2C%20membrii%20guvernului%20%C5%9Fi%20ai%20Corpului%20Diplomatic%20la%20inaugurarea%20Expozi%C5%A3iei%20Transnistriei.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D-na_Maria_Mare%C5%9Fal_Antonescu,_d._prof._Mihai_Antonescu,_vice-pre%C5%9Fedintele_Consiliului_de_Mini%C5%9Ftri,_d._prof._G._Alexeanu,_membrii_guvernului_%C5%9Fi_ai_Corpului_Diplomatic_la_inaugurarea_Expozi%C5%A3iei_Transnistriei.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unknown/uncredited",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1941",
+   "width": 734,
+   "height": 535,
+   "caption": "Governor Gheorghe Alexianu (center) at an exhibit on Transnistria in Bucharest"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transnistria%20Governorate%20Jewish%20Ghetto%20exit%20permit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Transnistria_Governorate_Jewish_Ghetto_exit_permit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The government of the Kingdom of Romania.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2017-07-10",
+   "width": 1746,
+   "height": 1225,
+   "caption": "An exit permit from a Jewish ghetto in the Transnistria Governorate"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ordonan%C8%9Ba%20%E2%84%96%204%201941-09-03.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ordonan%C8%9Ba_%E2%84%96_4_1941-09-03.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guvernământul Transnistriei",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1941-09-03",
+   "width": 658,
+   "height": 1024,
+   "caption": "Ordinance No. 4 of Balta county, setting up a ghetto in the town, 3 September 1941"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Transnistria%20Governorate.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Transnistria_Governorate.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Virago250",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-09-07",
+   "width": 650,
+   "height": 478,
+   "caption": "A map of Romania and Transnistria, between the Dniester and the Bug rivers"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

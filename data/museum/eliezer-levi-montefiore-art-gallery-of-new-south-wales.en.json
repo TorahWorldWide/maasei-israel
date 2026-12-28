@@ -54,7 +54,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Origins",
@@ -545,7 +547,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3"
+   ]
   },
   {
    "id": "s8",
@@ -681,7 +686,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -1598,7 +1605,62 @@
    "kind": "archive"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliezer%20Levi%20Montefiore.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eliezer_Levi_Montefiore.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1894-11-03",
+   "width": 930,
+   "height": 1140,
+   "caption": "Eliezer Levi Montefiore, first director of the Art Gallery of New South Wales"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conrad%20Martens%20-%20One%20of%20the%20falls%20on%20the%20Apsley%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Conrad_Martens_-_One_of_the_falls_on_the_Apsley_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Conrad Martens (1801 - 21 August 1878 ) (English) Born in City of London, England. Died in Sydney, New South Wales. Details on Google Art Project",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1873",
+   "width": 6659,
+   "height": 4517,
+   "caption": "One of the Falls on the Apsley, painted by Conrad Martens, 1873"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Conrad%20Martens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Conrad_Martens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The original uploader was Thomasburrows at English Wikipedia .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2006",
+   "width": 385,
+   "height": 600,
+   "caption": "Portrait of Conrad Martens, probably from the 1870s"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -162,7 +164,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -299,7 +307,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -398,7 +411,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s6",
@@ -706,7 +721,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5",
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1558,7 +1577,211 @@
    "date": "1982"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BCrth%20Berolzheimerianum%20001.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%BCrth_Berolzheimerianum_001.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janericloebe",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014",
+   "width": 3232,
+   "height": 2184,
+   "caption": "The Berolzheimerianum at Theresienstrasse 1, Fürth, July 2014"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%BCrth%20Berolzheimerianum%20002.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%BCrth_Berolzheimerianum_002.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Janericloebe",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2014",
+   "width": 3124,
+   "height": 2492,
+   "caption": "The Berolzheimerianum in Fürth from another angle, July 2014"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%BCrnberg-F%C3%BCrther%20Strassenbahn%2C%2020%20Pfennig%20-%20Berolzheimerianum%20F%C3%BCrth.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg-F%C3%BCrther_Strassenbahn,_20_Pfennig_-_Berolzheimerianum_F%C3%BCrth.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "5snake5",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2019-05-21",
+   "width": 1111,
+   "height": 1107,
+   "caption": "The Berolzheimerianum on a 20 pfennig token of the Nuremberg-Fürth tramway"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob%20Sch%C3%B6nberg%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jakob_Sch%C3%B6nberg_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1921",
+   "width": 793,
+   "height": 1365,
+   "caption": "Programme for Jakob Schönberg's evening of compositions, Berolzheimerianum, 1921"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berolzheimerianum%20S%C3%BCdostansicht.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berolzheimerianum_S%C3%BCdostansicht.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Aarp65",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-03-12",
+   "width": 3630,
+   "height": 3096,
+   "caption": "The Berolzheimerianum, home of the Comödie Fürth theatre, March 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuerth-schwabacher-berolzheimerianum-v-sso.800px.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fuerth-schwabacher-berolzheimerianum-v-sso.800px.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "keichwa.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2004",
+   "width": 800,
+   "height": 600,
+   "caption": "The Berolzheimerianum seen along Schwabacher Strasse, Fürth, January 2004"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Pencil%20Co%27s%20fine%20arts%20lead%20pencils%2C%20unrivalled%20for%20artists%20use.%20Fifteen%20degrees%20of%20hardness%20graded%206B%20to%206H%20-%20DPLA%20-%2039c3f15d22050e509f136f8055a1e3f4%20%28page%201%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eagle_Pencil_Co%27s_fine_arts_lead_pencils,_unrivalled_for_artists_use._Fifteen_degrees_of_hardness_graded_6B_to_6H_-_DPLA_-_39c3f15d22050e509f136f8055a1e3f4_(page_1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Lib",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 3648,
+   "height": 2032,
+   "caption": "Trade card for Eagle Pencil Company fine arts lead pencils"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Pencil%20Co%27s%20colored%20crayons%20-%20they%20excel%20water%20colors%20in%20many%20respects%20made%20in%20over%20fifty%20shades.%20-%20DPLA%20-%20604514a846c1f42f62481c874f67ad06.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eagle_Pencil_Co%27s_colored_crayons_-_they_excel_water_colors_in_many_respects_made_in_over_fifty_shades._-_DPLA_-_604514a846c1f42f62481c874f67ad06.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Lib",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1870",
+   "width": 3616,
+   "height": 2067,
+   "caption": "Trade card for Eagle Pencil Company colored crayons, 1870 to 1900"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Pencil%20Co%27s%20colored%20slate%20crayons.%20Eagle%20colored%20slate%20crayons.%20Easily%20erased%2C%20bright%20%26%20attractive.%20955%20blue%2C%20956%20red%2C%20957%20green%2C%20958%20yellow%20and%20other%20colors.%20-%20DPLA%20-%2074b6261f91db01f904c3eac93236ae64%20%28page%201%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eagle_Pencil_Co%27s_colored_slate_crayons._Eagle_colored_slate_crayons._Easily_erased,_bright_%26_attractive._955_blue,_956_red,_957_green,_958_yellow_and_other_colors._-_DPLA_-_74b6261f91db01f904c3eac93236ae64_(page_1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Lib",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1870",
+   "width": 3645,
+   "height": 2037,
+   "caption": "Trade card for Eagle Pencil Company colored slate crayons, 1870 to 1900"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Pencil%20Co%27s%20round%20%26%20hexagon%20gold%202%201-2%20pencils%2C%20unrivalled%20for%20free%20hand%20drawing%2C%20school%20or%20general%20use.%20-%20DPLA%20-%2044ea60dfcef47a3c09a09c9e6ae299cb%20%28page%201%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eagle_Pencil_Co%27s_round_%26_hexagon_gold_2_1-2_pencils,_unrivalled_for_free_hand_drawing,_school_or_general_use._-_DPLA_-_44ea60dfcef47a3c09a09c9e6ae299cb_(page_1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This file was contributed to Wikimedia Commons by Boston Public Library as part of a cooperation project. The donation was facilitated by the Digital Public Lib",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "width": 3687,
+   "height": 2014,
+   "caption": "Trade card for Eagle Pencil Company round and hexagon pencils"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%20Pencil%20Company%20%283092730417%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eagle_Pencil_Company_(3092730417).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Miami U. Libraries - Digital Collections",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900",
+   "width": 320,
+   "height": 600,
+   "caption": "Advertisement for the Mikado pencil by Eagle Pencil Company, New York"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

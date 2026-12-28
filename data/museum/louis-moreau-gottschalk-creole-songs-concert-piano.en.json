@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -172,7 +174,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -288,7 +292,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s4",
@@ -360,7 +366,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -439,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -487,7 +497,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -614,7 +627,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -669,7 +684,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5",
+    "m7",
+    "m10",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -743,7 +765,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m16",
+    "m17"
+   ]
   }
  ],
  "disagreements": [
@@ -1688,7 +1715,314 @@
    "date": "1881"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Moreau%20Gottschalk%20-%20Brady-Handy.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Moreau_Gottschalk_-_Brady-Handy.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mathew Benjamin Brady",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1855",
+   "width": 2072,
+   "height": 4192,
+   "caption": "Louis Moreau Gottschalk, photographed by Mathew Brady between 1855 and 1865"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Affiche%20danse%20bamboula.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Affiche_danse_bamboula.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1850",
+   "width": 450,
+   "height": 597,
+   "caption": "Title page of Bamboula, a piano fantasy by Gottschalk, 19th century"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton%2062-2162%20-%20Gottschalk%2C%20The%20Banjo.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Houghton_62-2162_-_Gottschalk,_The_Banjo.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Moreau Gottschalk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1855",
+   "width": 1706,
+   "height": 2276,
+   "caption": "Title page of the sheet music for Gottschalk's The Banjo, 1855"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cover%20page%20of%20a%20piano%20arrangement%20to%20Gottschalk%27s%20Symphony%20No.%201.tiff?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cover_page_of_a_piano_arrangement_to_Gottschalk%27s_Symphony_No._1.tiff",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Moreau Gottschalk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1879",
+   "width": 656,
+   "height": 850,
+   "caption": "Cover of a piano arrangement of Gottschalk's Symphony No. 1, around 1879"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.M.%20Gottschalk%27s%20farewell%20concerts%20in%20America%20LCCN2014636824.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L.M._Gottschalk%27s_farewell_concerts_in_America_LCCN2014636824.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Clarry & Reilly.; Gottschalk, Louis Moreau, 1829-1869.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "width": 4647,
+   "height": 3732,
+   "caption": "Color woodcut poster for Gottschalk's farewell concerts in America"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%20devant%20son%20piano..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk_devant_son_piano..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1850",
+   "width": 245,
+   "height": 325,
+   "caption": "Gottschalk at his piano, 19th century portrait"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanity%20Fair%201862%20Gottschalk.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Vanity_Fair_1862_Gottschalk.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Artist signature indistinct; looks to read \" Hooper\".",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1862-10-11",
+   "width": 300,
+   "height": 370,
+   "caption": "Gottschalk on the cover of Vanity Fair magazine, October 11, 1862"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%20Color%20Portrait%201853.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk_Color_Portrait_1853.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nagel & Weingärtner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1853",
+   "width": 320,
+   "height": 423,
+   "caption": "Colorized portrait of Gottschalk during his time in New York City, 1853"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalck%2C%20sem%20data.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalck,_sem_data.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 1146,
+   "height": 1552,
+   "caption": "Undated photograph of Gottschalk from the Correio da Manhã collection"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Moreau%20Gottschalk.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Moreau_Gottschalk.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Moreau Gottschalk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1864",
+   "width": 585,
+   "height": 547,
+   "caption": "Gottschalk's portrait on an 1864 publication of The Dying Poet for piano"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%20Monster%20Concert%201869.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk_Monster_Concert_1869.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Angelo Agostini?",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1869",
+   "width": 1306,
+   "height": 1027,
+   "caption": "Caricature of Gottschalk's \"monster concert\" in Rio de Janeiro, October 5, 1869"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%20Tremolo%201869.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk_Tremolo_1869.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henrique Fleiuss",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1869",
+   "width": 818,
+   "height": 378,
+   "caption": "Caricature of Gottschalk's rapid fingering in his piece Tremolo, 1869"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Notes%20of%20a%20Pianist%20-%20Frontispiece.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Notes_of_a_Pianist_-_Frontispiece.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Author Louis Moreau Gottschalk Translator Robert E. Peterson Editor Clara Gottschalk",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1881",
+   "width": 665,
+   "height": 1089,
+   "caption": "Frontispiece portrait of Gottschalk in his book Notes of a Pianist, 1881"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%27s%20Band%20hat%20at%20the%20Historic%20New%20Orleans%20Collection%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk%27s_Band_hat_at_the_Historic_New_Orleans_Collection_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Infrogmation of New Orleans",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-18",
+   "width": 5184,
+   "height": 3888,
+   "caption": "Gottschalk's band hat, around 1860, at the Historic New Orleans Collection"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottschalk%27s%20Glove%20at%20the%20Historic%20New%20Orleans%20Collection.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gottschalk%27s_Glove_at_the_Historic_New_Orleans_Collection.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Infrogmation of New Orleans",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-18",
+   "width": 3241,
+   "height": 1338,
+   "caption": "Glove Gottschalk wore in the 1860s, at the Historic New Orleans Collection"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.M.%20Gottschalk%27s%20monument%2C%20Greenwood%2C%20from%20Robert%20N.%20Dennis%20collection%20of%20stereoscopic%20views.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:L.M._Gottschalk%27s_monument,_Greenwood,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown artist Unknown artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1860",
+   "width": 2615,
+   "height": 1324,
+   "caption": "Stereoscopic view of Gottschalk's monument at Greenwood"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Appletons%27%20Gottschalk%20Louis%20Moreau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Appletons%27_Gottschalk_Louis_Moreau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques Reich (probably based on an earlier work by another artist)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1900",
+   "width": 419,
+   "height": 609,
+   "caption": "Drawn portrait of composer Gottschalk by Jacques Reich, published in 1900"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

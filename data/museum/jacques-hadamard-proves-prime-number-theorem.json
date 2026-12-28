@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -278,7 +280,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -555,7 +560,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -597,7 +606,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -732,7 +743,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   }
  ],
  "disagreements": [
@@ -1565,7 +1578,135 @@
    "date": "1996-11"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadamard2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hadamard2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en.wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 300,
+   "height": 513,
+   "caption": "המתמטיקאי הצרפתי ז'אק הדמר, עם חתימתו"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermann-Paul%20Le%20proc%C3%A8s%20de%20Rennes%203-116.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermann-Paul_Le_proc%C3%A8s_de_Rennes_3-116.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Uto",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1901",
+   "width": 3024,
+   "height": 4032,
+   "caption": "ז'אק הדמר ברישום של הרמן פול מתוך סדרה על משפט רן, 1901"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/De%20La%20Vall%C3%A9e%20Poussin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:De_La_Vall%C3%A9e_Poussin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1900",
+   "width": 634,
+   "height": 788,
+   "caption": "המתמטיקאי הבלגי שארל ז'אן דה לה ואלה פוסן, בסביבות 1900"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wrinch%20Cartan%20Forsyth%20ValleePoussin%20Togliatti%20Fueter%20Weyl%20Zurich1932.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wrinch_Cartan_Forsyth_ValleePoussin_Togliatti_Fueter_Weyl_Zurich1932.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johannes Meiner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1932",
+   "width": 453,
+   "height": 516,
+   "caption": "דה לה ואלה פוסן, מחזיק כובע, בקונגרס המתמטיקאים בציריך, 1932"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Dreyfus%20Rennes%20Trial%20opening%20session%201899-08-07.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus_Rennes_Trial_opening_session_1899-08-07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Valerian Gribayedoff (1858-1908)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1899-08-07",
+   "width": 2048,
+   "height": 1365,
+   "caption": "פתיחת משפט דרייפוס ברן, 7 באוגוסט 1899"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Dreyfus%2C%20Vanity%20Fair%2C%201899-09-07%20edit.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Dreyfus,_Vanity_Fair,_1899-09-07_edit.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alfred_Dreyfus,_Vanity_Fair,_1899-09-07.jpg : \"JB GUTH\" (Jean Baptiste Guth) derivative work: Londonjackbooks ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2011-02-21",
+   "width": 597,
+   "height": 910,
+   "caption": "סרן אלפרד דרייפוס ברן, קריקטורה מהעיתון ואניטי פייר, 1899"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coll%C3%A8ge%20de%20France%2C%20place%20Marcelin-Berthelot%2C%20Paris%205e.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_de_France,_place_Marcelin-Berthelot,_Paris_5e.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Celette",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-25",
+   "width": 5472,
+   "height": 3648,
+   "caption": "בניין הקולז' דה פראנס בפריז, 2019"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -301,7 +303,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -375,7 +380,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m6",
+    "m11",
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -464,7 +476,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m3",
+    "m7",
+    "m8",
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -530,7 +548,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -606,7 +627,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -1743,7 +1766,298 @@
    "date": "2025"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Polak%2C%20geschilderd%20door%20Johan%20van%20Caspel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Polak,_geschilderd_door_Johan_van_Caspel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johann Georg van Caspel",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1912",
+   "width": 1000,
+   "height": 930,
+   "caption": "הנרי פולק בציור של יוהאן ון קאספל, 1912"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frontispiece%20to%20the%20programm%20of%20the%20celebrations%20at%20the%20ANDBAlgemeene%20Nederlandsche%20Diamantbewerkers%20Bond%20on%20occassion%20of%20the%20introduction%20of%20the%208-hours%20working%20day%20an%20archer%20PK-1954-P-44%2C%20PK-2007-P-1649.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Frontispiece_to_the_programm_of_the_celebrations_at_the_ANDBAlgemeene_Nederlandsche_Diamantbewerkers_Bond_on_occassion_of_the_introduction_of_the_8-hours_working_day_an_archer_PK-1954-P-44,_PK-2007-P-1649.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roland Holst, Richard N (1868-1938)",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1651,
+   "height": 2329,
+   "caption": "שער תוכנית החגיגות של איגוד היהלומנים להנהגת יום העבודה בן שמונה השעות"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viering%20zilveren%20feest%20van%20de%20A%2C%20SFA022809142.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viering_zilveren_feest_van_de_A,_SFA022809142.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022809142&searchtype=0#ctr-thumbnails",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1919",
+   "width": 3613,
+   "height": 2482,
+   "caption": "הנרי פולק נואם לפני עובדי מפעל קימברלי באמסטרדם, 1919"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viering%20zilveren%20feest%20van%20de%20A%2C%20SFA022809140.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viering_zilveren_feest_van_de_A,_SFA022809140.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022809140&searchtype=0#ctr-thumbnails",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1919",
+   "width": 2562,
+   "height": 3538,
+   "caption": "ראשי איגוד היהלומנים, משמאל: דה פריס, יאן ון זוטפן והנרי פולק, 1919"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viering%20zilveren%20feest%20van%20de%20A%2C%20SFA022809139.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Viering_zilveren_feest_van_de_A,_SFA022809139.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://beeldbank.spaarnestadphoto.com/search.pp?flush=1&multikeyword=SFA022809139&searchtype=0#ctr-thumbnails",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1919",
+   "width": 3542,
+   "height": 2537,
+   "caption": "חגיגת חצי היובל של איגוד היהלומנים במפעל בועז, אמסטרדם, 1919"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onze%20afgevaardigden%20%281913%29%20-%20Henri%20Polak.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Onze_afgevaardigden_(1913)_-_Henri_Polak.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jac. van Faassen",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913",
+   "width": 872,
+   "height": 1224,
+   "caption": "הנרי פולק, בערך 1913"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Politiek%2C%20kiesrecht%20Nederland%2C%20SFA003017770.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Politiek,_kiesrecht_Nederland,_SFA003017770.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1911-09-19",
+   "width": 3600,
+   "height": 2899,
+   "caption": "הנרי פולק נואם בעצרת למען זכות בחירה לכול בהאג, 19 בספטמבר 1911"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiesrecht%2C%20SFA022823130.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kiesrecht,_SFA022823130.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kees Hofker",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913",
+   "width": 3478,
+   "height": 2624,
+   "caption": "הנרי פולק נואם בעצרת למען זכות בחירה לכול, 1913"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Polaklaan%20%28voormalige%20Plantage%20Franselaan%29%20met%20het%20bondsgebouw%20van%20de%20diamantbewerkersbond.%20Uitgave%20A.%20Vigevano%2C%20Amsterdam%2C%20Afb%20PBKD00154000001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henri_Polaklaan_(voormalige_Plantage_Franselaan)_met_het_bondsgebouw_van_de_diamantbewerkersbond._Uitgave_A._Vigevano,_Amsterdam,_Afb_PBKD00154000001.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Firma A. Vigevano",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1910",
+   "width": 1788,
+   "height": 1155,
+   "caption": "בניין איגוד היהלומנים ברחוב הנושא כיום את שם הנרי פולק, בערך 1910"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebouw%20A.N.D.B.%2C%20interieur%20bondsraadzaal%20-%20Amsterdam%20-%2020017127%20-%20RCE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gebouw_A.N.D.B.,_interieur_bondsraadzaal_-_Amsterdam_-_20017127_-_RCE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gerard Dukker",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1980",
+   "width": 3100,
+   "height": 2440,
+   "caption": "אולם מועצת האיגוד בבניין דה בורכט באמסטרדם, יולי 1980"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Affiche%20van%20de%20Diamantwerkersbond.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Affiche_van_de_Diamantwerkersbond.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Richard Roland Holst",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1904",
+   "width": 4501,
+   "height": 5911,
+   "caption": "כרזת איגוד היהלומנים מאת ריכרד רולנד הולסט, 1904"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Zutphen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jan_van_Zutphen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "nl:Albert Hahn (1877-1918)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1904",
+   "width": 1200,
+   "height": 1552,
+   "caption": "יאן ון זוטפן ברישום של אלברט האן, 1904"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Internationaal%20Congres%20%28Wereldverbond%29%20van%20Diamantbewerkers%2C%20Parijs%201903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Internationaal_Congres_(Wereldverbond)_van_Diamantbewerkers,_Parijs_1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1903-11-10",
+   "width": 682,
+   "height": 497,
+   "caption": "משתתפי הקונגרס הבינלאומי של פועלי היהלומים בפריז, נובמבר 1903"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Deelnemers%20aan%20het%20congres%20van%20diamantbewerkers%20in%20St.-Claude%20%28Jura%29%2C%20juni%201907.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Deelnemers_aan_het_congres_van_diamantbewerkers_in_St.-Claude_(Jura),_juni_1907.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1907",
+   "width": 598,
+   "height": 431,
+   "caption": "משתתפי ועידת פועלי היהלומים בסן קלוד, צרפת, יוני 1907"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paascongres%20van%20de%20SDAP%20te%20Utrecht%2C%201913%2C%20SFA002000940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paascongres_van_de_SDAP_te_Utrecht,_1913,_SFA002000940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1913",
+   "width": 3036,
+   "height": 2233,
+   "caption": "ועידת הפסחא של מפלגת הפועלים באוטרכט ב-1913, פולק בין העומדים"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20van%20Zutphen%20%281953%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jan_van_Zutphen_(1953).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "J.D. Noske / Anefo",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1953-10-04",
+   "width": 1644,
+   "height": 1233,
+   "caption": "יאן ון זוטפן בחגיגת יום הולדתו ה-90, 4 באוקטובר 1953"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

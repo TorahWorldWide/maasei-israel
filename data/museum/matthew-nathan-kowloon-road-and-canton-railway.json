@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "תפקיד",
@@ -163,7 +165,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -519,7 +524,15 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -719,7 +732,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1623,7 +1638,189 @@
    "date": "1911-04-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Matthew%20Nathan.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Matthew_Nathan.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "originally uploaded by Roisterer ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 702,
+   "height": 1000,
+   "caption": "סר מתיו נייתן, בערך 1920"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CKR%20Class%20A.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CKR_Class_A.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1970-02-13",
+   "width": 3072,
+   "height": 1745,
+   "caption": "קטר קיטור של הרכבת לקנטון, שנכנס לשירות ב-7 באוקטובר 1910"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queensland%20State%20Archives%203769%20Portrait%20of%20Sir%20Matthew%20Nathan%20Governor%20of%20Queensland%201925.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3769_Portrait_of_Sir_Matthew_Nathan_Governor_of_Queensland_1925.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agriculture And Stock Department, Publicity Branch",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1925",
+   "width": 592,
+   "height": 720,
+   "caption": "סר מתיו נייתן, מושל קווינסלנד, 1925"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%201%20113196%20Sir%20Matthew%20Nathan%20visiting%20a%20Brisbane%20suburban%20railway%20station%2C%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_113196_Sir_Matthew_Nathan_visiting_a_Brisbane_suburban_railway_station,_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1922",
+   "width": 1000,
+   "height": 640,
+   "caption": "סר מתיו נייתן מגיע בקרון מנוע לתחנת טמבורין, 1922"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%201%20129511%20Sir%20Matthew%20Nathan%20%281862%20-%201939%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_129511_Sir_Matthew_Nathan_(1862_-_1939).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Item is held by John Oxley Library, State Library of Queensland.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1930",
+   "width": 704,
+   "height": 1000,
+   "caption": "סר מתיו נייתן, 1862 עד 1939"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%202%20210882%20Sir%20Matthew%20Nathan%2C%20Governor%20of%20Queensland%2C%20ca.%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_210882_Sir_Matthew_Nathan,_Governor_of_Queensland,_ca._1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1922",
+   "width": 601,
+   "height": 1000,
+   "caption": "סר מתיו נייתן, מושל קווינסלנד, בערך 1922"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%201%2089056%20Queensland%20governor%2C%20Sir%20Matthew%20Nathan%20at%20Bowen%2C%20ca.%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_89056_Queensland_governor,_Sir_Matthew_Nathan_at_Bowen,_ca._1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Item is held by John Oxley Library, State Library of Queensland.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1921",
+   "width": 1000,
+   "height": 734,
+   "caption": "סר מתיו נייתן, מושל קווינסלנד, בביקור בבואן, בערך 1921"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%202%20205640%20Sir%20Matthew%20Nathan%2C%20Governor%20of%20Queensland%2C%20ca.%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_205640_Sir_Matthew_Nathan,_Governor_of_Queensland,_ca._1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1922",
+   "width": 1000,
+   "height": 625,
+   "caption": "סר מתיו נייתן (שלישי משמאל) משוחח על החוף, בערך 1922"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%202%20179371%20Group%20photograph%20of%20the%20town%20councillors%20at%20the%20opening%20of%20the%20new%20Stanthorpe%20Shire%20Council%20Chambers%2C%201922.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_179371_Group_photograph_of_the_town_councillors_at_the_opening_of_the_new_Stanthorpe_Shire_Council_Chambers,_1922.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unidentified",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1922",
+   "width": 1000,
+   "height": 726,
+   "caption": "סר מתיו נייתן עם חברי המועצה בפתיחת בניין המועצה בסטנתורפ, 1922"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld%201%20162267%20Unveiling%20of%20Indooroopilly%27s%20war%20memorial%2C%201921.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_162267_Unveiling_of_Indooroopilly%27s_war_memorial,_1921.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "White, G.; Contributor(s): The Queenslander",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1921",
+   "width": 1000,
+   "height": 664,
+   "caption": "חשיפת אנדרטת המלחמה באינדורופילי בידי סר מתיו נייתן, 1921"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

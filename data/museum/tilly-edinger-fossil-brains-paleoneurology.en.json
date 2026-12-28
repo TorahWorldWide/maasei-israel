@@ -161,7 +161,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -232,7 +236,8 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m8"
    ]
   },
   {
@@ -415,7 +420,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -477,7 +484,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -592,7 +601,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s9",
@@ -709,7 +720,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m11",
+    "m12"
+   ]
   }
  ],
  "disagreements": [
@@ -1743,6 +1758,193 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TillyEdinger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TillyEdinger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1930-11-01",
+   "width": 241,
+   "height": 352,
+   "caption": "Portrait of Tilly Edinger"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20Dr.%20Tilly%20Edinger%2C%201%2C%20Leerbachstra%C3%9Fe%207%2C%20Westend%2C%20Frankfurt%20am%20Main.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_Dr._Tilly_Edinger,_1,_Leerbachstra%C3%9Fe_7,_Westend,_Frankfurt_am_Main.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "GeorgDerReisende",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-06-23",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Memorial stone for Dr. Tilly Edinger on Leerbachstrasse in Frankfurt, 2024"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Edinger%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Edinger_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1915",
+   "width": 1784,
+   "height": 2175,
+   "caption": "Ludwig Edinger beside a microscope"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovis%20Corinth%20Portr%C3%A4t%20des%20Anatomen%20Ludwig%20Edinger.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lovis_Corinth_Portr%C3%A4t_des_Anatomen_Ludwig_Edinger.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lovis Corinth",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1909",
+   "width": 1591,
+   "height": 2089,
+   "caption": "The anatomist Ludwig Edinger in a painting by Lovis Corinth, 1909"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nothosaurus%20mirabilis%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nothosaurus_mirabilis_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Model created by Adam Procházka , Baden-Baden, Germany for Staatliches Museum für Naturkunde Karlsruhe, Germany. Foto: H. Zell",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-05-16",
+   "width": 3072,
+   "height": 2221,
+   "caption": "Life-size model of the extinct reptile Nothosaurus, natural history museum, Karlsruhe"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aufnahmen%20aus%20dem%20Senckenberg-Naturmuseum%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aufnahmen_aus_dem_Senckenberg-Naturmuseum_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "JensKunstfreund",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-01-23",
+   "width": 3118,
+   "height": 1926,
+   "caption": "A dinosaur skeleton in the Senckenberg Nature Museum, 2026"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harvard%20museum%20of%20natural%20history%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Harvard_museum_of_natural_history_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "chensiyuan",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 2592,
+   "height": 3872,
+   "caption": "Skeleton of the ground sloth Lestodon at the Harvard Museum of Natural History"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tilly-Edinger-Platz%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tilly-Edinger-Platz_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Der wilde bernd",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-06-25",
+   "width": 4624,
+   "height": 3472,
+   "caption": "Tilly-Edinger-Platz in Frankfurt, near the Senckenberg museum, 2021"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hauptfriedhof-Frankfurt-2016-Tilly-Edinger-Ffm-640.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hauptfriedhof-Frankfurt-2016-Tilly-Edinger-Ffm-640.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Simsalabimbam",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-17",
+   "width": 3448,
+   "height": 4592,
+   "caption": "Tilly Edinger's grave in Frankfurt's main cemetery, 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hauptfriedhof-Frankfurt-2016-Familie-Edinger-Ffm-642.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hauptfriedhof-Frankfurt-2016-Familie-Edinger-Ffm-642.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Simsalabimbam",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-02-17",
+   "width": 4592,
+   "height": 3448,
+   "caption": "Graves of Tilly, Ludwig and Anna Edinger in Frankfurt's main cemetery, 2016"
   }
  ],
  "check": {

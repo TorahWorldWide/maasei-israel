@@ -153,7 +153,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s2",
@@ -289,7 +293,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -337,7 +343,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -380,7 +390,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -545,7 +557,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -615,7 +628,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -673,7 +688,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -735,7 +752,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m14",
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1772,6 +1793,240 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petition%20from%20Leo%20Szilard%20and%20Other%20Scientists%20to%20President%20Harry%20S.%20Truman%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Petition_from_Leo_Szilard_and_Other_Scientists_to_President_Harry_S._Truman_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leó Szilárd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s8"
+   ],
+   "date": "1945-07-17",
+   "width": 2069,
+   "height": 3150,
+   "caption": "The petition from Leo Szilard and other scientists to President Truman, 17 July 1945"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo%20Szilard.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leo_Szilard.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "U.S. Department of Energy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "width": 1280,
+   "height": 1642,
+   "caption": "Physicist Leo Szilard, probably around 1960"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szilard%20and%20Hilberry.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Szilard_and_Hilberry.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "US Department of Energy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1957",
+   "width": 1280,
+   "height": 1591,
+   "caption": "Norman Hilberry and Leo Szilard beside the site of the world's first nuclear reactor"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChicagoPileTeam.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChicagoPileTeam.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.lanl.gov/worldview/welcome/history/08_chicago-reactor.html Source: en:Image:ChicagoPileTeam.png",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 1546,
+   "height": 1148,
+   "caption": "The Chicago Pile One team, including Szilard and Fermi, 2 December 1946"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein-Roosevelt-letter.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Einstein-Roosevelt-letter.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Albert Einstein",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "width": 1500,
+   "height": 881,
+   "caption": "The 2 August 1939 letter to Roosevelt, signed by Einstein and largely written by Szilard"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szil%C3%A1rd%20Le%C3%B3%201916.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Szil%C3%A1rd_Le%C3%B3_1916.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "www.neumann-haz.hu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1916",
+   "width": 729,
+   "height": 688,
+   "caption": "The young Leo Szilard, around 1916"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stagg%20Field%20reactor.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Melvin A. Miller of the Argonne National Laboratory",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "width": 3000,
+   "height": 2352,
+   "caption": "Drawing of the first nuclear reactor, University of Chicago, 1942"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Francis%20Byrnes%2C%20at%20his%20desk%2C%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:James_Francis_Byrnes,_at_his_desk,_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Farm Security Administration - Office of War Information",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1943",
+   "width": 519,
+   "height": 356,
+   "caption": "James F. Byrnes at his desk, 1943"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagasakibomb.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Charles Levy",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1945",
+   "width": 3245,
+   "height": 3877,
+   "caption": "The mushroom cloud above Nagasaki after the atomic bombing, 9 August 1945"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SzilardLeo%20Bajza50.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SzilardLeo_Bajza50.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Csurla",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-01-10",
+   "width": 2205,
+   "height": 2887,
+   "caption": "Commemorative plaque to Leo Szilard at 50 Bajza Street, Budapest"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SzilardLeo%20Varosligeti33.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:SzilardLeo_Varosligeti33.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Csurla",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-04-11",
+   "width": 2637,
+   "height": 1987,
+   "caption": "Commemorative plaque to Leo Szilard at 33 Városligeti Alley, Budapest"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szil%C3%A1rd%20Le%C3%B3%20s%C3%ADrja.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Szil%C3%A1rd_Le%C3%B3_s%C3%ADrja.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dr Varga József",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 600,
+   "height": 800,
+   "caption": "Leo Szilard's grave in the Kerepesi cemetery, Budapest"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagyjaink%20F%C5%9166.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nagyjaink_F%C5%9166.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Csurla",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2009-08-18",
+   "width": 3001,
+   "height": 2040,
+   "caption": "Budapest plaque to great Hungarian scientists, with Leo Szilard's name on it"
   }
  ],
  "check": {

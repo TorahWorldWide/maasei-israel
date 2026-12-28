@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -211,7 +213,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -273,7 +277,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s4",
@@ -341,7 +347,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -465,7 +474,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -555,7 +569,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -733,7 +749,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1733,7 +1755,269 @@
    "date": "2021-02-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Breitner%20%281873%E2%80%931946%29%201927%20%C2%A9%20Georg%20Fayer%20%281892%E2%80%931950%29%20OeNB%2010451897.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Breitner_(1873%E2%80%931946)_1927_%C2%A9_Georg_Fayer_(1892%E2%80%931950)_OeNB_10451897.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georg Fayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1927",
+   "width": 498,
+   "height": 687,
+   "caption": "הוגו ברייטנר, צילום של גאורג פאייר, 1927"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svoboda-Hof%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Svoboda-Hof_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Gugerell",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2011-02-06",
+   "width": 2500,
+   "height": 1407,
+   "caption": "לוח בסבובודה-הוף בווינה: נבנה מכספי מס הבנייה, ושמו של ברייטנר מופיע בו"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6bling%20%28Wien%29%20-%20Karl-Marx-Hof.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "C.Stadler/Bwag",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-08-01",
+   "width": 3937,
+   "height": 2784,
+   "caption": "קרל-מרקס-הוף בווינה, מתחם דירות עירוני משנות ה-20, צולם ב-2015"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gemeindebau%20Wohlmutstra%C3%9Fe%2014%2009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gemeindebau_Wohlmutstra%C3%9Fe_14_09.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Gugerell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "2010-07-03",
+   "width": 2000,
+   "height": 1125,
+   "caption": "לוח בבניין ברחוב וולמוט בווינה: נבנה מכספי מס הבנייה, 1927 עד 1928"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadtrat%20Hugo%20Breitner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stadtrat_Hugo_Breitner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1925-06-03",
+   "width": 533,
+   "height": 859,
+   "caption": "חבר מועצת העיר הוגו ברייטנר, 1925"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo%20Breitner%20Denkmal.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo_Breitner_Denkmal.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "-- Otberg 20:15, 10. Mär. 2008 (CET)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2008-03-09",
+   "width": 1497,
+   "height": 2653,
+   "caption": "פסל לזכר הוגו ברייטנר בהוגו-ברייטנר-הוף בווינה, 2008"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugo-Breitner-Hof%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hugo-Breitner-Hof_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Gugerell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2010-04-25",
+   "width": 2500,
+   "height": 1406,
+   "caption": "חצר הוגו-ברייטנר-הוף בווינה והפסל של ברייטנר במרכזה, 2010"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerhalle%20Simmering%20-%20Arkaden%20-%20Tandler-Danneberg-Breitner.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Feuerhalle_Simmering_-_Arkaden_-_Tandler-Danneberg-Breitner.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Haeferl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-05-23",
+   "width": 4586,
+   "height": 3057,
+   "caption": "הכדים של יוליוס טנדלר, רוברט דנברג והוגו ברייטנר במשרפת זימרינג, וינה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Metzleinstaler%20Hof%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Metzleinstaler_Hof_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Ledl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-03-03",
+   "width": 3604,
+   "height": 2402,
+   "caption": "מצליינסטלר הוף בווינה, 2012"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gemeindebau%20Margaretenguertel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gemeindebau_Margaretenguertel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hjanko",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2007-01-13",
+   "width": 2272,
+   "height": 1704,
+   "caption": "בנייני דירות עירוניים לאורך מרגרטנגירטל בווינה, 2007"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Metzleinstaler%20Hof%20Trakt%202%20v1.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Metzleinstaler_Hof_Trakt_2_v1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Ledl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-03-03",
+   "width": 1000,
+   "height": 750,
+   "caption": "אגף נוסף של מצליינסטלר הוף בווינה, 2012"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien-Penzing%20-%20Gemeindebau%20Linzer%20Stra%C3%9Fe%20253-255.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien-Penzing_-_Gemeindebau_Linzer_Stra%C3%9Fe_253-255.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Haeferl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-07-16",
+   "width": 3022,
+   "height": 2267,
+   "caption": "בניין דירות עירוני ברחוב לינצר 253 עד 255 בווינה, 2014"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2018-06-19%20AT%20Wien%2014%20Penzing%2C%20Linzer%20Stra%C3%9Fe%2C%20Leon-Askin-Platz%2C%20Hugo-Breitner-Hof%2C%20B%20687%20Linie%2049%20%2848961195298%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2018-06-19_AT_Wien_14_Penzing,_Linzer_Stra%C3%9Fe,_Leon-Askin-Platz,_Hugo-Breitner-Hof,_B_687_Linie_49_(48961195298).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Korecky",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2018-06-19",
+   "width": 5809,
+   "height": 3874,
+   "caption": "חשמלית ליד הוגו-ברייטנר-הוף ברחוב לינצר בווינה, 2018"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerhalle%20Simmering%202.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Feuerhalle_Simmering_2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thomas Ledl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-17",
+   "width": 4243,
+   "height": 2829,
+   "caption": "משרפת זימרינג בווינה, 2016"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

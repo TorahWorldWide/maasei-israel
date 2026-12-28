@@ -52,7 +52,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "The man",
@@ -201,7 +203,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -321,7 +327,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s5",
@@ -389,7 +397,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -450,7 +461,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -518,7 +534,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -580,7 +599,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -709,7 +730,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m9",
+    "m12",
+    "m13",
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1646,7 +1673,291 @@
    "date": "2021-04-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant%20Ferris%20Wheel%20Vienna%20from%20W%20on%202010-09-20.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Giant_Ferris_Wheel_Vienna_from_W_on_2010-09-20.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert F. Tobler",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-09-20",
+   "width": 2560,
+   "height": 2560,
+   "caption": "The Giant Ferris Wheel in Vienna, 20 September 2010"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pr%C3%A1ter.%20Fortepan%2071165.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pr%C3%A1ter._Fortepan_71165.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 71165 : Adományozó/Donor: Lissák Tivadar.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1936",
+   "width": 6632,
+   "height": 7559,
+   "caption": "The giant wheel in the Prater, 1936"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emil%20Mayer%20037.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Emil_Mayer_037.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Emil Mayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1905",
+   "width": 400,
+   "height": 383,
+   "caption": "Close view of the giant wheel in the Prater, photographed between 1905 and 1914"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener%20Riesen%20Rad%20Ltd%201898.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Riesen_Rad_Ltd_1898.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s7"
+   ],
+   "date": "1898-03-21",
+   "width": 3048,
+   "height": 2592,
+   "caption": "Share of the Wiener Riesen Rad Ltd., issued 21 March 1898"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LtWalterBassettofWatermouthCastleDevon.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LtWalterBassettofWatermouthCastleDevon.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5",
+    "s6"
+   ],
+   "date": "1907",
+   "width": 2356,
+   "height": 3183,
+   "caption": "Walter Basset, builder of the Vienna giant wheel in 1897"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Riesenrad%2C%20Vienna%2C%20Bild%208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Riesenrad,_Vienna,_Bild_8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alf van Beem",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2019-09-19",
+   "width": 4608,
+   "height": 3456,
+   "caption": "A car and the steelwork high on the Vienna giant wheel, September 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener%20Prater%20Vienna%20Austria%2020476.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Prater_Vienna_Austria_20476.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 1128,
+   "height": 1734,
+   "caption": "Red cars among the girders of the giant wheel in the Prater"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13-08-30-wien-by-RalfR-082.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13-08-30-wien-by-RalfR-082.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ralf Roletschek",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-08-30",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The axle and spokes of the giant wheel in the Prater, August 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13-08-30-wien-by-RalfR-083.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13-08-30-wien-by-RalfR-083.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ralf Roletschek",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-08-30",
+   "width": 2848,
+   "height": 4288,
+   "caption": "Visitors in the Prater facing the giant wheel, August 2013"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13-08-30-wien-by-RalfR-088.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13-08-30-wien-by-RalfR-088.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ralf Roletschek",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-08-30",
+   "width": 2848,
+   "height": 4288,
+   "caption": "The giant wheel above buildings in the Prater, August 2013"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13-05-24-wien-RalfR-232.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13-05-24-wien-RalfR-232.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ralf Roletschek",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-05-24",
+   "width": 2848,
+   "height": 3736,
+   "caption": "The giant wheel and a lawn in the Prater, May 2013"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noria%20de%20Viena%2C%20Austria%2C%202020-02-01%2C%20DD%20105-107%20HDR.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Noria_de_Viena,_Austria,_2020-02-01,_DD_105-107_HDR.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Diego Delso",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-02-01",
+   "width": 4555,
+   "height": 4507,
+   "caption": "Vienna's giant wheel lit up at night, February 2020"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20080215-18%20Wenen%20%28454%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20080215-18_Wenen_(454).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Donar Reiskoffer",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-02-17",
+   "width": 1200,
+   "height": 1600,
+   "caption": "Cars of Vienna's giant wheel at dusk, February 2008"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20080215-18%20Wenen%20%28458%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:20080215-18_Wenen_(458).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Donar Reiskoffer",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2008-02-17",
+   "width": 1600,
+   "height": 1200,
+   "caption": "Vienna's giant wheel against the sunset, February 2008"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener%20Riesenrad%20DSC02378.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wiener_Riesenrad_DSC02378.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Monniaux",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005",
+   "width": 2336,
+   "height": 1944,
+   "caption": "Vienna's giant wheel under a grey sky, 2005"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

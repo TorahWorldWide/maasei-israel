@@ -213,7 +213,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -512,7 +513,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -560,7 +564,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -1618,6 +1624,78 @@
    ],
    "spoken": "es",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chess%20expert%20George%20Koltanowski%20%287335008936%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chess_expert_George_Koltanowski_(7335008936).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "doe-oakridge",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2012-06-04",
+   "width": 4717,
+   "height": 3648,
+   "caption": "George Koltanowski at a row of chessboards in Oak Ridge, Tennessee, 26 January 1948"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chess%20expert%20George%20Koltanowski%20%287334933526%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chess_expert_George_Koltanowski_(7334933526).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "doe-oakridge",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2012-06-01",
+   "width": 3748,
+   "height": 4708,
+   "caption": "Chess expert George Koltanowski at the board, Oak Ridge, Tennessee, 26 January 1948"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chess%20expert%20George%20Koltanowski%20%287334933362%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chess_expert_George_Koltanowski_(7334933362).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "doe-oakridge",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2012-06-01",
+   "width": 4696,
+   "height": 3720,
+   "caption": "Koltanowski standing over a chessboard as others watch, Oak Ridge, 26 January 1948"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20corner%20in%20the%20Chronicle%20editorial%20room.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_corner_in_the_Chronicle_editorial_room.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1892",
+   "width": 3096,
+   "height": 2040,
+   "caption": "A corner in the San Francisco Chronicle editorial room, 1892"
   }
  ],
  "check": {

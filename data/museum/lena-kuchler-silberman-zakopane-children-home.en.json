@@ -149,7 +149,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -560,7 +562,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m9",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -713,7 +722,10 @@
    ],
    "media": [
     "m3",
-    "m4"
+    "m4",
+    "m6",
+    "m7",
+    "m8"
    ]
   }
  ],
@@ -1688,6 +1700,176 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9C%D7%A0%D7%94%20%D7%A7%D7%99%D7%9B%D7%9C%D7%A8-%D7%96%D7%99%D7%9C%D7%91%D7%A8%D7%9E%D7%9F%201947.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9C%D7%A0%D7%94_%D7%A7%D7%99%D7%9B%D7%9C%D7%A8-%D7%96%D7%99%D7%9C%D7%91%D7%A8%D7%9E%D7%9F_1947.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1",
+    "s8"
+   ],
+   "date": "1947",
+   "width": 400,
+   "height": 489,
+   "caption": "Lena Küchler-Silberman, 1947"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20plaque%20to%20Lena%20K%C3%BCchler-Silberman%20in%20Givatayim.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_to_Lena_K%C3%BCchler-Silberman_in_Givatayim.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-01-25",
+   "width": 3120,
+   "height": 4160,
+   "caption": "Memorial plaque to Lena Küchler-Silberman in Givatayim"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lena%20K%C3%BCchler-Silberman%20memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lena_K%C3%BCchler-Silberman_memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-03-08",
+   "width": 919,
+   "height": 919,
+   "caption": "Sign about Lena Küchler-Silberman on the Tel Aviv street named after her"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lena%20Kuchler-Silberman%20Street%20Sign.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lena_Kuchler-Silberman_Street_Sign.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Itzuvit",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-12-25",
+   "width": 774,
+   "height": 430,
+   "caption": "Street sign of Lena Küchler-Silberman Street"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KIBBUTZ%20KVUTZAT%20SHILLER%20NEAR%20REHOVOT.%20%D7%A7%D7%99%D7%91%D7%95%D7%A5%20%D7%A7%D7%91%D7%95%D7%A6%D7%AA%20%D7%A9%D7%99%D7%9C%D7%A8%20%D7%9C%D7%99%D7%93%20%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA.D832-109.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KIBBUTZ_KVUTZAT_SHILLER_NEAR_REHOVOT._%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%A7%D7%91%D7%95%D7%A6%D7%AA_%D7%A9%D7%99%D7%9C%D7%A8_%D7%9C%D7%99%D7%93_%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA.D832-109.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1944-04-30",
+   "width": 3066,
+   "height": 2052,
+   "caption": "Kvutzat Shiller near Rehovot, 30 April 1944"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kibboets%20Kwuzath%20Schiller%20gezien%20vanaf%20de%20watertoren%20van%20kibboets%20Kiwath%20Brenner%2C%20Bestanddeelnr%20255-0634.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kibboets_Kwuzath_Schiller_gezien_vanaf_de_watertoren_van_kibboets_Kiwath_Brenner,_Bestanddeelnr_255-0634.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Willem van de Poll",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1948",
+   "width": 2625,
+   "height": 2575,
+   "caption": "Kvutzat Shiller seen from the Givat Brenner water tower, 1948"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20YOUNGSTERS%20ATTENDING%20A%20LECTURE.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_YOUNGSTERS_ATTENDING_A_LECTURE.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.flickr.com/people/69061470@N05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944-04-30",
+   "width": 2874,
+   "height": 2156,
+   "caption": "Youth Aliyah youngsters at a lecture outside the library, Kvutzat Shiller, 1944"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kvutzat%20Shiller%20%281%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kvutzat_Shiller_(1).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-02",
+   "width": 4608,
+   "height": 3456,
+   "caption": "Sign at the entrance to Kvutzat Shiller, August 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fields%20of%20Gan%20Shlomo%2C%20Shfelah%20%2C%20Israel%20%D7%A9%D7%93%D7%95%D7%AA%20%D7%A7%D7%91%D7%95%D7%A6%D7%AA%20%D7%A9%D7%99%D7%9C%D7%A8%2C%20%D7%A9%D7%A4%D7%9C%D7%AA%20%D7%99%D7%94%D7%95%D7%93%D7%94%20-%20panoramio%20%283%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fields_of_Gan_Shlomo,_Shfelah_,_Israel_%D7%A9%D7%93%D7%95%D7%AA_%D7%A7%D7%91%D7%95%D7%A6%D7%AA_%D7%A9%D7%99%D7%9C%D7%A8,_%D7%A9%D7%A4%D7%9C%D7%AA_%D7%99%D7%94%D7%95%D7%93%D7%94_-_panoramio_(3).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ekeidar",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 4288,
+   "height": 3216,
+   "caption": "Fields of Kvutzat Shiller, February 2015"
   }
  ],
  "check": {

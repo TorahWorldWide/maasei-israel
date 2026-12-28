@@ -139,7 +139,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m6"
+   ]
   },
   {
    "id": "s2",
@@ -188,7 +191,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -251,7 +257,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -305,7 +315,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -380,7 +392,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -443,7 +457,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -500,7 +516,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -542,7 +560,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -656,7 +677,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14",
+    "m15"
+   ]
   },
   {
    "id": "s10",
@@ -713,7 +738,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m14"
    ]
   }
  ],
@@ -1591,6 +1618,269 @@
     "s10"
    ],
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Mosse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf_Mosse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1900-01-01",
+   "width": 2048,
+   "height": 2711,
+   "caption": "המו״ל רודולף מוסה, מייסד בית ההוצאה בברלין"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Rudolf-Mosse-Str%209-11%20%28Wilmd%29%20Rudolf%20Mosse.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Rudolf-Mosse-Str_9-11_(Wilmd)_Rudolf_Mosse.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-08-19",
+   "width": 1495,
+   "height": 1121,
+   "caption": "לוח זיכרון בווילמרסדורף, ברלין: הבית נתרם בידי רודולף מוסה"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plakat%201899.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plakat_1899.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ephraim Moses Lilien",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "date": "1899",
+   "width": 1806,
+   "height": 2684,
+   "caption": "כרזה לעיתון ברלינר טאגבלאט, אפרים משה ליליין, 1899"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://live.staticflickr.com/65535/49608779371_65ee2ee6a4_b.jpg",
+   "source_page": "https://www.flickr.com/photos/28179929@N08/49608779371",
+   "source_name": "Flickr",
+   "credit": "sludgegulper",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "width": 1024,
+   "height": 662,
+   "caption": "גלויה ובה בית רודולף מוסה בברלין"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obelisk%20-%20Marcus%20Mosse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Obelisk_-_Marcus_Mosse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bialo-zielony",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-04-25",
+   "width": 2272,
+   "height": 1704,
+   "caption": "אבן זיכרון למרקוס ולרודולף מוסה בגרודז'יסק, פולין"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TheodorWolff1913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TheodorWolff1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913",
+   "width": 497,
+   "height": 663,
+   "caption": "תאודור וולף, 1913"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrichstra%C3%9Fe%2C%20Ecke%20Leipziger%20Stra%C3%9Fe%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20000208.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Friedrichstra%C3%9Fe,_Ecke_Leipziger_Stra%C3%9Fe_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._000208.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image was catalogued by Staatsarchiv Freiburg of the Landesarchiv Baden-Württemberg under ID: W 134 Nr. 000208 .",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1927",
+   "width": 1648,
+   "height": 1228,
+   "caption": "השם רודולף מוסה על בניין בפינת פרידריכשטראסה, יוני 1927"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Walser%20Inserat%20NZZ%201902.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Walser_Inserat_NZZ_1902.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Walser",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1902",
+   "width": 920,
+   "height": 970,
+   "caption": "מודעות בעיתון שווייצי, 1902. העליונה דרך סוכנות מוסה בציריך"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Sch%C3%BCtzenstr%2049%20%28Mitte%29%20Rudolf%20Mosse2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Sch%C3%BCtzenstr_49_(Mitte)_Rudolf_Mosse2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2022-09-11",
+   "width": 1614,
+   "height": 3734,
+   "caption": "שלט הסבר על בית ההוצאה של רודולף מוסה, ברלין, 2022"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Herbert-Baum-Str%2045%20%28Wei%C3%9Fs%29%20Rudolf%20Mosse.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Herbert-Baum-Str_45_(Wei%C3%9Fs)_Rudolf_Mosse.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2025-04-27",
+   "width": 3435,
+   "height": 2930,
+   "caption": "קבר הכבוד של רודולף מוסה בבית הקברות היהודי בווייסנזה, ברלין"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Herbert-Baum-Str%2045%20%28Wei%C3%9Fs%29%20Rudolf%20Mosse3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Herbert-Baum-Str_45_(Wei%C3%9Fs)_Rudolf_Mosse3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2025-04-27",
+   "width": 1241,
+   "height": 2636,
+   "caption": "שמו ותאריכיו של רודולף מוסה על קברו בווייסנזה, ברלין"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Sammlung%20Rudolf%20Mosse%2C%20Gobelin%20von%20Bernardino%20van%20Hasselt.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Sammlung_Rudolf_Mosse,_Gobelin_von_Bernardino_van_Hasselt.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1929",
+   "width": 2048,
+   "height": 1439,
+   "caption": "שטיח קיר ופסלים באוסף רודולף מוסה, ברלין, 1929"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernst%20Koerner%20Insel%20Philae%20im%20Niltal%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernst_Koerner_Insel_Philae_im_Niltal_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ernst Koerner",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "date": "1913",
+   "width": 4000,
+   "height": 2350,
+   "caption": "האי פילה בנילוס, ציור של ארנסט קרנר מ-1913, מאוסף רודולף מוסה"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6ln%20Mosse-Pavillon%20-%20LABW%20-%20Staatsarchiv%20Freiburg%20W%20134%20Nr.%20000488.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Mosse-Pavillon_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._000488.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image was catalogued by Staatsarchiv Freiburg of the Landesarchiv Baden-Württemberg under ID: W 134 Nr. 000488 .",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "1928",
+   "width": 1200,
+   "height": 1526,
+   "caption": "ביתן מוסה בקלן, יולי 1928"
   }
  ],
  "check": {

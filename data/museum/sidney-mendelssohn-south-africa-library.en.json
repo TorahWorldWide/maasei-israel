@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m2"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -145,7 +147,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -1379,7 +1384,45 @@
    "kind": "official"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter%20Synagogue%20JohnWhite.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Synagogue_JohnWhite.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "John White",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1881",
+   "width": 2304,
+   "height": 3072,
+   "caption": "Inside Exeter Synagogue, in a painting by John White, 1881"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter%20synagogue%20%28geograph%203880547%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_synagogue_(geograph_3880547).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Smith",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2014-03-01",
+   "width": 1152,
+   "height": 1536,
+   "caption": "The Exeter synagogue building, 2014"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

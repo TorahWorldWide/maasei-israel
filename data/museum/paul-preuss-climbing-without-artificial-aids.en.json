@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -155,7 +157,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -270,7 +274,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4",
+    "m8",
+    "m10",
+    "m19"
+   ]
   },
   {
    "id": "s4",
@@ -348,7 +358,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7",
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -439,7 +453,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -503,7 +519,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -564,7 +582,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12",
+    "m14"
+   ]
   },
   {
    "id": "s8",
@@ -601,7 +623,14 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "m20"
+   ]
   },
   {
    "id": "s9",
@@ -727,7 +756,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1540,7 +1571,397 @@
    "date": "1913"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preuss.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preuss.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://de.wikipedia.org/wiki/Paul_Preu%C3%9F",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1913",
+   "width": 479,
+   "height": 599,
+   "caption": "Paul Preuss, before 1913"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preuss%201911.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preuss_1911.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Walter Bing (1894-1917)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1911-07-06",
+   "width": 720,
+   "height": 485,
+   "caption": "Paul Preuss on the summit of the Karlspitze, Kaiser Mountains, 6 July 1911"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preuss%20im%20Schiefen%20Riss%20am%20Totenkirchl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preuss_im_Schiefen_Riss_am_Totenkirchl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Walter Schmidkunz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1911",
+   "width": 510,
+   "height": 681,
+   "caption": "Paul Preuss in the slanting crack on the Totenkirchl, probably 1911"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preuss%20im%20Totenkirchl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preuss_im_Totenkirchl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Paul Relly",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1910-10-31",
+   "width": 590,
+   "height": 872,
+   "caption": "Paul Preuss on the Totenkirchl in the Kaiser Mountains, 31 October 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammer%20und%20Haken%20von%20Paul%20Preuss%20aus%20der%20Trisselwand%201911%20%28MMM%20Corones%29%20%2803%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hammer_und_Haken_von_Paul_Preuss_aus_der_Trisselwand_1911_(MMM_Corones)_(03).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ordercrazy",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-09-18",
+   "width": 3456,
+   "height": 4608,
+   "caption": "Paul Preuss's hammer and a piton set in 1911, Messner Mountain Museum Corones"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felshaken%20von%20Hans%20Paul%20Preuss%201911%20%28MMM%20Corones%29%20%2803%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felshaken_von_Hans_Paul_Preuss_1911_(MMM_Corones)_(03).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ordercrazy",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-09-18",
+   "width": 2555,
+   "height": 1304,
+   "caption": "Paul Preuss's piton from the Trisselwand, 1911, Messner Mountain Museum Corones"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenta%20064.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brenta_064.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rüdiger Kratz, St. Ingbert",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2003",
+   "width": 2334,
+   "height": 3143,
+   "caption": "Hikers in the Brenta, with the Campanile Basso behind them, August 2003"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gibian%2C%20Eisenberg%2C%20Preuss%20auf%20der%20Grohmannspitze.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gibian,_Eisenberg,_Preuss_auf_der_Grohmannspitze.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Walter Schmidkunz (siehe Severino Casara: Preuss. L'alpinista leggendario. Longanesi, Milano 1970, Bildtafel 35)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1911",
+   "width": 2117,
+   "height": 1295,
+   "caption": "Annie Gibian, Emmy Eisenberg and Paul Preuss on the Grohmannspitze, 8 August 1911"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preuss%20mit%20Emmy%20Eisenberg%201911%20in%20Gr%C3%B6den.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preuss_mit_Emmy_Eisenberg_1911_in_Gr%C3%B6den.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Redlich",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1911-08-12",
+   "width": 504,
+   "height": 625,
+   "caption": "Paul Preuss, Emmy Eisenberg and Walter Schmidkunz in Wolkenstein, 12 August 1911"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seil%20und%20Eispickel%20der%20Matterhornbesteigung%20von%20Paul%20Preuss%201909%20%28MMM%20Corones%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Seil_und_Eispickel_der_Matterhornbesteigung_von_Paul_Preuss_1909_(MMM_Corones).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ordercrazy",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2016-09-18",
+   "width": 4080,
+   "height": 1797,
+   "caption": "The rope and ice axe from Paul Preuss's Matterhorn climb, 1909"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Preu%C3%9F%201913.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Preu%C3%9F_1913.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Günther Freiherr von Saar (1878 - 1918)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1913-09-17",
+   "width": 499,
+   "height": 624,
+   "caption": "Paul Preuss in front of the Zwieselalm in the Gosaukamm"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reinl%20und%20Preuss.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Reinl_und_Preuss.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karl Günther von Saar (gestorben 1918)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1911-09-16",
+   "width": 473,
+   "height": 643,
+   "caption": "Hans Reinl and Paul Preuss sitting in front of the Zwieselalm"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Campanil%20basso%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Campanil_basso_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Scclgr",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-04",
+   "width": 1600,
+   "height": 901,
+   "caption": "The Campanile Basso in the Brenta Dolomites, 2019"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grabstein%20von%20Paul%20Preuss.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grabstein_von_Paul_Preuss.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alpenhexe",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2026-09-14",
+   "width": 3000,
+   "height": 4000,
+   "caption": "The gravestone of Paul Preuss in Altaussee, 2026"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul-Preuss-Denkmal%20II.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Paul-Preuss-Denkmal_II.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Funke",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-17",
+   "width": 2417,
+   "height": 4029,
+   "caption": "The Paul Preuss memorial on the shore of Lake Altaussee, 2019"
+  },
+  {
+   "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Altaussee%20Paul%20Preu%C3%9F.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Altaussee_Paul_Preu%C3%9F.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lars Staffanski",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-05-26",
+   "width": 1459,
+   "height": 2131,
+   "caption": "The figure of Paul Preuss on the memorial by Lake Altaussee, 2014"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Preussturm.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Preussturm.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bartcockx at Dutch Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2006",
+   "width": 450,
+   "height": 600,
+   "caption": "The Preussturm rock tower, with a climber visible as a black dot"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PreussH%C3%BCtte2012.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:PreussH%C3%BCtte2012.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matthias Schmidt",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-05-17",
+   "width": 3293,
+   "height": 1377,
+   "caption": "The Paul Preuss mountain hut in the Dolomites, 2012"
+  },
+  {
+   "id": "m19",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Totenkirchl.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Totenkirchl.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mg-k",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 550,
+   "height": 413,
+   "caption": "The Totenkirchl in the Alps, Austria"
+  },
+  {
+   "id": "m20",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drei%20Zinnen%20beschriftet.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drei_Zinnen_beschriftet.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "DreiZinnenVonLangeAlmNW-2-2.jpg : Frisia Orientalis derivative work: Svíčková ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-17",
+   "width": 800,
+   "height": 533,
+   "caption": "The Drei Zinnen seen from the northwest, with the Preussturm labelled at left, 2009"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Altaussee%20vom%20Loser.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Altaussee_vom_Loser.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Svíčková",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-08-01",
+   "width": 3872,
+   "height": 2328,
+   "caption": "Altaussee seen from the mountain Loser, 2009"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

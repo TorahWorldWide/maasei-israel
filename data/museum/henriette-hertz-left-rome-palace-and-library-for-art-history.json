@@ -180,7 +180,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -214,7 +216,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -310,7 +315,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -415,7 +424,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -471,7 +482,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -539,7 +552,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -736,7 +751,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m7",
+    "m8",
+    "m10"
    ]
   }
  ],
@@ -1572,6 +1590,229 @@
    ],
    "spoken": "es",
    "role": "related"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henriette%20Hertz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Henriette_Hertz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1894",
+   "width": 843,
+   "height": 1121,
+   "caption": "הנרייטה הרץ בציור של אדוארדו ג'ויה, 1894"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palazzo%20Zuccari%20Rom%202009.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari_Rom_2009.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Manfred Heyde",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1695,
+   "height": 2664,
+   "caption": "ארמון צוקרי ברומא, בכיכר טריניטה דיי מונטי"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palazzo%20Zuccari%2C%20Rome%2C%20Floor%20Plan%2C%20Mariano%20E.%20Cannizzaro%20%28about%201906%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Palazzo_Zuccari,_Rome,_Floor_Plan,_Mariano_E._Cannizzaro_(about_1906).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Autor: Körte, Werner Hermann Ulrich. Zeichnung: Architekt Mariano E. Cannizzaro (1858-1937)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1906",
+   "width": 6522,
+   "height": 3533,
+   "caption": "תוכנית ארמון צוקרי עם ההרחבות שבנתה הנרייטה הרץ משנת 1904"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Campo%20Marzio%20-%20palazzetto%20Zuccari%20su%20via%20Gregoriana%201230300.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_palazzetto_Zuccari_su_via_Gregoriana_1230300.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lalupa",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-05-30",
+   "width": 2112,
+   "height": 2816,
+   "caption": "ארמון צוקרי הקטן בוויה גרגוריאנה ברומא, 2012"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le-donne-di-villa-massimo-2026-bibliotheca-hertziana4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le-donne-di-villa-massimo-2026-bibliotheca-hertziana4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kaethe17 (WiR Villa Massimo)",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-04-12",
+   "width": 3910,
+   "height": 2932,
+   "caption": "ציור תקרה של פדריקו צוקרי בארמון צוקרי, סוף המאה ה-16"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le-donne-di-villa-massimo-2026-hertziana-visita-guidata.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le-donne-di-villa-massimo-2026-hertziana-visita-guidata.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kaethe17 (WiR Villa Massimo)",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-04-12",
+   "width": 3689,
+   "height": 2767,
+   "caption": "סיור מודרך בספרייה ההרציאנית ברומא, 2026"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estantes%20-%20Biblioteca%20Hertziana.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Estantes_-_Biblioteca_Hertziana.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Victor Andrade",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-07-16",
+   "width": 3872,
+   "height": 2592,
+   "caption": "מדפי הספרים בספרייה ההרציאנית ברומא, 2013"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grab%20von%20Henriette%20Hertz%2C%20Cimitero%20acattolico%2C%20Rom%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grab_von_Henriette_Hertz,_Cimitero_acattolico,_Rom_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Susanne Wosnitzka",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2017-07-11",
+   "width": 2511,
+   "height": 3256,
+   "caption": "קברה של הנרייטה הרץ בבית הקברות הלא קתולי ברומא, 2017"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibliotheca%20Hertziana%20%E2%80%93%20Max%20Planck%20Institute%20for%20Art%20History.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Hertziana_%E2%80%93_Max_Planck_Institute_for_Art_History.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LittleT889",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-03-11",
+   "width": 3024,
+   "height": 4032,
+   "caption": "הספרייה ההרציאנית, מכון מקס פלנק לתולדות האמנות, 2019"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le-donne-di-villa-massimo-2026-bibliotheca-hertziana5.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le-donne-di-villa-massimo-2026-bibliotheca-hertziana5.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kaethe17 (WiR Villa Massimo)",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2026-04-12",
+   "width": 4032,
+   "height": 3024,
+   "caption": "ציור תקרה בספרייה ההרציאנית, פדריקו צוקרי, סוף המאה ה-16"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond%20by%20Solomon%20Joseph%20Solomon.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond_by_Solomon_Joseph_Solomon.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solomon Joseph Solomon",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 2400,
+   "height": 3052,
+   "caption": "הכימאי והתעשיין לודוויג מונד, ציור של סולומון ג'יי סולומון, בערך 1909"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig%20Mond.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ludwig_Mond.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Elliott & Fry",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1909",
+   "width": 551,
+   "height": 890,
+   "caption": "לודוויג מונד בצילום של אליוט ופריי"
   }
  ],
  "check": {

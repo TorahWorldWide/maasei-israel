@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -156,7 +158,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -475,7 +479,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -562,7 +568,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -1593,7 +1601,45 @@
    "date": "1930-02-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Ginossar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rosa_Ginossar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6",
+    "s7"
+   ],
+   "date": "1930",
+   "width": 394,
+   "height": 600,
+   "caption": "רוזה גינוסר בגלימה מתחת לשלט בית המשפט, 1930"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%90%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%94%D7%9F%20%D7%91%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A8%D7%93%D7%9B%D7%99%20%D7%91%D7%9F%20%D7%94%D7%9C%D7%9C%20%D7%95%D7%A9%D7%A4%D7%A8%D7%94%20%D7%91%D7%AA%D7%99%D7%94.%20%D7%9E%D7%99%D7%9E%D7%99%D7%9F%20%D7%9C%D7%A9%D7%9E%D7%90%D7%9C-%20%D7%93%D7%99%D7%A0%D7%94%20%D7%94%D7%9B%D7%94%D7%9F%20%D7%A8%D7%95%D7%96%D7%94%20%D7%92%D7%99%D7%A0-GNAR-330969.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%90%D7%97%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%94%D7%9F_%D7%91%D7%A0%D7%95%D7%AA_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%91%D7%9F_%D7%94%D7%9C%D7%9C_%D7%95%D7%A9%D7%A4%D7%A8%D7%94_%D7%91%D7%AA%D7%99%D7%94._%D7%9E%D7%99%D7%9E%D7%99%D7%9F_%D7%9C%D7%A9%D7%9E%D7%90%D7%9C-_%D7%93%D7%99%D7%A0%D7%94_%D7%94%D7%9B%D7%94%D7%9F_%D7%A8%D7%95%D7%96%D7%94_%D7%92%D7%99%D7%A0-GNAR-330969.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "הארכיון הציוני המרכזי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1928",
+   "width": 663,
+   "height": 500,
+   "caption": "האחיות לבית הכהן: דינה הכהן, רוזה גינוסר וחנה רופין, 14 באפריל 1928"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

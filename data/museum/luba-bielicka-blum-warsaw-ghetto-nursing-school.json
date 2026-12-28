@@ -208,7 +208,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3"
    ]
   },
   {
@@ -326,7 +327,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -408,7 +411,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m4",
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -536,7 +544,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -740,7 +750,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1720,6 +1732,138 @@
    ],
    "spoken": "pl",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tablica%20Luba%20Blum-Bielicka%20ul.%20Maria%C5%84ska%201%20w%20Warszawie%202021.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tablica_Luba_Blum-Bielicka_ul._Maria%C5%84ska_1_w_Warszawie_2021.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adrian Grycuk",
+   "licence": "CC BY-SA 3.0 pl",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "date": "2021-04-24",
+   "width": 4708,
+   "height": 6370,
+   "caption": "לוחית לזכר לובה בלום ביליצקה ברחוב מריאנסקה 1 בוורשה, 2021"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amelia%20Greenwald1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Amelia_Greenwald1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sabina Schindler (1902-1938) https://pl.wikipedia.org/wiki/Sabina_Schindler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s4"
+   ],
+   "date": "1928-01-01",
+   "width": 566,
+   "height": 697,
+   "caption": "האחות אמיליה גרינוולד בוורשה, בסביבות 1926"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20101I-134-0791-29A%2C%20Polen%2C%20Ghetto%20Warschau%2C%20Ghettomauer.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Knobloch",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1941",
+   "width": 796,
+   "height": 505,
+   "caption": "חומת גטו ורשה בכיכר שער הברזל, 24 במאי 1941"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obwieszczenie%20w%20sprawie%20utworzenia%20dzielnicy%20%C5%BCydowskiej%20ma%20terenie%20m.%20Warszawy%201940.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Obwieszczenie_w_sprawie_utworzenia_dzielnicy_%C5%BCydowskiej_ma_terenie_m._Warszawy_1940.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ludwig Leist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1940-10-18",
+   "width": 7292,
+   "height": 7904,
+   "caption": "ההודעה על הקמת הרובע היהודי בוורשה, 18 באוקטובר 1940"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umschlagplatz%20-%20The%20ghetto%20tram.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Umschlagplatz_-_The_ghetto_tram.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shabbat Goy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-27",
+   "width": 1023,
+   "height": 746,
+   "caption": "חשמלית ליד האנדרטה באומשלגפלאץ בוורשה, 2013"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruin%20Warsaw%20Ghetto.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ruin_Warsaw_Ghetto.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Saifunny",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-10-21",
+   "width": 3057,
+   "height": 1822,
+   "caption": "בניין הרוס בשטח גטו ורשה, 2014"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grob%20Luby%20Blum-Grave%20of%20Luba%20Blum.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Grob_Luby_Blum-Grave_of_Luba_Blum.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mzungu",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2011-03-16",
+   "width": 1536,
+   "height": 2048,
+   "caption": "קברה של לובה בלום, 2011"
   }
  ],
  "check": {

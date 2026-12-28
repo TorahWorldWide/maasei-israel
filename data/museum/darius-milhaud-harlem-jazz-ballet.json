@@ -163,7 +163,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m8",
+    "m11"
+   ]
   },
   {
    "id": "s2",
@@ -288,7 +292,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -352,7 +358,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -418,7 +427,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -480,7 +491,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -514,7 +527,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s9",
@@ -714,7 +729,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m12",
+    "m13",
+    "m14"
    ]
   }
  ],
@@ -1703,6 +1721,225 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darius%20Milhaud%20b%20Meurisse%201923.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Darius_Milhaud_b_Meurisse_1923.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1923",
+   "width": 4319,
+   "height": 6268,
+   "caption": "המלחין הצרפתי דריוס מיו, 1923"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darius%20Milhaud%2C%20compositeur%20de%20musique%2C%20dans%20son%20int%C3%A9rieur%20-%20btv1b9023768s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Darius_Milhaud,_compositeur_de_musique,_dans_son_int%C3%A9rieur_-_btv1b9023768s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence de presse Meurisse. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1923",
+   "width": 5050,
+   "height": 7000,
+   "caption": "המלחין דריוס מיו ליד שולחן הכתיבה בביתו, 1923"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DariusMilhaud-EdwinMarcus.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:DariusMilhaud-EdwinMarcus.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Edwin Marcus, NY Times cartoonist (1885-1961)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1923-01-14",
+   "width": 1448,
+   "height": 2095,
+   "caption": "רישום של דריוס מיו מאת אדווין מרכוס, מאייר הניו יורק טיימס, ינואר 1923"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milhaud%20Darius%201926.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milhaud_Darius_1926.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1926",
+   "width": 576,
+   "height": 760,
+   "caption": "דריוס מיו כותב תווים, בערך 1926"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20th%C3%A9%C3%A2tre%20des%20Champs-%C3%89lys%C3%A9es%20%C3%A0%20Paris%2C%202022.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_th%C3%A9%C3%A2tre_des_Champs-%C3%89lys%C3%A9es_%C3%A0_Paris,_2022.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jean-Pierre Dalbéra",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2022-01-29",
+   "width": 5421,
+   "height": 4319,
+   "caption": "חזית תיאטרון שאנז אליזה בפריז, 2022"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Six%20Tableau.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Les_Six_Tableau.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques-Émile Blanche",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1922",
+   "width": 2392,
+   "height": 4062,
+   "caption": "\"קבוצת השישה\", ציור מאת ז'אק אמיל בלאנש, 1922, ומיו בין הדמויות"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cendrars%20%C5%A0tyrsk%C3%BD.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cendrars_%C5%A0tyrsk%C3%BD.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jindřich Štyrský",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1931",
+   "width": 292,
+   "height": 415,
+   "caption": "הסופר בלז סנדרר, בערך 1931"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9%C3%A2tre%20des%20Champs-%C3%89lys%C3%A9es%2C%20tous%20les%20soirs%2C%20dimanche%20en%20matin%C3%A9e%2C%20l%27immense%20succ%C3%A8s%20du%20troisi%C3%A8me%20spectacle%20des%20Ballets%20su%C3%A9dois%2C%20Nuit%20de%20Saint-Jean%2C%20Le%20tombeau%20de%20Couperin%2C%20El%20Greco%2C%20Pas%20de%20deux%2C%20Les%20vie.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_des_Champs-%C3%89lys%C3%A9es,_tous_les_soirs,_dimanche_en_matin%C3%A9e,_l%27immense_succ%C3%A8s_du_troisi%C3%A8me_spectacle_des_Ballets_su%C3%A9dois,_Nuit_de_Saint-Jean,_Le_tombeau_de_Couperin,_El_Greco,_Pas_de_deux,_Les_vie.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Théâtre des Champs-Élysées (Paris). Auteur du texte",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1920",
+   "width": 10358,
+   "height": 13943,
+   "caption": "כרזה למופע של הבלט השוודי בתיאטרון שאנז אליזה בפריז, 1920"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Milhaud%20-%20Suite%20pour%20piano%2C%20op.8.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Milhaud_-_Suite_pour_piano,_op.8.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Darius Milhaud , Suite pour piano (manuscrit original, 1913)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2024-06-30",
+   "width": 1728,
+   "height": 1316,
+   "caption": "כתב היד של מיו לפרק הראשון בסוויטה לפסנתר, אופוס 8"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave%20Brubeck%201954.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Brubeck_1954.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Carl Van Vechten",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1954",
+   "width": 1200,
+   "height": 1600,
+   "caption": "דיוקן של דייב ברובק על רקע דפי תווים, 1954"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Darius%20Milhaud%2C%2010%20boulevard%20de%20Clichy%2C%20Paris%2018.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Darius_Milhaud,_10_boulevard_de_Clichy,_Paris_18.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wikimedia Commons / Mu",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-18",
+   "width": 1520,
+   "height": 1050,
+   "caption": "לוח זיכרון בשדרות קלישי 10 בפריז, הבית שבו גר מיו מ-1923 עד 1974"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conservatoire%20Darius%20Milhaud%2C%20Place%20Gilbert%20Perroy%2C%20Paris%205%20December%202016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Conservatoire_Darius_Milhaud,_Place_Gilbert_Perroy,_Paris_5_December_2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guilhem Vellut from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2016-12-05",
+   "width": 5472,
+   "height": 3648,
+   "caption": "הקונסרבטוריון על שם דריוס מיו בפריז, 2016"
   }
  ],
  "check": {

@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולדה",
@@ -133,7 +135,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s2",
@@ -193,7 +197,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -242,7 +249,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -309,7 +318,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s5",
@@ -357,7 +368,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -688,7 +701,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1507,7 +1522,138 @@
    "date": "1993, updated 2018"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethel%20Benjamin%201300x2000.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethel_Benjamin_1300x2000.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1897",
+   "width": 1300,
+   "height": 2000,
+   "caption": "אתל בנג'מין, עורכת הדין הראשונה בניו זילנד, 1897"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethel%20Benjamin%20at%20Dunedin%20Law%20Courts.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethel_Benjamin_at_Dunedin_Law_Courts.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1902-04-01",
+   "width": 1280,
+   "height": 1000,
+   "caption": "אתל בנג'מין (במרכז, מלפנים) בפתיחת בית המשפט בדנידין, 1902"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethel%20Benjamin%20graduation%20photograph.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ethel_Benjamin_graduation_photograph.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1897-07-09",
+   "width": 640,
+   "height": 807,
+   "caption": "צילום סיום הלימודים של אתל בנג'מין, 1897"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Otago.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Otago.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ulrich Lange, Dunedin, New Zealand",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007",
+   "width": 2048,
+   "height": 1536,
+   "caption": "בניין מגדל השעון של אוניברסיטת אוטגו בדנידין, 2007"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otago%20Girls%20High%20School%20main%20block%2C%20Dunedin%2C%20NZ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Otago_Girls_High_School_main_block,_Dunedin,_NZ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Benchill",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-24",
+   "width": 2048,
+   "height": 1136,
+   "caption": "הבניין הראשי של התיכון לבנות אוטגו בדנידין, 2009"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20shot%20over%20the%20University%20of%20Otago%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_shot_over_the_University_of_Otago_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ArtNewNZ",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-11-13",
+   "width": 8000,
+   "height": 5760,
+   "caption": "אוניברסיטת אוטגו מהאוויר, 2024"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EthelBenjamin.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:EthelBenjamin.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Evan Mason",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-10",
+   "width": 720,
+   "height": 1280,
+   "caption": "ציור של אתל בנג'מין מאת אוון מייסון, 2016"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

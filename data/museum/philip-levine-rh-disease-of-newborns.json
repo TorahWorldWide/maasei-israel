@@ -590,7 +590,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -1584,6 +1586,24 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20S.%20Wiener.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alexander_S._Wiener.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wain & Baruch Inc.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1946",
+   "width": 911,
+   "height": 1100,
+   "caption": "הרופא האמריקני אלכסנדר ויינר ליד מיקרוסקופ, 1946"
   }
  ],
  "check": {

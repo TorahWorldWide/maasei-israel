@@ -1,6 +1,6 @@
-# Weekend batch 21, run of 2026-12-28 10:33
+# Weekend batch 21, run of 2026-12-28 10:42
 
-Pages: 20 of 49. Images: 619. Pages this run: 20 in 25.5 minutes. Failures this run: 24.
+Pages: 30 of 49. Images: 914. Pages this run: 30 in 34.3 minutes. Failures this run: 43.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,27 +24,37 @@ Pages: 20 of 49. Images: 619. Pages this run: 20 in 25.5 minutes. Failures this 
 | henri-bergson-intellectual-cooperation | 32 | 32 | 106 |
 | heritage-council-kfar-yehoshua-valley-railway-station | 32 | 32 | 505 |
 | barbra-streisand-foundation-women-gay-rights-climate | 31 | 31 | 144 |
+| zvi-tabor-solar-collector-coating | 17 | 17 | 525 |
+| marlee-matlin-closed-captions-deaf-actors | 32 | 32 | 1429 |
+| henry-winkler-hank-zipzer-dyslexia-books | 26 | 26 | 587 |
+| nadine-gordimer-novels-under-apartheid | 20 | 20 | 393 |
+| oscar-troplowitz-48-hour-week | 32 | 32 | 1251 |
+| peter-eisenman-berlin-holocaust-memorial | 32 | 32 | 85 |
+| david-marshall-singapore-self-government-demand | 41 | 32 | 79 |
+| gordon-bunshaft-beinecke-library-marble-light | 32 | 32 | 121 |
+| goldie-hawn-mindup-school-program | 32 | 32 | 608 |
+| phyllis-lambert-ben-ezra-synagogue-restoration | 31 | 31 | 530 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 2025 | 157 | 7288 | 0 |  |
-| Commons search | 478 | 385 | 18216 | 0 |  |
-| Wikimedia pictures | 6656 | 181 | 11223 | 3 |  |
+| Wikimedia API | 2119 | 166 | 7650 | 0 |  |
+| Commons search | 496 | 398 | 18650 | 0 |  |
+| Wikimedia pictures | 6943 | 181 | 11223 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 253 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 254 | 0 | 0 | 1 |  |
-| NASA | 253 | 0 | 0 | 0 |  |
-| Wellcome Collection | 253 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 263 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 264 | 0 | 0 | 1 |  |
+| NASA | 263 | 0 | 0 | 0 |  |
+| Wellcome Collection | 263 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
-| Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 41 | 0 | 0 | 0 |  |
+| Cleveland pictures | 3 | 0 | 0 | 0 |  |
+| NASA pictures | 49 | 0 | 0 | 0 |  |
 | Wellcome pictures | 20 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -73,3 +83,22 @@ Pages: 20 of 49. Images: 619. Pages this run: 20 in 25.5 minutes. Failures this 
 - heritage-council-kfar-yehoshua-valley-railway-station: search 'Tel ash-Shamam station': cirrussearch-too-busy-error
 - heritage-council-kfar-yehoshua-valley-railway-station: search 'תחנת הרכבת כפר יהושע': cirrussearch-too-busy-error
 - barbra-streisand-foundation-women-gay-rights-climate: picture File:Kennedy Center Ribbon.png: not a picture
+- zvi-tabor-solar-collector-coating: search 'Harry Zvi Tabor': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Thermosiphon solar water heater': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Flat plate solar collector': cirrussearch-too-busy-error
+- zvi-tabor-solar-collector-coating: search 'Levi Yissar': cirrussearch-too-busy-error
+- henry-winkler-hank-zipzer-dyslexia-books: search 'Henry Winkler': cirrussearch-too-busy-error
+- henry-winkler-hank-zipzer-dyslexia-books: search 'Henry Winkler 2023': cirrussearch-too-busy-error
+- henry-winkler-hank-zipzer-dyslexia-books: search 'Henry Winkler book signing': cirrussearch-too-busy-error
+- henry-winkler-hank-zipzer-dyslexia-books: search 'Henry Winkler Fonzie Happy Days 1976': cirrussearch-too-busy-error
+- henry-winkler-hank-zipzer-dyslexia-books: search 'Henry Winkler Hollywood Walk of Fame star': cirrussearch-too-busy-error
+- oscar-troplowitz-48-hour-week: search 'Oscar Troplowitz': cirrussearch-too-busy-error
+- oscar-troplowitz-48-hour-week: search 'Franz Nölken Oscar Troplowitz 1916': cirrussearch-too-busy-error
+- oscar-troplowitz-48-hour-week: search 'Beiersdorf Hamburg Eimsbüttel factory': cirrussearch-too-busy-error
+- oscar-troplowitz-48-hour-week: search 'Hamburg Stadtpark Diana mit Hunden Arthur Bock': cirrussearch-too-busy-error
+- nadine-gordimer-novels-under-apartheid: search 'Springs Gauteng': cirrussearch-too-busy-error
+- nadine-gordimer-novels-under-apartheid: search 'Sophiatown Johannesburg': cirrussearch-too-busy-error
+- nadine-gordimer-novels-under-apartheid: search 'apartheid sign South Africa': cirrussearch-too-busy-error
+- nadine-gordimer-novels-under-apartheid: search 'Nobel Prize ceremony Stockholm Concert Hall': cirrussearch-too-busy-error
+- phyllis-lambert-ben-ezra-synagogue-restoration: search 'Phyllis Lambert': cirrussearch-too-busy-error
+- phyllis-lambert-ben-ezra-synagogue-restoration: search 'CCA sculpture garden Melvin Charney': cirrussearch-too-busy-error

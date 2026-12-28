@@ -1,6 +1,6 @@
-# Weekend batch 23, run of 2026-12-28 14:31
+# Weekend batch 23, run of 2026-12-28 14:42
 
-Pages: 20 of 46. Images: 11. Pages this run: 20 in 32.5 minutes. Failures this run: 99.
+Pages: 30 of 46. Images: 58. Pages this run: 30 in 43.6 minutes. Failures this run: 140.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,26 +24,36 @@ Pages: 20 of 46. Images: 11. Pages this run: 20 in 32.5 minutes. Failures this r
 | hannah-stone-birth-control-clinic-one-package | 0 | 0 | 674 |
 | helene-cazes-benatar-casablanca-refugees | 0 | 0 | 624 |
 | hetty-goldman-excavated-halae-eutresis-and-tarsus | 0 | 0 | 613 |
+| irma-stern-modern-painting-south-africa | 0 | 0 | 614 |
+| isie-maisels-treason-trial-defence | 0 | 0 | 614 |
+| gilbert-eleanor-kraus-50-children-vienna | 0 | 0 | 1287 |
+| israeli-team-rebuilt-khuznin-village-iran-earthquake | 31 | 31 | 715 |
+| jules-oppert-helped-decipher-cuneiform | 0 | 0 | 542 |
+| julia-richman-lower-east-side-schools | 0 | 0 | 552 |
+| margret-and-h-a-rey-fled-paris-with-curious-george | 1 | 0 | 443 |
+| mila-racine-led-jewish-children-to-swiss-border | 0 | 0 | 372 |
+| morris-frank-first-us-guide-dog-school | 0 | 0 | 322 |
+| joseph-bass-service-andre-hid-jews-southern-france | 15 | 15 | 916 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 151 | 9 | 365 | 0 |  |
-| Commons search | 31 | 29 | 1816 | 0 |  |
-| Wikimedia pictures | 4 | 0 | 0 | 0 |  |
+| Wikimedia API | 188 | 11 | 400 | 0 |  |
+| Commons search | 44 | 40 | 2374 | 0 |  |
+| Wikimedia pictures | 58 | 8 | 80 | 0 |  |
 | Openverse | 11 | 1 | 47141 | 0 | asked us to wait 47141 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 30 | 0 | 0 | 1 |  |
-| NASA | 29 | 0 | 0 | 0 |  |
-| Wellcome Collection | 29 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 40 | 0 | 0 | 1 |  |
+| NASA | 39 | 0 | 0 | 0 |  |
+| Wellcome Collection | 39 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
-| Cleveland pictures | 1 | 0 | 0 | 0 |  |
+| Cleveland pictures | 2 | 0 | 0 | 0 |  |
 | NASA pictures | 6 | 0 | 0 | 0 |  |
 | Wellcome pictures | 0 | 0 | 0 | 0 |  |
 
@@ -148,3 +158,44 @@ Pages: 20 of 46. Images: 11. Pages this run: 20 in 32.5 minutes. Failures this r
 - hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Eutresis Boeotia archaeological site': cirrussearch-too-busy-error
 - hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlükule Tarsus mound': cirrussearch-too-busy-error
 - hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Colophon ancient city Ionia': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern painting': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'The Firs Rosebank Cape Town': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Zanzibar 1940s': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Israel Maisels': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Treason Trial South Africa 1956': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Old Synagogue Pretoria': cirrussearch-too-busy-error
+- isie-maisels-treason-trial-defence: search 'Bram Fischer': cirrussearch-too-busy-error
+- israeli-team-rebuilt-khuznin-village-iran-earthquake: search 'Buin Zahra': cirrussearch-too-busy-error
+- israeli-team-rebuilt-khuznin-village-iran-earthquake: search 'Moshe Dayan Minister of Agriculture 1962': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Gilbert and Eleanor Kraus': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'SS President Harding ship 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Jewish refugee children Statue of Liberty 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Westbahnhof Vienna 1938': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Collegeville Pennsylvania': cirrussearch-too-busy-error
+- israeli-team-rebuilt-khuznin-village-iran-earthquake: picture File:Aryeh Eliav (997009452189105171) (cropped).jpg: HTTP 429
+- jules-oppert-helped-decipher-cuneiform: search 'Tiglath-Pileser I prism British Museum': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Expédition scientifique en Mésopotamie Oppert': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Babylon ruins Mesopotamia 19th century': cirrussearch-too-busy-error
+- jules-oppert-helped-decipher-cuneiform: search 'Victor Place Khorsabad raft Tigris': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Julia Richman High School': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Lower East Side school children 1900s': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Educational Alliance building New York': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'Hester Street pushcarts New York 1900s': cirrussearch-too-busy-error
+- julia-richman-lower-east-side-schools: search 'New York school lunch 1900s': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'H. A. Rey': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Margret Rey': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Hans Augusto Rey Curious George': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Fall of France refugees June 1940': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Paris exodus June 1940 refugees road': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Terrass Hotel Paris Montmartre': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Mila Racine': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Annemasse Hôtel Pax prison': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Saint-Julien-en-Genevois frontière suisse': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Saint-Gervais-les-Bains Le Fayet': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Jean Deffaugt Annemasse': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'Morris Frank Buddy Seeing Eye': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'Morris Frank and Buddy statue Morristown': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'The Seeing Eye Morristown New Jersey': cirrussearch-too-busy-error
+- morris-frank-first-us-guide-dog-school: search 'guide dog German shepherd 1930s': cirrussearch-too-busy-error
+- joseph-bass-service-andre-hid-jews-southern-france: search 'Marseille January 1943 roundup Vieux-Port': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 19, run of 2026-12-28 07:53
+# Weekend batch 19, run of 2026-12-28 08:20
 
-Pages: 30 of 51. Images: 702. Pages this run: 30 in 42.2 minutes. Failures this run: 98.
+Pages: 40 of 51. Images: 915. Pages this run: 40 in 69.0 minutes. Failures this run: 142.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,27 +34,37 @@ Pages: 30 of 51. Images: 702. Pages this run: 30 in 42.2 minutes. Failures this 
 | paul-eisler-printed-circuit-foil-method | 27 | 27 | 1048 |
 | stefania-wilczynska-warsaw-jewish-orphans-treblinka | 11 | 11 | 632 |
 | avraham-ticho-jerusalem-eye-hospital | 32 | 32 | 1069 |
+| olga-taussky-todd-matrix-theory-aircraft-flutter | 16 | 16 | 650 |
+| mildred-dresselhaus-predicted-carbon-nanotube-behavior | 32 | 32 | 1232 |
+| rahel-straus-munich-doctor-for-women-and-children | 5 | 5 | 1444 |
+| hannah-stone-birth-control-clinic-one-package | 14 | 14 | 1203 |
+| alexander-grossman-swiss-protective-letters-budapest | 18 | 12 | 761 |
+| aron-grunhut-danube-rescue-1939 | 14 | 14 | 892 |
+| lily-montagu-club-jewish-working-girls | 32 | 32 | 1690 |
+| sigismund-mohr-lit-dufferin-terrace-from-montmorency-falls | 32 | 32 | 2869 |
+| bessie-abramowitz-chicago-garment-strike-1910 | 29 | 29 | 1603 |
+| bessie-moses-baltimore-birth-control-clinic | 21 | 21 | 1886 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1148 | 82 | 3665 | 0 |  |
-| Commons search | 312 | 247 | 11462 | 0 |  |
-| Wikimedia pictures | 3869 | 108 | 6363 | 3 |  |
+| Wikimedia API | 1225 | 89 | 3978 | 0 |  |
+| Commons search | 339 | 270 | 12717 | 0 |  |
+| Wikimedia pictures | 4161 | 127 | 7733 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 161 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 162 | 0 | 0 | 1 |  |
-| NASA | 161 | 0 | 0 | 0 |  |
-| Wellcome Collection | 161 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 171 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 172 | 0 | 0 | 1 |  |
+| NASA | 171 | 0 | 0 | 0 |  |
+| Wellcome Collection | 171 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 3 | 0 | 0 | 0 |  |
+| NASA pictures | 9 | 0 | 0 | 0 |  |
 | Wellcome pictures | 14 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -157,3 +167,47 @@ Pages: 30 of 51. Images: 702. Pages this run: 30 in 42.2 minutes. Failures this 
 - stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Ein Harod kibbutz 1930s children': cirrussearch-too-busy-error
 - stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Korczak Treblinka memorial stone': cirrussearch-too-busy-error
 - stefania-wilczynska-warsaw-jewish-orphans-treblinka: search 'Chłodna 33 Warsaw ghetto': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Olga Taussky-Todd': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'John Todd Olga Taussky mathematician Oberwolfach': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'National Physical Laboratory Teddington': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Gershgorin circles': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'SEAC computer National Bureau of Standards': cirrussearch-too-busy-error
+- mildred-dresselhaus-predicted-carbon-nanotube-behavior: search 'Mildred Dresselhaus Presidential Medal of Freedom': cirrussearch-too-busy-error
+- mildred-dresselhaus-predicted-carbon-nanotube-behavior: search 'Mildred Dresselhaus Obama Fermi Award': cirrussearch-too-busy-error
+- mildred-dresselhaus-predicted-carbon-nanotube-behavior: search 'graphite crystal structure': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Hannah Stone physician birth control': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Margaret Sanger clinic New York 1929': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Birth Control Clinical Research Bureau': cirrussearch-too-busy-error
+- hannah-stone-birth-control-clinic-one-package: search 'Judge Augustus Noble Hand': cirrussearch-too-busy-error
+- bessie-moses-baltimore-birth-control-clinic: search 'Bessie Louise Moses': cirrussearch-too-busy-error
+- bessie-moses-baltimore-birth-control-clinic: search 'Bessie Moses physician 1922': cirrussearch-too-busy-error
+- bessie-moses-baltimore-birth-control-clinic: search 'Johns Hopkins Hospital Broadway Baltimore 1920s': cirrussearch-too-busy-error
+- bessie-moses-baltimore-birth-control-clinic: search 'North Broadway Baltimore rowhouses': cirrussearch-too-busy-error
+- josephine-goldmark-facts-for-the-brandeis-brief: search 'Muller v. Oregon Curt Muller laundry Portland': cirrussearch-too-busy-error
+- aron-grunhut-danube-rescue-1939: search 'Aron Grünhut': cirrussearch-too-busy-error
+- aron-grunhut-danube-rescue-1939: search 'Aron Grünhut pamätná tabuľa Heydukova Bratislava': cirrussearch-too-busy-error
+- aron-grunhut-danube-rescue-1939: search 'Noemijulia ship 1939': cirrussearch-too-busy-error
+- aron-grunhut-danube-rescue-1939: search 'Danube Bratislava port 1930s': cirrussearch-too-busy-error
+- aron-grunhut-danube-rescue-1939: search 'Car Dušan steamer Danube': cirrussearch-too-busy-error
+- lily-montagu-club-jewish-working-girls: search 'Lily Montagu': cirrussearch-too-busy-error
+- lily-montagu-club-jewish-working-girls: search 'Littlehampton beach 1900s': cirrussearch-too-busy-error
+- sigismund-mohr-lit-dufferin-terrace-from-montmorency-falls: search 'rue Sainte-Ursule Québec': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Alexander Grossman Carl Lutz Budapest': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Glass House Budapest Vadász utca 29': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Üvegház Budapest Vadász utca': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Budapest 1944 Jews Vadász utca queue': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Goitein Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel-Straus-Straße Karlsruhe': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Heidelberg University old building 1900': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'AKIM Jerusalem': cirrussearch-too-busy-error
+- bessie-abramowitz-chicago-garment-strike-1910: search 'Bessie Abramowitz Hillman': cirrussearch-too-busy-error
+- bessie-abramowitz-chicago-garment-strike-1910: search '1910 Chicago garment workers strike': cirrussearch-too-busy-error
+- bessie-abramowitz-chicago-garment-strike-1910: search 'Chicago garment workers strike parade 1910': cirrussearch-too-busy-error
+- hugo-breitner-vienna-housing-tax: search 'Hugo Breitner': cirrussearch-too-busy-error
+- hugo-breitner-vienna-housing-tax: search 'Hugo-Breitner-Hof Wien': cirrussearch-too-busy-error
+- hugo-breitner-vienna-housing-tax: search 'Erbaut von der Gemeinde Wien Wohnbausteuer': cirrussearch-too-busy-error
+- henri-polak-diamond-workers-eight-hour-day: search 'De Burcht Amsterdam Berlage': cirrussearch-too-busy-error
+- henri-polak-diamond-workers-eight-hour-day: search 'Henri Polaklaan Amsterdam': cirrussearch-too-busy-error
+- henri-polak-diamond-workers-eight-hour-day: search 'diamond workers Amsterdam 1900': cirrussearch-too-busy-error
+- annie-nathan-meyer-barnard-college: search 'Annie Nathan Meyer': cirrussearch-too-busy-error
+- annie-nathan-meyer-barnard-college: search 'Milbank Hall Barnard College': cirrussearch-too-busy-error

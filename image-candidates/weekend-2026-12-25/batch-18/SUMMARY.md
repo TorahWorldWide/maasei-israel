@@ -1,6 +1,6 @@
-# Weekend batch 18, run of 2026-12-28 06:52
+# Weekend batch 18, run of 2026-12-28 07:03
 
-Pages: 30 of 51. Images: 728. Pages this run: 30 in 53.3 minutes. Failures this run: 89.
+Pages: 40 of 51. Images: 924. Pages this run: 40 in 64.1 minutes. Failures this run: 129.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,21 +34,31 @@ Pages: 30 of 51. Images: 728. Pages this run: 30 in 53.3 minutes. Failures this 
 | ignatz-steinhart-bequest-san-francisco-aquarium | 32 | 32 | 184 |
 | morris-frank-first-us-guide-dog-school | 16 | 16 | 1093 |
 | moritz-hochschild-jewish-refugees-bolivia | 32 | 32 | 1188 |
+| anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open | 14 | 14 | 810 |
+| gilbert-eleanor-kraus-50-children-vienna | 7 | 7 | 1205 |
+| paul-preuss-climbing-without-artificial-aids | 32 | 32 | 1227 |
+| gisi-fleischmann-working-group-slovakia | 19 | 19 | 556 |
+| rosalie-meyer-stern-gave-san-francisco-stern-grove | 28 | 28 | 561 |
+| vladka-meed-hid-jewish-children-warsaw | 30 | 30 | 381 |
+| beate-berger-took-jewish-children-to-haifa | 9 | 9 | 439 |
+| eliezer-levi-montefiore-art-gallery-of-new-south-wales | 14 | 14 | 529 |
+| irma-stern-modern-painting-south-africa | 17 | 17 | 532 |
+| fred-saraga-aid-delegation-transnistria | 26 | 26 | 632 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 855 | 67 | 3040 | 0 |  |
-| Commons search | 232 | 183 | 8253 | 0 |  |
-| Wikimedia pictures | 2789 | 104 | 6323 | 3 |  |
+| Wikimedia API | 902 | 69 | 3127 | 0 |  |
+| Commons search | 244 | 193 | 8874 | 0 |  |
+| Wikimedia pictures | 2979 | 104 | 6323 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 110 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 111 | 0 | 0 | 1 |  |
-| NASA | 110 | 0 | 0 | 0 |  |
-| Wellcome Collection | 110 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 120 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 121 | 0 | 0 | 1 |  |
+| NASA | 120 | 0 | 0 | 0 |  |
+| Wellcome Collection | 120 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -148,3 +158,43 @@ Pages: 30 of 51. Images: 728. Pages this run: 30 in 53.3 minutes. Failures this 
 - anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Bersohn and Bauman Children's Hospital Warsaw': cirrussearch-too-busy-error
 - anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Szpital Bersohnów i Baumanów Warszawa': cirrussearch-too-busy-error
 - anna-braude-heller-kept-warsaw-ghetto-childrens-hospital-open: search 'Śliska 51 Warszawa szpital tablica': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Gilbert and Eleanor Kraus': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'SS President Harding ship 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Jewish refugee children Statue of Liberty 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Westbahnhof Vienna 1938': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Collegeville Pennsylvania': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Gisi Fleischmann': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Gisi Fleischmann plaque Bratislava': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Michael Dov Weissmandl': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Dieter Wisliceny': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Bratislava Jewish quarter synagogue 1940': cirrussearch-too-busy-error
+- gisi-fleischmann-working-group-slovakia: search 'Bratislava Židovská ulica': cirrussearch-too-busy-error
+- rosalie-meyer-stern-gave-san-francisco-stern-grove: search 'Sigmund Stern Grove San Francisco': cirrussearch-too-busy-error
+- rosalie-meyer-stern-gave-san-francisco-stern-grove: search 'Trocadero Clubhouse Stern Grove': cirrussearch-too-busy-error
+- rosalie-meyer-stern-gave-san-francisco-stern-grove: search 'Rosalie Meyer Stern': cirrussearch-too-busy-error
+- rosalie-meyer-stern-gave-san-francisco-stern-grove: search 'Pine Lake Park San Francisco': cirrussearch-too-busy-error
+- rosalie-meyer-stern-gave-san-francisco-stern-grove: search 'Stern Grove amphitheater concert': cirrussearch-too-busy-error
+- vladka-meed-hid-jewish-children-warsaw: search 'Vladka Meed': cirrussearch-too-busy-error
+- vladka-meed-hid-jewish-children-warsaw: search 'Feigele Peltel Miedzyrzecka': cirrussearch-too-busy-error
+- vladka-meed-hid-jewish-children-warsaw: search 'Theatre Square Warsaw occupation 1943': cirrussearch-too-busy-error
+- vladka-meed-hid-jewish-children-warsaw: search 'Ghetto Fighters House Lohamei HaGetaot': cirrussearch-too-busy-error
+- beate-berger-took-jewish-children-to-haifa: search 'Beate Berger': cirrussearch-too-busy-error
+- beate-berger-took-jewish-children-to-haifa: search 'Ahawah Kinderheim Berlin': cirrussearch-too-busy-error
+- beate-berger-took-jewish-children-to-haifa: search 'Auguststraße 14-16 Berlin Jüdisches Krankenhaus': cirrussearch-too-busy-error
+- beate-berger-took-jewish-children-to-haifa: search 'Ahava Kiryat Bialik': cirrussearch-too-busy-error
+- beate-berger-took-jewish-children-to-haifa: search 'Heinrich Stahl Jüdische Gemeinde Berlin': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eliezer Levi Montefiore': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eliezer Montefiore etching': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Art Gallery of New South Wales 1880s building Domain Sydney': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Fine Arts Annexe Botanic Gardens Sydney Garden Palace': cirrussearch-too-busy-error
+- eliezer-levi-montefiore-art-gallery-of-new-south-wales: search 'Eccleston Du Faur': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern painting': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'The Firs Rosebank Cape Town': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Zanzibar 1940s': cirrussearch-too-busy-error
+- fred-saraga-aid-delegation-transnistria: search 'Wilhelm Filderman': cirrussearch-too-busy-error
+- fred-saraga-aid-delegation-transnistria: search 'Iași Great Synagogue': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'Rick Hodes': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'Oheneba Boachie-Adjei': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'FOCOS Orthopaedic Hospital Ghana': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'kyphoscoliosis spine X-ray': cirrussearch-too-busy-error

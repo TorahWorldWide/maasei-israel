@@ -1,6 +1,6 @@
-# Weekend batch 20, run of 2026-12-28 09:25
+# Weekend batch 20, run of 2026-12-28 09:41
 
-Pages: 20 of 51. Images: 631. Pages this run: 20 in 56.1 minutes. Failures this run: 38.
+Pages: 30 of 51. Images: 900. Pages this run: 30 in 71.6 minutes. Failures this run: 61.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,21 +24,31 @@ Pages: 20 of 51. Images: 631. Pages this run: 20 in 56.1 minutes. Failures this 
 | rosika-schwimmer-hungarian-womens-vote | 32 | 32 | 2395 |
 | claribel-etta-cone-matisse-collection-baltimore | 21 | 20 | 1447 |
 | simone-veil-first-woman-president-european-parliament | 32 | 32 | 1618 |
+| charlotte-epstein-womens-swimming-olympics-1920 | 26 | 26 | 1475 |
+| eugene-wigner-symmetry-atomic-nucleus | 32 | 32 | 1527 |
+| eduard-suess-first-vienna-mountain-spring-pipeline | 32 | 32 | 1491 |
+| daniel-libeskind-designs-jewish-museum-berlin | 32 | 32 | 1497 |
+| marcel-janco-ein-hod-artists-village | 32 | 32 | 910 |
+| daniel-barenboim-edward-said-west-eastern-divan-orchestra | 32 | 32 | 897 |
+| fred-lebow-five-borough-new-york-marathon | 22 | 22 | 836 |
+| emil-rathenau-founds-german-edison-aeg | 31 | 31 | 2141 |
+| michael-evenari-negev-ancient-runoff-farms | 4 | 4 | 719 |
+| israel-antiquities-authority-rescues-lod-mosaic | 26 | 26 | 863 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1551 | 115 | 5188 | 0 |  |
-| Commons search | 402 | 320 | 15229 | 0 |  |
-| Wikimedia pictures | 5248 | 154 | 9773 | 3 |  |
+| Wikimedia API | 1633 | 121 | 5457 | 0 |  |
+| Commons search | 430 | 341 | 15969 | 0 |  |
+| Wikimedia pictures | 5602 | 160 | 10423 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 202 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 203 | 0 | 0 | 1 |  |
-| NASA | 202 | 0 | 0 | 0 |  |
-| Wellcome Collection | 202 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 212 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 213 | 0 | 0 | 1 |  |
+| NASA | 212 | 0 | 0 | 0 |  |
+| Wellcome Collection | 212 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -87,3 +97,26 @@ Pages: 20 of 51. Images: 631. Pages this run: 20 in 56.1 minutes. Failures this 
 - claribel-etta-cone-matisse-collection-baltimore: search 'Claribel Cone Etta Cone Gertrude Stein Fiesole 1903': cirrussearch-too-busy-error
 - claribel-etta-cone-matisse-collection-baltimore: search 'Cone Collection Baltimore Museum of Art': cirrussearch-too-busy-error
 - claribel-etta-cone-matisse-collection-baltimore: search 'Blue Nude Matisse 1907': cirrussearch-too-busy-error
+- joseph-papp-free-shakespeare-central-park: search 'Public Theater Astor Library Lafayette Street': cirrussearch-too-busy-error
+- joseph-papp-free-shakespeare-central-park: search 'Belvedere Castle Turtle Pond Central Park': cirrussearch-too-busy-error
+- judah-magnes-helped-found-hebrew-university: search 'Hebrew University opening 1925 Balfour': cirrussearch-too-busy-error
+- judah-magnes-helped-found-hebrew-university: search 'Hebrew University Mount Scopus 1920s': cirrussearch-too-busy-error
+- judah-magnes-helped-found-hebrew-university: search 'Hebrew University foundation stone 1918 Weizmann': cirrussearch-too-busy-error
+- judah-magnes-helped-found-hebrew-university: search 'Temple Emanu-El New York': cirrussearch-too-busy-error
+- maagan-michael-ship-raised-and-reassembled: search 'Hecht Museum Haifa ancient ship': cirrussearch-too-busy-error
+- maagan-michael-ship-raised-and-reassembled: search 'Ma'agan Mikhael II replica': cirrussearch-too-busy-error
+- maagan-michael-ship-raised-and-reassembled: search 'Kibbutz Ma'agan Michael beach': cirrussearch-too-busy-error
+- hipolit-wawelberg-warsaw-technical-school-workers-homes: search 'Osiedle Wawelberga Górczewska': cirrussearch-too-busy-error
+- hipolit-wawelberg-warsaw-technical-school-workers-homes: search 'Szkoła Wawelberga i Rotwanda Mokotowska': cirrussearch-too-busy-error
+- israel-antiquities-authority-rescues-lod-mosaic: search 'Lod mosaic Roman ship': cirrussearch-too-busy-error
+- israel-antiquities-authority-rescues-lod-mosaic: search 'Shelby White and Leon Levy Lod Mosaic Archaeological Center': cirrussearch-too-busy-error
+- israel-antiquities-authority-rescues-lod-mosaic: search 'Lod mosaic Metropolitan Museum': cirrussearch-too-busy-error
+- israel-antiquities-authority-rescues-lod-mosaic: search 'Lod mosaic Altes Museum Berlin': cirrussearch-too-busy-error
+- israel-antiquities-authority-rescues-lod-mosaic: search 'Lod mosaic elephant giraffe': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Michael Evenari': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Avdat ancient farm Evenari': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Avdat Nabataean farm Negev': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Shivta Negev ancient agriculture terraces': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Negev runoff agriculture wadi terraces': cirrussearch-too-busy-error
+- michael-evenari-negev-ancient-runoff-farms: search 'Wadi Mashash farm': cirrussearch-too-busy-error
+- emil-rathenau-founds-german-edison-aeg: picture File:Emil-Rathenau-um1880.jpg: HTTP 429

@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 17:42
+# Weekend batch 24, run of 2026-12-28 17:53
 
-Pages: 10 of 77. Images: 158. Pages this run: 10 in 25.6 minutes. Failures this run: 56.
+Pages: 20 of 77. Images: 269. Pages this run: 20 in 36.5 minutes. Failures this run: 90.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,27 +14,37 @@ Pages: 10 of 77. Images: 158. Pages this run: 10 in 25.6 minutes. Failures this 
 | hannah-stone-birth-control-clinic-one-package | 32 | 32 | 1193 |
 | julia-richman-lower-east-side-schools | 1 | 1 | 1272 |
 | yeshayahu-drucker-returned-hidden-jewish-children | 32 | 32 | 1301 |
+| solomon-schonfeld-rescued-children-to-britain | 0 | 0 | 587 |
+| electreon-wireless-charging-road-tel-aviv | 2 | 2 | 477 |
+| joseph-smouha-alexandria-marsh-smouha-city | 24 | 24 | 484 |
+| hetty-goldman-excavated-halae-eutresis-and-tarsus | 15 | 15 | 452 |
+| gilbert-eleanor-kraus-50-children-vienna | 0 | 0 | 446 |
+| mila-racine-led-jewish-children-to-swiss-border | 32 | 32 | 87 |
+| icecure-prosense-breast-cancer-cryoablation | 0 | 0 | 487 |
+| hisense-babysense-infant-breathing-monitor | 0 | 0 | 480 |
+| olga-taussky-todd-matrix-theory-aircraft-flutter | 0 | 0 | 379 |
+| alexander-grossman-swiss-protective-letters-budapest | 38 | 32 | 1505 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 174 | 14 | 664 | 0 |  |
-| Commons search | 21 | 20 | 1221 | 0 |  |
-| Wikimedia pictures | 158 | 0 | 0 | 0 |  |
+| Wikimedia API | 263 | 22 | 1028 | 0 |  |
+| Commons search | 40 | 35 | 1831 | 0 |  |
+| Wikimedia pictures | 263 | 0 | 0 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 19 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 19 | 0 | 0 | 0 |  |
-| NASA | 19 | 0 | 0 | 0 |  |
-| Wellcome Collection | 19 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 29 | 0 | 0 | 0 |  |
+| NASA | 29 | 0 | 0 | 0 |  |
+| Wellcome Collection | 29 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
 | Cleveland pictures | 0 | 0 | 0 | 0 |  |
-| NASA pictures | 0 | 0 | 0 | 0 |  |
+| NASA pictures | 6 | 0 | 0 | 0 |  |
 | Wellcome pictures | 0 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -95,3 +105,37 @@ Pages: 10 of 77. Images: 158. Pages this run: 10 in 25.6 minutes. Failures this 
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'David Kahane rabbi Polish Army': cirrussearch-too-busy-error
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'Jordanów town': cirrussearch-too-busy-error
 - yeshayahu-drucker-returned-hidden-jewish-children: search 'Isaac Herzog rabbi 1946 children': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Solomon Schonfeld': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Kindertransport children arriving Harwich 1938': cirrussearch-too-busy-error
+- solomon-schonfeld-rescued-children-to-britain: search 'Kindertransport memorial Liverpool Street Station': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'Electreon Tel Aviv bus': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'electric road': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Joseph Smouha': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha City Alexandria': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Alexandria': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Sporting Club': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Alexandria Egypt aerial 1930s': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Alexandria map 1920s Lake Hadra': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman archaeologist': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman Tarsus excavation': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Halae Theologos Atalanti ancient city': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Eutresis Boeotia archaeological site': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlükule Tarsus mound': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Colophon ancient city Ionia': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Gilbert and Eleanor Kraus': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'SS President Harding ship 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Jewish refugee children Statue of Liberty 1939': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Westbahnhof Vienna 1938': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Collegeville Pennsylvania': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'Babysense': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'baby breathing monitor': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'apnea monitor': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'infant movement monitor': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Olga Taussky-Todd': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'John Todd Olga Taussky mathematician Oberwolfach': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'National Physical Laboratory Teddington': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Gershgorin circles': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'SEAC computer National Bureau of Standards': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Glass House Budapest Vadász utca 29': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Üvegház Budapest Vadász utca': cirrussearch-too-busy-error
+- alexander-grossman-swiss-protective-letters-budapest: search 'Budapest 1944 Jews Vadász utca queue': cirrussearch-too-busy-error

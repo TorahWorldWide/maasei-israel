@@ -209,8 +209,7 @@
     ]
    ],
    "media": [
-    "m4",
-    "m12"
+    "m3"
    ]
   },
   {
@@ -275,9 +274,10 @@
     ]
    ],
    "media": [
+    "m3",
     "m4",
-    "m7",
-    "m19"
+    "m17",
+    "m18"
    ]
   },
   {
@@ -361,10 +361,12 @@
     ]
    ],
    "media": [
-    "m3",
-    "m11",
-    "m13",
-    "m14"
+    "m7",
+    "m9",
+    "m12",
+    "m15",
+    "m20",
+    "m21"
    ]
   },
   {
@@ -436,9 +438,9 @@
    ],
    "media": [
     "m2",
-    "m8",
-    "m9",
-    "m15"
+    "m10",
+    "m11",
+    "m14"
    ]
   },
   {
@@ -522,7 +524,7 @@
    ],
    "media": [
     "m1",
-    "m6"
+    "m8"
    ]
   },
   {
@@ -613,7 +615,8 @@
    ],
    "media": [
     "m5",
-    "m10"
+    "m6",
+    "m13"
    ]
   },
   {
@@ -662,7 +665,7 @@
     ]
    ],
    "media": [
-    "m6"
+    "m8"
    ]
   },
   {
@@ -732,9 +735,8 @@
    ],
    "media": [
     "m16",
-    "m17",
-    "m18",
-    "m20"
+    "m19",
+    "m22"
    ]
   }
  ],
@@ -1782,25 +1784,6 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2001.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_01.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "TaBaZzz",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2019-02-22",
-   "width": 1828,
-   "height": 1836,
-   "caption": "דגם בגודל מלא של החללית בראשית בכיכר הבימה בתל אביב, פברואר 2019"
-  },
-  {
-   "id": "m4",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Unveiling%20the%20spacecraft%20in%20SpaceIL%27s%20launch%20announcement%20ceremony%2C%20at%20President%20Rivlin%27s%20residence.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Unveiling_the_spacecraft_in_SpaceIL%27s_launch_announcement_ceremony,_at_President_Rivlin%27s_residence.jpg",
    "source_name": "Wikimedia Commons",
@@ -1817,6 +1800,25 @@
    "width": 2360,
    "height": 1575,
    "caption": "יריב בש, יהונתן ויינטראוב וכפיר דמרי עם הנשיא ריבלין ליד דגם החללית, 2015"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A0%D7%A9%D7%99%D7%90%20%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1%20%D7%A7%D7%90%D7%94%D7%9F%20%D7%A2%D7%9D%20%D7%93%D7%92%D7%9D%20%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A0%D7%A9%D7%99%D7%90_%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1_%D7%A7%D7%90%D7%94%D7%9F_%D7%A2%D7%9D_%D7%93%D7%92%D7%9D_%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oshratsl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-28",
+   "width": 3000,
+   "height": 2002,
+   "caption": "הנשיא ריבלין ומוריס קאהן עם דגם החללית בהכרזת חוזה השיגור, אוקטובר 2015"
   },
   {
    "id": "m5",
@@ -1839,6 +1841,43 @@
   {
    "id": "m6",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20Crash%20Site%20Spotted%20LRO%2002.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_Crash_Site_Spotted_LRO_02.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/GSFC/Arizona State University",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2016",
+   "width": 1100,
+   "height": 1100,
+   "caption": "אתר ההתרסקות של בראשית על הירח, לפני ואחרי: דצמבר 2016 ואפריל 2019"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TaBaZzz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-22",
+   "width": 1828,
+   "height": 1836,
+   "caption": "דגם בגודל מלא של החללית בראשית בכיכר הבימה בתל אביב, פברואר 2019"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20-%20last%20telemetry%20data.png?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_-_last_telemetry_data.png",
    "source_name": "Wikimedia Commons",
@@ -1856,120 +1895,7 @@
    "caption": "נתוני הטלמטריה האחרונים ששידרה הנחתת בראשית, 11 באפריל 2019"
   },
   {
-   "id": "m7",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A0%D7%A9%D7%99%D7%90%20%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1%20%D7%A7%D7%90%D7%94%D7%9F%20%D7%A2%D7%9D%20%D7%93%D7%92%D7%9D%20%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A0%D7%A9%D7%99%D7%90_%D7%95%D7%9E%D7%95%D7%A8%D7%99%D7%A1_%D7%A7%D7%90%D7%94%D7%9F_%D7%A2%D7%9D_%D7%93%D7%92%D7%9D_%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Oshratsl",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s3"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2017-09-28",
-   "width": 3000,
-   "height": 2002,
-   "caption": "הנשיא ריבלין ומוריס קאהן עם דגם החללית בהכרזת חוזה השיגור, אוקטובר 2015"
-  },
-  {
-   "id": "m8",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20orbit.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_orbit.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "Eliran t",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s5"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2019-04-09",
-   "width": 625,
-   "height": 439,
-   "caption": "תרשים של מסלול החללית בראשית סביב הירח"
-  },
-  {
    "id": "m9",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20orbit%20around%20earth.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_orbit_around_earth.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "Eliran t",
-   "licence": "CC0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s5"
-   ],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2019-04-09",
-   "width": 1029,
-   "height": 365,
-   "caption": "תרשים של מסלול החללית בראשית סביב כדור הארץ"
-  },
-  {
-   "id": "m10",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20Crash%20Site%20Spotted%20LRO%2003.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_Crash_Site_Spotted_LRO_03.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "NASA/GSFC/Arizona State University",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s8"
-   ],
-   "date": "2019",
-   "width": 1100,
-   "height": 550,
-   "caption": "אתר ההתרסקות של בראשית, ומימין עיבוד שמדגיש את השינוי בבהירות הקרקע"
-  },
-  {
-   "id": "m11",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spacecraft%2003.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Spacecraft_03.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Oshratsl",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2017-09-06",
-   "width": 5906,
-   "height": 3686,
-   "caption": "הדמיה של דגם החללית על הירח, 2017"
-  },
-  {
-   "id": "m12",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151014%20SPACEIL%20MODEL.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:20151014_SPACEIL_MODEL.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "אמא של גולן",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s2"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2015-10-14",
-   "width": 2016,
-   "height": 1343,
-   "caption": "דגם החללית של ספייס איי אל שהוצג בכנס האסטרונאוטיקה בירושלים, אוקטובר 2015"
-  },
-  {
-   "id": "m13",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2003.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_03.jpg",
@@ -1988,26 +1914,7 @@
    "caption": "מבט מהצד על דגם בגודל מלא של בראשית בכיכר הבימה בתל אביב, 2019"
   },
   {
-   "id": "m14",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BeresheetRender.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:BeresheetRender.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "Oshratsl",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2020-05-04",
-   "width": 1750,
-   "height": 1050,
-   "caption": "הדמיה של תכנון מוקדם של החללית בראשית"
-  },
-  {
-   "id": "m15",
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2005.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_05.jpg",
@@ -2026,7 +1933,158 @@
    "caption": "שלט הסבר ודגם בגודל מלא של בראשית בכיכר הבימה, פברואר 2019"
   },
   {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20orbit.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_orbit.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eliran t",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-04-09",
+   "width": 625,
+   "height": 439,
+   "caption": "תרשים של מסלול החללית בראשית סביב הירח"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spacecraft%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Spacecraft_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oshratsl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-06",
+   "width": 5906,
+   "height": 3686,
+   "caption": "הדמיה של דגם החללית על הירח, 2017"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20Crash%20Site%20Spotted%20LRO%2003.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_Crash_Site_Spotted_LRO_03.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA/GSFC/Arizona State University",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2019",
+   "width": 1100,
+   "height": 550,
+   "caption": "אתר ההתרסקות של בראשית, ומימין עיבוד שמדגיש את השינוי בבהירות הקרקע"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20orbit%20around%20earth.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_orbit_around_earth.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eliran t",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2019-04-09",
+   "width": 1029,
+   "height": 365,
+   "caption": "תרשים של מסלול החללית בראשית סביב כדור הארץ"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BeresheetRender.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BeresheetRender.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oshratsl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-04",
+   "width": 1750,
+   "height": 1050,
+   "caption": "הדמיה של תכנון מוקדם של החללית בראשית"
+  },
+  {
    "id": "m16",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhO-2019%2007-14%20medal%20Gold%20back%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IPhO-2019_07-14_medal_Gold_back_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ipho19",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-07-14",
+   "width": 1130,
+   "height": 1130,
+   "caption": "מדליית זהב של אולימפיאדת הפיזיקה בתל אביב, 2019, ועליה מסלול בראשית"
+  },
+  {
+   "id": "m17",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%93%D7%92%D7%9D%20%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%92%D7%9D_%D7%94%D7%97%D7%9C%D7%9C%D7%99%D7%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oshratsl",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-28",
+   "width": 1841,
+   "height": 1204,
+   "caption": "דגם החללית מקרוב בטקס הכרזת חוזה השיגור בבית הנשיא, אוקטובר 2015"
+  },
+  {
+   "id": "m18",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%93%D7%92%D7%9D%20%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%92%D7%9D_%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nizzan Cohen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2023-11-12",
+   "width": 4624,
+   "height": 2080,
+   "caption": "דגם של בראשית במשרדי ארגון העובדים של התעשייה האווירית, 2023"
+  },
+  {
+   "id": "m19",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosting%20the%20launch%20event%20of%20the%20%C2%ABBeresheet%202%C2%BB%20project%2C%20December%202020%20%28GPOHA1%205819%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_launch_event_of_the_%C2%ABBeresheet_2%C2%BB_project,_December_2020_(GPOHA1_5819).jpg",
@@ -2045,67 +2103,48 @@
    "caption": "הנשיא ריבלין ומשתתפים באירוע ההשקה של בראשית 2, 9 בדצמבר 2020"
   },
   {
-   "id": "m17",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosting%20the%20launch%20event%20of%20the%20%C2%ABBeresheet%202%C2%BB%20project%2C%20December%202020%20%28GPOZAC%200736%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_launch_event_of_the_%C2%ABBeresheet_2%C2%BB_project,_December_2020_(GPOZAC_0736).jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Haim Zach",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s10"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2020",
-   "width": 3000,
-   "height": 1933,
-   "caption": "הנשיא ריבלין כותב באירוע ההשקה של בראשית 2, דצמבר 2020"
-  },
-  {
-   "id": "m18",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reuven%20Rivlin%20hosting%20the%20launch%20event%20of%20the%20%C2%ABBeresheet%202%C2%BB%20project%2C%20December%202020%20%28GPOHA1%205768%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_launch_event_of_the_%C2%ABBeresheet_2%C2%BB_project,_December_2020_(GPOHA1_5768).jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Haim Zach",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s10"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2020",
-   "width": 3000,
-   "height": 1953,
-   "caption": "הנשיא ריבלין נואם באירוע ההשקה של בראשית 2, דצמבר 2020"
-  },
-  {
-   "id": "m19",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%93%D7%92%D7%9D%20%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA%2001.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%92%D7%9D_%D7%91%D7%A8%D7%90%D7%A9%D7%99%D7%AA_01.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Nizzan Cohen",
-   "licence": "CC BY 4.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s3"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2023-11-12",
-   "width": 4624,
-   "height": 2080,
-   "caption": "דגם של בראשית במשרדי ארגון העובדים של התעשייה האווירית, 2023"
-  },
-  {
    "id": "m20",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhO-2019%2007-14%20medal%20Gold%20back%20%28cropped%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:IPhO-2019_07-14_medal_Gold_back_(cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2002.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_02.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TaBaZzz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-22",
+   "width": 1703,
+   "height": 1913,
+   "caption": "דגם בגודל מלא של בראשית בכיכר הבימה, מזווית נוספת, 22 בפברואר 2019"
+  },
+  {
+   "id": "m21",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beresheet%20model%20on%20Habima%20Square%2020190222%2004.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beresheet_model_on_Habima_Square_20190222_04.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "TaBaZzz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-22",
+   "width": 1715,
+   "height": 1847,
+   "caption": "מבט אלכסוני על דגם בגודל מלא של בראשית בכיכר הבימה בתל אביב, פברואר 2019"
+  },
+  {
+   "id": "m22",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhO-2019%2007-14%20medal%20Silver%20back.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IPhO-2019_07-14_medal_Silver_back.jpg",
    "source_name": "Wikimedia Commons",
    "credit": "Ipho19",
    "licence": "CC BY-SA 4.0",
@@ -2116,9 +2155,9 @@
    ],
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2019-07-14",
-   "width": 1130,
-   "height": 1130,
-   "caption": "מדליית זהב של אולימפיאדת הפיזיקה בתל אביב, 2019, ועליה מסלול בראשית"
+   "width": 1560,
+   "height": 1560,
+   "caption": "מדליית כסף של אולימפיאדת הפיזיקה בתל אביב, 2019, ועליה מסלול בראשית"
   }
  ],
  "check": {

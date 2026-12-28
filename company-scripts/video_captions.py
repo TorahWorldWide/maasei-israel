@@ -16,19 +16,24 @@ They leave this computer only when captions/private.json names a private reposit
       works through company-scripts/captions/QUEUE-2.txt, commits video-captions/ only and pushes it to its
       own branch every 20 pages, then looks for new lists every 10 minutes until the time given.
 A line "run-NAME 10" reads run-NAME.json: 8 results per search, 10 videos read in full. A line "wide-NAME 15" reads the
-same list: 60 results per search, a list of up to 40 videos about the deed by views, the best 15 read in full.
+same list: 60 results per search, a list of up to 100 videos about the deed by views, the best 15 read in full.
+A line "trial-NAME 100" does the same with its own list trial-NAME.json, reads the whole list and notes how long each step took.
+A line "score-NAME" gives the transcripts of trial-NAME to the claude program of this computer (no tools, text only)
+with captions/SCORING.md. Only points, short reasons and timings are pushed, never the transcripts.
 A line "counts-NAME" adds the counts to pages that were finished before they were saved.
 After a restart, finished pages are skipped and a page that was cut off in the middle is done again.
 Input: {slug: {"queries": [..], "ids": [..], "terms": [..]}}   Output: DIR/<slug>.json, DIR/SUMMARY.md
 """
 import argparse, glob, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
 
+import score_videos
+
 BASE = ["--ignore-config", "--no-warnings", "--no-progress", "--no-playlist", "--no-cache-dir",
         "--sleep-requests", "2", "--retries", "2", "--socket-timeout", "30"]
 REFUSED = re.compile(r"HTTP Error 429|Too Many Requests|not a bot|Sign in to confirm", re.I)
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 COUNTS = ("view_count", "like_count", "comment_count", "channel_follower_count")
-FOUND, LISTED = 60, 40     # results asked for per search, and the most videos that a page's list shows
+FOUND, LISTED = 60, 100     # results asked for per search, and the most videos that a page's list shows
 TIME_UP = "time is up"
 
 
@@ -93,10 +98,11 @@ def wide_list(found, terms, own, off, full):
     for x in rows.values():
         x["official"] = is_official(x, off or {}) if x["matches"] or x["id"] in own else ""
     views = lambda x: -(x["views"] or 0)
-    # about the deed: the name (the first key word, or one in another alphabet), or two other key words
-    good = sorted((x for x in rows.values() if x["matches"] and (
-        x["matches"][0] == (terms or [""])[0] or len(x["matches"]) > 1
-        or any(not fold(t).isascii() for t in x["matches"]))), key=views)
+    # about the deed: the name (the first key word, or one in another alphabet); two other key words only when few hold it
+    named = lambda x: x["matches"] and (x["matches"][0] == (terms or [""])[0] or any(not fold(t).isascii() for t in x["matches"]))
+    good = sorted((x for x in rows.values() if named(x)), key=views)
+    if len(good) < full:
+        good = sorted(good + [x for x in rows.values() if not named(x) and len(x["matches"]) > 1], key=views)
     # the page's own videos, the five most viewed and the official ones keep a place; the most viewed fill the rest
     keep = [x for x in rows.values() if x["id"] in own] + good[:5]
     keep += sorted((x for x in rows.values() if x["official"]), key=views)
@@ -107,9 +113,10 @@ def wide_list(found, terms, own, off, full):
     out = out[:max(5, LISTED - len([i for i in own if i not in rows]))]
     if len(out) < full:     # few videos name the deed: the search's own best answers fill up
         out += sorted((x for x in rows.values() if x not in out), key=lambda x: x["rank"])[:full - len(out)]
-    best = sorted(out, key=lambda x: (-len(x["matches"]), x["rank"]))
-    order = list(own)[:5] + [x["id"] for x in best if x["official"]][:5]
-    order += [x["id"] for x in sorted(good, key=views)[:5]] + list(own) + [x["id"] for x in best]
+    # the points a script can count: an official body 3, one of the five most viewed 2; then the closest match
+    for x in out:
+        x["points"] = 3 * bool(x["official"]) + 2 * (x in good[:5])
+    order = list(own) + [x["id"] for x in sorted(out, key=lambda x: (-x["points"], -len(x["matches"]), x["rank"]))]
     for x in out:
         x.pop("channel_url"), x.pop("verified")
     return sorted(out, key=views), list(dict.fromkeys(order))[:full], len(rows)
@@ -214,24 +221,27 @@ def details(exe, vid):
 
 
 def look(exe, vid, terms, tmp, keep="", off=None):
+    t0 = time.time()
     info, err = details(exe, vid)
+    took = [round(time.time() - t0, 1)]
     if info is None:
-        return {"id": vid, "error": err}
+        return {"id": vid, "error": err, "took": took}
     rec = {"id": vid, "title": info.get("title"), "channel": info.get("channel"),
            "channel_url": info.get("channel_url"), "verified": info.get("channel_is_verified"),
            "seconds": info.get("duration"), "date": info.get("upload_date"),
            "language": info.get("language"), "description": (info.get("description") or "")[:600],
-           "embeddable": info.get("playable_in_embed"), "captions": "none"}
+           "embeddable": info.get("playable_in_embed"), "captions": "none", "took": took}
     rec.update({k: info.get(k) for k in COUNTS})
     lang, kind = pick_lang(info)
     if not lang:
         return rec
-    base = os.path.join(tmp, vid)
+    base, t0 = os.path.join(tmp, vid), time.time()
     with open(base + ".info.json", "w", encoding="utf-8") as f:
         json.dump(info, f)
     _, err = run(exe, ["--load-info-json", base + ".info.json", "--skip-download", "--ignore-no-formats-error",
                        "--write-subs", "--write-auto-subs", "--sub-langs", "^" + re.escape(lang) + "$",
                        "--sub-format", "vtt", "--sleep-subtitles", "3", "-o", base + ".%(ext)s"])
+    took.append(round(time.time() - t0, 1))
     got = [f for f in os.listdir(tmp) if f.startswith(vid) and f.endswith(".vtt")]
     if not got:
         rec["captions"] = "listed, not received: " + (err or "no file")
@@ -378,9 +388,10 @@ def fill_counts(exe, pause, after):
     return ""
 
 
-def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None, wide=False, until=0):
+def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None, wide=False, until=0, fresh=False):
     """One list of pages. Returns the refusal text, TIME_UP, or an empty string.
-    wide: a long list of up to LISTED videos per page, and only per_page of them read in full."""
+    wide: a long list of up to LISTED videos per page, and only per_page of them read in full.
+    fresh: a measured trial, so nothing that an earlier list read is reused."""
     pages = json.load(open(src, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     start, rows, stop = time.time(), [], ""
@@ -396,14 +407,15 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None, wide
         t0, notes, found, extra, before = time.time(), [], [], {}, {}
         try:
             for q in p.get("queries", [])[:3]:
+                t1 = time.time()
                 ids, err = search_rows(exe, q, FOUND) if wide else search(exe, q, 8)
-                notes.append({"query": q, "results": len(ids), "error": err})
+                notes.append({"query": q, "results": len(ids), "error": err, "seconds": round(time.time() - t1, 1)})
                 found.append(ids)
                 time.sleep(pause)
             ids = [i for i in p.get("ids", []) if ID.match(i)]
             if wide:
                 shown, ids, total = wide_list(found, p.get("terms", []), ids, off, per_page)
-                extra, before = {"found": total, "list": shown}, done_before(slug)
+                extra, before = {"found": total, "list": shown}, {} if fresh else done_before(slug)
             else:
                 for k in range(8):
                     ids += [r[k] for r in found if k < len(r)]
@@ -419,7 +431,7 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None, wide
         except Refused as e:
             stop = str(e)
             break
-        write_json(dest, {"slug": slug, "searches": notes, **extra, "videos": vids})
+        write_json(dest, {"slug": slug, "searches": notes, "seconds": round(time.time() - t0), "pause": pause, **extra, "videos": vids})
         if keep:
             write_sheet(keep, read_page(dest))
         rows.append((slug, len(vids), sum(1 for v in vids if v.get("caption_lines")), round(time.time() - t0)))
@@ -532,7 +544,7 @@ def queue(exe, a):
         off = json.load(open(os.path.join(LISTS, "official.json"), encoding="utf-8"))
         did = False
         for line in open(os.path.join(LISTS, "QUEUE-2.txt"), encoding="utf-8"):
-            m = re.match(r"^((?:run|wide|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
+            m = re.match(r"^((?:run|wide|trial|score|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
             if m and m[1].startswith("counts"):
                 done = os.path.join(RESULTS, m[1] + "-DONE.txt")
                 if os.path.exists(done):
@@ -547,6 +559,12 @@ def queue(exe, a):
                 old_sheets(a.keep)
                 save(m[1] + ": done")
                 break
+            if m and m[1].startswith("score"):
+                if not os.path.exists(os.path.join(RESULTS, m[1], "DONE.txt")) and score_videos.score(
+                        m[1][6:], ROOT, a.keep, save, until):
+                    did = True
+                    break
+                continue
             src = os.path.join(LISTS, re.sub("^wide-", "run-", m[1]) + ".json") if m else ""
             if not os.path.exists(src):
                 continue
@@ -560,7 +578,7 @@ def queue(exe, a):
                 run_passages(src, done, a.keep)
             else:
                 stop = run_list(exe, src, out, int(m[2] or a.per_page), a.pause, a.keep, off, save,
-                                m[1].startswith("wide-"), until)
+                                m[1].startswith(("wide-", "trial-")), until, m[1].startswith("trial-"))
                 if stop == TIME_UP:
                     save(m[1] + ": time is up")
                     return 0

@@ -1,6 +1,6 @@
-# Weekend batch 20, run of 2026-12-28 09:46
+# Weekend batch 20, run of 2026-12-28 10:07
 
-Pages: 40 of 51. Images: 1219. Pages this run: 40 in 76.7 minutes. Failures this run: 61.
+Pages: 50 of 51. Images: 1541. Pages this run: 50 in 98.1 minutes. Failures this run: 83.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,27 +44,37 @@ Pages: 40 of 51. Images: 1219. Pages this run: 40 in 76.7 minutes. Failures this
 | hipolit-wawelberg-warsaw-technical-school-workers-homes | 32 | 32 | 908 |
 | simon-flexner-meningitis-serum | 32 | 32 | 200 |
 | heritage-council-fights-for-sarona | 32 | 32 | 293 |
+| sam-wanamaker-rebuilds-shakespeares-globe | 32 | 32 | 121 |
+| israel-ilan-hosted-1968-paralympic-games | 32 | 32 | 477 |
+| heritage-council-restores-atlit-camp | 32 | 32 | 625 |
+| carl-sagan-cosmos-and-messages-to-space | 40 | 32 | 606 |
+| hank-greenberg-encouraged-jackie-robinson | 32 | 32 | 1385 |
+| david-lubin-conceived-international-institute-of-agriculture | 26 | 26 | 1513 |
+| arthur-myers-auckland-park-and-free-kindergarten | 32 | 32 | 1159 |
+| stephen-wise-naacp-cofounder-child-labor | 32 | 32 | 1573 |
+| camillo-olivetti-typewriter-factory-and-workers-fund | 32 | 32 | 1573 |
+| agnes-keleti-gymnastics-israel | 32 | 32 | 1571 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 1696 | 127 | 5759 | 0 |  |
-| Commons search | 439 | 350 | 16301 | 0 |  |
-| Wikimedia pictures | 5683 | 160 | 10423 | 3 |  |
+| Wikimedia API | 1743 | 131 | 5972 | 0 |  |
+| Commons search | 457 | 364 | 16938 | 0 |  |
+| Wikimedia pictures | 6042 | 173 | 11143 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 222 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 223 | 0 | 0 | 1 |  |
-| NASA | 222 | 0 | 0 | 0 |  |
-| Wellcome Collection | 222 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 224 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 225 | 0 | 0 | 1 |  |
+| NASA | 224 | 0 | 0 | 0 |  |
+| Wellcome Collection | 224 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 17 | 0 | 0 | 0 |  |
+| NASA pictures | 25 | 0 | 0 | 0 |  |
 | Wellcome pictures | 20 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -130,3 +140,25 @@ Pages: 40 of 51. Images: 1219. Pages this run: 40 in 76.7 minutes. Failures this
 - michael-evenari-negev-ancient-runoff-farms: search 'Negev runoff agriculture wadi terraces': cirrussearch-too-busy-error
 - michael-evenari-negev-ancient-runoff-farms: search 'Wadi Mashash farm': cirrussearch-too-busy-error
 - emil-rathenau-founds-german-edison-aeg: picture File:Emil-Rathenau-um1880.jpg: HTTP 429
+- israel-ilan-hosted-1968-paralympic-games: search '1968 Summer Paralympics': cirrussearch-too-busy-error
+- israel-ilan-hosted-1968-paralympic-games: search '1968 Paralympics Tel Aviv wheelchair': cirrussearch-too-busy-error
+- israel-ilan-hosted-1968-paralympic-games: search 'Israel Sports Center for the Disabled Ramat Gan': cirrussearch-too-busy-error
+- heritage-council-restores-atlit-camp: search 'מחנה המעפילים עתלית': cirrussearch-too-busy-error
+- heritage-council-restores-atlit-camp: search 'Galina ship Atlit': cirrussearch-too-busy-error
+- hank-greenberg-encouraged-jackie-robinson: search 'Jackie Robinson Brooklyn Dodgers 1947': cirrussearch-too-busy-error
+- hank-greenberg-encouraged-jackie-robinson: search 'Wendell Smith sportswriter': cirrussearch-too-busy-error
+- david-lubin-conceived-international-institute-of-agriculture: search 'International Institute of Agriculture Rome': cirrussearch-too-busy-error
+- david-lubin-conceived-international-institute-of-agriculture: search 'Weinstock Lubin Sacramento': cirrussearch-too-busy-error
+- david-lubin-conceived-international-institute-of-agriculture: search 'David Lubin Memorial Library FAO': cirrussearch-too-busy-error
+- arthur-myers-auckland-park-and-free-kindergarten: search 'Arthur Myers mayor Auckland': cirrussearch-too-busy-error
+- arthur-myers-auckland-park-and-free-kindergarten: search 'Myers Park Auckland': cirrussearch-too-busy-error
+- stephen-wise-naacp-cofounder-child-labor: search 'Rabbi Stephen Wise Bain News Service': cirrussearch-too-busy-error
+- stephen-wise-naacp-cofounder-child-labor: search 'Child labor cannery Lewis Hine': cirrussearch-too-busy-error
+- stephen-wise-naacp-cofounder-child-labor: search 'Temple Beth Israel Portland Oregon': cirrussearch-too-busy-error
+- camillo-olivetti-typewriter-factory-and-workers-fund: search 'Camillo Olivetti': cirrussearch-too-busy-error
+- camillo-olivetti-typewriter-factory-and-workers-fund: search 'Olivetti Ivrea red brick factory': cirrussearch-too-busy-error
+- camillo-olivetti-typewriter-factory-and-workers-fund: search 'Olivetti Ivrea officine': cirrussearch-too-busy-error
+- camillo-olivetti-typewriter-factory-and-workers-fund: search 'Domenico Burzio Olivetti': cirrussearch-too-busy-error
+- agnes-keleti-gymnastics-israel: search 'Keleti Ágnes': cirrussearch-too-busy-error
+- agnes-keleti-gymnastics-israel: search '1957 Maccabiah': cirrussearch-too-busy-error
+- agnes-keleti-gymnastics-israel: search 'Gymnastics 1956 Summer Olympics Melbourne': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 24, run of 2026-12-28 18:33
+# Weekend batch 24, run of 2026-12-28 18:46
 
-Pages: 50 of 77. Images: 699. Pages this run: 50 in 76.0 minutes. Failures this run: 178.
+Pages: 60 of 77. Images: 867. Pages this run: 60 in 89.3 minutes. Failures this run: 200.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,26 +54,36 @@ Pages: 50 of 77. Images: 699. Pages this run: 50 in 76.0 minutes. Failures this 
 | anna-essinger-moved-school-from-nazi-germany-to-england | 30 | 30 | 1744 |
 | paul-milgrom-spectrum-auctions | 18 | 18 | 845 |
 | ezra-jack-keats-the-snowy-day | 10 | 10 | 966 |
+| avraham-tamir-tal-ya-dew-trays | 32 | 32 | 416 |
+| operation-moses-secret-airlift-of-ethiopian-jews | 0 | 0 | 489 |
+| barnett-levey-opened-theatre-royal-sydney | 12 | 12 | 821 |
+| adolph-frank-potash-fertilizer-stassfurt | 33 | 32 | 69 |
+| irma-stern-modern-painting-south-africa | 32 | 32 | 565 |
+| margret-and-h-a-rey-fled-paris-with-curious-george | 16 | 15 | 782 |
+| emily-siedeberg-first-woman-medical-graduate-new-zealand | 11 | 11 | 809 |
+| mazor-robotics-spine-surgery-guidance | 0 | 0 | 419 |
+| rahel-straus-munich-doctor-for-women-and-children | 0 | 0 | 622 |
+| jules-oppert-helped-decipher-cuneiform | 32 | 32 | 143 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 504 | 41 | 1887 | 0 |  |
-| Commons search | 85 | 76 | 4153 | 0 |  |
-| Wikimedia pictures | 700 | 9 | 680 | 0 |  |
+| Wikimedia API | 614 | 50 | 2319 | 0 |  |
+| Commons search | 109 | 97 | 4964 | 0 |  |
+| Wikimedia pictures | 866 | 9 | 680 | 0 |  |
 | Openverse | 1 | 1 | 35640 | 0 | asked us to wait 35640 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
-| NASA | 59 | 0 | 0 | 0 |  |
-| Wellcome Collection | 59 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 69 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 69 | 0 | 0 | 0 |  |
+| NASA | 69 | 0 | 0 | 0 |  |
+| Wellcome Collection | 69 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
-| Cleveland pictures | 0 | 0 | 0 | 0 |  |
+| Cleveland pictures | 2 | 0 | 0 | 0 |  |
 | NASA pictures | 6 | 0 | 0 | 0 |  |
 | Wellcome pictures | 2 | 0 | 0 | 0 |  |
 
@@ -257,3 +267,25 @@ Pages: 50 of 77. Images: 699. Pages this run: 50 in 76.0 minutes. Failures this 
 - ezra-jack-keats-the-snowy-day: search 'Ezra Jack Keats statue Prospect Park Peter and Willie': cirrussearch-too-busy-error
 - ezra-jack-keats-the-snowy-day: search 'Imagination Playground Prospect Park': cirrussearch-too-busy-error
 - ezra-jack-keats-the-snowy-day: search 'The Snowy Day Keats': cirrussearch-too-busy-error
+- operation-moses-secret-airlift-of-ethiopian-jews: search 'Ethiopian immigrants absorption center 1985': cirrussearch-too-busy-error
+- operation-moses-secret-airlift-of-ethiopian-jews: search 'Memorial Ethiopian Jews Mount Herzl': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Waverley House Bondi Junction': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Conrad Knowles actor': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Zanzibar 1940s': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'H. A. Rey': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Margret Rey': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Hans Augusto Rey Curious George': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Fall of France refugees June 1940': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Paris exodus June 1940 refugees road': cirrussearch-too-busy-error
+- margret-and-h-a-rey-fled-paris-with-curious-george: search 'Terrass Hotel Paris Montmartre': cirrussearch-too-busy-error
+- emily-siedeberg-first-woman-medical-graduate-new-zealand: search 'Emily Siedeberg-McKinnon': cirrussearch-too-busy-error
+- emily-siedeberg-first-woman-medical-graduate-new-zealand: search 'Siedeberg House York Place Dunedin': cirrussearch-too-busy-error
+- mazor-robotics-spine-surgery-guidance: search 'spine surgery robot': cirrussearch-too-busy-error
+- mazor-robotics-spine-surgery-guidance: search 'Mazor Robotics': cirrussearch-too-busy-error
+- mazor-robotics-spine-surgery-guidance: search 'Renaissance robot spine': cirrussearch-too-busy-error
+- mazor-robotics-spine-surgery-guidance: search 'pedicle screw X-ray': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Goitein Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel-Straus-Straße Karlsruhe': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Heidelberg University old building 1900': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'AKIM Jerusalem': cirrussearch-too-busy-error

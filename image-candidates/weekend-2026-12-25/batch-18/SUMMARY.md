@@ -1,6 +1,6 @@
-# Weekend batch 18, run of 2026-12-28 06:31
+# Weekend batch 18, run of 2026-12-28 06:38
 
-Pages: 10 of 51. Images: 222. Pages this run: 10 in 32.3 minutes. Failures this run: 55.
+Pages: 20 of 51. Images: 460. Pages this run: 20 in 38.6 minutes. Failures this run: 58.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,21 +14,31 @@ Pages: 10 of 51. Images: 222. Pages this run: 10 in 32.3 minutes. Failures this 
 | joseph-smouha-alexandria-marsh-smouha-city | 1 | 1 | 374 |
 | rabbi-pesach-bishop-joachim-volos-jews-escape | 2 | 2 | 1365 |
 | robert-gamzon-jewish-scouts-hid-youth-in-france | 2 | 2 | 1721 |
+| gregori-warchavchik-brazil-first-modern-house | 7 | 7 | 1041 |
+| salomon-heine-hamburg-fire-loan-and-hospital | 32 | 32 | 1760 |
+| george-koltanowski-popularized-chess-blindfold-shows-daily-column | 26 | 26 | 1781 |
+| emily-siedeberg-first-woman-medical-graduate-new-zealand | 17 | 17 | 903 |
+| dorothy-theomin-left-olveston-to-dunedin | 20 | 20 | 803 |
+| heinrich-pauline-hirschsprung-gave-denmark-art-collection | 26 | 26 | 1803 |
+| hermann-goldschmidt-fourteen-asteroids | 27 | 27 | 1805 |
+| nathan-cassuto-helped-hide-jews-in-florence | 31 | 31 | 1257 |
+| yvonne-hertz-jospa-hid-jewish-children-belgium | 20 | 20 | 362 |
+| mozelle-ezra-calcutta-hospital | 32 | 32 | 397 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 744 | 59 | 2721 | 0 |  |
-| Commons search | 190 | 153 | 7140 | 0 |  |
-| Wikimedia pictures | 2327 | 96 | 6243 | 3 |  |
+| Wikimedia API | 805 | 64 | 2942 | 0 |  |
+| Commons search | 203 | 163 | 7464 | 0 |  |
+| Wikimedia pictures | 2502 | 97 | 6253 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 90 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 90 | 0 | 0 | 0 |  |
-| NASA | 90 | 0 | 0 | 0 |  |
-| Wellcome Collection | 90 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 100 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 100 | 0 | 0 | 0 |  |
+| NASA | 100 | 0 | 0 | 0 |  |
+| Wellcome Collection | 100 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -94,3 +104,6 @@ Pages: 10 of 51. Images: 222. Pages this run: 10 in 32.3 minutes. Failures this 
 - dorothy-theomin-left-olveston-to-dunedin: search 'Olveston House Dunedin interior': cirrussearch-too-busy-error
 - dorothy-theomin-left-olveston-to-dunedin: search 'Dorothy Theomin': cirrussearch-too-busy-error
 - dorothy-theomin-left-olveston-to-dunedin: search 'David Theomin': cirrussearch-too-busy-error
+- yvonne-hertz-jospa-hid-jewish-children-belgium: search 'Wezembeek-Oppem children home': cirrussearch-too-busy-error
+- mozelle-ezra-calcutta-hospital: search 'Ezra Street Kolkata': cirrussearch-too-busy-error
+- mozelle-ezra-calcutta-hospital: search 'Calcutta Medical College Hospital 19th century': cirrussearch-too-busy-error

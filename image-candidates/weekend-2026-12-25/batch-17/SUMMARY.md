@@ -1,6 +1,6 @@
-# Weekend batch 17, run of 2026-12-28 05:33
+# Weekend batch 17, run of 2026-12-28 05:59
 
-Pages: 40 of 51. Images: 1033. Pages this run: 40 in 73.3 minutes. Failures this run: 128.
+Pages: 50 of 51. Images: 1325. Pages this run: 50 in 98.9 minutes. Failures this run: 135.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,27 +44,37 @@ Pages: 40 of 51. Images: 1033. Pages this run: 40 in 73.3 minutes. Failures this
 | elly-kadoorie-baghdad-girls-school-eye-hospital | 15 | 15 | 1587 |
 | adolph-frank-potash-fertilizer-stassfurt | 7 | 6 | 880 |
 | jacques-hadamard-proves-prime-number-theorem | 32 | 32 | 2087 |
+| otto-brahm-freie-buehne-berlin | 32 | 32 | 2624 |
+| richard-neutra-designs-lovell-health-house | 23 | 23 | 3025 |
+| sammy-marks-vereeniging-peace-talks | 26 | 26 | 3336 |
+| helene-cazes-benatar-casablanca-refugees | 25 | 25 | 2328 |
+| samuel-orgelbrand-first-modern-polish-encyclopedia | 32 | 32 | 2738 |
+| joseph-jacobs-english-fairy-tales | 33 | 32 | 2493 |
+| carl-liebermann-graebe-artificial-alizarin | 32 | 32 | 2192 |
+| otto-komoly-sheltered-jewish-children-budapest | 26 | 26 | 1500 |
+| suskind-pimentel-amsterdam-creche-children-rescue | 31 | 31 | 2201 |
+| tilly-edinger-fossil-brains-paleoneurology | 32 | 32 | 3746 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 573 | 47 | 2093 | 0 |  |
-| Commons search | 131 | 106 | 4876 | 0 |  |
-| Wikimedia pictures | 1807 | 63 | 4143 | 3 |  |
+| Wikimedia API | 580 | 47 | 2093 | 0 |  |
+| Commons search | 152 | 122 | 5536 | 0 |  |
+| Wikimedia pictures | 2015 | 80 | 5493 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 69 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 69 | 0 | 0 | 0 |  |
-| NASA | 69 | 0 | 0 | 0 |  |
-| Wellcome Collection | 69 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 71 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 71 | 0 | 0 | 0 |  |
+| NASA | 71 | 0 | 0 | 0 |  |
+| Wellcome Collection | 71 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | Cleveland pictures | 2 | 0 | 0 | 0 |  |
-| NASA pictures | 1 | 0 | 0 | 0 |  |
+| NASA pictures | 2 | 0 | 0 | 0 |  |
 | Wellcome pictures | 11 | 0 | 0 | 0 |  |
 
 ## Failures
@@ -197,3 +207,10 @@ Pages: 40 of 51. Images: 1033. Pages this run: 40 in 73.3 minutes. Failures this
 - adolph-frank-potash-fertilizer-stassfurt: search 'Leopoldshall Kaliwerk': cirrussearch-too-busy-error
 - carl-liebermann-graebe-artificial-alizarin: search 'Alizarin dye powder': cirrussearch-too-busy-error
 - carl-liebermann-graebe-artificial-alizarin: search 'BASF Ludwigshafen 1881': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Hotel Ritz Budapest Dunakorzó': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Arrow Cross Budapest October 1944': cirrussearch-too-busy-error
+- georges-garel-network-hid-jewish-children: search 'Lili Garel': cirrussearch-too-busy-error
+- georges-garel-network-hid-jewish-children: search 'Alexandre Glasberg': cirrussearch-too-busy-error
+- georges-garel-network-hid-jewish-children: search 'Oeuvre de secours aux enfants children home': cirrussearch-too-busy-error
+- georges-garel-network-hid-jewish-children: search 'camp de Vénissieux plaque': cirrussearch-too-busy-error
+- suskind-pimentel-amsterdam-creche-children-rescue: picture File:Heinkel He 111 during the Battle of Britain 2.jpg: HTTP 429

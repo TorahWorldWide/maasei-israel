@@ -19,6 +19,7 @@ interface TheaterProps {
 }
 
 const HINT_KEY = "maasei-reel-hint-seen";
+const PHOTO_MS = 14000; // how long a picture stays on the screen while the show is running
 
 // Four moods — totally different feels. Mood 1 is the default (the one Tomer liked).
 const MOODS = [
@@ -82,7 +83,11 @@ function personalOrder(pool: Entry[]): Entry[] {
   const fresh = spreadByCategory(shuffled(pool.filter((e) => !seenSet.has(e.id))));
   const byId = new Map(pool.map((e) => [e.id, e] as const));
   const old = spreadByCategory(seen.map((id) => byId.get(id)!).filter(Boolean)); // oldest seen first
-  return [...fresh, ...old];
+  // the show opens on a video when there is one; pictures come after it
+  const list = [...fresh, ...old];
+  const k = list.findIndex((e) => e.media_type !== "image");
+  if (k > 0) list.unshift(...list.splice(k, 1));
+  return list;
 }
 
 // 9.12: YouTube thumbnail fallback chain. maxres (1280) is missing for some videos and YouTube then
@@ -96,14 +101,37 @@ function nextThumb(im: HTMLImageElement, id: string) {
   im.src = `https://i.ytimg.com/vi/${id}/${THUMBS[i]}.jpg`;
 }
 
+// The picture that stands in for a video: whole, never cropped, with what it shows and whose it is.
+function PhotoSlide({ entry, src, lang, backdrop }: { entry: Entry; src: string; lang: Lang; backdrop?: boolean }) {
+  const caption = entry.photo_caption ? pick(lang, entry.photo_caption, entry.photo_caption_en) : "";
+  return (
+    <figure className="photo-slide">
+      {backdrop && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={src} alt="" aria-hidden="true" className="photo-slide-bg" />
+      )}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={caption || pick(lang, entry.title, entry.title_en)} className="photo-slide-img" />
+      {(caption || entry.photo_credit) && (
+        <figcaption className="photo-slide-cap">
+          {caption && <span>{caption}</span>}
+          {entry.photo_credit && <bdi className="photo-slide-credit">{entry.photo_credit}</bdi>}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export default function Theater({ entries, stats }: TheaterProps) {
   const { lang } = useLang();
-  // Pool = anything with playable video; fall back to any media; then all.
+  // Pool = anything with playable video, and (28.12, Tomer) a deed for which no video exists at
+  // all, which shows its best picture instead; fall back to any media; then all.
   const pool = useMemo(() => {
     const vids = entries.filter(
       (e) =>
         (e.media_type === "video_embed" && ytId(e.media_url || "")) ||
-        (e.media_type === "video_upload" && e.media_url)
+        (e.media_type === "video_upload" && e.media_url) ||
+        (e.media_type === "image" && e.href && e.media_url)
     );
     if (vids.length) return vids;
     const media = entries.filter((e) => e.media_url);
@@ -203,6 +231,8 @@ export default function Theater({ entries, stats }: TheaterProps) {
   const currentYtId =
     current && current.media_type === "video_embed" ? ytId(current.media_url || "") : null;
   const isBlocked = !!(currentYtId && blocked[currentYtId]);
+  // 28.12 (Tomer): no video exists for this deed, so the screen shows its best picture, whole
+  const photo = current && current.media_type === "image" && current.media_url ? current.media_url : null;
 
   // 27.11 (Tomer): sound at 40%, never 0. Browsers only allow autoplay WITH sound after the
   // visitor touched the page, so the first video starts muted and the first tap/click/key
@@ -420,6 +450,14 @@ export default function Theater({ entries, stats }: TheaterProps) {
     return () => clearTimeout(tid);
   }, [isBlocked, featured.length, modalOpen, current?.id]);
 
+  // A picture has no end of its own: once the visitor has started the show, it gives way to the
+  // next deed after a while, unless the story sheet is open. Before that it waits for the arrows.
+  useEffect(() => {
+    if (!photo || featured.length <= 1 || modalOpen || sheetOpen) return;
+    const tid = setTimeout(() => { if (soundOkRef.current && !document.hidden) goRef.current(1); }, PHOTO_MS);
+    return () => clearTimeout(tid);
+  }, [photo, featured.length, modalOpen, sheetOpen, current?.id]);
+
   const fadeTo = useCallback((target: number) => {
     const a = audioRef.current;
     if (!a) return;
@@ -568,7 +606,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
               </button>
             </div>
             {/* the whole video, at its own shape, with its own controls */}
-            <div className="reel-screen">
+            <div className={`reel-screen${photo ? " is-photo" : ""}`}>
               {currentYtId ? (
                 <div key={current.id} className="absolute inset-0">
                   <div ref={ytMountRef} className="w-full h-full" />
@@ -594,9 +632,8 @@ export default function Theater({ entries, stats }: TheaterProps) {
                   onEnded={() => go(1)}
                   className="absolute inset-0 w-full h-full object-contain bg-black"
                 />
-              ) : current.media_url && current.media_type === "image" ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={current.media_url} alt={title} className="absolute inset-0 w-full h-full object-contain" />
+              ) : photo ? (
+                <PhotoSlide key={current.id} entry={current} src={photo} lang={lang} />
               ) : null}
 
               {isBlocked && (
@@ -608,7 +645,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
                 </div>
               )}
 
-              {needsTap && (
+              {needsTap && !photo && (
                 <>
                   {currentYtId && (
                     // eslint-disable-next-line @next/next/no-img-element
@@ -782,7 +819,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
         <div className="stage-screen relative mx-auto">
           {/* the screen + arrows (arrows centered on the screen itself) */}
           <div className="relative" ref={screenBoxRef}>
-            {needsTap && (
+            {needsTap && !photo && (
               <>
                 {/* 9.12 (Tomer): before the tap only the video's own picture shows, not YouTube's
                     title bar and buttons. Its thumbnail covers the player; a tap on it starts the
@@ -886,9 +923,8 @@ export default function Theater({ entries, stats }: TheaterProps) {
                   onEnded={() => go(1)}
                   className="absolute inset-0 w-full h-full object-contain bg-black"
                 />
-              ) : current.media_url && current.media_type === "image" ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={current.media_url} alt={pick(lang, current.title, current.title_en)} className="absolute inset-0 w-full h-full object-cover" />
+              ) : photo ? (
+                <PhotoSlide key={current.id} entry={current} src={photo} lang={lang} backdrop />
               ) : (
                 <div className="absolute inset-0 flex items-center justify-center" style={{ background: "#e0d7c4" }}>
                   <svg viewBox="0 0 100 100" className="w-32 h-32" style={{ opacity: 0.25 }} aria-hidden="true">

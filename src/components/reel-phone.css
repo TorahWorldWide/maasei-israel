@@ -45,6 +45,9 @@
 
 .reel-screen { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; pointer-events: auto;
   box-shadow: 0 24px 48px -24px rgba(0,0,0,.8); }
+/* 28.12: a deed with no video shows its best picture, whole; it gets a taller screen, because
+   most portraits stand upright, and the blurred copy behind shows through instead of black bars */
+.reel-screen.is-photo { aspect-ratio: auto; height: min(52svh, 118vw); background: transparent; box-shadow: none; }
 .reel-screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
 
 .reel-info { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px 20px 0; }

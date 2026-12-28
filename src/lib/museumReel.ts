@@ -26,6 +26,7 @@ type MuseumDoc = {
   year?: string;
   title?: string;
   trailer?: { text: string }[];
+  media?: { url?: string; caption?: string; credit?: string; licence?: string }[];
 };
 
 const DIR = path.join(process.cwd(), "data", "museum");
@@ -58,6 +59,9 @@ export async function getMuseumReel(): Promise<{ entries: Entry[]; cards: ReelCa
     const yearNum = parseInt(he.year ?? "", 10);
     // 27.11: the English file keeps the Hebrew name in "deed"; its English name is "title"
     const enName = [en?.title, en?.deed].find((x) => x && !/[֐-׿]/.test(x));
+    // the picture says what it shows and whose it is, on the screen too
+    const shot = photo ? he.media?.find((m) => m.url === photo) : undefined;
+    const shotEn = photo ? en?.media?.find((m) => m.url === photo) : undefined;
     entries.push({
       id: `museum-${slug}`,
       href: `/museum/${slug}`,
@@ -71,6 +75,9 @@ export async function getMuseumReel(): Promise<{ entries: Entry[]; cards: ReelCa
       media_url: photo ?? video,
       source_url: "",
       source_label: "",
+      photo_caption: shot?.caption,
+      photo_caption_en: shotEn?.caption,
+      photo_credit: shot ? [shot.credit, shot.licence].filter(Boolean).join(" · ") : undefined,
     } as Entry);
     cards.push({
       slug,

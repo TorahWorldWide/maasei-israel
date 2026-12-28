@@ -111,6 +111,10 @@ export interface Entry {
   museum?: import("@/lib/museum").MuseumPageData | null;
   // 26.11: a reel item from a written museum deed links to its museum page
   href?: string;
+  // 28.12: the picture a deed shows in the cinema when no video of it exists
+  photo_caption?: string;
+  photo_caption_en?: string;
+  photo_credit?: string;
   // Optional multiple tags. When present, the UI filters/badges by these;
   // when absent it falls back to the single `category`. The first element
   // mirrors `category` (the primary tag).

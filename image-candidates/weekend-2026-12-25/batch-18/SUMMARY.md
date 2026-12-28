@@ -1,6 +1,6 @@
-# Weekend batch 18, run of 2026-12-28 07:03
+# Weekend batch 18, run of 2026-12-28 07:10
 
-Pages: 40 of 51. Images: 924. Pages this run: 40 in 64.1 minutes. Failures this run: 129.
+Pages: 50 of 51. Images: 1098. Pages this run: 50 in 71.4 minutes. Failures this run: 164.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,21 +44,31 @@ Pages: 40 of 51. Images: 924. Pages this run: 40 in 64.1 minutes. Failures this 
 | eliezer-levi-montefiore-art-gallery-of-new-south-wales | 14 | 14 | 529 |
 | irma-stern-modern-painting-south-africa | 17 | 17 | 532 |
 | fred-saraga-aid-delegation-transnistria | 26 | 26 | 632 |
+| rick-hodes-spine-patients-ethiopia | 32 | 32 | 641 |
+| lasar-segall-modern-art-brazil-1913 | 32 | 32 | 609 |
+| mila-racine-led-jewish-children-to-swiss-border | 18 | 18 | 436 |
+| david-gur-budapest-false-papers-workshop | 10 | 10 | 366 |
+| max-leons-hid-jews-around-nieuwlande | 32 | 32 | 341 |
+| barnett-levey-opened-theatre-royal-sydney | 4 | 4 | 384 |
+| marianne-cohn-led-jewish-children-to-swiss-border | 14 | 14 | 1563 |
+| layla-murad-egyptian-musical-cinema | 16 | 16 | 864 |
+| luba-bielicka-blum-warsaw-ghetto-nursing-school | 16 | 16 | 1031 |
+| yeshayahu-drucker-returned-hidden-jewish-children | 0 | 0 | 437 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 902 | 69 | 3127 | 0 |  |
-| Commons search | 244 | 193 | 8874 | 0 |  |
-| Wikimedia pictures | 2979 | 104 | 6323 | 3 |  |
+| Wikimedia API | 907 | 69 | 3127 | 0 |  |
+| Commons search | 259 | 203 | 9254 | 0 |  |
+| Wikimedia pictures | 3147 | 104 | 6323 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 120 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 121 | 0 | 0 | 1 |  |
-| NASA | 120 | 0 | 0 | 0 |  |
-| Wellcome Collection | 120 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 122 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 123 | 0 | 0 | 1 |  |
+| NASA | 122 | 0 | 0 | 0 |  |
+| Wellcome Collection | 122 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -198,3 +208,38 @@ Pages: 40 of 51. Images: 924. Pages this run: 40 in 64.1 minutes. Failures this 
 - rick-hodes-spine-patients-ethiopia: search 'Oheneba Boachie-Adjei': cirrussearch-too-busy-error
 - rick-hodes-spine-patients-ethiopia: search 'FOCOS Orthopaedic Hospital Ghana': cirrussearch-too-busy-error
 - rick-hodes-spine-patients-ethiopia: search 'kyphoscoliosis spine X-ray': cirrussearch-too-busy-error
+- lasar-segall-modern-art-brazil-1913: search 'Emigrants ship to Brazil Santos port 1920s': cirrussearch-too-busy-error
+- lasar-segall-modern-art-brazil-1913: search 'Vilnius old town 1900 Jewish quarter': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Mila Racine': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Annemasse Hôtel Pax prison': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Saint-Julien-en-Genevois frontière suisse': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Saint-Gervais-les-Bains Le Fayet': cirrussearch-too-busy-error
+- mila-racine-led-jewish-children-to-swiss-border: search 'Jean Deffaugt Annemasse': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'David Gur Hungary Zionist underground': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Glass House Budapest Vadász utca 29': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Üvegház Budapest': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Schutzpass Budapest 1944 Swiss': cirrussearch-too-busy-error
+- david-gur-budapest-false-papers-workshop: search 'Zionist youth movement Hungary 1944': cirrussearch-too-busy-error
+- max-leons-hid-jews-around-nieuwlande: search 'Nieuwlande Drenthe': cirrussearch-too-busy-error
+- max-leons-hid-jews-around-nieuwlande: search 'Verzetsmonument Nieuwlande': cirrussearch-too-busy-error
+- max-leons-hid-jews-around-nieuwlande: search 'Arnold Douwes': cirrussearch-too-busy-error
+- max-leons-hid-jews-around-nieuwlande: search 'Onderduikershol Nieuwlande': cirrussearch-too-busy-error
+- max-leons-hid-jews-around-nieuwlande: search 'Max Léons Nieuwlande': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Barnett Levey': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Royal Hotel George Street Sydney 1830s': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Waverley House Bondi Junction': cirrussearch-too-busy-error
+- barnett-levey-opened-theatre-royal-sydney: search 'Conrad Knowles actor': cirrussearch-too-busy-error
+- marianne-cohn-led-jewish-children-to-swiss-border: search 'Annemasse Hôtel Pax prison': cirrussearch-too-busy-error
+- marianne-cohn-led-jewish-children-to-swiss-border: search 'Ville-la-Grand stèle Marianne Cohn': cirrussearch-too-busy-error
+- marianne-cohn-led-jewish-children-to-swiss-border: search 'Mila Racine': cirrussearch-too-busy-error
+- marianne-cohn-led-jewish-children-to-swiss-border: search 'Jean Deffaugt Annemasse': cirrussearch-too-busy-error
+- layla-murad-egyptian-musical-cinema: search 'Ghazal al-Banat 1949 film': cirrussearch-too-busy-error
+- layla-murad-egyptian-musical-cinema: search 'Togo Mizrahi': cirrussearch-too-busy-error
+- luba-bielicka-blum-warsaw-ghetto-nursing-school: search 'Luba Blum-Bielicka': cirrussearch-too-busy-error
+- luba-bielicka-blum-warsaw-ghetto-nursing-school: search 'Luba Bielicka-Blum nurse': cirrussearch-too-busy-error
+- luba-bielicka-blum-warsaw-ghetto-nursing-school: search 'Czyste Jewish Hospital Warsaw': cirrussearch-too-busy-error
+- luba-bielicka-blum-warsaw-ghetto-nursing-school: search 'Szpital Starozakonnych na Czystem Warszawa': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Zabrze Karłowicza street': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'David Kahane rabbi Polish Army': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Jordanów town': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Isaac Herzog rabbi 1946 children': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 17, run of 2026-12-28 04:58
+# Weekend batch 17, run of 2026-12-28 05:33
 
-Pages: 30 of 51. Images: 804. Pages this run: 30 in 38.3 minutes. Failures this run: 80.
+Pages: 40 of 51. Images: 1033. Pages this run: 40 in 73.3 minutes. Failures this run: 128.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,26 +34,36 @@ Pages: 30 of 51. Images: 804. Pages this run: 30 in 38.3 minutes. Failures this 
 | regina-jonas-first-woman-ordained-rabbi | 32 | 32 | 840 |
 | darius-milhaud-harlem-jazz-ballet | 32 | 32 | 119 |
 | arthur-welsh-wright-brothers-instructor-test-pilot | 6 | 6 | 789 |
+| emile-durkheim-first-official-sociology-courses-in-france | 32 | 32 | 115 |
+| paul-dukas-composed-sorcerers-apprentice | 32 | 32 | 492 |
+| edgar-kaufmann-fallingwater-given-to-the-public | 32 | 32 | 52 |
+| trude-fleischmann-vienna-portrait-studio | 16 | 16 | 573 |
+| rosa-ginossar-won-right-of-women-to-be-lawyers | 15 | 15 | 340 |
+| heinrich-berolzheimer-gave-fuerth-library | 30 | 30 | 697 |
+| yaqub-sanu-modern-arabic-theatre-cairo | 18 | 18 | 1069 |
+| elly-kadoorie-baghdad-girls-school-eye-hospital | 15 | 15 | 1587 |
+| adolph-frank-potash-fertilizer-stassfurt | 7 | 6 | 880 |
+| jacques-hadamard-proves-prime-number-theorem | 32 | 32 | 2087 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 502 | 42 | 1870 | 0 |  |
-| Commons search | 93 | 77 | 3680 | 0 |  |
-| Wikimedia pictures | 1483 | 44 | 2791 | 3 |  |
+| Wikimedia API | 573 | 47 | 2093 | 0 |  |
+| Commons search | 131 | 106 | 4876 | 0 |  |
+| Wikimedia pictures | 1807 | 63 | 4143 | 3 |  |
 | Openverse | 11 | 1 | 86243 | 0 | asked us to wait 86243 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
-| NASA | 59 | 0 | 0 | 0 |  |
-| Wellcome Collection | 59 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 69 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 69 | 0 | 0 | 0 |  |
+| NASA | 69 | 0 | 0 | 0 |  |
+| Wellcome Collection | 69 | 0 | 0 | 0 |  |
 | Openverse pictures | 27 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
-| Cleveland pictures | 1 | 0 | 0 | 0 |  |
+| Cleveland pictures | 2 | 0 | 0 | 0 |  |
 | NASA pictures | 1 | 0 | 0 | 0 |  |
 | Wellcome pictures | 11 | 0 | 0 | 0 |  |
 
@@ -139,3 +149,51 @@ Pages: 30 of 51. Images: 804. Pages this run: 30 in 38.3 minutes. Failures this 
 - arthur-welsh-wright-brothers-instructor-test-pilot: search 'College Park Airfield 1912 Army Signal Corps': cirrussearch-too-busy-error
 - arthur-welsh-wright-brothers-instructor-test-pilot: search 'Henry H. Arnold Wright Model B 1911': cirrussearch-too-busy-error
 - arthur-welsh-wright-brothers-instructor-test-pilot: search 'Huffman Prairie Wright Flying School': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Trude Fleischmann photographer': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Photographs by Trude Fleischmann': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Ebendorferstraße Wien': cirrussearch-too-busy-error
+- trude-fleischmann-vienna-portrait-studio: search 'Carnegie Hall West 56th Street New York': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Rosa Ginossar': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'רוזה גינוסר': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Rosa Ginzberg lawyer Jerusalem': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Mordecai Ben Hillel Hacohen family': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Ahad Ha'am family Tel Aviv': cirrussearch-too-busy-error
+- heinrich-berolzheimer-gave-fuerth-library: search 'Luitpoldhaus Nürnberg': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Yaqub Sanu': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'James Sanua Abou Naddara': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Abou Naddara journal caricature': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Azbakiyya Garden Cairo 19th century': cirrussearch-too-busy-error
+- yaqub-sanu-modern-arabic-theatre-cairo: search 'Qasr al-Nil palace Cairo': cirrussearch-too-busy-error
+- jacques-hadamard-proves-prime-number-theorem: search 'École normale supérieure rue d'Ulm Paris': cirrussearch-too-busy-error
+- jacques-hadamard-proves-prime-number-theorem: search 'Verdun 1916 battlefield': cirrussearch-too-busy-error
+- samuel-orgelbrand-first-modern-polish-encyclopedia: search 'Orgelbrand Encyklopedyja Powszechna 1859': cirrussearch-too-busy-error
+- samuel-orgelbrand-first-modern-polish-encyclopedia: search 'Samuel Orgelbrand grave Jewish Cemetery Warsaw Okopowa': cirrussearch-too-busy-error
+- samuel-orgelbrand-first-modern-polish-encyclopedia: search 'Orgelbrand Talmud Warsaw': cirrussearch-too-busy-error
+- samuel-orgelbrand-first-modern-polish-encyclopedia: search 'Miodowa Street Warsaw 19th century': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Elly Kadoorie': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Laura Kadoorie': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Marble Hall Shanghai Children's Palace': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Or-Ahayim Hospital Balat Istanbul': cirrussearch-too-busy-error
+- elly-kadoorie-baghdad-girls-school-eye-hospital: search 'Kadoorie School Baghdad': cirrussearch-too-busy-error
+- otto-brahm-freie-buehne-berlin: search 'Otto Brahm': cirrussearch-too-busy-error
+- otto-brahm-freie-buehne-berlin: search 'Lessingtheater Berlin': cirrussearch-too-busy-error
+- otto-brahm-freie-buehne-berlin: search 'Freie Bühne für modernes Leben': cirrussearch-too-busy-error
+- sammy-marks-vereeniging-peace-talks: search 'Sammy Marks fountain Pretoria Zoo': cirrussearch-too-busy-error
+- sammy-marks-vereeniging-peace-talks: search 'Paul Kruger statue Church Square Pretoria': cirrussearch-too-busy-error
+- sammy-marks-vereeniging-peace-talks: search 'Old Synagogue Pretoria Paul Kruger Street': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Casablanca 1942 harbour ships': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'Bou Arfa railway Morocco': cirrussearch-too-busy-error
+- helene-cazes-benatar-casablanca-refugees: search 'SS Nyassa Portuguese ship refugees': cirrussearch-too-busy-error
+- joseph-jacobs-english-fairy-tales: search 'John D. Batten Jack and the Beanstalk': cirrussearch-too-busy-error
+- joseph-jacobs-english-fairy-tales: search 'Tabart History of Jack and the Bean-Stalk 1807': cirrussearch-too-busy-error
+- tilly-edinger-fossil-brains-paleoneurology: search 'Tilly Edinger': cirrussearch-too-busy-error
+- tilly-edinger-fossil-brains-paleoneurology: search 'Hyracotherium skull fossil': cirrussearch-too-busy-error
+- richard-neutra-designs-lovell-health-house: search '4616 Dundee Drive Los Angeles': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Adolph Frank chemist': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Stassfurt potash mine': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Kaliwerk Staßfurt': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Schacht von der Heydt Staßfurt': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Carnallite Stassfurt': cirrussearch-too-busy-error
+- adolph-frank-potash-fertilizer-stassfurt: search 'Leopoldshall Kaliwerk': cirrussearch-too-busy-error
+- carl-liebermann-graebe-artificial-alizarin: search 'Alizarin dye powder': cirrussearch-too-busy-error
+- carl-liebermann-graebe-artificial-alizarin: search 'BASF Ludwigshafen 1881': cirrussearch-too-busy-error

@@ -1,6 +1,6 @@
-# Weekend batch 23, run of 2026-12-28 14:42
+# Weekend batch 23, run of 2026-12-28 14:52
 
-Pages: 30 of 46. Images: 58. Pages this run: 30 in 43.6 minutes. Failures this run: 140.
+Pages: 40 of 46. Images: 78. Pages this run: 40 in 53.3 minutes. Failures this run: 186.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,21 +34,31 @@ Pages: 30 of 46. Images: 58. Pages this run: 30 in 43.6 minutes. Failures this r
 | mila-racine-led-jewish-children-to-swiss-border | 0 | 0 | 372 |
 | morris-frank-first-us-guide-dog-school | 0 | 0 | 322 |
 | joseph-bass-service-andre-hid-jews-southern-france | 15 | 15 | 916 |
+| olga-taussky-todd-matrix-theory-aircraft-flutter | 0 | 0 | 392 |
+| joseph-smouha-alexandria-marsh-smouha-city | 0 | 0 | 1006 |
+| philip-levine-rh-disease-of-newborns | 0 | 0 | 544 |
+| julius-vogel-first-daily-newspaper-new-zealand | 7 | 7 | 1136 |
+| rabbi-pesach-bishop-joachim-volos-jews-escape | 2 | 2 | 708 |
+| rebecca-reuben-headed-jewish-school-bombay | 0 | 0 | 684 |
+| otto-komoly-sheltered-jewish-children-budapest | 0 | 0 | 815 |
+| rick-hodes-spine-patients-ethiopia | 11 | 11 | 694 |
+| rosa-ginossar-won-right-of-women-to-be-lawyers | 0 | 0 | 444 |
+| shmuel-pevzner-evacuates-druskininkai-camp-children | 0 | 0 | 394 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 188 | 11 | 400 | 0 |  |
-| Commons search | 44 | 40 | 2374 | 0 |  |
-| Wikimedia pictures | 58 | 8 | 80 | 0 |  |
+| Wikimedia API | 209 | 11 | 400 | 0 |  |
+| Commons search | 57 | 51 | 3004 | 0 |  |
+| Wikimedia pictures | 78 | 8 | 80 | 0 |  |
 | Openverse | 11 | 1 | 47141 | 0 | asked us to wait 47141 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 40 | 0 | 0 | 1 |  |
-| NASA | 39 | 0 | 0 | 0 |  |
-| Wellcome Collection | 39 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 46 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 47 | 0 | 0 | 1 |  |
+| NASA | 46 | 0 | 0 | 0 |  |
+| Wellcome Collection | 46 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -199,3 +209,49 @@ Pages: 30 of 46. Images: 58. Pages this run: 30 in 43.6 minutes. Failures this r
 - morris-frank-first-us-guide-dog-school: search 'The Seeing Eye Morristown New Jersey': cirrussearch-too-busy-error
 - morris-frank-first-us-guide-dog-school: search 'guide dog German shepherd 1930s': cirrussearch-too-busy-error
 - joseph-bass-service-andre-hid-jews-southern-france: search 'Marseille January 1943 roundup Vieux-Port': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Olga Taussky-Todd': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'John Todd Olga Taussky mathematician Oberwolfach': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'National Physical Laboratory Teddington': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'Gershgorin circles': cirrussearch-too-busy-error
+- olga-taussky-todd-matrix-theory-aircraft-flutter: search 'SEAC computer National Bureau of Standards': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Joseph Smouha': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha City Alexandria': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Alexandria': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Sporting Club': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Alexandria Egypt aerial 1930s': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Alexandria map 1920s Lake Hadra': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Karl Landsteiner laboratory Rockefeller Institute': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Newark Beth Israel Hospital': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'Rh factor hemolytic disease of the newborn': cirrussearch-too-busy-error
+- philip-levine-rh-disease-of-newborns: search 'blood typing test agglutination': cirrussearch-too-busy-error
+- julius-vogel-first-daily-newspaper-new-zealand: search 'Dunedin 1861 gold rush': cirrussearch-too-busy-error
+- julius-vogel-first-daily-newspaper-new-zealand: search 'William Henry Cutten': cirrussearch-too-busy-error
+- julius-vogel-first-daily-newspaper-new-zealand: search 'New Zealand railway construction 1870s': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Moshe Pessach Volos': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Volos synagogue': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Volos Holocaust memorial': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Joachim Alexopoulos Metropolitan of Demetrias': cirrussearch-too-busy-error
+- rabbi-pesach-bishop-joachim-volos-jews-escape: search 'Pelion village Volos view': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Rebecca Reuben': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Rebecca Reuben Nowgaokar': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Sir Elly Kadoorie School Mumbai': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Elly Kadoorie': cirrussearch-too-busy-error
+- rebecca-reuben-headed-jewish-school-bombay: search 'Huzurpaga school Pune': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'Oheneba Boachie-Adjei': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'FOCOS Orthopaedic Hospital Ghana': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'kyphoscoliosis spine X-ray': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Ottó Komoly': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Komoly Ottó emléktábla Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Friedrich Born Red Cross Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Mérleg utca Budapest': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Hotel Ritz Budapest Dunakorzó': cirrussearch-too-busy-error
+- otto-komoly-sheltered-jewish-children-budapest: search 'Arrow Cross Budapest October 1944': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Rosa Ginossar': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'רוזה גינוסר': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Rosa Ginzberg lawyer Jerusalem': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Mordecai Ben Hillel Hacohen family': cirrussearch-too-busy-error
+- rosa-ginossar-won-right-of-women-to-be-lawyers: search 'Ahad Ha'am family Tel Aviv': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Druskininkai 1930s': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Druskininkai railway station': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Sarapul railway station': cirrussearch-too-busy-error
+- shmuel-pevzner-evacuates-druskininkai-camp-children: search 'Karakulino Udmurtia': cirrussearch-too-busy-error

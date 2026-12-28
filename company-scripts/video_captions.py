@@ -8,22 +8,28 @@ the repository). Results hold title, channel, length, start of the description, 
 page's key words. For an official body's channel (captions/official.json) the results hold longer passages,
 at most a quarter of the captions and 1200 words. More passages from kept captions can be asked for in
 captions/passages-NAME.json, with the same limit.
+A sheet for each deed (numbers, sorted by views, short lines) and its whole transcripts are written to --keep/sheets.
+They leave this computer only when captions/private.json names a private repository of the owner.
 
   python video_captions.py --exe PATH --in trial.json --out DIR          one list
   python video_captions.py --exe PATH --keep DIR --queue --until "2026-12-30 22:00"
-      works through company-scripts/captions/QUEUE.txt, commits video-captions/ only and pushes it to its
+      works through company-scripts/captions/QUEUE-2.txt, commits video-captions/ only and pushes it to its
       own branch every 20 pages, then looks for new lists every 10 minutes until the time given.
-A line "counts-NAME" in QUEUE.txt adds the counts to pages that were finished before they were saved.
+A line "run-NAME 10" reads run-NAME.json: 8 results per search, 10 videos read in full. A line "wide-NAME 15" reads the
+same list: 60 results per search, a list of up to 100 videos about the deed by views, the best 15 read in full.
+A line "counts-NAME" adds the counts to pages that were finished before they were saved.
 After a restart, finished pages are skipped and a page that was cut off in the middle is done again.
 Input: {slug: {"queries": [..], "ids": [..], "terms": [..]}}   Output: DIR/<slug>.json, DIR/SUMMARY.md
 """
-import argparse, json, os, re, subprocess, sys, tempfile, time
+import argparse, glob, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
 
 BASE = ["--ignore-config", "--no-warnings", "--no-progress", "--no-playlist", "--no-cache-dir",
         "--sleep-requests", "2", "--retries", "2", "--socket-timeout", "30"]
 REFUSED = re.compile(r"HTTP Error 429|Too Many Requests|not a bot|Sign in to confirm", re.I)
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 COUNTS = ("view_count", "like_count", "comment_count", "channel_follower_count")
+FOUND, LISTED = 60, 100     # results asked for per search, and the most videos that a page's list shows
+TIME_UP = "time is up"
 
 
 class Refused(Exception):
@@ -48,6 +54,59 @@ def search(exe, q, n):
     except (TypeError, ValueError):
         return [], err or "no answer"
     return [r["id"] for r in rows if r and ID.match(str(r.get("id", "")))], ""
+
+
+def search_rows(exe, q, n):
+    """The search answer alone already holds title, channel, length and views, so a long list costs few requests."""
+    out, err = run(exe, ["--flat-playlist", "-J", f"ytsearch{n}:{q}"])
+    try:
+        rows = json.loads(out).get("entries") or []
+    except (TypeError, ValueError):
+        return [], err or "no answer"
+    return [r for r in rows if r and ID.match(str(r.get("id", "")))], ""
+
+
+def fold(x):
+    return "".join(c for c in unicodedata.normalize("NFKD", x or "") if not unicodedata.combining(c)).lower()
+
+
+def matching(row, terms):
+    """The page's key words that the title, the channel or the search answer's short text holds."""
+    text, out = fold(" ".join(str(row.get(k) or "") for k in ("title", "channel", "description"))), []
+    for t in terms:
+        f = fold(t)
+        if len(f) > 2 and (re.search(r"(?<!\w)" + re.escape(f), text) if f.isascii() else f in text):
+            out.append(t)
+    return out
+
+
+def wide_list(found, terms, own, off, full):
+    """The page's list: videos about the deed, most viewed first, at most LISTED, and which ones to read in full."""
+    rows = {}
+    for q, answer in enumerate(found):
+        for rank, r in enumerate(answer):
+            x = rows.setdefault(r["id"], {"id": r["id"], "title": r.get("title"), "channel": r.get("channel"),
+                                          "channel_url": r.get("channel_url"), "verified": r.get("channel_is_verified"),
+                                          "seconds": r.get("duration"), "views": r.get("view_count"),
+                                          "rank": rank, "matches": matching(r, terms)})
+            x["rank"] = min(x["rank"], rank)
+    for x in rows.values():
+        x["official"] = is_official(x, off or {}) if x["matches"] or x["id"] in own else ""
+    views = lambda x: -(x["views"] or 0)
+    # about the deed: the name (the first key word, or one in another alphabet), or two other key words
+    good = sorted((x for x in rows.values() if x["matches"] and (
+        x["matches"][0] == (terms or [""])[0] or len(x["matches"]) > 1
+        or any(not fold(t).isascii() for t in x["matches"]))), key=views)
+    out = good[:LISTED]
+    out += [x for x in rows.values() if x not in out and (x["official"] or x["id"] in own)]
+    if len(out) < full:     # few videos name the deed: the search's own best answers fill up
+        out += sorted((x for x in rows.values() if x not in out), key=lambda x: x["rank"])[:full - len(out)]
+    best = sorted(out, key=lambda x: (-len(x["matches"]), x["rank"]))
+    order = list(own)[:5] + [x["id"] for x in best if x["official"]][:5]
+    order += [x["id"] for x in sorted(good, key=views)[:5]] + list(own) + [x["id"] for x in best]
+    for x in out:
+        x.pop("channel_url"), x.pop("verified")
+    return sorted(out, key=views), list(dict.fromkeys(order))[:full], len(rows)
 
 
 def pick_lang(info):
@@ -207,6 +266,82 @@ def write_json(path, d):
     os.replace(path + ".part", path)
 
 
+def done_before(slug):
+    """Videos of this page that an earlier list already read in full, with their counts: not asked again."""
+    out = {}
+    for path in glob.glob(os.path.join(RESULTS, "*", slug + ".json")):
+        for v in (read_page(path) or {"videos": []})["videos"]:
+            if "error" not in v and "view_count" in v and (v.get("kept") or v.get("captions") == "none"):
+                out[v["id"]] = v
+    return out
+
+
+def top_five(vids):
+    """The five with the most views and likes together, among the videos read in full."""
+    ok = [v for v in vids if "error" not in v]
+    place = {v["id"]: 0 for v in ok}
+    for k in ("view_count", "like_count"):
+        for i, v in enumerate(sorted(ok, key=lambda v: -(v.get(k) or 0))):
+            place[v["id"]] += i
+    return sorted(place, key=place.get)[:5]
+
+
+def paragraphs(lines, most=70):
+    out, buf, t0 = [], [], ""
+    for t, x in lines:
+        t0 = t0 or t
+        buf += x.split()
+        if len(buf) >= most:
+            out.append(f"[{t0}] " + " ".join(buf))
+            buf, t0 = [], ""
+    return out + ([f"[{t0}] " + " ".join(buf)] if buf else [])
+
+
+def write_sheet(keep, page):
+    """The worker's sheet for one deed, and its transcripts beside it. Both stay in --keep, never in this repository."""
+    folder, cell = os.path.join(keep, "sheets"), lambda x: str("" if x is None else x).replace("|", "/").replace("\n", " ")
+    os.makedirs(folder, exist_ok=True)
+    vids = [v for v in page["videos"] if "error" not in v]
+    vids.sort(key=lambda v: -(v.get("view_count") or 0))
+    top, L, T = top_five(vids), [f"# {page['slug']}", ""], [f"# {page['slug']}: transcripts", ""]
+    L += [f"Found {page.get('found', len(vids))} videos, listed {len(page.get('list', vids))}, read in full {len(vids)}.",
+          "Official: matched by the channel's name still has to be confirmed. Top 5: most views and likes together.", "",
+          "| # | id | title | channel | official | top 5 | views | likes | comments | subscribers | date | min | captions |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for i, v in enumerate(vids, 1):
+        L.append("| " + " | ".join(cell(x) for x in (
+            i, v["id"], v.get("title"), v.get("channel"), v.get("official_channel"), "yes" if v["id"] in top else "",
+            *(v.get(k) for k in COUNTS), v.get("date"), round((v.get("seconds") or 0) / 60, 1), v.get("captions"))) + " |")
+    for i, v in enumerate(vids, 1):
+        L += ["", f"## {i}. {v.get('title')} ({v['id']})", (v.get("description") or "").replace("\n", " ")[:400]]
+        L += ["- " + x for x in v.get("extracts", [])]
+        path = os.path.join(keep, v["id"] + ".json")
+        if v.get("kept") and os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                k = json.load(f)
+            T += [f"## {i}. {v.get('title')} ({v['id']}), {k['captions']} captions, {k['language']}", "",
+                  *paragraphs([tuple(x) for x in k["lines"]]), ""]
+        else:
+            L.append("- No transcript here: " + ("the captions don't name the deed" if v.get("caption_lines") else "no captions"))
+    full = {v["id"] for v in vids}
+    rest = [x for x in page.get("list", []) if x["id"] not in full]
+    if rest:
+        L += ["", "## The rest of the list, most viewed first", "", "| id | title | channel | views | min |", "|---|---|---|---|---|"]
+        L += ["| " + " | ".join(cell(x) for x in (r["id"], r["title"], r["channel"], r["views"],
+                                                 round((r["seconds"] or 0) / 60, 1))) + " |" for r in rest]
+    for name, text in ((page["slug"] + ".md", L), (page["slug"] + ".transcripts.md", T)):
+        with open(os.path.join(folder, name), "w", encoding="utf-8") as f:
+            f.write("\n".join(text) + "\n")
+
+
+def old_sheets(keep):
+    """Sheets for pages that were finished before sheets were made. Asks YouTube nothing."""
+    for path in sorted(glob.glob(os.path.join(RESULTS, "*", "*.json"))):
+        d = read_page(path)
+        if d and d["videos"] and not os.path.exists(os.path.join(keep, "sheets", d["slug"] + ".md")):
+            write_sheet(keep, d)
+
+
 def fill_counts(exe, pause, after):
     """Pages finished before the counts were saved: one request for details per video, no search, no captions."""
     n, pages, asked = 0, 0, {}
@@ -237,8 +372,9 @@ def fill_counts(exe, pause, after):
     return ""
 
 
-def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
-    """One list of pages. Returns the refusal text, or an empty string."""
+def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None, wide=False, until=0):
+    """One list of pages. Returns the refusal text, TIME_UP, or an empty string.
+    wide: a long list of up to LISTED videos per page, and only per_page of them read in full."""
     pages = json.load(open(src, encoding="utf-8"))
     os.makedirs(out, exist_ok=True)
     start, rows, stop = time.time(), [], ""
@@ -248,26 +384,38 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
         dest = os.path.join(out, slug + ".json")
         if read_page(dest):
             continue
-        t0, notes, found = time.time(), [], []
+        if until and time.time() > until:
+            stop = TIME_UP
+            break
+        t0, notes, found, extra, before = time.time(), [], [], {}, {}
         try:
             for q in p.get("queries", [])[:3]:
-                ids, err = search(exe, q, 8)
+                ids, err = search_rows(exe, q, FOUND) if wide else search(exe, q, 8)
                 notes.append({"query": q, "results": len(ids), "error": err})
                 found.append(ids)
                 time.sleep(pause)
             ids = [i for i in p.get("ids", []) if ID.match(i)]
-            for k in range(8):
-                ids += [r[k] for r in found if k < len(r)]
-            ids = list(dict.fromkeys(ids))[:per_page]
+            if wide:
+                shown, ids, total = wide_list(found, p.get("terms", []), ids, off, per_page)
+                extra, before = {"found": total, "list": shown}, done_before(slug)
+            else:
+                for k in range(8):
+                    ids += [r[k] for r in found if k < len(r)]
+                ids = list(dict.fromkeys(ids))[:per_page]
             vids = []
             for vid in ids:
+                if vid in before:
+                    vids.append(before[vid])
+                    continue
                 with tempfile.TemporaryDirectory() as tmp:
                     vids.append(look(exe, vid, p.get("terms", []), tmp, keep, off))
                 time.sleep(pause)
         except Refused as e:
             stop = str(e)
             break
-        write_json(dest, {"slug": slug, "searches": notes, "videos": vids})
+        write_json(dest, {"slug": slug, "searches": notes, **extra, "videos": vids})
+        if keep:
+            write_sheet(keep, read_page(dest))
         rows.append((slug, len(vids), sum(1 for v in vids if v.get("caption_lines")), round(time.time() - t0)))
         print(*rows[-1], flush=True)
         if after and len(rows) % 20 == 0:
@@ -275,7 +423,7 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
     if rows or stop:
         with open(os.path.join(out, "SUMMARY.md"), "a", encoding="utf-8") as f:
             f.write(f"\n# Run of {time.strftime('%Y-%m-%d %H:%M')}: {len(rows)} pages in {(time.time()-start)/60:.1f} minutes\n")
-            if stop:
+            if stop and stop != TIME_UP:
                 f.write("\nSTOPPED: YouTube refused, nothing was retried. " + stop + "\n")
             f.write("\n| page | videos | with captions | seconds |\n|---|---|---|---|\n")
             f.writelines(f"| {s} | {n} | {c} | {t} |\n" for s, n, c, t in rows)
@@ -320,33 +468,83 @@ def push(message):
     print("push failed, will be tried again after the next pages", flush=True)
 
 
+def send_private(keep):
+    """Sends the sheets to the owner's private repository, only when captions/private.json names one.
+    Asks GitHub without signing in first: a repository that anyone can see gets nothing."""
+    try:
+        with open(os.path.join(LISTS, "private.json"), encoding="utf-8") as f:
+            name = json.load(f)["repo"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return
+    if not re.match(r"^TorahWorldWide/[A-Za-z0-9._-]+$", str(name)):
+        return
+    try:
+        urllib.request.urlopen("https://api.github.com/repos/" + name, timeout=30).close()
+        print("sheets not sent: the repository is public", flush=True)
+        return
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            print("sheets not sent: could not check that the repository is private", flush=True)
+            return
+    except OSError:
+        print("sheets not sent: no answer from GitHub", flush=True)
+        return
+    place = keep + "-private"
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")   # never waits for a sign-in window
+
+    def g(*args, cwd=place):
+        try:
+            return subprocess.run(["git", *args], cwd=cwd, env=env, capture_output=True, timeout=300).returncode
+        except subprocess.TimeoutExpired:
+            return 1
+    if not os.path.isdir(os.path.join(place, ".git")):
+        if g("clone", "https://github.com/" + name + ".git", place, cwd=keep):
+            print("sheets not sent: could not open the private repository", flush=True)
+            return
+    g("checkout", "-B", "main")
+    shutil.copytree(os.path.join(keep, "sheets"), os.path.join(place, "sheets"), dirs_exist_ok=True)
+    g("add", "--", "sheets")
+    if g("diff", "--cached", "--quiet"):
+        g("commit", "-m", "Video sheets")
+    g("pull", "--rebase", "origin", "main")
+    if g("push", "origin", "HEAD:refs/heads/main"):
+        print("sheets not sent: push failed, will be tried again", flush=True)
+
+
 def queue(exe, a):
     if git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != BRANCH:
         print("not on branch " + BRANCH + ", stopping")
         return 2
     until = time.mktime(time.strptime(a.until, "%Y-%m-%d %H:%M"))
+    os.makedirs(os.path.join(a.keep, "sheets"), exist_ok=True)
+
+    def save(message):
+        push(message)
+        send_private(a.keep)
     while time.time() < until:
         git("pull", "--rebase", "origin", BRANCH)
         off = json.load(open(os.path.join(LISTS, "official.json"), encoding="utf-8"))
         did = False
-        for line in open(os.path.join(LISTS, "QUEUE.txt"), encoding="utf-8"):
-            m = re.match(r"^((?:run|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
+        for line in open(os.path.join(LISTS, "QUEUE-2.txt"), encoding="utf-8"):
+            m = re.match(r"^((?:run|wide|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
             if m and m[1].startswith("counts"):
                 done = os.path.join(RESULTS, m[1] + "-DONE.txt")
                 if os.path.exists(done):
                     continue
                 did = True
-                if fill_counts(exe, a.pause, push):
-                    push(m[1] + ": stopped, YouTube refused")
+                if fill_counts(exe, a.pause, save):
+                    save(m[1] + ": stopped, YouTube refused")
                     print("STOPPED: YouTube refused. Not trying again.")
                     return 3
                 with open(done, "w") as f:
                     f.write("done " + time.strftime("%Y-%m-%d %H:%M") + "\n")
-                push(m[1] + ": done")
+                old_sheets(a.keep)
+                save(m[1] + ": done")
                 break
-            if not m or not os.path.exists(os.path.join(LISTS, m[1] + ".json")):
+            src = os.path.join(LISTS, re.sub("^wide-", "run-", m[1]) + ".json") if m else ""
+            if not os.path.exists(src):
                 continue
-            src, out = os.path.join(LISTS, m[1] + ".json"), os.path.join(RESULTS, m[1])
+            out = os.path.join(RESULTS, m[1])
             done = out + (".json" if m[1].startswith("passages") else "/DONE.txt")
             if os.path.exists(done):
                 continue
@@ -355,14 +553,18 @@ def queue(exe, a):
                 os.makedirs(RESULTS, exist_ok=True)
                 run_passages(src, done, a.keep)
             else:
-                stop = run_list(exe, src, out, int(m[2] or a.per_page), a.pause, a.keep, off, push)
+                stop = run_list(exe, src, out, int(m[2] or a.per_page), a.pause, a.keep, off, save,
+                                m[1].startswith("wide-"), until)
+                if stop == TIME_UP:
+                    save(m[1] + ": time is up")
+                    return 0
                 if stop:
-                    push(m[1] + ": stopped, YouTube refused")
+                    save(m[1] + ": stopped, YouTube refused")
                     print("STOPPED: YouTube refused. Not trying again.")
                     return 3
                 with open(done, "w") as f:
                     f.write("done " + time.strftime("%Y-%m-%d %H:%M") + "\n")
-            push(m[1] + ": done")
+            save(m[1] + ": done")
             break
         if not did:
             time.sleep(600)

@@ -3,7 +3,8 @@
 Standard library only. Needs yt-dlp.exe (path in --exe). Downloads no video and no sound, uses no
 sign-in and no browser cookies. One request at a time, with pauses; stops for good when YouTube refuses.
 The repository is public, so whole captions never leave this computer: they are kept in --keep (outside
-the repository). Results hold title, channel, length, start of the description, and short lines around the
+the repository). Results hold title, channel, length, start of the description, the public counts
+(views, likes, comments, the channel's subscribers; null when YouTube shows none), and short lines around the
 page's key words. For an official body's channel (captions/official.json) the results hold longer passages,
 at most a quarter of the captions and 1200 words. More passages from kept captions can be asked for in
 captions/passages-NAME.json, with the same limit.
@@ -12,6 +13,8 @@ captions/passages-NAME.json, with the same limit.
   python video_captions.py --exe PATH --keep DIR --queue --until "2026-12-30 22:00"
       works through company-scripts/captions/QUEUE.txt, commits video-captions/ only and pushes it to its
       own branch every 20 pages, then looks for new lists every 10 minutes until the time given.
+A line "counts-NAME" in QUEUE.txt adds the counts to pages that were finished before they were saved.
+After a restart, finished pages are skipped and a page that was cut off in the middle is done again.
 Input: {slug: {"queries": [..], "ids": [..], "terms": [..]}}   Output: DIR/<slug>.json, DIR/SUMMARY.md
 """
 import argparse, json, os, re, subprocess, sys, tempfile, time
@@ -20,6 +23,7 @@ BASE = ["--ignore-config", "--no-warnings", "--no-progress", "--no-playlist", "-
         "--sleep-requests", "2", "--retries", "2", "--socket-timeout", "30"]
 REFUSED = re.compile(r"HTTP Error 429|Too Many Requests|not a bot|Sign in to confirm", re.I)
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
+COUNTS = ("view_count", "like_count", "comment_count", "channel_follower_count")
 
 
 class Refused(Exception):
@@ -133,19 +137,27 @@ def is_official(rec, off):
     return ""
 
 
-def look(exe, vid, terms, tmp, keep="", off=None):
+def details(exe, vid):
     out, err = run(exe, ["--skip-download", "--ignore-no-formats-error", "-J",
                          "https://www.youtube.com/watch?v=" + vid])
     try:
         info = json.loads(out)
         assert isinstance(info, dict)
+        return info, ""
     except (TypeError, ValueError, AssertionError):
-        return {"id": vid, "error": err or "no answer"}
+        return None, err or "no answer"
+
+
+def look(exe, vid, terms, tmp, keep="", off=None):
+    info, err = details(exe, vid)
+    if info is None:
+        return {"id": vid, "error": err}
     rec = {"id": vid, "title": info.get("title"), "channel": info.get("channel"),
            "channel_url": info.get("channel_url"), "verified": info.get("channel_is_verified"),
            "seconds": info.get("duration"), "date": info.get("upload_date"),
            "language": info.get("language"), "description": (info.get("description") or "")[:600],
            "embeddable": info.get("playable_in_embed"), "captions": "none"}
+    rec.update({k: info.get(k) for k in COUNTS})
     lang, kind = pick_lang(info)
     if not lang:
         return rec
@@ -178,6 +190,53 @@ def look(exe, vid, terms, tmp, keep="", off=None):
     return rec
 
 
+def read_page(path):
+    """A finished page's results, or None when the file is missing or was cut off in the middle."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d.get("videos"), list) else None
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def write_json(path, d):
+    """Writes beside the file and then swaps, so a stop in the middle leaves no half file."""
+    with open(path + ".part", "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
+    os.replace(path + ".part", path)
+
+
+def fill_counts(exe, pause, after):
+    """Pages finished before the counts were saved: one request for details per video, no search, no captions."""
+    n, pages, asked = 0, 0, {}
+    for folder, _, files in sorted(os.walk(RESULTS)):
+        for name in sorted(files):
+            path = os.path.join(folder, name)
+            d = read_page(path) if name.endswith(".json") and folder != RESULTS else None
+            todo = [v for v in d["videos"] if "error" not in v and "view_count" not in v] if d else []
+            for v in todo:
+                if v["id"] not in asked:
+                    try:
+                        info, err = details(exe, v["id"])
+                    except Refused as e:
+                        return str(e)
+                    asked[v["id"]] = {k: (info or {}).get(k) for k in COUNTS}
+                    if err:
+                        asked[v["id"]]["counts_error"] = err
+                    n += 1
+                    time.sleep(pause)
+                v.update(asked[v["id"]])
+            if todo:
+                write_json(path, d)
+                pages += 1
+                print("counts", name[:-5], len(todo), flush=True)
+                if pages % 20 == 0:
+                    after(f"counts: {pages} pages")
+    print("counts filled:", n, "videos on", pages, "pages", flush=True)
+    return ""
+
+
 def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
     """One list of pages. Returns the refusal text, or an empty string."""
     pages = json.load(open(src, encoding="utf-8"))
@@ -187,7 +246,7 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
         if not re.match(r"^[a-z0-9-]+$", slug):
             continue
         dest = os.path.join(out, slug + ".json")
-        if os.path.exists(dest):
+        if read_page(dest):
             continue
         t0, notes, found = time.time(), [], []
         try:
@@ -208,8 +267,7 @@ def run_list(exe, src, out, per_page, pause, keep="", off=None, after=None):
         except Refused as e:
             stop = str(e)
             break
-        with open(dest, "w", encoding="utf-8") as f:
-            json.dump({"slug": slug, "searches": notes, "videos": vids}, f, ensure_ascii=False, indent=1)
+        write_json(dest, {"slug": slug, "searches": notes, "videos": vids})
         rows.append((slug, len(vids), sum(1 for v in vids if v.get("caption_lines")), round(time.time() - t0)))
         print(*rows[-1], flush=True)
         if after and len(rows) % 20 == 0:
@@ -272,7 +330,20 @@ def queue(exe, a):
         off = json.load(open(os.path.join(LISTS, "official.json"), encoding="utf-8"))
         did = False
         for line in open(os.path.join(LISTS, "QUEUE.txt"), encoding="utf-8"):
-            m = re.match(r"^((?:run|passages)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
+            m = re.match(r"^((?:run|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
+            if m and m[1].startswith("counts"):
+                done = os.path.join(RESULTS, m[1] + "-DONE.txt")
+                if os.path.exists(done):
+                    continue
+                did = True
+                if fill_counts(exe, a.pause, push):
+                    push(m[1] + ": stopped, YouTube refused")
+                    print("STOPPED: YouTube refused. Not trying again.")
+                    return 3
+                with open(done, "w") as f:
+                    f.write("done " + time.strftime("%Y-%m-%d %H:%M") + "\n")
+                push(m[1] + ": done")
+                break
             if not m or not os.path.exists(os.path.join(LISTS, m[1] + ".json")):
                 continue
             src, out = os.path.join(LISTS, m[1] + ".json"), os.path.join(RESULTS, m[1])

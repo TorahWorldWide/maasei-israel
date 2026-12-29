@@ -1,0 +1,152 @@
+{
+ "slug": "max-herz-saving-egypt-islamic-monuments",
+ "list": "wide-A",
+ "places": 4,
+ "calls": [
+  {
+   "seconds": 20.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 22235,
+   "tokens_out": 1650
+  },
+  {
+   "seconds": 12.9,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 1098,
+   "tokens_out": 376
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "BSGortPeOqA",
+   "same_as": null,
+   "tokens_full": 22682,
+   "title": "Ottoman Empire History: Rise and Fall of the Ottoman Empire | Every Sultan",
+   "channel": "Religious Story TV",
+   "official_channel": null,
+   "view_count": 250958,
+   "like_count": 2667,
+   "seconds": 6441,
+   "date": "20260714",
+   "caption_language": "en",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 2,
+   "id": "5NGZRhEZ1Ao",
+   "same_as": null,
+   "tokens_full": 3367,
+   "title": "Mystery of the Family Photo. Hi, Dad 1 episode | Drama Movie | TV Drama | Romantic Movies",
+   "channel": "Drama Hub. Romantic Movies",
+   "official_channel": null,
+   "view_count": 2225,
+   "like_count": 29,
+   "seconds": 2693,
+   "date": "20240613",
+   "caption_language": "en",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 3,
+   "id": "jadZ2_-JHVI",
+   "same_as": null,
+   "tokens_full": 9397,
+   "title": "Book presentation: Cairo in Chicago, 1893, by István Ormos",
+   "channel": "Institut français d'archéologie orientale",
+   "official_channel": null,
+   "view_count": 465,
+   "like_count": 12,
+   "seconds": 3764,
+   "date": "20211122",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "István Ormos, the scholar the page relies on, presents his own research. It includes a simulation video of the street and a photo of Herz's tomb in Milan.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:20:32",
+     "fact": "Herz asked the Viennese theatre architects Fellner and Helmer to send a staff architect to Cairo, and they sent Eduard Matasek."
+    },
+    {
+     "t": "00:10:13",
+     "fact": "About 175 men, women and children were brought from Cairo to live on the street, along with camels, donkeys and other animals."
+    }
+   ],
+   "family": true,
+   "he": "הרצאה של איסטוון אורמוש על ספרו, ובה הוא מסביר כיצד הרץ תכנן את רחוב קהיר בתערוכת שיקגו",
+   "en": "István Ormos presents his book on Cairo Street at the 1893 Chicago fair and explains how Herz planned it with Eduard Matasek.",
+   "part": "s8",
+   "fixed": 7,
+   "free": 2,
+   "free_why": "The page's own source scholar presents primary research, with a street simulation and Herz's tomb."
+  },
+  {
+   "n": 4,
+   "id": "T1Zm8zh87hw",
+   "same_as": null,
+   "tokens_full": 152,
+   "title": "Interior de la mezquita Rifai, en El Cairo.",
+   "channel": "latina en cairo",
+   "official_channel": null,
+   "view_count": 122,
+   "like_count": 6,
+   "seconds": 243,
+   "date": "20200114",
+   "caption_language": "es-orig",
+   "about": true,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": true,
+   "he": "סרטון קצר בספרדית שמראה את פנים מסגד אל רפאעי בקהיר",
+   "en": "Short Spanish-language video showing the interior of the al-Rifa'i Mosque in Cairo, built between 1869 and 1912.",
+   "part": "s6",
+   "fixed": 2,
+   "free": 1,
+   "free_why": "Shows inside Al-Rifa'i Mosque, a building Herz completed. Useful visual illustration."
+  }
+ ],
+ "five": [
+  "jadZ2_-JHVI",
+  "T1Zm8zh87hw"
+ ]
+}

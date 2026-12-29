@@ -1,0 +1,113 @@
+{
+ "slug": "leopold-ullstein-founded-ullstein-newspaper-house",
+ "list": "wide-A",
+ "places": 3,
+ "calls": [
+  {
+   "seconds": 21.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 19414,
+   "tokens_out": 1620
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "aVB-Zu7IUno",
+   "same_as": null,
+   "tokens_full": 4110,
+   "title": "#ullsteinliest: Oliver Pötzsch",
+   "channel": "Ullstein Buchverlage",
+   "official_channel": null,
+   "view_count": 1043,
+   "like_count": 20,
+   "seconds": 1221,
+   "date": "20200505",
+   "caption_language": "de-orig",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 2,
+   "id": "7PNBunBiF5M",
+   "same_as": null,
+   "tokens_full": 19704,
+   "title": "Die B.Z.-Story",
+   "channel": "BILD Podcasts",
+   "official_channel": null,
+   "view_count": 159,
+   "like_count": null,
+   "seconds": 4805,
+   "date": "20231123",
+   "caption_language": "de-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "Told from inside today's B.Z. by the head of the Axel Springer archive, who shows a copy of the paper's earliest surviving issue from 1877.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:06:59",
+     "fact": "The Ullsteins bought costly new photo printing machines, improved some themselves, and helped create photojournalism, where the pictures carry the story."
+    },
+    {
+     "t": "00:07:51",
+     "fact": "Ullstein used serialized novels across the newspaper, the book publisher and early silent film adaptations."
+    }
+   ],
+   "family": true,
+   "he": "פודקאסט בגרמנית של בה צט: ראש ארכיון אקסל שפרינגר מספר איך לאופולד אולשטיין קנה את ברלינר צייטונג",
+   "en": "German B.Z. history podcast: an Axel Springer archivist tells how Leopold Ullstein bought the Berliner Zeitung in 1878.",
+   "part": "s4",
+   "fixed": 7,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 3,
+   "id": "QV6vnM_Uslw",
+   "same_as": null,
+   "tokens_full": 1966,
+   "title": "Du wachst 1923 in Berlin auf. Überlebst du den Tag?",
+   "channel": "Wahre Geschichte",
+   "official_channel": null,
+   "view_count": 154,
+   "like_count": null,
+   "seconds": 506,
+   "date": "20261225",
+   "caption_language": "de",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  }
+ ],
+ "five": [
+  "7PNBunBiF5M"
+ ]
+}

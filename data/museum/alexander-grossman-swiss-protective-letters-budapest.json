@@ -311,7 +311,8 @@
    "media": [
     "m1",
     "m2",
-    "m4"
+    "m3",
+    "m10"
    ]
   },
   {
@@ -381,7 +382,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -539,7 +542,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s7",
@@ -769,9 +774,11 @@
     ]
    ],
    "media": [
-    "m3",
     "m5",
-    "m6"
+    "m7",
+    "m8",
+    "m9",
+    "m11"
    ]
   }
  ],
@@ -1706,6 +1713,43 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss%20Schutzpass%2029%20April%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Swiss legation in Budapest, signed by Carl Lutz.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1944-04-29",
+   "width": 681,
+   "height": 1024,
+   "caption": "דרכון חסות של הנציגות השווייצרית בבודפשט, 29 באפריל 1944"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20a%20bicskei%20hegyikast%C3%A9ly%20bej%C3%A1rat%C3%A1n%C3%A1l%20kocsij%C3%A1val%20%C3%A9s%20sof%C5%91rj%C3%A9vel%201944%20nyar%C3%A1n.%20Fortepan%20105640.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_a_bicskei_hegyikast%C3%A9ly_bej%C3%A1rat%C3%A1n%C3%A1l_kocsij%C3%A1val_%C3%A9s_sof%C5%91rj%C3%A9vel_1944_nyar%C3%A1n._Fortepan_105640.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 105640 : Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi. archive copy at the Wayback Machine",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944",
+   "width": 5382,
+   "height": 3797,
+   "caption": "קרל לוץ ליד מכוניתו ונהגו בכניסה לאחוזה בביצ'קה, קיץ 1944"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20fortepan%20105824.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_fortepan_105824.jpg",
    "source_name": "Wikimedia Commons",
@@ -1723,25 +1767,64 @@
    "caption": "הדיפלומט השווייצרי קרל לוץ, 1944"
   },
   {
-   "id": "m4",
+   "id": "m6",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss%20Schutzpass%2029%20April%201944.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20memorial%2C%20Glass%20House%2C%20Lip%C3%B3tv%C3%A1ros%2C%202016%20Budapest.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_memorial,_Glass_House,_Lip%C3%B3tv%C3%A1ros,_2016_Budapest.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Swiss legation in Budapest, signed by Carl Lutz.",
-   "licence": "Public domain",
+   "credit": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s3"
+    "s6"
    ],
-   "date": "1944-04-29",
-   "width": 681,
-   "height": 1024,
-   "caption": "דרכון חסות של הנציגות השווייצרית בבודפשט, 29 באפריל 1944"
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2016",
+   "width": 1794,
+   "height": 3112,
+   "caption": "לוח לזכר קרל לוץ בבית הזכוכית ברחוב ואדאס 29 בבודפשט, 2016"
   },
   {
-   "id": "m5",
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bimtuta",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-10-12",
+   "width": 1512,
+   "height": 1570,
+   "caption": "אנדרטה לקרל לוץ, חסיד אומות העולם, בכיכר החירות בבודפשט"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%20-%20Carl%20Lutz%20Memorial.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Carl_Lutz_Memorial.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sumit Surai",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-12-27",
+   "width": 3832,
+   "height": 4880,
+   "caption": "אנדרטה מברונזה ברחוב דוב בבודפשט לזכר המצילים בהנהגת קרל לוץ, 2018"
+  },
+  {
+   "id": "m9",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CarlLuztFotoThalerTamas.JPG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:CarlLuztFotoThalerTamas.JPG",
@@ -1760,7 +1843,26 @@
    "caption": "לוח זיכרון לקרל לוץ ברובע המצודה בבודפשט"
   },
   {
-   "id": "m6",
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%2C%20Budapest%2C%20Werb%C5%91czy%20utca%201.%201943-ban.%20Fortepan%20105655.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz,_Budapest,_Werb%C5%91czy_utca_1._1943-ban._Fortepan_105655.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 105655 : Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1943",
+   "width": 5394,
+   "height": 3354,
+   "caption": "קרל לוץ בבית ברחוב ורבצי 1 בבודפשט, 1943"
+  },
+  {
+   "id": "m11",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BudapestMemorialJustes001.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:BudapestMemorialJustes001.jpg",

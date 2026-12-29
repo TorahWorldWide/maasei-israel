@@ -165,7 +165,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m5",
+    "m6"
    ]
   },
   {
@@ -467,7 +469,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -511,7 +516,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m4",
+    "m7",
+    "m8"
    ]
   },
   {
@@ -1602,6 +1609,42 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20view%20of%20Casablanca%20harbour%20on%2016%20November%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Casablanca_harbour_on_16_November_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "USN",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1942-11-16",
+   "width": 900,
+   "height": 715,
+   "caption": "Casablanca harbor from the air, 16 November 1942, eight days after the invasion"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9_%D8%A7%D9%84%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Geographical Section, General Staff No. 4241 Army Map Service, US Army, Washington DC, 103026",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2007-01-05",
+   "width": 7074,
+   "height": 4169,
+   "caption": "Town plan of Casablanca, 1942"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/80-G-19921%20%2816870955287%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:80-G-19921_(16870955287).jpg",
    "source_name": "Wikimedia Commons",
@@ -1618,7 +1661,7 @@
    "caption": "The damaged French ship Porthos in Casablanca harbor, early in the U.S. campaign"
   },
   {
-   "id": "m3",
+   "id": "m5",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca-port.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Casablanca-port.jpg",
@@ -1635,6 +1678,79 @@
    "width": 5872,
    "height": 3853,
    "caption": "Ships in the port of Casablanca, 2018"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hag%20lugasi2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hag_lugasi2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sf2000",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-19",
+   "width": 2151,
+   "height": 3181,
+   "caption": "Passover Haggadah published by Lugasi, Casablanca, 1940s"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Operation%20Torch%20-%20message%20from%20the%20president%20of%20United%20States%20to%20the%20citizens%20of%20Casablanca.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Operation_Torch_-_message_from_the_president_of_United_States_to_the_citizens_of_Casablanca.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Goverment of United States",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1942",
+   "width": 819,
+   "height": 648,
+   "caption": "Flyer in French and Arabic that Allied forces handed out in Casablanca, 1942"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Petit%20Marocain%20November%2012%2C%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Petit_Marocain_November_12,_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Le Petit Marocain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1942-11-12",
+   "width": 6988,
+   "height": 9761,
+   "caption": "Front page of the newspaper Le Petit Marocain, Casablanca, 12 November 1942"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Petit%20Marocain%20November%208%2C%201942.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Petit_Marocain_November_8,_1942.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Le Petit Marocain",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1942-11-08",
+   "width": 6988,
+   "height": 9761,
+   "caption": "Front page of the newspaper Le Petit Marocain, Casablanca, 8 November 1942"
   }
  ],
  "check": {

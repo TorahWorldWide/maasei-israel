@@ -507,7 +507,11 @@
     "m2",
     "m3",
     "m5",
-    "m6"
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -1663,6 +1667,25 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20comm%C3%A9morative%20du%20sauvetage%20des%20juifs%20au%20Chambon%20sur%20Lignon.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_comm%C3%A9morative_du_sauvetage_des_juifs_au_Chambon_sur_Lignon.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pensées de Pascal",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2007",
+   "width": 3485,
+   "height": 2491,
+   "caption": "Plaque on the school in Le Chambon-sur-Lignon recalling the rescue of Jews"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9%20Trocm%C3%A9%2C%20Roger%20Darcissac%2C%20Edourd%20Theis%20-%20mars%201943.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Trocm%C3%A9,_Roger_Darcissac,_Edourd_Theis_-_mars_1943.jpg",
    "source_name": "Wikimedia Commons",
@@ -1677,25 +1700,6 @@
    "width": 900,
    "height": 1231,
    "caption": "André Trocmé, Roger Darcissac and Edouard Theis after their captivity, March 1943"
-  },
-  {
-   "id": "m3",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Chambon-sur-Lignon%20%2813879456943%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chambon-sur-Lignon_(13879456943).jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Jeanne Menjoulet from Paris, France",
-   "licence": "CC BY 2.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s6"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2019",
-   "width": 4608,
-   "height": 3072,
-   "caption": "Rue de la Poste in Le Chambon-sur-Lignon"
   },
   {
    "id": "m4",
@@ -1719,6 +1723,25 @@
   {
    "id": "m5",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Chambon-sur-Lignon%20%2813879456943%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chambon-sur-Lignon_(13879456943).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeanne Menjoulet from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019",
+   "width": 4608,
+   "height": 3072,
+   "caption": "Rue de la Poste in Le Chambon-sur-Lignon"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andre%20and%20magda%20trocme%20tree.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Andre_and_magda_trocme_tree.jpg",
    "source_name": "Wikimedia Commons",
@@ -1736,23 +1759,77 @@
    "caption": "The tree planted at Yad Vashem honoring André and Magda Trocmé, 2015"
   },
   {
-   "id": "m6",
+   "id": "m7",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Chambon-sur-Lignon%20%28Haute-Loire%2C%20Fr%29%20mairie.JPG?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Le_Chambon-sur-Lignon_(Haute-Loire,_Fr)_mairie.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger%20Darcissac%20in%201943.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Roger_Darcissac_in_1943.png",
    "source_name": "Wikimedia Commons",
-   "credit": "Havang(nl)",
-   "licence": "CC0",
+   "credit": "Anonymous Unknown author , no author discolusure; said \"Credit: null\" in the source.",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s6"
    ],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2010-06-12",
-   "width": 4000,
-   "height": 3000,
-   "caption": "The town hall of Le Chambon-sur-Lignon, 2010"
+   "date": "1943",
+   "width": 329,
+   "height": 317,
+   "caption": "Teacher Roger Darcissac, Righteous Among the Nations, February 1943"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20du%20Chambon-sur-Lignon%20%2816283636830%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Temple_du_Chambon-sur-Lignon_(16283636830).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jeanne Menjoulet from Paris, France",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019",
+   "width": 4566,
+   "height": 2994,
+   "caption": "The Protestant church in Le Chambon-sur-Lignon"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasteur%20Andr%C3%A9%20Trocm%C3%A9.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Pasteur_Andr%C3%A9_Trocm%C3%A9.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author , no autour disclosure",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1941",
+   "width": 239,
+   "height": 350,
+   "caption": "Pastor André Trocmé, Righteous Among the Nations, about 1941"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trocme%20Eyjeaux%201943.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trocme_Eyjeaux_1943.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Arch. Jacqueline Gregory",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944",
+   "width": 480,
+   "height": 328,
+   "caption": "Pastors Theis and Trocmé held at Saint-Paul-d'Eyjeaux, February 1943"
   }
  ],
  "check": {

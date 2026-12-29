@@ -248,7 +248,7 @@
    ],
    "media": [
     "m2",
-    "m9"
+    "m10"
    ]
   },
   {
@@ -317,7 +317,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -434,7 +436,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -745,10 +750,8 @@
    ],
    "media": [
     "m3",
-    "m5",
     "m6",
-    "m7",
-    "m8"
+    "m7"
    ]
   }
  ],
@@ -1631,6 +1634,24 @@
   {
    "id": "m5",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mgr%20R%C3%A9mond%20-%20btv1b53220873n.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mgr_R%C3%A9mond_-_btv1b53220873n.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Agence Rol. Agence photographique (commanditaire)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1929",
+   "width": 6134,
+   "height": 8502,
+   "caption": "Monsignor Paul Rémond, 1929"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20Place%20Moussa%20Odette%20Abadi%20-%20Paris%20XII%20%28FR75%29%20-%202021-05-26%20-%201.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_Place_Moussa_Odette_Abadi_-_Paris_XII_(FR75)_-_2021-05-26_-_1.jpg",
    "source_name": "Wikimedia Commons",
@@ -1646,25 +1667,6 @@
    "width": 3243,
    "height": 2632,
    "caption": "The street sign of Place Moussa et Odette Abadi in Paris's 12th arrondissement, 2021."
-  },
-  {
-   "id": "m6",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombe%20de%20Moussa%20et%20Odette%20Abadi.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Tombe_de_Moussa_et_Odette_Abadi.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Lechat",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s10"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2020",
-   "width": 3456,
-   "height": 4608,
-   "caption": "The grave of Moussa and Odette Abadi, née Rosenstock, at Montparnasse Cemetery in Paris."
   },
   {
    "id": "m7",
@@ -1688,24 +1690,42 @@
   {
    "id": "m8",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Place%20Moussa-et-Odette-Abadi%205.JPG?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Place_Moussa-et-Odette-Abadi_5.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nice%2Ccath%C3%A9drale%2Cint%C3%A9rieur54%2Cchapelle%20des%20%C3%A9v%C3%AAques4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Nice,cath%C3%A9drale,int%C3%A9rieur54,chapelle_des_%C3%A9v%C3%AAques4.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "LPLT",
-   "licence": "CC BY-SA 3.0",
+   "credit": "Finoskov",
+   "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s10"
+    "s5"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2011-04-14",
-   "width": 2014,
-   "height": 1510,
-   "caption": "Place Moussa et Odette Abadi in Paris, 2011."
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-25",
+   "width": 3995,
+   "height": 2245,
+   "caption": "Busts of bishops Paul Rémond and Louis-Marie Ricard, Sainte-Réparate Cathedral, Nice, 2016"
   },
   {
    "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mgr%20Paul%20R%C3%A9mond%20%281873-1963%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mgr_Paul_R%C3%A9mond_(1873-1963).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sadi-Photo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1933",
+   "width": 715,
+   "height": 1035,
+   "caption": "Portrait of Paul Rémond, bishop of Nice, 1933"
+  },
+  {
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19-1-26%2C%20Nice%2C%20Promenade%20des%20Anglais%20%28promeneurs%29%20-%20btv1b53156952g.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:19-1-26,_Nice,_Promenade_des_Anglais_(promeneurs)_-_btv1b53156952g.jpg",

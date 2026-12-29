@@ -447,7 +447,8 @@
    ],
    "media": [
     "m5",
-    "m6"
+    "m6",
+    "m7"
    ]
   },
   {
@@ -659,7 +660,7 @@
     ]
    ],
    "media": [
-    "m7"
+    "m9"
    ]
   },
   {
@@ -734,7 +735,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   }
  ],
  "disagreements": [
@@ -1692,25 +1695,6 @@
   {
    "id": "m5",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lotka-Volterra%20analytical%20solution.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Lotka-Volterra_analytical_solution.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "Ami-de-la-Terre",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2021-09-14",
-   "width": 913,
-   "height": 685,
-   "caption": "Graph of a solution of the Lotka-Volterra predator-prey model: both populations rise and fall"
-  },
-  {
-   "id": "m6",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lotka-Volterra.png?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Lotka-Volterra.png",
    "source_name": "Wikimedia Commons",
@@ -1727,7 +1711,63 @@
    "caption": "Graph of the Lotka-Volterra model: prey in red and predators in blue over time"
   },
   {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Espa%C3%A7o%20de%20fase%20para%20as%20equa%C3%A7%C3%B5es%20de%20Lotka%20Volterra..png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Espa%C3%A7o_de_fase_para_as_equa%C3%A7%C3%B5es_de_Lotka_Volterra..png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rsoaresp",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-01-18",
+   "width": 815,
+   "height": 615,
+   "caption": "Curves of the Lotka-Volterra model: number of predators against number of prey"
+  },
+  {
    "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dritte-lotka-volterra-regel.gif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dritte-lotka-volterra-regel.gif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kwindo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-02-26",
+   "width": 400,
+   "height": 225,
+   "caption": "Graph of the third Lotka-Volterra rule: after both groups are cut, prey (red) rise first"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/VolterraCraterSAT.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:VolterraCraterSAT.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "NASA",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2010-10-18",
+   "width": 682,
+   "height": 522,
+   "caption": "The lunar crater Volterra"
+  },
+  {
+   "id": "m9",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sapienza%20entrance%20%2820040201351%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Sapienza_entrance_(20040201351).jpg",

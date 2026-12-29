@@ -348,9 +348,11 @@
    ],
    "media": [
     "m2",
-    "m3",
     "m4",
-    "m5"
+    "m8",
+    "m9",
+    "m10",
+    "m12"
    ]
   },
   {
@@ -473,7 +475,7 @@
     ]
    ],
    "media": [
-    "m6"
+    "m11"
    ]
   },
   {
@@ -535,7 +537,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5",
+    "m6"
+   ]
   },
   {
    "id": "s8",
@@ -1670,20 +1676,21 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gregori%20Warchavchik%2C%20Fundo%20Correio%20da%20Manh%C3%A3.tif?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Gregori_Warchavchik,_Fundo_Correio_da_Manh%C3%A3.tif",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20de%20Warchavchik%20It%C3%A1polis%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_de_Warchavchik_It%C3%A1polis_01.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Unknown Unknown",
-   "licence": "Public domain",
+   "credit": "Miriam Rezende",
+   "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
    "role": "deed",
    "illustrates": [
-    "s4"
+    "s7"
    ],
-   "date": "1966",
-   "width": 2448,
-   "height": 2117,
-   "caption": "Gregori Warchavchik's house at night, from the Correio da Manhã newspaper archive"
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-27",
+   "width": 2657,
+   "height": 1772,
+   "caption": "Warchavchik's house on Itápolis Street, São Paulo, 2015"
   },
   {
    "id": "m4",
@@ -1707,39 +1714,40 @@
   {
    "id": "m5",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20modernista%20III.JPG?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_modernista_III.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20de%20Warchavchik%20It%C3%A1polis%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_de_Warchavchik_It%C3%A1polis_03.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "FlaviaC",
-   "licence": "CC BY-SA 3.0",
+   "credit": "Miriam Rezende",
+   "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
    "role": "deed",
    "illustrates": [
-    "s4"
+    "s7"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2009",
-   "width": 640,
-   "height": 480,
-   "caption": "The Casa Modernista on Santa Cruz Street, 2009"
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-04-20",
+   "width": 2480,
+   "height": 1772,
+   "caption": "The garden terrace of Warchavchik's house on Itápolis Street, 2010"
   },
   {
    "id": "m6",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klabin%20family.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Klabin_family.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20de%20Warchavchik%20It%C3%A1polis%2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_de_Warchavchik_It%C3%A1polis_05.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Unknown author Unknown author",
-   "licence": "Public domain",
+   "credit": "Miriam Rezende",
+   "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s6"
+    "s7"
    ],
-   "date": "1900",
-   "width": 468,
-   "height": 621,
-   "caption": "The Klabin family: Bertha and Maurício with Jenny, Luisa, Mina and Emannuel"
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010-04-20",
+   "width": 1772,
+   "height": 2480,
+   "caption": "A door in Warchavchik's house on Itápolis Street, 2010"
   },
   {
    "id": "m7",
@@ -1759,6 +1767,100 @@
    "width": 640,
    "height": 457,
    "caption": "Astúrias beach, Guarujá, with the Casa da Pedra, a work by Warchavchik, 2008"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acesso.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Acesso.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "FlaviaC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 640,
+   "height": 480,
+   "caption": "The canopy and entrance of the Santa Cruz Street house after its 1934 renovation, 2009"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Modernista%20Santa%20Cruz%202024.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_Modernista_Santa_Cruz_2024.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cassio Sabacão",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2024-01-25",
+   "width": 3072,
+   "height": 4608,
+   "caption": "A wall on the upper floor of the Casa Modernista on Santa Cruz Street, 2024"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20modernista%20III.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_modernista_III.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "FlaviaC",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009",
+   "width": 640,
+   "height": 480,
+   "caption": "The Casa Modernista on Santa Cruz Street, 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klabin%20family.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Klabin_family.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1900",
+   "width": 468,
+   "height": 621,
+   "caption": "The Klabin family: Bertha and Maurício with Jenny, Luisa, Mina and Emannuel"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Modernista%20da%20Rua%20Santa%20Cruz.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Casa_Modernista_da_Rua_Santa_Cruz.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabigeraldelli",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-27",
+   "width": 4752,
+   "height": 3168,
+   "caption": "The door with red grilles at the Casa Modernista on Santa Cruz Street, 2016"
   }
  ],
  "check": {

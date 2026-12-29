@@ -310,7 +310,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -393,7 +396,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -543,7 +549,7 @@
     ]
    ],
    "media": [
-    "m5"
+    "m9"
    ]
   },
   {
@@ -600,7 +606,7 @@
     ]
    ],
    "media": [
-    "m4"
+    "m5"
    ]
   },
   {
@@ -664,7 +670,7 @@
     ]
    ],
    "media": [
-    "m3"
+    "m4"
    ]
   },
   {
@@ -715,7 +721,7 @@
    ],
    "media": [
     "m6",
-    "m7"
+    "m10"
    ]
   }
  ],
@@ -1712,6 +1718,25 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/BehistunInscriptiondetail.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:BehistunInscriptiondetail.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KendallKDown",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1967",
+   "width": 1280,
+   "height": 841,
+   "caption": "תקריב של כתב היתדות החקוק בסלע בכתובת בהיסטון, 1967"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Oppert%20par%20E.Pirou.JPEG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Jules_Oppert_par_E.Pirou.JPEG",
    "source_name": "Wikimedia Commons",
@@ -1728,7 +1753,7 @@
    "caption": "ז'ול אופרט, צילום של אז'ן פירו, 1883"
   },
   {
-   "id": "m4",
+   "id": "m5",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julius%20N.%20Oppert%20%28cropped%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Julius_N._Oppert_(cropped).jpg",
@@ -1746,7 +1771,61 @@
    "caption": "חוקר המזרח ז'ול אופרט עם עיטורים על חליפתו, המאה ה-19"
   },
   {
-   "id": "m5",
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20de%20Jules%20Oppert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_de_Jules_Oppert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "B. Lion",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1950",
+   "width": 341,
+   "height": 374,
+   "caption": "דיוקן של ז'ול אופרט מאת ב' ליון, מאוסף רמי אופרט"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Tranchand-Foto%201853%20Khorsabad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Tranchand-Foto_1853_Khorsabad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Tranchand",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1853",
+   "width": 750,
+   "height": 708,
+   "caption": "שער ענק ובו שני שוורים עם ראש אדם, בחפירות ויקטור פלאס בחורסבאד, 1853"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gabriel%20Tranchand%20%E2%80%93%20Photo%201852%20Khorsabad.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gabriel_Tranchand_%E2%80%93_Photo_1852_Khorsabad.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gabriel Tranchard",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1852",
+   "width": 1643,
+   "height": 2048,
+   "caption": "ויקטור פלאס וגבריאל טרנשאן ליד פסל אשורי בשער ארמון סרגון השני, 1852"
+  },
+  {
+   "id": "m9",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photographie%20de%20Jules%20Oppert.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Photographie_de_Jules_Oppert.jpg",
@@ -1764,7 +1843,7 @@
    "caption": "ז'ול אופרט, צילום מאוסף רמי אופרט, המאה ה-19"
   },
   {
-   "id": "m6",
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules%20Oppert.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Jules_Oppert.jpg",
@@ -1781,22 +1860,22 @@
    "caption": "ז'ול אופרט, בלשן וחוקר המזרח הקדום"
   },
   {
-   "id": "m7",
+   "id": "m11",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20de%20Jules%20Oppert.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_de_Jules_Oppert.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Behistuntexte.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Behistuntexte.png",
    "source_name": "Wikimedia Commons",
-   "credit": "B. Lion",
-   "licence": "Public domain",
+   "credit": "Unknown author",
+   "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
-   "role": "deed",
+   "role": "related",
    "illustrates": [
-    "s10"
+    "s5"
    ],
-   "date": "1950",
-   "width": 341,
-   "height": 374,
-   "caption": "דיוקן של ז'ול אופרט מאת ב' ליון, מאוסף רמי אופרט"
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "width": 1036,
+   "height": 1210,
+   "caption": "דף מודפס בגרמנית: טקסטים מכתובת בהיסטון, כתב יתדות עם תעתיק ותרגום"
   }
  ],
  "check": {

@@ -414,7 +414,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -637,8 +639,8 @@
     ]
    ],
    "media": [
-    "m2",
-    "m3"
+    "m3",
+    "m4"
    ]
   },
   {
@@ -688,7 +690,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -1716,6 +1722,25 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaque%20%C3%A0%20la%20m%C3%A9moire%20de%20Marianne%20COHN%20et%20Ernest%20Lambert%20%C3%A0%20Grenoble.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Plaque_%C3%A0_la_m%C3%A9moire_de_Marianne_COHN_et_Ernest_Lambert_%C3%A0_Grenoble.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jvillafruela",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-08-06",
+   "width": 1592,
+   "height": 2423,
+   "caption": "לוח בגרנובל לזכר מריאן כהן וארנסט למבר"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1985-0417-15%2C%20Ravensbr%C3%BCck%2C%20Konzentrationslager.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-0417-15,_Ravensbr%C3%BCck,_Konzentrationslager.jpg",
    "source_name": "Wikimedia Commons",
@@ -1733,7 +1758,7 @@
    "caption": "אסירות בעבודת פרך במחנה הריכוז רוונסבריק, 1939"
   },
   {
-   "id": "m3",
+   "id": "m4",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015%2009%2015%20KZ%20Ravensbr%C3%BCck%20Texled%20Weberei%20IMG%203054.JPG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:2015_09_15_KZ_Ravensbr%C3%BCck_Texled_Weberei_IMG_3054.JPG",
@@ -1750,6 +1775,63 @@
    "width": 606,
    "height": 435,
    "caption": "אסירות עובדות במפעל האריגה במחנה רוונסבריק"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20annemasse%20on%20april%202024%20from%20saleve.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_annemasse_on_april_2024_from_saleve.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Blackberrijack",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-04-04",
+   "width": 908,
+   "height": 1210,
+   "caption": "העיר אנמאס במבט מהר סאלב, אפריל 2024"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne%20Cohn%20plaque%20Yad%20Vashem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marianne_Cohn_plaque_Yad_Vashem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ehud Amir",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-12-27",
+   "width": 1536,
+   "height": 2048,
+   "caption": "לוח ביד ושם לזכר מריאן כהן, לוחמת המחתרת היהודית בצרפת"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20Wulfila%20Ufer%2052%20%28Templ%29%20Marianne%20Cohn.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_Wulfila_Ufer_52_(Templ)_Marianne_Cohn.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-26",
+   "width": 2093,
+   "height": 2131,
+   "caption": "אבן נגף לזכר מריאן כהן בברלין, 2011"
   }
  ],
  "check": {

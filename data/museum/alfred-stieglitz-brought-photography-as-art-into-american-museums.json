@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m25"
  ],
  "glance": [
   {
@@ -332,6 +332,7 @@
     ]
    ],
    "media": [
+    "m29",
     "m2",
     "m9",
     "m14"
@@ -495,7 +496,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m25"
+   ]
   },
   {
    "id": "s7",
@@ -562,6 +565,7 @@
     ]
    ],
    "media": [
+    "m28",
     "m15",
     "m16",
     "m17",
@@ -608,6 +612,7 @@
     ]
    ],
    "media": [
+    "m27",
     "m11"
    ]
   },
@@ -744,6 +749,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m1",
     "m2",
     "m3",
@@ -1575,6 +1581,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CTxofXcJWVI",
+   "youtube_id": "CTxofXcJWVI",
+   "source_page": "https://www.youtube.com/watch?v=CTxofXcJWVI",
+   "source_name": "The Met",
+   "credit": "The Met",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה במטרופוליטן של ליסה מסינג'ר על אוסף סטיגליץ, תערוכת מאטיס הראשונה באמריקה ופיקאסו שנדחה",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w3Cy1wUREvo",
+   "youtube_id": "w3Cy1wUREvo",
+   "source_page": "https://www.youtube.com/watch?v=w3Cy1wUREvo",
+   "source_name": "The Met",
+   "credit": "The Met",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאות במטרופוליטן של ג'ואל סמית' ושרה גרינו על סטיגליץ וסטייכן, כולל המתנות הראשונות של תצלומים למוזיאון",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PNn6H4SEgQc",
+   "youtube_id": "PNn6H4SEgQc",
+   "source_page": "https://www.youtube.com/watch?v=PNn6H4SEgQc",
+   "source_name": "Milan Mate",
+   "credit": "Milan Mate",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי של אמריקן מאסטרס על סטיגליץ, עם דבריו וחוקרים, על 291 ועל גלריית אולברייט שקנתה תצלומים",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m28",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Uqh28IXtcuc",
+   "youtube_id": "Uqh28IXtcuc",
+   "source_page": "https://www.youtube.com/watch?v=Uqh28IXtcuc",
+   "source_name": "Fundación Mapfre",
+   "credit": "Fundación Mapfre",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של שרה גרינו בתרגום לספרדית על סטיגליץ ועל הדו שיח בין אמנות מודרנית לצילום בגלריה 291",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m29",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=u70S5OjSu0U",
+   "youtube_id": "u70S5OjSu0U",
+   "source_page": "https://www.youtube.com/watch?v=u70S5OjSu0U",
+   "source_name": "Developing Tank",
+   "credit": "Developing Tank",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הסבר על סטיגליץ: קאמרה נוטס, פוטו סצשן, קאמרה וורק והגלריה שפתח כדי להציג תצלומים כראוי",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

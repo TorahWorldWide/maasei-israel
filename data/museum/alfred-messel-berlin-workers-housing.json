@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -612,6 +612,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m13",
     "m5",
     "m6",
     "m7"
@@ -687,6 +689,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m8",
     "m11"
    ]
@@ -1594,6 +1597,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=cdA7Br7tZIA",
+   "youtube_id": "cdA7Br7tZIA",
+   "source_page": "https://www.youtube.com/watch?v=cdA7Br7tZIA",
+   "source_name": "Orte von Gestern",
+   "credit": "Orte von Gestern",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על כלבו ורטהיים בברלין, חזית האבן והזכוכית שתכנן מסל, וגורל הבניין עד הריסתו.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gk9AAQQJ2go",
+   "youtube_id": "Gk9AAQQJ2go",
+   "source_page": "https://www.youtube.com/watch?v=Gk9AAQQJ2go",
+   "source_name": "szymexx1",
+   "credit": "szymexx1",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על חייו של גאורג ורטהיים, ובו פתיחת הכלבו שתכנן מסל בשנת 1897 וחזיתו המיוחדת.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OJXRZiPhOGc",
+   "youtube_id": "OJXRZiPhOGc",
+   "source_page": "https://www.youtube.com/watch?v=OJXRZiPhOGc",
+   "source_name": "Hessisches Landesmuseum Darmstadt",
+   "credit": "Hessisches Landesmuseum Darmstadt",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית של המוזיאון ההסי בדרמשטדט, שבו איש המוזיאון מסביר איך תכנן מסל אולמות בסגנון כל תקופה.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -169,6 +169,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m1",
     "m12",
     "m13"
@@ -286,6 +287,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m16"
    ]
   },
@@ -458,6 +460,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m3",
     "m4"
    ]
@@ -597,6 +600,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m10"
    ]
   },
@@ -718,6 +722,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m14",
     "m15",
     "m17"
@@ -1727,6 +1732,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-mDs8ddy_Qg",
+   "youtube_id": "-mDs8ddy_Qg",
+   "source_page": "https://www.youtube.com/watch?v=-mDs8ddy_Qg",
+   "source_name": "ProMedia",
+   "credit": "ProMedia",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בספרדית של דויטשה ולה על אנדרה סיטרואן: מוצא משפחתו, מפעל הפגזים בז'אוול והמכונית ההמונית.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GDHsbRvnwBU",
+   "youtube_id": "GDHsbRvnwBU",
+   "source_page": "https://www.youtube.com/watch?v=GDHsbRvnwBU",
+   "source_name": "SLICE Qui ?",
+   "credit": "SLICE Qui ?",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בצרפתית על סיטרואן, עם נכדו ומומחים, על הדגם א', רשת הסוכנים והשלט על מגדל אייפל.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=f1OKGBkRWdw",
+   "youtube_id": "f1OKGBkRWdw",
+   "source_page": "https://www.youtube.com/watch?v=f1OKGBkRWdw",
+   "source_name": "ISSIMI Official",
+   "credit": "ISSIMI Official",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על הדגם די אס, שנפתח בתיאור קצר של דרכו של סיטרואן מפגזים לייצור המוני של מכוניות.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b4Omk8eEo0c",
+   "youtube_id": "b4Omk8eEo0c",
+   "source_page": "https://www.youtube.com/watch?v=b4Omk8eEo0c",
+   "source_name": "Old Money Documentaries",
+   "credit": "Old Money Documentaries",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית על חייו של סיטרואן, מגלגלי השיניים ועד ישיבת ינואר 1935 שבה מסר את החברה לנושיו.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=nsJ1Env__00",
+   "youtube_id": "nsJ1Env__00",
+   "source_page": "https://www.youtube.com/watch?v=nsJ1Env__00",
+   "source_name": "Passionnément Citroën",
+   "credit": "Passionnément Citroën",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סקירה בצרפתית של סיטרואן טיפוס א, המכונית הראשונה של החברה משנת 1919, מחירה הזול ופרטיה",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

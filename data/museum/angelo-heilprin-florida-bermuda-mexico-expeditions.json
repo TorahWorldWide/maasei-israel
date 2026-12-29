@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -716,6 +716,10 @@
     ]
    ],
    "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m18",
     "m10",
     "m11",
     "m12",
@@ -1490,6 +1494,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kLz26z0oj7s",
+   "youtube_id": "kLz26z0oj7s",
+   "source_page": "https://www.youtube.com/watch?v=kLz26z0oj7s",
+   "source_name": "Rien que les faits",
+   "credit": "Rien que les faits",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בצרפתית על חורבן סן פייר בשנת 1902, ובו היילפרין מוצא דפי מחברת בהריסות ומבקר אצל כומר במורן רוז׳",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=twvN5zlAXfg",
+   "youtube_id": "twvN5zlAXfg",
+   "source_page": "https://www.youtube.com/watch?v=twvN5zlAXfg",
+   "source_name": "theUNKNOWN_tv",
+   "credit": "theUNKNOWN_tv",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט באנגלית על היעלמות ג'ון ורהוף בגרינלנד ב־1892, ובו ספינת ההצלה של היילפרין והחיפושים שבהם השתתפה",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=W02enz98fyY",
+   "youtube_id": "W02enz98fyY",
+   "source_page": "https://www.youtube.com/watch?v=W02enz98fyY",
+   "source_name": "Atlas das Tragédias",
+   "credit": "Atlas das Tragédias",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בפורטוגזית על התפרצות הר פלה בשנת 1902, ובו היילפרין מטפס לשפת הלוע ומודד את חום הקרקע",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=82xRrg_ZQPQ",
+   "youtube_id": "82xRrg_ZQPQ",
+   "source_page": "https://www.youtube.com/watch?v=82xRrg_ZQPQ",
+   "source_name": "The Inquiry Files",
+   "credit": "The Inquiry Files",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית על אסון הר פלה ב־1902, הבנוי על ספרו של אנג'לו היילפרין ועל שיפוטו את ועדת המומחים",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

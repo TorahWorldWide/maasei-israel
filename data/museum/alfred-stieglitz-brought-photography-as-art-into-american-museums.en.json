@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m25"
  ],
  "glance": [
   {
@@ -332,6 +332,7 @@
     ]
    ],
    "media": [
+    "m29",
     "m2",
     "m9",
     "m14"
@@ -495,7 +496,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m25"
+   ]
   },
   {
    "id": "s7",
@@ -562,6 +565,7 @@
     ]
    ],
    "media": [
+    "m28",
     "m15",
     "m16",
     "m17",
@@ -608,6 +612,7 @@
     ]
    ],
    "media": [
+    "m27",
     "m11"
    ]
   },
@@ -744,6 +749,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m1",
     "m2",
     "m3",
@@ -1575,6 +1581,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CTxofXcJWVI",
+   "youtube_id": "CTxofXcJWVI",
+   "source_page": "https://www.youtube.com/watch?v=CTxofXcJWVI",
+   "source_name": "The Met",
+   "credit": "The Met",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Met curator Lisa Messinger on Stieglitz's collection, 291's first American Matisse show and the Picassos the museum declined.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w3Cy1wUREvo",
+   "youtube_id": "w3Cy1wUREvo",
+   "source_page": "https://www.youtube.com/watch?v=w3Cy1wUREvo",
+   "source_name": "The Met",
+   "credit": "The Met",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Met lectures by Joel Smith and Sarah Greenough on Stieglitz and Steichen at 291, opening with his first photo gifts to the museum.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PNn6H4SEgQc",
+   "youtube_id": "PNn6H4SEgQc",
+   "source_page": "https://www.youtube.com/watch?v=PNn6H4SEgQc",
+   "source_name": "Milan Mate",
+   "credit": "Milan Mate",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "American Masters documentary with Stieglitz's words and historians on Photo-Secession, 291 and the Albright Gallery buying photographs.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m28",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Uqh28IXtcuc",
+   "youtube_id": "Uqh28IXtcuc",
+   "source_page": "https://www.youtube.com/watch?v=Uqh28IXtcuc",
+   "source_name": "Fundación Mapfre",
+   "credit": "Fundación Mapfre",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Lecture by Sarah Greenough, heard in Spanish translation, on Stieglitz and the dialogue between modern art and photography at 291.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m29",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=u70S5OjSu0U",
+   "youtube_id": "u70S5OjSu0U",
+   "source_page": "https://www.youtube.com/watch?v=u70S5OjSu0U",
+   "source_name": "Developing Tank",
+   "credit": "Developing Tank",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Explainer on how Stieglitz used Camera Notes, the Photo-Secession, Camera Work and 291 to win photography a place as art.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

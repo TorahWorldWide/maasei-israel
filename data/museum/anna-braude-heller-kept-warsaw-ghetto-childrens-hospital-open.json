@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -427,7 +427,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -494,6 +496,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m4",
     "m5",
     "m7"
@@ -697,7 +700,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -1735,6 +1742,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=poVO30yQ_kk",
+   "youtube_id": "poVO30yQ_kk",
+   "source_page": "https://www.youtube.com/watch?v=poVO30yQ_kk",
+   "source_name": "Muzeum Getta Warszawskiego",
+   "credit": "Muzeum Getta Warszawskiego",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בפולנית: אווה הלר אקבלד, נכדת הרופאה, מסיירת בבית החולים ומספרת שסבתה סירבה לעזוב את הגטו והצילה אותה",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SZIaODugY2A",
+   "youtube_id": "SZIaODugY2A",
+   "source_page": "https://www.youtube.com/watch?v=SZIaODugY2A",
+   "source_name": "Muzeum Getta Warszawskiego",
+   "credit": "Muzeum Getta Warszawskiego",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע קצר בפולנית: הנכדה אווה הלר מספרת שהוברחה מהגטו כשהיא מורדמת בתרופה שכנראה נתנה לה סבתה",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "pl"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=z9U5t6zCA_E",
+   "youtube_id": "z9U5t6zCA_E",
+   "source_page": "https://www.youtube.com/watch?v=z9U5t6zCA_E",
+   "source_name": "Muzeum Getta Warszawskiego",
+   "credit": "Muzeum Getta Warszawskiego",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בפולנית: ההיסטוריון ד״ר יאצק קוניק מספר כיצד פתחה מחדש את בית החולים והמשיכה לטפל בילדים בגטו",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=m-c3wA6a8EU",
+   "youtube_id": "m-c3wA6a8EU",
+   "source_page": "https://www.youtube.com/watch?v=m-c3wA6a8EU",
+   "source_name": "Muzeum Getta Warszawskiego",
+   "credit": "Muzeum Getta Warszawskiego",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט בפולנית של מוזיאון גטו ורשה על בית החולים, שמספר כיצד הרופאה נשארה עם החולים בהפצצות וסירבה לעזוב את הגטו",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=G37G9VReiOw",
+   "youtube_id": "G37G9VReiOw",
+   "source_page": "https://www.youtube.com/watch?v=G37G9VReiOw",
+   "source_name": "Instytut Pileckiego",
+   "credit": "Instytut Pileckiego",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "דיון בפולנית אחרי הקרנת הבכורה: הנכדה אווה הלר והבמאית מאשה מקרובה על בחירתה של הרופאה להישאר עם הילדים",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
   {
    "id": "m1",
    "kind": "image",

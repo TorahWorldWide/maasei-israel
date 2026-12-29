@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m22"
  ],
  "glance": [
   {
@@ -173,6 +173,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m5",
     "m19",
     "m20",
@@ -337,6 +338,8 @@
     ]
    ],
    "media": [
+    "m22",
+    "m23",
     "m1"
    ]
   },
@@ -542,6 +545,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m2"
    ]
   },
@@ -619,6 +623,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m4",
     "m7",
     "m11",
@@ -1737,6 +1742,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=G1LOJ3VPqNQ",
+   "youtube_id": "G1LOJ3VPqNQ",
+   "source_page": "https://www.youtube.com/watch?v=G1LOJ3VPqNQ",
+   "source_name": "Liszt Institute New York",
+   "credit": "Liszt Institute New York",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בהונגרית מטעם מכון ליסט, עם עורכי סדרת ספרים ומומחים, על צוקור ופוקס ועל ההימור על המלכה אליזבת.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "hu"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tJu--yV4fvc",
+   "youtube_id": "tJu--yV4fvc",
+   "source_page": "https://www.youtube.com/watch?v=tJu--yV4fvc",
+   "source_name": "PénzgyároSOKK",
+   "credit": "PénzgyároSOKK",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בהונגרית על ויליאם פוקס ואדולף צוקור, ובו כיצד צוקור קנה את הזכויות על המלכה אליזבת ובנה את פרמאונט.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "hu"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=FdKj2QYW5hQ",
+   "youtube_id": "FdKj2QYW5hQ",
+   "source_page": "https://www.youtube.com/watch?v=FdKj2QYW5hQ",
+   "source_name": "History Comes to Life",
+   "credit": "History Comes to Life",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הקלטה קצרה שבה מרי פיקפורד נזכרת יחד עם אדולף צוקור בסרטיה ובשמה באורות על בית קולנוע.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=02U7nfXIC4M",
+   "youtube_id": "02U7nfXIC4M",
+   "source_page": "https://www.youtube.com/watch?v=02U7nfXIC4M",
+   "source_name": "davidfilm1",
+   "credit": "davidfilm1",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בהונגרית על חבל זמפלן, מקום הולדתם של צוקור ופוקס, עם ביקור בריצ׳ה ובמתנות ששלח צוקור לכפר.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "hu"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SdO-VQPvCGw",
+   "youtube_id": "SdO-VQPvCGw",
+   "source_page": "https://www.youtube.com/watch?v=SdO-VQPvCGw",
+   "source_name": "Marlowe Dynasty",
+   "credit": "Marlowe Dynasty",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית על אימפריית צוקור: יבוא המלכה אליזבת, חברת השחקנים המפורסמים, פרמאונט של הודקינסון והשכרה בחבילות.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

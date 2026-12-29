@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -716,6 +716,10 @@
     ]
    ],
    "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m18",
     "m10",
     "m11",
     "m12",
@@ -1490,6 +1494,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kLz26z0oj7s",
+   "youtube_id": "kLz26z0oj7s",
+   "source_page": "https://www.youtube.com/watch?v=kLz26z0oj7s",
+   "source_name": "Rien que les faits",
+   "credit": "Rien que les faits",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French documentary on the 1902 ruin of Saint-Pierre; Heilprin finds burnt school notes and visits a priest at Morne-Rouge.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=twvN5zlAXfg",
+   "youtube_id": "twvN5zlAXfg",
+   "source_page": "https://www.youtube.com/watch?v=twvN5zlAXfg",
+   "source_name": "theUNKNOWN_tv",
+   "credit": "theUNKNOWN_tv",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English film on John Verhoeff's 1892 disappearance in Greenland, including the arrival of Heilprin's relief party and the search it joined.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=W02enz98fyY",
+   "youtube_id": "W02enz98fyY",
+   "source_page": "https://www.youtube.com/watch?v=W02enz98fyY",
+   "source_name": "Atlas das Tragédias",
+   "credit": "Atlas das Tragédias",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese documentary on the 1902 Mont Pelée eruption; it tells of Heilprin climbing to the crater rim and measuring ground heat.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=82xRrg_ZQPQ",
+   "youtube_id": "82xRrg_ZQPQ",
+   "source_page": "https://www.youtube.com/watch?v=82xRrg_ZQPQ",
+   "source_name": "The Inquiry Files",
+   "credit": "The Inquiry Files",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English documentary on the 1902 Mont Pelée disaster, built on Angelo Heilprin's book and his verdict on the commission.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

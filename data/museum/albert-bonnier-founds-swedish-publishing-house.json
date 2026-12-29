@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -182,6 +182,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m5"
    ]
   },
@@ -1507,6 +1508,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=19nu0SJBn0M",
+   "youtube_id": "19nu0SJBn0M",
+   "source_page": "https://www.youtube.com/watch?v=19nu0SJBn0M",
+   "source_name": "naringslivshistoria",
+   "credit": "naringslivshistoria",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "אלברט בונייה, מו״ל מהדור השישי, מספר באנגלית על שורשי המשפחה בדרזדן ועל ייסוד ההוצאה בידי אביו הקדמון בגיל 17 בשנת 1837",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

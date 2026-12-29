@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -213,6 +213,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m6",
     "m7",
     "m8"
@@ -676,6 +677,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1",
     "m3"
    ]
@@ -722,6 +724,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m5"
    ]
   }
@@ -1648,6 +1651,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=c2vjj3G3N-w",
+   "youtube_id": "c2vjj3G3N-w",
+   "source_page": "https://www.youtube.com/watch?v=c2vjj3G3N-w",
+   "source_name": "Accademia di Belle Arti di Bologna",
+   "credit": "Accademia di Belle Arti di Bologna",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה באיטלקית של אלנה קוררה ואנדריאה מנגלי מהסינמטק של בולוניה על תצלומי שיקלי, חייו וסרטיו",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OZj074arDKs",
+   "youtube_id": "OZj074arDKs",
+   "source_page": "https://www.youtube.com/watch?v=OZj074arDKs",
+   "source_name": "Domitor Conference",
+   "credit": "Domitor Conference",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה אקדמית באנגלית בכנס דומיטור, ובה אבובקר סנוגו מציג את שיקלי ואת מקומו בתולדות הקולנוע באפריקה",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JfOMBeI8VdE",
+   "youtube_id": "JfOMBeI8VdE",
+   "source_page": "https://www.youtube.com/watch?v=JfOMBeI8VdE",
+   "source_name": "Classic Africa",
+   "credit": "Classic Africa",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר באנגלית על חייו של שיקלי, המצאותיו, צילומיו בצבא ושני סרטי העלילה שכתבה בתו היידה",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

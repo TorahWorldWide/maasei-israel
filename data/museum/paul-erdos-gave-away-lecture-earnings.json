@@ -273,7 +273,7 @@
    "media": [
     "m1",
     "m3",
-    "m5",
+    "m4",
     "m8"
    ]
   },
@@ -359,7 +359,7 @@
     ]
    ],
    "media": [
-    "m4"
+    "m5"
    ]
   },
   {
@@ -717,7 +717,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m10"
    ]
   }
  ],
@@ -1706,25 +1707,6 @@
   {
    "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdos%20budapest%20fall%201992%20%28cropped%20again%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992_(cropped_again).jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Kmhkmh",
-   "licence": "CC BY 3.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by/3.0",
-   "date": "1992",
-   "width": 378,
-   "height": 567,
-   "caption": "פאול ארדש בסמינר לסטודנטים בבודפשט, סתיו 1992"
-  },
-  {
-   "id": "m5",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Erdos%20with%20Terence%20Tao.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Erdos_with_Terence_Tao.jpg",
    "source_name": "Wikimedia Commons",
@@ -1740,6 +1722,25 @@
    "width": 515,
    "height": 348,
    "caption": "ארדש מלמד את טרנס טאו בן ה־10 באוניברסיטת אדלייד, 1985"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdos%20budapest%20fall%201992%20%28cropped%20again%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992_(cropped_again).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kmhkmh",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "1992",
+   "width": 378,
+   "height": 567,
+   "caption": "פאול ארדש בסמינר לסטודנטים בבודפשט, סתיו 1992"
   },
   {
    "id": "m6",
@@ -1815,6 +1816,24 @@
    "width": 3261,
    "height": 3264,
    "caption": "פרופסור אנדרה סמרדי בכנס המתמטיקה הבריטי, לונדון, 2014"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronald%20graham%20juggling.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ronald_graham_juggling.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Peter Vidor",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 629,
+   "height": 637,
+   "caption": "רונלד גראהם מלהטט בכדורים"
   }
  ],
  "check": {

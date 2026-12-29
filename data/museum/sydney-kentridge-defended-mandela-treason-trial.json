@@ -229,7 +229,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m5"
    ]
   },
   {
@@ -292,7 +293,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -376,7 +379,7 @@
    ],
    "media": [
     "m3",
-    "m4"
+    "m9"
    ]
   },
   {
@@ -644,7 +647,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -706,7 +711,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m6",
+    "m7"
    ]
   }
  ],
@@ -1689,25 +1696,6 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/9%202%20258%200020-Old%20Synagogue-Pretoria-s.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:9_2_258_0020-Old_Synagogue-Pretoria-s.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Janek Szymanowski",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s4"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "1988",
-   "width": 1500,
-   "height": 1106,
-   "caption": "בית הכנסת הישן בפרטוריה, אתר מוגן, 1988"
-  },
-  {
-   "id": "m4",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Synagogue%20Paul%20Kruger%20Street%20Pretoria%20009.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Old_Synagogue_Paul_Kruger_Street_Pretoria_009.jpg",
    "source_name": "Wikimedia Commons",
@@ -1723,6 +1711,117 @@
    "width": 4608,
    "height": 3072,
    "caption": "בית הכנסת הישן ברחוב פול קרוגר בפרטוריה, 2013"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/55075%20Albert%20Lutuli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:55075_Albert_Lutuli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leif Ørnelund",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1961-12-11",
+   "width": 452,
+   "height": 571,
+   "caption": "אלברט לותולי, זוכה פרס נובל לשלום, באוסלו, דצמבר 1961"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LuthuliPortrait.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LuthuliPortrait.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eli Weisberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1956",
+   "width": 1242,
+   "height": 1750,
+   "caption": "אלברט לותולי, נשיא הקונגרס הלאומי האפריקני, 1956"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Biko%20on%20Flyer%20for%20Steve%20Biko%20Memorial%20at%20the%20Carver%20Cultural%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cape Argus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1976",
+   "width": 1680,
+   "height": 2600,
+   "caption": "סטיב ביקו, ממנהיגי התודעה השחורה בדרום אפריקה"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver%20Tambo%20%281981%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oliver_Tambo_(1981).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes for Anefo",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "1981-10-19",
+   "width": 860,
+   "height": 1147,
+   "caption": "אוליבר טמבו, יושב ראש הקונגרס הלאומי האפריקני, בביקור בהולנד, 1981"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chancellor%20House%20before%20renovations.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chancellor_House_before_renovations.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jackie05",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-30",
+   "width": 2608,
+   "height": 1952,
+   "caption": "צ'נסלור האוס, בית משרד עורכי הדין של מנדלה וטמבו, לפני השיפוץ, 2010"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oswald%20Pirow.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oswald_Pirow.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "'n Eeu van Vervoer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1935",
+   "width": 396,
+   "height": 599,
+   "caption": "אוסוולד פירו, שר המשפטים ושר ההגנה של דרום אפריקה בשנות השלושים, בערך 1935"
   }
  ],
  "check": {

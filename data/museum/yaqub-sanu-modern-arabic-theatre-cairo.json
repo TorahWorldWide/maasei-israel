@@ -185,7 +185,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m10"
    ]
   },
   {
@@ -269,7 +270,8 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m5"
    ]
   },
   {
@@ -378,8 +380,8 @@
     ]
    ],
    "media": [
-    "m6",
-    "m7"
+    "m8",
+    "m11"
    ]
   },
   {
@@ -515,7 +517,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -727,7 +733,7 @@
     ]
    ],
    "media": [
-    "m5"
+    "m6"
    ]
   }
  ],
@@ -1727,6 +1733,24 @@
   {
    "id": "m5",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ModernEgypt%2C%20Khedivial%20Opera%20House%2C%20BAP%2025180.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ModernEgypt,_Khedivial_Opera_House,_BAP_25180.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1869",
+   "width": 2476,
+   "height": 1798,
+   "caption": "בית האופרה של הח'דיו בקהיר, 1869"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HC%20SANUA%20J%20CIM-Paris-Montpar%202014-11.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:HC_SANUA_J_CIM-Paris-Montpar_2014-11.jpg",
    "source_name": "Wikimedia Commons",
@@ -1744,7 +1768,25 @@
    "caption": "קברו של יעקוב סנוע בבית הקברות מונפרנאס בפריז, 2014"
   },
   {
-   "id": "m6",
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ezebekiyya%20square%20before%20and%20after%20its%20modification.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ezebekiyya_square_before_and_after_its_modification.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Louis Maurice Adolphe Linant de Bellefonds",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1872-01-01",
+   "width": 909,
+   "height": 1915,
+   "caption": "תוכנית כיכר אזבכייה בקהיר לפני השינוי ואחריו, 1868 עד 1872"
+  },
+  {
+   "id": "m8",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isma%27il%20Pasha.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Isma%27il_Pasha.jpg",
@@ -1762,7 +1804,43 @@
    "caption": "איסמעיל פאשה, הח'דיו של מצרים"
   },
   {
-   "id": "m7",
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esbekieh%20Garden%2C%20Cairo.%20%28NBY%20420181%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Esbekieh_Garden,_Cairo._(NBY_420181).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 821,
+   "height": 520,
+   "caption": "גן אזבכייה בקהיר, גלויה מצוירת"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Round%20the%20world.%22%20-%20Letters%20from%20Japan%2C%20China%2C%20India%2C%20and%20Egypt%20%281872%29%20%2814772685212%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Round_the_world.%22_-_Letters_from_Japan,_China,_India,_and_Egypt_(1872)_(14772685212).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fogg, Wm. Perry (William Perry), b. 1826",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1872",
+   "width": 2126,
+   "height": 2919,
+   "caption": "רחוב בקהיר, איור מתוך ספר מסעות, 1872"
+  },
+  {
+   "id": "m11",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expo%20univ%201867%20Le%20Ismail-Pache%2C%20vice-roi%20d%27%C3%89gypte%20par%20Maria%20Chenu.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Expo_univ_1867_Le_Ismail-Pache,_vice-roi_d%27%C3%89gypte_par_Maria_Chenu.jpg",
@@ -1778,6 +1856,24 @@
    "width": 3744,
    "height": 5305,
    "caption": "איסמעיל פאשה, המשנה למלך של מצרים, איור של מריה שני, 1867"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%2C%20Grotto%20in%20the%20Esbequieh%20Garden%20%28n.d.%29%20-%20front%20-%20TIMEA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cairo,_Grotto_in_the_Esbequieh_Garden_(n.d.)_-_front_-_TIMEA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lichtenstern & Harari",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 590,
+   "height": 767,
+   "caption": "המערה בגן אזבכייה בקהיר, גלויה"
   }
  ],
  "check": {

@@ -135,7 +135,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -192,7 +194,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -298,7 +303,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -361,7 +369,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4",
+    "m5",
+    "m9"
    ]
   },
   {
@@ -448,7 +459,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -492,7 +505,9 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m3",
+    "m13",
+    "m14"
    ]
   },
   {
@@ -1652,6 +1667,208 @@
    "width": 1130,
    "height": 657,
    "caption": "שולחן הנשיאות בקונגרס העולמי לזכות הבחירה לנשים בבודפשט, 1913"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suffrage%20Hay%20Wagon%20LCCN2014693790.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Suffrage_Hay_Wagon_LCCN2014693790.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1910",
+   "width": 5735,
+   "height": 4184,
+   "caption": "עגלת חציר של פעילות למען זכות הבחירה לנשים, 1910"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suffrage%20Parade%20LOC%202594706891.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Suffrage_Parade_LOC_2594706891.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1913-01-01",
+   "width": 1024,
+   "height": 755,
+   "caption": "נשים צועדות במצעד למען זכות הבחירה לנשים בוושינגטון, 3 במרץ 1913"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/8%20West%2070th%20Street%20%28Congregation%20Shearith%20Israel%29%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:8_West_70th_Street_(Congregation_Shearith_Israel)_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007",
+   "width": 3264,
+   "height": 2448,
+   "caption": "בית הכנסת של קהילת שארית ישראל ברחוב 70 מערב בניו יורק, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e2%20219-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e2_219-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1906",
+   "width": 1092,
+   "height": 1065,
+   "caption": "בית הכנסת טמפל בית אל בשדרה החמישית פינת רחוב 76 בניו יורק, לפני 1906"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Part%20of%20exhibit%2C%20N.Y.C.L.%20and%20Consumers%20League.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Part_of_exhibit,_N.Y.C.L._and_Consumers_League.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lewis Hine , 1874-1940, photographer.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1908",
+   "width": 725,
+   "height": 1024,
+   "caption": "חלק מתערוכה של ליגת הצרכנים בניו יורק, בסביבות 1908"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inez%20Milholland%20-%20Suffrage%20parade%20LOC%202616372790.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Inez_Milholland_-_Suffrage_parade_LOC_2616372790.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "The Library of Congress",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1913-01-01",
+   "width": 1024,
+   "height": 751,
+   "caption": "אינז מילהולנד על סוס לבן במצעד זכות הבחירה בוושינגטון, 3 במרץ 1913"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trustees%20Meyer%20Nathan%20ca1885.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trustees_Meyer_Nathan_ca1885.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Not known @ upload",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2014-03-04",
+   "width": 1204,
+   "height": 1650,
+   "caption": "אנני נתן מאייר, בסביבות 1885"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trustees%20Meyer%20Nathan%2025.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Trustees_Meyer_Nathan_25.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer: Not known @ upload",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2014-03-04",
+   "width": 1798,
+   "height": 2404,
+   "caption": "אנני נתן מאייר"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Josephine%20Shaw%20Lowell%20at%20thirty-seven%20years%20of%20age%2C%201880.%20%2816579019831%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Josephine_Shaw_Lowell_at_thirty-seven_years_of_age,_1880._(16579019831).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Schlesinger Library, RIAS, Harvard University",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2015-02-19",
+   "width": 2048,
+   "height": 3072,
+   "caption": "ג'וזפין שו לואל בגיל 37, 1880"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Insigne%20van%20de%20Wereldbond%20voor%20Vrouwenkiesrecht%2C%20NG-119.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Insigne_van_de_Wereldbond_voor_Vrouwenkiesrecht,_NG-119.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1908",
+   "width": 6563,
+   "height": 4724,
+   "caption": "סיכת סרט של הברית העולמית לזכות בחירה לנשים, אמסטרדם, 1908"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jus%20suffragii%20-%20earthenware%20plate%20-%20International%20Woman%20Suffrage%20Alliance%20-%20Atria%2C%20Institute%20on%20Gender%20Equality%20and%20Women%27s%20History%20%2C%20Amsterdam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jus_suffragii_-_earthenware_plate_-_International_Woman_Suffrage_Alliance_-_Atria,_Institute_on_Gender_Equality_and_Women%27s_History_,_Amsterdam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "International Woman Suffrage Alliance (IWSA)",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "width": 673,
+   "height": 613,
+   "caption": "צלחת חרס עם סמל הברית הבינלאומית לזכות בחירה לנשים והכיתוב זכות בחירה"
   }
  ],
  "check": {

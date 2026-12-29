@@ -159,7 +159,10 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3",
+    "m8",
+    "m9"
    ]
   },
   {
@@ -218,7 +221,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -480,7 +485,9 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5",
+    "m7"
    ]
   },
   {
@@ -680,7 +687,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -1638,6 +1647,132 @@
    "width": 663,
    "height": 500,
    "caption": "האחיות לבית הכהן: דינה הכהן, רוזה גינוסר וחנה רופין, 14 באפריל 1928"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%20%D7%9E%D7%A8%D7%93%D7%9B%D7%99%20%D7%91%D7%9F-%20%D7%94%D7%9C%D7%9C%20%D7%94%D7%9B%D7%94%D7%9F%20%D7%A2%D7%9D%20%D7%90%D7%97%D7%93%20%D7%94%D7%A2%D7%9D%20%D7%95%D7%93%D7%95%D7%91%D7%A0%D7%95%D7%91%20%D7%9E%D7%A9%D7%9E%D7%90%D7%9C%20%D7%99%D7%9E%D7%99%D7%A0%D7%94-%20%D7%A9%D7%9E%D7%A2%D7%95%D7%9F%20%D7%93%D7%95%D7%91%D7%A0%D7%95%D7%91%20%D7%90%D7%97%D7%93%20%D7%94%D7%A2%D7%9D-PHG-1001691.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%91%D7%9F-_%D7%94%D7%9C%D7%9C_%D7%94%D7%9B%D7%94%D7%9F_%D7%A2%D7%9D_%D7%90%D7%97%D7%93_%D7%94%D7%A2%D7%9D_%D7%95%D7%93%D7%95%D7%91%D7%A0%D7%95%D7%91_%D7%9E%D7%A9%D7%9E%D7%90%D7%9C_%D7%99%D7%9E%D7%99%D7%A0%D7%94-_%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%93%D7%95%D7%91%D7%A0%D7%95%D7%91_%D7%90%D7%97%D7%93_%D7%94%D7%A2%D7%9D-PHG-1001691.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "הארכיון הציוני המרכזי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1901",
+   "width": 500,
+   "height": 500,
+   "caption": "משפחת מרדכי בן הלל הכהן: האב, שלוש מבנותיו, אחד העם ושמעון דובנוב, 1901"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/REBECCA%20SIEFF%20SPEAKING%20DURING%20THE%20OPENING%20SESSION%20OF%20THE%208TH%20CONGRESS%20OF%20THE%20WORLD%20%22WIZO%22%20ORGANIZATION%20IN%20TEL%20AVIV.%20ON%20THE%20L%2C%20PROF.%20HAIM%20WEIZMAN.%20%D7%A8%D7%91%D7%A7%D7%94D4-076.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:REBECCA_SIEFF_SPEAKING_DURING_THE_OPENING_SESSION_OF_THE_8TH_CONGRESS_OF_THE_WORLD_%22WIZO%22_ORGANIZATION_IN_TEL_AVIV._ON_THE_L,_PROF._HAIM_WEIZMAN._%D7%A8%D7%91%D7%A7%D7%94D4-076.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1934-09-23",
+   "width": 3072,
+   "height": 2048,
+   "caption": "רבקה סיף נואמת בפתיחת הוועידה השמינית של ויצו העולמית, תל אביב, 1934"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RC%20panoranic%201930.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RC_panoranic_1930.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "S. Spirrydon",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "1930",
+   "width": 800,
+   "height": 656,
+   "caption": "מפת מגרש הרוסים בירושלים, 1930"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahad%20Haam.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ahad_Haam.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 593,
+   "height": 673,
+   "caption": "דיוקן של אחד העם, הוא אשר צבי גינצברג"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE%20RUSSIAN%20COMPOUND%20IN%20JERUSALEM.%20%D7%9E%D7%A8%D7%90%D7%94%20%D7%9B%D7%9C%D7%9C%D7%99%20%D7%A9%D7%9C%20%D7%9E%D7%92%D7%A8%D7%A9%20%D7%94%D7%A8%D7%95%D7%A1%D7%99%D7%9D%20%D7%91%D7%A2%D7%99%D7%A8%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:THE_RUSSIAN_COMPOUND_IN_JERUSALEM._%D7%9E%D7%A8%D7%90%D7%94_%D7%9B%D7%9C%D7%9C%D7%99_%D7%A9%D7%9C_%D7%9E%D7%92%D7%A8%D7%A9_%D7%94%D7%A8%D7%95%D7%A1%D7%99%D7%9D_%D7%91%D7%A2%D7%99%D7%A8_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לשכת העיתונות הממשלתית",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910-01-01",
+   "width": 3000,
+   "height": 2097,
+   "caption": "מראה כללי של מגרש הרוסים בירושלים, 1910"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mordechai%20Ben%20Hillel%20HaCohen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mordechai_Ben_Hillel_HaCohen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "תמר הירדני",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "2011",
+   "width": 553,
+   "height": 800,
+   "caption": "מרדכי בן הלל הכהן, עיבוד לצילום משנת 1921"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A9%D7%A4%D7%A8%D7%94%20%D7%91%D7%AA%D7%99%D7%94%20%28%D7%A1%D7%95%D7%A4%D7%99%29%20%D7%94%D7%9B%D7%94%D7%9F%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%A4%D7%91%D7%96%D7%A0%D7%A8%20%D7%A8%D7%A2%D7%99%D7%99%D7%AA%D7%95%20%D7%A9%D7%9C%20%D7%9E%D7%A8%D7%93%D7%9B%D7%99%20%D7%91%D7%9F%20%D7%94%D7%9C%D7%9C%20%D7%94%D7%9B%D7%94%D7%9F%20%D7%95%D7%90%D7%9E%D7%94%20%D7%A9%D7%9C%20%D7%97%D7%A0%D7%94%20%D7%A8%D7%95%D7%A4%D7%99%D7%9F-GNAR-330960.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%A4%D7%A8%D7%94_%D7%91%D7%AA%D7%99%D7%94_(%D7%A1%D7%95%D7%A4%D7%99)_%D7%94%D7%9B%D7%94%D7%9F_%D7%9C%D7%91%D7%99%D7%AA_%D7%A4%D7%91%D7%96%D7%A0%D7%A8_%D7%A8%D7%A2%D7%99%D7%99%D7%AA%D7%95_%D7%A9%D7%9C_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%91%D7%9F_%D7%94%D7%9C%D7%9C_%D7%94%D7%9B%D7%94%D7%9F_%D7%95%D7%90%D7%9E%D7%94_%D7%A9%D7%9C_%D7%97%D7%A0%D7%94_%D7%A8%D7%95%D7%A4%D7%99%D7%9F-GNAR-330960.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "הארכיון הציוני המרכזי",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1925",
+   "width": 500,
+   "height": 500,
+   "caption": "שפרה בתיה הכהן, אשתו של מרדכי בן הלל הכהן, 1925"
   }
  ],
  "check": {

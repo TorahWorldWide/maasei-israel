@@ -168,7 +168,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m6",
+    "m8",
+    "m9",
+    "m12"
+   ]
   },
   {
    "id": "s2",
@@ -263,7 +269,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -541,7 +549,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -593,7 +603,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -667,7 +679,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s10",
@@ -731,10 +745,8 @@
     ]
    ],
    "media": [
-    "m3",
-    "m4",
-    "m5",
-    "m6"
+    "m10",
+    "m11"
    ]
   }
  ],
@@ -1626,24 +1638,130 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%20HS%202Av%2068%20St%20jeh.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman_HS_2Av_68_St_jeh.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LES%2C%201910.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LES,_1910.JPG",
    "source_name": "Wikimedia Commons",
-   "credit": "Jim.henderson",
-   "licence": "CC0",
+   "credit": "Credited to the Brown Brothers",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s10"
+    "s1"
    ],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2013-01-26",
-   "width": 3000,
-   "height": 3499,
-   "caption": "Julia Richman High School, 2013"
+   "date": "1910",
+   "width": 800,
+   "height": 629,
+   "caption": "A crowded street on the Lower East Side of New York, 1910"
   },
   {
    "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Barondess%2C%20Nasi%20of%20Order%20Sons%20of%20Zion%20Trim.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Barondess,_Nasi_of_Order_Sons_of_Zion_Trim.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1928",
+   "width": 1955,
+   "height": 2916,
+   "caption": "Joseph Barondess, Nasi of the Order Sons of Zion, before 1928"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix%20Moritz%20Warburg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Felix_Moritz_Warburg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "George Grantham Bain Collection (Library of Congress)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "width": 979,
+   "height": 1214,
+   "caption": "Banker and philanthropist Felix Warburg"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NewYorkCityHesterStreet1903.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:NewYorkCityHesterStreet1903.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1903",
+   "width": 600,
+   "height": 822,
+   "caption": "Hester Street, New York City, about 1903"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e2%20221-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e2_221-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1906",
+   "width": 1095,
+   "height": 975,
+   "caption": "The Educational Alliance building, 197 East Broadway, New York, early 1900s"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brockhaus%20and%20Efron%20Jewish%20Encyclopedia%20e2%20269-0.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e2_269-0.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1906",
+   "width": 1099,
+   "height": 743,
+   "caption": "Seward Park on the Lower East Side, from an early 1900s Jewish encyclopedia"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20scene%20in%20the%20ghetto%2C%20Hester%20Street%20LCCN2007661243.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_scene_in_the_ghetto,_Hester_Street_LCCN2007661243.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://www.loc.gov/pictures/item/2007661243",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1902",
+   "width": 2060,
+   "height": 697,
+   "caption": "A crowd on Hester Street, 1902"
+  },
+  {
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia%20Richman%20EC%20317%20E67%20St%20jeh.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Julia_Richman_EC_317_E67_St_jeh.jpg",
@@ -1662,26 +1780,7 @@
    "caption": "The 67th Street facade of the Julia Richman Education Complex, 2013"
   },
   {
-   "id": "m5",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Talent%20Unlimited%20High%20School%20jeh.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Talent_Unlimited_High_School_jeh.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Jim.henderson",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s10"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2013",
-   "width": 1440,
-   "height": 2560,
-   "caption": "An entrance with a Julia Richman Education Complex sign, 2013"
-  },
-  {
-   "id": "m6",
+   "id": "m11",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archives%20of%20American%20Art%20-%20Ben%20Knott%20-%202203%20CROPPED.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Archives_of_American_Art_-_Ben_Knott_-_2203_CROPPED.jpg",
@@ -1697,6 +1796,43 @@
    "width": 3085,
    "height": 3924,
    "caption": "Benjamin Knotts painting a mural at Julia Richman High School, New York, 1936"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map%20of%20Lower%20East%20Side.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_Lower_East_Side.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacob Riis",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1890",
+   "width": 1400,
+   "height": 1435,
+   "caption": "Map of the Lower East Side area of Manhattan surveyed by Jacob Riis, 1890"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avenue%20of%20the%20Immigrants.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Avenue_of_the_Immigrants.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Megparis",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-01-18",
+   "width": 1536,
+   "height": 2048,
+   "caption": "Street sign for Allen Street, also Avenue of the Immigrants, New York, 2013"
   }
  ],
  "check": {

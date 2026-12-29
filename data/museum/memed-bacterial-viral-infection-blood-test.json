@@ -225,7 +225,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -274,8 +276,8 @@
     ]
    ],
    "media": [
-    "m2",
-    "m6"
+    "m6",
+    "m11"
    ]
   },
   {
@@ -521,7 +523,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s7",
@@ -795,8 +799,8 @@
     ]
    ],
    "media": [
-    "m3",
-    "m5"
+    "m5",
+    "m12"
    ]
   },
   {
@@ -2071,44 +2075,6 @@
  ],
  "media": [
   {
-   "id": "m2",
-   "kind": "image",
-   "role": "related",
-   "url": "https://live.staticflickr.com/65535/49234831117_a55e2c92b2_b.jpg",
-   "source_page": "https://www.flickr.com/photos/nihgov/49234831117",
-   "source_name": "NIH Image Gallery (Flickr)",
-   "credit": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
-   "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "hosting": "hotlink",
-   "date": "2006-06-30",
-   "width": 1024,
-   "height": 731,
-   "illustrates": [
-    "s3"
-   ],
-   "caption": "חיידקי סטפילוקוקוס עמידים (צהוב) ליד תא דם לבן מת, במיקרוסקופ אלקטרונים",
-   "licence": "נחלת הכלל (Public Domain Mark 1.0)"
-  },
-  {
-   "id": "m3",
-   "kind": "image",
-   "role": "related",
-   "url": "https://live.staticflickr.com/65535/49680300227_5b8b0c3da0_b.jpg",
-   "source_page": "https://www.flickr.com/photos/nihgov/49680300227",
-   "source_name": "NIH Image Gallery (Flickr)",
-   "credit": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
-   "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "hosting": "hotlink",
-   "date": "2020-03-20",
-   "width": 1024,
-   "height": 883,
-   "illustrates": [
-    "s9"
-   ],
-   "caption": "נגיף SARS-CoV-2 (אדום) על תא גוסס מדגימת חולה, במיקרוסקופ אלקטרונים סורק",
-   "licence": "נחלת הכלל (Public Domain Mark 1.0)"
-  },
-  {
    "id": "m4",
    "kind": "video",
    "role": "deed",
@@ -2166,7 +2132,7 @@
   {
    "id": "m7",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protein%20TNFSF10%20PDB%201d0g.png?width=1280",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protein_TNFSF10_PDB_1d0g.png?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Protein_TNFSF10_PDB_1d0g.png",
    "source_name": "Wikimedia Commons",
    "credit": "Emw",
@@ -2204,21 +2170,94 @@
   {
    "id": "m9",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C-reactive%20protein.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:C-reactive_protein.png",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protein%20CXCL10%20PDB%201o7z.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Protein_CXCL10_PDB_1o7z.png",
    "source_name": "Wikimedia Commons",
-   "credit": "User Jfdwolff on en.wikipedia",
+   "credit": "Emw",
    "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
-   "role": "related",
+   "role": "deed",
    "illustrates": [
     "s5"
    ],
-   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "date": "2006",
-   "width": 371,
-   "height": 398,
-   "caption": "החלבון C ריאקטיבי, מצויר לפי רישום 1GNH במאגר החלבונים"
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-12-15",
+   "width": 732,
+   "height": 848,
+   "caption": "מבנה החלבון סי אקס סי אל 10, הדמיית מחשב לפי מאגר החלבונים"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UMC%20Utrecht.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:UMC_Utrecht.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Calpa",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2009",
+   "width": 640,
+   "height": 480,
+   "caption": "המרכז הרפואי האוניברסיטאי אוטרכט, 2009"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://live.staticflickr.com/65535/49234831117_a55e2c92b2_b.jpg",
+   "source_page": "https://www.flickr.com/photos/nihgov/49234831117",
+   "source_name": "NIH Image Gallery (Flickr)",
+   "credit": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
+   "licence": "נחלת הכלל (Public Domain Mark 1.0)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "date": "2006-06-30",
+   "width": 1024,
+   "height": 731,
+   "caption": "חיידקי סטפילוקוקוס עמידים (צהוב) ליד תא דם לבן מת, במיקרוסקופ אלקטרונים"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://live.staticflickr.com/65535/49680300227_5b8b0c3da0_b.jpg",
+   "source_page": "https://www.flickr.com/photos/nihgov/49680300227",
+   "source_name": "NIH Image Gallery (Flickr)",
+   "credit": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
+   "licence": "נחלת הכלל (Public Domain Mark 1.0)",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "date": "2020-03-20",
+   "width": 1024,
+   "height": 883,
+   "caption": "נגיף SARS-CoV-2 (אדום) על תא גוסס מדגימת חולה, במיקרוסקופ אלקטרונים סורק"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Technion%20Faculty%20of%20Medicine.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Technion_Faculty_of_Medicine.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Golf Bravo",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 2304,
+   "height": 3456,
+   "caption": "בניין הפקולטה לרפואה של הטכניון בחיפה"
   }
  ],
  "check": {

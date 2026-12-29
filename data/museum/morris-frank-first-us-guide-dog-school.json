@@ -235,7 +235,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -621,7 +623,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s9",
@@ -694,7 +698,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m6",
+    "m7"
+   ]
   }
  ],
  "disagreements": [
@@ -1634,6 +1642,98 @@
    "width": 726,
    "height": 933,
    "caption": "דורותי האריסון יוסטיס"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USMC-15399.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:USMC-15399.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.marines.mil/unit/mcrc/12mcd/sandiego/PublishingImages/01dags.jpg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2006",
+   "width": 2856,
+   "height": 1804,
+   "caption": "ג'ייק וקארל, בוגרי בית הספר לכלבי נחייה דה סיינג איי, בקליפורניה, 2006"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Seeing%20Eye%2C%20main%20building%2C%20Morris%20Township%2C%20NJ.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Seeing_Eye,_main_building,_Morris_Township,_NJ.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jerrye & Roy Klotz, MD",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-11-24",
+   "width": 2673,
+   "height": 1674,
+   "caption": "הבניין הראשי של דה סיינג איי במוריס טאונשיפ, ניו ג'רזי, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris%20Frank%20and%20Buddy%2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Morris_Frank_and_Buddy_03.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kritzolina",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-10-26",
+   "width": 3648,
+   "height": 2736,
+   "caption": "השלטים של פסל מוריס פרנק וכלבת הנחייה באדי, 2016"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animal.%20Mr%20Thomas%20%26%20his%20Seeing%20Eye%20Dog%20BAnQ%20P48S1P06211.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Animal._Mr_Thomas_%26_his_Seeing_Eye_Dog_BAnQ_P48S1P06211.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Conrad Poirier",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1941",
+   "width": 614,
+   "height": 960,
+   "caption": "מר תומאס יורד ממטוס בעזרת כלב הנחייה שלו, 8 בנובמבר 1941"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1921%20Notgeld%2050-Pfenning-Schein%20Deutscher%20F%C3%BChrhund%20f%C3%BCr%20Kriegsblinde.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1921_Notgeld_50-Pfenning-Schein_Deutscher_F%C3%BChrhund_f%C3%BCr_Kriegsblinde.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Heinz Schiestl",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1921",
+   "width": 1183,
+   "height": 927,
+   "caption": "שטר כסף מקומי של העיר אולדנבורג ועליו כלב נחייה, 1921"
   }
  ],
  "check": {

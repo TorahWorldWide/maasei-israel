@@ -220,7 +220,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -269,7 +271,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m8"
+   ]
   },
   {
    "id": "s4",
@@ -358,7 +363,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -516,7 +524,7 @@
    ],
    "media": [
     "m3",
-    "m5"
+    "m10"
    ]
   },
   {
@@ -714,7 +722,8 @@
    ],
    "media": [
     "m2",
-    "m4"
+    "m7",
+    "m9"
    ]
   }
  ],
@@ -1665,6 +1674,62 @@
   {
    "id": "m4",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-S69279%2C%20London%2C%20Ankunft%20j%C3%BCdische%20Fl%C3%BCchtlinge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S69279,_London,_Ankunft_j%C3%BCdische_Fl%C3%BCchtlinge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1939",
+   "width": 800,
+   "height": 560,
+   "caption": "ילדים של יהודים מפולין יורדים בלונדון מהאונייה \"ורשה\", פברואר 1939"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-1987-0928-501%2C%20England%2C%20J%C3%BCdische%20Fl%C3%BCchtlingskinder%20crop.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0928-501,_England,_J%C3%BCdische_Fl%C3%BCchtlingskinder_crop.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1938",
+   "width": 434,
+   "height": 474,
+   "caption": "ילדים מהקבוצה הראשונה של פליטים יהודים מגרמניה שהגיעה לאנגליה, דצמבר 1938"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kindertransporte%20Helga%20Wertheimer%201939.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kindertransporte_Helga_Wertheimer_1939.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1939",
+   "width": 1381,
+   "height": 886,
+   "caption": "תעודת הקינדרטרנספורט של הלגה ורטהיימר, ילדה מווינה, 1939"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kindertransport.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Kindertransport.jpg",
    "source_name": "Wikimedia Commons",
@@ -1682,7 +1747,45 @@
    "caption": "אנדרטת הקינדרטרנספורט בתחנת ליברפול סטריט בלונדון"
   },
   {
-   "id": "m5",
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monument%20Kindertransporte%201938%20and%201939%20Westbahnhof%20Vienna%20Austria.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Monument_Kindertransporte_1938_and_1939_Westbahnhof_Vienna_Austria.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Herbert_r ( Herbert r ( talk ))",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-02-05",
+   "width": 2747,
+   "height": 4120,
+   "caption": "פסל לזכר הקינדרטרנספורט מאת פלור קנט בתחנת הרכבת המערבית בווינה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fur%20Das%20Kind-monument.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:F%C3%BCr_das_Kind,_Liverpool_Street_station,_Nov._2015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Loco Steve from Bromley , UK",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2015-11-20",
+   "width": 2584,
+   "height": 3864,
+   "caption": "אנדרטת הקינדרטרנספורט מאת פלור קנט בתוך תחנת ליברפול סטריט בלונדון"
+  },
+  {
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Temze%20foly%C3%B3%20a%20Tower%20h%C3%ADddal.%20Fortepan%2054181.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Temze_foly%C3%B3_a_Tower_h%C3%ADddal._Fortepan_54181.jpg",
@@ -1699,6 +1802,24 @@
    "width": 6718,
    "height": 5568,
    "caption": "גשר המצודה פתוח מעל נהר התמזה בלונדון, 1938"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Hertz%20%28FL12337875%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Joseph_Hertz_(FL12337875).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1926",
+   "width": 2568,
+   "height": 3397,
+   "caption": "דיוקן הרב יוסף צבי הרץ, מתוך עלון פרסומת לספר, סוף שנות העשרים"
   }
  ],
  "check": {

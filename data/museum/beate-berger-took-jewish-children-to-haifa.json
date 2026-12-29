@@ -143,7 +143,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -187,7 +189,10 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m3",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -246,7 +251,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -301,7 +309,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -635,7 +645,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -696,7 +708,14 @@
     ]
    ],
    "media": [
-    "m3"
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m11",
+    "m14"
    ]
   }
  ],
@@ -1635,21 +1654,246 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Krayon.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Krayon.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahawah%20Children%27s%20Home1933.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ahawah_Children%27s_Home1933.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Omer berner",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s2"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1933",
+   "width": 768,
+   "height": 512,
+   "caption": "ילדים בתחפושות פורים בבית הילדים אהבה בברלין, 1933"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Purim%20in%20the%20orphanage%20Ahawah%20%284464858981%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Purim_in_the_orphanage_Ahawah_(4464858981).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Center for Jewish History, NYC",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2010-03-26",
+   "width": 768,
+   "height": 512,
+   "caption": "פורים בבית הילדים אהבה בברלין, בערך 1930"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7%20-%20%D7%91%D7%91%D7%99%D7%AA%20%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%95%D7%A0%D7%95%D7%A2%D7%A8%20%22%D7%90%D7%94%D7%91%D7%94%22%2C%20%D7%94%D7%A8%D7%9B%D7%91%D7%AA%20%D7%9E%D7%A2%D7%A9%D7%94%20%D7%99%D7%93%D7%99%20%D7%94%D7%97%D7%A0%D7%99%D7%9B%D7%99%D7%9D.-JNF039792.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A8%D7%99%D7%AA_%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7_-_%D7%91%D7%91%D7%99%D7%AA_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%95%D7%A0%D7%95%D7%A2%D7%A8_%22%D7%90%D7%94%D7%91%D7%94%22,_%D7%94%D7%A8%D7%9B%D7%91%D7%AA_%D7%9E%D7%A2%D7%A9%D7%94_%D7%99%D7%93%D7%99_%D7%94%D7%97%D7%A0%D7%99%D7%9B%D7%99%D7%9D.-JNF039792.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לזר דינה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 600,
+   "height": 411,
+   "caption": "רכבת צעצוע מעשה ידי החניכים בבית הילדים והנוער אהבה, קריית ביאליק, 1947"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahavah%20children%20and%20youth%20village%20-%20Yad%20Tabenkin%20Archive%20%2829926%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ahavah_children_and_youth_village_-_Yad_Tabenkin_Archive_(29926).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lou Landauer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 1886,
+   "height": 1377,
+   "caption": "שני נערים עובדים עם מריצה בבית אהבה בקריית ביאליק, בין 1933 ל-1945"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahavah%20children%20and%20youth%20village%20-%20Yad%20Tabenkin%20Archive%20%2829925%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ahavah_children_and_youth_village_-_Yad_Tabenkin_Archive_(29925).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lou Landauer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1933",
+   "width": 2050,
+   "height": 1459,
+   "caption": "שתי נערות מכינות עציצים בבית אהבה בקריית ביאליק, בין 1933 ל-1945"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7%20-%20%D7%92%D7%99%D7%93%D7%95%D7%9C%20%D7%91%D7%A8%D7%95%D7%95%D7%96%D7%99%D7%9D%20%D7%91%D7%91%D7%99%D7%AA%20%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%95%D7%A0%D7%95%D7%A2%D7%A8%20%22%D7%90%D7%94%D7%91%D7%94%22.-JNF039789.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A8%D7%99%D7%AA_%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7_-_%D7%92%D7%99%D7%93%D7%95%D7%9C_%D7%91%D7%A8%D7%95%D7%95%D7%96%D7%99%D7%9D_%D7%91%D7%91%D7%99%D7%AA_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%95%D7%A0%D7%95%D7%A2%D7%A8_%22%D7%90%D7%94%D7%91%D7%94%22.-JNF039789.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לזר דינה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 600,
+   "height": 400,
+   "caption": "גידול עופות בבית הילדים והנוער אהבה בקריית ביאליק, 1947"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A7%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7%20-%20%D7%91%D7%92%D7%9F%20%D7%94%D7%99%D7%A8%D7%A7%20%D7%91%D7%91%D7%99%D7%AA%20%D7%99%D7%9C%D7%93%D7%99%D7%9D%20%D7%95%D7%A0%D7%95%D7%A2%D7%A8%20%22%D7%90%D7%94%D7%91%D7%94%22.-JNF039790.jpeg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%A8%D7%99%D7%AA_%D7%91%D7%99%D7%90%D7%9C%D7%99%D7%A7_-_%D7%91%D7%92%D7%9F_%D7%94%D7%99%D7%A8%D7%A7_%D7%91%D7%91%D7%99%D7%AA_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%95%D7%A0%D7%95%D7%A2%D7%A8_%22%D7%90%D7%94%D7%91%D7%94%22.-JNF039790.jpeg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לזר דינה",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "1947",
+   "width": 600,
+   "height": 400,
+   "caption": "גן הירק של בית הילדים והנוער אהבה בקריית ביאליק, 1947"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kfar%20Ahhva1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kfar_Ahhva1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oyoyoy ( talk ) 16:43, 27 May 2011 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-24",
+   "width": 2272,
+   "height": 1704,
+   "caption": "כפר הילדים והנוער אהבה בקריית ביאליק, 2011"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kfar%20Ahhva4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kfar_Ahhva4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Oyoyoy ( talk ) 16:46, 27 May 2011 (UTC)",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-05-24",
+   "width": 1964,
+   "height": 1476,
+   "caption": "מבנה מצויר בכפר הילדים והנוער אהבה בקריית ביאליק, 2011"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Memorial%20plaque%20to%20Ahawah%20children%20institute%20in%20Berlin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Memorial_plaque_to_Ahawah_children_institute_in_Berlin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Avi1111 dr. avishai teicher",
    "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9",
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-06-27",
+   "width": 3456,
+   "height": 4608,
+   "caption": "לוחית זיכרון לבית הילדים אהבה בברלין, 2016"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C%20Mitte%2C%20Auguststrasse%2014-16%2C%20Juedisches%20Krankenhaus%2001.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Auguststrasse_14-16,_Juedisches_Krankenhaus_01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jörg Zägel",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-06-17",
+   "width": 1831,
+   "height": 1519,
+   "caption": "בניין בית החולים היהודי לשעבר ברחוב אוגוסט בברלין, ששיכן את אהבה, 2010"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiryat%20Bialik%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kiryat_Bialik_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zoltan Kluger",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s10"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2014",
-   "width": 4928,
-   "height": 3264,
-   "caption": "קריית ביאליק במבט מהאוויר, 2014"
+   "date": "1944-09-01",
+   "width": 3068,
+   "height": 1405,
+   "caption": "מבט על קריית ביאליק, 1944"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad%20Breisig%20J%C3%BCdischer%20Friedhof%20Am%20Kesselberg655.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bad_Breisig_J%C3%BCdischer_Friedhof_Am_Kesselberg655.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "GFreihalter",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010",
+   "width": 2520,
+   "height": 3776,
+   "caption": "לוח זיכרון לבני משפחת ברגר בבית העלמין היהודי בבאד ברייזיג, 2010"
   }
  ],
  "check": {

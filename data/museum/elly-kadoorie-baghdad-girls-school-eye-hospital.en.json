@@ -182,7 +182,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -351,7 +353,7 @@
     ]
    ],
    "media": [
-    "m2"
+    "m3"
    ]
   },
   {
@@ -409,7 +411,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -571,7 +575,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -620,8 +626,8 @@
     ]
    ],
    "media": [
-    "m4",
-    "m5"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -705,7 +711,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m5",
+    "m7",
+    "m9"
    ]
   }
  ],
@@ -1507,6 +1515,25 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%A1%D7%A8%20%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8%20%D7%9B%D7%93%D7%95%D7%A8%D7%99.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%A1%D7%A8_%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%9B%D7%93%D7%95%D7%A8%D7%99.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s1"
+   ],
+   "date": "1955-04-04",
+   "width": 1135,
+   "height": 1600,
+   "caption": "Sir Elly Silas Kadoorie"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AIU%20Bagdad.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:AIU_Bagdad.jpg",
    "source_name": "Wikimedia Commons",
@@ -1523,7 +1550,25 @@
    "caption": "Girls' School of the Alliance Israélite Universelle in Baghdad, 19th century"
   },
   {
-   "id": "m3",
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rashid%20street-baghad-c.1920s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rashid_street-baghad-c.1920s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "American Colony (Jerusalem). Photo Department, photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1932",
+   "width": 810,
+   "height": 960,
+   "caption": "Rashid Street, the main street of Baghdad, in the 1920s"
+  },
+  {
+   "id": "m5",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kadoorie%20marble%20hall%20shanghai%202004%2011%2016.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Kadoorie_marble_hall_shanghai_2004_11_16.jpg",
@@ -1542,7 +1587,7 @@
    "caption": "Marble Hall, the former mansion of the Kadoorie family in Shanghai, 2004"
   },
   {
-   "id": "m4",
+   "id": "m6",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinagoga%20Kadoorie12.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Kadoorie12.jpg",
@@ -1561,23 +1606,60 @@
    "caption": "The front of the Kadoorie Synagogue, 2013"
   },
   {
-   "id": "m5",
+   "id": "m7",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinagoga%20Kadoorie1.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Kadoorie1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964-02%201964%E5%B9%B4%20%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B0%91%E5%B9%B4%E5%AE%AB.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1964-02_1964%E5%B9%B4_%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%B0%91%E5%B9%B4%E5%AE%AB.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Bricking",
+   "credit": "《人民画报》",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1964-02-28",
+   "width": 929,
+   "height": 965,
+   "caption": "Children on the lawn of the Shanghai Children's Palace, 1964"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balat%20Or-Ahayim%20Hospital2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Balat_Or-Ahayim_Hospital2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sadrettin",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-05-16",
+   "width": 6016,
+   "height": 4000,
+   "caption": "The Or Ahayim hospital in Balat, 2022"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%98%89%E9%81%93%E7%90%86%E7%88%B5%E5%A3%AB%E5%85%AC%E9%A6%86.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E9%81%93%E7%90%86%E7%88%B5%E5%A3%AB%E5%85%AC%E9%A6%86.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Banato",
    "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s7"
+    "s8"
    ],
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2013-02-04",
-   "width": 1024,
-   "height": 666,
-   "caption": "The Kadoorie Synagogue seen from the side, 2013"
+   "date": "2013-07-13",
+   "width": 524,
+   "height": 1200,
+   "caption": "Inside the mansion of Sir Kadoorie, 2013"
   }
  ],
  "check": {

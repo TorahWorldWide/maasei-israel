@@ -236,7 +236,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m1",
+    "m3",
+    "m4"
    ]
   },
   {
@@ -329,7 +331,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -549,7 +554,7 @@
     ]
    ],
    "media": [
-    "m3"
+    "m8"
    ]
   },
   {
@@ -615,7 +620,7 @@
     ]
    ],
    "media": [
-    "m1"
+    "m2"
    ]
   },
   {
@@ -703,7 +708,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -1609,6 +1618,26 @@
   {
    "id": "m1",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17-23%20West%2016th%20St.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:17-23_West_16th_St.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Beyond My Ken",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2",
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2010",
+   "width": 2268,
+   "height": 1705,
+   "caption": "17 West 16th Street, New York, home of Sanger's Birth Control Research Bureau from 1930; 2010"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayor%20Hague%20battler%20favors%20Ludlow%20Amendment.%20Washington%2C%20D.C.%2C%20May%2010.%20New%20York%20Attorney%20Morris%20Ernst%2C%20writer%20and%20lawyer%20who%20battled%20Mayor%20Hague%20in%20civil%20liberty%20cases%2C%20appeared%20as%20witness%20LCCN2016875615.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Mayor_Hague_battler_favors_Ludlow_Amendment._Washington,_D.C.,_May_10._New_York_Attorney_Morris_Ernst,_writer_and_lawyer_who_battled_Mayor_Hague_in_civil_liberty_cases,_appeared_as_witness_LCCN2016875615.jpg",
    "source_name": "Wikimedia Commons",
@@ -1625,7 +1654,7 @@
    "caption": "Attorney Morris Ernst at a Senate subcommittee hearing in Washington, 1939"
   },
   {
-   "id": "m2",
+   "id": "m3",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Sanger%20talks%20about%20birth%20control%2C%20Los%20Angeles%2C%201936.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Sanger_talks_about_birth_control,_Los_Angeles,_1936.jpg",
@@ -1644,22 +1673,95 @@
    "caption": "Margaret Sanger in Los Angeles, April 1936"
   },
   {
-   "id": "m3",
+   "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1917%20Edition%20of%20Family%20Limitations.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:1917_Edition_of_Family_Limitations.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Sanger%20and%20Charles%20V.%20Drysdale%20cph.3b18067.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Sanger_and_Charles_V._Drysdale_cph.3b18067.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Margaret Sanger",
+   "credit": "Underwood & Underwood",
    "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s7"
+    "s2"
    ],
-   "date": "1917",
-   "width": 346,
-   "height": 470,
-   "caption": "Page about a contraceptive device from a booklet by Margaret Sanger, 1917"
+   "date": "1925-03-25",
+   "width": 1145,
+   "height": 1497,
+   "caption": "Margaret Sanger and Charles Drysdale opening a birth control conference, New York, 1925"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Group%20photograph%20at%20Zurich%20Birth%20Control%20Conference%2C%201930%20Wellcome%20L0075991.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Group_photograph_at_Zurich_Birth_Control_Conference,_1930_Wellcome_L0075991.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/6b/15/c7c8cfd98cb8bb50a2e006f117e1.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0075991.html",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 7476,
+   "height": 5544,
+   "caption": "Margaret Sanger and others at the Zurich Birth Control Conference, September 1930"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustus%20Noble%20Hand.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Augustus_Noble_Hand.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Family photo",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2015-03-25",
+   "width": 416,
+   "height": 471,
+   "caption": "Judge Augustus Noble Hand"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LearnedHand.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:LearnedHand.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1924-12-02",
+   "width": 4847,
+   "height": 6426,
+   "caption": "Judge Learned Hand, 1924"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20Comstock.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer unknown; author of book Charles Gallaudet Trumbull",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "date": "1913",
+   "width": 1975,
+   "height": 3023,
+   "caption": "Anthony Comstock, 1913"
   }
  ],
  "check": {

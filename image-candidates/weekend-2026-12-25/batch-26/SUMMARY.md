@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 14:52
+# Weekend batch 26, run of 2026-12-29 15:20
 
-Pages: 30 of 65. Images: 1130. Pages this run: 30 in 194.0 minutes. Failures this run: 51.
+Pages: 40 of 65. Images: 1497. Pages this run: 40 in 221.7 minutes. Failures this run: 52.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,21 +34,31 @@ Pages: 30 of 65. Images: 1130. Pages this run: 30 in 194.0 minutes. Failures thi
 | isie-maisels-treason-trial-defence | 43 | 43 | 5230 |
 | breezometer-street-level-air-quality | 32 | 32 | 2483 |
 | homebiogas-household-biogas-digester | 32 | 32 | 1854 |
+| george-koltanowski-popularized-chess-blindfold-shows-daily-column | 32 | 32 | 1772 |
+| judah-ibn-tibbon-hebrew-translator | 31 | 31 | 4537 |
+| david-oppenheimer-vancouver-mayor-land | 45 | 45 | 1878 |
+| ecoppia-waterless-solar-panel-cleaning-robots | 39 | 39 | 799 |
+| rick-hodes-spine-patients-ethiopia | 32 | 32 | 408 |
+| august-abrahamson-naas-sloyd-school | 32 | 32 | 952 |
+| sesame-enable-head-controlled-smartphone | 44 | 44 | 1021 |
+| eliezer-levi-montefiore-art-gallery-of-new-south-wales | 44 | 44 | 1630 |
+| michael-evenari-negev-ancient-runoff-farms | 36 | 36 | 1668 |
+| paul-milgrom-spectrum-auctions | 32 | 32 | 1584 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 550 | 42 | 1917 | 0 |  |
+| Wikimedia API | 697 | 53 | 2413 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 1407 | 138 | 8460 | 0 |  |
+| Wikimedia pictures | 1859 | 156 | 9820 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 39 | 0 | 0 | 0 |  |
-| NASA | 39 | 0 | 0 | 0 |  |
-| Wellcome Collection | 39 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
+| NASA | 49 | 0 | 0 | 0 |  |
+| Wellcome Collection | 49 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -110,3 +120,4 @@ Pages: 30 of 65. Images: 1130. Pages this run: 30 in 194.0 minutes. Failures thi
 - olga-taussky-todd-matrix-theory-aircraft-flutter: picture File:Ann Dudin Brown.jpg: HTTP 429
 - olga-taussky-todd-matrix-theory-aircraft-flutter: picture File:Bertha Surtees Phillpotts-1.jpg: HTTP 429
 - moritz-romberg-first-systematic-neurology-textbook: picture File:Johann Lukas Schönlein.jpg: HTTP 429
+- judah-ibn-tibbon-hebrew-translator: picture File:ציון הלא תשאלי.jpg: HTTP 429

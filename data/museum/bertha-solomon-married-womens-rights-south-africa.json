@@ -358,7 +358,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -422,7 +424,11 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m6"
    ]
   },
   {
@@ -497,7 +503,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -1661,6 +1669,114 @@
    "width": 437,
    "height": 591,
    "caption": "דיוקן של ברתה סולומון"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cape%20Town%2C%20Houses%20of%20Parliament.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Cape_Town,_Houses_of_Parliament.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ossewa",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-03-29",
+   "width": 900,
+   "height": 602,
+   "caption": "בתי הפרלמנט בקייפטאון, בניין שהושלם ב-1885"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Smuts%20with%20ministers%201946.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jan_Smuts_with_ministers_1946.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1946",
+   "width": 1417,
+   "height": 1059,
+   "caption": "ראש הממשלה יאן סמאטס עם שרים בממשלתו, 1946"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JanSmutsFM.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JanSmutsFM.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Transferred from en.wikipedia to Commons. Transfer was stated to be made by User:Xdamr .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "width": 295,
+   "height": 350,
+   "caption": "יאן סמאטס, מתוך חוברת מימי מלחמת העולם השנייה, 1943"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Francois%20Malan-David%20Ben-Gurion1953.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Francois_Malan-David_Ben-Gurion1953.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hans Pinn",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1953-06-15",
+   "width": 3025,
+   "height": 2052,
+   "caption": "ראש ממשלת דרום אפריקה דניאל מלאן נפגש עם דוד בן גוריון בתל אביב, יוני 1953"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeppestown%2C%20Johannesburg%201888.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jeppestown,_Johannesburg_1888.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1888",
+   "width": 640,
+   "height": 278,
+   "caption": "שכונת ג'פסטאון ביוהנסבורג, 1888"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JBM%20Hertzog%20-%20SA%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JBM_Hertzog_-_SA_(cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bain News Service, publisher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1920",
+   "width": 2326,
+   "height": 3104,
+   "caption": "הגנרל הרצוג, דרום אפריקה"
   }
  ],
  "check": {

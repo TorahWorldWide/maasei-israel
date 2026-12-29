@@ -167,7 +167,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -318,7 +320,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -386,7 +393,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s5",
@@ -459,7 +468,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s6",
@@ -634,7 +645,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -702,7 +715,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   }
  ],
  "disagreements": [
@@ -1539,6 +1554,174 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olveston%20House%2C%20Dunedin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olveston_House,_Dunedin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Karora",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "2008-04-23",
+   "width": 5494,
+   "height": 2215,
+   "caption": "הכניסה הקדמית והגן של בית אולווסטון בדנידין, ניו זילנד, 2008"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stairway%20-%20Admiring%20exhibits%20at%20Olveston%2C%20Dunedin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stairway_-_Admiring_exhibits_at_Olveston,_Dunedin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Publicity Studios, New Zealand Government",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1982",
+   "width": 900,
+   "height": 1181,
+   "caption": "מבקרים מתבוננים במוצגים מגרם המדרגות באולווסטון, פברואר 1982"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Part%20of%20buildings%20plans%20for%20Olveston.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Part_of_buildings_plans_for_Olveston.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Dunedin City Council Archives photograph of architectural plans from 1905",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "1905",
+   "width": 3724,
+   "height": 2869,
+   "caption": "עמוד מתוכניות הבנייה של אולווסטון שהוגשו לעיריית דנידין, 1905"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Billiard%20room%20at%20Olveston%20Historic%20Home%20in%20Dunedin%2C%20New%20Zealand.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Billiard_room_at_Olveston_Historic_Home_in_Dunedin,_New_Zealand.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tamsin Braisher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-02-23",
+   "width": 2016,
+   "height": 1512,
+   "caption": "חדר הביליארד בבית אולווסטון בדנידין, 2023"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olveston%202024%20%2844%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olveston_2024_(44).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChristchurchHistorian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "כיריים הפחם והמטבח בבית אולווסטון, 2024"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olveston%202024%20%286%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olveston_2024_(6).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChristchurchHistorian",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-24",
+   "width": 4032,
+   "height": 3024,
+   "caption": "הגן הצפוני והחממה של בית אולווסטון, 2024"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olveston%20%28Glos%29%20St%20Mary%27s%20church%20-%20geograph.org.uk%20-%2068118.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Olveston_(Glos)_St_Mary%27s_church_-_geograph.org.uk_-_68118.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ChurchCrawler",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2002",
+   "width": 640,
+   "height": 480,
+   "caption": "אנדרטת המלחמה וכנסיית מריה הקדושה בכפר אולווסטון, אנגליה, 2002"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Page%20224-cutting%20steps%20on%20ice%20face%2C%20tasman%20glacier.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Page_224-cutting_steps_on_ice_face,_tasman_glacier.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Muir & Moodie",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1913",
+   "width": 800,
+   "height": 532,
+   "caption": "חציבת מדרגות בקרח בקרחון טסמן, האלפים הדרומיים בניו זילנד, לפני 1913"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest%20George%20in%201919.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ernest_George_in_1919.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bassano Ltd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1919-07-15",
+   "width": 609,
+   "height": 800,
+   "caption": "האדריכל סר ארנסט ג'ורג', 1919"
   }
  ],
  "check": {

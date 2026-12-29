@@ -232,7 +232,7 @@
     ]
    ],
    "media": [
-    "m4"
+    "m3"
    ]
   },
   {
@@ -289,7 +289,7 @@
     ]
    ],
    "media": [
-    "m3"
+    "m4"
    ]
   },
   {
@@ -567,7 +567,9 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m2",
+    "m7",
+    "m8"
    ]
   },
   {
@@ -621,7 +623,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -1665,24 +1670,6 @@
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Mandela.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Young_Mandela.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Unknown author Unknown author",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s3"
-   ],
-   "date": "1937",
-   "width": 955,
-   "height": 1308,
-   "caption": "נלסון מנדלה באומטטה בגיל 19, 1937"
-  },
-  {
-   "id": "m4",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sisulu%20wedding%20with%20mandela%20and%20lembede.JPG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Sisulu_wedding_with_mandela_and_lembede.JPG",
    "source_name": "Wikimedia Commons",
@@ -1697,6 +1684,24 @@
    "width": 823,
    "height": 552,
    "caption": "חתונת וולטר ואלברטינה סיסולו עם נלסון מנדלה ואנטון למבדה, 1944"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Young%20Mandela.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Young_Mandela.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1937",
+   "width": 955,
+   "height": 1308,
+   "caption": "נלסון מנדלה באומטטה בגיל 19, 1937"
   },
   {
    "id": "m5",
@@ -1716,6 +1721,81 @@
    "width": 1500,
    "height": 1940,
    "caption": "נלסון מנדלה בוושינגטון, 4 באוקטובר 1994"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drakenstein%20Correctional%20Centre.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Drakenstein_Correctional_Centre.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Robert Cutts",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2007-05-05",
+   "width": 1296,
+   "height": 972,
+   "caption": "הכניסה לכלא דרקנשטיין בפארל, שבו עברו שנות מאסרו האחרונות של מנדלה, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver%20Tambo%20%281981%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Oliver_Tambo_(1981).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rob Croes for Anefo",
+   "licence": "CC BY-SA 3.0 nl",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+   "date": "1981-10-19",
+   "width": 860,
+   "height": 1147,
+   "caption": "אוליבר טמבו, יושב ראש הקונגרס הלאומי האפריקאי, בהולנד, 1981"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Wits%20University%20East%20Campus%20%28archived%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Wits_University_East_Campus_(archived).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Samuella99",
+   "licence": "Copyrighted free use",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2007-10-04",
+   "width": 990,
+   "height": 655,
+   "caption": "הקמפוס המזרחי של אוניברסיטת ויטס, 2007"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20%22conference%20room%22%20in%20the%20house%20where%20Nelson%20Mandela%20was%20held%20for%20the%20last%2014%20months%20of%20his%20imprisonment%20%2813287983113%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_%22conference_room%22_in_the_house_where_Nelson_Mandela_was_held_for_the_last_14_months_of_his_imprisonment_(13287983113).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "South African Tourism from South Africa",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2014-03-18",
+   "width": 1024,
+   "height": 681,
+   "caption": "חדר בבית בכלא ויקטור ורסטר שבו הוחזק מנדלה 14 חודשים לפני שחרורו, 2014"
   }
  ],
  "check": {

@@ -200,7 +200,8 @@
         ]
       ],
       "media": [
-        "m5"
+        "m5",
+        "m12"
       ]
     },
     {
@@ -279,7 +280,7 @@
       ],
       "media": [
         "m1",
-        "m7"
+        "m11"
       ]
     },
     {
@@ -351,7 +352,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m10"
       ]
     },
     {
@@ -490,7 +492,8 @@
         ]
       ],
       "media": [
-        "m3"
+        "m3",
+        "m9"
       ]
     },
     {
@@ -547,7 +550,8 @@
         ]
       ],
       "media": [
-        "m3"
+        "m3",
+        "m9"
       ]
     },
     {
@@ -615,7 +619,8 @@
       ],
       "media": [
         "m3",
-        "m6"
+        "m6",
+        "m8"
       ]
     },
     {
@@ -701,7 +706,7 @@
       ],
       "media": [
         "m4",
-        "m8"
+        "m7"
       ],
       "disagreements": [
         "d3"
@@ -1586,7 +1591,7 @@
     {
       "id": "m5",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Milgrom%20Headshot.jpg?width=1280",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Milgrom_Headshot.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Paul_Milgrom_Headshot.jpg",
       "source_name": "Wikimedia Commons",
       "credit": "Eva Meyersson Milgrom",
@@ -1604,7 +1609,7 @@
     {
       "id": "m6",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC%20600-MHz-Bandplan.jpg?width=1280",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC_600-MHz-Bandplan.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:FCC_600-MHz-Bandplan.jpg",
       "source_name": "Wikimedia Commons",
       "credit": "Federal Communications Commission",
@@ -1622,7 +1627,81 @@
     {
       "id": "m7",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC%20HQ.jpg?width=1280",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel_2022_Group_-_52637857287.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_2022_Group_-_52637857287.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "US Embassy Sweden",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s10"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2022-12-09",
+      "width": 3468,
+      "height": 2271,
+      "caption": "US Nobel laureates, among them Paul Milgrom, at the US Embassy reception in Sweden, 2022."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/5.6.2014%20E-Rate%20Modernization%20Workshop%20%2813959943538%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:5.6.2014_E-Rate_Modernization_Workshop_(13959943538).jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Federal Communications Commission",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "date": "2014-05-05",
+      "width": 1829,
+      "height": 2151,
+      "caption": "Tom Wheeler, chairman of the FCC, giving opening remarks at a workshop, 2014"
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin%20Leyton-Brown.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Leyton-Brown.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Kevin Leyton-Brown",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s7",
+        "s8"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "width": 1066,
+      "height": 1066,
+      "caption": "Kevin Leyton-Brown"
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Preston%20McAfee%20circa%202010.jpeg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Preston_McAfee_circa_2010.jpeg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Preston McAfee",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "date": "2010",
+      "width": 251,
+      "height": 309,
+      "caption": "American economist Preston McAfee, around 2010"
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FCC_HQ.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg",
       "source_name": "Wikimedia Commons",
       "credit": "The original uploader was Ser Amantio di Nicolao at English Wikipedia .",
@@ -1639,23 +1718,23 @@
       "caption": "Headquarters of the Federal Communications Commission, 445 12th Street SW, Washington, 2009."
     },
     {
-      "id": "m8",
+      "id": "m12",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%202022%20Group%20-%2052637857287.jpg?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_2022_Group_-_52637857287.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nobel%20Laureates%207319%20%2831341876202%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_7319_(31341876202).jpg",
       "source_name": "Wikimedia Commons",
-      "credit": "US Embassy Sweden",
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
       "licence": "CC BY 2.0",
       "hosting": "hotlink",
       "role": "related",
       "illustrates": [
-        "s10"
+        "s2"
       ],
       "licence_url": "https://creativecommons.org/licenses/by/2.0",
-      "date": "2022-12-09",
-      "width": 3468,
-      "height": 2271,
-      "caption": "US Nobel laureates, among them Paul Milgrom, at the US Embassy reception in Sweden, 2022."
+      "date": "2016-12-07",
+      "width": 4292,
+      "height": 3859,
+      "caption": "Economist Bengt Holmström during the Nobel Prize events, December 2016"
     }
   ],
   "check": {

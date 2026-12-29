@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 13:11
+# Weekend batch 26, run of 2026-12-29 14:11
 
-Pages: 10 of 65. Images: 379. Pages this run: 10 in 92.7 minutes. Failures this run: 44.
+Pages: 20 of 65. Images: 752. Pages this run: 20 in 152.4 minutes. Failures this run: 48.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,28 +14,38 @@ Pages: 10 of 65. Images: 379. Pages this run: 10 in 92.7 minutes. Failures this 
 | yeshayahu-drucker-returned-hidden-jewish-children | 44 | 44 | 4193 |
 | rosa-ginossar-won-right-of-women-to-be-lawyers | 44 | 44 | 3746 |
 | maud-nathan-womens-suffrage-campaign | 44 | 44 | 5380 |
+| yaqub-sanu-modern-arabic-theatre-cairo | 43 | 43 | 5479 |
+| beate-berger-took-jewish-children-to-haifa | 44 | 44 | 6121 |
+| hetty-goldman-excavated-halae-eutresis-and-tarsus | 32 | 32 | 3016 |
+| electreon-wireless-charging-road-tel-aviv | 45 | 45 | 3900 |
+| gilbert-eleanor-kraus-50-children-vienna | 35 | 35 | 2927 |
+| icecure-prosense-breast-cancer-cryoablation | 32 | 32 | 2075 |
+| joseph-smouha-alexandria-marsh-smouha-city | 44 | 44 | 3988 |
+| hisense-babysense-infant-breathing-monitor | 32 | 32 | 1708 |
+| paul-erdos-gave-away-lecture-earnings | 32 | 32 | 2495 |
+| elly-kadoorie-baghdad-girls-school-eye-hospital | 34 | 34 | 4770 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 297 | 24 | 1148 | 0 |  |
+| Wikimedia API | 446 | 36 | 1680 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 672 | 66 | 4200 | 0 |  |
+| Wikimedia pictures | 1136 | 112 | 7020 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 19 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 19 | 0 | 0 | 0 |  |
-| NASA | 19 | 0 | 0 | 0 |  |
-| Wellcome Collection | 19 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 29 | 0 | 0 | 0 |  |
+| NASA | 29 | 0 | 0 | 0 |  |
+| Wellcome Collection | 29 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
 | Cleveland pictures | 0 | 0 | 0 | 0 |  |
 | NASA pictures | 0 | 0 | 0 | 0 |  |
-| Wellcome pictures | 0 | 0 | 0 | 0 |  |
+| Wellcome pictures | 2 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -83,3 +93,7 @@ Pages: 10 of 65. Images: 379. Pages this run: 10 in 92.7 minutes. Failures this 
 - sydney-kentridge-defended-mandela-treason-trial: picture File:Albert Lutuli close-up (cropped).jpg: HTTP 429
 - yaqub-sanu-modern-arabic-theatre-cairo: picture File:Tewfik Pasha Vanity Fair 20 January 1883.jpg: HTTP 429
 - maud-nathan-womens-suffrage-campaign: picture File:Macmillan at the Hague 1915.jpg: HTTP 429
+- yaqub-sanu-modern-arabic-theatre-cairo: picture File:Asadabadi-Iran.jpg: HTTP 429
+- beate-berger-took-jewish-children-to-haifa: picture File:MHFC-Yochanan-Wallach.jpg: HTTP 429
+- joseph-smouha-alexandria-marsh-smouha-city: picture File:Mansheya square Alexandria 1924.jpg: HTTP 429
+- elly-kadoorie-baghdad-girls-school-eye-hospital: picture File:Sinagoga Kadoorie Mekor Haim.jpg: HTTP 429

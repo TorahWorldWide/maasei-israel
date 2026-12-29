@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 14:11
+# Weekend batch 26, run of 2026-12-29 14:52
 
-Pages: 20 of 65. Images: 752. Pages this run: 20 in 152.4 minutes. Failures this run: 48.
+Pages: 30 of 65. Images: 1130. Pages this run: 30 in 194.0 minutes. Failures this run: 51.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,21 +24,31 @@ Pages: 20 of 65. Images: 752. Pages this run: 20 in 152.4 minutes. Failures this
 | hisense-babysense-infant-breathing-monitor | 32 | 32 | 1708 |
 | paul-erdos-gave-away-lecture-earnings | 32 | 32 | 2495 |
 | elly-kadoorie-baghdad-girls-school-eye-hospital | 34 | 34 | 4770 |
+| samuel-ibn-tibbon-guide-of-the-perplexed-hebrew | 36 | 36 | 3395 |
+| bessie-moses-baltimore-birth-control-clinic | 45 | 45 | 4181 |
+| rabbi-pesach-bishop-joachim-volos-jews-escape | 39 | 39 | 3563 |
+| woundclot-hemostatic-gauze | 44 | 44 | 4478 |
+| olga-taussky-todd-matrix-theory-aircraft-flutter | 41 | 41 | 5770 |
+| moritz-romberg-first-systematic-neurology-textbook | 33 | 31 | 5064 |
+| lazar-sidelsky-hired-young-nelson-mandela | 33 | 33 | 2735 |
+| isie-maisels-treason-trial-defence | 43 | 43 | 5230 |
+| breezometer-street-level-air-quality | 32 | 32 | 2483 |
+| homebiogas-household-biogas-digester | 32 | 32 | 1854 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 446 | 36 | 1680 | 0 |  |
+| Wikimedia API | 550 | 42 | 1917 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 1136 | 112 | 7020 | 0 |  |
+| Wikimedia pictures | 1407 | 138 | 8460 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 29 | 0 | 0 | 0 |  |
-| NASA | 29 | 0 | 0 | 0 |  |
-| Wellcome Collection | 29 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 39 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 39 | 0 | 0 | 0 |  |
+| NASA | 39 | 0 | 0 | 0 |  |
+| Wellcome Collection | 39 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -97,3 +107,6 @@ Pages: 20 of 65. Images: 752. Pages this run: 20 in 152.4 minutes. Failures this
 - beate-berger-took-jewish-children-to-haifa: picture File:MHFC-Yochanan-Wallach.jpg: HTTP 429
 - joseph-smouha-alexandria-marsh-smouha-city: picture File:Mansheya square Alexandria 1924.jpg: HTTP 429
 - elly-kadoorie-baghdad-girls-school-eye-hospital: picture File:Sinagoga Kadoorie Mekor Haim.jpg: HTTP 429
+- olga-taussky-todd-matrix-theory-aircraft-flutter: picture File:Ann Dudin Brown.jpg: HTTP 429
+- olga-taussky-todd-matrix-theory-aircraft-flutter: picture File:Bertha Surtees Phillpotts-1.jpg: HTTP 429
+- moritz-romberg-first-systematic-neurology-textbook: picture File:Johann Lukas Schönlein.jpg: HTTP 429

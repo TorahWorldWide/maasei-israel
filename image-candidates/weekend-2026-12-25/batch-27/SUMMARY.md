@@ -1,6 +1,6 @@
-# Weekend batch 27, run of 2026-12-29 18:15
+# Weekend batch 27, run of 2026-12-29 18:39
 
-Pages: 20 of 32. Images: 517. Pages this run: 20 in 55.8 minutes. Failures this run: 112.
+Pages: 30 of 32. Images: 795. Pages this run: 30 in 80.1 minutes. Failures this run: 150.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -24,28 +24,38 @@ Pages: 20 of 32. Images: 517. Pages this run: 20 in 55.8 minutes. Failures this 
 | bertha-solomon-married-womens-rights-south-africa | 39 | 39 | 3202 |
 | woundclot-hemostatic-gauze | 32 | 32 | 1751 |
 | paul-milgrom-spectrum-auctions | 28 | 28 | 2330 |
+| rick-hodes-spine-patients-ethiopia | 32 | 32 | 2654 |
+| rahel-straus-munich-doctor-for-women-and-children | 31 | 31 | 2848 |
+| gilbert-eleanor-kraus-50-children-vienna | 23 | 23 | 1487 |
+| robert-gamzon-jewish-scouts-hid-youth-in-france | 4 | 4 | 714 |
+| joseph-smouha-alexandria-marsh-smouha-city | 34 | 34 | 817 |
+| icecure-prosense-breast-cancer-cryoablation | 22 | 22 | 1540 |
+| idf-home-front-command-accra-melcom-collapse | 48 | 45 | 1412 |
+| hetty-goldman-excavated-halae-eutresis-and-tarsus | 32 | 32 | 1496 |
+| tikkun-olam-makers-open-source-assistive-makeathons | 14 | 14 | 838 |
+| home-front-command-nairobi-building-collapse-rescue | 38 | 38 | 849 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 293 | 21 | 918 | 0 |  |
-| Commons search | 54 | 47 | 2704 | 0 |  |
-| Wikimedia pictures | 606 | 28 | 1460 | 0 |  |
+| Wikimedia API | 379 | 28 | 1252 | 0 |  |
+| Commons search | 77 | 67 | 3757 | 0 |  |
+| Wikimedia pictures | 847 | 38 | 2740 | 0 |  |
 | Openverse | 13 | 1 | 85722 | 0 | asked us to wait 85722 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 30 | 0 | 0 | 1 |  |
-| NASA | 29 | 0 | 0 | 0 |  |
-| Wellcome Collection | 29 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 32 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 33 | 0 | 0 | 1 |  |
+| NASA | 32 | 0 | 0 | 0 |  |
+| Wellcome Collection | 32 | 0 | 0 | 0 |  |
 | Openverse pictures | 20 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
 | Cleveland pictures | 0 | 0 | 0 | 0 |  |
-| NASA pictures | 0 | 0 | 0 | 0 |  |
-| Wellcome pictures | 0 | 0 | 0 | 0 |  |
+| NASA pictures | 1 | 0 | 0 | 0 |  |
+| Wellcome pictures | 2 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -161,3 +171,41 @@ Pages: 20 of 32. Images: 517. Pages this run: 20 in 55.8 minutes. Failures this 
 - hisense-babysense-infant-breathing-monitor: search 'infant movement monitor pad': cirrussearch-too-busy-error
 - hisense-babysense-infant-breathing-monitor: search 'apnea monitor baby': cirrussearch-too-busy-error
 - hisense-babysense-infant-breathing-monitor: search 'Haim Shtalryd': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Club': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Sidi Gaber station': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Alexandria 1930s': cirrussearch-too-busy-error
+- joseph-smouha-alexandria-marsh-smouha-city: search 'Smouha Sporting Club': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Robert Gamzon': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Éclaireurs israélites de France': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Eclaireuses éclaireurs israélites': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Lautrec Tarn': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'maquis de Vabre': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Denise Gamzon': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Château de Chabannes': cirrussearch-too-busy-error
+- robert-gamzon-jewish-scouts-hid-youth-in-france: search 'Moissac maison d'enfants Shatta Simon': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'IceCure': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'ProSense cryoablation': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'cryoablation probe ice ball': cirrussearch-too-busy-error
+- icecure-prosense-breast-cancer-cryoablation: search 'Caesarea business park': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: picture File:Schirmacher - Le Feminisme (page 11 crop).jpg: HTTP 429
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Hetty Goldman': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlükule': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Gözlü Kule Tarsus': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Halae Theologos Opountian': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Eutresis Boeotia': cirrussearch-too-busy-error
+- hetty-goldman-excavated-halae-eutresis-and-tarsus: search 'Tarsus museum Bronze Age': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search 'Tikkun Olam Makers': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search 'TOM makeathon': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search 'makeathon assistive technology': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search '3D printed prosthetic hand e-NABLE': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search 'Reut Institute': cirrussearch-too-busy-error
+- tikkun-olam-makers-open-source-assistive-makeathons: search 'Gidi Grinstein': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Yeshayahu Drucker': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Jewish children home Zabrze 1946': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Zabrze synagogue 1946': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Jewish orphans Poland 1946': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Rabbi Herzog Poland 1946 children': cirrussearch-too-busy-error
+- yeshayahu-drucker-returned-hidden-jewish-children: search 'Lena Küchler children': cirrussearch-too-busy-error
+- tytocare-home-remote-medical-exam: search 'remote medical exam telehealth home': cirrussearch-too-busy-error
+- tytocare-home-remote-medical-exam: search 'telemedicine child doctor video': cirrussearch-too-busy-error
+- tytocare-home-remote-medical-exam: search 'otoscope digital': cirrussearch-too-busy-error

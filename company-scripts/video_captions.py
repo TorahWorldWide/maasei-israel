@@ -479,7 +479,9 @@ def push(message):
     if git("diff", "--cached", "--quiet").returncode:
         git("commit", "-m", "Video captions " + message)
     for _ in range(3):
-        git("pull", "--rebase", "origin", BRANCH)
+        p = git("pull", "--rebase", "origin", BRANCH)
+        if p.returncode:
+            print("pull failed: " + p.stderr.strip()[-300:], flush=True)
         if git("push", "origin", "HEAD:refs/heads/" + BRANCH).returncode == 0:
             return
         time.sleep(20)
@@ -543,7 +545,10 @@ def queue(exe, a):
         git("pull", "--rebase", "origin", BRANCH)
         off = json.load(open(os.path.join(LISTS, "official.json"), encoding="utf-8"))
         did = False
-        for line in open(os.path.join(LISTS, "QUEUE-2.txt"), encoding="utf-8"):
+        # read and closed first: while it is open, git on Windows can't replace it and a pull stops half way
+        with open(os.path.join(LISTS, "QUEUE-2.txt"), encoding="utf-8") as f:
+            lines = f.read().splitlines()
+        for line in lines:
             m = re.match(r"^((?:run|wide|trial|score|passages|counts)-[A-Za-z0-9-]+)(?:\s+(\d+))?\s*$", line)
             if m and m[1].startswith("counts"):
                 done = os.path.join(RESULTS, m[1] + "-DONE.txt")

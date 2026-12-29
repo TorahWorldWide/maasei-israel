@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 15:57
+# Weekend batch 26, run of 2026-12-29 16:12
 
-Pages: 60 of 65. Images: 2201. Pages this run: 60 in 259.0 minutes. Failures this run: 54.
+Pages: 65 of 65. Images: 2434. Pages this run: 65 in 273.8 minutes. Failures this run: 55.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -64,14 +64,19 @@ Pages: 60 of 65. Images: 2201. Pages this run: 60 in 259.0 minutes. Failures thi
 | otto-komoly-sheltered-jewish-children-budapest | 34 | 34 | 1459 |
 | george-lerner-invented-mr-potato-head | 33 | 32 | 327 |
 | rebecca-reuben-headed-jewish-school-bombay | 38 | 38 | 1543 |
+| david-gur-budapest-false-papers-workshop | 57 | 45 | 1340 |
+| dorothy-theomin-left-olveston-to-dunedin | 45 | 45 | 1338 |
+| philip-levine-rh-disease-of-newborns | 42 | 42 | 1580 |
+| shmuel-pevzner-evacuates-druskininkai-camp-children | 44 | 44 | 2322 |
+| zvi-tabor-solar-collector-coating | 45 | 45 | 939 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 912 | 70 | 3316 | 0 |  |
+| Wikimedia API | 913 | 70 | 3316 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 2546 | 174 | 11180 | 0 |  |
+| Wikimedia pictures | 2615 | 189 | 11920 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
@@ -143,3 +148,4 @@ Pages: 60 of 65. Images: 2201. Pages this run: 60 in 259.0 minutes. Failures thi
 - judah-ibn-tibbon-hebrew-translator: picture File:ציון הלא תשאלי.jpg: HTTP 429
 - ezra-jack-keats-the-snowy-day: picture File:Randolph Caldecott.png: HTTP 429
 - nano-retina-nr600-artificial-retina: picture File:P. Schöffski - borst.jpg: HTTP 429
+- shmuel-pevzner-evacuates-druskininkai-camp-children: picture File:Druskininkai COA.png: HTTP 429

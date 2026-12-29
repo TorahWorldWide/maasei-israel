@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 15:20
+# Weekend batch 26, run of 2026-12-29 15:33
 
-Pages: 40 of 65. Images: 1497. Pages this run: 40 in 221.7 minutes. Failures this run: 52.
+Pages: 50 of 65. Images: 1866. Pages this run: 50 in 234.2 minutes. Failures this run: 53.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -44,21 +44,31 @@ Pages: 40 of 65. Images: 1497. Pages this run: 40 in 221.7 minutes. Failures thi
 | eliezer-levi-montefiore-art-gallery-of-new-south-wales | 44 | 44 | 1630 |
 | michael-evenari-negev-ancient-runoff-farms | 36 | 36 | 1668 |
 | paul-milgrom-spectrum-auctions | 32 | 32 | 1584 |
+| bertha-solomon-married-womens-rights-south-africa | 39 | 39 | 2238 |
+| trude-fleischmann-vienna-portrait-studio | 41 | 41 | 2262 |
+| barnett-levey-opened-theatre-royal-sydney | 32 | 32 | 2191 |
+| ezra-jack-keats-the-snowy-day | 31 | 31 | 2203 |
+| bonus-biogroup-lab-grown-jaw-bone | 45 | 45 | 2322 |
+| evelyn-berezin-data-secretary-word-processor | 45 | 45 | 1634 |
+| sidney-mendelssohn-south-africa-library | 32 | 32 | 1441 |
+| avraham-tamir-tal-ya-dew-trays | 32 | 32 | 816 |
+| operation-moses-secret-airlift-of-ethiopian-jews | 40 | 40 | 744 |
+| emily-siedeberg-first-woman-medical-graduate-new-zealand | 32 | 32 | 750 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 697 | 53 | 2413 | 0 |  |
+| Wikimedia API | 749 | 57 | 2629 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 1859 | 156 | 9820 | 0 |  |
+| Wikimedia pictures | 2030 | 160 | 10450 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 49 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 49 | 0 | 0 | 0 |  |
-| NASA | 49 | 0 | 0 | 0 |  |
-| Wellcome Collection | 49 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
+| NASA | 59 | 0 | 0 | 0 |  |
+| Wellcome Collection | 59 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -121,3 +131,4 @@ Pages: 40 of 65. Images: 1497. Pages this run: 40 in 221.7 minutes. Failures thi
 - olga-taussky-todd-matrix-theory-aircraft-flutter: picture File:Bertha Surtees Phillpotts-1.jpg: HTTP 429
 - moritz-romberg-first-systematic-neurology-textbook: picture File:Johann Lukas Schönlein.jpg: HTTP 429
 - judah-ibn-tibbon-hebrew-translator: picture File:ציון הלא תשאלי.jpg: HTTP 429
+- ezra-jack-keats-the-snowy-day: picture File:Randolph Caldecott.png: HTTP 429

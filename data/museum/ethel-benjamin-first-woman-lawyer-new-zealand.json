@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -136,6 +136,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m5"
    ]
   },
@@ -499,7 +500,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -628,7 +631,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -1523,6 +1528,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4J4hmk34Wm0",
+   "youtube_id": "4J4hmk34Wm0",
+   "source_page": "https://www.youtube.com/watch?v=4J4hmk34Wm0",
+   "source_name": "NZ Law Foundation",
+   "credit": "NZ Law Foundation",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון רדיו עם הביוגרפית ג'נט נובמבר על ילדותה של אתל בנג'מין, לימודיה, עבודתה בדנידין, המלונות והעזיבה.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SV6TNAi6XOk",
+   "youtube_id": "SV6TNAi6XOk",
+   "source_page": "https://www.youtube.com/watch?v=SV6TNAi6XOk",
+   "source_name": "NZ Yarn",
+   "credit": "NZ Yarn",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מסופר על אתל בנג'מין, שסירבה להפסיק לפרסם את משרדה בוולינגטון למרות התנגדות אגודת עורכי הדין",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eZpPg4EJmww",
+   "youtube_id": "eZpPg4EJmww",
+   "source_page": "https://www.youtube.com/watch?v=eZpPg4EJmww",
+   "source_name": "NZ Law Foundation",
+   "credit": "NZ Law Foundation",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "נאום של השופטת הראשית ג'אן מארי דוג, המזכירה את נאום הסיום של אתל בנג'מין ואת עבודתה ההתנדבותית למען נשים מוכות.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

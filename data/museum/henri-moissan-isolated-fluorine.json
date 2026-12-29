@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -215,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -286,6 +288,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m6"
    ]
   },
@@ -402,6 +405,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m2"
    ]
   },
@@ -529,7 +533,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -681,6 +687,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m5",
     "m9",
     "m11"
@@ -1602,6 +1609,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=T8hlOreZQ0o",
+   "youtube_id": "T8hlOreZQ0o",
+   "source_page": "https://www.youtube.com/watch?v=T8hlOreZQ0o",
+   "source_name": "DANIEL BOUR",
+   "credit": "DANIEL BOUR",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטעים מסרט תיעודי בצרפתית על מואסן, עם מורים, חוקרים והקלטה של תלמידו פול לבו, ותיאור בידוד הפלואור.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XldZ49tuEfI",
+   "youtube_id": "XldZ49tuEfI",
+   "source_page": "https://www.youtube.com/watch?v=XldZ49tuEfI",
+   "source_name": "Rational Thinker",
+   "credit": "Rational Thinker",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית שמספר על חייו של אנרי מואסן ועל הדרך שבה הפיק לראשונה פלואור באלקטרוליזה בקור.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Rst2z0erqZY",
+   "youtube_id": "Rst2z0erqZY",
+   "source_page": "https://www.youtube.com/watch?v=Rst2z0erqZY",
+   "source_name": "Relics & Realms",
+   "credit": "Relics & Realms",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על תולדות הפלואור: הכימאים שהורעלו, הצינור מפלטינה של מואסן בשנת 1886 ושימושי היסוד כיום.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TaH1igrMV0M",
+   "youtube_id": "TaH1igrMV0M",
+   "source_page": "https://www.youtube.com/watch?v=TaH1igrMV0M",
+   "source_name": "Kaboom",
+   "credit": "Kaboom",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על תרכובת מסוכנת של פלואור, שפותח בסיפור בידוד הפלואור בידי מואסן ובמותו זמן קצר אחרי פרס נובל.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=EInsuZKWrhY",
+   "youtube_id": "EInsuZKWrhY",
+   "source_page": "https://www.youtube.com/watch?v=EInsuZKWrhY",
+   "source_name": "Materia y Tiempo",
+   "credit": "Materia y Tiempo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בספרדית על הפלואור, ובו פרק מפורט על מואסן: המכשיר, הניסוי המוצלח והכישלון מול הוועדה.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
   {
    "id": "m1",
    "kind": "image",

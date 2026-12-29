@@ -454,6 +454,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m10"
    ]
   },
@@ -552,7 +553,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s8",
@@ -605,6 +608,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m11",
     "m12"
    ]
@@ -650,6 +654,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m3"
    ]
   },
@@ -1698,6 +1703,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=nEFWAgL1YlY",
+   "youtube_id": "nEFWAgL1YlY",
+   "source_page": "https://www.youtube.com/watch?v=nEFWAgL1YlY",
+   "source_name": "Critica liberale",
+   "credit": "Critica liberale",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian centenary conference where historians and architects discuss Nathan's legacy, including public schools and his backing of Montessori.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ond8UMnkKUc",
+   "youtube_id": "ond8UMnkKUc",
+   "source_page": "https://www.youtube.com/watch?v=ond8UMnkKUc",
+   "source_name": "maria rosaria Sangiuolo",
+   "credit": "maria rosaria Sangiuolo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian interview with historian Massimo Teodori, who calls Nathan Rome's greatest mayor and notes the schools he founded in the Agro Romano.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kqy4ejPYX5k",
+   "youtube_id": "kqy4ejPYX5k",
+   "source_page": "https://www.youtube.com/watch?v=kqy4ejPYX5k",
+   "source_name": "Sound's good",
+   "credit": "Sound's good",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian-language conference talk by Marisa Patulli Trythall at the Besso Foundation on Nathan, his friend Marco Besso and municipal services.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CdTIYjlSWPc",
+   "youtube_id": "CdTIYjlSWPc",
+   "source_page": "https://www.youtube.com/watch?v=CdTIYjlSWPc",
+   "source_name": "Protagonisti della storia d'Italia",
+   "credit": "Protagonisti della storia d'Italia",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian-language overview of Ernesto Nathan, Rome's first Jewish mayor, his secular schools and libraries, and the Church's opposition.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

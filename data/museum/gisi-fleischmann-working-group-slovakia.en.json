@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -299,6 +299,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m14",
     "m1"
    ]
   },
@@ -404,7 +406,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -1793,6 +1799,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=V01sbMXNl6w",
+   "youtube_id": "V01sbMXNl6w",
+   "source_page": "https://www.youtube.com/watch?v=V01sbMXNl6w",
+   "source_name": "Yad Vashem",
+   "credit": "Yad Vashem",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Yad Vashem film on the Working Group's bribes and the Europa Plan, with a member's memories and Freudiger's Eichmann trial testimony.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hzC32lrUqn4",
+   "youtube_id": "hzC32lrUqn4",
+   "source_page": "https://www.youtube.com/watch?v=hzC32lrUqn4",
+   "source_name": "Nordleuchter",
+   "credit": "Nordleuchter",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Full raw interview from the Shoah outtakes: Andre Steiner recalls the Slovak work camps, Rabbi Weissmandel and the plan to bribe Wisliceny.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mtQpvyXTOZc",
+   "youtube_id": "mtQpvyXTOZc",
+   "source_page": "https://www.youtube.com/watch?v=mtQpvyXTOZc",
+   "source_name": "Slovenské národné divadlo",
+   "credit": "Slovenské národné divadlo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Slovak and Czech: Anna Grusková and the cast discuss her play on Gisi Fleischmann, built from her letters seeking money for bribes.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "sk"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vcsnIILet8Q",
+   "youtube_id": "vcsnIILet8Q",
+   "source_page": "https://www.youtube.com/watch?v=vcsnIILet8Q",
+   "source_name": "Go2Films2009",
+   "credit": "Go2Films2009",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Slovak: clip from a film on Gisi Fleischmann with her letter to Saly Mayer and a recollection of Weissmandel proposing bribery.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "sk"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X-qEEWeiISs",
+   "youtube_id": "X-qEEWeiISs",
+   "source_page": "https://www.youtube.com/watch?v=X-qEEWeiISs",
+   "source_name": "Jewish History Soundbites",
+   "credit": "Jewish History Soundbites",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Podcast in which historian Yehuda describes how the Working Group formed under Gisi Fleischmann's leadership and its rescue attempts.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

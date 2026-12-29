@@ -565,6 +565,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m7"
    ]
   },
@@ -1820,6 +1821,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U8-JYKB_SWg",
+   "youtube_id": "U8-JYKB_SWg",
+   "source_page": "https://www.youtube.com/watch?v=U8-JYKB_SWg",
+   "source_name": "Microscopic Marvels",
+   "credit": "Microscopic Marvels",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הסבר באנגלית על בדיקת וידאל: איך עורכים אותה, איך קוראים את הגושים ומה מגבלותיה",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

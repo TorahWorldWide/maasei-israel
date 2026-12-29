@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -160,7 +160,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -470,6 +472,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m16",
     "m4",
     "m10",
     "m13"
@@ -1627,6 +1631,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dgpkpxsHCtk",
+   "youtube_id": "dgpkpxsHCtk",
+   "source_page": "https://www.youtube.com/watch?v=dgpkpxsHCtk",
+   "source_name": "muhgerbes",
+   "credit": "muhgerbes",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Peter Koepke lectures on Hausdorff's 1914 book, what it contained and how it set modern set theory and general topology on their way.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=E5hQgubKWl8",
+   "youtube_id": "E5hQgubKWl8",
+   "source_page": "https://www.youtube.com/watch?v=E5hQgubKWl8",
+   "source_name": "University of Bonn",
+   "credit": "University of Bonn",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German talk from the University of Bonn by Michael Meier and Pascal Lamy on Hausdorff's life, from his Leipzig youth to his 1914 book.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vVcf_B0jHho",
+   "youtube_id": "vVcf_B0jHho",
+   "source_page": "https://www.youtube.com/watch?v=vVcf_B0jHho",
+   "source_name": "Prof Staecker",
+   "credit": "Prof Staecker",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Recorded topology class by Prof Staecker on Hausdorff spaces, with a short aside on Hausdorff's life and his neighbourhood-based view.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

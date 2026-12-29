@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -160,7 +160,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s2",
@@ -470,6 +472,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m16",
     "m4",
     "m10",
     "m13"
@@ -1627,6 +1631,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dgpkpxsHCtk",
+   "youtube_id": "dgpkpxsHCtk",
+   "source_page": "https://www.youtube.com/watch?v=dgpkpxsHCtk",
+   "source_name": "muhgerbes",
+   "credit": "muhgerbes",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של פטר קפקה על ספרו של האוסדורף משנת 1914, מה היה בו וכיצד הניח יסוד לתורת הקבוצות והטופולוגיה.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=E5hQgubKWl8",
+   "youtube_id": "E5hQgubKWl8",
+   "source_page": "https://www.youtube.com/watch?v=E5hQgubKWl8",
+   "source_name": "University of Bonn",
+   "credit": "University of Bonn",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה בגרמנית מאוניברסיטת בון, מפי מיכאל מאייר ופסקל לאמי, על חייו של האוסדורף מילדותו בלייפציג ועד ספרו.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vVcf_B0jHho",
+   "youtube_id": "vVcf_B0jHho",
+   "source_page": "https://www.youtube.com/watch?v=vVcf_B0jHho",
+   "source_name": "Prof Staecker",
+   "credit": "Prof Staecker",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "שיעור טופולוגיה מוקלט של פרופסור סטקר על מרחבי האוסדורף, ובו גם מעט על חייו של האוסדורף ועל גישתו דרך סביבות.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

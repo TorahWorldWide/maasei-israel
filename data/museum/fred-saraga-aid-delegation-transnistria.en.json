@@ -576,6 +576,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1"
    ]
   },
@@ -1677,6 +1678,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HAwI7GTT99Q",
+   "youtube_id": "HAwI7GTT99Q",
+   "source_page": "https://www.youtube.com/watch?v=HAwI7GTT99Q",
+   "source_name": "Ghetto Fighters' House",
+   "credit": "Ghetto Fighters' House",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Ghetto Fighters' House program on Jewish orphans in Transnistria and how they survived, 2024.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

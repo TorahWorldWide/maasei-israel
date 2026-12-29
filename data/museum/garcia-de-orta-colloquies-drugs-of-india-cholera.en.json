@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -147,7 +147,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -334,7 +336,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -476,7 +481,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -1721,6 +1728,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ryQGHjRTaD0",
+   "youtube_id": "ryQGHjRTaD0",
+   "source_page": "https://www.youtube.com/watch?v=ryQGHjRTaD0",
+   "source_name": "História de Portugal JHS",
+   "credit": "História de Portugal JHS",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Portuguese: historian José Hermano Saraiva tours Castelo de Vide, telling of Garcia de Orta's Jewish parents, studies and Goa book.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HdAEuyrxmRs",
+   "youtube_id": "HdAEuyrxmRs",
+   "source_page": "https://www.youtube.com/watch?v=HdAEuyrxmRs",
+   "source_name": "Orban89",
+   "credit": "Orban89",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese documentary on Garcia de Orta, from his roots in Castelo de Vide to his Goa book, his informants and its spread via Clusius.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Yabg5_rSpOQ",
+   "youtube_id": "Yabg5_rSpOQ",
+   "source_page": "https://www.youtube.com/watch?v=Yabg5_rSpOQ",
+   "source_name": "Passed history TV",
+   "credit": "Passed history TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "History of chili with a chapter on Garcia de Orta, his book, the enslaved woman Antonia who helped him, and the burning of his bones.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=pOpgkDbOyo0",
+   "youtube_id": "pOpgkDbOyo0",
+   "source_page": "https://www.youtube.com/watch?v=pOpgkDbOyo0",
+   "source_name": "Good Morning Portugal!",
+   "credit": "Good Morning Portugal!",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Explainer on de Orta's 1563 Colloquies, its invented Dr Ruano, the plants it described, and the Inquisition's later revenge on his family.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

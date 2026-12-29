@@ -60,7 +60,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m16"
  ],
  "glance": [
   {
@@ -233,6 +233,8 @@
     ]
    ],
    "media": [
+    "m18",
+    "m19",
     "m12",
     "m13"
    ]
@@ -290,7 +292,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16",
+    "m20"
+   ]
   },
   {
    "id": "s4",
@@ -352,6 +357,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m3",
     "m9"
    ]
@@ -1664,6 +1670,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ShMWj1iqbcc",
+   "youtube_id": "ShMWj1iqbcc",
+   "source_page": "https://www.youtube.com/watch?v=ShMWj1iqbcc",
+   "source_name": "Jensen Stidham",
+   "credit": "Jensen Stidham",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short English overview of Erich Salomon's life, from the hat-hidden camera at a murder trial to his death in Auschwitz.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=apSOhzvp5v4",
+   "youtube_id": "apSOhzvp5v4",
+   "source_page": "https://www.youtube.com/watch?v=apSOhzvp5v4",
+   "source_name": "L' artichaut",
+   "credit": "L' artichaut",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French history-of-photojournalism episode ending with a segment on Erich Salomon sneaking a small camera into courts and conferences.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5-H-MvjUpWw",
+   "youtube_id": "5-H-MvjUpWw",
+   "source_page": "https://www.youtube.com/watch?v=5-H-MvjUpWw",
+   "source_name": "MolinariPixel",
+   "credit": "MolinariPixel",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish overview of 20th-century photography opening with Erich Salomon, who hid an Ermanox in a hat to shoot unaware politicians.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=99n2VtcZ1_M",
+   "youtube_id": "99n2VtcZ1_M",
+   "source_page": "https://www.youtube.com/watch?v=99n2VtcZ1_M",
+   "source_name": "Taller Escuela La Imagen",
+   "credit": "Taller Escuela La Imagen",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short Spanish video on Erich Salomon's tricks: a camera in a bowler hat, a briefcase and a flower arrangement to shoot where cameras were barred.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1A8cjbJaJec",
+   "youtube_id": "1A8cjbJaJec",
+   "source_page": "https://www.youtube.com/watch?v=1A8cjbJaJec",
+   "source_name": "Moriz Muze",
+   "credit": "Moriz Muze",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Mori tells in English how Erich Salomon hid a camera in his hat at a murder trial, caught statesmen off guard, and was betrayed by a gas meter.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

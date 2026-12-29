@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -295,7 +295,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -442,6 +444,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m14",
     "m4"
    ]
   },
@@ -575,7 +579,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -653,6 +659,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m1"
    ]
   },
@@ -1766,6 +1773,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9l2ly0X8hGc",
+   "youtube_id": "9l2ly0X8hGc",
+   "source_page": "https://www.youtube.com/watch?v=9l2ly0X8hGc",
+   "source_name": "titcombsbookshop",
+   "credit": "titcombsbookshop",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Henry Winkler presents the Hank Zipzer series he writes with Lin Oliver and reads a funny excerpt from one of the books.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KKEv5CJ9c0o",
+   "youtube_id": "KKEv5CJ9c0o",
+   "source_page": "https://www.youtube.com/watch?v=KKEv5CJ9c0o",
+   "source_name": "Jimmy Kimmel Live",
+   "credit": "Jimmy Kimmel Live",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Henry Winkler on Jimmy Kimmel Live; in a short part he says the Hank Zipzer books he writes with Lin Oliver are now sold at Costco.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BVDrMoDBG8M",
+   "youtube_id": "BVDrMoDBG8M",
+   "source_page": "https://www.youtube.com/watch?v=BVDrMoDBG8M",
+   "source_name": "Joe Cook",
+   "credit": "Joe Cook",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Henry Winkler reads at a bookstore from a Hank Zipzer book, about a school play where everything goes wrong for Hank.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VC4eXR4iJAA",
+   "youtube_id": "VC4eXR4iJAA",
+   "source_page": "https://www.youtube.com/watch?v=VC4eXR4iJAA",
+   "source_name": "ABC News",
+   "credit": "ABC News",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "On ABC News, Henry Winkler talks about his new book, says Hank Zipzer is him, and recalls learning of his dyslexia through Jed.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=n1ne0CBPeNU",
+   "youtube_id": "n1ne0CBPeNU",
+   "source_page": "https://www.youtube.com/watch?v=n1ne0CBPeNU",
+   "source_name": "Science Goes to the Movies!",
+   "credit": "Science Goes to the Movies!",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Henry Winkler discusses the self-image of dyslexic children and how much parents' and teachers' words shape them.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

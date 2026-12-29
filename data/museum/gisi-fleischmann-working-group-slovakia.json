@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -299,6 +299,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m14",
     "m1"
    ]
   },
@@ -404,7 +406,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s6",
@@ -1793,6 +1799,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=V01sbMXNl6w",
+   "youtube_id": "V01sbMXNl6w",
+   "source_page": "https://www.youtube.com/watch?v=V01sbMXNl6w",
+   "source_name": "Yad Vashem",
+   "credit": "Yad Vashem",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט של יד ושם על השוחד ותוכנית אירופה של קבוצת העבודה, עם זיכרונות של חבר בה ועדות פרוידיגר במשפט אייכמן",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hzC32lrUqn4",
+   "youtube_id": "hzC32lrUqn4",
+   "source_page": "https://www.youtube.com/watch?v=hzC32lrUqn4",
+   "source_name": "Nordleuchter",
+   "credit": "Nordleuchter",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון מלא עם אנדריי שטיינר מחומרי הגלם של הסרט שואה, על מחנות העבודה, הרב וייסמנדל והשוחד לוויסליצני",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mtQpvyXTOZc",
+   "youtube_id": "mtQpvyXTOZc",
+   "source_page": "https://www.youtube.com/watch?v=mtQpvyXTOZc",
+   "source_name": "Slovenské národné divadlo",
+   "credit": "Slovenské národné divadlo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בסלובקית על מחזה של אנה גרוסקובה בתיאטרון הלאומי הסלובקי, על גיזי פליישמן ומכתביה לגיוס כסף לשוחד",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "sk"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vcsnIILet8Q",
+   "youtube_id": "vcsnIILet8Q",
+   "source_page": "https://www.youtube.com/watch?v=vcsnIILet8Q",
+   "source_name": "Go2Films2009",
+   "credit": "Go2Films2009",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע בסלובקית מסרט על גיזי פליישמן: מכתבה לסאלי מאייר ועדות על הרב וייסמנדל שהציע לשחד",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "sk"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X-qEEWeiISs",
+   "youtube_id": "X-qEEWeiISs",
+   "source_page": "https://www.youtube.com/watch?v=X-qEEWeiISs",
+   "source_name": "Jewish History Soundbites",
+   "credit": "Jewish History Soundbites",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט שבו ההיסטוריון יהודה מספר על קבוצת העבודה, על הנהגתה של גיזי פליישמן ועל ניסיונות ההצלה",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

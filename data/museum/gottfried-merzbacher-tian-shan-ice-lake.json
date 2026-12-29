@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m24"
  ],
  "glance": [
   {
@@ -364,6 +364,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m7",
     "m8",
     "m17",
@@ -725,6 +726,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m4",
     "m12",
     "m13",
@@ -1607,6 +1609,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=J0OEaDGZlA8",
+   "youtube_id": "J0OEaDGZlA8",
+   "source_page": "https://www.youtube.com/watch?v=J0OEaDGZlA8",
+   "source_name": "Jibek Joly TV",
+   "credit": "Jibek Joly TV",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "תוכנית של ערוץ קזחי על חאן טנגרי, טעותו של סמנוב והניסיונות של גוטפריד מרצבכר להגיע אל הפסגה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xI6FlVv-qWA",
+   "youtube_id": "xI6FlVv-qWA",
+   "source_page": "https://www.youtube.com/watch?v=xI6FlVv-qWA",
+   "source_name": "SayakatKG",
+   "credit": "SayakatKG",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט מונפש על קרחון אינילצ׳ק: מרצבכר מצא אגם שנקרא על שמו ומתרוקן מדי קיץ בתוך ימים דרך מנהרה בקרח",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

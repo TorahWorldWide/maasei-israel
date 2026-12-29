@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -215,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s3",
@@ -286,6 +288,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m6"
    ]
   },
@@ -402,6 +405,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m2"
    ]
   },
@@ -529,7 +533,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s8",
@@ -681,6 +687,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m5",
     "m9",
     "m11"
@@ -1602,6 +1609,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=T8hlOreZQ0o",
+   "youtube_id": "T8hlOreZQ0o",
+   "source_page": "https://www.youtube.com/watch?v=T8hlOreZQ0o",
+   "source_name": "DANIEL BOUR",
+   "credit": "DANIEL BOUR",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French documentary extracts on Moissan, with researchers and a recording of his student Paul Lebeau, on how he isolated fluorine.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XldZ49tuEfI",
+   "youtube_id": "XldZ49tuEfI",
+   "source_page": "https://www.youtube.com/watch?v=XldZ49tuEfI",
+   "source_name": "Rational Thinker",
+   "credit": "Rational Thinker",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An English explainer on Henri Moissan's life and how he first isolated fluorine by cold electrolysis, adding a potassium salt to the acid.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Rst2z0erqZY",
+   "youtube_id": "Rst2z0erqZY",
+   "source_page": "https://www.youtube.com/watch?v=Rst2z0erqZY",
+   "source_name": "Relics & Realms",
+   "credit": "Relics & Realms",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A documentary on fluorine's history: the poisoned chemists, Moissan's frozen platinum tube in June 1886, and the element's later uses.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TaH1igrMV0M",
+   "youtube_id": "TaH1igrMV0M",
+   "source_page": "https://www.youtube.com/watch?v=TaH1igrMV0M",
+   "source_name": "Kaboom",
+   "credit": "Kaboom",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video on the compound FOOF that opens with Moissan isolating fluorine in 1886, his poisonings, the Nobel Prize and his death.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=EInsuZKWrhY",
+   "youtube_id": "EInsuZKWrhY",
+   "source_page": "https://www.youtube.com/watch?v=EInsuZKWrhY",
+   "source_name": "Materia y Tiempo",
+   "credit": "Materia y Tiempo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A long Spanish documentary on fluorine with a detailed chapter on Moissan: his apparatus, the 1886 success and the failed demonstration.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
   {
    "id": "m1",
    "kind": "image",

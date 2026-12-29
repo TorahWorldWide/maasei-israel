@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -319,7 +319,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -700,7 +703,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13",
+    "m14"
+   ]
   },
   {
    "id": "s10",
@@ -1744,6 +1750,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=msH2H0K7RvE",
+   "youtube_id": "msH2H0K7RvE",
+   "source_page": "https://www.youtube.com/watch?v=msH2H0K7RvE",
+   "source_name": "Megan Schartner",
+   "credit": "Megan Schartner",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מהסרט התיעודי הצלה בפיליפינים, על חמשת האחים פרידר ועל הנשיא קזון שעזרו להציל יהודים",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1ZL2_OAtNvg",
+   "youtube_id": "1ZL2_OAtNvg",
+   "source_page": "https://www.youtube.com/watch?v=1ZL2_OAtNvg",
+   "source_name": "Cheap Keys",
+   "credit": "Cheap Keys",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון אנימציה לילדים על משפחה יהודית מווינה שמצאה מקלט במנילה, ועל התוכנית שנרקמה ליד שולחן פוקר",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=EmO6QMMDoh4",
+   "youtube_id": "EmO6QMMDoh4",
+   "source_page": "https://www.youtube.com/watch?v=EmO6QMMDoh4",
+   "source_name": "David Lipetz",
+   "credit": "David Lipetz",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון עם ז׳אק ליפץ, ילד פליט מאנטוורפן שהגיע למנילה בשנת 1941, על החיים שם, הכיבוש היפני והשחרור",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ClwNtnIbsBs",
+   "youtube_id": "ClwNtnIbsBs",
+   "source_page": "https://www.youtube.com/watch?v=ClwNtnIbsBs",
+   "source_name": "The MacArthur Memorial",
+   "credit": "The MacArthur Memorial",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה באתר ההנצחה על שם מקארתור: נכדתה של אלזי, אחת מ־1,300 הפליטים היהודים שמצאו מקלט בפיליפינים",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

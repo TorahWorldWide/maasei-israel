@@ -308,6 +308,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m1",
     "m2",
     "m3",
@@ -1578,6 +1579,23 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GKL_GPoxsps",
+   "youtube_id": "GKL_GPoxsps",
+   "source_page": "https://www.youtube.com/watch?v=GKL_GPoxsps",
+   "source_name": "Fürth.tv",
+   "credit": "Fürth.tv",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "צילום מרחפן של שדרת הורנשוך ושל בניין הברולצהיימריאנום בפירט",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

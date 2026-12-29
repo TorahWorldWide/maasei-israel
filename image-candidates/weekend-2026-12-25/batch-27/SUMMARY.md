@@ -1,6 +1,6 @@
-# Weekend batch 27, run of 2026-12-29 17:48
+# Weekend batch 27, run of 2026-12-29 18:15
 
-Pages: 10 of 32. Images: 294. Pages this run: 10 in 28.9 minutes. Failures this run: 75.
+Pages: 20 of 32. Images: 517. Pages this run: 20 in 55.8 minutes. Failures this run: 112.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -14,21 +14,31 @@ Pages: 10 of 32. Images: 294. Pages this run: 10 in 28.9 minutes. Failures this 
 | beery-levitz-mobileodt-smartphone-colposcope | 5 | 5 | 1234 |
 | homebiogas-household-biogas-digester | 31 | 31 | 1070 |
 | lazar-sidelsky-hired-young-nelson-mandela | 32 | 32 | 1051 |
+| mazor-robotics-spine-surgery-guidance | 25 | 25 | 968 |
+| irma-stern-modern-painting-south-africa | 5 | 5 | 734 |
+| electreon-wireless-charging-road-tel-aviv | 12 | 12 | 779 |
+| ecoppia-waterless-solar-panel-cleaning-robots | 32 | 32 | 3074 |
+| hisense-babysense-infant-breathing-monitor | 3 | 3 | 719 |
+| rapid-medical-tigertriever-adjustable-stent-retriever | 22 | 22 | 2105 |
+| sesame-enable-head-controlled-smartphone | 25 | 25 | 1942 |
+| bertha-solomon-married-womens-rights-south-africa | 39 | 39 | 3202 |
+| woundclot-hemostatic-gauze | 32 | 32 | 1751 |
+| paul-milgrom-spectrum-auctions | 28 | 28 | 2330 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 224 | 18 | 815 | 0 |  |
-| Commons search | 26 | 25 | 1527 | 0 |  |
-| Wikimedia pictures | 300 | 8 | 80 | 0 |  |
+| Wikimedia API | 293 | 21 | 918 | 0 |  |
+| Commons search | 54 | 47 | 2704 | 0 |  |
+| Wikimedia pictures | 606 | 28 | 1460 | 0 |  |
 | Openverse | 13 | 1 | 85722 | 0 | asked us to wait 85722 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 19 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 20 | 0 | 0 | 1 |  |
-| NASA | 19 | 0 | 0 | 0 |  |
-| Wellcome Collection | 19 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 29 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 30 | 0 | 0 | 1 |  |
+| NASA | 29 | 0 | 0 | 0 |  |
+| Wellcome Collection | 29 | 0 | 0 | 0 |  |
 | Openverse pictures | 20 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
@@ -114,3 +124,40 @@ Pages: 10 of 32. Images: 294. Pages this run: 10 in 28.9 minutes. Failures this 
 - mazor-robotics-spine-surgery-guidance: search 'robot assisted spine surgery': cirrussearch-too-busy-error
 - ecoppia-waterless-solar-panel-cleaning-robots: search 'Ecoppia': cirrussearch-too-busy-error
 - ecoppia-waterless-solar-panel-cleaning-robots: search 'Ketura Sun': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Rahel Straus': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Mädchengymnasium Karlsruhe': cirrussearch-too-busy-error
+- rahel-straus-munich-doctor-for-women-and-children: search 'Eli Straus München': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'Sesame Enable': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'Oded Ben Dov': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'Giora Livne': cirrussearch-too-busy-error
+- sesame-enable-head-controlled-smartphone: search 'head tracking computer access disability': cirrussearch-too-busy-error
+- woundclot-hemostatic-gauze: search 'hemostatic gauze package': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'Paul Milgrom': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'Robert B. Wilson economist': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'Kevin Leyton-Brown': cirrussearch-too-busy-error
+- paul-milgrom-spectrum-auctions: search 'Ilya Segal economist': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'FOCOS hospital': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'St. Paul Hospital Millennium Medical College': cirrussearch-too-busy-error
+- rick-hodes-spine-patients-ethiopia: search 'JDC Ethiopia clinic Gondar': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern painter': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern portrait': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern Zanzibar': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern Watussi': cirrussearch-too-busy-error
+- irma-stern-modern-painting-south-africa: search 'Irma Stern still life': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'thrombectomy stent retriever': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'mechanical thrombectomy angiogram': cirrussearch-too-busy-error
+- rapid-medical-tigertriever-adjustable-stent-retriever: search 'Yokneam high tech park': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'Electreon': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'Smartroad Gotland': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'Electreon Detroit 14th Street': cirrussearch-too-busy-error
+- electreon-wireless-charging-road-tel-aviv: search 'electric road coils': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Gilbert Kraus Eleanor Kraus': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search '50 Children Brith Sholom': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Robert Schless': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Sholom Heights Collegeville': cirrussearch-too-busy-error
+- gilbert-eleanor-kraus-50-children-vienna: search 'Rothschildspital Wien 1939': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'Babysense': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'baby breathing monitor': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'infant movement monitor pad': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'apnea monitor baby': cirrussearch-too-busy-error
+- hisense-babysense-infant-breathing-monitor: search 'Haim Shtalryd': cirrussearch-too-busy-error

@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -140,7 +140,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -244,7 +247,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -314,6 +319,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m2"
    ]
   },
@@ -492,6 +498,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m3",
     "m4",
     "m5",
@@ -1596,6 +1603,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BeK3FDE_Iy0",
+   "youtube_id": "BeK3FDE_Iy0",
+   "source_page": "https://www.youtube.com/watch?v=BeK3FDE_Iy0",
+   "source_name": "UNIVESP",
+   "credit": "UNIVESP",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון בפורטוגזית עם החוקרת רקל וייס: כך נאבק דורקהיים להפוך את הסוציולוגיה למקצוע אוניברסיטאי בבורדו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wG_gQ8vJ4-E",
+   "youtube_id": "wG_gQ8vJ4-E",
+   "source_page": "https://www.youtube.com/watch?v=wG_gQ8vJ4-E",
+   "source_name": "YaleCourses",
+   "credit": "YaleCourses",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה מאוניברסיטת ייל על חייו של דורקהיים, בן לרב מאפינל, ועל ספרו על חלוקת העבודה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=194Hiih6QAM",
+   "youtube_id": "194Hiih6QAM",
+   "source_page": "https://www.youtube.com/watch?v=194Hiih6QAM",
+   "source_name": "Sociologie de l'intégration 2",
+   "credit": "Sociologie de l'intégration 2",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "תוכנית רדיו בצרפתית עם פייר בירנבאום על שורשיו היהודיים של דורקהיים ועל האנטישמיות שספג בבורדו",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HV8xi_CP5SU",
+   "youtube_id": "HV8xi_CP5SU",
+   "source_page": "https://www.youtube.com/watch?v=HV8xi_CP5SU",
+   "source_name": "YaleCourses",
+   "credit": "YaleCourses",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה מאוניברסיטת ייל על מושג האנומיה של דורקהיים ועל חלוקת העבודה בחברה המודרנית",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1hS_lqHKOhE",
+   "youtube_id": "1hS_lqHKOhE",
+   "source_page": "https://www.youtube.com/watch?v=1hS_lqHKOhE",
+   "source_name": "Sociologie de l'intégration 2",
+   "credit": "Sociologie de l'intégration 2",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק ברדיו הצרפתי, בצרפתית: החוקר מרק ז׳ולי מתאר כיצד ביסס דורקהיים מדע חדש ואת יריבותו עם גבריאל טארד",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

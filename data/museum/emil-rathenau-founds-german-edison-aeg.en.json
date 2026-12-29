@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -338,7 +338,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m23"
+   ]
   },
   {
    "id": "s5",
@@ -469,7 +471,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s7",
@@ -554,6 +558,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m3",
     "m9"
    ]
@@ -660,6 +665,8 @@
     ]
    ],
    "media": [
+    "m19",
+    "m22",
     "m5",
     "m11",
     "m12",
@@ -1697,6 +1704,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jU23gECpa9o",
+   "youtube_id": "jU23gECpa9o",
+   "source_page": "https://www.youtube.com/watch?v=jU23gECpa9o",
+   "source_name": "Landesdenkmalamt Berlin",
+   "credit": "Landesdenkmalamt Berlin",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Berlin heritage office film; historian Dorothee Haffner tells of Rathenau's Edison licence and AEG's three-phase plant at Oberschöneweide.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HHxHr6SyiaI",
+   "youtube_id": "HHxHr6SyiaI",
+   "source_page": "https://www.youtube.com/watch?v=HHxHr6SyiaI",
+   "source_name": "Energethischer Imperativ",
+   "credit": "Energethischer Imperativ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German film on the power utilities, opening with Emil Rathenau's Edison patents, his deal with Siemens and his 1884 contract with Berlin.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QrKYN3PCgf0",
+   "youtube_id": "QrKYN3PCgf0",
+   "source_page": "https://www.youtube.com/watch?v=QrKYN3PCgf0",
+   "source_name": "wocomoDEUTSCH",
+   "credit": "wocomoDEUTSCH",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German documentary on Walther Rathenau that also tells how his father Emil bought the Edison rights and lit up Berlin's cafés and streets.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tkMgQVn58f0",
+   "youtube_id": "tkMgQVn58f0",
+   "source_page": "https://www.youtube.com/watch?v=tkMgQVn58f0",
+   "source_name": "Gigantenfall",
+   "credit": "Gigantenfall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German documentary on AEG's rise and fall, opening with how Emil Rathenau went from the 1881 Paris exhibition to building the company.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-k6LOWTYjFM",
+   "youtube_id": "-k6LOWTYjFM",
+   "source_page": "https://www.youtube.com/watch?v=-k6LOWTYjFM",
+   "source_name": "Alexander Weiss: Architectes du Destin",
+   "credit": "Alexander Weiss: Architectes du Destin",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A French documentary on Walther Rathenau; it recounts how his father Emil saw Edison's lamp in Paris in 1881 and founded German Edison.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

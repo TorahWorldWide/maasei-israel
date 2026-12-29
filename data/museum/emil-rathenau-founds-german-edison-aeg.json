@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -338,7 +338,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m23"
+   ]
   },
   {
    "id": "s5",
@@ -469,7 +471,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s7",
@@ -554,6 +558,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m3",
     "m9"
    ]
@@ -660,6 +665,8 @@
     ]
    ],
    "media": [
+    "m19",
+    "m22",
     "m5",
     "m11",
     "m12",
@@ -1697,6 +1704,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jU23gECpa9o",
+   "youtube_id": "jU23gECpa9o",
+   "source_page": "https://www.youtube.com/watch?v=jU23gECpa9o",
+   "source_name": "Landesdenkmalamt Berlin",
+   "credit": "Landesdenkmalamt Berlin",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט של משרד השימור בברלין; החוקרת דורותה הפנר מספרת על הרישיון מאדיסון ועל תחנת הכוח באוברשנוויידה",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HHxHr6SyiaI",
+   "youtube_id": "HHxHr6SyiaI",
+   "source_page": "https://www.youtube.com/watch?v=HHxHr6SyiaI",
+   "source_name": "Energethischer Imperativ",
+   "credit": "Energethischer Imperativ",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט גרמני על כוחן של חברות החשמל, הפותח בחוזה של אמיל רתנאו עם עיריית ברלין ובחלוקת השוק עם זימנס",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QrKYN3PCgf0",
+   "youtube_id": "QrKYN3PCgf0",
+   "source_page": "https://www.youtube.com/watch?v=QrKYN3PCgf0",
+   "source_name": "wocomoDEUTSCH",
+   "credit": "wocomoDEUTSCH",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בגרמנית על ולטר רתנאו, שמספר גם איך אביו אמיל קנה את זכויות אדיסון והאיר את ברלין",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tkMgQVn58f0",
+   "youtube_id": "tkMgQVn58f0",
+   "source_page": "https://www.youtube.com/watch?v=tkMgQVn58f0",
+   "source_name": "Gigantenfall",
+   "credit": "Gigantenfall",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט בגרמנית על עלייתה ונפילתה של איי אי ג׳י, שפותח בדרכו של אמיל רתנאו מתערוכת פריז ועד חברה ענקית",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-k6LOWTYjFM",
+   "youtube_id": "-k6LOWTYjFM",
+   "source_page": "https://www.youtube.com/watch?v=-k6LOWTYjFM",
+   "source_name": "Alexander Weiss: Architectes du Destin",
+   "credit": "Alexander Weiss: Architectes du Destin",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בצרפתית על ולטר רתנאו, ובו סיפור הנורה של אדיסון שאביו אמיל ראה בפריז בשנת 1881",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

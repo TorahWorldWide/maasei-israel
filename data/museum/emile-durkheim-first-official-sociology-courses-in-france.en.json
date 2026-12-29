@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -140,7 +140,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15",
+    "m16"
+   ]
   },
   {
    "id": "s2",
@@ -244,7 +247,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -314,6 +319,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m2"
    ]
   },
@@ -492,6 +498,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m3",
     "m4",
     "m5",
@@ -1596,6 +1603,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BeK3FDE_Iy0",
+   "youtube_id": "BeK3FDE_Iy0",
+   "source_page": "https://www.youtube.com/watch?v=BeK3FDE_Iy0",
+   "source_name": "UNIVESP",
+   "credit": "UNIVESP",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Portuguese: scholar Raquel Weiss tells of his rabbinic family and his fight to make sociology a university subject, first in Bordeaux.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wG_gQ8vJ4-E",
+   "youtube_id": "wG_gQ8vJ4-E",
+   "source_page": "https://www.youtube.com/watch?v=wG_gQ8vJ4-E",
+   "source_name": "YaleCourses",
+   "credit": "YaleCourses",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A Yale lecture sketching Durkheim's life, from rabbi's son in Épinal to Bordeaux and Paris, then his Division of Labour.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=194Hiih6QAM",
+   "youtube_id": "194Hiih6QAM",
+   "source_page": "https://www.youtube.com/watch?v=194Hiih6QAM",
+   "source_name": "Sociologie de l'intégration 2",
+   "credit": "Sociologie de l'intégration 2",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In French: France Culture radio with Pierre Birnbaum on Durkheim's Jewish roots and the antisemitic attacks he faced in Bordeaux.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HV8xi_CP5SU",
+   "youtube_id": "HV8xi_CP5SU",
+   "source_page": "https://www.youtube.com/watch?v=HV8xi_CP5SU",
+   "source_name": "YaleCourses",
+   "credit": "YaleCourses",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A Yale lecture on Durkheim's idea of anomie and the division of labour, with a brief mention of his move from Bordeaux to Paris.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1hS_lqHKOhE",
+   "youtube_id": "1hS_lqHKOhE",
+   "source_page": "https://www.youtube.com/watch?v=1hS_lqHKOhE",
+   "source_name": "Sociologie de l'intégration 2",
+   "credit": "Sociologie de l'intégration 2",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French radio episode, in French: researcher Marc Joly on how Durkheim built a new science and his rivalry with Gabriel Tarde.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -1,0 +1,59 @@
+{
+ "slug": "idf-rescuers-athens-earthquake-1999",
+ "list": "wide-A",
+ "places": 1,
+ "calls": [
+  {
+   "seconds": 15.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 4566,
+   "tokens_out": 942
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "es6z6hZNMMU",
+   "same_as": null,
+   "tokens_full": 237,
+   "title": "GREECE: ATHENS: EARTHQUAKE AFTERMATH LATEST",
+   "channel": "AP Archive",
+   "official_channel": null,
+   "view_count": 36817,
+   "like_count": 68,
+   "seconds": 195,
+   "date": "20150721",
+   "caption_language": "fr-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Raw footage of the rescue from the factory rubble, with the applause of the crowd as she is brought out.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:49",
+     "fact": "The rescuers turned her and lifted her out on a scoop stretcher."
+    },
+    {
+     "t": "00:02:11",
+     "fact": "A rescuer says she lost heart at one point, thinking they would not succeed, and they encouraged her."
+    }
+   ],
+   "family": true,
+   "he": "צילומי ארכיון בצרפתית: מחלצים צרפתים מוציאים אישה מהריסות מפעל באתונה, ואחד מהם מספר שעודדו אותה",
+   "en": "French-language AP footage: French rescuers lift a woman from factory rubble in Athens, and one says they encouraged her when she lost heart.",
+   "part": "s5",
+   "fixed": 6,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "es6z6hZNMMU"
+ ]
+}

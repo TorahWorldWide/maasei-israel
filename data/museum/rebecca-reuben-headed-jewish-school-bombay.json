@@ -157,7 +157,8 @@
    ],
    "media": [
     "m3",
-    "m4"
+    "m5",
+    "m6"
    ]
   },
   {
@@ -213,7 +214,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s3",
@@ -264,7 +267,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m4"
    ]
   },
   {
@@ -343,7 +347,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s5",
@@ -1629,6 +1635,44 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KITLV%2087160%20-%20Johnson%20and%20Henderson%20-%20Bene%20Israel%20teachers%20of%20the%20Free%20Church%20of%20Scotland%27s%20Mission%20School%20and%20the%20Jewish%20English%20School%20in%20Bombay%2C%20British%20India%20-%201856.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KITLV_87160_-_Johnson_and_Henderson_-_Bene_Israel_teachers_of_the_Free_Church_of_Scotland%27s_Mission_School_and_the_Jewish_English_School_in_Bombay,_British_India_-_1856.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Creator:Johnson & Henderson",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1856",
+   "width": 4479,
+   "height": 5579,
+   "caption": "מורים בני ישראל בבית הספר של המיסיון ובבית הספר היהודי האנגלי, בומביי, 1856"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20of%20Hujurpaga%20Girls%20school%20Pune%20IMG-20170811-WA0008.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Hujurpaga_Girls_school_Pune_IMG-20170811-WA0008.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Shakher59",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-11",
+   "width": 1024,
+   "height": 768,
+   "caption": "הכניסה לבית הספר לבנות הוזורפגה בפונה, 2017"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beni-israel-india-2.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Beni-israel-india-2.jpg",
    "source_name": "Wikimedia Commons",
@@ -1645,23 +1689,42 @@
    "caption": "משפחה מקהילת בני ישראל בבומביי, סוף המאה ה-19 או ראשית ה-20"
   },
   {
-   "id": "m4",
+   "id": "m6",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bene%20Israel%20Teachers%20%289144927872%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Bene_Israel_Teachers_(9144927872).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maharashtra-Raigad%20and%20Bene%20Israel.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maharashtra-Raigad_and_Bene_Israel.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "MaharashtraRaigad.png : User:Nichalp derivative work: Christophe cagé ( talk )",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-06-19",
+   "width": 2789,
+   "height": 2232,
+   "caption": "מפת יישובי בני ישראל: בכחול מחוז המוצא, באדום הערים שאליהן היגרו"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20From%20Mazagon%20Hill%2C%20Bombay%20%2812675841583%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_From_Mazagon_Hill,_Bombay_(12675841583).jpg",
    "source_name": "Wikimedia Commons",
    "credit": "SMU Central University Libraries",
    "licence": "No restrictions",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s1"
+    "s4"
    ],
    "licence_url": "https://www.flickr.com/commons/usage/",
    "date": "1855",
-   "width": 768,
-   "height": 1000,
-   "caption": "מורים מקהילת בני ישראל בהודו, בערך 1855 עד 1862"
+   "width": 1000,
+   "height": 742,
+   "caption": "מבט מגבעת מזגאון, בומביי, בערך 1855 עד 1862"
   }
  ],
  "check": {

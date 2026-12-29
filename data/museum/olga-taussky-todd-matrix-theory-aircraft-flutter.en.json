@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m1"
  ],
  "glance": [
   {
@@ -241,7 +241,8 @@
    ],
    "media": [
     "m1",
-    "m3"
+    "m2",
+    "m7"
    ]
   },
   {
@@ -348,7 +349,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -622,7 +626,7 @@
     ]
    ],
    "media": [
-    "m4"
+    "m5"
    ]
   },
   {
@@ -704,7 +708,7 @@
     ]
    ],
    "media": [
-    "m2"
+    "m3"
    ]
   }
  ],
@@ -1521,25 +1525,6 @@
   {
    "id": "m2",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denkmal%20Olga%20Taussky-Todd.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Denkmal_Olga_Taussky-Todd.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Sandra Folie",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s9"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2020-09-22",
-   "width": 3024,
-   "height": 3024,
-   "caption": "Memorial to Olga Taussky-Todd in the Arkadenhof of the University of Vienna"
-  },
-  {
-   "id": "m3",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olga%20Taussky%20Todd%20Ruth%20Moufang.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Olga_Taussky_Todd_Ruth_Moufang.jpg",
    "source_name": "Wikimedia Commons",
@@ -1557,23 +1542,96 @@
    "caption": "Olga Taussky-Todd, left, and mathematician Ruth Moufang, 1932"
   },
   {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denkmal%20Olga%20Taussky-Todd.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Denkmal_Olga_Taussky-Todd.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sandra Folie",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-09-22",
+   "width": 3024,
+   "height": 3024,
+   "caption": "Memorial to Olga Taussky-Todd in the Arkadenhof of the University of Vienna"
+  },
+  {
    "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caltech%20Entrance.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Caltech_Entrance.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Physical%20Laboratory-%20Science%20and%20Technology%20in%20Wartime%2C%20Teddington%2C%20Middlesex%2C%20England%2C%20UK%2C%201944%20D23213.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:National_Physical_Laboratory-_Science_and_Technology_in_Wartime,_Teddington,_Middlesex,_England,_UK,_1944_D23213.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Canon.vs.nikon",
-   "licence": "CC BY-SA 3.0",
+   "credit": "Ministry of Information Photo Division Photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1944",
+   "width": 760,
+   "height": 800,
+   "caption": "Scientists in the Metrology Division, National Physical Laboratory, Teddington, 1944"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sloan%20Laboratory%201961.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sloan_Laboratory_1961.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s8"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2012-09-28",
-   "width": 2000,
-   "height": 596,
-   "caption": "The Caltech campus entrance in Pasadena, California, September 2012"
+   "date": "1961",
+   "width": 3040,
+   "height": 1808,
+   "caption": "Sloan Laboratory at the California Institute of Technology, 1961"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bushy%20House%2C%20Bushy%20Park%20-%20geograph.org.uk%20-%20362754.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bushy_House,_Bushy_Park_-_geograph.org.uk_-_362754.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephen Williams",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "1992-09-20",
+   "width": 640,
+   "height": 403,
+   "caption": "Bushy House, part of the National Physical Laboratory campus, 1992"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girton%20College%2C%20Cambridge%2C%20England%2C%201890s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Girton_College,_Cambridge,_England,_1890s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Cuerden",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1890",
+   "width": 3506,
+   "height": 2558,
+   "caption": "Girton College, Cambridge, colour print from the 1890s"
   }
  ],
  "check": {

@@ -204,7 +204,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -278,7 +281,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -381,7 +387,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -533,7 +541,7 @@
     ]
    ],
    "media": [
-    "m3"
+    "m4"
    ]
   },
   {
@@ -713,8 +721,7 @@
    "media": [
     "m1",
     "m2",
-    "m4",
-    "m5"
+    "m3"
    ]
   }
  ],
@@ -1627,43 +1634,6 @@
   {
    "id": "m2",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Am%20Zeughaus%202%20Moritz%20Heinrich%20Romberg.JPG?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Am_Zeughaus_2_Moritz_Heinrich_Romberg.JPG",
-   "source_name": "Wikimedia Commons",
-   "credit": "OTFW , Berlin",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s9"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2007-07-25",
-   "width": 2252,
-   "height": 1064,
-   "caption": "לוח זיכרון למוריץ היינריך רומברג ברחוב אם צויגהאוס 2 בברלין"
-  },
-  {
-   "id": "m3",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romberg.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Romberg.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Gonad",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s7"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "width": 270,
-   "height": 529,
-   "caption": "איור של סימן רומברג"
-  },
-  {
-   "id": "m4",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-09-01%20Grab-Moritz-Heinrich-Romberg.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:2016-09-01_Grab-Moritz-Heinrich-Romberg.jpg",
    "source_name": "Wikimedia Commons",
@@ -1681,10 +1651,10 @@
    "caption": "קברו של מוריץ היינריך רומברג בבית הקברות פרידריכסוורדר בברלין"
   },
   {
-   "id": "m5",
+   "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ehrengrab%20Bergmannstr%2042%20%28Kreuz%29%20Moritz%20Heinrich%20Romberg2.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Ehrengrab_Bergmannstr_42_(Kreuz)_Moritz_Heinrich_Romberg2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Am%20Zeughaus%202%20Moritz%20Heinrich%20Romberg.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Am_Zeughaus_2_Moritz_Heinrich_Romberg.JPG",
    "source_name": "Wikimedia Commons",
    "credit": "OTFW , Berlin",
    "licence": "CC BY-SA 3.0",
@@ -1694,9 +1664,117 @@
     "s9"
    ],
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "width": 2514,
-   "height": 2018,
-   "caption": "לוחות הקבר של מוריץ היינריך רומברג ושל פרידריקה יוהנה רומברג"
+   "date": "2007-07-25",
+   "width": 2252,
+   "height": 1064,
+   "caption": "לוח זיכרון למוריץ היינריך רומברג ברחוב אם צויגהאוס 2 בברלין"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Romberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Romberg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gonad",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 270,
+   "height": 529,
+   "caption": "איור של סימן רומברג"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann%20Peter%20Frank.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johann_Peter_Frank.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adolph Kunike",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1819",
+   "width": 1694,
+   "height": 2047,
+   "caption": "הרופא יוהאן פטר פרנק בליתוגרפיה של אדולף קוניקה, 1819"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Charite%201740.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Berlin_Charite_1740.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Matthäus Seutter",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1740",
+   "width": 963,
+   "height": 1357,
+   "caption": "בית החולים שריטה בברלין בתחריט משנת 1740 בערך"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herzberg%20Grundriss%20von%20Berlin%201840.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Herzberg_Grundriss_von_Berlin_1840.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 7045,
+   "height": 5530,
+   "caption": "מפת ברלין משנת 1840"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20map%20showing%20the%20path%20of%20cholera%20in%20Poland%2C%201831.%20Wellcome%20L0076254.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_map_showing_the_path_of_cholera_in_Poland,_1831._Wellcome_L0076254.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/69/df/3c182b682612f9f802148968132d.jpg Gallery: https://wellcomeimages.org/indexplus/image/L0076254.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 6385,
+   "height": 5848,
+   "caption": "מפה גרמנית של נתיב הכולרה בפולין, 1831, ובה גם תחנות ההסגר בפרוסיה"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Charles%20Bell%20by%20John%20Stevens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sir_Charles_Bell_by_John_Stevens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "John Stevens (died 1868)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1868",
+   "width": 2400,
+   "height": 3057,
+   "caption": "סר צ׳ארלס בל בציור של ג׳ון סטיבנס"
   }
  ],
  "check": {

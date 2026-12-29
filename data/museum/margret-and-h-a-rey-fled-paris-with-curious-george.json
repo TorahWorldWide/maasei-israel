@@ -412,7 +412,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -595,7 +598,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -655,7 +660,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m8",
+    "m9",
+    "m11",
+    "m12"
+   ]
   },
   {
    "id": "s10",
@@ -1784,6 +1795,155 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WhiteHouseCuriousGeorge2003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:WhiteHouseCuriousGeorge2003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "White House photo by Susan Sterner .",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "2003",
+   "width": 399,
+   "height": 266,
+   "caption": "ג'ורג' הסקרן בקישוטי חג המולד בבית הלבן, 2003"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20146-1971-083-01%2C%20Frankreich%2C%20franz%C3%B6sische%20Fl%C3%BCchtlinge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-083-01,_Frankreich,_franz%C3%B6sische_Fl%C3%BCchtlinge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tritschler",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1940",
+   "width": 795,
+   "height": 529,
+   "caption": "פליטים צרפתים ועגלות עמוסות ליד ז'יין, 19 ביוני 1940"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curiousgeorge.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curiousgeorge.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pima County",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 1280,
+   "height": 960,
+   "caption": "דמות של ג'ורג' הסקרן באירוע סטורי טאון"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World%E2%80%99s%20Only%20Curious%20George%20Store%20in%202015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:World%E2%80%99s_Only_Curious_George_Store_in_2015.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HeatherMarieKosur",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-09-27",
+   "width": 2448,
+   "height": 3264,
+   "caption": "החנות של ג'ורג' הסקרן בקיימברידג', מסצ'וסטס, 2015"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hankyu%201000%201006F%20Curious%20George.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hankyu_1000_1006F_Curious_George.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "にぶさま",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026",
+   "width": 2048,
+   "height": 1536,
+   "caption": "רכבת ביפן בעיטור ג'ורג' הסקרן, 2026"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20183-L12788%2C%20Frankreich%2C%20Deutsche%20Soldaten%20in%20Paris.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L12788,_Frankreich,_Deutsche_Soldaten_in_Paris.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Teschendorf",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1940",
+   "width": 800,
+   "height": 559,
+   "caption": "חיילים גרמנים בפריז, יוני 1940"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Curious%20George%20Goes%20to%20Town.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Curious_George_Goes_to_Town.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eliedion",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-07-13",
+   "width": 2560,
+   "height": 1920,
+   "caption": "מתחם משחקים בנושא ג'ורג' הסקרן, 2015"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CuriousGeorgeCottageDec2016.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:CuriousGeorgeCottageDec2016.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ken Gallager",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "width": 1600,
+   "height": 1064,
+   "caption": "הבקתה על שם ג'ורג' הסקרן בווטרוויל ואלי, ניו המפשייר"
   }
  ],
  "check": {

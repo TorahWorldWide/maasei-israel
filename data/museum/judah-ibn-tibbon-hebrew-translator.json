@@ -162,7 +162,7 @@
    ],
    "media": [
     "m1",
-    "m2"
+    "m8"
    ]
   },
   {
@@ -226,7 +226,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -581,7 +583,12 @@
     ]
    ],
    "media": [
-    "m4"
+    "m2",
+    "m5",
+    "m6",
+    "m7",
+    "m9",
+    "m10"
    ]
   },
   {
@@ -702,7 +709,7 @@
     ]
    ],
    "media": [
-    "m5"
+    "m4"
    ]
   },
   {
@@ -747,9 +754,7 @@
      }
     ]
    ],
-   "media": [
-    "m2"
-   ]
+   "media": []
   }
  ],
  "disagreements": [
@@ -1698,22 +1703,20 @@
   {
    "id": "m2",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Granada-Calle%20Pavaneras-Yehud%C3%A1%20Ibn%20Tibon.JPG?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Granada-Calle_Pavaneras-Yehud%C3%A1_Ibn_Tibon.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonah%20ibn%20Genach%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jonah_ibn_Genach_1.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Javi Guerra Hernando",
-   "licence": "CC BY-SA 4.0",
+   "credit": "Original uploader was דודס at he.wikipedia who scanned the front page.",
+   "licence": "Public domain",
    "hosting": "hotlink",
-   "role": "related",
+   "role": "deed",
    "illustrates": [
-    "s1",
-    "s10"
+    "s7"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2009-02-18",
-   "width": 3000,
-   "height": 4000,
-   "caption": "פסל יהודה אבן תיבון ברחוב פבנרס בגרנדה"
+   "date": "2006",
+   "width": 1868,
+   "height": 2816,
+   "caption": "עמוד השער של ספר השרשים ליונה אבן ג'נאח, במהדורה מודפסת"
   },
   {
    "id": "m3",
@@ -1735,24 +1738,6 @@
   {
    "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonah%20ibn%20Genach%201.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Jonah_ibn_Genach_1.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Original uploader was דודס at he.wikipedia who scanned the front page.",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "deed",
-   "illustrates": [
-    "s7"
-   ],
-   "date": "2006",
-   "width": 1868,
-   "height": 2816,
-   "caption": "עמוד השער של ספר השרשים ליונה אבן ג'נאח, במהדורה מודפסת"
-  },
-  {
-   "id": "m5",
-   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moreh%20Nevukhim.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Moreh_Nevukhim.jpg",
    "source_name": "Wikimedia Commons",
@@ -1766,6 +1751,114 @@
    "width": 600,
    "height": 897,
    "caption": "עמוד מעוטר ממורה נבוכים בתרגום שמואל אבן תיבון, ברצלונה 1348"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1880%20Warsaw%20Kuzari2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1880_Warsaw_Kuzari2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Judah Halevi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1880",
+   "width": 491,
+   "height": 665,
+   "caption": "שער מהדורה עברית של ספר הכוזרי ליהודה הלוי, ורשה 1880"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Judah%20Halevi.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Judah_Halevi.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "KeepOptions based on image File:ריהל ראלי.jpg by he:user:Raananms",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2009-08-07",
+   "width": 868,
+   "height": 760,
+   "caption": "פסל של יהודה הלוי"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1660%20Buxtorf%20Kuzari.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1660_Buxtorf_Kuzari.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johannes Buxtorfius",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 431,
+   "height": 599,
+   "caption": "שער המהדורה הלטינית של הכוזרי בידי בוקסטורף, 1660"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/34-Lunel-DSC03833.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:34-Lunel-DSC03833.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "FLLL",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1",
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012",
+   "width": 4320,
+   "height": 3240,
+   "caption": "קיר, השריד היחיד מבית הכנסת של לוניל מימי הביניים"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn%20Gabirol%2C%20Caesarea.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ibn_Gabirol,_Caesarea.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Raananms at Hebrew Wikipedia",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "2009",
+   "width": 1078,
+   "height": 2305,
+   "caption": "פסל של שלמה אבן גבירול בקיסריה"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Letter%20%28T-S%208J18.5%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Letter_(T-S_8J18.5).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "en:Judah ha-Levi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "width": 1603,
+   "height": 1577,
+   "caption": "מכתב בערבית יהודית מאת יהודה הלוי, המאה ה-12, מגניזת קהיר"
   }
  ],
  "check": {

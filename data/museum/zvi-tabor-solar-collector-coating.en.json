@@ -227,7 +227,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -307,7 +309,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m6",
+    "m7"
    ]
   },
   {
@@ -559,8 +562,7 @@
     ]
    ],
    "media": [
-    "m4",
-    "m5"
+    "m4"
    ]
   },
   {
@@ -622,7 +624,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -697,7 +702,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ]
   }
  ],
@@ -1591,6 +1597,81 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solarboiler.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Solarboiler.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gilabrand at English Wikipedia",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2007-04-11",
+   "width": 1581,
+   "height": 1536,
+   "caption": "Solar water heaters on a rooftop in Israel, 2007"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chauffe%20eau%20solaire%20Tel%20Aviv.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chauffe_eau_solaire_Tel_Aviv.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. CaptainHaddock assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2508,
+   "height": 1844,
+   "caption": "Solar water heaters on roofs in Tel Aviv, 2006"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20with%20Solar%20Panels%20on%20Rooftops%20-%20Nazareth%20-%20Israel%20%285699656182%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:View_with_Solar_Panels_on_Rooftops_-_Nazareth_-_Israel_(5699656182).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-05-08",
+   "width": 2304,
+   "height": 3456,
+   "caption": "Solar panels on rooftops in Nazareth, 2011"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Out%20west%20%281902%29%20-%20Solar%20water%20heater%20advert.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Out_west_(1902)_-_Solar_water_heater_advert.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Solar Motor Co",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2012-07-02",
+   "width": 2441,
+   "height": 1893,
+   "caption": "An advert by the Solar Motor Co. for a solar water heater, about 1902"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Grafika6.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Grafika6.jpg",
    "source_name": "Wikimedia Commons",
@@ -1608,42 +1689,42 @@
    "caption": "Diagram of water heating with a solar panel"
   },
   {
-   "id": "m4",
+   "id": "m8",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornbirn-damaged%20Solar%20water%20heating%20system-03ASD.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Dornbirn-damaged_Solar_water_heating_system-03ASD.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/David%20Faiman%20of%20the%20Ben-Gurion%20National%20Solar%20Energy%20Center.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:David_Faiman_of_the_Ben-Gurion_National_Solar_Energy_Center.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Asurnipal",
-   "licence": "CC BY-SA 4.0",
+   "credit": "David Shankbone",
+   "licence": "CC BY 3.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s7"
+    "s9"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2020-06-26",
-   "width": 4032,
-   "height": 3024,
-   "caption": "Panel from a dismantled solar water heating system in Dornbirn, Austria, 2020"
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2009",
+   "width": 3340,
+   "height": 2504,
+   "caption": "David Faiman, director of the Ben-Gurion National Solar Energy Center, 2009"
   },
   {
-   "id": "m5",
+   "id": "m9",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Warm%20water%20producerend%20apparaat%20op%20zonne-energie%20ingenieursschool%20%27Ecole%20d%27Ingenieurs%20te%20Ouagadougou%20TMnr%2020010406.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Warm_water_producerend_apparaat_op_zonne-energie_ingenieursschool_%27Ecole_d%27Ingenieurs_te_Ouagadougou_TMnr_20010406.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20University%20of%20Jerusalem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_University_of_Jerusalem.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Jan Broekhuijse",
-   "licence": "CC BY-SA 3.0",
+   "credit": "Footballkickit at English Wikipedia",
+   "licence": "CC BY 3.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s7"
+    "s2"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "1979",
-   "width": 492,
-   "height": 700,
-   "caption": "Solar water heating device at an engineering school in Ouagadougou, 1979"
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2007-12-03",
+   "width": 2048,
+   "height": 1536,
+   "caption": "The entrance piazza of the Hebrew University's Givat Ram campus, Jerusalem, 2007"
   }
  ],
  "check": {

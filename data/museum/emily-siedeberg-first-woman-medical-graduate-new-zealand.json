@@ -224,7 +224,9 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -347,7 +349,7 @@
    ],
    "media": [
     "m1",
-    "m3"
+    "m4"
    ]
   },
   {
@@ -402,7 +404,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -443,7 +447,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -652,7 +658,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s10",
@@ -707,7 +715,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1586,10 +1596,103 @@
    "date": "1896",
    "width": 290,
    "height": 352,
-   "caption": "תמונת הסיום של אמילי זידברג, 1896"
+   "caption": "תמונת הסיום של אמילי סידברג, 1896"
   },
   {
    "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Cruickshank%2C%20ca%201897.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Cruickshank,_ca_1897.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer unidentified",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1897",
+   "width": 500,
+   "height": 686,
+   "caption": "מרגרט קרוקשנק בסיום לימודי הרפואה באוניברסיטת אוטגו, סביבות 1897"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RichardSeddon1905.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:RichardSeddon1905.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Taken by Herman John Schmidt circa 24 December 1905.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1905",
+   "width": 421,
+   "height": 630,
+   "caption": "ריצ׳רד סדון, ראש ממשלת ניו זילנד, סביבות דצמבר 1905"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Otago%20Clocktower.%20NZ%20%2822954035383%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Otago_Clocktower._NZ_(22954035383).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2015-12-06",
+   "width": 4000,
+   "height": 2702,
+   "caption": "בניין מגדל השעון של אוניברסיטת אוטגו בדנידין, 2015"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/75%20York%20Place%20Dunedin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:75_York_Place_Dunedin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tamsin Braisher",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10",
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-10-05",
+   "width": 4032,
+   "height": 3024,
+   "caption": "בית סידברג מקינון ברחוב יורק פלייס 75 בדנידין, 2023"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Halliday%20Scott.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:John_Halliday_Scott.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1885",
+   "width": 500,
+   "height": 657,
+   "caption": "ג׳ון הלידיי סקוט, 1885"
+  },
+  {
+   "id": "m7",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Uni%20of%20Otago%20medical%20school.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Uni_of_Otago_medical_school.jpg",
@@ -1608,23 +1711,23 @@
    "caption": "בניין סקוט של בית הספר לרפואה באוניברסיטת אוטגו, 2006"
   },
   {
-   "id": "m3",
+   "id": "m8",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20of%20Otago%20Clocktower.%20NZ%20%2822954035383%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:University_of_Otago_Clocktower._NZ_(22954035383).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Truby%20King.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Picture_of_Truby_King.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Bernard Spragg. NZ from Christchurch, New Zealand",
-   "licence": "CC0",
+   "credit": "Archives New Zealand",
+   "licence": "CC BY 2.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s4"
+    "s9"
    ],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2015-12-06",
-   "width": 4000,
-   "height": 2702,
-   "caption": "בניין מגדל השעון של אוניברסיטת אוטגו בדנידין, 2015"
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2017-09-17",
+   "width": 553,
+   "height": 700,
+   "caption": "ד״ר פרדריק טרובי קינג"
   }
  ],
  "check": {

@@ -248,8 +248,10 @@
     ]
    ],
    "media": [
-    "m2",
-    "m4"
+    "m4",
+    "m6",
+    "m7",
+    "m8"
    ]
   },
   {
@@ -533,7 +535,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s6",
@@ -594,7 +598,7 @@
     ]
    ],
    "media": [
-    "m5"
+    "m2"
    ]
   },
   {
@@ -2066,26 +2070,26 @@
   {
    "id": "m2",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus%20of%20patient%20with%20retinitis%20pigmentosa%2C%20mid%20stage.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Fundus_of_patient_with_retinitis_pigmentosa,_mid_stage.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beilinson%20Hospital%20Petah%20Tikva%20Avney%20Moreshet%203939c1c3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_Petah_Tikva_Avney_Moreshet_3939c1c3.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Christian Hamel",
-   "licence": "CC BY 2.0",
+   "credit": "Baruch Niv (ברוך ניב)",
+   "licence": "CC BY 2.5",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s2"
+    "s6"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2006",
-   "width": 871,
-   "height": 747,
-   "caption": "Fundus of a patient with mid-stage retinitis pigmentosa."
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "2026",
+   "width": 1848,
+   "height": 4000,
+   "caption": "The entrance to Beilinson Hospital in Petah Tikva, 2026"
   },
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retinal%20implant%20eyeimplant%20small.png?width=1280",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retinal_implant_eyeimplant_small.png?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Retinal_implant_eyeimplant_small.png",
    "source_name": "Wikimedia Commons",
    "credit": "Mbuerki",
@@ -2104,7 +2108,7 @@
   {
    "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram%20of%20the%20eye%20and%20placement%20of%20the%20retinal%20implants.jpg?width=1280",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_the_eye_and_placement_of_the_retinal_implants.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_eye_and_placement_of_the_retinal_implants.jpg",
    "source_name": "Wikimedia Commons",
    "credit": "Palanker",
@@ -2123,21 +2127,78 @@
   {
    "id": "m5",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beilinson%20Hospital%20februar%202024.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_februar_2024.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/University%20Hospitals%20Leuven%20Gasthuisberg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:University_Hospitals_Leuven_Gasthuisberg.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Nizzan Cohen",
+   "credit": "Steven Fruitsmaak",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-03-11",
+   "width": 3004,
+   "height": 1232,
+   "caption": "University Hospital Leuven, Gasthuisberg, in Leuven, Belgium, 2007"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus_of_patient_with_retinitis_pigmentosa%2C_mid_stage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fundus_of_patient_with_retinitis_pigmentosa,_mid_stage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Hamel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006",
+   "width": 871,
+   "height": 747,
+   "caption": "Fundus of a patient with mid-stage retinitis pigmentosa."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundus%20of%20patient%20with%20retinitis%20pigmentosa%2C%20end%20stage.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fundus_of_patient_with_retinitis_pigmentosa,_end_stage.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Hamel",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2006",
+   "width": 1200,
+   "height": 799,
+   "caption": "Fundus of a patient with end-stage retinitis pigmentosa"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Overview%20of%20the%20retina%20photoreceptors%20%28a%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Overview_of_the_retina_photoreceptors_(a).png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christine Blume, Corrado Garbazza & Manuel Spitschan",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s6"
+    "s2"
    ],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2024-02-18",
-   "width": 4624,
-   "height": 2080,
-   "caption": "Beilinson Hospital, February 2024."
+   "date": "2019",
+   "width": 1266,
+   "height": 391,
+   "caption": "Diagram of the eye and its retina, with the cones and rods"
   }
  ],
  "check": {

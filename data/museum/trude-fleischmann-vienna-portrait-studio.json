@@ -201,7 +201,11 @@
    "media": [
     "m1",
     "m2",
-    "m3"
+    "m3",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
    ]
   },
   {
@@ -264,7 +268,8 @@
     ]
    ],
    "media": [
-    "m4"
+    "m4",
+    "m8"
    ]
   },
   {
@@ -379,7 +384,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m7",
+    "m9",
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -712,7 +722,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   }
  ],
  "disagreements": [
@@ -1638,6 +1650,191 @@
    "width": 367,
    "height": 384,
    "caption": "קלייר באורוף בתצלום של אלכסנדר בינדר, 1925"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zweig%20Setzer%201927.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Zweig_Setzer_1927.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Franz Xaver Setzer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1927",
+   "width": 1860,
+   "height": 2802,
+   "caption": "הסופר סטפן צווייג, צולם בידי פרנץ קסבר זצר, פורסם ב־1927"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alban%20Berg%20%281885%E2%80%931935%29%201927%20%C2%A9%20Georg%20Fayer%20%281892%E2%80%931950%29%20OeNB%201207436.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alban_Berg_(1885%E2%80%931935)_1927_%C2%A9_Georg_Fayer_(1892%E2%80%931950)_OeNB_1207436.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Georg Fayer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1927",
+   "width": 545,
+   "height": 789,
+   "caption": "המלחין האוסטרי אלבן ברג, צולם בידי גאורג פאייר, 1927"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien%2001%20Ebendorferstra%C3%9Fe%20a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien_01_Ebendorferstra%C3%9Fe_a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gugerell",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2012-10-06",
+   "width": 3000,
+   "height": 1687,
+   "caption": "רחוב אבנדורפר בווינה, 2012"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Kraus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Kraus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Anonymous Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1937",
+   "width": 726,
+   "height": 1078,
+   "caption": "קרל קראוס בתצלום של צלם לא ידוע, לפני 1937"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold%20Museum%2C%20Vienna%2C%20September%202018%20%2810%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Leopold_Museum,_Vienna,_September_2018_(10).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ardfern",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-09-12",
+   "width": 2560,
+   "height": 1920,
+   "caption": "תערוכה של הצלמת דורה קלמוס, מאדאם ד'אורה, במוזיאון לאופולד בווינה, 2018"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stolperstein%20f%C3%BCr%20Dora%20Philippine%20Kallmus%20%28Frohnleiten%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Dora_Philippine_Kallmus_(Frohnleiten).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Christian Michelides",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-11-14",
+   "width": 1458,
+   "height": 1470,
+   "caption": "אבן זיכרון לדורה פיליפינה קלמוס, מאדאם ד'אורה, בפרונלייטן שבאוסטריה"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien%2C-VII%2C-Westbahnstra%C3%9Fe-25%2C-Graphische-Lehr--und-Versuchsanstalt%20%281938%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Wien,-VII,-Westbahnstra%C3%9Fe-25,-Graphische-Lehr--und-Versuchsanstalt_(1938).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolf Junk (1880–1943)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938",
+   "width": 845,
+   "height": 1145,
+   "caption": "בית הספר הגבוה לגרפיקה ברחוב וסטבאן 25 בווינה, 1938"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Design%20for%20a%20cover%20or%20title%20page%20for%20the%2025th%20anniversary%20publication%20of%20the%20Viennese%20Graphic%20Design%20School%20%281888-1913%29%20MET%20DP864085.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Design_for_a_cover_or_title_page_for_the_25th_anniversary_publication_of_the_Viennese_Graphic_Design_School_(1888-1913)_MET_DP864085.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Erwin Puchinger",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "1913",
+   "width": 2774,
+   "height": 3614,
+   "caption": "עיצוב עטיפה לספר היובל של בית הספר לגרפיקה בווינה, ארווין פוכינגר, 1913"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lajos%20Tihanyi%20Karl%20Kraus%201925.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lajos_Tihanyi_Karl_Kraus_1925.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lajos Tihanyi",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1925",
+   "width": 768,
+   "height": 1013,
+   "caption": "קרל קראוס בציור של לאיוש טיהאני, 1925"
+  },
+  {
+   "id": "m15",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brewster%2C%20New%20York.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brewster,_New_York.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hayden Soloviev",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-09-20",
+   "width": 3964,
+   "height": 2467,
+   "caption": "העיירה ברוסטר במדינת ניו יורק, 2025"
   }
  ],
  "check": {

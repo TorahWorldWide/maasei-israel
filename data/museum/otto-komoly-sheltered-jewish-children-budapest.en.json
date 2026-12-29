@@ -234,7 +234,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m4",
+    "m6"
    ]
   },
   {
@@ -296,7 +297,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -353,7 +357,8 @@
    ],
    "media": [
     "m1",
-    "m4"
+    "m8",
+    "m11"
    ]
   },
   {
@@ -529,7 +534,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -615,7 +622,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m5"
+   ]
   },
   {
    "id": "s9",
@@ -676,7 +686,7 @@
     ]
    ],
    "media": [
-    "m2"
+    "m3"
    ]
   },
   {
@@ -733,7 +743,7 @@
     ]
    ],
    "media": [
-    "m5"
+    "m10"
    ]
   }
  ],
@@ -1632,6 +1642,25 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C%20V.%20Vad%C3%A1sz%20utca%2029.%20-%20Cop%2C%20standing%20in%20line%2C%20yellow%20star.Fortepan%20105767.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budapest,_V._Vad%C3%A1sz_utca_29._-_Cop,_standing_in_line,_yellow_star.Fortepan_105767.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 105767 : Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944",
+   "width": 3474,
+   "height": 2428,
+   "caption": "A queue at the Glass House in Budapest, used by Swiss diplomat Carl Lutz to help Jews, 1944"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20komoli%201.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Otto_komoli_1.jpg",
    "source_name": "Wikimedia Commons",
@@ -1649,7 +1678,7 @@
    "caption": "Memorial plaque for Ottó Komoly in the Jewish Museum in Budapest, 2017"
   },
   {
-   "id": "m3",
+   "id": "m4",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semsey%20Andor%20utca%2015.%20eml%C3%A9kt%C3%A1bla.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Semsey_Andor_utca_15._eml%C3%A9kt%C3%A1bla.jpg",
@@ -1668,7 +1697,61 @@
    "caption": "Plaque for the Budapest Zionist aid and rescue committee, naming Ottó Komoly among others"
   },
   {
-   "id": "m4",
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katona%20J%C3%B3zsef%20utca%2028.%20K%C3%A9nyszerlakhelyk%C3%A9nt%20kijel%C3%B6lt%20un.%20csillagos%20h%C3%A1z.%20Fortepan%2072830.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Katona_J%C3%B3zsef_utca_28._K%C3%A9nyszerlakhelyk%C3%A9nt_kijel%C3%B6lt_un._csillagos_h%C3%A1z._Fortepan_72830.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 72830 : Adományozó/Donor: Lissák Tivadar. archive copy at the Wayback Machine",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944",
+   "width": 5143,
+   "height": 6800,
+   "caption": "A house in Budapest marked with a star, designated as forced residence, 1944"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf%20Kastner%2C%201950s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rudolf_Kastner,_1950s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "width": 980,
+   "height": 1078,
+   "caption": "Rudolf (Israel) Kastner at a microphone"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AJI%20view%203695.TIF?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AJI_view_3695.TIF",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer Unknown photographer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "2013-02-17",
+   "width": 381,
+   "height": 473,
+   "caption": "Joel Brand, 1944"
+  },
+  {
+   "id": "m8",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich%20Born%20eml%C3%A9kt%C3%A1bl%C3%A1ja%20Hadt%C3%B6rt%C3%A9neti%20M%C3%BAzeum.JPG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Friedrich_Born_eml%C3%A9kt%C3%A1bl%C3%A1ja_Hadt%C3%B6rt%C3%A9neti_M%C3%BAzeum.JPG",
@@ -1687,7 +1770,26 @@
    "caption": "Plaque for Friedrich Born, Red Cross delegate in Hungary, 1944 to 1945"
   },
   {
-   "id": "m5",
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kastner%20train%20list.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kasztner_train_passenger_list,_page_L25.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daphna Shezaf",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-06-02",
+   "width": 846,
+   "height": 1164,
+   "caption": "A page from the passenger list of the Kastner train, Budapest, June 1944"
+  },
+  {
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yad%20Natan%20Aerial%20View.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Yad_Natan_Aerial_View.jpg",
@@ -1704,6 +1806,44 @@
    "width": 4152,
    "height": 2768,
    "caption": "Aerial view of Yad Natan, 2012"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Righteous%20Among%20the%20nations%20Friedrich%20Born%20tree%20at%20Yad%20Vashem.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Righteous_Among_the_nations_Friedrich_Born_tree_at_Yad_Vashem.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ehud Amir",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-25",
+   "width": 2448,
+   "height": 3264,
+   "caption": "The tree for Friedrich Born, Righteous Among the Nations, at Yad Vashem, 2016"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sztehlo%20G%C3%A1bor%20szobra%20Budapest%20De%C3%A1k%20t%C3%A9r%20V%C3%ADgh%20Tam%C3%A1s%20alkot%C3%A1sa.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sztehlo_G%C3%A1bor_szobra_Budapest_De%C3%A1k_t%C3%A9r_V%C3%ADgh_Tam%C3%A1s_alkot%C3%A1sa.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kispados",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "date": "2009-09-27",
+   "width": 2627,
+   "height": 2464,
+   "caption": "The statue in memory of Gábor Sztehlo in Deák Square, Budapest, 2009"
   }
  ],
  "check": {

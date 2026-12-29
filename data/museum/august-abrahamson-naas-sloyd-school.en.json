@@ -166,7 +166,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m9"
+   ]
   },
   {
    "id": "s2",
@@ -223,7 +226,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s3",
@@ -264,7 +271,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m11"
+   ]
   },
   {
    "id": "s4",
@@ -349,7 +359,7 @@
     ]
    ],
    "media": [
-    "m2"
+    "m3"
    ]
   },
   {
@@ -430,7 +440,7 @@
     ]
    ],
    "media": [
-    "m3"
+    "m6"
    ]
   },
   {
@@ -627,7 +637,7 @@
     ]
    ],
    "media": [
-    "m4"
+    "m5"
    ]
   },
   {
@@ -1729,6 +1739,24 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AbrahamsonAugust.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AbrahamsonAugust.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Picture in book. Photographer's name not mentioned.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1899",
+   "width": 343,
+   "height": 423,
+   "caption": "August Abrahamson, owner of the Nääs estate east of Gothenburg"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D1%82%D1%82%D0%BE%20%D0%A1%D0%B0%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%82%D0%BE_%D0%A1%D0%B0%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD.jpg",
    "source_name": "Wikimedia Commons",
@@ -1745,25 +1773,25 @@
    "caption": "Otto Salomon, the Swedish educator who created the Swedish system of sloyd"
   },
   {
-   "id": "m3",
+   "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SalomonOtto.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:SalomonOtto.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrosyne%20Abrahamson.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Euphrosyne_Abrahamson.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Published in book; photographer's name not mentioned.",
+   "credit": "Unknown photographer",
    "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s5"
+    "s2"
    ],
-   "date": "1907",
-   "width": 659,
-   "height": 1194,
-   "caption": "Otto Salomon (1849 to 1907), headmaster of the sloyd teachers' seminary at Nääs, Sweden"
+   "date": "1865",
+   "width": 1696,
+   "height": 2092,
+   "caption": "Euphrosyne Abrahamson, about 1865"
   },
   {
-   "id": "m4",
+   "id": "m5",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otto%20Salomon.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Otto_Salomon.jpg",
@@ -1779,6 +1807,119 @@
    "width": 366,
    "height": 550,
    "caption": "Otto Salomon, sloyd teacher at Nääs, in an 1891 newspaper drawing"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teacher%27s%20handbook%20of%20Sl%C3%B6jd%20%281900%29%20%2814769489832%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Teacher%27s_handbook_of_Sl%C3%B6jd_(1900)_(14769489832).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Salomon, Otto. [from old catalog]",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "1900",
+   "width": 2268,
+   "height": 2920,
+   "caption": "Illustration from Otto Salomon's Teacher's Handbook of Slöjd, 1900"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%A4%C3%A4s%20slott%2011%20maj%202024%20Bild%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:N%C3%A4%C3%A4s_slott_11_maj_2024_Bild_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "This image was produced by me, David Castor ( user:dcastor ). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you t",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2024-05-11",
+   "width": 4638,
+   "height": 2625,
+   "caption": "Nääs Castle near Floda, Sweden, 2024"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eufrosyne%20Leman-Abrahamson%20SPA4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Eufrosyne_Leman-Abrahamson_SPA4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://portrattarkiv.se/details/sj9PGLAlnmUAAAAAAA417g",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 453,
+   "height": 648,
+   "caption": "Printed portrait of Euphrosyne Abrahamson, born Leman"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96stra%20larmgatan%2016%2C%20G%C3%B6teborg.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%C3%96stra_larmgatan_16,_G%C3%B6teborg.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "i99pema",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2015",
+   "width": 2558,
+   "height": 1947,
+   "caption": "August Abrahamson's trading house in Gothenburg, built in 1878"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Euphrosyne%20Abrahamsons%20gravsten%20p%C3%A5%20den%20judiska%20begravningsplatsen%20vid%20svingeln%20i%20G%C3%B6teborg%2C%20den%2022%20juli%202006.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Euphrosyne_Abrahamsons_gravsten_p%C3%A5_den_judiska_begravningsplatsen_vid_svingeln_i_G%C3%B6teborg,_den_22_juli_2006.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harri Blomberg",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 1536,
+   "height": 2048,
+   "caption": "The gravestone of Euphrosyne Abrahamson in the Jewish cemetery in Gothenburg, 2006"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N%C3%A4%C3%A4s%2C%20den%2020%20juli%202006%2C%20bild%2016.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:N%C3%A4%C3%A4s,_den_20_juli_2006,_bild_16.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Harri Blomberg",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2048,
+   "height": 1536,
+   "caption": "A large stone building at Nääs, Sweden, 2006"
   }
  ],
  "check": {

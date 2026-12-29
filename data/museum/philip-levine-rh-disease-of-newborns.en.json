@@ -160,7 +160,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -211,7 +213,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m5"
    ]
   },
   {
@@ -382,7 +385,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s6",
@@ -452,7 +457,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -514,7 +521,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m9"
+   ]
   },
   {
    "id": "s8",
@@ -662,7 +672,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s10",
@@ -1604,6 +1616,136 @@
    "width": 911,
    "height": 1100,
    "caption": "American physician Alexander S. Wiener with a microscope, 1946"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2230%20Erythroblastosis%20Fetalis.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2230_Erythroblastosis_Fetalis.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "OpenStax College",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "width": 1105,
+   "height": 1009,
+   "caption": "Diagram: antibodies from the mother cross the placenta and attack the red cells of the fetus"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blood%20smear%20showing%20erythroblastosis%20fetalis%3B%20giemsa%20stain.%20Wellcome%20M0011467.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Blood_smear_showing_erythroblastosis_fetalis;_giemsa_stain._Wellcome_M0011467.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "https://wellcomeimages.org/indexplus/obf_images/e8/5f/3875f9f875a088239cd659c81c2a.jpg Gallery: https://wellcomeimages.org/indexplus/image/M0011467.html Wellcom",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 3234,
+   "height": 3268,
+   "caption": "Blood smear showing the blood disease of the newborn, magnified 950 times"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Landsteiner%20nobel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Bachrach Studios",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1930",
+   "width": 280,
+   "height": 396,
+   "caption": "Karl Landsteiner, 1868 to 1943"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhesus%20Rho%20%28D%29%20immunoglobulin%20ampoule.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Rhesus_Rho_(D)_immunoglobulin_ampoule.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Sgroey",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-01-11",
+   "width": 1119,
+   "height": 839,
+   "caption": "An ampoule of Rh (D) immunoglobulin, 2025"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gedenktafel%20Hindenburgdamm%2030%20%28Lichf%29%20Karl%20Landsteiner.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Gedenktafel_Hindenburgdamm_30_(Lichf)_Karl_Landsteiner.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "OTFW , Berlin",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-05-26",
+   "width": 2364,
+   "height": 1492,
+   "caption": "Plaque for Karl Landsteiner in Berlin, which also mentions the 1940 Rh factor discovery"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klieck%2C%20e%C5%A1ybot%20%2801%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Klieck,_e%C5%A1ybot_(01).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zelyoniy.anton",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-06-25",
+   "width": 3818,
+   "height": 1664,
+   "caption": "The yeshiva building in Kletsk, 2021"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kleihauer%20Positive.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kleihauer_Positive.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Prof. Osaro Erhabor",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-08-23",
+   "width": 1280,
+   "height": 1024,
+   "caption": "A lab test showing pink stained red cells of a fetus that entered the blood of the mother"
   }
  ],
  "check": {

@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m1"
  ],
  "glance": [
   {
@@ -148,8 +148,8 @@
     ]
    ],
    "media": [
-    "m1",
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -205,7 +205,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s3",
@@ -294,7 +296,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s4",
@@ -491,7 +496,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m5"
+   ]
   },
   {
    "id": "s7",
@@ -1388,6 +1396,24 @@
   {
    "id": "m1",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parliament%20House%2C%20Capetown%2C%20South%20Africa%20LCCN92510044.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parliament_House,_Capetown,_South_Africa_LCCN92510044.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Frank and Frances Carpenter Collection",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1900",
+   "width": 1536,
+   "height": 1112,
+   "caption": "Parliament House, Cape Town, in a photograph taken between 1900 and 1923"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter%20Synagogue%20JohnWhite.JPG?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_Synagogue_JohnWhite.JPG",
    "source_name": "Wikimedia Commons",
@@ -1404,7 +1430,61 @@
    "caption": "Inside Exeter Synagogue, in a painting by John White, 1881"
   },
   {
-   "id": "m2",
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diamond%20mine%20with%20workers%20at%20Kimberley%2C%20South%20Africa%2C%201896.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Diamond_mine_with_workers_at_Kimberley,_South_Africa,_1896.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1896",
+   "width": 569,
+   "height": 800,
+   "caption": "A diamond mine with workers at Kimberley, South Africa, in an illustration dated 1896"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20and%20white%20miners%20around%20a%20diamond%20sorting%20table.%20Kimberley%2C%20South%20Africa%2C%201800s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Black_and_white_miners_around_a_diamond_sorting_table._Kimberley,_South_Africa,_1800s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1850",
+   "width": 530,
+   "height": 268,
+   "caption": "Miners around a diamond sorting table, Kimberley, 19th century"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botha%20gouvernment%201910.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Botha_gouvernment_1910.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SA government",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1910",
+   "width": 500,
+   "height": 288,
+   "caption": "The first cabinet of the Union of South Africa, led by Louis Botha, 1910"
+  },
+  {
+   "id": "m6",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter%20synagogue%20%28geograph%203880547%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Exeter_synagogue_(geograph_3880547).jpg",
@@ -1421,6 +1501,25 @@
    "width": 1152,
    "height": 1536,
    "caption": "The Exeter synagogue building, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Big%20Hole%20Kimberley.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Big_Hole_Kimberley.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rudolph Botha",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-03-20",
+   "width": 2592,
+   "height": 1944,
+   "caption": "The Big Hole, the open pit of the Kimberley diamond mine, 2005"
   }
  ],
  "check": {

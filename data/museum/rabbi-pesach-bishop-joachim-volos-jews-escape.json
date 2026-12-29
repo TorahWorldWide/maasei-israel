@@ -48,7 +48,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "מתי ואיפה",
@@ -142,7 +144,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m6",
+    "m7"
+   ]
   },
   {
    "id": "s2",
@@ -209,7 +215,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s3",
@@ -368,7 +376,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -432,7 +443,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -1638,7 +1651,136 @@
    "date": "2019-01-27"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue%20of%20Volos.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Synagogue_of_Volos.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Pavlos1988",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-08-15",
+   "width": 3120,
+   "height": 4160,
+   "caption": "בית הכנסת של וולוס, 2021"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%CE%91%CE%BD%CF%84%CE%AC%CF%81%CF%84%CE%B5%CF%82%20%CF%84%CE%BF%CF%85%20%CE%95%CE%91%CE%9C-%CE%95%CE%9B%CE%91%CE%A3%20%28restored%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BD%CF%84%CE%AC%CF%81%CF%84%CE%B5%CF%82_%CF%84%CE%BF%CF%85_%CE%95%CE%91%CE%9C-%CE%95%CE%9B%CE%91%CE%A3_(restored).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Uploader: Υπουργείο Εξωτερικών Photographer: Sjt. Johnson (see [3] )",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2009-09-15",
+   "width": 4640,
+   "height": 3552,
+   "caption": "לוחמים צעירים של צבא הפרטיזנים היווני בהר פרניתה"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPPIKO-ELAS-1.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:IPPIKO-ELAS-1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1943",
+   "width": 1298,
+   "height": 709,
+   "caption": "חטיבת הפרשים של צבא הפרטיזנים היווני, 1943"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S-stournaras-volos-karabasi-c1917.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:S-stournaras-volos-karabasi-c1917.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephanos Stournaras",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1917",
+   "width": 1135,
+   "height": 738,
+   "caption": "הכפר אגיוס ולאסיוס בפליון, ליד וולוס, גלויה צבעונית מ־1917 בקירוב"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Volos%20city%20map%20-%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Volos_city_map_-_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Great Britain. Army. Royal Engineers. Field Survey Company, 512th",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1944",
+   "width": 15370,
+   "height": 20520,
+   "caption": "מפת העיר וולוס שהכין משרד המלחמה הבריטי, 1944 בקירוב"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dimitriados%20Street%20Volos%20Greece%201909.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Dimitriados_Street_Volos_Greece_1909.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephanos Stournaras",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1907",
+   "width": 1970,
+   "height": 1235,
+   "caption": "רחוב דימיטריאדוס בוולוס, 1907 בקירוב, גלויה מ־1909"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefanos%20Stournaras%20Volos%20No215%20c1920.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stefanos_Stournaras_Volos_No215_c1920.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Stephanos Stournaras",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s1"
+   ],
+   "date": "1920",
+   "width": 2038,
+   "height": 1313,
+   "caption": "רחוב ארמו בוולוס, גלויה צבעונית, 1920 בקירוב"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

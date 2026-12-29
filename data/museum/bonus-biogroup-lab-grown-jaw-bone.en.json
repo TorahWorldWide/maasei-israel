@@ -165,7 +165,7 @@
       "media": [
         "m1",
         "m3",
-        "m8"
+        "m4"
       ]
     },
     {
@@ -223,10 +223,8 @@
         ]
       ],
       "media": [
-        "m4",
-        "m5",
-        "m6",
-        "m7"
+        "m7",
+        "m8"
       ]
     },
     {
@@ -284,7 +282,10 @@
       "media": [
         "m1",
         "m2",
-        "m9"
+        "m5",
+        "m6",
+        "m9",
+        "m10"
       ]
     },
     {
@@ -1554,81 +1555,6 @@
     {
       "id": "m4",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200072%20Autograft.png?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0072_Autograft.png",
-      "source_name": "Wikimedia Commons",
-      "credit": "BruceBlaus",
-      "licence": "CC BY 3.0",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s2"
-      ],
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "date": "2013-12-03",
-      "width": 768,
-      "height": 1024,
-      "caption": "Medical illustration of an autograft, bone taken from the patient's own body."
-    },
-    {
-      "id": "m5",
-      "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Extraction%20socket%20with%20bone%20graft%20and%20barrier%20membrane.jpg?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Extraction_socket_with_bone_graft_and_barrier_membrane.jpg",
-      "source_name": "Wikimedia Commons",
-      "credit": "Ian Furst",
-      "licence": "CC BY-SA 4.0",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s2"
-      ],
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "date": "2019-06-09",
-      "width": 4272,
-      "height": 2848,
-      "caption": "A tooth extraction socket packed with bone graft and a secured membrane."
-    },
-    {
-      "id": "m6",
-      "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anterior%20iliac%20crest%20graft%20location.png?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Anterior_iliac_crest_graft_location.png",
-      "source_name": "Wikimedia Commons",
-      "credit": "Plastische Anatomie des menschlichen Körpers für Künstler und freunde der kunst von Dr. Julius Kollmann o. ö. professor der anatomie zu Basel, Mit menreren hund",
-      "licence": "Public domain",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s2"
-      ],
-      "date": "1910",
-      "width": 1410,
-      "height": 1657,
-      "caption": "A 1910 illustration marking where bone graft is harvested from the front of the hip crest."
-    },
-    {
-      "id": "m7",
-      "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen%200096%20BoneGraft.png?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0096_BoneGraft.png",
-      "source_name": "Wikimedia Commons",
-      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of",
-      "licence": "CC BY 3.0",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s2"
-      ],
-      "licence_url": "https://creativecommons.org/licenses/by/3.0",
-      "date": "2013-11-25",
-      "width": 768,
-      "height": 1024,
-      "caption": "Medical illustration of a bone graft."
-    },
-    {
-      "id": "m8",
-      "kind": "image",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matam%20hi-tech%20park%20%28Haifa%29.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Matam_hi-tech_park_(Haifa).jpg",
       "source_name": "Wikimedia Commons",
@@ -1646,7 +1572,7 @@
       "caption": "The Matam high-tech park at the southern entrance to Haifa, 2010."
     },
     {
-      "id": "m9",
+      "id": "m5",
       "kind": "image",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissue%20engineering%20english.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Tissue_engineering_english.jpg",
@@ -1662,6 +1588,101 @@
       "width": 960,
       "height": 720,
       "caption": "Diagram of tissue engineering: biopsy, cells grown on a scaffold, then implanted."
+    },
+    {
+      "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From%20mesenchymal%20stem%20cells%20to%20specific%20connective%20tissue%20cell%20types.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:From_mesenchymal_stem_cells_to_specific_connective_tissue_cell_types.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Nassari S, Duprez D and Fournier-Thibault C",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2017-03-23",
+      "width": 1085,
+      "height": 877,
+      "caption": "Diagram: a mesenchymal stem cell becoming cartilage, bone, tendon or connective tissue."
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen_0072_Autograft.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0072_Autograft.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2013-12-03",
+      "width": 768,
+      "height": 1024,
+      "caption": "Medical illustration of an autograft, bone taken from the patient's own body."
+    },
+    {
+      "id": "m8",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Blausen_0096_BoneGraft.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Blausen_0096_BoneGraft.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "BruceBlaus . When using this image in external sources it can be cited as: Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \". WikiJournal of",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s2"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2013-11-25",
+      "width": 768,
+      "height": 1024,
+      "caption": "Medical illustration of a bone graft."
+    },
+    {
+      "id": "m9",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Active%20osteoblasts.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Active_osteoblasts.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Robert M. Hunt",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2008",
+      "width": 800,
+      "height": 520,
+      "caption": "Osteoblasts, bone-building cells, making new bone tissue, seen under a microscope."
+    },
+    {
+      "id": "m10",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MSC%20high%20magnification.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:MSC_high_magnification.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Robert M. Hunt",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "1997",
+      "width": 1803,
+      "height": 2400,
+      "caption": "A mesenchymal stem cell under an electron microscope, 1997."
     }
   ],
   "check": {

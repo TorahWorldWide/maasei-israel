@@ -242,7 +242,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s3",
@@ -384,7 +387,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -542,7 +547,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -715,7 +724,7 @@
     ]
    ],
    "media": [
-    "m1"
+    "m6"
    ]
   }
  ],
@@ -1586,6 +1595,99 @@
   {
    "id": "m1",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TreasonTrial1956.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:TreasonTrial1956.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eli Weinberg",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1956-12-01",
+   "width": 2000,
+   "height": 2518,
+   "caption": "הנאשמים במשפט הבגידה בתמונה קבוצתית, 1956"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Synagogue%20Paul%20Kruger%20Street%20Pretoria%20003.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Old_Synagogue_Paul_Kruger_Street_Pretoria_003.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PHParsons",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-24",
+   "width": 4608,
+   "height": 3072,
+   "caption": "בית הכנסת הישן ברחוב פול קרוגר בפרטוריה, 2013"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/55075%20Albert%20Lutuli.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:55075_Albert_Lutuli.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Leif Ørnelund",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "1961-12-11",
+   "width": 452,
+   "height": 571,
+   "caption": "אלברט לותולי, זוכה פרס נובל לשלום, באוסלו, דצמבר 1961"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kliptown%20Freedom%20Charter%20Memorial%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Kliptown_Freedom_Charter_Memorial_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Joonasl",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "width": 1944,
+   "height": 2592,
+   "caption": "האנדרטה למגילת החירות בקליפטאון, סווטו"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Freedom%20Charter%20wrote%20on%20the%20wall%20Palace%20of%20Justice%20%28S%20Wierda%29%201902%20Church%20Square%20Pretoria%20054.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:The_Freedom_Charter_wrote_on_the_wall_Palace_of_Justice_(S_Wierda)_1902_Church_Square_Pretoria_054.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "PHParsons",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-09-24",
+   "width": 4608,
+   "height": 3072,
+   "caption": "מגילת החירות כתובה על קיר בהיכל המשפט בפרטוריה"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Mandela%201994.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
    "source_name": "Wikimedia Commons",
@@ -1601,6 +1703,25 @@
    "width": 1500,
    "height": 1940,
    "caption": "נלסון מנדלה בוושינגטון, 4 באוקטובר 1994"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Durban%20Sign%201989%20%283x4%20cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Durban_Sign_1989_(3x4_cropped).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Guinnog",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "1989",
+   "width": 506,
+   "height": 676,
+   "caption": "שלט בדרבן שמייעד את החוף ללבנים בלבד, 1989"
   }
  ],
  "check": {

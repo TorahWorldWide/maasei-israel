@@ -309,10 +309,10 @@
       ],
       "media": [
         "m3",
-        "m4",
-        "m5",
         "m6",
-        "m7"
+        "m7",
+        "m8",
+        "m9"
       ]
     },
     {
@@ -446,7 +446,8 @@
       ],
       "media": [
         "m1",
-        "m2"
+        "m2",
+        "m5"
       ]
     },
     {
@@ -680,7 +681,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     }
   ],
   "disagreements": [
@@ -1659,44 +1662,6 @@
     {
       "id": "m3",
       "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg%20City%20-%20Churchill%20Square%20-%20Air%20pollution%20measuring%20station.jpg?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Churchill_Square_-_Air_pollution_measuring_station.jpg",
-      "source_name": "Wikimedia Commons",
-      "credit": "Cayambe",
-      "licence": "CC BY-SA 4.0",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s3"
-      ],
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "date": "2018-05-15",
-      "width": 7169,
-      "height": 4632,
-      "caption": "תחנה אוטומטית לניטור זיהום אוויר בכיכר צ'רצ'יל בעיר לוקסמבורג, 2018"
-    },
-    {
-      "id": "m4",
-      "kind": "image",
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh%20air%20quality%20measurement%20station%20dsc06786.jpg?width=1280",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Edinburgh_air_quality_measurement_station_dsc06786.jpg",
-      "source_name": "Wikimedia Commons",
-      "credit": "David Monniaux",
-      "licence": "CC BY-SA 3.0",
-      "hosting": "hotlink",
-      "role": "related",
-      "illustrates": [
-        "s3"
-      ],
-      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "date": "2005",
-      "width": 2592,
-      "height": 1944,
-      "caption": "תחנה למדידת איכות האוויר באדינבורו, סקוטלנד, 2005"
-    },
-    {
-      "id": "m5",
-      "kind": "image",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20pollution%20monitoring%20station%20in%20Petah%20Tikva.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Air_pollution_monitoring_station_in_Petah_Tikva.jpg",
       "source_name": "Wikimedia Commons",
@@ -1714,7 +1679,83 @@
       "caption": "תחנת ניטור זיהום אוויר ליד תיכון אחד העם בפתח תקווה, 2023"
     },
     {
+      "id": "m4",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Google%20Haifa.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Google_Haifa.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "David Shay",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s9"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2008",
+      "width": 1280,
+      "height": 1024,
+      "caption": "מרכז המחקר והפיתוח של גוגל בחיפה, 2008"
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Praha%2C%20Smetanovo%20n%C3%A1b%C5%99e%C5%BE%C3%AD%2C%20m%C4%9B%C5%99en%C3%AD%20kvality%20ovzdu%C5%A1%C3%AD.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Praha,_Smetanovo_n%C3%A1b%C5%99e%C5%BE%C3%AD,_m%C4%9B%C5%99en%C3%AD_kvality_ovzdu%C5%A1%C3%AD.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Aktron",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s5"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019",
+      "width": 4160,
+      "height": 3120,
+      "caption": "רכב למדידת איכות האוויר ברחוב סמטאנה בפראג, 2019"
+    },
+    {
       "id": "m6",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Automatic%20air%20quality%20monitoring%20station%2C%20detail%2C%202020%20Sz%C3%A1zhalombatta.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Automatic_air_quality_monitoring_station,_detail,_2020_Sz%C3%A1zhalombatta.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Globetrotter19",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2020",
+      "width": 1468,
+      "height": 1957,
+      "caption": "חיישנים של תחנה אוטומטית לניטור איכות האוויר בסזהלומבטה, הונגריה, 2020"
+    },
+    {
+      "id": "m7",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxembourg_City_-_Churchill_Square_-_Air_pollution_measuring_station.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Churchill_Square_-_Air_pollution_measuring_station.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Cayambe",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "role": "related",
+      "illustrates": [
+        "s3"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-05-15",
+      "width": 7169,
+      "height": 4632,
+      "caption": "תחנה אוטומטית לניטור זיהום אוויר בכיכר צ'רצ'יל בעיר לוקסמבורג, 2018"
+    },
+    {
+      "id": "m8",
       "kind": "image",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20Pollution%20Monitoring%20Station%2C%20Shaftesbury%20Avenue%20-%20panoramio.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Air_Pollution_Monitoring_Station,_Shaftesbury_Avenue_-_panoramio.jpg",
@@ -1733,7 +1774,7 @@
       "caption": "תחנה לניטור זיהום אוויר בשדרות שאפטסברי, דצמבר 2013"
     },
     {
-      "id": "m7",
+      "id": "m9",
       "kind": "image",
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air%20Monitoring%20station%2C%20Reno%2C%20Nevada.jpg?width=1280",
       "source_page": "https://commons.wikimedia.org/wiki/File:Air_Monitoring_station,_Reno,_Nevada.jpg",

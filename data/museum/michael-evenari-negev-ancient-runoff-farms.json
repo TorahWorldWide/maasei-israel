@@ -205,7 +205,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s3",
@@ -330,7 +332,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s5",
@@ -470,7 +474,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3"
    ]
   },
   {
@@ -520,7 +525,10 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m3",
+    "m5",
+    "m6"
    ]
   },
   {
@@ -730,7 +738,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m7",
+    "m8"
    ]
   }
  ],
@@ -1590,6 +1599,82 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA%20%D7%94%D7%9E%D7%99%D7%9D%20%D7%95%D7%94%D7%97%D7%95%D7%95%D7%94%20%D7%A9%D7%9C%20%D7%A2%D7%91%D7%93%D7%AA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%94%D7%9E%D7%99%D7%9D_%D7%95%D7%94%D7%97%D7%95%D7%95%D7%94_%D7%A9%D7%9C_%D7%A2%D7%91%D7%93%D7%AA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Orberkovich",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7",
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-11-01",
+   "width": 3817,
+   "height": 2177,
+   "caption": "מערכת המים של החווה, וברקע העיר עבדת, 2018"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Exploration%20Society.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Exploration_Society.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Myself",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1958",
+   "width": 1528,
+   "height": 1227,
+   "caption": "כינוס החברה לחקירת ארץ ישראל בשבטה, שנות ה-50"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Government%20Press%20Office%20%28GPO%29%20-%20Shivta%20Antiquities.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Shivta_Antiquities.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "HOROVITZ DORON",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1992-02-13",
+   "width": 2619,
+   "height": 1947,
+   "caption": "העתיקות בשבטה, 1992"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20photograph%20of%20Avdat%2C%20Israel%2C%20July%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Avdat,_Israel,_July_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ZeevStein",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-07-29",
+   "width": 3992,
+   "height": 2242,
+   "caption": "עבדת בצילום אוויר, יולי 2017"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evenari%20Street%20Ramot%20Beersheva%20IMG%202242.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Evenari_Street_Ramot_Beersheva_IMG_2242.jpg",
    "source_name": "Wikimedia Commons",
@@ -1605,6 +1690,25 @@
    "width": 827,
    "height": 1155,
    "caption": "שלט רחוב על שם פרופסור מיכאל אבן ארי בשכונת רמות בבאר שבע, 2011"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botanischer%20Garten%20der%20TU%20Darmstadt%20-%20IMG%207032.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_der_TU_Darmstadt_-_IMG_7032.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10",
+    "s2"
+   ],
+   "date": "2009-08-01",
+   "width": 3264,
+   "height": 2448,
+   "caption": "הגן הבוטני של האוניברסיטה הטכנית בדרמשטדט, 2009"
   }
  ],
  "check": {

@@ -386,7 +386,12 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m7",
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -473,7 +478,13 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5",
+    "m10",
+    "m11",
+    "m12",
+    "m13"
+   ]
   },
   {
    "id": "s7",
@@ -722,7 +733,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   }
  ],
  "disagreements": [
@@ -1677,6 +1690,191 @@
    "width": 1624,
    "height": 1096,
    "caption": "הצייר הישראלי שרגא ווייל"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C%20V.%20Vad%C3%A1sz%20utca%2029.%20-%20Cop%2C%20standing%20in%20line%2C%20yellow%20star.Fortepan%20105767.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Budapest,_V._Vad%C3%A1sz_utca_29._-_Cop,_standing_in_line,_yellow_star.Fortepan_105767.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTO:Fortepan — ID 105767 : Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1944",
+   "width": 3474,
+   "height": 2428,
+   "caption": "אנשים עומדים בתור לפני בית הזכוכית ברחוב ואדאס 29 בבודפשט, 1944"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20101I-680-8285A-25%2C%20Budapest%2C%20Festnahme%20von%20Juden.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-680-8285A-25,_Budapest,_Festnahme_von_Juden.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faupel",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1944",
+   "width": 792,
+   "height": 504,
+   "caption": "מעצר יהודים בבודפשט, אוקטובר 1944"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%93%D7%95%D7%93%20%D7%92%D7%95%D7%A8%20%D7%99%D7%95%22%D7%A8%20%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94%20%D7%9C%D7%97%D7%A7%D7%A8%20%D7%AA%D7%A0%D7%95%D7%A2%D7%95%D7%AA%20%D7%94%D7%A0%D7%95%D7%A2%D7%A8%20%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%95%D7%AA%20%D7%91%D7%94%D7%95%D7%A0%D7%92%D7%A8%D7%99%D7%94%20%D7%A2%D7%9D%20%D7%97%D7%A0%D7%99%D7%9B%D7%99%20%D7%94%D7%A9%D7%95%D7%9E%D7%A8%20%D7%94%D7%A6%D7%A2%D7%99%D7%A8.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%93%D7%95%D7%93_%D7%92%D7%95%D7%A8_%D7%99%D7%95%22%D7%A8_%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94_%D7%9C%D7%97%D7%A7%D7%A8_%D7%AA%D7%A0%D7%95%D7%A2%D7%95%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8_%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%95%D7%AA_%D7%91%D7%94%D7%95%D7%A0%D7%92%D7%A8%D7%99%D7%94_%D7%A2%D7%9D_%D7%97%D7%A0%D7%99%D7%9B%D7%99_%D7%94%D7%A9%D7%95%D7%9E%D7%A8_%D7%94%D7%A6%D7%A2%D7%99%D7%A8.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Nizzan Cohen",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2022-12-13",
+   "width": 4624,
+   "height": 2080,
+   "caption": "דוד גור עם חניכי השומר הצעיר בטקס אות המציל היהודי, קיבוץ הזורע, דצמבר 2022"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Lutz%20letter%20of%20protection.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Lutz_letter_of_protection.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 1000,
+   "height": 1340,
+   "caption": "כתב חסות שהנפיק קרל לוץ ב-1944, מאוסף המוזיאון היהודי של שווייץ"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss%20Schutzpass%2029%20April%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Swiss_Schutzpass_29_April_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Swiss legation in Budapest, signed by Carl Lutz.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944-04-29",
+   "width": 681,
+   "height": 1024,
+   "caption": "דרכון חסות של נציגות שווייץ בבודפשט, חתום בידי קרל לוץ, אפריל 1944"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raoul%20Wallenberg%20Schutzpass%2029.%20September%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg_Schutzpass_29._September_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "diverse",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1944",
+   "width": 1565,
+   "height": 2408,
+   "caption": "דרכון חסות של ראול ולנברג עבור יוזפה פרנקל, ספטמבר 1944"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bp-getto-map.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bp-getto-map.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gábor Vajna",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944-11-29",
+   "width": 971,
+   "height": 653,
+   "caption": "מפת גטו בודפשט, נובמבר 1944"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arrow%20Cross%20Party.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Arrow_Cross_Party.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author ; Yad Vashem",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1944",
+   "width": 2134,
+   "height": 1466,
+   "caption": "שרי ממשלת צלב החץ, ובמרכז השורה הקדמית פרנץ סאלאשי"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/German%20tank%20in%20Budapest%2C%20October%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:German_tank_in_Budapest,_October_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Faupel",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1944",
+   "width": 784,
+   "height": 541,
+   "caption": "טנק גרמני ברובע המצודה בבודפשט, בימי הפיכת צלב החץ, אוקטובר 1944"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Protected%20House%20plaque%2008%20%28Budapest-13%20Pozsonyi%20%C3%BAt%2054%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Protected_House_plaque_08_(Budapest-13_Pozsonyi_%C3%BAt_54).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fekist",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-06-25",
+   "width": 1489,
+   "height": 1985,
+   "caption": "לוח זיכרון על אחד הבתים המוגנים בגטו הבינלאומי בבודפשט, 2015"
   }
  ],
  "check": {

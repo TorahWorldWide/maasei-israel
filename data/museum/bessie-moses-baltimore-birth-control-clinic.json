@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m1"
  ],
  "glance": [
   {
@@ -230,7 +230,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m6"
    ]
   },
   {
@@ -280,7 +281,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s4",
@@ -331,8 +334,8 @@
     ]
    ],
    "media": [
-    "m2",
-    "m4"
+    "m4",
+    "m5"
    ]
   },
   {
@@ -403,7 +406,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s6",
@@ -718,7 +723,7 @@
     ]
    ],
    "media": [
-    "m1"
+    "m2"
    ]
   }
  ],
@@ -1577,6 +1582,24 @@
   {
    "id": "m1",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johns%20Hopkins%20Hospital%20in%20Baltimore%201900s.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johns_Hopkins_Hospital_in_Baltimore_1900s.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Detroit Publishing Company",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "date": "1900-01-25",
+   "width": 9282,
+   "height": 7582,
+   "caption": "בית החולים ג'ונס הופקינס בבולטימור, 1900"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margaret%20Sanger%20talks%20about%20birth%20control%2C%20Los%20Angeles%2C%201936.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Margaret_Sanger_talks_about_birth_control,_Los_Angeles,_1936.jpg",
    "source_name": "Wikimedia Commons",
@@ -1592,24 +1615,6 @@
    "width": 3144,
    "height": 3656,
    "caption": "מרגרט סנגר, לוס אנג'לס, 1936"
-  },
-  {
-   "id": "m2",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Birth%20Con%20Rev%201918.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Birth_Con_Rev_1918.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Cornelia Barns",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s4"
-   ],
-   "date": "1918",
-   "width": 3394,
-   "height": 4347,
-   "caption": "שער כתב העת לפיקוח על הילודה, פברואר ומרץ 1918, עם איור של קורנליה בארנס"
   },
   {
    "id": "m3",
@@ -1646,6 +1651,60 @@
    "width": 233,
    "height": 320,
    "caption": "שער כתב העת לפיקוח על הילודה, יולי 1919: איך נשנה את החוק?"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anthony%20Comstock.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographer unknown; author of book Charles Gallaudet Trumbull",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1913",
+   "width": 1975,
+   "height": 3023,
+   "caption": "אנתוני קומסטוק, תצלום מ-1913"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goucher%20College%2C%20%28between%20classes%29%20Baltimore%2C%20Md.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Goucher_College,_(between_classes)_Baltimore,_Md.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "E. C. Kropp Co.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1920",
+   "width": 3345,
+   "height": 2064,
+   "caption": "מכללת גאוצ'ר בבולטימור בהפסקה בין השיעורים, גלויה, 1920"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johns%20Hopkins%20Medical%20School%20Women%27s%20Fund%20Memorial%20Building%20and%20Physiological%20Building.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johns_Hopkins_Medical_School_Women%27s_Fund_Memorial_Building_and_Physiological_Building.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Katherine L. Carroll",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "date": "1912",
+   "width": 1800,
+   "height": 1295,
+   "caption": "בנייני בית הספר לרפואה של ג'ונס הופקינס בבולטימור, בסביבות 1912"
   }
  ],
  "check": {

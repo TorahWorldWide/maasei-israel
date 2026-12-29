@@ -192,7 +192,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ]
   },
   {
@@ -253,7 +254,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m3"
    ]
   },
   {
@@ -331,7 +333,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s5",
@@ -501,7 +505,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7",
+    "m9"
+   ]
   },
   {
    "id": "s7",
@@ -567,7 +574,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s8",
@@ -638,8 +647,7 @@
     ]
    ],
    "media": [
-    "m4",
-    "m5"
+    "m10"
    ]
   },
   {
@@ -738,7 +746,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m4",
+    "m5"
    ]
   }
  ],
@@ -1689,6 +1698,43 @@
   {
    "id": "m3",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20Vancouver%20City%20Council%20Meeting%20after%20the%20fire.%20VPL%201089.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:First_Vancouver_City_Council_Meeting_after_the_fire._VPL_1089.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Vancouver Public Library Historical Photographs",
+   "licence": "No restrictions",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s3"
+   ],
+   "licence_url": "https://www.flickr.com/commons/usage/",
+   "date": "2011-12-01",
+   "width": 5998,
+   "height": 4587,
+   "caption": "The first Vancouver City Council meeting after the fire, beside a tent marked City Hall, 1886."
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canoes%20and%20a%20boathouse%20at%20Brockton%20Point%201897.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Canoes_and_a_boathouse_at_Brockton_Point_1897.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "James Skitt Matthews",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "date": "2009-01-09",
+   "width": 3000,
+   "height": 2257,
+   "caption": "Canoes and a boathouse at Brockton Point, 1897."
+  },
+  {
+   "id": "m5",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DavidOppenheimer.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:DavidOppenheimer.jpg",
    "source_name": "Wikimedia Commons",
@@ -1705,7 +1751,81 @@
    "caption": "Statue of David Oppenheimer, 2007"
   },
   {
-   "id": "m4",
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lumberman%27s%20Arch%20in%20Stanley%20Park.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lumberman%27s_Arch_in_Stanley_Park.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kyle Pearce from Vancouver, Canada",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-01-22",
+   "width": 2816,
+   "height": 2112,
+   "caption": "Lumberman's Arch in Stanley Park, 2008."
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buberel%20Lord%20Stanley%20statue.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Buberel_Lord_Stanley_statue.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photo by Jason L. Buberal",
+   "licence": "CC BY-SA 1.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "date": "2004",
+   "width": 513,
+   "height": 720,
+   "caption": "Statue of Lord Stanley in Stanley Park, which he dedicated in October 1889."
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry%20Torkington%20Devine%20%28July%2028%2C%201865%20-%20December%2017%2C%201938%29%2C%20Vancouver%20before%20the%20fire%20%28CVA%20LGN%20450-452%20realigned%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Harry_Torkington_Devine_(July_28,_1865_-_December_17,_1938),_Vancouver_before_the_fire_(CVA_LGN_450-452_realigned).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "jmv",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1886",
+   "width": 8908,
+   "height": 2126,
+   "caption": "Panorama of the Vancouver waterfront, about May 1886, a month before the city burned."
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Morning%20and%20a%20Sheen%20of%20Silvery%20Mist%22%2C%20Stanley%20Park%2C%20Vancouver%2C%20B.C..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Morning_and_a_Sheen_of_Silvery_Mist%22,_Stanley_Park,_Vancouver,_B.C..jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rosetti Photographic Studios",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1912",
+   "width": 755,
+   "height": 600,
+   "caption": "A misty morning among the trees of Stanley Park, 1912."
+  },
+  {
+   "id": "m10",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20Park%20%285674465960%29.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_Park_(5674465960).jpg",
@@ -1724,23 +1844,22 @@
    "caption": "Oppenheimer Park in spring, 2011"
   },
   {
-   "id": "m5",
+   "id": "m11",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer%20Park%202026.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Oppenheimer_Park_2026.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Tide%20Rip%22.%20First%20Narrows%2C%20from%20Stanley%20Park%2C%20Vancouver%2C%20B.C..jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%22Tide_Rip%22._First_Narrows,_from_Stanley_Park,_Vancouver,_B.C..jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Canmenwalker",
-   "licence": "CC BY 4.0",
+   "credit": "Rosetti Photographic Studios",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s8"
+    "s7"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2026",
-   "width": 4032,
-   "height": 3024,
-   "caption": "Oppenheimer Park, 2026"
+   "date": "1912",
+   "width": 771,
+   "height": 600,
+   "caption": "The First Narrows, seen from Stanley Park, 1912."
   }
  ],
  "check": {

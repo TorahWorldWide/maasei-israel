@@ -478,7 +478,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2",
+    "m7"
+   ]
   },
   {
    "id": "s7",
@@ -548,8 +551,9 @@
     ]
    ],
    "media": [
-    "m2",
-    "m3"
+    "m3",
+    "m4",
+    "m8"
    ]
   },
   {
@@ -628,7 +632,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6",
+    "m9"
+   ]
   },
   {
    "id": "s9",
@@ -752,7 +759,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1627,6 +1636,24 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward%20Combes%20Nla.obj-137174263.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edward_Combes_Nla.obj-137174263.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown author Unknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1880",
+   "width": 1000,
+   "height": 1217,
+   "caption": "אדוארד קומבס, חבר האספה המחוקקת, סביבות 1880"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conrad%20Martens%20-%20One%20of%20the%20falls%20on%20the%20Apsley%20-%20Google%20Art%20Project.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Conrad_Martens_-_One_of_the_falls_on_the_Apsley_-_Google_Art_Project.jpg",
    "source_name": "Wikimedia Commons",
@@ -1643,7 +1670,80 @@
    "caption": "אחד המפלים בנהר אפסלי, ציור של קונרד מרטנס, 1873"
   },
   {
-   "id": "m3",
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ford%20Madox%20Brown%20-%20Chaucer%20at%20the%20court%20of%20Edward%20III%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Chaucer_at_the_court_of_Edward_III_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ford Madox Brown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s7"
+   ],
+   "date": "1847",
+   "width": 4087,
+   "height": 5001,
+   "caption": "צ׳וסר בחצרו של אדוארד השלישי, ציור של פורד מדוקס בראון, 1847 עד 1851"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Art%20Gallery%20of%20New%20South%20Wales%20%284057365968%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_New_South_Wales_(4057365968).jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Photographic Collection from Australia",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s10"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2011-09-30",
+   "width": 2500,
+   "height": 2049,
+   "caption": "אולם תצוגה בגלריה לאמנות של ניו סאות׳ ויילס, צילום ישן ללא תאריך"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Art%20Gallery%20of%20New%20South%20Wales%2007.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Art_Gallery_of_New_South_Wales_07.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kgbo",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "deed",
+   "illustrates": [
+    "s8"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2014-09-05",
+   "width": 3264,
+   "height": 2448,
+   "caption": "חזית הגלריה לאמנות של ניו סאות׳ ויילס, 2014"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20Stephen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_Stephen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry Samuel Sadd",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "width": 475,
+   "height": 578,
+   "caption": "סר אלפרד סטיבן, השופט העליון השלישי של ניו סאות׳ ויילס"
+  },
+  {
+   "id": "m8",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Conrad%20Martens.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Conrad_Martens.jpg",
@@ -1659,6 +1759,24 @@
    "width": 385,
    "height": 600,
    "caption": "דיוקן של קונרד מרטנס, כנראה משנות השבעים של המאה ה-19"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden%20Palace%20Sydney%201879.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Garden_Palace_Sydney_1879.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "http://www.slv.vic.gov.au/pictoria/a/1/4/doc/a14735.shtml",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s8"
+   ],
+   "date": "1879",
+   "width": 704,
+   "height": 528,
+   "caption": "התערוכה הבינלאומית בארמון הגן בסידני, 1879"
   }
  ],
  "check": {

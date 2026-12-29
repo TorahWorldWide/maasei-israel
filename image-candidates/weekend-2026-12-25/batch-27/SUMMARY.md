@@ -1,6 +1,6 @@
-# Weekend batch 27, run of 2026-12-29 18:39
+# Weekend batch 27, run of 2026-12-29 18:40
 
-Pages: 30 of 32. Images: 795. Pages this run: 30 in 80.1 minutes. Failures this run: 150.
+Pages: 32 of 32. Images: 857. Pages this run: 32 in 80.4 minutes. Failures this run: 150.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -34,6 +34,8 @@ Pages: 30 of 32. Images: 795. Pages this run: 30 in 80.1 minutes. Failures this 
 | hetty-goldman-excavated-halae-eutresis-and-tarsus | 32 | 32 | 1496 |
 | tikkun-olam-makers-open-source-assistive-makeathons | 14 | 14 | 838 |
 | home-front-command-nairobi-building-collapse-rescue | 38 | 38 | 849 |
+| yeshayahu-drucker-returned-hidden-jewish-children | 32 | 32 | 1492 |
+| tytocare-home-remote-medical-exam | 30 | 30 | 1474 |
 
 ## Sites
 
@@ -41,7 +43,7 @@ Pages: 30 of 32. Images: 795. Pages this run: 30 in 80.1 minutes. Failures this 
 |---|---|---|---|---|---|
 | Wikimedia API | 379 | 28 | 1252 | 0 |  |
 | Commons search | 77 | 67 | 3757 | 0 |  |
-| Wikimedia pictures | 847 | 38 | 2740 | 0 |  |
+| Wikimedia pictures | 873 | 38 | 2740 | 0 |  |
 | Openverse | 13 | 1 | 85722 | 0 | asked us to wait 85722 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |

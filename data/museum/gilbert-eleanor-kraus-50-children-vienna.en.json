@@ -234,7 +234,7 @@
    ],
    "media": [
     "m2",
-    "m3"
+    "m6"
    ]
   },
   {
@@ -351,7 +351,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s5",
@@ -423,7 +425,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -451,7 +456,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s7",
@@ -579,7 +586,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s9",
@@ -1729,6 +1738,80 @@
   {
    "id": "m2",
    "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Messersmith.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:George_Messersmith.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "C. M. Bell",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "1938-09-19",
+   "width": 908,
+   "height": 1200,
+   "caption": "George Messersmith, September 1938"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20152-65-06A%2C%20Wien%2C%20SS-Razzia%20bei%20j%C3%BCdischer%20Gemeinde.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_152-65-06A,_Wien,_SS-Razzia_bei_j%C3%BCdischer_Gemeinde.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1938",
+   "width": 800,
+   "height": 535,
+   "caption": "SS raid on the building of the Jewish community in Vienna, March 1938"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20152-65-15A%2C%20Wien%2C%20SS-Razzia%20bei%20j%C3%BCdischer%20Gemeinde.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_152-65-15A,_Wien,_SS-Razzia_bei_j%C3%BCdischer_Gemeinde.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown Unknown",
+   "licence": "CC BY-SA 3.0 de",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s5"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "date": "1938",
+   "width": 496,
+   "height": 784,
+   "caption": "SS men and a community member at his desk, raid on Vienna's Jewish community, March 1938"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antisemitische%20Ausschreitungen%20Wien.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Antisemitische_Ausschreitungen_Wien.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "unbbekannt",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s4"
+   ],
+   "date": "1938",
+   "width": 1000,
+   "height": 694,
+   "caption": "Jews forced to scrub pavements in Vienna in front of onlookers, spring 1938"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aid%20to%20refugees%20planned%20at%20White%20House.%20Washington%2C%20D.C.%2C%20April%2013.%20Experts%20on%20the%20refugee%20problem%20shown%20leaving%20the%20White%20House%20today%20after%20conferring%20with%20President%20Roosevelt%2C%20the%20group%20LCCN2016873395.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Aid_to_refugees_planned_at_White_House._Washington,_D.C.,_April_13._Experts_on_the_refugee_problem_shown_leaving_the_White_House_today_after_conferring_with_President_Roosevelt,_the_group_LCCN2016873395.jpg",
    "source_name": "Wikimedia Commons",
@@ -1745,22 +1828,40 @@
    "caption": "Refugee experts leave the White House after meeting President Roosevelt, 13 April 1938"
   },
   {
-   "id": "m3",
+   "id": "m7",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George%20Messersmith.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:George_Messersmith.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ameryka%C5%84ski%20parowiec%20%22Prezydent%20Harding%22%20%282-2613%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ameryka%C5%84ski_parowiec_%22Prezydent_Harding%22_(2-2613).jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "C. M. Bell",
+   "credit": "Unknown photographer",
    "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s2"
+    "s8"
    ],
-   "date": "1938-09-19",
-   "width": 908,
-   "height": 1200,
-   "caption": "George Messersmith, September 1938"
+   "width": 3500,
+   "height": 2285,
+   "caption": "The steamship President Harding, which sailed under that name from 1922 to 1940"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadttempel-wien.gedenkstatte.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Stadttempel-wien.gedenkstatte.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "No machine-readable author provided. Ferdl~commonswiki assumed (based on copyright claims).",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2006",
+   "width": 2288,
+   "height": 1712,
+   "caption": "Holocaust memorial at the entrance of the Stadttempel synagogue in Vienna, 2002"
   }
  ],
  "check": {

@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -204,7 +206,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m6"
+   ]
   },
   {
    "id": "s3",
@@ -420,7 +424,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2",
+    "m4"
+   ]
   },
   {
    "id": "s7",
@@ -481,7 +489,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m7"
+   ]
   },
   {
    "id": "s8",
@@ -651,7 +661,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3",
+    "m5"
+   ]
   },
   {
    "id": "s10",
@@ -1524,7 +1537,137 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colophon4.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Colophon4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Isabeau",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-05-30",
+   "width": 1500,
+   "height": 996,
+   "caption": "The ruins of Colophon, 2013"
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Blegen%201955.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Blegen_1955.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cincinnati Enquirer",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "1955-12-04",
+   "width": 2611,
+   "height": 2401,
+   "caption": "Archaeologist Carl Blegen, 1955"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Institute%20for%20Advanced%20Study%20Campus.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Institute_for_Advanced_Study_Campus.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanno Rein",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-08-07",
+   "width": 960,
+   "height": 721,
+   "caption": "The Institute for Advanced Study from the air, August 2012"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ionia%2C%20Asia%20Minor%20Map%2C%20Classical%20Atlas%2C%201886%2C%20Keith%20Johnston.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ionia,_Asia_Minor_Map,_Classical_Atlas,_1886,_Keith_Johnston.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Asia_Minor_Map,_Classical_Atlas,_1886,_Keith_Johnston.jpg : Keith Johnston derivative work: Jssfrk ( talk )",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s6"
+   ],
+   "date": "2009-12-04",
+   "width": 805,
+   "height": 978,
+   "caption": "Ionia in Asia Minor, with Colophon marked, from an 1886 atlas map"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%20and%20Abraham%20Flexner%20at%20the%20Institute%20for%20Advanced%20Study.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_and_Abraham_Flexner_at_the_Institute_for_Advanced_Study.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown photographer",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s9"
+   ],
+   "date": "1939-05-22",
+   "width": 450,
+   "height": 311,
+   "caption": "Einstein, Flexner, Hardin and Maass at the Fuld Hall cornerstone laying, 22 May 1939"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/American%20School%20of%20Classical%20Studies%20at%20Athens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:American_School_of_Classical_Studies_at_Athens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Athinaios at en.wikipedia.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s2"
+   ],
+   "date": "2007",
+   "width": 471,
+   "height": 475,
+   "caption": "The American School of Classical Studies at Athens, 2007"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map%20of%20cities%20in%20ancient%20boeotia%20greek.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_cities_in_ancient_boeotia_greek.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Costas78",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "role": "related",
+   "illustrates": [
+    "s7"
+   ],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-07-03",
+   "width": 483,
+   "height": 357,
+   "caption": "Map of ancient Boeotia with place names in Greek, Eutresis among them"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

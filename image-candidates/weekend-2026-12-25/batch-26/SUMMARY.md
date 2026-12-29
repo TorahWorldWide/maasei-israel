@@ -1,6 +1,6 @@
-# Weekend batch 26, run of 2026-12-29 15:33
+# Weekend batch 26, run of 2026-12-29 15:57
 
-Pages: 50 of 65. Images: 1866. Pages this run: 50 in 234.2 minutes. Failures this run: 53.
+Pages: 60 of 65. Images: 2201. Pages this run: 60 in 259.0 minutes. Failures this run: 54.
 
 | page | images | from Commons | seconds |
 |---|---|---|---|
@@ -54,28 +54,38 @@ Pages: 50 of 65. Images: 1866. Pages this run: 50 in 234.2 minutes. Failures thi
 | avraham-tamir-tal-ya-dew-trays | 32 | 32 | 816 |
 | operation-moses-secret-airlift-of-ethiopian-jews | 40 | 40 | 744 |
 | emily-siedeberg-first-woman-medical-graduate-new-zealand | 32 | 32 | 750 |
+| irma-stern-modern-painting-south-africa | 32 | 32 | 273 |
+| margret-and-h-a-rey-fled-paris-with-curious-george | 33 | 32 | 280 |
+| rahel-straus-munich-doctor-for-women-and-children | 38 | 38 | 430 |
+| nano-retina-nr600-artificial-retina | 31 | 31 | 1153 |
+| mazor-robotics-spine-surgery-guidance | 32 | 32 | 1548 |
+| beery-levitz-mobileodt-smartphone-colposcope | 32 | 32 | 1509 |
+| rapid-medical-tigertriever-adjustable-stent-retriever | 32 | 32 | 1131 |
+| otto-komoly-sheltered-jewish-children-budapest | 34 | 34 | 1459 |
+| george-lerner-invented-mr-potato-head | 33 | 32 | 327 |
+| rebecca-reuben-headed-jewish-school-bombay | 38 | 38 | 1543 |
 
 ## Sites
 
 | site | requests | told to slow down | seconds told to wait | errors | off |
 |---|---|---|---|---|---|
-| Wikimedia API | 749 | 57 | 2629 | 0 |  |
+| Wikimedia API | 912 | 70 | 3316 | 0 |  |
 | Commons search | 0 | 0 | 0 | 0 |  |
-| Wikimedia pictures | 2030 | 160 | 10450 | 0 |  |
+| Wikimedia pictures | 2546 | 174 | 11180 | 0 |  |
 | Openverse | 11 | 1 | 7631 | 0 | asked us to wait 7631 seconds |
 | Library of Congress | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 403 |
 | The Met | 4 | 0 | 0 | 4 | refused 4 times in a row: HTTP 410 |
-| Art Institute of Chicago | 59 | 0 | 0 | 0 |  |
-| Cleveland Museum of Art | 59 | 0 | 0 | 0 |  |
-| NASA | 59 | 0 | 0 | 0 |  |
-| Wellcome Collection | 59 | 0 | 0 | 0 |  |
+| Art Institute of Chicago | 65 | 0 | 0 | 0 |  |
+| Cleveland Museum of Art | 65 | 0 | 0 | 0 |  |
+| NASA | 65 | 0 | 0 | 0 |  |
+| Wellcome Collection | 65 | 0 | 0 | 0 |  |
 | Openverse pictures | 0 | 0 | 0 | 0 |  |
 | Library of Congress pictures | 0 | 0 | 0 | 0 |  |
 | The Met pictures | 0 | 0 | 0 | 0 |  |
 | Art Institute pictures | 0 | 0 | 0 | 0 |  |
-| Cleveland pictures | 0 | 0 | 0 | 0 |  |
-| NASA pictures | 0 | 0 | 0 | 0 |  |
-| Wellcome pictures | 2 | 0 | 0 | 0 |  |
+| Cleveland pictures | 2 | 0 | 0 | 0 |  |
+| NASA pictures | 7 | 0 | 0 | 0 |  |
+| Wellcome pictures | 7 | 0 | 0 | 0 |  |
 
 ## Failures
 
@@ -132,3 +142,4 @@ Pages: 50 of 65. Images: 1866. Pages this run: 50 in 234.2 minutes. Failures thi
 - moritz-romberg-first-systematic-neurology-textbook: picture File:Johann Lukas Schönlein.jpg: HTTP 429
 - judah-ibn-tibbon-hebrew-translator: picture File:ציון הלא תשאלי.jpg: HTTP 429
 - ezra-jack-keats-the-snowy-day: picture File:Randolph Caldecott.png: HTTP 429
+- nano-retina-nr600-artificial-retina: picture File:P. Schöffski - borst.jpg: HTTP 429

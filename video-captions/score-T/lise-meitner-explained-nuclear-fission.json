@@ -1,0 +1,3242 @@
+{
+ "pools": [
+  {
+   "run": "first",
+   "videos": 15,
+   "against_the_rules_twice": false,
+   "seconds": 9.1,
+   "tokens_in": 2777,
+   "tokens_out": 449,
+   "given": {
+    "9": {
+     "points": 3,
+     "why": "Error-free; explains barium separation failure and predicted krypton partner fragment"
+    },
+    "1": {
+     "points": 2,
+     "why": "Liquid drop model and 200 MeV energy comparison deepen the fission explanation"
+    },
+    "5": {
+     "points": 2,
+     "why": "Works 200 MeV up to kilogram-scale energy; reads Hahn's original letter"
+    }
+   }
+  },
+  {
+   "run": "first",
+   "videos": 20,
+   "against_the_rules_twice": false,
+   "seconds": 10.3,
+   "tokens_in": 3526,
+   "tokens_out": 534,
+   "given": {
+    "9": {
+     "points": 2,
+     "why": "Careful physics of the barium result and krypton partner, with no mistakes"
+    },
+    "1": {
+     "points": 2,
+     "why": "Explains the liquid drop model and puts 200 MeV in context"
+    },
+    "17": {
+     "points": 2,
+     "why": "Exact timeline shows Meitner replied before Hahn's paper went in"
+    },
+    "5": {
+     "points": 1,
+     "why": "Works the 200 MeV figure up to uranium energy against Hiroshima"
+    }
+   }
+  },
+  {
+   "run": "first",
+   "videos": 30,
+   "against_the_rules_twice": false,
+   "seconds": 9.2,
+   "tokens_in": 4523,
+   "tokens_out": 432,
+   "given": {
+    "9": {
+     "points": 2,
+     "why": "Error-free, explains the barium separation and krypton partner fragment"
+    },
+    "21": {
+     "points": 2,
+     "why": "Error-free, separates documents from recollections and credits every collaborator fairly"
+    },
+    "17": {
+     "points": 2,
+     "why": "Precise letter timeline shows Meitner replied before Hahn's paper was submitted"
+    },
+    "5": {
+     "points": 1,
+     "why": "Works the 200 MeV figure through to real-world energy scale"
+    }
+   }
+  },
+  {
+   "run": "first",
+   "videos": 100,
+   "against_the_rules_twice": false,
+   "seconds": 9.9,
+   "tokens_in": 11274,
+   "tokens_out": 462,
+   "given": {
+    "100": {
+     "points": 2,
+     "why": "Redoes the original fission calculations with modern data and confirms them"
+    },
+    "60": {
+     "points": 2,
+     "why": "Physicist adds rare technical detail on Frisch's detector experiment"
+    },
+    "48": {
+     "points": 1,
+     "why": "Separates Frisch's recollections from documents; shows how the Nature note was drafted"
+    },
+    "57": {
+     "points": 1,
+     "why": "Explains both independent routes to 200 MeV: missing mass and repulsion"
+    },
+    "33": {
+     "points": 1,
+     "why": "Well sourced; covers her Jewish background, central to the site's theme"
+    }
+   }
+  },
+  {
+   "run": "second",
+   "videos": 30,
+   "against_the_rules_twice": false,
+   "seconds": 10.0,
+   "tokens_in": 4252,
+   "tokens_out": 643,
+   "given": {
+    "21": {
+     "points": 2,
+     "why": "Separates documents from recollections, avoids invented dialogue, credits Strassmann and Frisch fairly"
+    },
+    "9": {
+     "points": 2,
+     "why": "Explains Nobel outcome from committee files; derives krypton fragment by counting charges"
+    },
+    "17": {
+     "points": 1,
+     "why": "Precise dating shows Meitner answered Hahn before his paper was submitted"
+    },
+    "5": {
+     "points": 1,
+     "why": "Scales the 200 MeV result to a kilogram and compares it with Hiroshima"
+    },
+    "25": {
+     "points": 1,
+     "why": "Her own words: she and Frisch explained the splitting mechanism and energy"
+    }
+   }
+  },
+  {
+   "run": "cheaper",
+   "videos": 30,
+   "against_the_rules_twice": false,
+   "seconds": 8.4,
+   "tokens_in": 4468,
+   "tokens_out": 587,
+   "given": {
+    "4": {
+     "points": 2,
+     "why": "Explains the splitting mechanism Meitner gave in her Nature letter, plus a Nobel Museum curator's view."
+    },
+    "9": {
+     "points": 2,
+     "why": "Works through the fragment arithmetic: barium at 56 protons, krypton partner at about 36."
+    },
+    "5": {
+     "points": 1,
+     "why": "Gives a clear quantitative picture of the energy released when uranium splits."
+    },
+    "17": {
+     "points": 1,
+     "why": "Lays out the three papers in order and why the Nobel committee focused on barium."
+    },
+    "21": {
+     "points": 1,
+     "why": "Separates documented facts from later recollections and credits Hahn, Strassmann and Frisch fairly."
+    }
+   }
+  }
+ ],
+ "slug": "lise-meitner-explained-nuclear-fission",
+ "transcripts": [
+  {
+   "place": 1,
+   "id": "WZTGTUCQiV8",
+   "text": true,
+   "tokens_full": 3394,
+   "tokens_sent": 3401,
+   "shortened": false
+  },
+  {
+   "place": 2,
+   "id": "U1OQqYEuIy8",
+   "text": true,
+   "tokens_full": 8020,
+   "tokens_sent": 4978,
+   "shortened": true
+  },
+  {
+   "place": 3,
+   "id": "uZZFG58G_jE",
+   "text": true,
+   "tokens_full": 2095,
+   "tokens_sent": 2101,
+   "shortened": false
+  },
+  {
+   "place": 4,
+   "id": "IUny0vzqSJM",
+   "text": true,
+   "tokens_full": 5697,
+   "tokens_sent": 4670,
+   "shortened": true
+  },
+  {
+   "place": 5,
+   "id": "hl9fCfwa33c",
+   "text": true,
+   "tokens_full": 4053,
+   "tokens_sent": 4062,
+   "shortened": false
+  },
+  {
+   "place": 6,
+   "id": "6UvbdidT-qM",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 7,
+   "id": "aVtZuuTg7Vc",
+   "text": true,
+   "tokens_full": 2755,
+   "tokens_sent": 2760,
+   "shortened": false
+  },
+  {
+   "place": 8,
+   "id": "vYCLt964lS4",
+   "text": true,
+   "tokens_full": 2889,
+   "tokens_sent": 2895,
+   "shortened": false
+  },
+  {
+   "place": 9,
+   "id": "C7xVfjr2aAs",
+   "text": true,
+   "tokens_full": 5271,
+   "tokens_sent": 4951,
+   "shortened": true
+  },
+  {
+   "place": 10,
+   "id": "IEHPX9ejWB4",
+   "text": true,
+   "tokens_full": 18940,
+   "tokens_sent": 5004,
+   "shortened": true
+  },
+  {
+   "place": 11,
+   "id": "_yvKDJh2TkA",
+   "text": true,
+   "tokens_full": 1211,
+   "tokens_sent": 1214,
+   "shortened": false
+  },
+  {
+   "place": 12,
+   "id": "0qR7cVlWRy4",
+   "text": true,
+   "tokens_full": 1549,
+   "tokens_sent": 1552,
+   "shortened": false
+  },
+  {
+   "place": 13,
+   "id": "7f_19T5po9o",
+   "text": true,
+   "tokens_full": 1711,
+   "tokens_sent": 1716,
+   "shortened": false
+  },
+  {
+   "place": 14,
+   "id": "a9HgMAJ9-Gk",
+   "text": true,
+   "tokens_full": 7929,
+   "tokens_sent": 3840,
+   "shortened": true
+  },
+  {
+   "place": 15,
+   "id": "wPSxMqepzvc",
+   "text": true,
+   "tokens_full": 2157,
+   "tokens_sent": 2162,
+   "shortened": false
+  },
+  {
+   "place": 16,
+   "id": "3YVH_JiTqJc",
+   "text": true,
+   "tokens_full": 8110,
+   "tokens_sent": 5012,
+   "shortened": true
+  },
+  {
+   "place": 17,
+   "id": "tnx6mHKxd5U",
+   "text": true,
+   "tokens_full": 2436,
+   "tokens_sent": 2443,
+   "shortened": false
+  },
+  {
+   "place": 18,
+   "id": "Qdgq68Md1do",
+   "text": true,
+   "tokens_full": 1928,
+   "tokens_sent": 1933,
+   "shortened": false
+  },
+  {
+   "place": 19,
+   "id": "T094OuoUQoY",
+   "text": true,
+   "tokens_full": 1151,
+   "tokens_sent": 1153,
+   "shortened": false
+  },
+  {
+   "place": 20,
+   "id": "lo_UyvybSiw",
+   "text": true,
+   "tokens_full": 860,
+   "tokens_sent": 862,
+   "shortened": false
+  },
+  {
+   "place": 21,
+   "id": "SgIm1fQyB8k",
+   "text": true,
+   "tokens_full": 20974,
+   "tokens_sent": 4916,
+   "shortened": true
+  },
+  {
+   "place": 22,
+   "id": "peg4QGK1p00",
+   "text": true,
+   "tokens_full": 970,
+   "tokens_sent": 973,
+   "shortened": false
+  },
+  {
+   "place": 23,
+   "id": "NNffo9LwWD0",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 24,
+   "id": "dq03TmIeoAI",
+   "text": true,
+   "tokens_full": 460,
+   "tokens_sent": 462,
+   "shortened": false
+  },
+  {
+   "place": 25,
+   "id": "p7WYrdROlUk",
+   "text": true,
+   "tokens_full": 32468,
+   "tokens_sent": 4950,
+   "shortened": true
+  },
+  {
+   "place": 26,
+   "id": "2q2NPLdP-wA",
+   "text": true,
+   "tokens_full": 3150,
+   "tokens_sent": 3155,
+   "shortened": false
+  },
+  {
+   "place": 27,
+   "id": "VxChQQQmDOE",
+   "text": true,
+   "tokens_full": 734,
+   "tokens_sent": 735,
+   "shortened": false
+  },
+  {
+   "place": 28,
+   "id": "1QB8oOLQZoM",
+   "text": true,
+   "tokens_full": 1936,
+   "tokens_sent": 1941,
+   "shortened": false
+  },
+  {
+   "place": 29,
+   "id": "92tIgDiItnc",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 30,
+   "id": "Y3aGweCQlGk",
+   "text": true,
+   "tokens_full": 2253,
+   "tokens_sent": 2257,
+   "shortened": false
+  },
+  {
+   "place": 31,
+   "id": "_PeeweoHVls",
+   "text": true,
+   "tokens_full": 32474,
+   "tokens_sent": 4966,
+   "shortened": true
+  },
+  {
+   "place": 32,
+   "id": "4p3KdlV3F8E",
+   "text": true,
+   "tokens_full": 2046,
+   "tokens_sent": 2052,
+   "shortened": false
+  },
+  {
+   "place": 33,
+   "id": "RuCPDrdw7qk",
+   "text": true,
+   "tokens_full": 1984,
+   "tokens_sent": 1990,
+   "shortened": false
+  },
+  {
+   "place": 34,
+   "id": "wRdkUU9dl8w",
+   "text": true,
+   "tokens_full": 1713,
+   "tokens_sent": 1715,
+   "shortened": false
+  },
+  {
+   "place": 35,
+   "id": "bRVZZsjVzuI",
+   "text": true,
+   "tokens_full": 3205,
+   "tokens_sent": 3213,
+   "shortened": false
+  },
+  {
+   "place": 36,
+   "id": "ZJT6O-gZNx4",
+   "text": true,
+   "tokens_full": 907,
+   "tokens_sent": 908,
+   "shortened": false
+  },
+  {
+   "place": 37,
+   "id": "JuO562V09jc",
+   "text": true,
+   "tokens_full": 534,
+   "tokens_sent": 536,
+   "shortened": false
+  },
+  {
+   "place": 38,
+   "id": "IHRfRNIi2p0",
+   "text": true,
+   "tokens_full": 3520,
+   "tokens_sent": 3526,
+   "shortened": false
+  },
+  {
+   "place": 39,
+   "id": "B3MSth1WsEM",
+   "text": true,
+   "tokens_full": 1931,
+   "tokens_sent": 1934,
+   "shortened": false
+  },
+  {
+   "place": 40,
+   "id": "VPH19jFEw24",
+   "text": true,
+   "tokens_full": 12480,
+   "tokens_sent": 4961,
+   "shortened": true
+  },
+  {
+   "place": 41,
+   "id": "WA4FYwBNGhg",
+   "text": true,
+   "tokens_full": 692,
+   "tokens_sent": 692,
+   "shortened": false
+  },
+  {
+   "place": 42,
+   "id": "SrJfS-7mJRc",
+   "text": true,
+   "tokens_full": 32480,
+   "tokens_sent": 4970,
+   "shortened": true
+  },
+  {
+   "place": 43,
+   "id": "NHE3iJAUGwo",
+   "text": true,
+   "tokens_full": 3731,
+   "tokens_sent": 3737,
+   "shortened": false
+  },
+  {
+   "place": 44,
+   "id": "lUm_7Z0FSak",
+   "text": true,
+   "tokens_full": 1118,
+   "tokens_sent": 1120,
+   "shortened": false
+  },
+  {
+   "place": 45,
+   "id": "zavlD-cbHG4",
+   "text": true,
+   "tokens_full": 332,
+   "tokens_sent": 333,
+   "shortened": false
+  },
+  {
+   "place": 46,
+   "id": "08qdcJTz7JQ",
+   "text": true,
+   "tokens_full": 284,
+   "tokens_sent": 285,
+   "shortened": false
+  },
+  {
+   "place": 47,
+   "id": "jfVaLf7hnj4",
+   "text": true,
+   "tokens_full": 1594,
+   "tokens_sent": 1597,
+   "shortened": false
+  },
+  {
+   "place": 48,
+   "id": "lmqxwKU9t94",
+   "text": true,
+   "tokens_full": 3838,
+   "tokens_sent": 3845,
+   "shortened": false
+  },
+  {
+   "place": 49,
+   "id": "X3D-KRqK1Sg",
+   "text": true,
+   "tokens_full": 3442,
+   "tokens_sent": 3449,
+   "shortened": false
+  },
+  {
+   "place": 50,
+   "id": "7XcWr2GUpz0",
+   "text": true,
+   "tokens_full": 6337,
+   "tokens_sent": 4971,
+   "shortened": true
+  },
+  {
+   "place": 51,
+   "id": "LPhqr_6Mh9U",
+   "text": true,
+   "tokens_full": 5752,
+   "tokens_sent": 4988,
+   "shortened": true
+  },
+  {
+   "place": 52,
+   "id": "X_0saQwhymc",
+   "text": true,
+   "tokens_full": 2090,
+   "tokens_sent": 2094,
+   "shortened": false
+  },
+  {
+   "place": 53,
+   "id": "d3hWO2RGkNs",
+   "text": true,
+   "tokens_full": 1730,
+   "tokens_sent": 1734,
+   "shortened": false
+  },
+  {
+   "place": 54,
+   "id": "KJpZyW3rfHY",
+   "text": true,
+   "tokens_full": 2001,
+   "tokens_sent": 2006,
+   "shortened": false
+  },
+  {
+   "place": 55,
+   "id": "KfM99DKi9eA",
+   "text": true,
+   "tokens_full": 1466,
+   "tokens_sent": 1470,
+   "shortened": false
+  },
+  {
+   "place": 56,
+   "id": "ArHUGuHVsUc",
+   "text": true,
+   "tokens_full": 688,
+   "tokens_sent": 689,
+   "shortened": false
+  },
+  {
+   "place": 57,
+   "id": "NUnUuHlAY3Q",
+   "text": true,
+   "tokens_full": 3173,
+   "tokens_sent": 3178,
+   "shortened": false
+  },
+  {
+   "place": 58,
+   "id": "bHB-anAVwmQ",
+   "text": true,
+   "tokens_full": 513,
+   "tokens_sent": 513,
+   "shortened": false
+  },
+  {
+   "place": 59,
+   "id": "HjCU2p1kdHA",
+   "text": true,
+   "tokens_full": 10247,
+   "tokens_sent": 2850,
+   "shortened": true
+  },
+  {
+   "place": 60,
+   "id": "nDRNIFmCyWc",
+   "text": true,
+   "tokens_full": 20404,
+   "tokens_sent": 4925,
+   "shortened": true
+  },
+  {
+   "place": 61,
+   "id": "S03K497hPDY",
+   "text": true,
+   "tokens_full": 3089,
+   "tokens_sent": 3097,
+   "shortened": false
+  },
+  {
+   "place": 62,
+   "id": "S6Qn2I_doNA",
+   "text": true,
+   "tokens_full": 5559,
+   "tokens_sent": 4698,
+   "shortened": true
+  },
+  {
+   "place": 63,
+   "id": "L8hHfCyWp1Y",
+   "text": true,
+   "tokens_full": 1926,
+   "tokens_sent": 1929,
+   "shortened": false
+  },
+  {
+   "place": 64,
+   "id": "m2hKU8lB640",
+   "text": true,
+   "tokens_full": 3021,
+   "tokens_sent": 3028,
+   "shortened": false
+  },
+  {
+   "place": 65,
+   "id": "npccyYD2wyk",
+   "text": true,
+   "tokens_full": 2866,
+   "tokens_sent": 2872,
+   "shortened": false
+  },
+  {
+   "place": 66,
+   "id": "mDLP7M_dz8U",
+   "text": true,
+   "tokens_full": 656,
+   "tokens_sent": 657,
+   "shortened": false
+  },
+  {
+   "place": 67,
+   "id": "lgtxKFHhn6M",
+   "text": true,
+   "tokens_full": 7964,
+   "tokens_sent": 3427,
+   "shortened": true
+  },
+  {
+   "place": 68,
+   "id": "t7KhORxi9kc",
+   "text": true,
+   "tokens_full": 4,
+   "tokens_sent": 4,
+   "shortened": false
+  },
+  {
+   "place": 69,
+   "id": "z4O12CLdqoQ",
+   "text": true,
+   "tokens_full": 2167,
+   "tokens_sent": 2172,
+   "shortened": false
+  },
+  {
+   "place": 70,
+   "id": "Qsd93s7r-r4",
+   "text": true,
+   "tokens_full": 16691,
+   "tokens_sent": 4963,
+   "shortened": true
+  },
+  {
+   "place": 71,
+   "id": "DEgdKYIV-Qw",
+   "text": true,
+   "tokens_full": 6775,
+   "tokens_sent": 4902,
+   "shortened": true
+  },
+  {
+   "place": 72,
+   "id": "pAL_936yfLo",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 73,
+   "id": "r9o751aG0rs",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 74,
+   "id": "U2yTT8cWYoU",
+   "text": true,
+   "tokens_full": 4150,
+   "tokens_sent": 4157,
+   "shortened": false
+  },
+  {
+   "place": 75,
+   "id": "vXD0NOeCCBQ",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 76,
+   "id": "FzrZAv8GHwc",
+   "text": true,
+   "tokens_full": 887,
+   "tokens_sent": 891,
+   "shortened": false
+  },
+  {
+   "place": 77,
+   "id": "4t8qWZMlboE",
+   "text": true,
+   "tokens_full": 865,
+   "tokens_sent": 867,
+   "shortened": false
+  },
+  {
+   "place": 78,
+   "id": "aWCDRZoWABs",
+   "text": true,
+   "tokens_full": 662,
+   "tokens_sent": 662,
+   "shortened": false
+  },
+  {
+   "place": 79,
+   "id": "uifAlp0w8ko",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 80,
+   "id": "aML6jTZPS6g",
+   "text": true,
+   "tokens_full": 182,
+   "tokens_sent": 182,
+   "shortened": false
+  },
+  {
+   "place": 81,
+   "id": "l7mU7nSnc1o",
+   "text": true,
+   "tokens_full": 693,
+   "tokens_sent": 694,
+   "shortened": false
+  },
+  {
+   "place": 82,
+   "id": "MDHfzdUdEnk",
+   "text": true,
+   "tokens_full": 4691,
+   "tokens_sent": 4704,
+   "shortened": false
+  },
+  {
+   "place": 83,
+   "id": "uExTXxnBcmo",
+   "text": true,
+   "tokens_full": 4987,
+   "tokens_sent": 4999,
+   "shortened": false
+  },
+  {
+   "place": 84,
+   "id": "xaMr68BiHNc",
+   "text": true,
+   "tokens_full": 566,
+   "tokens_sent": 566,
+   "shortened": false
+  },
+  {
+   "place": 85,
+   "id": "lN1MOiCr2jc",
+   "text": true,
+   "tokens_full": 2307,
+   "tokens_sent": 2312,
+   "shortened": false
+  },
+  {
+   "place": 86,
+   "id": "84pqdC9mTcc",
+   "text": true,
+   "tokens_full": 241,
+   "tokens_sent": 242,
+   "shortened": false
+  },
+  {
+   "place": 87,
+   "id": "8YwVAzGoMnY",
+   "text": true,
+   "tokens_full": 303,
+   "tokens_sent": 304,
+   "shortened": false
+  },
+  {
+   "place": 88,
+   "id": "tIlDmbZsCqw",
+   "text": true,
+   "tokens_full": 599,
+   "tokens_sent": 602,
+   "shortened": false
+  },
+  {
+   "place": 89,
+   "id": "z16NMi9oRbo",
+   "text": true,
+   "tokens_full": 2562,
+   "tokens_sent": 2566,
+   "shortened": false
+  },
+  {
+   "place": 90,
+   "id": "iaeM-Dk4_p4",
+   "text": true,
+   "tokens_full": 632,
+   "tokens_sent": 634,
+   "shortened": false
+  },
+  {
+   "place": 91,
+   "id": "98hMyFRr78M",
+   "text": true,
+   "tokens_full": 2173,
+   "tokens_sent": 2178,
+   "shortened": false
+  },
+  {
+   "place": 92,
+   "id": "NOa9xiDAh94",
+   "text": true,
+   "tokens_full": 17080,
+   "tokens_sent": 1962,
+   "shortened": true
+  },
+  {
+   "place": 93,
+   "id": "RL3HbHBhzcE",
+   "text": true,
+   "tokens_full": 3076,
+   "tokens_sent": 3084,
+   "shortened": false
+  },
+  {
+   "place": 94,
+   "id": "NG0pJ772Vgg",
+   "text": true,
+   "tokens_full": 3412,
+   "tokens_sent": 3418,
+   "shortened": false
+  },
+  {
+   "place": 95,
+   "id": "fVZA0Hu7kdQ",
+   "text": true,
+   "tokens_full": 10719,
+   "tokens_sent": 4995,
+   "shortened": true
+  },
+  {
+   "place": 96,
+   "id": "hBTGOxEdsVQ",
+   "text": true,
+   "tokens_full": 355,
+   "tokens_sent": 356,
+   "shortened": false
+  },
+  {
+   "place": 97,
+   "id": "KyF91YWvS0k",
+   "text": false,
+   "tokens_full": null,
+   "tokens_sent": null,
+   "shortened": null
+  },
+  {
+   "place": 98,
+   "id": "TXP8v1CEO9A",
+   "text": true,
+   "tokens_full": 15307,
+   "tokens_sent": 1974,
+   "shortened": true
+  },
+  {
+   "place": 99,
+   "id": "SltlDtTqkwc",
+   "text": true,
+   "tokens_full": 1409,
+   "tokens_sent": 1412,
+   "shortened": false
+  },
+  {
+   "place": 100,
+   "id": "ljwg9us85tE",
+   "text": true,
+   "tokens_full": 1954,
+   "tokens_sent": 1958,
+   "shortened": false
+  }
+ ],
+ "calls": [
+  {
+   "run": "first",
+   "from": 1,
+   "to": 15,
+   "videos": 14,
+   "attempts": 1,
+   "seconds": 82.1,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 67356,
+   "tokens_out": 7892,
+   "points": {
+    "1": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Sets the deed in context: the team's earlier transuranic work, the liquid drop model, and how 200 MeV compares with chemical reactions. Ends with Meitner's own later view of her share.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:04",
+       "fact": "Hahn's letter to Meitner asking for her thoughts on the barium result was dated 19 December 1938."
+      },
+      {
+       "t": "00:13:13",
+       "fact": "Meitner later said Hahn fully deserved the chemistry prize, but that she and Frisch had contributed something significant to explaining how fission happens and why it releases so much energy."
+      }
+     ]
+    },
+    "2": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "A docudrama in which actors voice Meitner and Hahn, set beside historians and physicists. It also follows her grief and her rejection of the 'mother of the bomb' label after Hiroshima.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:31:15",
+       "fact": "Meitner left Germany with only ten Reichsmarks, and the Swedish government had to grant special permission for her, as a stateless person, to enter."
+      },
+      {
+       "t": "00:34:26",
+       "fact": "Airmail between Berlin and Stockholm took almost only overnight, which let Hahn keep Meitner informed by letter."
+      }
+     ]
+    },
+    "3": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 6,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "4": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "Quotes Meitner's memory of the ten-minute passport check at the Dutch border, and her unsent letter rebuking Hahn and the German scientists who stayed.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:14:33",
+       "fact": "At the border, a Nazi official took Meitner's outdated passport for about ten minutes and then returned it without a word."
+      }
+     ]
+    },
+    "5": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "In German. Physicist Harald Lesch reads from Hahn's letter, works the 200 MeV figure up to the energy in a kilogram of uranium against Hiroshima, and asks why the film Oppenheimer leaves Meitner out.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:40",
+       "fact": "Hahn's letter asked whether uranium-239 might burst into barium and masurium, and suggested Meitner might calculate something and publish it."
+      }
+     ]
+    },
+    "7": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "8": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "9": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Explains carefully why the barium carrier separation failed, and sets out the Nobel committee deliberations behind giving the prize to Hahn alone.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:28",
+       "fact": "Hahn and Strassmann sent their barium paper to Naturwissenschaften on 22 December 1938, after Hahn had shared the results with Meitner."
+      },
+      {
+       "t": "00:12:30",
+       "fact": "If one fragment was barium with 56 protons, the other should be krypton with 36, and chemists began identifying such partner elements in early 1939."
+      }
+     ]
+    },
+    "10": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "A lecture by a local study leader who describes learning the story through Dartmouth physicist Leonard Rieser and then meeting Meitner's biographer, Ruth Sime.",
+     "false_why": "",
+     "new": []
+    },
+    "11": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 6,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "12": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Mentions Meitner's diary remark that Hahn had, in effect, pushed her out of the institute before her escape.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:02:25",
+       "fact": "Meitner wrote in her diary that Hahn had essentially thrown her out, after a colleague called her a danger to the institute."
+      },
+      {
+       "t": "00:02:57",
+       "fact": "At the Dutch border, a Nazi patrol took her invalid passport, walked away, and silently returned it."
+      }
+     ]
+    },
+    "13": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": true,
+     "mistakes": 8,
+     "note": "",
+     "false_why": "It claims she fled Germany carrying the fission discovery and solved it alone. In fact the barium result and the explanation with Frisch came months after her escape. It also invents a final confronta",
+     "new": []
+    },
+    "14": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "A docudrama with actors voicing Meitner and Hahn, alongside expert interviews. It reenacts the tree-trunk calculation and shows her anguish after Hiroshima.",
+     "false_why": "",
+     "new": []
+    },
+    "15": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Tells the day of her escape in close detail, including her last evening at the lab and Coster's coded telegram to Hahn.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:32",
+       "fact": "After the crossing, Coster sent Hahn a coded telegram saying the baby had arrived."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "first",
+   "from": 16,
+   "to": 20,
+   "videos": 5,
+   "attempts": 1,
+   "seconds": 28.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 19706,
+   "tokens_out": 2446,
+   "points": {
+    "16": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Dramatized first-person letters in Meitner's voice. Gives unusual depth to her anguish after Hiroshima and her denial of being the bomb's 'mother'.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:36:46",
+       "fact": "Hahn is quoted as saying the chemists did not really understand what they were doing, and that Meitner, the physicist, did."
+      },
+      {
+       "t": "00:39:55",
+       "fact": "Meitner and Frisch quickly realized that the supposed transuranic elements found over the years were actually fission fragments."
+      }
+     ]
+    },
+    "17": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Shows that Meitner answered Hahn before his paper was submitted, and explains why the Nobel committee weighed the barium identification so heavily.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:13",
+       "fact": "Hahn's letter was dated 19 December 1938. Meitner received it on 21 December and replied the same day, leaving the question open."
+      },
+      {
+       "t": "00:04:13",
+       "fact": "Hahn and Strassmann submitted their paper on 22 December 1938, and it appeared on 6 January 1939."
+      }
+     ]
+    },
+    "18": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Vivid details of her hardship: an unpaid guest post, a restaurant toilet down the street, and fleeing with only ten marks.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:30",
+       "fact": "Meitner later said she left Germany with only 10 marks in her purse, and the ring Hahn gave her had been inherited from his mother."
+      },
+      {
+       "t": "00:06:47",
+       "fact": "Her Nobel nominations are said to split into 19 for chemistry and 30 for physics."
+      }
+     ]
+    },
+    "19": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "20": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    }
+   }
+  },
+  {
+   "run": "first",
+   "from": 21,
+   "to": 30,
+   "videos": 8,
+   "attempts": 1,
+   "seconds": 41.5,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 33133,
+   "tokens_out": 4147,
+   "points": {
+    "21": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Carefully separates what documents show from later recollections. It gives fair weight to Hahn, Strassmann and Frisch alongside Meitner.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:14:21",
+       "fact": "Meitner's doctoral thesis dealt with heat conduction in inhomogeneous bodies, not radioactivity."
+      },
+      {
+       "t": "00:25:09",
+       "fact": "In 1912 she became Max Planck's assistant, and in 1913 she got a paid post at the Kaiser Wilhelm Institute for Chemistry."
+      }
+     ]
+    },
+    "22": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "An audiobook reading of a Meitner biography, including her own written words about the patriarchal Vienna of her youth.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:31",
+       "fact": "Meitner was the third child of Philipp and Hedwig Meitner."
+      },
+      {
+       "t": "00:03:11",
+       "fact": "She published over 128 articles during her career."
+      }
+     ]
+    },
+    "24": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "25": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Detailed portrait of her Vienna family life. It also covers her cautious reply to Hahn's barium letter and her later letter on the Nobel decision.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:00:00",
+       "fact": "Meitner and Hahn together discovered the element protactinium."
+      },
+      {
+       "t": "02:02:54",
+       "fact": "Meitner received Swedish citizenship in 1949."
+      }
+     ]
+    },
+    "26": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "Gives a day-by-day account of the July 1938 escape with Dirk Coster.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:14",
+       "fact": "Coster arrived in Berlin on 11 July 1938; Hahn told Meitner of the plan on 12 July, and she left on 13 July."
+      },
+      {
+       "t": "00:09:48",
+       "fact": "She fled with only 10 marks in her purse."
+      }
+     ]
+    },
+    "27": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "28": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "30": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Covers her refusal of the bomb project and how she hated being called the mother of the atomic bomb.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:19",
+       "fact": "Einstein reportedly called Meitner \"our Marie Curie\"."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "first",
+   "from": 31,
+   "to": 50,
+   "videos": 20,
+   "attempts": 1,
+   "seconds": 78.0,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 75141,
+   "tokens_out": 7957,
+   "points": {
+    "31": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "A slow, gentle bedtime narration covering her whole life. It gives rich background on her Vienna childhood and the decades in Berlin before the fission story.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:36:43",
+       "fact": "Before Christmas she replied to Hahn that such a large break-up seemed hard to accept, but that nuclear physics had brought too many surprises to call it impossible."
+      }
+     ]
+    },
+    "32": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "33": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Carefully sourced throughout. It quotes the letters and Strassmann, and sums up what historians found in the opened Nobel committee archives.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:06:27",
+       "fact": "Since uranium has 92 protons and barium 56, they reasoned that the other fragment, with 36, must be krypton."
+      }
+     ]
+    },
+    "34": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "A dramatized short film made by a Grade 12 STEM class.",
+     "false_why": "",
+     "new": []
+    },
+    "35": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:22",
+       "fact": "Hahn and Strassmann published their barium finding in Naturwissenschaften in January 1939 and called it a bursting of the uranium nucleus."
+      }
+     ]
+    },
+    "36": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "37": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "38": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "A balanced breakdown of each scientist's separate contribution. It cites the historians who studied the Nobel committee archives.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:06:36",
+       "fact": "Hahn and Strassmann's barium paper appeared in Naturwissenschaften on 6 January 1939."
+      }
+     ]
+    },
+    "39": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "40": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "A tense, detailed account of the border crossing. It treats her Jewish descent honestly, in her own words.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:25:40",
+       "fact": "After she was safely across, a coded message telling Hahn that 'the baby had arrived' was sent to Berlin."
+      },
+      {
+       "t": "00:02:18",
+       "fact": "Paul Rosbaud, a publisher's scientific adviser, helped Hahn pack her things in haste before she fled."
+      }
+     ]
+    },
+    "41": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "A dramatized reenactment of the snowy Kungälv walk and the calculation, taken from PBS NOVA's 'Einstein's Big Idea'.",
+     "false_why": "",
+     "new": []
+    },
+    "42": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "A slow, gentle bedtime narration covering her whole life. It gives rich background on her Vienna childhood and the decades in Berlin before the fission story.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:37:31",
+       "fact": "Before Christmas she replied to Hahn that such a large break-up seemed hard to accept, but that nuclear physics had brought too many surprises to call it impossible."
+      }
+     ]
+    },
+    "43": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "It explains clearly how publishing separately, forced by Nazi rules, later made the discovery look like two and cost her the credit.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:08:06",
+       "fact": "Hahn's letter reporting barium was dated 19 December 1938."
+      },
+      {
+       "t": "00:10:55",
+       "fact": "Splitting every atom in one gram of uranium would release about as much energy as burning three tons of coal."
+      }
+     ]
+    },
+    "44": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "45": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "46": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "47": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "48": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "It carefully separates Frisch's later recollections from the written record and traces how the Berlin letter linked the lab to the exiles.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:08:25",
+       "fact": "Hahn and Strassmann submitted their barium paper on 22 December 1938, before any physical explanation was available."
+      },
+      {
+       "t": "00:10:54",
+       "fact": "Frisch read the draft of the Nature note to Meitner over the long-distance telephone, and she stopped him to change the wording."
+      }
+     ]
+    },
+    "49": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "It reflects on the moral weight of the discovery and her refusal to be cast as a maker of the bomb.",
+     "false_why": "",
+     "new": []
+    },
+    "50": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "A two-host podcast that explains the liquid drop model with a vivid water-balloon analogy.",
+     "false_why": "",
+     "new": []
+    }
+   }
+  },
+  {
+   "run": "first",
+   "from": 51,
+   "to": 75,
+   "videos": 22,
+   "attempts": 1,
+   "seconds": 97.8,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 91299,
+   "tokens_out": 10021,
+   "points": {
+    "51": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "Spends much of its time on the Nobel committee's reasoning and Hahn's later account. It also makes several 2026 claims (play, biography, Eiffel Tower) that look unverified.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:13:24",
+       "fact": "Hahn's letter of 19 December 1938 announcing barium is said to be kept in the Deutsches Museum archives."
+      },
+      {
+       "t": "00:15:01",
+       "fact": "The Hahn–Strassmann chemistry paper appeared in Die Naturwissenschaften on 6 January 1939 without Meitner's name."
+      }
+     ]
+    },
+    "52": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Shows Meitner's first cautious reply before the snow walk, and follows the result on to chain reactions and the Frisch–Peierls memorandum.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:24",
+       "fact": "Meitner's first written reply doubted such a complete breakup, though she noted nuclear physics had held surprises before."
+      }
+     ]
+    },
+    "53": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Rich escape details: her last workday kept normal until evening, ten marks in her purse, and staged chance meeting with Coster on the train.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:02:45",
+       "fact": "The diamond ring Hahn gave her had belonged to his mother."
+      },
+      {
+       "t": "00:02:45",
+       "fact": "On her last day she stayed at the institute until eight in the evening so nobody would suspect her flight."
+      }
+     ]
+    },
+    "54": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Personal reflection prompted by a children's book; mentions the 1935 dismissal of Jewish editor Arnold Berliner by Springer.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:25",
+       "fact": "Claims Springer's dismissal of Jewish editor Berliner is part of why Meitner ended up publishing in Nature."
+      }
+     ]
+    },
+    "55": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Uses diagrams and animation to show the drop stretching into a dumbbell and the later chain reaction.",
+     "false_why": "",
+     "new": []
+    },
+    "56": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "57": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Quotes Meitner's measured 1945 reaction to the prize. Summarizes the 1997 Crawford–Sime–Walker study of the opened Nobel files.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:07:26",
+       "fact": "Meitner got the energy from the missing mass while Frisch got it from the electric repulsion; both gave about 200 MeV."
+      }
+     ]
+    },
+    "58": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "59": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "A personal, detailed biography told by a narrator who sees a kindred spirit. It includes the premature leak of the news in America.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:48:19",
+       "fact": "Léon Rosenfeld, travelling with Bohr, spread the fission news in America before it was published."
+      },
+      {
+       "t": "00:49:22",
+       "fact": "Hahn later identified krypton through the decay of noble gases, confirming fission."
+      }
+     ]
+    },
+    "60": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Nuclear physicist's lecture adds technical detail on Frisch's detector and notes the Deutsches Museum worktable was once labelled as Hahn's alone.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:14:20",
+       "fact": "Meitner advised Frisch to drop the absorber foil that had stopped fission fragments in an earlier Berlin experiment."
+      },
+      {
+       "t": "01:18:50",
+       "fact": "Strassmann maintained that Meitner led their group intellectually even from exile."
+      }
+     ]
+    },
+    "61": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Covers Ida Noddack's 1934 idea, Hahn yielding to Kurt Hess, the Laurence smuggling myth, and Hahn's later nomination of Meitner.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:14",
+       "fact": "Nazi chemist Kurt Hess called her a danger to the institute, and Hahn then told her to stop coming."
+      }
+     ]
+    },
+    "62": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "63": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Student-made podcast dialogue framing the story through the Matilda effect.",
+     "false_why": "",
+     "new": []
+    },
+    "64": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Builds the explanation around a dripping-tap analogy that makes the liquid drop model easy to picture.",
+     "false_why": "",
+     "new": []
+    },
+    "65": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Places the discovery in a long timeline, from Becquerel and Rutherford through Noddack to reactors and nuclear power statistics.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:26",
+       "fact": "Only days before Kungälv, Meitner had written to Hahn that a total breakup seemed very hard to accept."
+      },
+      {
+       "t": "00:09:26",
+       "fact": "The Hahn–Strassmann paper of 6 January 1939 named barium but hesitated to break with past nuclear physics."
+      }
+     ]
+    },
+    "66": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "67": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Docudrama with voiced letters from Meitner and historians' interviews, focusing on her anguish over the bomb.",
+     "false_why": "",
+     "new": []
+    },
+    "68": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "69": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:40",
+       "fact": "Hahn's letter reporting barium was dated 19 December 1938."
+      },
+      {
+       "t": "00:05:06",
+       "fact": "The split was described as yielding barium (56 protons) and krypton (36 protons)."
+      }
+     ]
+    },
+    "70": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "German-language biography with a tense, detailed retelling of the border crossing.",
+     "false_why": "",
+     "new": []
+    },
+    "71": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "74": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Portuguese dub of a dramatization with acted scenes of the snow walk calculation and Meitner's bitter postwar letter to Hahn.",
+     "false_why": "",
+     "new": []
+    }
+   }
+  },
+  {
+   "run": "first",
+   "from": 76,
+   "to": 100,
+   "videos": 23,
+   "attempts": 1,
+   "seconds": 91.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 63053,
+   "tokens_out": 9052,
+   "points": {
+    "76": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "77": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "78": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "80": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "81": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "82": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Explains the 1997 study of the opened Nobel archives by Crawford, Sime and Walker, which blamed disciplinary bias and wartime isolation for her exclusion.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:08:23",
+       "fact": "Hahn's letter reporting barium was written on 19 December 1938."
+      },
+      {
+       "t": "00:06:56",
+       "fact": "She left Berlin with only 10 German marks."
+      }
+     ]
+    },
+    "83": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "84": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "85": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Treats each turning point of her life as an irony and draws lessons for viewers. It also says where the record is firm and where it is interpretation.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:40",
+       "fact": "The diamond ring Hahn gave her had belonged to his mother."
+      },
+      {
+       "t": "00:05:48",
+       "fact": "Frisch came from Copenhagen to visit her in Kungälv for Christmas."
+      }
+     ]
+    },
+    "86": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Only a trailer. Useful as a pointer to a full documentary film about her.",
+     "false_why": "",
+     "new": []
+    },
+    "87": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Short animated stick-figure version made for children.",
+     "false_why": "",
+     "new": []
+    },
+    "88": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 6,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "89": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Shows she started the uranium research herself in 1934, and quotes her later judgement that staying in Germany after 1933 was morally wrong.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:06:16",
+       "fact": "After Fermi's 1934 uranium results, Meitner persuaded Hahn to join her in investigating them."
+      }
+     ]
+    },
+    "90": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:00:46",
+       "fact": "She reportedly had only 90 minutes to pack before her escape."
+      }
+     ]
+    },
+    "91": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "92": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "93": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "94": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Opens with the 1933 Solvay photograph. Argues her erasure came from many small ordinary decisions, not from a single villain.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:33",
+       "fact": "A colleague at her own institute had denounced her to the authorities before her escape."
+      }
+     ]
+    },
+    "95": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "French documentary rich in early-life detail, including the Brockhaus editor who refused work by a woman and Pauli's neutrino letter addressed to her.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:24:39",
+       "fact": "Meitner convinced Hahn to resume joint work on the uranium problem, and Strassmann joined in 1935."
+      },
+      {
+       "t": "00:00:50",
+       "fact": "The Jewish community register reportedly records her birth as 17 November, not the 7th."
+      }
+     ]
+    },
+    "96": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "98": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "99": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Quotes Meitner's own letters. She calls Hahn's prize deserved but says she and Frisch had added something significant.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:02:32",
+       "fact": "Meitner wrote back to Hahn that nuclear physics had brought so many surprises that one could not simply call his result impossible."
+      }
+     ]
+    },
+    "100": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Redoes the three calculations from the log with modern numbers: how close uranium is to splitting, the electric push, and the missing mass. All three still hold up.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:02",
+       "fact": "The second fragment alongside barium would be krypton, with 36 protons, which Hahn never looked for."
+      },
+      {
+       "t": "00:05:26",
+       "fact": "Modern masses put the mass loss at 0.185 of a proton, close to Meitner's estimate of one fifth."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "second",
+   "from": 1,
+   "to": 15,
+   "videos": 14,
+   "attempts": 1,
+   "seconds": 95.4,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 67356,
+   "tokens_out": 9363,
+   "points": {
+    "1": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Places the fission insight within her wider physics career, including protactinium, the Auger effect and the beta-decay puzzles that led toward the neutrino.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:04",
+       "fact": "Hahn's first letter to Meitner about the barium result was dated 19 December 1938."
+      },
+      {
+       "t": "00:10:57",
+       "fact": "Bohr's reaction reportedly continued with remarks that the result was wonderful and exactly as it must be."
+      }
+     ]
+    },
+    "2": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Docudrama in which an actress voices Meitner's letters and memories, giving rare space to her anguish over Hiroshima and the 'mother of the bomb' label.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:34:26",
+       "fact": "Airmail between Berlin and Stockholm took about a day, so Hahn could keep her informed of each step."
+      },
+      {
+       "t": "00:39:42",
+       "fact": "Meitner and Frisch also realised that the supposed transuranic elements of earlier years were really fission fragments."
+      }
+     ]
+    },
+    "3": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "4": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "Quotes Meitner's unsent postwar letter to Hahn, which reproached German scientists for passively accepting Nazi crimes.",
+     "false_why": "",
+     "new": []
+    },
+    "5": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "German physicist Harald Lesch scales the 200 MeV result up to a kilogram of uranium and compares it with Hiroshima, presenting Meitner as the figure missing from Oppenheimer.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:40",
+       "fact": "Hahn's letter asked whether uranium-239 might burst into barium and masurium, and suggested she might calculate and publish something."
+      }
+     ]
+    },
+    "7": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "8": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "9": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Explains, from committee files, how the chemistry-physics divide and wartime isolation shaped Hahn's solo Nobel. Also notes Ida Noddack's earlier, ignored suggestion.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:12:30",
+       "fact": "By counting charges, the second fragment beside barium (56 protons) should be krypton with about 36 protons."
+      },
+      {
+       "t": "00:09:28",
+       "fact": "Hahn and Strassmann sent their barium paper to Naturwissenschaften on 22 December 1938, and Hahn shared the results with Meitner before publication."
+      }
+     ]
+    },
+    "10": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "The lecturer tells how a Dartmouth physicist urged him to read Ruth Lewin Sime's biography, and how he later met Sime herself.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:31:58",
+       "fact": "Bohr told Léon Rosenfeld on the voyage, and Rosenfeld spread the news at Princeton on arrival."
+      }
+     ]
+    },
+    "11": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 7,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "12": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Mentions Meitner's diary remark that Hahn had in effect thrown her out, which complicates the friendship story.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:02:25",
+       "fact": "After a colleague called her a danger to the institute, Hahn told her she had to leave; her diary says he had effectively thrown her out."
+      }
+     ]
+    },
+    "13": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": true,
+     "mistakes": 7,
+     "note": "",
+     "false_why": "It claims she fled Germany already carrying the fission discovery and solved it alone. In fact the barium result and the explanation with Frisch came months after her escape.",
+     "new": []
+    },
+    "14": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Docudrama with an actress voicing Meitner's letters and reflections, dwelling on her grief over Hiroshima and her rejection of the 'mother of the bomb' label.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:36:22",
+       "fact": "Hahn reportedly said the chemists had no real idea what they were doing, and that only Meitner, the physicist, understood it."
+      }
+     ]
+    },
+    "15": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Describes the escape day closely: Hahn helping her pack, the ring from his mother, and Coster's coded telegram that 'the baby' had arrived.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:29",
+       "fact": "Hahn's 19 December letter said they were telling only her about the strange radium isotopes for now."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "second",
+   "from": 16,
+   "to": 30,
+   "videos": 13,
+   "attempts": 1,
+   "seconds": 60.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 49093,
+   "tokens_out": 5726,
+   "points": {
+    "16": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Docudrama with acted first-person letters from Meitner. Strong on her anguish after Hiroshima and her rejection of the 'mother of the atomic bomb' label.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:39:55",
+       "fact": "Meitner and Frisch quickly realized that the supposed transuranic elements from years of experiments were actually fission fragments."
+      },
+      {
+       "t": "00:36:46",
+       "fact": "Hahn said that he and Strassmann, as chemists, did not understand what they were doing, and that only Meitner, the physicist, did."
+      }
+     ]
+    },
+    "17": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Carefully dated account showing Meitner answered Hahn before his paper was submitted. Explains why the Nobel committee weighted the barium identification so heavily.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:13",
+       "fact": "Hahn wrote on 19 December 1938; Meitner received the letter on 21 December and replied the same day, leaving the question open."
+      },
+      {
+       "t": "00:04:13",
+       "fact": "Hahn and Strassmann submitted their barium paper on 22 December 1938, and it appeared on 6 January 1939."
+      }
+     ]
+    },
+    "18": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:03:30",
+       "fact": "The diamond ring Hahn gave her had been inherited from his mother; she never had to use it and left with only 10 marks."
+      },
+      {
+       "t": "00:06:47",
+       "fact": "Her Nobel nominations break down as 19 in chemistry and 30 in physics, 49 in total."
+      }
+     ]
+    },
+    "19": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "20": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "21": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "German-language documentary that explicitly separates documents from later recollections and refuses invented dialogue. Gives fair weight to Strassmann and Frisch.",
+     "false_why": "",
+     "new": []
+    },
+    "22": {
+     "about": false,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "24": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "25": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Slow bedtime narration, rich in everyday detail of her life. Covers her cautious first reply to Hahn and her private view on credit for fission.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:39:37",
+       "fact": "In her reply to Hahn she said the split was hard to accept, but nuclear physics had brought so many surprises that it could not simply be called impossible."
+      },
+      {
+       "t": "01:58:06",
+       "fact": "In a letter to a friend she said Hahn deserved his prize, but that she and Frisch had contributed the understanding of how the splitting happens and how much energy it releases."
+      }
+     ]
+    },
+    "26": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 6,
+     "note": "Day-by-day account of the July 1938 escape and a step-by-step explanation of fission, with a pebble-and-clay analogy.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:14",
+       "fact": "Coster reached Berlin on 11 July; on 12 July Hahn told Meitner the plan and she worked late at the institute to avoid suspicion."
+      },
+      {
+       "t": "00:10:23",
+       "fact": "Before moving on to Stockholm, she stayed in Copenhagen with Niels Bohr and his family."
+      }
+     ]
+    },
+    "27": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "28": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "30": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:57",
+       "fact": "Hahn's letter described the uranium result as a 'bursting'."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "cheaper",
+   "from": 1,
+   "to": 15,
+   "videos": 14,
+   "attempts": 1,
+   "seconds": 84.2,
+   "model": [
+    "claude-sonnet-5-5"
+   ],
+   "tokens_in": 67360,
+   "tokens_out": 10861,
+   "points": {
+    "1": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Broad biography that also covers her other work: protactinium, the Auger effect, and her part in early neutrino research.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:04",
+       "fact": "Hahn wrote to Meitner on 19 December 1938 about the barium result, and she met her nephew Frisch in the Swedish countryside over Christmas."
+      },
+      {
+       "t": "00:11:48",
+       "fact": "In March 1940 Frisch and Rudolf Peierls wrote a memorandum assessing whether a uranium-235 bomb was feasible."
+      }
+     ]
+    },
+    "2": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Dramatised documentary: actors read her letters and words, and historians and physicists comment on each stage of the story.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:34:26",
+       "fact": "Airmail between Berlin and Stockholm took almost one night, so Hahn could keep Meitner informed by letter almost in real time."
+      },
+      {
+       "t": "00:40:20",
+       "fact": "Meitner and Frisch also saw at once that the supposed transuranium elements from years of experiments were really fission fragments."
+      }
+     ]
+    },
+    "3": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "4": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "Includes Meitner's own recollection of the ten-minute passport check at the border and a Nobel Museum curator's view of the committee error.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:16:11",
+       "fact": "Hahn's fission paper was vague about how uranium could split into barium, and Meitner explained the mechanism in her letter to Nature a few weeks later."
+      }
+     ]
+    },
+    "5": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Physicist Harald Lesch presents her as the missing central figure of the film Oppenheimer and gives a clear, quantitative picture of fission energy.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:05:40",
+       "fact": "Hahn's letter asked whether uranium could burst into barium and masurium, and suggested she calculate it and publish."
+      },
+      {
+       "t": "00:07:18",
+       "fact": "One kilogram of uranium fissioning would release about 80 terajoules, more than the Hiroshima bomb's yield."
+      }
+     ]
+    },
+    "7": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "8": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "9": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "(left out: the video's own words)",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:28",
+       "fact": "Hahn and Strassmann sent their barium paper to Naturwissenschaften on 22 December 1938, saying that as chemists they had to conclude it was barium."
+      },
+      {
+       "t": "00:12:30",
+       "fact": "Meitner and Frisch noted that with barium at 56 protons, the partner fragment should be krypton at about 36; chemists later found such partner elements."
+      }
+     ]
+    },
+    "10": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 3,
+     "note": "Long university lecture that teaches basic nuclear chemistry and compares chemical and nuclear energy per reaction. It is framed by present-day nuclear worries.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:31:58",
+       "fact": "Until Bohr told Léon Rosenfeld on the ship to America, only Bohr, Frisch and Meitner knew of the fission explanation."
+      },
+      {
+       "t": "01:27:37",
+       "fact": "The lecturer explains that each fission frees several neutrons that can split more uranium, which is what makes a chain reaction possible."
+      }
+     ]
+    },
+    "11": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 4,
+     "note": "Short, emotional Shorts-style telling that adds unsupported claims, such as Fermi and Einstein reactions to the Nobel decision.",
+     "false_why": "",
+     "new": []
+    },
+    "12": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:48",
+       "fact": "After Frisch told Bohr in Copenhagen, Bohr boarded a ship to New York at once and carried the news to America."
+      },
+      {
+       "t": "00:00:29",
+       "fact": "In his letter, Hahn called the barium result frightful and insisted a uranium atom could not simply break apart."
+      }
+     ]
+    },
+    "13": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 6,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "14": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Dramatised documentary with actors reading her letters and historians commenting; also covers the Manhattan Project and Hiroshima in depth.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:36:22",
+       "fact": "Hahn later said he and Strassmann were chemists with no real idea what they were doing; Meitner was the one who understood it."
+      }
+     ]
+    },
+    "15": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:29",
+       "fact": "Hahn's 19 December 1938 letter said the result was so remarkable that for now he was telling only her."
+      },
+      {
+       "t": "00:06:00",
+       "fact": "Hahn and Strassmann's chemistry paper appeared in Die Naturwissenschaften on 6 January 1939, five weeks before the Meitner-Frisch note."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "run": "cheaper",
+   "from": 16,
+   "to": 30,
+   "videos": 13,
+   "attempts": 1,
+   "seconds": 48.8,
+   "model": [
+    "claude-sonnet-5-5"
+   ],
+   "tokens_in": 49097,
+   "tokens_out": 5962,
+   "points": {
+    "16": {
+     "about": true,
+     "tells": true,
+     "person": true,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Long documentary with historians and Meitner's own letters read aloud. It also covers her later distress at being called the mother of the atomic bomb.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:39:55",
+       "fact": "Meitner and Frisch also realised at once that the supposed transuranium elements Hahn's team had hunted for years were really fission fragments."
+      },
+      {
+       "t": "00:36:46",
+       "fact": "Hahn himself later said the chemists did not truly understand what they were doing and that Meitner was the one who did."
+      }
+     ]
+    },
+    "17": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Lays out the three Nature-era papers in order and why the Nobel chemistry committee focused on identifying barium.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:04:13",
+       "fact": "Meitner answered Hahn's letter on 21 December and left the question open; Hahn and Strassmann submitted their paper the next day, and it appeared on 6 January."
+      }
+     ]
+    },
+    "18": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:06:47",
+       "fact": "The Nobel nominations came to 49 in all: 19 in chemistry and 30 in physics, spread over more than four decades."
+      },
+      {
+       "t": "00:03:30",
+       "fact": "Meitner later said she left Germany with only 10 marks in her purse, and she never needed Hahn's diamond ring."
+      }
+     ]
+    },
+    "19": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "20": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "21": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "German-language documentary that separates documented facts from later recollections such as Frisch's snow walk, and gives Hahn, Strassmann and Frisch their fair share.",
+     "false_why": "",
+     "new": []
+    },
+    "22": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 2,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "24": {
+     "about": true,
+     "tells": false,
+     "person": false,
+     "clear": false,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "25": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "Very long, slow bedtime-style narration with rich detail of her Vienna childhood and Berlin years.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "01:39:37",
+       "fact": "In her reply to Hahn, Meitner said a uranium nucleus breaking into two large pieces was hard to accept, but nuclear physics had brought so many surprises that it could not be ruled out."
+      }
+     ]
+    },
+    "26": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 5,
+     "note": "Gives a day-by-day account of the July 1938 escape with Coster, but contains several wrong dates and facts.",
+     "false_why": "",
+     "new": [
+      {
+       "t": "00:09:14",
+       "fact": "Coster reached Berlin on 11 July, Hahn told her the escape plan on 12 July, and she met Coster at the station on 13 July, pretending it was a chance meeting."
+      },
+      {
+       "t": "00:12:26",
+       "fact": "The video describes the split uranium nucleus giving barium and krypton plus extra neutrons, with the missing mass turned into energy."
+      }
+     ]
+    },
+    "27": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "28": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 1,
+     "note": "",
+     "false_why": "",
+     "new": []
+    },
+    "30": {
+     "about": true,
+     "tells": true,
+     "person": false,
+     "clear": true,
+     "false_story": false,
+     "mistakes": 0,
+     "note": "Adds the human side: Einstein called her 'our Marie Curie', and the press falsely labelled her the mother of the atomic bomb.",
+     "false_why": "",
+     "new": []
+    }
+   }
+  }
+ ]
+}

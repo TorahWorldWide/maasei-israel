@@ -658,6 +658,8 @@
     ]
    ],
    "media": [
+    "m11",
+    "m12",
     "m1"
    ]
   },
@@ -1629,6 +1631,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_50q1RVXKak",
+   "youtube_id": "_50q1RVXKak",
+   "source_page": "https://www.youtube.com/watch?v=_50q1RVXKak",
+   "source_name": "Archivio Luce Cinecittà",
+   "credit": "Archivio Luce Cinecittà",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian Luce archive newsreel of the ceremony for the centenary of David Lubin's birth, attended by Italy's president and Lubin's daughters.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0jV33es83JU",
+   "youtube_id": "0jV33es83JU",
+   "source_page": "https://www.youtube.com/watch?v=0jV33es83JU",
+   "source_name": "Archivio Luce Cinecittà",
+   "credit": "Archivio Luce Cinecittà",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian Luce archive newsreel: Rome unveils a street sign named after David Lubin, who conceived the International Institute of Agriculture.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

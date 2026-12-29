@@ -64,7 +64,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -226,7 +226,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s3",
@@ -281,7 +283,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -413,6 +418,8 @@
     ]
    ],
    "media": [
+    "m11",
+    "m12",
     "m3",
     "m6"
    ]
@@ -1760,6 +1767,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=E3CR8-5kR_o",
+   "youtube_id": "E3CR8-5kR_o",
+   "source_page": "https://www.youtube.com/watch?v=E3CR8-5kR_o",
+   "source_name": "Unthought",
+   "credit": "Unthought",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Long explainer on the flashlight: Misell's paper tube, Minsk-born Hubert's sales to police, and the road to Eveready.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Tu57KsCzKwI",
+   "youtube_id": "Tu57KsCzKwI",
+   "source_page": "https://www.youtube.com/watch?v=Tu57KsCzKwI",
+   "source_name": "AM Crew",
+   "credit": "AM Crew",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A short skit in which an actor plays Conrad Hubert and tells how he turned his friend Cowen's electric flowerpot into a flashlight.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4F_R5JgGBxU",
+   "youtube_id": "4F_R5JgGBxU",
+   "source_page": "https://www.youtube.com/watch?v=4F_R5JgGBxU",
+   "source_name": "Tanda Tanya Channel",
+   "credit": "Tanda Tanya Channel",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Indonesian: a short flashlight history on how Hubert hired inventor Misell, the 1899 patent and the lights given to New York police.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "id"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=AJnWzVjZL6w",
+   "youtube_id": "AJnWzVjZL6w",
+   "source_page": "https://www.youtube.com/watch?v=AJnWzVjZL6w",
+   "source_name": "TANGERINE THEOREM",
+   "credit": "TANGERINE THEOREM",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A history explainer on why early flashlights only flashed: weak cells, Misell's 1899 patent, Hubert's police giveaway and the sale.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XqoMpgT-Eeo",
+   "youtube_id": "XqoMpgT-Eeo",
+   "source_page": "https://www.youtube.com/watch?v=XqoMpgT-Eeo",
+   "source_name": "History of Electronics",
+   "credit": "History of Electronics",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A broad flashlight history: Misell's 1899 patent and Hubert, a Russian Jewish immigrant, who saw a useful tool in a weak novelty.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

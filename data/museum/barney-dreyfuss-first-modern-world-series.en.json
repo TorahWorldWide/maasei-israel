@@ -39,7 +39,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -288,6 +288,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3"
    ]
   },
@@ -379,6 +380,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m4",
     "m5"
    ]
@@ -555,6 +557,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m7",
     "m8",
     "m9",
@@ -614,6 +617,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m2",
     "m16",
     "m17"
@@ -1689,6 +1693,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3FWUtSnHTKc",
+   "youtube_id": "3FWUtSnHTKc",
+   "source_page": "https://www.youtube.com/watch?v=3FWUtSnHTKc",
+   "source_name": "Xtra Bases Baseball",
+   "credit": "Xtra Bases Baseball",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short clip: a Dreyfuss family member recalls how he proposed the first World Series to Boston's owner in 1903.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qooqKJvE1iA",
+   "youtube_id": "qooqKJvE1iA",
+   "source_page": "https://www.youtube.com/watch?v=qooqKJvE1iA",
+   "source_name": "The Pierport Project",
+   "credit": "The Pierport Project",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on the war between the leagues and Dreyfuss's 1903 World Series proposal, ending with his gift to his players.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=19w8uocoC6E",
+   "youtube_id": "19w8uocoC6E",
+   "source_page": "https://www.youtube.com/watch?v=19w8uocoC6E",
+   "source_name": "Ninety Feet",
+   "credit": "Ninety Feet",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on Pittsburgh's ballparks; tells of Dreyfuss's letter to Boston and how he gave his share to his losing players.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=J9pezXm-qWs",
+   "youtube_id": "J9pezXm-qWs",
+   "source_page": "https://www.youtube.com/watch?v=J9pezXm-qWs",
+   "source_name": "Forgotten Innings",
+   "credit": "Forgotten Innings",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Episode on the 1903 World Series, from Dreyfuss's proposal to Boston's comeback and his gift to the losing players.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

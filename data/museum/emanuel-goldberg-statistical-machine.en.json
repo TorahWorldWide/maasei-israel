@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -299,6 +299,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m15",
     "m1"
    ]
   },
@@ -668,6 +670,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m3",
     "m4",
     "m5",
@@ -1603,6 +1606,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dNMAKbH6qyE",
+   "youtube_id": "dNMAKbH6qyE",
+   "source_page": "https://www.youtube.com/watch?v=dNMAKbH6qyE",
+   "source_name": "Ars Electronica",
+   "credit": "Ars Electronica",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Michael Buckland tells how he rediscovered Emanuel Goldberg, whose microfilm searching came before Bush, and of his kidnapping in Dresden.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OhAqpZCGmF0",
+   "youtube_id": "OhAqpZCGmF0",
+   "source_page": "https://www.youtube.com/watch?v=OhAqpZCGmF0",
+   "source_name": "Die Dunkle Akademie",
+   "credit": "Die Dunkle Akademie",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English documentary: Michael Buckland, a Hamburg model and Goldberg's daughter explain his search machine and tell of his 1933 kidnapping.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0VUH3JHuQ6E",
+   "youtube_id": "0VUH3JHuQ6E",
+   "source_page": "https://www.youtube.com/watch?v=0VUH3JHuQ6E",
+   "source_name": "The Future They Promised",
+   "credit": "The Future They Promised",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A history of microfilm library dreams, with a short part on Emanuel Goldberg's Dresden machine that found film records with a photocell.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

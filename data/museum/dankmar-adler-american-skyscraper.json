@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -334,6 +334,8 @@
     ]
    ],
    "media": [
+    "m23",
+    "m25",
     "m1",
     "m3",
     "m11",
@@ -489,6 +491,8 @@
     ]
    ],
    "media": [
+    "m21",
+    "m24",
     "m10"
    ]
   },
@@ -691,6 +695,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m18"
    ]
   },
@@ -1711,6 +1716,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ahQonzlCvmA",
+   "youtube_id": "ahQonzlCvmA",
+   "source_page": "https://www.youtube.com/watch?v=ahQonzlCvmA",
+   "source_name": "Culture Tube",
+   "credit": "Culture Tube",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בצרפתית על בניין האודיטוריום בשיקגו, ועל התקרה האקוסטית החדשנית שתכנן דנקמר אדלר לאולם",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6UUTwEoM5wA",
+   "youtube_id": "6UUTwEoM5wA",
+   "source_page": "https://www.youtube.com/watch?v=6UUTwEoM5wA",
+   "source_name": "Architecture Codex",
+   "credit": "Architecture Codex",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "האדריכל מייקל מולינלי מנתח את בניין גרנטי בבאפלו שתכננו אדלר וסאליבן, כגשר בין אדריכלות מסורתית למודרנית",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OJE9xrB74V8",
+   "youtube_id": "OJE9xrB74V8",
+   "source_page": "https://www.youtube.com/watch?v=OJE9xrB74V8",
+   "source_name": "Thomas Leslie",
+   "credit": "Thomas Leslie",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של תומס לסלי על ראשית גורדי השחקים, ובה אדלר חולק על סאליבן ומדגיש את השפעת החומרים על צורת הבניין",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=pJ3NkraG-x0",
+   "youtube_id": "pJ3NkraG-x0",
+   "source_page": "https://www.youtube.com/watch?v=pJ3NkraG-x0",
+   "source_name": "Past Chicago",
+   "credit": "Past Chicago",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק בסדרה על עברה של שיקגו, על השותפות של אדלר וסאליבן ועל היסודות, האקוסטיקה והמכונות של האודיטוריום",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JFcf8dUw6zI",
+   "youtube_id": "JFcf8dUw6zI",
+   "source_page": "https://www.youtube.com/watch?v=JFcf8dUw6zI",
+   "source_name": "International Celebrations in Architecture",
+   "credit": "International Celebrations in Architecture",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה ארוכה של האדריכל דן קומה ביום הולדתו של אדלר, על השותפות עם סאליבן ועל מבניהם שנהרסו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

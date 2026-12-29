@@ -42,7 +42,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -452,6 +452,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m3",
     "m6",
     "m8"
@@ -1576,6 +1577,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4TxFuhamFP0",
+   "youtube_id": "4TxFuhamFP0",
+   "source_page": "https://www.youtube.com/watch?v=4TxFuhamFP0",
+   "source_name": "Wingspan.Memories",
+   "credit": "Wingspan.Memories",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "צילומי רחפן וקריינות: הגשר בעמק נהר אוז, שתכננו המהנדס רסטריק והאדריכל מוקאטה, עם 37 קשתות",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

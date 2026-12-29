@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -191,7 +191,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -261,6 +263,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m3"
    ]
   },
@@ -356,6 +359,9 @@
     ]
    ],
    "media": [
+    "m17",
+    "m19",
+    "m20",
     "m1",
     "m3",
     "m5",
@@ -1708,6 +1714,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8shWlN_sOkA",
+   "youtube_id": "8shWlN_sOkA",
+   "source_page": "https://www.youtube.com/watch?v=8shWlN_sOkA",
+   "source_name": "Starting Finance",
+   "credit": "Starting Finance",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באיטלקית של סטרטינג פיננס על אוליבטי, ובו קמילו מלמד חשמל בביתו ומעסיק פועלים מקומיים עניים",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Fdf5ULbgpFI",
+   "youtube_id": "Fdf5ULbgpFI",
+   "source_page": "https://www.youtube.com/watch?v=Fdf5ULbgpFI",
+   "source_name": "Archivio del Mondo",
+   "credit": "Archivio del Mondo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באיטלקית שמספר כיצד קמילו אוליבטי הקים בשנת 1908 את מפעל מכונות הכתיבה והכשיר בעצמו כעשרים פועלים",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RbjMSBETyGY",
+   "youtube_id": "RbjMSBETyGY",
+   "source_page": "https://www.youtube.com/watch?v=RbjMSBETyGY",
+   "source_name": "Italian Innovators",
+   "credit": "Italian Innovators",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה באנגלית של לוקה קוטיני על מסע קמילו אוליבטי לאמריקה, הביקור אצל אדיסון והקמת המפעל באיוורה",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=F7VlLLHM9X4",
+   "youtube_id": "F7VlLLHM9X4",
+   "source_page": "https://www.youtube.com/watch?v=F7VlLLHM9X4",
+   "source_name": "STORIE ANTICHE TV",
+   "credit": "STORIE ANTICHE TV",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון תיעודי באיטלקית על משפחת אוליבטי, מייסוד מפעל מכונות הכתיבה באיבריאה ב־1908 ועד חזונו של אדריאנו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NdGMdX_SED0",
+   "youtube_id": "NdGMdX_SED0",
+   "source_page": "https://www.youtube.com/watch?v=NdGMdX_SED0",
+   "source_name": "Beyond the Brand",
+   "credit": "Beyond the Brand",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באיטלקית על תולדות אוליבטי, הפותח בהקמת המפעל של קמילו, בדומניקו בורציו ובמכונה הראשונה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

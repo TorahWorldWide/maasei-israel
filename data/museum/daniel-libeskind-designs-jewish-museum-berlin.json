@@ -40,7 +40,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -168,7 +168,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -284,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -358,6 +362,8 @@
     ]
    ],
    "media": [
+    "m16",
+    "m18",
     "m4"
    ]
   },
@@ -453,6 +459,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m1",
     "m2"
    ]
@@ -1609,6 +1616,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U5Tl2bT28GY",
+   "youtube_id": "U5Tl2bT28GY",
+   "source_page": "https://www.youtube.com/watch?v=U5Tl2bT28GY",
+   "source_name": "Museum of Jewish Heritage",
+   "credit": "Museum of Jewish Heritage",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ליבסקינד מספר כיצד אביו הביא לו אקורדיון במזוודה במקום פסנתר, ואיך הפך לנגן מחונן ואחר כך לאדריכל",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=cn1BKsUc_vo",
+   "youtube_id": "cn1BKsUc_vo",
+   "source_page": "https://www.youtube.com/watch?v=cn1BKsUc_vo",
+   "source_name": "wocomoCULTURE",
+   "credit": "wocomoCULTURE",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מסרט של הבי בי סי, שבו נינה ליבסקינד מספרת איך המשפחות הגיבו למעבר לברלין ואיך הגיב אביו של דניאל",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_pWov-9PMNQ",
+   "youtube_id": "_pWov-9PMNQ",
+   "source_page": "https://www.youtube.com/watch?v=_pWov-9PMNQ",
+   "source_name": "Louisiana Channel",
+   "credit": "Louisiana Channel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון מעמיק שבו דניאל ליבסקינד מספר על ילדותו בפולין, על ההחלטה להישאר בברלין ועל המאבק להקמת המוזיאון",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lr7pN01Wh-E",
+   "youtube_id": "lr7pN01Wh-E",
+   "source_page": "https://www.youtube.com/watch?v=lr7pN01Wh-E",
+   "source_name": "wocomoCULTURE",
+   "credit": "wocomoCULTURE",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מסרט תיעודי של הבי בי סי שבו ליבסקינד מראה איך כתובות של יהודי ברלין הפכו לקווים בבניין",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VedPyq_wlvo",
+   "youtube_id": "VedPyq_wlvo",
+   "source_page": "https://www.youtube.com/watch?v=VedPyq_wlvo",
+   "source_name": "jmberlinTube",
+   "credit": "jmberlinTube",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון של המוזיאון היהודי בברלין עם ליבסקינד לרגל עשרים שנה, על המכשולים בבנייה ועל הקווים בחזית",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

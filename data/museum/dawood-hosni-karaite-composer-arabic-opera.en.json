@@ -208,7 +208,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -655,6 +657,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m12",
     "m4"
    ]
   },
@@ -1751,6 +1755,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VF3LW_Ro9Lc",
+   "youtube_id": "VF3LW_Ro9Lc",
+   "source_page": "https://www.youtube.com/watch?v=VF3LW_Ro9Lc",
+   "source_name": "مكتبة محمد باسلامة للتراث الفني 🎶",
+   "credit": "مكتبة محمد باسلامة للتراث الفني 🎶",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An old recording of Dawood Hosni himself singing his dawr Nur al-Uyun in maqam Sikah.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "ar"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fb40iFQsckY",
+   "youtube_id": "fb40iFQsckY",
+   "source_page": "https://www.youtube.com/watch?v=fb40iFQsckY",
+   "source_name": "مصر المحروسة زمان",
+   "credit": "مصر المحروسة زمان",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short Arabic video on Daoud Hosni's life, from bookbinding at the Sukkar press to the opera Samson and Delilah and his 500+ songs.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "ar"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OCI6fHLloKE",
+   "youtube_id": "OCI6fHLloKE",
+   "source_page": "https://www.youtube.com/watch?v=OCI6fHLloKE",
+   "source_name": "صوت الموسيقى العربية",
+   "credit": "صوت الموسيقى العربية",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Arabic oud lesson by maestro Said Ramadan analysing Hosni's light song Hayrana Leh, sung by Layla Murad, in maqam rast.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "ar"
+  },
   {
    "id": "m1",
    "kind": "image",

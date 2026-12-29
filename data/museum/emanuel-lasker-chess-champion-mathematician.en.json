@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -130,6 +130,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m15",
     "m16"
    ]
@@ -334,6 +335,8 @@
     ]
    ],
    "media": [
+    "m20",
+    "m22",
     "m1",
     "m8",
     "m11",
@@ -464,6 +467,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m12",
     "m13",
     "m17"
@@ -511,6 +515,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m9"
    ]
   },
@@ -1724,6 +1729,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3osGykV27vM",
+   "youtube_id": "3osGykV27vM",
+   "source_page": "https://www.youtube.com/watch?v=3osGykV27vM",
+   "source_name": "GMBenjaminFinegold",
+   "credit": "GMBenjaminFinegold",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "GM Ben Finegold lectures on Lasker's 27-year reign, his matches with Schlechter and Tarrasch, his mathematics and two famous games.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5N7qrbj38wo",
+   "youtube_id": "5N7qrbj38wo",
+   "source_page": "https://www.youtube.com/watch?v=5N7qrbj38wo",
+   "source_name": "Pasja informatyki",
+   "credit": "Pasja informatyki",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Polish video on Lasker: his life, a reading of his 1936 essay on chess, and analyses of his games against Pillsbury and Capablanca.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jixUpY0LNWw",
+   "youtube_id": "jixUpY0LNWw",
+   "source_page": "https://www.youtube.com/watch?v=jixUpY0LNWw",
+   "source_name": "Saint Louis Chess Club",
+   "credit": "Saint Louis Chess Club",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Grandmasters Yasser Seirawan, Maurice Ashley and Jen Shahade discuss Lasker's psychological style and his 27-year reign as world champion.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3K7nJUA7Zm4",
+   "youtube_id": "3K7nJUA7Zm4",
+   "source_page": "https://www.youtube.com/watch?v=3K7nJUA7Zm4",
+   "source_name": "Haziq Gallery",
+   "credit": "Haziq Gallery",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Indonesian video on the friendship of Einstein and Lasker, their debates on relativity, and Einstein's foreword to a Lasker biography.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "id"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=f07SNDGNeTQ",
+   "youtube_id": "f07SNDGNeTQ",
+   "source_page": "https://www.youtube.com/watch?v=f07SNDGNeTQ",
+   "source_name": "kingscrusher",
+   "credit": "kingscrusher",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Tryfon Gavriel analyses Lasker's win over Alekhine at New York 1924, where he took first place with 16 points out of 20.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

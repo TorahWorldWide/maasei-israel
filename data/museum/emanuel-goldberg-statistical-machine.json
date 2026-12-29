@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -299,6 +299,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m15",
     "m1"
    ]
   },
@@ -668,6 +670,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m3",
     "m4",
     "m5",
@@ -1603,6 +1606,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dNMAKbH6qyE",
+   "youtube_id": "dNMAKbH6qyE",
+   "source_page": "https://www.youtube.com/watch?v=dNMAKbH6qyE",
+   "source_name": "Ars Electronica",
+   "credit": "Ars Electronica",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של מייקל בקלנד על עמנואל גולדברג: איך גילה אותו מחדש, מכונת החיפוש בסרט הצילום והחטיפה בדרזדן",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OhAqpZCGmF0",
+   "youtube_id": "OhAqpZCGmF0",
+   "source_page": "https://www.youtube.com/watch?v=OhAqpZCGmF0",
+   "source_name": "Die Dunkle Akademie",
+   "credit": "Die Dunkle Akademie",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית: מיכאל בקלנד ובתו של גולדברג מספרים על מכונת החיפוש שלו ועל חטיפתו בשנת 1933",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0VUH3JHuQ6E",
+   "youtube_id": "0VUH3JHuQ6E",
+   "source_page": "https://www.youtube.com/watch?v=0VUH3JHuQ6E",
+   "source_name": "The Future They Promised",
+   "credit": "The Future They Promised",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על חלומות ספריית המיקרופילם, ובו קטע על המכונה של עמנואל גולדברג בדרזדן שחיפשה רשומות בעזרת תא פוטואלקטרי",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

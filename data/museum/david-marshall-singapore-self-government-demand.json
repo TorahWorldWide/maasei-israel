@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -163,6 +163,8 @@
     ]
    ],
    "media": [
+    "m22",
+    "m23",
     "m4",
     "m7",
     "m8",
@@ -400,7 +402,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s5",
@@ -515,6 +519,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3"
    ]
   },
@@ -609,6 +614,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m1"
    ]
   },
@@ -1728,6 +1734,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U2MmHqRh9Y8",
+   "youtube_id": "U2MmHqRh9Y8",
+   "source_page": "https://www.youtube.com/watch?v=U2MmHqRh9Y8",
+   "source_name": "British Pathé",
+   "credit": "British Pathé",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט חדשות משנת 1955: דייוויד מרשל נוחת בלונדון ומסביר שהוא דורש לסינגפור שלטון עצמי פנימי מלא",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=znjx6P11gRM",
+   "youtube_id": "znjx6P11gRM",
+   "source_page": "https://www.youtube.com/watch?v=znjx6P11gRM",
+   "source_name": "British Movietone",
+   "credit": "British Movietone",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "מסיבת עיתונאים בלונדון במאי 1956: לי קואן יו דוחה שיחות חדשות, ומרשל פונה לתושבי סינגפור אחרי כישלון השיחות",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qhtiq9Qs5Bk",
+   "youtube_id": "qhtiq9Qs5Bk",
+   "source_page": "https://www.youtube.com/watch?v=qhtiq9Qs5Bk",
+   "source_name": "AsiaOne",
+   "credit": "AsiaOne",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי של אסיה וואן על חייו של דייוויד מרשל, עם עדים ומומחים, ובו הבטחתו להתפטר אם לא ישיג שלטון עצמי",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tiziEDqaMl0",
+   "youtube_id": "tiziEDqaMl0",
+   "source_page": "https://www.youtube.com/watch?v=tiziEDqaMl0",
+   "source_name": "Jonathan Marshall",
+   "credit": "Jonathan Marshall",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בנו ג'ונתן מרשל נושא דברים בהשקת ביוגרפיה ומספר על ילדותו הענייה של אביו ועל חרטתו לפני מותו",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=AaEEB4yUzxo",
+   "youtube_id": "AaEEB4yUzxo",
+   "source_page": "https://www.youtube.com/watch?v=AaEEB4yUzxo",
+   "source_name": "NLB Singapore",
+   "credit": "NLB Singapore",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "השקת הביוגרפיה של דייוויד מרשל: המחבר מודה לעוזריו, ושר בממשלה מתאר אותו כעורך דין דגול ופטריוט שנאבק לעצמאות",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

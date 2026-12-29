@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -191,7 +191,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s3",
@@ -261,6 +263,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m3"
    ]
   },
@@ -356,6 +359,9 @@
     ]
    ],
    "media": [
+    "m17",
+    "m19",
+    "m20",
     "m1",
     "m3",
     "m5",
@@ -1708,6 +1714,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8shWlN_sOkA",
+   "youtube_id": "8shWlN_sOkA",
+   "source_page": "https://www.youtube.com/watch?v=8shWlN_sOkA",
+   "source_name": "Starting Finance",
+   "credit": "Starting Finance",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian explainer by Edoardo of Starting Finance on Olivetti, including Camillo's free home courses and his 1908 typewriter firm.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Fdf5ULbgpFI",
+   "youtube_id": "Fdf5ULbgpFI",
+   "source_page": "https://www.youtube.com/watch?v=Fdf5ULbgpFI",
+   "source_name": "Archivio del Mondo",
+   "credit": "Archivio del Mondo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian documentary tracing Camillo Olivetti from Ferraris and Stanford to the 1908 Ivrea factory, where he trained some twenty workers.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RbjMSBETyGY",
+   "youtube_id": "RbjMSBETyGY",
+   "source_page": "https://www.youtube.com/watch?v=RbjMSBETyGY",
+   "source_name": "Italian Innovators",
+   "credit": "Italian Innovators",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Luca Cottini's English talk on Camillo Olivetti's 1893 American journey, his Edison visit and Stanford stint, and the first M1 typewriter.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=F7VlLLHM9X4",
+   "youtube_id": "F7VlLLHM9X4",
+   "source_page": "https://www.youtube.com/watch?v=F7VlLLHM9X4",
+   "source_name": "STORIE ANTICHE TV",
+   "credit": "STORIE ANTICHE TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian documentary on the Olivetti family, from Camillo's 1908 typewriter factory with twenty workers to Adriano's model town.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NdGMdX_SED0",
+   "youtube_id": "NdGMdX_SED0",
+   "source_page": "https://www.youtube.com/watch?v=NdGMdX_SED0",
+   "source_name": "Beyond the Brand",
+   "credit": "Beyond the Brand",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Italian history of Olivetti that opens with Camillo founding the factory, training workers with Domenico Burzio, and the M1.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

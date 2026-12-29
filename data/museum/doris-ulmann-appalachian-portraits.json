@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m24"
  ],
  "glance": [
   {
@@ -127,6 +127,7 @@
     ]
    ],
    "media": [
+    "m27",
     "m1"
    ]
   },
@@ -358,6 +359,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m8",
     "m9"
    ]
@@ -535,6 +537,8 @@
     ]
    ],
    "media": [
+    "m24",
+    "m26",
     "m10",
     "m14",
     "m15",
@@ -1679,6 +1683,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X8HN4djB_7M",
+   "youtube_id": "X8HN4djB_7M",
+   "source_page": "https://www.youtube.com/watch?v=X8HN4djB_7M",
+   "source_name": "Library of Congress",
+   "credit": "Library of Congress",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של ספריית הקונגרס שבה האוצר מיקה מסנהיימר מציג את דיוקן מאום דאק ואת עבודתה של אולמן בין אנשי הגאלה",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zG7wx-IPK_4",
+   "youtube_id": "zG7wx-IPK_4",
+   "source_page": "https://www.youtube.com/watch?v=zG7wx-IPK_4",
+   "source_name": "Appalshop",
+   "credit": "Appalshop",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי על ג׳ון ג׳ייקוב ניילס, שבו הוא מספר כיצד ליווה את דוריס אולמן בהרים ושכנע את התושבים לסמוך עליה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=K-tbo6iQrMk",
+   "youtube_id": "K-tbo6iQrMk",
+   "source_page": "https://www.youtube.com/watch?v=K-tbo6iQrMk",
+   "source_name": "John C. Campbell Folk School",
+   "credit": "John C. Campbell Folk School",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של דייוויד לידן בבית הספר העממי על שם קמפבל על חייה של דוריס אולמן ועל צילומיה בלאנג סיין",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ldOYpLDsdG4",
+   "youtube_id": "ldOYpLDsdG4",
+   "source_page": "https://www.youtube.com/watch?v=ldOYpLDsdG4",
+   "source_name": "Qualita",
+   "credit": "Qualita",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בצרפתית: פינת היסטוריה יהודית ברדיו שבה אליאנה גורפינקל מספרת על אולמן ועל צילומיה בדרום ובאפלצ׳ים",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

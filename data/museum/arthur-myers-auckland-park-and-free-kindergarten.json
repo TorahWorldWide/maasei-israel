@@ -732,6 +732,8 @@
     ]
    ],
    "media": [
+    "m21",
+    "m22",
     "m5",
     "m6",
     "m8",
@@ -1644,6 +1646,41 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JUTvhk9-K64",
+   "youtube_id": "JUTvhk9-K64",
+   "source_page": "https://www.youtube.com/watch?v=JUTvhk9-K64",
+   "source_name": "Auckland Council",
+   "credit": "Auckland Council",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מועצת אוקלנד מפארק מאיירס, הפארק שמאיירס נתן לעיר, ובו יצירת האור והקול ואימהרה",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3e453OqTSBA",
+   "youtube_id": "3e453OqTSBA",
+   "source_page": "https://www.youtube.com/watch?v=3e453OqTSBA",
+   "source_name": "Te Karere TVNZ",
+   "credit": "Te Karere TVNZ",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה של חדשות טה קררה בניו זילנד על חידוש פארק מאיירס ועל יצירת האמנות ואימהרה שהוצבה בו",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

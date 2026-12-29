@@ -39,7 +39,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -288,6 +288,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3"
    ]
   },
@@ -379,6 +380,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m4",
     "m5"
    ]
@@ -555,6 +557,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m7",
     "m8",
     "m9",
@@ -614,6 +617,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m2",
     "m16",
     "m17"
@@ -1689,6 +1693,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3FWUtSnHTKc",
+   "youtube_id": "3FWUtSnHTKc",
+   "source_page": "https://www.youtube.com/watch?v=3FWUtSnHTKc",
+   "source_name": "Xtra Bases Baseball",
+   "credit": "Xtra Bases Baseball",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע קצר שבו בן משפחתו של דרייפוס מספר איך הציע לבעלי בוסטון את סדרת העולם הראשונה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qooqKJvE1iA",
+   "youtube_id": "qooqKJvE1iA",
+   "source_page": "https://www.youtube.com/watch?v=qooqKJvE1iA",
+   "source_name": "The Pierport Project",
+   "credit": "The Pierport Project",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט על מלחמת הליגות ועל הצעתו של דרייפוס לסדרת העולם של 1903, שבה נתן את חלקו לשחקנים",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=19w8uocoC6E",
+   "youtube_id": "19w8uocoC6E",
+   "source_page": "https://www.youtube.com/watch?v=19w8uocoC6E",
+   "source_name": "Ninety Feet",
+   "credit": "Ninety Feet",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט על מגרשי פיטסבורג, שמספר גם על מכתבו של דרייפוס לבוסטון ועל הכסף שנתן לשחקניו המפסידים",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=J9pezXm-qWs",
+   "youtube_id": "J9pezXm-qWs",
+   "source_page": "https://www.youtube.com/watch?v=J9pezXm-qWs",
+   "source_name": "Forgotten Innings",
+   "credit": "Forgotten Innings",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על סדרת העולם הראשונה ב־1903, מהצעתו של דרייפוס ועד שחקניו המפסידים שקיבלו יותר",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -40,7 +40,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -168,7 +168,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s2",
@@ -284,7 +286,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s4",
@@ -358,6 +362,8 @@
     ]
    ],
    "media": [
+    "m16",
+    "m18",
     "m4"
    ]
   },
@@ -453,6 +459,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m1",
     "m2"
    ]
@@ -1609,6 +1616,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U5Tl2bT28GY",
+   "youtube_id": "U5Tl2bT28GY",
+   "source_page": "https://www.youtube.com/watch?v=U5Tl2bT28GY",
+   "source_name": "Museum of Jewish Heritage",
+   "credit": "Museum of Jewish Heritage",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Libeskind tells how his father brought an accordion in a suitcase instead of a piano, and how music led him to architecture.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=cn1BKsUc_vo",
+   "youtube_id": "cn1BKsUc_vo",
+   "source_page": "https://www.youtube.com/watch?v=cn1BKsUc_vo",
+   "source_name": "wocomoCULTURE",
+   "credit": "wocomoCULTURE",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "BBC excerpt on Libeskind's office and family; Nina recalls their families' shock at the move to Berlin and his survivor father's reply.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_pWov-9PMNQ",
+   "youtube_id": "_pWov-9PMNQ",
+   "source_page": "https://www.youtube.com/watch?v=_pWov-9PMNQ",
+   "source_name": "Louisiana Channel",
+   "credit": "Louisiana Channel",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Daniel Libeskind recalls his Polish childhood, deciding to stay in Berlin and the political fight to get the Jewish Museum built.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lr7pN01Wh-E",
+   "youtube_id": "lr7pN01Wh-E",
+   "source_page": "https://www.youtube.com/watch?v=lr7pN01Wh-E",
+   "source_name": "wocomoCULTURE",
+   "credit": "wocomoCULTURE",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "BBC documentary excerpt: Libeskind shows how lines between Jewish Berliners' addresses shaped the building, which opened while still empty.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VedPyq_wlvo",
+   "youtube_id": "VedPyq_wlvo",
+   "source_page": "https://www.youtube.com/watch?v=VedPyq_wlvo",
+   "source_name": "jmberlinTube",
+   "credit": "jmberlinTube",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The museum's 20th anniversary interview with Libeskind on the 1989 competition, reunification obstacles and the address lines on the facade.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

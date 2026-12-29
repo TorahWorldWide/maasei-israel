@@ -658,6 +658,8 @@
     ]
    ],
    "media": [
+    "m11",
+    "m12",
     "m1"
    ]
   },
@@ -1629,6 +1631,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_50q1RVXKak",
+   "youtube_id": "_50q1RVXKak",
+   "source_page": "https://www.youtube.com/watch?v=_50q1RVXKak",
+   "source_name": "Archivio Luce Cinecittà",
+   "credit": "Archivio Luce Cinecittà",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "יומן חדשות איטלקי מארכיון לוצ׳ה על טקס לזכרו של דוד לובין, במלאת מאה שנה להולדתו, במעמד נשיא איטליה ובנותיו של לובין",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0jV33es83JU",
+   "youtube_id": "0jV33es83JU",
+   "source_page": "https://www.youtube.com/watch?v=0jV33es83JU",
+   "source_name": "Archivio Luce Cinecittà",
+   "credit": "Archivio Luce Cinecittà",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "יומן חדשות איטלקי מארכיון לוצ׳ה: ברומא חונכים שלט רחוב על שם דוד לובין, האיש שהגה את המכון החקלאי הבין־לאומי",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -163,6 +163,8 @@
     ]
    ],
    "media": [
+    "m22",
+    "m23",
     "m4",
     "m7",
     "m8",
@@ -400,7 +402,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s5",
@@ -515,6 +519,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3"
    ]
   },
@@ -609,6 +614,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m1"
    ]
   },
@@ -1728,6 +1734,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U2MmHqRh9Y8",
+   "youtube_id": "U2MmHqRh9Y8",
+   "source_page": "https://www.youtube.com/watch?v=U2MmHqRh9Y8",
+   "source_name": "British Pathé",
+   "credit": "British Pathé",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "1955 British Pathé newsreel: Chief Minister David Marshall lands in London and says he seeks full internal self-government for Singapore.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=znjx6P11gRM",
+   "youtube_id": "znjx6P11gRM",
+   "source_page": "https://www.youtube.com/watch?v=znjx6P11gRM",
+   "source_name": "British Movietone",
+   "credit": "British Movietone",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "May 1956 London press conference: Lee Kuan Yew rejects reopening talks, and Marshall addresses Singapore on the failed mission.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qhtiq9Qs5Bk",
+   "youtube_id": "qhtiq9Qs5Bk",
+   "source_page": "https://www.youtube.com/watch?v=qhtiq9Qs5Bk",
+   "source_name": "AsiaOne",
+   "credit": "AsiaOne",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "AsiaOne documentary on David Marshall's life, with family, experts and his own voice, including his vow to resign without self-government.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tiziEDqaMl0",
+   "youtube_id": "tiziEDqaMl0",
+   "source_page": "https://www.youtube.com/watch?v=tiziEDqaMl0",
+   "source_name": "Jonathan Marshall",
+   "credit": "Jonathan Marshall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Son Jonathan Marshall, at a biography launch, recalls his father's poor childhood and his deathbed regret over yielding to pressure.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=AaEEB4yUzxo",
+   "youtube_id": "AaEEB4yUzxo",
+   "source_page": "https://www.youtube.com/watch?v=AaEEB4yUzxo",
+   "source_name": "NLB Singapore",
+   "credit": "NLB Singapore",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Biography launch: the author thanks helpers, then a minister hails Marshall as a top lawyer and patriot who fought for independence.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

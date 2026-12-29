@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -426,7 +426,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s6",
@@ -525,6 +527,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m1",
     "m3",
     "m5",
@@ -1745,6 +1748,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fThNgNJCeCE",
+   "youtube_id": "fThNgNJCeCE",
+   "source_page": "https://www.youtube.com/watch?v=fThNgNJCeCE",
+   "source_name": "Bar-Ilan University - אוניברסיטת בר-אילן",
+   "credit": "Bar-Ilan University - אוניברסיטת בר-אילן",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Architect Amir Freundlich lectures on restoring Ticho House, with background on the doctor's trachoma work and his patients.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jRp4QgxxcU0",
+   "youtube_id": "jRp4QgxxcU0",
+   "source_page": "https://www.youtube.com/watch?v=jRp4QgxxcU0",
+   "source_name": "Richard Ticho",
+   "credit": "Richard Ticho",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Nephew Charles Ticho tours Ticho House, recalling his uncle's path to Jerusalem and the long daily lines of up to 250 patients.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

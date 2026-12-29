@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m30"
  ],
  "glance": [
   {
@@ -360,6 +360,7 @@
     ]
    ],
    "media": [
+    "m34",
     "m9",
     "m27"
    ]
@@ -548,6 +549,8 @@
     ]
    ],
    "media": [
+    "m30",
+    "m31",
     "m6",
     "m7",
     "m29"
@@ -600,6 +603,7 @@
     ]
    ],
    "media": [
+    "m33",
     "m1",
     "m12",
     "m23"
@@ -684,6 +688,7 @@
     ]
    ],
    "media": [
+    "m32",
     "m8",
     "m11",
     "m19"
@@ -1821,6 +1826,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m30",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iVysAQVPCAY",
+   "youtube_id": "iVysAQVPCAY",
+   "source_page": "https://www.youtube.com/watch?v=iVysAQVPCAY",
+   "source_name": "Museum of Portable Sound",
+   "credit": "Museum of Portable Sound",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מהסדרה קוסמוס שבו קרל סייגן מציג את תקליט הזהב של וויאג'ר, עם תמונות, ברכות ומוזיקה מכדור הארץ",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m31",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HKQQAv5svkk",
+   "youtube_id": "HKQQAv5svkk",
+   "source_page": "https://www.youtube.com/watch?v=HKQQAv5svkk",
+   "source_name": "TheScienceFoundation",
+   "credit": "TheScienceFoundation",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "שיחה משנת 1988 עם סטיבן הוקינג וארתור קלארק, שבה קרל סייגן מסביר מה עשויים חוצנים לחשוב על התקליט",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m32",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UnURElCzGc0",
+   "youtube_id": "UnURElCzGc0",
+   "source_page": "https://www.youtube.com/watch?v=UnURElCzGc0",
+   "source_name": "carlsagandotcom",
+   "credit": "carlsagandotcom",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מקוסמוס שבו קרל סייגן מסביר את הממד הרביעי בעזרת ארץ שטוחה ותפוח",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m33",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=G8cbIWMv0rI",
+   "youtube_id": "G8cbIWMv0rI",
+   "source_page": "https://www.youtube.com/watch?v=G8cbIWMv0rI",
+   "source_name": "carlsagandotcom",
+   "credit": "carlsagandotcom",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מקוסמוס שצולם במצרים, ובו קרל סייגן מספר איך ארטוסתנס חישב את היקף כדור הארץ בעזרת צללים",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m34",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GtXo4Y-FV9g",
+   "youtube_id": "GtXo4Y-FV9g",
+   "source_page": "https://www.youtube.com/watch?v=GtXo4Y-FV9g",
+   "source_name": "Carl Sagan Institute",
+   "credit": "Carl Sagan Institute",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של אנדרו היקס, חוקר מוזיקה, על המוזיקה והצלילים בתקליט הזהב של וויאג'ר ועל החזון של סייגן",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

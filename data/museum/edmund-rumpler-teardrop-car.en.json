@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -232,6 +232,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m2"
    ]
   },
@@ -376,6 +377,8 @@
     ]
    ],
    "media": [
+    "m20",
+    "m22",
     "m1"
    ]
   },
@@ -442,6 +445,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m7",
     "m8",
     "m10"
@@ -495,6 +499,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m14",
     "m15",
     "m16"
@@ -1603,6 +1608,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sivfO7eZ9VU",
+   "youtube_id": "sivfO7eZ9VU",
+   "source_page": "https://www.youtube.com/watch?v=sivfO7eZ9VU",
+   "source_name": "Julian Edgar",
+   "credit": "Julian Edgar",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Aerodynamics author Julian Edgar explains the teardrop car's low drag, comparing it with a Model T and showing its suspension.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9b88JD-SC9Y",
+   "youtube_id": "9b88JD-SC9Y",
+   "source_page": "https://www.youtube.com/watch?v=9b88JD-SC9Y",
+   "source_name": "Classic Machines",
+   "credit": "Classic Machines",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A long documentary on Rumpler's teardrop car: its design, failure, the Benz racer, the Metropolis fire and his arrest in 1933.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iDIW2otwRME",
+   "youtube_id": "iDIW2otwRME",
+   "source_page": "https://www.youtube.com/watch?v=iDIW2otwRME",
+   "source_name": "Забытые Машины | Легенды автопрома",
+   "credit": "Забытые Машины | Легенды автопрома",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Russian: how aircraft builder Edmund Rumpler turned to cars and created the teardrop car shown in Berlin in 1921.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "ru"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0EA6bj3rPB8",
+   "youtube_id": "0EA6bj3rPB8",
+   "source_page": "https://www.youtube.com/watch?v=0EA6bj3rPB8",
+   "source_name": "Vergessene Genialität",
+   "credit": "Vergessene Genialität",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: Rumpler's teardrop car from its Berlin debut through taxis and the Metropolis fire to his persecution by the Nazis.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CfK5YKn1Sv4",
+   "youtube_id": "CfK5YKn1Sv4",
+   "source_page": "https://www.youtube.com/watch?v=CfK5YKn1Sv4",
+   "source_name": "RETRO CAR",
+   "credit": "RETRO CAR",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A short overview of the teardrop car's central driver seat, mid engine and swing axles, and its influence on Benz's racing car.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

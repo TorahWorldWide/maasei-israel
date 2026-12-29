@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -364,7 +364,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s5",
@@ -432,6 +434,9 @@
     ]
    ],
    "media": [
+    "m13",
+    "m15",
+    "m16",
     "m2"
    ]
   },
@@ -527,6 +532,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m1"
    ]
   },
@@ -1742,6 +1748,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WmdaEcHb5gw",
+   "youtube_id": "WmdaEcHb5gw",
+   "source_page": "https://www.youtube.com/watch?v=WmdaEcHb5gw",
+   "source_name": "The Israel Museum, Jerusalem",
+   "credit": "The Israel Museum, Jerusalem",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של אדולפו רויטמן, אוצר היכל הספר, על גילוי המגילות ועל קנייתן בידי סוקניק ביום ההצבעה באומות המאוחדות",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=032AxTEQi_M",
+   "youtube_id": "032AxTEQi_M",
+   "source_page": "https://www.youtube.com/watch?v=032AxTEQi_M",
+   "source_name": "The Rabbit Hole",
+   "credit": "The Rabbit Hole",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על המגילות שמספר כיצד סוקניק ראה פיסת עור מבעד לגדר, נסע לבית לחם וכתב ביומנו על ידיו הרועדות",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6ql5b8-ND1c",
+   "youtube_id": "6ql5b8-ND1c",
+   "source_page": "https://www.youtube.com/watch?v=6ql5b8-ND1c",
+   "source_name": "Frecuencia Prohibida",
+   "credit": "Frecuencia Prohibida",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בספרדית על מגילת המלחמה, שפותח בנסיעתו של סוקניק לבית לחם ובקניית המגילות",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0ybsWXF2Ae0",
+   "youtube_id": "0ybsWXF2Ae0",
+   "source_page": "https://www.youtube.com/watch?v=0ybsWXF2Ae0",
+   "source_name": "Ked Ahpook",
+   "credit": "Ked Ahpook",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה על שבע המגילות הראשונות, ובה סיפור נסיעתו של סוקניק באוטובוס לבית לחם וקריאתו בהן בליל ההצבעה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=rHW36f6k5Lo",
+   "youtube_id": "rHW36f6k5Lo",
+   "source_page": "https://www.youtube.com/watch?v=rHW36f6k5Lo",
+   "source_name": "Crazy History",
+   "credit": "Crazy History",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על מסלול המגילות, מסוקניק שהציץ בקטע מבעד לתיל ועד קניית ארבע המגילות בידי ידין.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

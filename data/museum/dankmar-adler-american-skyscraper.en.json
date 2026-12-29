@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -334,6 +334,8 @@
     ]
    ],
    "media": [
+    "m23",
+    "m25",
     "m1",
     "m3",
     "m11",
@@ -489,6 +491,8 @@
     ]
    ],
    "media": [
+    "m21",
+    "m24",
     "m10"
    ]
   },
@@ -691,6 +695,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m18"
    ]
   },
@@ -1711,6 +1716,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ahQonzlCvmA",
+   "youtube_id": "ahQonzlCvmA",
+   "source_page": "https://www.youtube.com/watch?v=ahQonzlCvmA",
+   "source_name": "Culture Tube",
+   "credit": "Culture Tube",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A French documentary on Chicago's Auditorium Building, explaining the arched acoustic ceiling Dankmar Adler designed for its giant hall.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6UUTwEoM5wA",
+   "youtube_id": "6UUTwEoM5wA",
+   "source_page": "https://www.youtube.com/watch?v=6UUTwEoM5wA",
+   "source_name": "Architecture Codex",
+   "credit": "Architecture Codex",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Architect Michael Molinelli analyzes the Guaranty Building in Buffalo by Adler and Sullivan as a bridge between traditional and modern architecture.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OJE9xrB74V8",
+   "youtube_id": "OJE9xrB74V8",
+   "source_page": "https://www.youtube.com/watch?v=OJE9xrB74V8",
+   "source_name": "Thomas Leslie",
+   "credit": "Thomas Leslie",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Thomas Leslie lectures on early skyscrapers and recounts how Adler challenged Sullivan, stressing that materials shaped building form.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=pJ3NkraG-x0",
+   "youtube_id": "pJ3NkraG-x0",
+   "source_page": "https://www.youtube.com/watch?v=pJ3NkraG-x0",
+   "source_name": "Past Chicago",
+   "credit": "Past Chicago",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Past Chicago episode on the Adler and Sullivan partnership and the Auditorium's foundations, acoustics and stage machinery.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JFcf8dUw6zI",
+   "youtube_id": "JFcf8dUw6zI",
+   "source_page": "https://www.youtube.com/watch?v=JFcf8dUw6zI",
+   "source_name": "International Celebrations in Architecture",
+   "credit": "International Celebrations in Architecture",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Long birthday lecture by architect Dan Coma on Adler's partnership with Sullivan, their buildings and those lost to demolition.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

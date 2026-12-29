@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -130,6 +130,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m15",
     "m16"
    ]
@@ -334,6 +335,8 @@
     ]
    ],
    "media": [
+    "m20",
+    "m22",
     "m1",
     "m8",
     "m11",
@@ -464,6 +467,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m12",
     "m13",
     "m17"
@@ -511,6 +515,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m9"
    ]
   },
@@ -1724,6 +1729,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3osGykV27vM",
+   "youtube_id": "3osGykV27vM",
+   "source_page": "https://www.youtube.com/watch?v=3osGykV27vM",
+   "source_name": "GMBenjaminFinegold",
+   "credit": "GMBenjaminFinegold",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "רב האמן בן פיינגולד מרצה על לסקר: אלוף עולם 27 שנה, מתמטיקאי, ושחקן ברידג' וגו חזק",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5N7qrbj38wo",
+   "youtube_id": "5N7qrbj38wo",
+   "source_page": "https://www.youtube.com/watch?v=5N7qrbj38wo",
+   "source_name": "Pasja informatyki",
+   "credit": "Pasja informatyki",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בפולנית על לסקר: ביוגרפיה, קריאה ממאמר שכתב ב־1936 וניתוח משחקיו מול פילסברי וקפבלנקה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "pl"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jixUpY0LNWw",
+   "youtube_id": "jixUpY0LNWw",
+   "source_page": "https://www.youtube.com/watch?v=jixUpY0LNWw",
+   "source_name": "Saint Louis Chess Club",
+   "credit": "Saint Louis Chess Club",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "רבי אמנים יאסר סיראוואן, מוריס אשלי וג׳ן שהייד משוחחים על סגנונו הפסיכולוגי של לסקר ועל 27 שנות שלטונו כאלוף העולם.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3K7nJUA7Zm4",
+   "youtube_id": "3K7nJUA7Zm4",
+   "source_page": "https://www.youtube.com/watch?v=3K7nJUA7Zm4",
+   "source_name": "Haziq Gallery",
+   "credit": "Haziq Gallery",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באינדונזית על הידידות בין איינשטיין ללסקר ועל ויכוחיהם בשאלת תורת היחסות",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "id"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=f07SNDGNeTQ",
+   "youtube_id": "f07SNDGNeTQ",
+   "source_page": "https://www.youtube.com/watch?v=f07SNDGNeTQ",
+   "source_name": "kingscrusher",
+   "credit": "kingscrusher",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ניתוח הניצחון של לסקר על אלכין בטורניר ניו יורק 1924, שבו סיים ראשון עם 16 נקודות מתוך 20.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

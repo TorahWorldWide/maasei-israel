@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -626,6 +626,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m7",
     "m9",
     "m10",
@@ -1671,6 +1672,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=oSsDj9WyMYo",
+   "youtube_id": "oSsDj9WyMYo",
+   "source_page": "https://www.youtube.com/watch?v=oSsDj9WyMYo",
+   "source_name": "Sweat & Story",
+   "credit": "Sweat & Story",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון שמקשר בין שריפת ספינה ב־1904 לשרלוט אפשטיין, שלימדה נשים לשחות והובילה את גרטרוד אדרלה עד התעלה",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

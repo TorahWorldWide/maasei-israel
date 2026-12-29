@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -176,6 +176,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m4",
     "m11"
    ]
@@ -323,6 +324,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m14",
     "m2",
     "m7"
    ]
@@ -1751,6 +1754,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=x81B0d5t4RI",
+   "youtube_id": "x81B0d5t4RI",
+   "source_page": "https://www.youtube.com/watch?v=x81B0d5t4RI",
+   "source_name": "VIJAYAN G",
+   "credit": "VIJAYAN G",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Lecture by Kallenbach biographer Christian Bartolf, reading his letters on Tolstoy Farm, its windmill, fruit trees and sandal making.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qzLVlSHbnpg",
+   "youtube_id": "qzLVlSHbnpg",
+   "source_page": "https://www.youtube.com/watch?v=qzLVlSHbnpg",
+   "source_name": "El Universo",
+   "credit": "El Universo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish news report on an exhibition of Gandhi and Kallenbach's letters at India's National Archives, with an archive staff member.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "es"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Qm7MPpCaEyY",
+   "youtube_id": "Qm7MPpCaEyY",
+   "source_page": "https://www.youtube.com/watch?v=Qm7MPpCaEyY",
+   "source_name": "Global VIP Club",
+   "credit": "Global VIP Club",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A narrated life of Gandhi with a short passage on the 1,100 acre farm Kallenbach bought in 1910, where prisoners' families lived together.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

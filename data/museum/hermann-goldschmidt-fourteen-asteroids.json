@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -360,6 +360,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1",
     "m4",
     "m5",
@@ -422,6 +423,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m3"
    ]
   },
@@ -1437,6 +1439,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=53h4UcoVZ6g",
+   "youtube_id": "53h4UcoVZ6g",
+   "source_page": "https://www.youtube.com/watch?v=53h4UcoVZ6g",
+   "source_name": "Kalenderblatt",
+   "credit": "Kalenderblatt",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: קטע של דויטשלנדפונק על לוטטיה, האסטרואיד הראשון שגולדשמידט גילה מחלון הגג, ועל צילומי רוזטה.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=B1Uy_hT3-gk",
+   "youtube_id": "B1Uy_hT3-gk",
+   "source_page": "https://www.youtube.com/watch?v=B1Uy_hT3-gk",
+   "source_name": "CurioOrbit",
+   "credit": "CurioOrbit",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מדע שמדמיין חיים על האסטרואיד פומונה ומספר בקצרה איך הצייר גולדשמידט גילה אותו בפריז בשנת 1854.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

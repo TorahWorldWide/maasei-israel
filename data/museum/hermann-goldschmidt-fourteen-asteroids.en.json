@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -360,6 +360,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1",
     "m4",
     "m5",
@@ -422,6 +423,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m3"
    ]
   },
@@ -1437,6 +1439,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=53h4UcoVZ6g",
+   "youtube_id": "53h4UcoVZ6g",
+   "source_page": "https://www.youtube.com/watch?v=53h4UcoVZ6g",
+   "source_name": "Kalenderblatt",
+   "credit": "Kalenderblatt",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: Deutschlandfunk piece on Lutetia, Goldschmidt's first asteroid, found from his roof window, and Rosetta's later photos of it.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=B1Uy_hT3-gk",
+   "youtube_id": "B1Uy_hT3-gk",
+   "source_page": "https://www.youtube.com/watch?v=B1Uy_hT3-gk",
+   "source_name": "CurioOrbit",
+   "credit": "CurioOrbit",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Science video imagining life on asteroid Pomona, briefly telling how painter Hermann Goldschmidt found it from Paris in 1854.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

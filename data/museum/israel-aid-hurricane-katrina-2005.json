@@ -170,8 +170,9 @@
     "m1",
     "m2",
     "m3",
-    "m8",
-    "m9"
+    "m5",
+    "m6",
+    "m7"
    ]
   },
   {
@@ -359,9 +360,7 @@
      }
     ]
    ],
-   "media": [
-    "m10"
-   ]
+   "media": []
   },
   {
    "id": "s5",
@@ -434,7 +433,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -488,12 +489,7 @@
      }
     ]
    ],
-   "media": [
-    "m4",
-    "m5",
-    "m6",
-    "m7"
-   ]
+   "media": []
   },
   {
    "id": "s7",
@@ -541,7 +537,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s8",
@@ -1700,115 +1698,77 @@
   {
    "id": "m2",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/St%20Bernard%20Crack%20House.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:St_Bernard_Crack_House.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KatrinaNewOrleansFlooded%20edit2.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:KatrinaNewOrleansFlooded_edit2.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Mark Gstohl",
-   "licence": "CC BY 2.0",
+   "credit": "AP Photo/U.S. Coast Guard, Petty Officer 2nd Class Kyle Niemi",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s1"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2008-01-22",
-   "width": 2281,
-   "height": 1624,
-   "caption": "בית בסנט ברנרד, לואיזיאנה, שהשיטפון של קתרינה עקר מיסודותיו"
+   "date": "2005-08-29",
+   "width": 1153,
+   "height": 1514,
+   "caption": "ניו אורלינס מוצפת אחרי קתרינה, והכביש המהיר יורד אל המים, 29.8.2005"
   },
   {
    "id": "m3",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Creedmoor%20Bathroom%20-%20St%20Bernard%20Parish%20Louisiana%20after%20Hurricane%20Katrina%20Levee%20Failure%20Flood.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Creedmoor_Bathroom_-_St_Bernard_Parish_Louisiana_after_Hurricane_Katrina_Levee_Failure_Flood.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Navy-FloodedNewOrleans.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Navy-FloodedNewOrleans.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Mark Gstohl",
-   "licence": "CC BY 2.0",
+   "credit": "Jeremy L. Grisham",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s1"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2005-12-22",
-   "width": 2592,
-   "height": 1944,
-   "caption": "חדר אמבטיה הרוס בסנט ברנרד, לואיזיאנה, אחרי השיטפון, דצמבר 2005"
+   "date": "2005",
+   "width": 2878,
+   "height": 1850,
+   "caption": "מי השיטפון סביב הסופרדום במרכז ניו אורלינס, 31.8.2005"
   },
   {
    "id": "m4",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20050908-N-8154G-051%20U.S.%20Navy%20Sailors%20assigned%20to%20the%20amphibious%20assault%20ship%20USS%20Bataan%20%28LHD%205%29%2C%20Dutch%20Sailors%20from%20frigate%20Van%20Amstel%20%28F%20831%29%20and%20U.S.%20Marines%20load%20cases%20of%20bottled%20water%20and%20Meals%20Ready-to-Eat%20%28MRE%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:US_Navy_050908-N-8154G-051_U.S._Navy_Sailors_assigned_to_the_amphibious_assault_ship_USS_Bataan_(LHD_5),_Dutch_Sailors_from_frigate_Van_Amstel_(F_831)_and_U.S._Marines_load_cases_of_bottled_water_and_Meals_Ready-to-Eat_(MRE).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/President%20George%20W.%20Bush%20and%20Prime%20Minster%20Ariel%20Sharon%20of%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_and_Prime_Minster_Ariel_Sharon_of_Israel.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "U.S. Navy photo by Photographer’s Mate Airman Jeremy L. Grisham",
+   "credit": "White House photo by Eric Draper",
    "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s6"
+    "s7"
    ],
-   "date": "2005",
-   "width": 3008,
-   "height": 2000,
-   "caption": "מלחים אמריקאים והולנדים מעמיסים מים ומזון לנפגעים, מיסיסיפי, 8.9.2005"
+   "date": "2005-09-14",
+   "width": 515,
+   "height": 337,
+   "caption": "הנשיא בוש וראש הממשלה שרון נפגשים באו\"ם בניו יורק, 14.9.2005"
   },
   {
    "id": "m5",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20050904-N-4374S-004%20Crew%20members%20of%20a%20German%20Air%20Force%20A-310%20aircraft%20offload%20Meals%20Ready-to-Eat%20%28MRE%29%20on%20board%20Naval%20Air%20Station%20Pensacola%2C%20Fla.%2C%20in%20support%20of%20Hurricane%20Katrina%20relief%20efforts.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:US_Navy_050904-N-4374S-004_Crew_members_of_a_German_Air_Force_A-310_aircraft_offload_Meals_Ready-to-Eat_(MRE)_on_board_Naval_Air_Station_Pensacola,_Fla.,_in_support_of_Hurricane_Katrina_relief_efforts.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Katrina%202005%20track.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Katrina_2005_track.png",
    "source_name": "Wikimedia Commons",
-   "credit": "U.S. Navy photo by Photographer's Mate 2nd Class Michael Sandberg",
+   "credit": "Supportstorm",
    "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s6"
+    "s1"
    ],
-   "date": "2005",
-   "width": 2100,
-   "height": 1500,
-   "caption": "אנשי צוות גרמנים פורקים מנות מזון לנפגעי קתרינה, פלורידה, 4.9.2005"
+   "date": "2005-08-23",
+   "width": 2700,
+   "height": 1669,
+   "caption": "המסלול של הוריקן קתרינה, אוגוסט 2005"
   },
   {
    "id": "m6",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian%20relief%20transport.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Canadian_relief_transport.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "U.S. Navy photo by Photographer's Mate 3rd Class Jay C. Pugh; uploaded by User Gin and Tonic on en.wikipedia",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s6"
-   ],
-   "date": "2005-09-11",
-   "width": 2100,
-   "height": 1082,
-   "caption": "פריקת ציוד סיוע ממטוס קנדי בפנסקולה, פלורידה, אחרי קתרינה, 11.9.2005"
-  },
-  {
-   "id": "m7",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/US%20Navy%20050912-N-8253M-003%20A%20Russian%20AN-124%20Condor%20aircraft%20lands%20at%20Naval%20Air%20Station%20Joint%20Reserve%20Base%2C%20New%20Orleans%20from%20the%20Netherlands%20to%20deliver%20a%20diesel%20powered%20water%20pump%20in%20support%20of%20Hurricane%20Katrina%20relief%20efforts.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:US_Navy_050912-N-8253M-003_A_Russian_AN-124_Condor_aircraft_lands_at_Naval_Air_Station_Joint_Reserve_Base,_New_Orleans_from_the_Netherlands_to_deliver_a_diesel_powered_water_pump_in_support_of_Hurricane_Katrina_relief_efforts.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "U.S. Navy photo by Photographer's Mate 2nd Class Dawn C. Morrison",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "role": "related",
-   "illustrates": [
-    "s6"
-   ],
-   "date": "2005",
-   "width": 2302,
-   "height": 1500,
-   "caption": "מטוס רוסי מביא משאבת מים מהולנד לניו אורלינס, 12.9.2005"
-  },
-  {
-   "id": "m8",
    "kind": "image",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20Road%20Chalmette%20Louisiana%20after%20Hurricane%20Katrina%20Dec%202005%20Leons%20Chalmette%20Army%20Surplus.jpg?width=1280",
    "source_page": "https://commons.wikimedia.org/wiki/File:Paris_Road_Chalmette_Louisiana_after_Hurricane_Katrina_Dec_2005_Leons_Chalmette_Army_Surplus.jpg",
@@ -1827,42 +1787,40 @@
    "caption": "חנות בצ'למט, לואיזיאנה, אחרי הוריקן קתרינה, דצמבר 2005"
   },
   {
-   "id": "m9",
+   "id": "m7",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris%20Road%20Chalmette%20Louisiana%20after%20Hurricane%20Katrina%20Dec%202005%20Daves%20Deli%20Diner.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Paris_Road_Chalmette_Louisiana_after_Hurricane_Katrina_Dec_2005_Daves_Deli_Diner.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chandeleur%20L5%20Oct2004Sep2005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Chandeleur_L5_Oct2004Sep2005.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "Floodwall Project",
-   "licence": "CC BY 2.0",
+   "credit": "Jesse Allen, NASA Earth Observatory, using data provided courtesy of Laura Rocchio, NASA Landsat Project Science Office.",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
     "s1"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2005-12-21",
-   "width": 1600,
-   "height": 1200,
-   "caption": "מסעדה בצ'למט, לואיזיאנה, אחרי הוריקן קתרינה, דצמבר 2005"
+   "date": "2004",
+   "width": 540,
+   "height": 356,
+   "caption": "איי שנדלר מול חוף לואיזיאנה לפני קתרינה ואחריה, 2004 ו־2005"
   },
   {
-   "id": "m10",
+   "id": "m8",
    "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Al%20Cargo%20Boeing%20747-412F%20-%204X-ELF%20-%20ZRH%20%2824990400071%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:El_Al_Cargo_Boeing_747-412F_-_4X-ELF_-_ZRH_(24990400071).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20U.S.%20Air%20Force%20C-130%20Hercules%20aircraft%20departs%20Little%20Rock%20Air%20Force%20Base%2C%20Ark.%2C%20April%209%2C%202014%20140409-F-IY632-042.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_C-130_Hercules_aircraft_departs_Little_Rock_Air_Force_Base,_Ark.,_April_9,_2014_140409-F-IY632-042.jpg",
    "source_name": "Wikimedia Commons",
-   "credit": "dxme from Schweiz",
-   "licence": "CC BY-SA 2.0",
+   "credit": "A1C Cliffton Dolezal",
+   "licence": "Public domain",
    "hosting": "hotlink",
    "role": "related",
    "illustrates": [
-    "s4"
+    "s5"
    ],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2016-02-16",
-   "width": 4500,
-   "height": 3000,
-   "caption": "מטוס מטען של אל על בגישה לנחיתה בציריך, 2016"
+   "date": "2014",
+   "width": 3898,
+   "height": 2594,
+   "caption": "בסיס ליטל רוק בארקנסו, שקלט את הסיוע הבינלאומי ב־2005, בצילום מ־2014"
   }
  ],
  "check": {

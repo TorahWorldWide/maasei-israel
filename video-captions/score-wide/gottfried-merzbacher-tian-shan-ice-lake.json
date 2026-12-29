@@ -1,0 +1,139 @@
+{
+ "slug": "gottfried-merzbacher-tian-shan-ice-lake",
+ "list": "wide-A",
+ "places": 3,
+ "calls": [
+  {
+   "seconds": 35.1,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 11164,
+   "tokens_out": 3040
+  },
+  {
+   "seconds": 12.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 1230,
+   "tokens_out": 390
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "J0OEaDGZlA8",
+   "same_as": null,
+   "tokens_full": 5353,
+   "title": "Enigma of the Great Steppe №4 (22.04.2017) - Kazakh TV",
+   "channel": "Jibek Joly TV",
+   "official_channel": null,
+   "view_count": 56,
+   "like_count": 1,
+   "seconds": 1525,
+   "date": "20170422",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "A Kazakh view that sets Merzbacher's attempts against Semenov's earlier error about where Khan Tengri stands, and against the border question the mountain later raised.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:06:18",
+     "fact": "Semenov's scheme put Khan Tengri about 20 kilometres north of its real location, and later researchers used it"
+    }
+   ],
+   "family": true,
+   "he": "תוכנית של ערוץ קזחי על חאן טנגרי, טעותו של סמיונוב והניסיונות של גוטפריד מרצבכר להגיע אל הפסגה",
+   "en": "Kazakh TV programme on Khan Tengri, Semenov's mapping error and Gottfried Merzbacher's attempts to reach the peak, with experts speaking.",
+   "part": "s4",
+   "fixed": 7,
+   "free": 3,
+   "free_why": "Sets Merzbacher's expeditions against Semenov's Khan Tengri error; rich historical context"
+  },
+  {
+   "n": 2,
+   "id": "xI6FlVv-qWA",
+   "same_as": null,
+   "tokens_full": 2603,
+   "title": "The Lake That Vanishes Every Summer | Inylchek Glacier, Kyrgyzstan",
+   "channel": "SayakatKG",
+   "official_channel": null,
+   "view_count": 8,
+   "like_count": null,
+   "seconds": 604,
+   "date": "20261224",
+   "caption_language": "en",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Explains how the lake drains under the ice dam, follows the flood down to the Tarim in China, and describes today's warning stations at the lake.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:04:03",
+     "fact": "Merzbacher found that Khan Tengri stands on a side ridge between the two glacier branches, not on the main watershed"
+    },
+    {
+     "t": "00:06:16",
+     "fact": "Since the late 2000s German and Kyrgyz researchers have run automatic stations at the lake that send flood warnings by satellite"
+    }
+   ],
+   "family": true,
+   "he": "סרט מונפש על קרחון אינילצ׳ק: מרצבכר מצא אגם שנקרא על שמו ומתרוקן מדי קיץ בתוך ימים דרך מנהרה בקרח",
+   "en": "Animated film on the Inylchek glacier: Merzbacher's expedition found the lake named for him, which drains each summer under the ice.",
+   "part": "s9",
+   "fixed": 5,
+   "free": 2,
+   "free_why": "Explains the lake's drainage, downstream floods and present-day monitoring"
+  },
+  {
+   "n": 3,
+   "id": "m4-uTzjhkSE",
+   "same_as": null,
+   "tokens_full": 287,
+   "title": "The Lake That Vanishes Every Summer",
+   "channel": "Nomad Atlas",
+   "official_channel": null,
+   "view_count": 6,
+   "like_count": null,
+   "seconds": 84,
+   "date": "20261114",
+   "caption_language": "en-US",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:30",
+     "fact": "The lake drains by forcing open tunnels beneath the glacier, and the ice closes them again over the winter"
+    }
+   ],
+   "family": true,
+   "he": "סרטון קצר על גוטפריד מרצבכר, שחיפש את חאן טנגרי בשנת 1903 ומצא אגם שנעלם בכל קיץ",
+   "en": "Short clip: seeking Khan Tengri in 1903, Gottfried Merzbacher found a lake that fills behind an ice dam and drains each summer.",
+   "part": "s9",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "J0OEaDGZlA8",
+  "xI6FlVv-qWA",
+  "m4-uTzjhkSE"
+ ]
+}

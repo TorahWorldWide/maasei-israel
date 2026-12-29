@@ -539,13 +539,19 @@ def from_commons(slug, spec, facts):
             failed(slug, what, e)
             return None
 
-    order = [("wikidata picture", ["File:" + facts["p18"]])] if facts["p18"] else []
+    order = [("named file", spec.get("files", [])[:30])] if spec.get("files") else []
+    order += [("wikidata picture", ["File:" + facts["p18"]])] if facts["p18"] else []
     order += facts["images"]
     order += [("wikidata picture for: " + q, ["File:" + pic]) for q, _, pic in facts["by_words"] if pic]
     order = [(w, [file_title(t) for t in ts if not SKIP_WORDS.search(t)]) for w, ts in order]
     details = safely("file details", file_details, [t for _, ts in order for t in ts][:300]) or {}
-    for where, ts in order:
-        add(14 if where.startswith("en.") else 4, where, [details[t] for t in ts if t in details])
+    named = [x for x in order if x[0] == "named file"]
+    for where, ts in named:
+        add(30, where, [details[t] for t in ts if t in details])
+    for c in spec.get("top", [])[:10]:      # exact category names, chosen by a reader; a name that doesn't exist gives nothing
+        add(6, "commons category: " + c, safely("category " + c, category_files, c, 30))
+    for where, ts in order[len(named):]:
+        add((4 if spec.get("top") else 14) if where.startswith("en.") else 4, where, [details[t] for t in ts if t in details])
     for c in facts["cats"][:3]:
         add(14, "commons category: " + c, safely("category " + c, category_files, c, 40))
         for sc in (safely("subcategories of " + c, subcategories, c) or [])[:5]:
@@ -570,9 +576,10 @@ def from_commons(slug, spec, facts):
             failed(slug, "search '" + q + "'", e)
             waiting.pop(0)
 
-    picked = [r for cap, rs in groups for r in rs[:cap]][:MAX_COMMONS]
+    most = MAX_COMMONS + 13 * bool(spec.get("top"))
+    picked = [r for cap, rs in groups for r in rs[:cap]][:most]
     left = [r for cap, rs in groups for r in rs[cap:]]
-    return picked + left[:MAX_COMMONS - len(picked)]
+    return picked + left[:MAX_COMMONS - len(picked)] if len(picked) < MAX_COMMONS else picked
 
 
 # ---------------------------------------------------------------- the other free sources

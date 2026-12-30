@@ -1,0 +1,59 @@
+{
+ "slug": "moshe-phillip-md-logic-artificial-pancreas",
+ "list": "wide-B",
+ "places": 1,
+ "calls": [
+  {
+   "seconds": 14.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 4725,
+   "tokens_out": 901
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "ENrrICib_rk",
+   "same_as": null,
+   "tokens_full": 497,
+   "title": "The GlucoSitter",
+   "channel": "DreaMed Diabetes",
+   "official_channel": null,
+   "view_count": 1053,
+   "like_count": 7,
+   "seconds": 160,
+   "date": "20140706",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": false,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Names the joint effort with Germany and Slovenia the DREAM Consortium, and reports later home-use results beyond the camp.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:00",
+     "fact": "The partnership of the Israeli, German and Slovenian teams was called the DREAM Consortium."
+    },
+    {
+     "t": "00:01:45",
+     "fact": "By mid-2014 the system had been used for 858 nights in patients' homes."
+    }
+   ],
+   "family": true,
+   "he": "פרופ׳ משה פיליפ מסביר איך המערכת מחקה את חשיבת הרופא ומזכיר את המחקר במחנה ואת הלילות בבתי המטופלים",
+   "en": "Prof. Moshe Phillip explains how MD-Logic mimics a doctor's reasoning and mentions the camp study and nights of use at patients' homes.",
+   "part": "s2",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "ENrrICib_rk"
+ ]
+}

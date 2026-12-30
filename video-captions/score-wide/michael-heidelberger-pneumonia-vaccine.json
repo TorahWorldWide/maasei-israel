@@ -1,0 +1,59 @@
+{
+ "slug": "michael-heidelberger-pneumonia-vaccine",
+ "list": "wide-B",
+ "places": 1,
+ "calls": [
+  {
+   "seconds": 16.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 8599,
+   "tokens_out": 1214
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "2pmrAI2ddZc",
+   "same_as": null,
+   "tokens_full": 3341,
+   "title": "Michael Heidelberger | Wikipedia audio article",
+   "channel": "wikipedia tts",
+   "official_channel": null,
+   "view_count": 64,
+   "like_count": 1,
+   "seconds": 829,
+   "date": "20181122",
+   "caption_language": "en-nP7-2PuUl7o",
+   "about": true,
+   "tells": false,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:10:52",
+     "fact": "He used the precipitin reaction to isolate pure antibodies and was the first to measure them in absolute units of weight, working with Kendall and Kabat."
+    },
+    {
+     "t": "00:11:21",
+     "fact": "The same findings also let him develop a much more potent antiserum against meningitis in infants."
+    }
+   ],
+   "family": true,
+   "he": "הקראה ממוחשבת של ערך ויקיפדיה על מיכאל היידלברגר: חייו, גילוי הסוכר במעטפת החיידק והחיסון שנוסה ב1944",
+   "en": "Computer-voiced reading of Heidelberger's Wikipedia article: his life, the capsule sugar discovery, and a brief mention of the vaccine tested in 1944.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "2pmrAI2ddZc"
+ ]
+}

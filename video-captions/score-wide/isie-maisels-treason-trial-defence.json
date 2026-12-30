@@ -1,0 +1,86 @@
+{
+ "slug": "isie-maisels-treason-trial-defence",
+ "list": "wide-P",
+ "places": 2,
+ "calls": [
+  {
+   "seconds": 17.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 9802,
+   "tokens_out": 1196
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "vTW9J60tms4",
+   "same_as": null,
+   "tokens_full": 335,
+   "title": "\"Two Girls\" (Scene 1), A solo show by Gabrielle Maisels, in FringeNYC Aug 19-25, 2010",
+   "channel": "Gabrielle Maisels",
+   "official_channel": null,
+   "view_count": 411,
+   "like_count": null,
+   "seconds": 190,
+   "date": "20100811",
+   "caption_language": "en-orig",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 2,
+   "id": "s5SarnP8CaY",
+   "same_as": null,
+   "tokens_full": 3872,
+   "title": "Nelson Mandela on Trial for Treason in Apartheid South Africa",
+   "channel": "Famous Trials Global",
+   "official_channel": null,
+   "view_count": 372,
+   "like_count": 1,
+   "seconds": 949,
+   "date": "20261219",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "Follows the whole trial from the dawn arrests to the verdict. It also quotes Rumpff's judgment on the ANC and violence.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:08:24",
+     "fact": "Maisels argued that the indictment relied on so many documents that they could not be read in under two years, and that the prosecution did not know its own case."
+    },
+    {
+     "t": "00:06:28",
+     "fact": "At the Drill Hall the defence objected to a six foot wire fence between the accused and the public, and after an adjournment it was lowered."
+    }
+   ],
+   "family": true,
+   "he": "סקירה מתועדת של משפט הבגידה, ובה מייזלס מוביל את ההגנה ותוקף את כתב האישום כמעורפל ודכאני",
+   "en": "Documentary overview of the Treason Trial, showing Maisels leading the defence and attacking the indictment as vague and oppressive.",
+   "part": "s5",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "s5SarnP8CaY"
+ ]
+}

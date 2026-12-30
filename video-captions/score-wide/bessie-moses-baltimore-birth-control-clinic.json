@@ -1,0 +1,55 @@
+{
+ "slug": "bessie-moses-baltimore-birth-control-clinic",
+ "list": "wide-P",
+ "places": 1,
+ "calls": [
+  {
+   "seconds": 17.2,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 10538,
+   "tokens_out": 1487
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "N7V-RlTmSCc",
+   "same_as": null,
+   "tokens_full": 12667,
+   "title": "Lipitz Lecture: Planned Parenthood in Maryland - A Vital Community Resource",
+   "channel": "UMBCtube",
+   "official_channel": null,
+   "view_count": 253,
+   "like_count": 1,
+   "seconds": 3931,
+   "date": "20180510",
+   "caption_language": "en",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "Names Louise Young, Maryland's first African American woman doctor, who ran the Northwest center above her father's pharmacy. Also walks through a typical patient visit step by step.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:09:19",
+     "fact": "Before the opening, Moses visited Margaret Sanger's New York clinic and trained in fitting the diaphragm with spermicidal jelly."
+    }
+   ],
+   "family": true,
+   "he": "הרצאה של פרופ׳ קרול מקאן על תולדות תכנון המשפחה במרילנד, כולל המרפאה של בסי מוזס והסניף לנשים שחורות",
+   "en": "Lecture by Carole McCann on Maryland Planned Parenthood history, describing Bessie Moses's first clinic and its branch for Black women.",
+   "part": "s1",
+   "fixed": 7,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "N7V-RlTmSCc"
+ ]
+}

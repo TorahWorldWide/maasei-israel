@@ -1,0 +1,59 @@
+{
+ "slug": "helene-cazes-benatar-casablanca-refugees",
+ "list": "wide-P",
+ "places": 1,
+ "calls": [
+  {
+   "seconds": 16.3,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 9805,
+   "tokens_out": 1193
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "GEZo9CGikJo",
+   "same_as": null,
+   "tokens_full": 4457,
+   "title": "Minisode to Casablanca",
+   "channel": "The National WWII Museum",
+   "official_channel": null,
+   "view_count": 82,
+   "like_count": null,
+   "seconds": 1051,
+   "date": "20240625",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 2,
+   "note": "Sets Benatar's work against the real background of the film Casablanca: ships stranded offshore, Vichy bureaucracy and internment camps.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:07:05",
+     "fact": "In September 1940 her committee was helping more than 800 refugees at one time."
+    },
+    {
+     "t": "00:04:53",
+     "fact": "More than 200 ships, most carrying refugees, arrived off Casablanca during the summer of 1940."
+    }
+   ],
+   "family": true,
+   "he": "פודקאסט של מוזיאון מלחמת העולם השנייה: ההיסטוריון סת׳ פרן מספר על הוועד שהקימה בנטאר לעזרת פליטים בקזבלנקה",
+   "en": "WWII Museum podcast on the film Casablanca; historian Seth Paran briefly tells how Benatar set up a committee housing refugees.",
+   "part": "s3",
+   "fixed": 7,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "GEZo9CGikJo"
+ ]
+}

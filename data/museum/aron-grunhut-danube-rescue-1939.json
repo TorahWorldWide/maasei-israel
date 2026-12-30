@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -699,6 +699,8 @@
     ]
    ],
    "media": [
+    "m8",
+    "m9",
     "m1",
     "m3",
     "m4",
@@ -1691,6 +1693,56 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jAM3hmN-Fwo",
+   "youtube_id": "jAM3hmN-Fwo",
+   "source_page": "https://www.youtube.com/watch?v=jAM3hmN-Fwo",
+   "source_name": "Dovid Baron (בר־און)",
+   "credit": "Dovid Baron (בר־און)",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מהתערוכה לזכרו של אהרון גרינהוט בברטיסלבה, 2016",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iqM0yRpLAI8",
+   "youtube_id": "iqM0yRpLAI8",
+   "source_page": "https://www.youtube.com/watch?v=iqM0yRpLAI8",
+   "source_name": "Marián Tkáč",
+   "credit": "Marián Tkáč",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בסלובקית על אהרון גרינהוט, שנולד בברטיסלבה ומת בתל אביב, ועל ספרו על אסון יהודי סלובקיה",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "sk"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gpBj2IxOD1c",
+   "youtube_id": "gpBj2IxOD1c",
+   "source_page": "https://www.youtube.com/watch?v=gpBj2IxOD1c",
+   "source_name": "LJproduction s.r.o.",
+   "credit": "LJproduction s.r.o.",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "צילום קצר מתערוכה על אהרון גרינהוט",
+   "illustrates": [],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -60,7 +60,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m9"
   ],
   "glance": [
     {
@@ -312,7 +312,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s4",
@@ -434,7 +436,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9",
+        "m13"
+      ]
     },
     {
       "id": "s6",
@@ -581,6 +586,8 @@
         ]
       ],
       "media": [
+        "m11",
+        "m12",
         "m1"
       ]
     },
@@ -1617,6 +1624,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=hB9xDcumnHY",
+      "youtube_id": "hB9xDcumnHY",
+      "source_page": "https://www.youtube.com/watch?v=hB9xDcumnHY",
+      "source_name": "Online Causal Inference Seminar",
+      "credit": "Online Causal Inference Seminar",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Interview with Judea Pearl on his teachers, grandfather and kibbutz years, and his path from heuristics to Bayesian networks and causality.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=78EmmdfOcI8",
+      "youtube_id": "78EmmdfOcI8",
+      "source_page": "https://www.youtube.com/watch?v=78EmmdfOcI8",
+      "source_name": "UCLA",
+      "credit": "UCLA",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Judea Pearl speaks at a UCLA tribute, thanking his high school and Technion teachers and recalling how he came to UCLA in 1969.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=mfh4fp_8oPg",
+      "youtube_id": "mfh4fp_8oPg",
+      "source_page": "https://www.youtube.com/watch?v=mfh4fp_8oPg",
+      "source_name": "Institute for Pure & Applied Mathematics (IPAM)",
+      "credit": "Institute for Pure & Applied Mathematics (IPAM)",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Lecture by Judea Pearl to physicists on his causal lens, causal equations and the difference between seeing and doing.",
+      "illustrates": [
+        "s7"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m12",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=dXp_w5mV1U8",
+      "youtube_id": "dXp_w5mV1U8",
+      "source_page": "https://www.youtube.com/watch?v=dXp_w5mV1U8",
+      "source_name": "UCLA Automated Reasoning Group",
+      "credit": "UCLA Automated Reasoning Group",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "UCLA lecture by Adnan Darwiche, using Judea Pearl's slides, on the causal ladder of association, intervention and counterfactuals.",
+      "illustrates": [
+        "s7"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m13",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=RPHFEbIeBGo",
+      "youtube_id": "RPHFEbIeBGo",
+      "source_page": "https://www.youtube.com/watch?v=RPHFEbIeBGo",
+      "source_name": "Turing Awardee Clips",
+      "credit": "Turing Awardee Clips",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Judea Pearl explains in an interview how conditional independence led him to Bayesian networks and belief propagation.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

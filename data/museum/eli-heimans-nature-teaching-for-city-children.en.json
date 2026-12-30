@@ -595,6 +595,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m4",
     "m5",
     "m6",
@@ -722,6 +723,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3",
     "m10",
     "m11",
@@ -1636,6 +1638,58 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WjJgItZcXnY",
+   "youtube_id": "WjJgItZcXnY",
+   "source_page": "https://www.youtube.com/watch?v=WjJgItZcXnY",
+   "source_name": "Hiking Dutchman",
+   "credit": "Hiking Dutchman",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A walk in the south of the Netherlands to the Heimans quarry, named after him.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "nl"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jB-Kit3b2JM",
+   "youtube_id": "jB-Kit3b2JM",
+   "source_page": "https://www.youtube.com/watch?v=jB-Kit3b2JM",
+   "source_name": "LibriVox Audiobooks",
+   "credit": "LibriVox Audiobooks",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Dutch reading of Willem Roda, a book by Heimans.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "nl"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yMtQle4AOPc",
+   "youtube_id": "yMtQle4AOPc",
+   "source_page": "https://www.youtube.com/watch?v=yMtQle4AOPc",
+   "source_name": "Vroege Vogels",
+   "credit": "Vroege Vogels",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Dutch radio segment on Jac. P. Thijsse, the partner of Heimans, who wanted to bring children close to nature.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "nl"
+  },
   {
    "id": "m1",
    "kind": "image",

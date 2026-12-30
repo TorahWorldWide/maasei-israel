@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -181,6 +181,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m1",
     "m2",
     "m3",
@@ -1574,6 +1575,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wgZ00COwDEk",
+   "youtube_id": "wgZ00COwDEk",
+   "source_page": "https://www.youtube.com/watch?v=wgZ00COwDEk",
+   "source_name": "infolivetvenglish",
+   "credit": "infolivetvenglish",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "October 2011 report on the aid Israel offered Turkey after the Van earthquake.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

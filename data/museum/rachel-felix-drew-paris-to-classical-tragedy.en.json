@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -151,6 +151,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m20"
    ]
   },
@@ -222,6 +223,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m4"
    ]
   },
@@ -727,6 +729,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m9",
     "m17",
     "m18"
@@ -1604,6 +1607,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-kFMohq_wZw",
+   "youtube_id": "-kFMohq_wZw",
+   "source_page": "https://www.youtube.com/watch?v=-kFMohq_wZw",
+   "source_name": "Radio J",
+   "credit": "Radio J",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French episode from a series on the history of the Jews of France: Rachel Félix from a poor childhood to fame.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ybs2bXAAZsM",
+   "youtube_id": "ybs2bXAAZsM",
+   "source_page": "https://www.youtube.com/watch?v=ybs2bXAAZsM",
+   "source_name": "Radio J",
+   "credit": "Radio J",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Journalist Christophe Barbier talks in French about Rachel, ahead of the 200th anniversary of her birth.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=s3Ah3doMe9c",
+   "youtube_id": "s3Ah3doMe9c",
+   "source_page": "https://www.youtube.com/watch?v=s3Ah3doMe9c",
+   "source_name": "Longfellow House-Washington's Headquarters NHS",
+   "credit": "Longfellow House-Washington's Headquarters NHS",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video by a US national historic site on the bust of Rachel in the home of the poet Longfellow.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

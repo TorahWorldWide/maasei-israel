@@ -311,7 +311,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -1132,6 +1134,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bZm0ph_JrJI",
+   "youtube_id": "bZm0ph_JrJI",
+   "source_page": "https://www.youtube.com/watch?v=bZm0ph_JrJI",
+   "source_name": "Synagogue Versailles",
+   "credit": "Synagogue Versailles",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Remembrance ceremony for victims of the deportations in the Versailles synagogue, which Furtado-Heine funded, April 2019.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

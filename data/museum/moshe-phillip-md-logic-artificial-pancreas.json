@@ -255,6 +255,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m1",
         "m8",
         "m9"
@@ -1694,6 +1695,24 @@
     }
   ],
   "media": [
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ENrrICib_rk",
+      "youtube_id": "ENrrICib_rk",
+      "source_page": "https://www.youtube.com/watch?v=ENrrICib_rk",
+      "source_name": "DreaMed Diabetes",
+      "credit": "DreaMed Diabetes",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "פרופ׳ משה פיליפ מסביר איך המערכת מחקה את חשיבת הרופא ומזכיר את המחקר במחנה ואת הלילות בבתי המטופלים",
+      "illustrates": [
+        "s2"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

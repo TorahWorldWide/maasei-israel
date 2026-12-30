@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -554,7 +554,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -609,7 +611,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s9",
@@ -1542,6 +1546,58 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=2SDNsfj90-Q",
+   "youtube_id": "2SDNsfj90-Q",
+   "source_page": "https://www.youtube.com/watch?v=2SDNsfj90-Q",
+   "source_name": "Microscopy History",
+   "credit": "Microscopy History",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה על רוברט רמאק ורודולף וירכו ועל הרעיון שכל תא נוצר מתא קודם",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9Nh3NUokfbw",
+   "youtube_id": "9Nh3NUokfbw",
+   "source_page": "https://www.youtube.com/watch?v=9Nh3NUokfbw",
+   "source_name": "Evidence Press",
+   "credit": "Evidence Press",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על רמאק ווירכו ועל השאלה מאין באים תאים חדשים",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4OpBylwH9DU",
+   "youtube_id": "4OpBylwH9DU",
+   "source_page": "https://www.youtube.com/watch?v=4OpBylwH9DU",
+   "source_name": "TED-Ed",
+   "credit": "TED-Ed",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מצויר על תולדות תורת התא",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

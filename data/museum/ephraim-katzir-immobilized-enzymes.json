@@ -42,7 +42,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m7"
   ],
   "glance": [
     {
@@ -155,7 +155,9 @@
           }
         ]
       ],
-      "media": [],
+      "media": [
+        "m8"
+      ],
       "disagreements": [
         "d1"
       ]
@@ -473,6 +475,7 @@
         ]
       ],
       "media": [
+        "m7",
         "m1",
         "m2",
         "m3"
@@ -1334,6 +1337,42 @@
     }
   ],
   "media": [
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=XArY_0B2RLc",
+      "youtube_id": "XArY_0B2RLc",
+      "source_page": "https://www.youtube.com/watch?v=XArY_0B2RLc",
+      "source_name": "כאן חינוכית",
+      "credit": "כאן חינוכית",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "עשר עובדות על אפרים קציר, המדען שהיה לנשיא הרביעי של מדינת ישראל",
+      "illustrates": [
+        "s7"
+      ],
+      "role": "deed",
+      "spoken": "he"
+    },
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=P0hVg1O8WCw",
+      "youtube_id": "P0hVg1O8WCw",
+      "source_page": "https://www.youtube.com/watch?v=P0hVg1O8WCw",
+      "source_name": "כאן חינוכית",
+      "credit": "כאן חינוכית",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "תוכנית של כאן חינוכית על אפרים קציר, המדען הראשי של צה״ל ואחר כך הנשיא, ועל אחיו אהרון",
+      "illustrates": [
+        "s1"
+      ],
+      "role": "deed",
+      "spoken": "he"
+    },
     {
       "id": "m1",
       "kind": "image",

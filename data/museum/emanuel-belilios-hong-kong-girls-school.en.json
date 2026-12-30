@@ -714,6 +714,8 @@
     ]
    ],
    "media": [
+    "m9",
+    "m10",
     "m3",
     "m4",
     "m5",
@@ -1547,6 +1549,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eOeDBr8YrUY",
+   "youtube_id": "eOeDBr8YrUY",
+   "source_page": "https://www.youtube.com/watch?v=eOeDBr8YrUY",
+   "source_name": "香港校歌大典 HK School Song Archive",
+   "credit": "香港校歌大典 HK School Song Archive",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The school song of Belilios Public School in Hong Kong.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "zh"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9GYMo2GA3ig",
+   "youtube_id": "9GYMo2GA3ig",
+   "source_page": "https://www.youtube.com/watch?v=9GYMo2GA3ig",
+   "source_name": "Fong Nellie",
+   "credit": "Fong Nellie",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A former pupil visits Belilios Public School in its 130th year and talks with the girls, 2020.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "zh"
+  },
   {
    "id": "m1",
    "kind": "image",

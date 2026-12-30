@@ -52,7 +52,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m8"
   ],
   "glance": [
     {
@@ -378,6 +378,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m5",
         "m6"
       ]
@@ -423,7 +424,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s7",
@@ -1603,6 +1608,78 @@
     }
   ],
   "media": [
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=maBOsP_HpQw",
+      "youtube_id": "maBOsP_HpQw",
+      "source_page": "https://www.youtube.com/watch?v=maBOsP_HpQw",
+      "source_name": "HousewifeManJP",
+      "credit": "HousewifeManJP",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Documentary on Simon Kuznets, who supervised the first US national income estimates in 1934 and warned they do not measure welfare.",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ksAwvlpO_8I",
+      "youtube_id": "ksAwvlpO_8I",
+      "source_page": "https://www.youtube.com/watch?v=ksAwvlpO_8I",
+      "source_name": "Social Progress Imperative",
+      "credit": "Social Progress Imperative",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Social Progress Imperative explainer: Kuznets unveiled the new measure in January 1934 and warned it could not gauge welfare.",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=L72LBMmZ2jY",
+      "youtube_id": "L72LBMmZ2jY",
+      "source_page": "https://www.youtube.com/watch?v=L72LBMmZ2jY",
+      "source_name": "Equantum",
+      "credit": "Equantum",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Explainer on GDP's limits, recalling Kuznets's warning in his 1934 report to Congress that national income cannot show a nation's welfare.",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZydMVkCH6Dg",
+      "youtube_id": "ZydMVkCH6Dg",
+      "source_page": "https://www.youtube.com/watch?v=ZydMVkCH6Dg",
+      "source_name": "Drewy Lewy",
+      "credit": "Drewy Lewy",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "History of economic measurement, telling how Kuznets's small team showed Congress in 1934 that national income had nearly halved since 1929.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

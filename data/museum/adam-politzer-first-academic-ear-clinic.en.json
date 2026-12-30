@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -317,6 +317,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m3"
    ]
   },
@@ -1657,6 +1658,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N5x7jHEB3_U",
+   "youtube_id": "N5x7jHEB3_U",
+   "source_page": "https://www.youtube.com/watch?v=N5x7jHEB3_U",
+   "source_name": "Academia Nacional de Medicina de México",
+   "credit": "Academia Nacional de Medicina de México",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish lecture at the National Academy of Medicine of Mexico on Adam Politzer and his place in the history of ear medicine.",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D-NX5WsrICk",
+   "youtube_id": "D-NX5WsrICk",
+   "source_page": "https://www.youtube.com/watch?v=D-NX5WsrICk",
+   "source_name": "John McElveen",
+   "credit": "John McElveen",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short first-person video in the character of Adam Politzer on his childhood in Hungary, his studies and his device for inflating the ear.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

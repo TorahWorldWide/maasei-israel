@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m23"
  ],
  "glance": [
   {
@@ -310,6 +310,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m2",
     "m5"
    ]
@@ -570,6 +571,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m4",
     "m8"
    ]
@@ -643,6 +645,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m6",
     "m7"
    ]
@@ -1612,6 +1615,92 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=momdmMJTWhU",
+   "youtube_id": "momdmMJTWhU",
+   "source_page": "https://www.youtube.com/watch?v=momdmMJTWhU",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "American Numismatic Society lecture on how Brenner came to receive the commission for the cent.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JQjn9LAjl3I",
+   "youtube_id": "JQjn9LAjl3I",
+   "source_page": "https://www.youtube.com/watch?v=JQjn9LAjl3I",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Event for the 150th anniversary of Brenner's birth, on the largest exhibition of his work.",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wxnrWnMxmKU",
+   "youtube_id": "wxnrWnMxmKU",
+   "source_page": "https://www.youtube.com/watch?v=wxnrWnMxmKU",
+   "source_name": "Treasure Town",
+   "credit": "Treasure Town",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video on the 1909 controversy over the three initials Brenner put on the coin.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eKDtQKk_qzo",
+   "youtube_id": "eKDtQKk_qzo",
+   "source_page": "https://www.youtube.com/watch?v=eKDtQKk_qzo",
+   "source_name": "Goatland",
+   "credit": "Goatland",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short video on Brenner's initials hidden on Lincoln's shoulder.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=h1hOlxvUmls",
+   "youtube_id": "h1hOlxvUmls",
+   "source_page": "https://www.youtube.com/watch?v=h1hOlxvUmls",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Lecture on Brenner and the company that struck his medals.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

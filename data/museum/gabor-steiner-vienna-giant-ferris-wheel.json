@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -328,6 +328,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m15"
    ]
   },
@@ -398,6 +399,8 @@
     ]
    ],
    "media": [
+    "m16",
+    "m19",
     "m4",
     "m5"
    ]
@@ -1674,6 +1677,76 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BIzXRtX0hmE",
+   "youtube_id": "BIzXRtX0hmE",
+   "source_page": "https://www.youtube.com/watch?v=BIzXRtX0hmE",
+   "source_name": "Hab und Gut",
+   "credit": "Hab und Gut",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על גבור שטיינר, על הגלגל הענק שהביא לפראטר ועל גזילתו מבעליו היהודי",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BxCd8XqqOe8",
+   "youtube_id": "BxCd8XqqOe8",
+   "source_page": "https://www.youtube.com/watch?v=BxCd8XqqOe8",
+   "source_name": "Kalenderblatt",
+   "credit": "Kalenderblatt",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פינת רדיו בגרמנית במלאת 125 שנה לגלגל הענק של וינה, על שטיינר ועל המאבק לקבל אישור להקים אותו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HKdHaLPGWr4",
+   "youtube_id": "HKdHaLPGWr4",
+   "source_page": "https://www.youtube.com/watch?v=HKdHaLPGWr4",
+   "source_name": "prater.at",
+   "credit": "prater.at",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבת הטלוויזיה האוסטרית ליום ההולדת ה־125 של הגלגל הענק בפראטר",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KLDCBDqy4TQ",
+   "youtube_id": "KLDCBDqy4TQ",
+   "source_page": "https://www.youtube.com/watch?v=KLDCBDqy4TQ",
+   "source_name": "3Trikolore",
+   "credit": "3Trikolore",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על המהנדס הבריטי וולטר באסט ועל בניית הגלגל הענק בווינה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -595,6 +595,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m4",
     "m5",
     "m6",
@@ -722,6 +723,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m3",
     "m10",
     "m11",
@@ -1636,6 +1638,58 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WjJgItZcXnY",
+   "youtube_id": "WjJgItZcXnY",
+   "source_page": "https://www.youtube.com/watch?v=WjJgItZcXnY",
+   "source_name": "Hiking Dutchman",
+   "credit": "Hiking Dutchman",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "טיול רגלי בדרום הולנד אל מחצבת היימנס, הנקראת על שמו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "nl"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jB-Kit3b2JM",
+   "youtube_id": "jB-Kit3b2JM",
+   "source_page": "https://www.youtube.com/watch?v=jB-Kit3b2JM",
+   "source_name": "LibriVox Audiobooks",
+   "credit": "LibriVox Audiobooks",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הקראה בהולנדית של וילם רודה, ספר מאת היימנס",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "nl"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yMtQle4AOPc",
+   "youtube_id": "yMtQle4AOPc",
+   "source_page": "https://www.youtube.com/watch?v=yMtQle4AOPc",
+   "source_name": "Vroege Vogels",
+   "credit": "Vroege Vogels",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע רדיו בהולנדית על יאק תייסה, שותפו של היימנס, שרצה לקרב ילדים לטבע",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "nl"
+  },
   {
    "id": "m1",
    "kind": "image",

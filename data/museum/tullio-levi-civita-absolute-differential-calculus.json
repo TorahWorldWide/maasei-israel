@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -359,6 +359,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m9"
    ]
   },
@@ -597,6 +598,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m3",
     "m4"
    ]
@@ -1577,6 +1579,74 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8Ae7Cwk5EUk",
+   "youtube_id": "8Ae7Cwk5EUk",
+   "source_page": "https://www.youtube.com/watch?v=8Ae7Cwk5EUk",
+   "source_name": "Math Mystique",
+   "credit": "Math Mystique",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על טוליו לוי-צ'יוויטה, על מורו ריצ'י ועל המתמטיקה ששימשה את איינשטיין",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Ii9TY3DOOCY",
+   "youtube_id": "Ii9TY3DOOCY",
+   "source_page": "https://www.youtube.com/watch?v=Ii9TY3DOOCY",
+   "source_name": "University of Padua",
+   "credit": "University of Padua",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "אוניברסיטת פדובה מציגה באיטלקית ספר ילדים על טוליו לוי-צ'יוויטה",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "it"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=nqGyIxUuN5s",
+   "youtube_id": "nqGyIxUuN5s",
+   "source_page": "https://www.youtube.com/watch?v=nqGyIxUuN5s",
+   "source_name": "gabstamant1",
+   "credit": "gabstamant1",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון ביוגרפי על לוי-צ'יוויטה ועל עבודתו העיקרית",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zbxTEt7FH1g",
+   "youtube_id": "zbxTEt7FH1g",
+   "source_page": "https://www.youtube.com/watch?v=zbxTEt7FH1g",
+   "source_name": "Math UniPD",
+   "credit": "Math UniPD",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הטקס שבו נקראה המחלקה למתמטיקה בפדובה על שם לוי-צ'יוויטה, 2016",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

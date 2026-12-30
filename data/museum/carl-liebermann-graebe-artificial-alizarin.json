@@ -58,7 +58,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -286,6 +286,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m7",
     "m8"
    ]
@@ -541,6 +542,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m9",
     "m10",
     "m11"
@@ -667,6 +669,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m8"
    ]
   },
@@ -1640,6 +1643,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QgAECzquSu4",
+   "youtube_id": "QgAECzquSu4",
+   "source_page": "https://www.youtube.com/watch?v=QgAECzquSu4",
+   "source_name": "Decoding History 34",
+   "credit": "Decoding History 34",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על המרוץ לייצר אליזרין מלאכותי, שפותח בפטנט של קרל גרבה וקרל ליברמן ביוני 1869",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-8iRYA-zczE",
+   "youtube_id": "-8iRYA-zczE",
+   "source_page": "https://www.youtube.com/watch?v=-8iRYA-zczE",
+   "source_name": "The Genome Archive",
+   "credit": "The Genome Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על שורש הפואה, שצבע מדים באדום, ועל הצבע המלאכותי של גרבה וליברמן שהחליף אותו",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=p5PGPUqO5LE",
+   "youtube_id": "p5PGPUqO5LE",
+   "source_page": "https://www.youtube.com/watch?v=p5PGPUqO5LE",
+   "source_name": "Never Filmed",
+   "credit": "Never Filmed",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על האדום הטורקי, צבע הפואה שאירופה ניסתה להעתיק, ועל המעבדה בברלין ששינתה את התמונה",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

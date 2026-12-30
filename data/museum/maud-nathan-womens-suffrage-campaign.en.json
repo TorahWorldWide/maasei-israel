@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -460,6 +460,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m11"
    ]
   },
@@ -1614,6 +1615,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UIeCTbtzids",
+   "youtube_id": "UIeCTbtzids",
+   "source_page": "https://www.youtube.com/watch?v=UIeCTbtzids",
+   "source_name": "MomentMag",
+   "credit": "MomentMag",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Moment Magazine talk on Jewish leaders in the fight for the vote, among them Maud Nathan and her opposing sister Annie.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

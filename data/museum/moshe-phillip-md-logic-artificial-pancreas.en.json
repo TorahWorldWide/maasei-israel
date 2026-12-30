@@ -255,6 +255,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m1",
         "m8",
         "m9"
@@ -1694,6 +1695,24 @@
     }
   ],
   "media": [
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ENrrICib_rk",
+      "youtube_id": "ENrrICib_rk",
+      "source_page": "https://www.youtube.com/watch?v=ENrrICib_rk",
+      "source_name": "DreaMed Diabetes",
+      "credit": "DreaMed Diabetes",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Prof. Moshe Phillip explains how MD-Logic mimics a doctor's reasoning and mentions the camp study and nights of use at patients' homes.",
+      "illustrates": [
+        "s2"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

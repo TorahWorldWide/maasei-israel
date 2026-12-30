@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -328,7 +328,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s5",
@@ -1652,6 +1654,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6nhxU0tGWo8",
+   "youtube_id": "6nhxU0tGWo8",
+   "source_page": "https://www.youtube.com/watch?v=6nhxU0tGWo8",
+   "source_name": "Torah and Judaism - Rabbi Michael Zaroovabeli",
+   "credit": "Torah and Judaism - Rabbi Michael Zaroovabeli",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video on Rabbi Moshe Pesach, his appeal to the bishop of Volos and the escape of most of the community.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=L22ljDSTqFA",
+   "youtube_id": "L22ljDSTqFA",
+   "source_page": "https://www.youtube.com/watch?v=L22ljDSTqFA",
+   "source_name": "Orthodox Media Network",
+   "credit": "Orthodox Media Network",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Greek Holocaust remembrance event in Volos in 2016, held together by the local church and the Jewish community.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "el"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -57,7 +57,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m15"
   ],
   "glance": [
     {
@@ -262,6 +262,7 @@
         ]
       ],
       "media": [
+        "m15",
         "m3",
         "m4",
         "m5",
@@ -1639,6 +1640,24 @@
     }
   ],
   "media": [
+    {
+      "id": "m15",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZgPuVdxpR8s",
+      "youtube_id": "ZgPuVdxpR8s",
+      "source_page": "https://www.youtube.com/watch?v=ZgPuVdxpR8s",
+      "source_name": "CBA TV English",
+      "credit": "CBA TV English",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "דיווח חדשות על הסיוע שספרד וישראל שלחו לגינאה המשוונית אחרי הפיצוצים בבאטה, מרץ 2021",
+      "illustrates": [
+        "s2"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

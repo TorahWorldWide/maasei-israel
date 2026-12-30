@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m23"
  ],
  "glance": [
   {
@@ -310,6 +310,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m2",
     "m5"
    ]
@@ -570,6 +571,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m4",
     "m8"
    ]
@@ -643,6 +645,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m6",
     "m7"
    ]
@@ -1612,6 +1615,92 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=momdmMJTWhU",
+   "youtube_id": "momdmMJTWhU",
+   "source_page": "https://www.youtube.com/watch?v=momdmMJTWhU",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה באגודה הנומיסמטית האמריקאית: איך קיבל ברנר את ההזמנה לעצב את הסנט",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JQjn9LAjl3I",
+   "youtube_id": "JQjn9LAjl3I",
+   "source_page": "https://www.youtube.com/watch?v=JQjn9LAjl3I",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "אירוע לציון 150 שנה להולדתו של ברנר, על התערוכה הגדולה של עבודותיו",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wxnrWnMxmKU",
+   "youtube_id": "wxnrWnMxmKU",
+   "source_page": "https://www.youtube.com/watch?v=wxnrWnMxmKU",
+   "source_name": "Treasure Town",
+   "credit": "Treasure Town",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על המחלוקת סביב שלוש האותיות שברנר חתם על המטבע בשנת 1909",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eKDtQKk_qzo",
+   "youtube_id": "eKDtQKk_qzo",
+   "source_page": "https://www.youtube.com/watch?v=eKDtQKk_qzo",
+   "source_name": "Goatland",
+   "credit": "Goatland",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על ראשי התיבות של ברנר שמוסתרים על כתפו של לינקולן",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=h1hOlxvUmls",
+   "youtube_id": "h1hOlxvUmls",
+   "source_page": "https://www.youtube.com/watch?v=h1hOlxvUmls",
+   "source_name": "American Numismatic Society",
+   "credit": "American Numismatic Society",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה על ברנר ועל החברה שיצקה את המדליות שלו",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

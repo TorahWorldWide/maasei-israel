@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -317,6 +317,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m3"
    ]
   },
@@ -1657,6 +1658,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N5x7jHEB3_U",
+   "youtube_id": "N5x7jHEB3_U",
+   "source_page": "https://www.youtube.com/watch?v=N5x7jHEB3_U",
+   "source_name": "Academia Nacional de Medicina de México",
+   "credit": "Academia Nacional de Medicina de México",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה בספרדית באקדמיה הלאומית לרפואה של מקסיקו על אדם פוליצר ועל מקומו בתולדות רפואת האוזניים",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D-NX5WsrICk",
+   "youtube_id": "D-NX5WsrICk",
+   "source_page": "https://www.youtube.com/watch?v=D-NX5WsrICk",
+   "source_name": "John McElveen",
+   "credit": "John McElveen",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר בגוף ראשון, בדמותו של אדם פוליצר, על ילדותו בהונגריה, על לימודיו ועל המכשיר לניפוח האוזן",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

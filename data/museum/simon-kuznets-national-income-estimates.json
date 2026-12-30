@@ -52,7 +52,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m8"
   ],
   "glance": [
     {
@@ -378,6 +378,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m5",
         "m6"
       ]
@@ -423,7 +424,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m8",
+        "m9",
+        "m10"
+      ]
     },
     {
       "id": "s7",
@@ -1603,6 +1608,78 @@
     }
   ],
   "media": [
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=maBOsP_HpQw",
+      "youtube_id": "maBOsP_HpQw",
+      "source_page": "https://www.youtube.com/watch?v=maBOsP_HpQw",
+      "source_name": "HousewifeManJP",
+      "credit": "HousewifeManJP",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון תיעודי על שמעון קוזנץ, שפיקח על הערכת ההכנסה הלאומית הראשונה של אמריקה והזהיר שאינה מודדת רווחה",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ksAwvlpO_8I",
+      "youtube_id": "ksAwvlpO_8I",
+      "source_page": "https://www.youtube.com/watch?v=ksAwvlpO_8I",
+      "source_name": "Social Progress Imperative",
+      "credit": "Social Progress Imperative",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון קצר של הארגון לקידום חברתי מספר שקוזנץ הציג מדד הכנסה לאומית בשנת 1934 והזהיר שאינו מודד רווחה",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=L72LBMmZ2jY",
+      "youtube_id": "L72LBMmZ2jY",
+      "source_page": "https://www.youtube.com/watch?v=L72LBMmZ2jY",
+      "source_name": "Equantum",
+      "credit": "Equantum",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון הסבר על התמ״ג, ובו כיצד קוזנץ הזהיר בדוח לקונגרס בשנת 1934 שההכנסה הלאומית אינה מעידה על רווחת העם",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZydMVkCH6Dg",
+      "youtube_id": "ZydMVkCH6Dg",
+      "source_page": "https://www.youtube.com/watch?v=ZydMVkCH6Dg",
+      "source_name": "Drewy Lewy",
+      "credit": "Drewy Lewy",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון על תולדות מדידת הכלכלה, ובו כיצד קוזנץ וצוותו הראו לסנאט בשנת 1934 שההכנסה הלאומית ירדה כמעט בחצי",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

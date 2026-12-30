@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -554,6 +554,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m2",
     "m4",
     "m5",
@@ -640,6 +641,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m8"
    ]
   },
@@ -1612,6 +1614,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UKY-jY79kTI",
+   "youtube_id": "UKY-jY79kTI",
+   "source_page": "https://www.youtube.com/watch?v=UKY-jY79kTI",
+   "source_name": "Blastline",
+   "credit": "Blastline",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video on piranha solution with a part on Heinrich Caro: alizarin, methylene blue and the acid he found in 1898.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fNan67iACeE",
+   "youtube_id": "fNan67iACeE",
+   "source_page": "https://www.youtube.com/watch?v=fNan67iACeE",
+   "source_name": "PANACENE",
+   "credit": "PANACENE",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese video on methylene blue, the cotton dye that became a medicine.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -576,6 +576,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1"
    ]
   },
@@ -1611,6 +1612,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SP4T5wkBVp0",
+   "youtube_id": "SP4T5wkBVp0",
+   "source_page": "https://www.youtube.com/watch?v=SP4T5wkBVp0",
+   "source_name": "אתר מ.ת.ג - פורטל תוכן לגמלאים",
+   "credit": "אתר מ.ת.ג - פורטל תוכן לגמלאים",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה על רוזה גינוסר, עורכת דין חלוצה בארץ ישראל, ועל משפחתה",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

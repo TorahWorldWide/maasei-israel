@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -245,6 +245,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m3"
    ]
   },
@@ -555,7 +556,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s7",
@@ -620,6 +623,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m2",
     "m5",
     "m7",
@@ -1658,6 +1662,59 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aAudd2r_q8I",
+   "youtube_id": "aAudd2r_q8I",
+   "source_page": "https://www.youtube.com/watch?v=aAudd2r_q8I",
+   "source_name": "State of Israel",
+   "credit": "State of Israel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מדינת ישראל על המוזיאון לאמנות האסלאם בירושלים, ובו איך הכירה ורה סלומונס את התחום",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "ar"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RC3Rk2wbrMY",
+   "youtube_id": "RC3Rk2wbrMY",
+   "source_page": "https://www.youtube.com/watch?v=RC3Rk2wbrMY",
+   "source_name": "מועצה לשימור אתרי מורשת בישראל",
+   "credit": "מועצה לשימור אתרי מורשת בישראל",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סיור וירטואלי של המועצה לשימור אתרי מורשת במוזיאון לאמנות האסלאם",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "he"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QbYOsMa4HTY",
+   "youtube_id": "QbYOsMa4HTY",
+   "source_page": "https://www.youtube.com/watch?v=QbYOsMa4HTY",
+   "source_name": "jerusalemdotcom",
+   "credit": "jerusalemdotcom",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "אוסף השעונים של אביה של ורה סלומונס, המוצג במוזיאון",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -321,7 +321,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -1573,6 +1575,55 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=va9opNMRzqI",
+   "youtube_id": "va9opNMRzqI",
+   "source_page": "https://www.youtube.com/watch?v=va9opNMRzqI",
+   "source_name": "Institut de Droit international",
+   "credit": "Institut de Droit international",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Panel of the Institute of International Law on the life and work of Tobias Asser, 2019.",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=u9hZR8CTBOI",
+   "youtube_id": "u9hZR8CTBOI",
+   "source_page": "https://www.youtube.com/watch?v=u9hZR8CTBOI",
+   "source_name": "HCCH",
+   "credit": "HCCH",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Lecture marking 125 years of the Hague Conference on Private International Law and how it began in 1893.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=npwseSZb9BY",
+   "youtube_id": "npwseSZb9BY",
+   "source_page": "https://www.youtube.com/watch?v=npwseSZb9BY",
+   "source_name": "T.M.C. Asser Instituut",
+   "credit": "T.M.C. Asser Instituut",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video by the research institute in The Hague named after Asser.",
+   "illustrates": [],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

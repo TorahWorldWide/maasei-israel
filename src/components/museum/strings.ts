@@ -56,7 +56,7 @@ const he = {
   looksK: "מראה:",
   prevGlyph: "›",
   nextGlyph: "‹",
-  langNames: { he: "עברית", en: "אנגלית", fr: "צרפתית", ar: "ערבית", es: "ספרדית", de: "גרמנית", ru: "רוסית", ja: "יפנית", it: "איטלקית", pt: "פורטוגזית", hi: "הינדי", id: "אינדונזית" } as Record<string, string>,
+  langNames: { he: "עברית", en: "אנגלית", fr: "צרפתית", ar: "ערבית", es: "ספרדית", de: "גרמנית", ru: "רוסית", ja: "יפנית", it: "איטלקית", pt: "פורטוגזית", hi: "הינדי", id: "אינדונזית", pl: "פולנית", nl: "הולנדית", hu: "הונגרית", tr: "טורקית", ko: "קוריאנית", zh: "סינית", sk: "סלובקית", uk: "אוקראינית", da: "דנית", vi: "וייטנאמית", el: "יוונית", sv: "שוודית", ta: "טמילית", ro: "רומנית", uz: "אוזבקית", bn: "בנגלית", fi: "פינית", cs: "צ׳כית", fa: "פרסית", mr: "מראטהית", th: "תאית" } as Record<string, string>,
   spokenIn: (l: string) => `הסרטון ב${l}.`,
   trackHint: (l: string) => ` אפשר לבחור פסקול ב${l} בהגדרות הנגן (⚙ › Audio track).`,
 };
@@ -113,7 +113,7 @@ const en: typeof he = {
   looksK: "Look:",
   prevGlyph: "‹",
   nextGlyph: "›",
-  langNames: { he: "Hebrew", en: "English", fr: "French", ar: "Arabic", es: "Spanish", de: "German", ru: "Russian", ja: "Japanese", it: "Italian", pt: "Portuguese", hi: "Hindi", id: "Indonesian" },
+  langNames: { he: "Hebrew", en: "English", fr: "French", ar: "Arabic", es: "Spanish", de: "German", ru: "Russian", ja: "Japanese", it: "Italian", pt: "Portuguese", hi: "Hindi", id: "Indonesian", pl: "Polish", nl: "Dutch", hu: "Hungarian", tr: "Turkish", ko: "Korean", zh: "Chinese", sk: "Slovak", uk: "Ukrainian", da: "Danish", vi: "Vietnamese", el: "Greek", sv: "Swedish", ta: "Tamil", ro: "Romanian", uz: "Uzbek", bn: "Bangla", fi: "Finnish", cs: "Czech", fa: "Persian", mr: "Marathi", th: "Thai" },
   spokenIn: (l) => `Spoken in ${l}.`,
   trackHint: (l) => ` An ${l} audio track is available in the player settings (⚙ › Audio track).`,
 };

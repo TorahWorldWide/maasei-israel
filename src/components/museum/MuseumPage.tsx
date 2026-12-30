@@ -150,7 +150,7 @@ function VideoLang({ m }: { m: MuseumMedia }) {
   const L = useS();
   if (!m.spoken) return null;
   const want = wantedTracks(L);
-  const name = (c: string) => L.langNames[c] ?? c;
+  const name = (c: string) => L.langNames[c] ?? new Intl.DisplayNames([L.dir === "ltr" ? "en" : "he"], { type: "language" }).of(c) ?? c;
   const alt = want.find((w) => w !== m.spoken && (m.audio_tracks ?? []).includes(w));
   const pageLang = want[0];
   return (

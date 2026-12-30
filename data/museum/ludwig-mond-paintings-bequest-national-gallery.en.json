@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -223,6 +223,8 @@
     ]
    ],
    "media": [
+    "m9",
+    "m10",
     "m1",
     "m3",
     "m6",
@@ -1662,6 +1664,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=so3OsShMH1g",
+   "youtube_id": "so3OsShMH1g",
+   "source_page": "https://www.youtube.com/watch?v=so3OsShMH1g",
+   "source_name": "Brunner Mond Film Archive ... at Catalyst Museum",
+   "credit": "Brunner Mond Film Archive ... at Catalyst Museum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "1952 film from the company archive, with actors as Brunner and Mond in the early days.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X_k9ZCiITzs",
+   "youtube_id": "X_k9ZCiITzs",
+   "source_page": "https://www.youtube.com/watch?v=X_k9ZCiITzs",
+   "source_name": "ChipDipvideo",
+   "credit": "ChipDipvideo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short video on the fuel cell built by Ludwig Mond and Carl Langer in 1889.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

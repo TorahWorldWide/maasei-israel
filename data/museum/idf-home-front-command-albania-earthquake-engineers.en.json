@@ -365,6 +365,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m6"
       ]
     },
@@ -507,7 +508,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s7",
@@ -1712,6 +1715,41 @@
     }
   ],
   "media": [
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=nLd1bBnvipg",
+      "youtube_id": "nLd1bBnvipg",
+      "source_page": "https://www.youtube.com/watch?v=nLd1bBnvipg",
+      "source_name": "SUZI-SAEE",
+      "credit": "SUZI-SAEE",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Lecture by an engineer from Albania on checking the buildings damaged in the earthquake of November 2019.",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Cvetb_tE858",
+      "youtube_id": "Cvetb_tE858",
+      "source_page": "https://www.youtube.com/watch?v=Cvetb_tE858",
+      "source_name": "AP Archive",
+      "credit": "AP Archive",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Controlled demolition of a building damaged in the Albania earthquake, December 2019.",
+      "illustrates": [
+        "s4"
+      ],
+      "role": "related"
+    },
     {
       "id": "m1",
       "kind": "image",

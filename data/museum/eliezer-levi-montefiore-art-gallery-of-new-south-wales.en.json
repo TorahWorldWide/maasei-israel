@@ -760,6 +760,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m5"
    ]
   }
@@ -1615,6 +1616,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0AEZm_irXaA",
+   "youtube_id": "0AEZm_irXaA",
+   "source_page": "https://www.youtube.com/watch?v=0AEZm_irXaA",
+   "source_name": "Art Gallery of NSW",
+   "credit": "Art Gallery of NSW",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The Sydney gallery historian answers common questions about the building and the names on its walls.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ggNG2H7iAbU",
+   "youtube_id": "ggNG2H7iAbU",
+   "source_page": "https://www.youtube.com/watch?v=ggNG2H7iAbU",
+   "source_name": "Art Gallery of NSW",
+   "credit": "Art Gallery of NSW",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video by the Sydney gallery on its library and archive.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

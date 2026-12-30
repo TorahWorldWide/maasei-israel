@@ -156,6 +156,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m2"
    ]
   },
@@ -711,6 +712,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m5",
     "m6",
     "m7",
@@ -1726,6 +1728,58 @@
     "s1"
    ],
    "role": "related"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=c_wU62BRl1E",
+   "youtube_id": "c_wU62BRl1E",
+   "source_page": "https://www.youtube.com/watch?v=c_wU62BRl1E",
+   "source_name": "ILTV Israel News",
+   "credit": "ILTV Israel News",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה בערוץ חדשות ישראלי על המורשת שאגנס קלטי השאירה בספורט ובישראל, 2025",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xGdcq4GVfAU",
+   "youtube_id": "xGdcq4GVfAU",
+   "source_page": "https://www.youtube.com/watch?v=xGdcq4GVfAU",
+   "source_name": "MizMamie",
+   "credit": "MizMamie",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על חייה של אגנס קלטי וראיון איתה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tGcfe4qKdf0",
+   "youtube_id": "tGcfe4qKdf0",
+   "source_page": "https://www.youtube.com/watch?v=tGcfe4qKdf0",
+   "source_name": "M1 - Híradó",
+   "credit": "M1 - Híradó",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה בהונגרית על ספר ביוגרפי חדש, ליום ההולדת של אגנס קלטי",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "hu"
   },
   {
    "id": "m3",

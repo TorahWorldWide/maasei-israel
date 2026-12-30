@@ -620,6 +620,8 @@
     ]
    ],
    "media": [
+    "m9",
+    "m10",
     "m2"
    ]
   },
@@ -1615,6 +1617,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=goIYipJldBU",
+   "youtube_id": "goIYipJldBU",
+   "source_page": "https://www.youtube.com/watch?v=goIYipJldBU",
+   "source_name": "The Accountability Report",
+   "credit": "The Accountability Report",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video on the time when selling contraceptives was a crime in the United States and the fight to change the law.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fecCf66Qf3o",
+   "youtube_id": "fecCf66Qf3o",
+   "source_page": "https://www.youtube.com/watch?v=fecCf66Qf3o",
+   "source_name": "Law School Data",
+   "credit": "Law School Data",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short summary of the 1936 ruling that let doctors import contraceptives.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

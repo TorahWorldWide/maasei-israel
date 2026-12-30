@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -181,7 +181,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   },
   {
    "id": "s2",
@@ -530,6 +532,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m1",
     "m4",
     "m13",
@@ -583,6 +586,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m10",
     "m11",
     "m12",
@@ -1647,6 +1651,76 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UHkU_5DHlSE",
+   "youtube_id": "UHkU_5DHlSE",
+   "source_page": "https://www.youtube.com/watch?v=UHkU_5DHlSE",
+   "source_name": "Australia: History in Faces",
+   "credit": "Australia: History in Faces",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על חייו של אייזק אייזקס, מבן מהגרים ועד המושל הכללי היהודי הראשון של אוסטרליה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bXWba7MSXQg",
+   "youtube_id": "bXWba7MSXQg",
+   "source_page": "https://www.youtube.com/watch?v=bXWba7MSXQg",
+   "source_name": "Canberra Tracks",
+   "credit": "Canberra Tracks",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "תחנת הסבר בקנברה מול בית המושל, על מינויו של אייזקס בינואר 1931",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aT18vIfpy30",
+   "youtube_id": "aT18vIfpy30",
+   "source_page": "https://www.youtube.com/watch?v=aT18vIfpy30",
+   "source_name": "UNSW Law",
+   "credit": "UNSW Law",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הצגה של הפקולטה למשפטים בסידני: ראיון דמיוני עם אייזק אייזקס",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3k2BCuMrDx8",
+   "youtube_id": "3k2BCuMrDx8",
+   "source_page": "https://www.youtube.com/watch?v=3k2BCuMrDx8",
+   "source_name": "Constitutional Clarion",
+   "credit": "Constitutional Clarion",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על עימות הכספים באוסטרליה בימי השפל הכלכלי, כשאייזקס היה המושל הכללי",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

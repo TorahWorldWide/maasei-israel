@@ -229,6 +229,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m1",
     "m2"
    ]
@@ -748,6 +749,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m3",
     "m16"
    ]
@@ -1769,6 +1771,42 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mdaU6TUo2YA",
+   "youtube_id": "mdaU6TUo2YA",
+   "source_page": "https://www.youtube.com/watch?v=mdaU6TUo2YA",
+   "source_name": "Good Day Orange County",
+   "credit": "Good Day Orange County",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון טלוויזיה עם מחברי הביוגרפיה של אייב ספרסטיין",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=cKjrAyoO0F8",
+   "youtube_id": "cKjrAyoO0F8",
+   "source_page": "https://www.youtube.com/watch?v=cKjrAyoO0F8",
+   "source_name": "Good Seats Still Available",
+   "credit": "Good Seats Still Available",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט עם פרופסור מרי נלסון על אייב ספרסטיין ועל ליגת הכדורסל שהקים",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
   },
   {
    "id": "m4",

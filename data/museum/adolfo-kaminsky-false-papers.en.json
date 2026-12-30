@@ -297,7 +297,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s4",
@@ -482,7 +484,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -1770,6 +1774,42 @@
    ],
    "spoken": "en",
    "role": "deed"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MB2F6SvVjN0",
+   "youtube_id": "MB2F6SvVjN0",
+   "source_page": "https://www.youtube.com/watch?v=MB2F6SvVjN0",
+   "source_name": "60 Minutes",
+   "credit": "60 Minutes",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Report by the programme 60 Minutes in which Kaminsky himself shows papers he forged.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=YmJ46Dq2D0Q",
+   "youtube_id": "YmJ46Dq2D0Q",
+   "source_page": "https://www.youtube.com/watch?v=YmJ46Dq2D0Q",
+   "source_name": "Le Parisien",
+   "credit": "Le Parisien",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French podcast by a Paris newspaper on Kaminsky, forger and hero.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "fr"
   },
   {
    "id": "m4",

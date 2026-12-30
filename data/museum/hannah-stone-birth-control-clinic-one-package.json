@@ -620,6 +620,8 @@
     ]
    ],
    "media": [
+    "m9",
+    "m10",
     "m2"
    ]
   },
@@ -1615,6 +1617,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=goIYipJldBU",
+   "youtube_id": "goIYipJldBU",
+   "source_page": "https://www.youtube.com/watch?v=goIYipJldBU",
+   "source_name": "The Accountability Report",
+   "credit": "The Accountability Report",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על התקופה שבה היה אסור בארצות הברית למכור אמצעי מניעה ועל המאבק לשנות את החוק",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fecCf66Qf3o",
+   "youtube_id": "fecCf66Qf3o",
+   "source_page": "https://www.youtube.com/watch?v=fecCf66Qf3o",
+   "source_name": "Law School Data",
+   "credit": "Law School Data",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סיכום קצר של פסק הדין מ־1936 שהתיר לרופאים לייבא אמצעי מניעה",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

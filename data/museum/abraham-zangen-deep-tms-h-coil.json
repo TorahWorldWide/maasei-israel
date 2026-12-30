@@ -185,6 +185,7 @@
         ]
       ],
       "media": [
+        "m11",
         "m3",
         "m4",
         "m6",
@@ -307,6 +308,7 @@
         ]
       ],
       "media": [
+        "m10",
         "m1"
       ]
     },
@@ -1426,6 +1428,42 @@
       "licence_url": "https://www.youtube.com/static?template=terms",
       "caption": "סרטון אנימציה של חברת BrainsWay על טיפול ה־Deep TMS, מתוך ערוץ היוטיוב של החברה.",
       "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=G9jbKmKmELU",
+      "youtube_id": "G9jbKmKmELU",
+      "source_page": "https://www.youtube.com/watch?v=G9jbKmKmELU",
+      "source_name": "מוזיאון המדע ירושלים - Science Museum Jerusalem",
+      "credit": "מוזיאון המדע ירושלים - Science Museum Jerusalem",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "מוזיאון המדע בירושלים מראיין את החוקרים אברהם זנגן ויפתח רוט על הטיפול הניסיוני בדיכאון, 2008",
+      "illustrates": [
+        "s4"
+      ],
+      "role": "deed",
+      "spoken": "he"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=tiUWFh4CvU4",
+      "youtube_id": "tiUWFh4CvU4",
+      "source_page": "https://www.youtube.com/watch?v=tiUWFh4CvU4",
+      "source_name": "Mindful TMS",
+      "credit": "Mindful TMS",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "פרופסור אברהם זנגן מסביר איך הסליל מגיע לעומק המוח",
+      "illustrates": [
+        "s2"
+      ],
+      "role": "deed",
+      "spoken": "en"
     },
     {
       "id": "m3",

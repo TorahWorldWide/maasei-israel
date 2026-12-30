@@ -139,6 +139,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m11"
    ]
   },
@@ -737,6 +738,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m22",
     "m23"
    ]
@@ -1704,6 +1706,42 @@
     "s4"
    ],
    "role": "related"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KnQCIazXs0Q",
+   "youtube_id": "KnQCIazXs0Q",
+   "source_page": "https://www.youtube.com/watch?v=KnQCIazXs0Q",
+   "source_name": "National Aviation Hall of Fame",
+   "credit": "National Aviation Hall of Fame",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "US National Aviation Hall of Fame video on Abe Silverstein.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KkUyqlpo-8Y",
+   "youtube_id": "KkUyqlpo-8Y",
+   "source_page": "https://www.youtube.com/watch?v=KkUyqlpo-8Y",
+   "source_name": "Jewish Historical Society of Southwest Florida ",
+   "credit": "Jewish Historical Society of Southwest Florida ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A nephew of Abe Silverstein tells of the family and his work in the space programme.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
   },
   {
    "id": "m4",

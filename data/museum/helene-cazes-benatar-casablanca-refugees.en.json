@@ -165,6 +165,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m3",
     "m5",
     "m6"
@@ -222,7 +223,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s3",
@@ -1606,6 +1609,74 @@
     "s3"
    ],
    "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4q3ti0qL9w8",
+   "youtube_id": "4q3ti0qL9w8",
+   "source_page": "https://www.youtube.com/watch?v=4q3ti0qL9w8",
+   "source_name": "UCLA Alan D. Leve Center for Jewish Studies",
+   "credit": "UCLA Alan D. Leve Center for Jewish Studies",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "University of California lecture on Nelly Benatar and the pursuit of justice in wartime North Africa.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4l69zC2ddLc",
+   "youtube_id": "4l69zC2ddLc",
+   "source_page": "https://www.youtube.com/watch?v=4l69zC2ddLc",
+   "source_name": "HARIF UK Association of MENA Jews",
+   "credit": "HARIF UK Association of MENA Jews",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Talk by a UK association of Middle Eastern Jews on Hélène Benatar, who helped thousands of refugees.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=f-6FixzZiKA",
+   "youtube_id": "f-6FixzZiKA",
+   "source_page": "https://www.youtube.com/watch?v=f-6FixzZiKA",
+   "source_name": "WW2TV",
+   "credit": "WW2TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Historian Meredith Hindley on Casablanca in the Second World War and the refugees who passed through it.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hlTRoLWP7Bg",
+   "youtube_id": "hlTRoLWP7Bg",
+   "source_page": "https://www.youtube.com/watch?v=hlTRoLWP7Bg",
+   "source_name": "CGTN Africa",
+   "credit": "CGTN Africa",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short television report on wartime Casablanca, beyond the famous film.",
+   "illustrates": [],
+   "role": "related",
    "spoken": "en"
   },
   {

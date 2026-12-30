@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -223,6 +223,8 @@
     ]
    ],
    "media": [
+    "m9",
+    "m10",
     "m1",
     "m3",
     "m6",
@@ -1662,6 +1664,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=so3OsShMH1g",
+   "youtube_id": "so3OsShMH1g",
+   "source_page": "https://www.youtube.com/watch?v=so3OsShMH1g",
+   "source_name": "Brunner Mond Film Archive ... at Catalyst Museum",
+   "credit": "Brunner Mond Film Archive ... at Catalyst Museum",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט משנת 1952 של ארכיון החברה: שחקנים מגלמים את ברונר ואת מונד בתחילת הדרך",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=X_k9ZCiITzs",
+   "youtube_id": "X_k9ZCiITzs",
+   "source_page": "https://www.youtube.com/watch?v=X_k9ZCiITzs",
+   "source_name": "ChipDipvideo",
+   "credit": "ChipDipvideo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על תא הדלק שבנו לודוויג מונד וקרל לנגר בשנת 1889",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

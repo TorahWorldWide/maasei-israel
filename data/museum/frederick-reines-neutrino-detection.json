@@ -56,7 +56,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m8"
   ],
   "glance": [
     {
@@ -384,6 +384,7 @@
         ]
       ],
       "media": [
+        "m9",
         "m2",
         "m3"
       ]
@@ -477,6 +478,8 @@
         ]
       ],
       "media": [
+        "m8",
+        "m11",
         "m1",
         "m6"
       ]
@@ -687,6 +690,7 @@
         ]
       ],
       "media": [
+        "m12",
         "m7"
       ]
     }
@@ -1638,6 +1642,94 @@
     }
   ],
   "media": [
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=IfLE9nOHxwU",
+      "youtube_id": "IfLE9nOHxwU",
+      "source_page": "https://www.youtube.com/watch?v=IfLE9nOHxwU",
+      "source_name": "Grand unified celery",
+      "credit": "Grand unified celery",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון קצר על הניסוי של ריינס וקוואן, שבו נתפס הנייטרינו לראשונה",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7NnLExIZs5s",
+      "youtube_id": "7NnLExIZs5s",
+      "source_page": "https://www.youtube.com/watch?v=7NnLExIZs5s",
+      "source_name": "No Final Frontiers",
+      "credit": "No Final Frontiers",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון על ההימור של ריינס וקוואן: איך תופסים חלקיק שעובר דרך הכול",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=X9RrJJMDRHM",
+      "youtube_id": "X9RrJJMDRHM",
+      "source_page": "https://www.youtube.com/watch?v=X9RrJJMDRHM",
+      "source_name": "World Scientific",
+      "credit": "World Scientific",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "השקת הביוגרפיה של פרדריק ריינס, בהשתתפות המחבר לאונרד קול",
+      "illustrates": [],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=mIe69YrYE4w",
+      "youtube_id": "mIe69YrYE4w",
+      "source_page": "https://www.youtube.com/watch?v=mIe69YrYE4w",
+      "source_name": "Rational Thinker",
+      "credit": "Rational Thinker",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון על גילוי הנייטרינו, מהרעיון של פאולי ועד הגלאי שמתחת לאדמה",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m12",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=45RMxpdEp6U",
+      "youtube_id": "45RMxpdEp6U",
+      "source_page": "https://www.youtube.com/watch?v=45RMxpdEp6U",
+      "source_name": "casepres",
+      "credit": "casepres",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "אלמנתו ובנותיו של קלייד קוואן מספרות על שותפו של ריינס לגילוי",
+      "illustrates": [
+        "s9"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

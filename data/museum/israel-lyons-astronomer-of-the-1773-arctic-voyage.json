@@ -376,6 +376,8 @@
     ]
    ],
    "media": [
+    "m13",
+    "m15",
     "m1",
     "m2",
     "m3",
@@ -606,6 +608,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m1",
     "m4",
     "m6",
@@ -1608,6 +1611,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=F9D6BI8IAIw",
+   "youtube_id": "F9D6BI8IAIw",
+   "source_page": "https://www.youtube.com/watch?v=F9D6BI8IAIw",
+   "source_name": "Steve Ragnall",
+   "credit": "Steve Ragnall",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על המשלחת הבריטית אל הקוטב הצפוני בשנת 1773, שבה השתתף ליונס",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-UhxUKdtVR0",
+   "youtube_id": "-UhxUKdtVR0",
+   "source_page": "https://www.youtube.com/watch?v=-UhxUKdtVR0",
+   "source_name": "MACRO przy ognisku",
+   "credit": "MACRO przy ognisku",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בפולנית על שתי האוניות שנלכדו בקרח באוגוסט 1773",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "pl"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aU5IL7-45cM",
+   "youtube_id": "aU5IL7-45cM",
+   "source_page": "https://www.youtube.com/watch?v=aU5IL7-45cM",
+   "source_name": "Segel und Pulver",
+   "credit": "Segel und Pulver",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על המתקן להתפלת מי ים שנוסה באונייה במשלחת",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

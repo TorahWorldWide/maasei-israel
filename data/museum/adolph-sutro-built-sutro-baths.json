@@ -393,6 +393,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m1",
     "m3"
    ]
@@ -455,6 +456,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m1",
     "m3",
     "m4"
@@ -734,6 +736,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m19",
     "m20",
     "m21"
@@ -1737,6 +1740,60 @@
    ],
    "spoken": "en",
    "role": "related"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UzDshHSC28w",
+   "youtube_id": "UzDshHSC28w",
+   "source_page": "https://www.youtube.com/watch?v=UzDshHSC28w",
+   "source_name": "Diana Carol Clarke",
+   "credit": "Diana Carol Clarke",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על אדולף סוטרו ועל המרחצאות שבנה בסן פרנסיסקו",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ItfDnS5opUo",
+   "youtube_id": "ItfDnS5opUo",
+   "source_page": "https://www.youtube.com/watch?v=ItfDnS5opUo",
+   "source_name": "San Francisco Historical Society",
+   "credit": "San Francisco Historical Society",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ההיסטוריון ג׳ון מרטיני מוביל סיור וירטואלי בארמון הזכוכית של סוטרו",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=i9hbCiGPip8",
+   "youtube_id": "i9hbCiGPip8",
+   "source_page": "https://www.youtube.com/watch?v=i9hbCiGPip8",
+   "source_name": "History On Walls",
+   "credit": "History On Walls",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי ארוך על עלייתם ונפילתם של מרחצאות סוטרו",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
   },
   {
    "id": "m3",

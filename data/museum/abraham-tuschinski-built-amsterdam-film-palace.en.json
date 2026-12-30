@@ -169,6 +169,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m1",
     "m2"
    ]
@@ -431,6 +432,8 @@
     ]
    ],
    "media": [
+    "m23",
+    "m24",
     "m5",
     "m9",
     "m15",
@@ -1742,6 +1745,60 @@
    ],
    "spoken": "nl",
    "role": "deed"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lOqvD0sOAcY",
+   "youtube_id": "lOqvD0sOAcY",
+   "source_page": "https://www.youtube.com/watch?v=lOqvD0sOAcY",
+   "source_name": "AT5 Straten van Amsterdam",
+   "credit": "AT5 Straten van Amsterdam",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Dutch television tour of the Tuschinski theatre, inside and out.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "nl"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0kgYGBapUn0",
+   "youtube_id": "0kgYGBapUn0",
+   "source_page": "https://www.youtube.com/watch?v=0kgYGBapUn0",
+   "source_name": "Amsterdam Calling",
+   "credit": "Amsterdam Calling",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English video on the design of the cinema Abraham Tuschinski built in 1921.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GRAdCWRPTgY",
+   "youtube_id": "GRAdCWRPTgY",
+   "source_page": "https://www.youtube.com/watch?v=GRAdCWRPTgY",
+   "source_name": "Bas Romeijn",
+   "credit": "Bas Romeijn",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Footage of the air show Tuschinski held in Rotterdam in 1919.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "nl"
   },
   {
    "id": "m3",

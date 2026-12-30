@@ -593,6 +593,8 @@
     ]
    ],
    "media": [
+    "m20",
+    "m22",
     "m6",
     "m7",
     "m8",
@@ -765,7 +767,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m21"
+   ]
   }
  ],
  "disagreements": [
@@ -1741,6 +1745,60 @@
    ],
    "spoken": "he",
    "role": "related"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fUoC4N-O7F8",
+   "youtube_id": "fUoC4N-O7F8",
+   "source_page": "https://www.youtube.com/watch?v=fUoC4N-O7F8",
+   "source_name": "ILTV Israel News",
+   "credit": "ILTV Israel News",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Television visit to the Biblical Zoo with a little about its beginnings.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8hJhQxI2qtY",
+   "youtube_id": "8hJhQxI2qtY",
+   "source_page": "https://www.youtube.com/watch?v=8hJhQxI2qtY",
+   "source_name": "Jerusalem Biblical Zoo גן החיות התנ\"כי",
+   "credit": "Jerusalem Biblical Zoo גן החיות התנ\"כי",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video by the Biblical Zoo on education and the hatching of birds of prey.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jPj6stG0vhQ",
+   "youtube_id": "jPj6stG0vhQ",
+   "source_page": "https://www.youtube.com/watch?v=jPj6stG0vhQ",
+   "source_name": "Daniel Rosehill  ",
+   "credit": "Daniel Rosehill  ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Filmed walk through the Biblical Zoo of today.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
   },
   {
    "id": "m3",

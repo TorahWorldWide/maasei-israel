@@ -1,0 +1,86 @@
+{
+ "slug": "rudolf-samoylovich-krasin-rescue",
+ "list": "wide-A",
+ "places": 2,
+ "calls": [
+  {
+   "seconds": 18.9,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 12494,
+   "tokens_out": 1272
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "U9CzMDFSG64",
+   "same_as": null,
+   "tokens_full": 3098,
+   "title": "Why Did the Soviets Build the Same Jet Twice? MiG-29 & Su-27",
+   "channel": "Station Zero",
+   "official_channel": null,
+   "view_count": 7054,
+   "like_count": 61,
+   "seconds": 1054,
+   "date": "20261226",
+   "caption_language": "en-US",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 2,
+   "id": "O2lGPQJBam0",
+   "same_as": null,
+   "tokens_full": 5048,
+   "title": "How Did They Live 812 Days On A Ship Frozen In Arctic Ice?",
+   "channel": "The Tenacians",
+   "official_channel": null,
+   "view_count": 0,
+   "like_count": null,
+   "seconds": 1357,
+   "date": "20261227",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": false,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Shows his last expedition, stuck in the ice just before his arrest, and notes that the captain's 1950 book leaves his name out entirely.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:02:44",
+     "fact": "In 1937 Samoylovich led an expedition of the ships Sadko, Malygin and Georgiy Sedov, which were trapped in the ice for the winter."
+    },
+    {
+     "t": "00:21:19",
+     "fact": "Captain Badigin's book on the Sedov drift, printed in 1950, does not mention Samoylovich by name."
+    }
+   ],
+   "family": true,
+   "he": "סרטון על ספינת סדוב שנלכדה בקרח, ובסופו גורלו של סמוילוביץ' שהוביל את המשלחת, נעצר והוצא להורג",
+   "en": "Narrated story of the Sedov's Arctic drift, which Samoylovich led in 1937; it ends with his arrest, execution in 1939 and later clearing.",
+   "part": "s10",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "O2lGPQJBam0"
+ ]
+}

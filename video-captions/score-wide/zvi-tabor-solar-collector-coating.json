@@ -1,0 +1,134 @@
+{
+ "slug": "zvi-tabor-solar-collector-coating",
+ "list": "wide-P",
+ "places": 3,
+ "calls": [
+  {
+   "seconds": 22.7,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 10995,
+   "tokens_out": 1846
+  },
+  {
+   "seconds": 8.0,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 1193,
+   "tokens_out": 217
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "9j8jAMR80jE",
+   "same_as": null,
+   "tokens_full": 1801,
+   "title": "ראיון בלעדי: פרופ' צבי תבור - אבי דוד השמש הישראלי",
+   "channel": "תשתיות פורטל תשתיות סביבה ואנרגיה",
+   "official_channel": null,
+   "view_count": 8192,
+   "like_count": 6,
+   "seconds": 355,
+   "date": "20110710",
+   "caption_language": "iw-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Tabor himself recalls the poor rooftop heaters he found on arrival, and a family member describes his and Ben-Gurion's aim of freeing Israel from dependence on oil.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:02:59",
+     "fact": "The rooftop solar heaters in Israel are said to save the country about 200 million dollars a year."
+    },
+    {
+     "t": "00:02:59",
+     "fact": "The selective collector is described as the step that first made solar energy economically worthwhile."
+    }
+   ],
+   "family": true,
+   "he": "ראיון עם צבי תבור, שמספר איך שיפר בטריק פיזיקלי את יעילות דודי השמש הגרועים שמצא בארץ",
+   "en": "Interview with Zvi Tabor, who explains how a simple physics trick raised the low efficiency of the poor solar heaters he found in Israel.",
+   "part": "s5",
+   "fixed": 7,
+   "free": 3,
+   "free_why": "Tabor recounts it himself; family adds the energy-independence motive behind his work."
+  },
+  {
+   "n": 2,
+   "id": "EHFxJw2KMkQ",
+   "same_as": null,
+   "tokens_full": 78,
+   "title": "עומר ושי וייס בתבור 7 7 2016",
+   "channel": "Segev Baram (‫לטוס עם שגב ברעם‬‎)",
+   "official_channel": null,
+   "view_count": 174,
+   "like_count": 2,
+   "seconds": 153,
+   "date": "20160708",
+   "caption_language": "en-orig",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 3,
+   "id": "RoOuceMskfk",
+   "same_as": null,
+   "tokens_full": 17740,
+   "title": "☀️92 - איתן פרנס // אנרגיות מתחדשות בישראל",
+   "channel": "אלטרנטיבה- הפודקאסט",
+   "official_channel": null,
+   "view_count": 35,
+   "like_count": null,
+   "seconds": 2801,
+   "date": "20240419",
+   "caption_language": "iw-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Parnass, who visited Tabor at home, says the meeting led him to found the Green Energy Association and to push for honors for Tabor.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:26:04",
+     "fact": "Burglars broke into Tabor's home and stole the gold medals he had received for the invention."
+    },
+    {
+     "t": "00:26:34",
+     "fact": "Eitan Parnass says he was involved in the requests that led to Tabor's honors, including the President's Medal."
+    }
+   ],
+   "family": true,
+   "he": "פרק פודקאסט שבו איתן פרנס מספר על פגישתו עם צבי תבור ועל המשטח השחור שהפך את דוד השמש ליעיל",
+   "en": "Podcast episode in which Eitan Parnass recalls meeting Zvi Tabor and says his black selective surface is what makes solar heaters work.",
+   "part": "s5",
+   "fixed": 7,
+   "free": 1,
+   "free_why": "Shows Tabor's lasting influence, but he fills little of a long podcast."
+  }
+ ],
+ "five": [
+  "9j8jAMR80jE",
+  "RoOuceMskfk"
+ ]
+}

@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -187,6 +187,8 @@
     ]
    ],
    "media": [
+    "m19",
+    "m20",
     "m3"
    ]
   },
@@ -323,7 +325,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -557,6 +561,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m4",
     "m5",
     "m6",
@@ -1682,6 +1687,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=n_vpyUrTDhA",
+   "youtube_id": "n_vpyUrTDhA",
+   "source_page": "https://www.youtube.com/watch?v=n_vpyUrTDhA",
+   "source_name": "Famous Last Names",
+   "credit": "Famous Last Names",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על תולדות מלמזון, מז׳וזפין ועד שאוסיריס קנה ושיפץ את הבית ונתן אותו למדינה",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qtxUkcA8MbQ",
+   "youtube_id": "qtxUkcA8MbQ",
+   "source_page": "https://www.youtube.com/watch?v=qtxUkcA8MbQ",
+   "source_name": "Joanna Nahon",
+   "credit": "Joanna Nahon",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק בצרפתית על שורשיו של דניאל איפלה בבורדו, הצלחתו בבורסה בפריז ומות אשתו הצעירה, עם קרוב משפחתה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=huwuTfr28vA",
+   "youtube_id": "huwuTfr28vA",
+   "source_page": "https://www.youtube.com/watch?v=huwuTfr28vA",
+   "source_name": "Joanna Nahon",
+   "credit": "Joanna Nahon",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק שני בצרפתית שבו ונסן אדו מסביר מאין בא השם אוסיריס ואיך עזב איפלה את הכספים והפך לנדבן",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QGSBzmxwKIk",
+   "youtube_id": "QGSBzmxwKIk",
+   "source_page": "https://www.youtube.com/watch?v=QGSBzmxwKIk",
+   "source_name": "Radio J",
+   "credit": "Radio J",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק מתכנית רדיו בצרפתית שבו כריסטוף דאר מספר על בית הכנסת ברחוב ביפו שאוסיריס מימן, וגם על מלמזון",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

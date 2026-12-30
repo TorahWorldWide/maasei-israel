@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -299,7 +299,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -1580,6 +1582,56 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=54KFv-wd5F4",
+   "youtube_id": "54KFv-wd5F4",
+   "source_page": "https://www.youtube.com/watch?v=54KFv-wd5F4",
+   "source_name": "My Favourite Dead Person",
+   "credit": "My Favourite Dead Person",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על הרופאה הראשונה בניו זילנד ועל הקשיים שערמו עליה מורים, חברים ללימודים ואפילו מטופלים",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mcXkFdc-UD4",
+   "youtube_id": "mcXkFdc-UD4",
+   "source_page": "https://www.youtube.com/watch?v=mcXkFdc-UD4",
+   "source_name": "TreehutTV",
+   "credit": "TreehutTV",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק על שלוש חלוצות מניו זילנד: הרופאה אמילי סידברג, קייט שפרד שנאבקה על זכות הבחירה ומטפסת ההרים קונסטנס ברניקוט",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8tPh0Ib5cZE",
+   "youtube_id": "8tPh0Ib5cZE",
+   "source_page": "https://www.youtube.com/watch?v=8tPh0Ib5cZE",
+   "source_name": "Our Health Journeys",
+   "credit": "Our Health Journeys",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרופ' סינדי פארקר מספרת מדוע כתבה ספר על הרופאות הראשונות שלמדו באוטגו",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

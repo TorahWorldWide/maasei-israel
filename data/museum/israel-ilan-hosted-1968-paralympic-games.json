@@ -46,7 +46,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -719,7 +719,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   }
  ],
  "disagreements": [
@@ -1664,6 +1666,23 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mQmVuyp21C8",
+   "youtube_id": "mQmVuyp21C8",
+   "source_page": "https://www.youtube.com/watch?v=mQmVuyp21C8",
+   "source_name": "Paralympic Games",
+   "credit": "Paralympic Games",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של התנועה הפראלימפית במלאת 50 שנה למשחקי תל אביב 1968",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed"
+  },
   {
    "id": "m1",
    "kind": "image",

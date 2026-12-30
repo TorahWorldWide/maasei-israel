@@ -56,7 +56,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m18"
   ],
   "glance": [
     {
@@ -194,6 +194,7 @@
         ]
       ],
       "media": [
+        "m19",
         "m14"
       ]
     },
@@ -290,6 +291,8 @@
         ]
       ],
       "media": [
+        "m20",
+        "m22",
         "m6",
         "m7",
         "m8"
@@ -424,6 +427,7 @@
         ]
       ],
       "media": [
+        "m21",
         "m2",
         "m9",
         "m10"
@@ -663,7 +667,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m18"
+      ]
     }
   ],
   "disagreements": [],
@@ -1401,6 +1407,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m18",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=FBa8Cq8So5c",
+      "youtube_id": "FBa8Cq8So5c",
+      "source_page": "https://www.youtube.com/watch?v=FBa8Cq8So5c",
+      "source_name": "A History of the Navy in 100 Objects",
+      "credit": "A History of the Navy in 100 Objects",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרט של מוזיאון האקדמיה הימית ובו מייקלסון עצמו מדבר, על מדידת מהירות האור במראה מסתובבת ובצינור ריק באורך מייל",
+      "illustrates": [
+        "s9"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m19",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Zdnhp_8CUCE",
+      "youtube_id": "Zdnhp_8CUCE",
+      "source_page": "https://www.youtube.com/watch?v=Zdnhp_8CUCE",
+      "source_name": "Case Western Reserve University",
+      "credit": "Case Western Reserve University",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאה של הפיזיקאי הרש מאתור באוניברסיטת קייס ווסטרן על חייו של מייקלסון, מהמסע לקליפורניה ועד הניסוי עם מורלי",
+      "illustrates": [
+        "s1"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m20",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=NxAwkraCaf8",
+      "youtube_id": "NxAwkraCaf8",
+      "source_page": "https://www.youtube.com/watch?v=NxAwkraCaf8",
+      "source_name": "Brad Langdale",
+      "credit": "Brad Langdale",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "שיעור פיזיקה שמסביר איך מראה מסתובבת בת שמונה פאות שימשה את מייקלסון כשעון למדידת מהירות האור",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m21",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=zbDcTrEk4KE",
+      "youtube_id": "zbDcTrEk4KE",
+      "source_page": "https://www.youtube.com/watch?v=zbDcTrEk4KE",
+      "source_name": "Stephanie Michelle Castlewhite",
+      "credit": "Stephanie Michelle Castlewhite",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "מונולוג בגוף ראשון בשמו של מייקלסון על הניסוי עם מורלי, שלא מצא שום סימן לתנועה דרך האתר",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m22",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=y1PJU9YqMlQ",
+      "youtube_id": "y1PJU9YqMlQ",
+      "source_page": "https://www.youtube.com/watch?v=y1PJU9YqMlQ",
+      "source_name": "Philosophy and Curiosity",
+      "credit": "Philosophy and Curiosity",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון מסביר על חייו של מייקלסון, על מדידות מהירות האור שלו ועל האינטרפרומטר שהמציא",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

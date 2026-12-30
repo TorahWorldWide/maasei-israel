@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -273,6 +273,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m3"
    ]
   },
@@ -329,7 +330,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -635,7 +638,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -735,6 +740,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m12",
     "m5",
     "m6"
    ]
@@ -1591,6 +1598,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qSVvtmdKoEg",
+   "youtube_id": "qSVvtmdKoEg",
+   "source_page": "https://www.youtube.com/watch?v=qSVvtmdKoEg",
+   "source_name": "Science Channel",
+   "credit": "Science Channel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע משוחזר מסדרת דארק מאטרס, שבו גולדברגר ואשתו מבינים שהפלגרה נובעת ממה שהחולים לא אוכלים.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=reYKBgdrZsM",
+   "youtube_id": "reYKBgdrZsM",
+   "source_page": "https://www.youtube.com/watch?v=reYKBgdrZsM",
+   "source_name": "Extra History",
+   "credit": "Extra History",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון אנימציה של אקסטרה היסטורי על חקירת הפלגרה של גולדברגר, מהניסוי בכלא ועד השמרים בשיטפון.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=h6qnyQNLxsw",
+   "youtube_id": "h6qnyQNLxsw",
+   "source_page": "https://www.youtube.com/watch?v=h6qnyQNLxsw",
+   "source_name": "Fauna",
+   "credit": "Fauna",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על התירס והסיד במקסיקו, שמספר בדרך גם איך גולדברגר הוכיח שהפלגרה נובעת מתזונה.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TfHN-6bNZac",
+   "youtube_id": "TfHN-6bNZac",
+   "source_page": "https://www.youtube.com/watch?v=TfHN-6bNZac",
+   "source_name": "Quya Phạm",
+   "credit": "Quya Phạm",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על הומיני ועל הפלגרה, עם סקר הקניות של סידנסטריקר וגולדברגר בכפרי הטחנות בקרוליינה הדרומית.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-648f8eUc-Y",
+   "youtube_id": "-648f8eUc-Y",
+   "source_page": "https://www.youtube.com/watch?v=-648f8eUc-Y",
+   "source_name": "Psyche Storm",
+   "credit": "Psyche Storm",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על תולדות הפלגרה מספרד ועד הדרום האמריקני, כולל ניסויי התזונה של גולדברגר ומסיבות הלכלוך.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

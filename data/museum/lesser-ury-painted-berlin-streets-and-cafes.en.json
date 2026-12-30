@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m24"
  ],
  "glance": [
   {
@@ -289,6 +289,7 @@
     ]
    ],
    "media": [
+    "m27",
     "m2",
     "m5",
     "m9"
@@ -545,6 +546,8 @@
     ]
    ],
    "media": [
+    "m24",
+    "m25",
     "m1",
     "m3",
     "m11",
@@ -733,6 +736,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m22"
    ]
   }
@@ -1605,6 +1609,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RKcoOZcx7hE",
+   "youtube_id": "RKcoOZcx7hE",
+   "source_page": "https://www.youtube.com/watch?v=RKcoOZcx7hE",
+   "source_name": "Classical Art",
+   "credit": "Classical Art",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English narrated overview of Ury's life, his rainy and night views of Berlin with reflected lamplight, and his rivalry with Liebermann.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eEWUEeuL_D0",
+   "youtube_id": "eEWUEeuL_D0",
+   "source_page": "https://www.youtube.com/watch?v=eEWUEeuL_D0",
+   "source_name": "Bayerischer Rundfunk",
+   "credit": "Bayerischer Rundfunk",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German TV segment: experts confirm an original Lesser Ury pastel of a Berlin street, later sold at Christie's for a record price.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RHvNfZpURQk",
+   "youtube_id": "RHvNfZpURQk",
+   "source_page": "https://www.youtube.com/watch?v=RHvNfZpURQk",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "1999 AP news report: a Lesser Ury painting lost to a Nazi forced sale is returned in New York, and the collector's grandson speaks.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=feDpNGibB-o",
+   "youtube_id": "feDpNGibB-o",
+   "source_page": "https://www.youtube.com/watch?v=feDpNGibB-o",
+   "source_name": "AUCTIONATA Paddle8 AG",
+   "credit": "AUCTIONATA Paddle8 AG",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short German auction clip: an expert presents a Lesser Ury café painting from about 1900 to 1910 and its play of colour and reflection.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

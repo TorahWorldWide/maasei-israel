@@ -171,6 +171,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m1",
     "m2",
     "m3",
@@ -1655,6 +1656,23 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Dgq-h2Upeb0",
+   "youtube_id": "Dgq-h2Upeb0",
+   "source_page": "https://www.youtube.com/watch?v=Dgq-h2Upeb0",
+   "source_name": "My Footage",
+   "credit": "My Footage",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "צילום ארכיון קצר מכפר שנהרס ברעידת האדמה בבוין זהרא, איראן, 1962",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

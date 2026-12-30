@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -464,7 +464,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -616,7 +619,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -1613,6 +1618,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ayGpWqDcNpU",
+   "youtube_id": "ayGpWqDcNpU",
+   "source_page": "https://www.youtube.com/watch?v=ayGpWqDcNpU",
+   "source_name": "Richard “Rick” Barohn",
+   "credit": "Richard “Rick” Barohn",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הנוירולוג ריק ברון פותח סקירה על הנוירולוגיה הגרמנית ברומברג, ספר הלימוד הראשון שכתב והסימן הקרוי על שמו.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LdotzLj_69I",
+   "youtube_id": "LdotzLj_69I",
+   "source_page": "https://www.youtube.com/watch?v=LdotzLj_69I",
+   "source_name": "Nursing School Explained",
+   "credit": "Nursing School Explained",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הדגמה לאחיות שמראה צעד אחר צעד איך מבצעים את מבחן רומברג לבדיקת יציבות בעיניים עצומות.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-JqvEhUgIqo",
+   "youtube_id": "-JqvEhUgIqo",
+   "source_page": "https://www.youtube.com/watch?v=-JqvEhUgIqo",
+   "source_name": "The Neurology Lounge",
+   "credit": "The Neurology Lounge",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט נוירולוגי שבו איברהים אימאם מונה את רומברג ראשון חלוצי הנוירולוגיה בזכות הסימן וספר הלימוד שלו.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

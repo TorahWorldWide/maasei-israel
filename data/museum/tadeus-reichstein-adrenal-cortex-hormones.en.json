@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -352,6 +352,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m4",
     "m5",
     "m7"
@@ -434,6 +435,9 @@
     ]
    ],
    "media": [
+    "m16",
+    "m17",
+    "m20",
     "m4"
    ]
   },
@@ -486,6 +490,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m6"
    ]
   },
@@ -1138,6 +1143,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=d5blHi9cBvE",
+   "youtube_id": "d5blHi9cBvE",
+   "source_page": "https://www.youtube.com/watch?v=d5blHi9cBvE",
+   "source_name": "Mayo Employees",
+   "credit": "Mayo Employees",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Mayo Clinic heritage film on Kendall and Hench's road to cortisone, noting Reichstein's parallel adrenal work and shared Nobel.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=YyqiCHeUpSk",
+   "youtube_id": "YyqiCHeUpSk",
+   "source_page": "https://www.youtube.com/watch?v=YyqiCHeUpSk",
+   "source_name": "Professor Dave Explains",
+   "credit": "Professor Dave Explains",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A lecture on postwar drug history tracing cortisone from Hench's idea to Merck's synthesis and the Nobel shared with Reichstein.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lnjwkJZDops",
+   "youtube_id": "lnjwkJZDops",
+   "source_page": "https://www.youtube.com/watch?v=lnjwkJZDops",
+   "source_name": "과학훈련소 노벨 브리핑",
+   "credit": "과학훈련소 노벨 브리핑",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video in Korean on the hunt for adrenal hormones, crediting Reichstein with showing they were steroids, and the 1950 Nobel.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "ko"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QpnxKzKpD0g",
+   "youtube_id": "QpnxKzKpD0g",
+   "source_page": "https://www.youtube.com/watch?v=QpnxKzKpD0g",
+   "source_name": "THANK YOU",
+   "credit": "THANK YOU",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short text tribute: Reichstein first isolated four active adrenal cortex hormones and shared the 1950 Nobel Prize.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=e8d03HE-eig",
+   "youtube_id": "e8d03HE-eig",
+   "source_page": "https://www.youtube.com/watch?v=e8d03HE-eig",
+   "source_name": "kodoc-beauty",
+   "credit": "kodoc-beauty",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short episode on the first cortisone patient at Mayo in 1948, the 1950 Nobel for three, and steroid side effects.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

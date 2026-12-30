@@ -55,7 +55,7 @@
     }
   ],
   "hero_media": [
-    "m2"
+    "m6"
   ],
   "glance": [
     {
@@ -303,6 +303,10 @@
         ]
       ],
       "media": [
+        "m6",
+        "m7",
+        "m8",
+        "m10",
         "m3",
         "m5"
       ]
@@ -672,7 +676,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s8",
@@ -1731,6 +1737,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m6",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=9w-N0WH-qmE",
+      "youtube_id": "9w-N0WH-qmE",
+      "source_page": "https://www.youtube.com/watch?v=9w-N0WH-qmE",
+      "source_name": "Guy Hirsh",
+      "credit": "Guy Hirsh",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון תדמית של רפיד מדיקל: אנימציה מסבירה איך טייגרטריבר מותאם לגודל העורק והקריש ונשלף איתו.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=TkPJfpkOJIw",
+      "youtube_id": "TkPJfpkOJIw",
+      "source_page": "https://www.youtube.com/watch?v=TkPJfpkOJIw",
+      "source_name": "Limor K",
+      "credit": "Limor K",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "צילום מחדר צנתורים: רופאים מפעילים את טייגרטריבר בעזרת מערכת רובוטית ושולפים קריש גם מענף סמוך.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7a8z2g-yP84",
+      "youtube_id": "7a8z2g-yP84",
+      "source_page": "https://www.youtube.com/watch?v=7a8z2g-yP84",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון ביפנית: רופא מטפל בחסימה בעורק המוח ומרחיב ומכווץ את טייגרטריבר בחוגה עד שהקריש נשלף.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=0m-iMW93-8I",
+      "youtube_id": "0m-iMW93-8I",
+      "source_page": "https://www.youtube.com/watch?v=0m-iMW93-8I",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון ביפנית: רופא מדגים בשני מקרים ובמודל איך מרחיבים ומכווצים את טייגרטריבר 17 בענפים קטנים.",
+      "illustrates": [
+        "s7"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7UGvIWv055A",
+      "youtube_id": "7UGvIWv055A",
+      "source_page": "https://www.youtube.com/watch?v=7UGvIWv055A",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון ביפנית: צוות רופאים פותח את טייגרטריבר בחצי פריסה ומכווץ אותו בכל פעם שהמטופל חש כאב בשליפה.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
     {
       "id": "m1",
       "kind": "image",

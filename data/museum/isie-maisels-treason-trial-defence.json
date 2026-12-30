@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -445,7 +445,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -1592,6 +1594,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=s5SarnP8CaY",
+   "youtube_id": "s5SarnP8CaY",
+   "source_page": "https://www.youtube.com/watch?v=s5SarnP8CaY",
+   "source_name": "Famous Trials Global",
+   "credit": "Famous Trials Global",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סקירה מתועדת של משפט הבגידה, ובה מייזלס מוביל את ההגנה ותוקף את כתב האישום כמעורפל ודכאני",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

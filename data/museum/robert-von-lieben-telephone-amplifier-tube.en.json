@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -522,6 +522,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m1",
     "m3"
    ]
@@ -641,6 +642,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m13",
     "m4",
     "m6",
     "m10"
@@ -1608,6 +1611,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lWRRFi0E3aU",
+   "youtube_id": "lWRRFi0E3aU",
+   "source_page": "https://www.youtube.com/watch?v=lWRRFi0E3aU",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: collector Salomo Sokoll runs an original 1913 Lieben tube and measures its gain, which is very sensitive to temperature.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OYiqLAnXwA4",
+   "youtube_id": "OYiqLAnXwA4",
+   "source_page": "https://www.youtube.com/watch?v=OYiqLAnXwA4",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: collector Salomo Sokoll builds a makeshift audio amplifier around a 1913 Lieben tube and tells where the tube came from.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dYhhvbIyTMI",
+   "youtube_id": "dYhhvbIyTMI",
+   "source_page": "https://www.youtube.com/watch?v=dYhhvbIyTMI",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: collector Salomo Sokoll shows an original Lieben tube and its packaging up close and explains its parts.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

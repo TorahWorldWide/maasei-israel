@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -336,7 +336,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -407,6 +409,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m2"
    ]
   },
@@ -495,6 +498,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m1",
     "m3"
    ]
@@ -623,7 +627,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -693,7 +699,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -1693,6 +1701,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_tEHgkLsNQk",
+   "youtube_id": "_tEHgkLsNQk",
+   "source_page": "https://www.youtube.com/watch?v=_tEHgkLsNQk",
+   "source_name": "VEIN Material",
+   "credit": "VEIN Material",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A Damascus steel thought experiment that also tells of Ellis and Moisseiff's telegram work, deflection theory and the Tacoma Narrows collapse.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-ajkOtVaQdI",
+   "youtube_id": "-ajkOtVaQdI",
+   "source_page": "https://www.youtube.com/watch?v=-ajkOtVaQdI",
+   "source_name": "Animated Engineering",
+   "credit": "Animated Engineering",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Animated look at the Golden Gate cables, with Ellis's hand calculations and firing, and how Moisseiff's deflection theory led to Tacoma.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gYlqiTezjiI",
+   "youtube_id": "gYlqiTezjiI",
+   "source_page": "https://www.youtube.com/watch?v=gYlqiTezjiI",
+   "source_name": "Turning Points & Tales",
+   "credit": "Turning Points & Tales",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The Tacoma Narrows story told simply, including attempts to save the dog Tubby and what became of Moisseiff afterward.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JS_UU88CWj0",
+   "youtube_id": "JS_UU88CWj0",
+   "source_page": "https://www.youtube.com/watch?v=JS_UU88CWj0",
+   "source_name": "Fatal Blueprint",
+   "credit": "Fatal Blueprint",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Careful explainer on Tacoma Narrows: Eldridge's piers, Moisseiff's shallow girders, and how twisting in the wind brought the span down.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6lPfh__9hWI",
+   "youtube_id": "6lPfh__9hWI",
+   "source_page": "https://www.youtube.com/watch?v=6lPfh__9hWI",
+   "source_name": "Blueprint & Rubble",
+   "credit": "Blueprint & Rubble",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on building the Golden Gate Bridge, including Moisseiff's push for a pure suspension span over Strauss's hybrid design.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

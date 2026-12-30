@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -626,6 +626,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m5"
    ]
   },
@@ -1503,6 +1504,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=457ILVhEsso",
+   "youtube_id": "457ILVhEsso",
+   "source_page": "https://www.youtube.com/watch?v=457ILVhEsso",
+   "source_name": "caltech",
+   "credit": "caltech",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Caltech archives talk on Olga Taussky-Todd's life, her long Caltech career, teaching and role in raising matrix theory to a full field.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -430,6 +430,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m10"
    ]
   },
@@ -1636,6 +1637,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=es6z6hZNMMU",
+   "youtube_id": "es6z6hZNMMU",
+   "source_page": "https://www.youtube.com/watch?v=es6z6hZNMMU",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "צילומי ארכיון בצרפתית: מחלצים צרפתים מוציאים אישה מהריסות מפעל באתונה, ואחד מהם מספר שעודדו אותה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

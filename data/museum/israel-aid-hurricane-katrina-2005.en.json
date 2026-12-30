@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -167,6 +167,7 @@
     ]
    ],
    "media": [
+    "m10",
     "m1",
     "m2",
     "m3",
@@ -660,7 +661,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s10",
@@ -1677,6 +1680,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=32mpl_OoUbw",
+   "youtube_id": "32mpl_OoUbw",
+   "source_page": "https://www.youtube.com/watch?v=32mpl_OoUbw",
+   "source_name": "Israeli Flying Aid",
+   "credit": "Israeli Flying Aid",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Israeli Flying Aid footage from Louisiana: locals thank the Israeli team, seen recovering a family's photos from a flooded home.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=n3uhwleKJ6g",
+   "youtube_id": "n3uhwleKJ6g",
+   "source_page": "https://www.youtube.com/watch?v=n3uhwleKJ6g",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "AP archive footage from 4 September 2005: Prime Minister Ariel Sharon opens a cabinet meeting with remarks on Hurricane Katrina.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

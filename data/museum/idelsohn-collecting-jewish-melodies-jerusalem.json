@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -221,6 +221,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m2",
     "m7",
     "m8"
@@ -374,6 +375,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m17",
     "m9",
     "m10",
     "m11",
@@ -538,6 +541,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m6"
    ]
   },
@@ -723,7 +727,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1709,6 +1715,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Do5Z1vQXopo",
+   "youtube_id": "Do5Z1vQXopo",
+   "source_page": "https://www.youtube.com/watch?v=Do5Z1vQXopo",
+   "source_name": "JMusicResearchCenter",
+   "credit": "JMusicResearchCenter",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאות בכנס למדעי היהדות: נח גרבר מספר כיצד אידלסון לבדו תיעד את מנגינות יהודי תימן בירושלים",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OJl-XxneY08",
+   "youtube_id": "OJl-XxneY08",
+   "source_page": "https://www.youtube.com/watch?v=OJl-XxneY08",
+   "source_name": "JMusicResearchCenter",
+   "credit": "JMusicResearchCenter",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "נח גרבר מתאר כיצד אידלסון הקליט יהודים תימנים בירושלים במכונת פונוגרף, למרות התנגדות רב הקהילה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MbRiQuTcDrE",
+   "youtube_id": "MbRiQuTcDrE",
+   "source_page": "https://www.youtube.com/watch?v=MbRiQuTcDrE",
+   "source_name": "barryzip55",
+   "credit": "barryzip55",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה על אגודת אידלסון לשימור תקליטים יהודיים, ורוג׳ר בנט מסביר בה למה הבה נגילה של אידלסון חשוב להם",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_O14kE1bB4k",
+   "youtube_id": "_O14kE1bB4k",
+   "source_page": "https://www.youtube.com/watch?v=_O14kE1bB4k",
+   "source_name": "JMusicResearchCenter",
+   "credit": "JMusicResearchCenter",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ג'יימס לפלר מסביר את ספר השירים של אידלסון משנת 1912, שתוויו נכתבו מימין לשמאל, ואת אוסף המנגינות",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3L-s4urN588",
+   "youtube_id": "3L-s4urN588",
+   "source_page": "https://www.youtube.com/watch?v=3L-s4urN588",
+   "source_name": "JMusicResearchCenter",
+   "credit": "JMusicResearchCenter",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע קצר מהרצאת נח גרבר: אידלסון הגשים בפונוגרף את משאלתו של יעקב ספיר להקליט את שירי תימן",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

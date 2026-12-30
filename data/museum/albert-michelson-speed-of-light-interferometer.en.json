@@ -56,7 +56,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m18"
   ],
   "glance": [
     {
@@ -194,6 +194,7 @@
         ]
       ],
       "media": [
+        "m19",
         "m14"
       ]
     },
@@ -290,6 +291,8 @@
         ]
       ],
       "media": [
+        "m20",
+        "m22",
         "m6",
         "m7",
         "m8"
@@ -424,6 +427,7 @@
         ]
       ],
       "media": [
+        "m21",
         "m2",
         "m9",
         "m10"
@@ -663,7 +667,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m18"
+      ]
     }
   ],
   "disagreements": [],
@@ -1401,6 +1407,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m18",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=FBa8Cq8So5c",
+      "youtube_id": "FBa8Cq8So5c",
+      "source_page": "https://www.youtube.com/watch?v=FBa8Cq8So5c",
+      "source_name": "A History of the Navy in 100 Objects",
+      "credit": "A History of the Navy in 100 Objects",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Naval Academy Museum film with archival footage of Michelson himself, on his rotating mirror and mile-long vacuum tube light speed tests.",
+      "illustrates": [
+        "s9"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m19",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Zdnhp_8CUCE",
+      "youtube_id": "Zdnhp_8CUCE",
+      "source_page": "https://www.youtube.com/watch?v=Zdnhp_8CUCE",
+      "source_name": "Case Western Reserve University",
+      "credit": "Case Western Reserve University",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Physicist Harsh Mathur lectures at Case Western Reserve on Michelson's life, from the family's journey west to the experiment with Morley.",
+      "illustrates": [
+        "s1"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m20",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=NxAwkraCaf8",
+      "youtube_id": "NxAwkraCaf8",
+      "source_page": "https://www.youtube.com/watch?v=NxAwkraCaf8",
+      "source_name": "Brad Langdale",
+      "credit": "Brad Langdale",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A physics lesson explaining how Michelson used a spinning eight-sided mirror as a timer to measure the speed of light, with a sample calculation.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m21",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=zbDcTrEk4KE",
+      "youtube_id": "zbDcTrEk4KE",
+      "source_page": "https://www.youtube.com/watch?v=zbDcTrEk4KE",
+      "source_name": "Stephanie Michelle Castlewhite",
+      "credit": "Stephanie Michelle Castlewhite",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A speaker playing Michelson gives a first-person monologue on the experiment with Morley, which found no sign of motion through the ether.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m22",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=y1PJU9YqMlQ",
+      "youtube_id": "y1PJU9YqMlQ",
+      "source_page": "https://www.youtube.com/watch?v=y1PJU9YqMlQ",
+      "source_name": "Philosophy and Curiosity",
+      "credit": "Philosophy and Curiosity",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A narrated overview of Michelson's life, his speed of light measurements and the interferometer he invented.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

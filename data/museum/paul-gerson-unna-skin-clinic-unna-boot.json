@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -592,6 +592,9 @@
     ]
    ],
    "media": [
+    "m11",
+    "m12",
+    "m13",
     "m7"
    ]
   },
@@ -1586,6 +1589,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UJqw4zkoNR4",
+   "youtube_id": "UJqw4zkoNR4",
+   "source_page": "https://www.youtube.com/watch?v=UJqw4zkoNR4",
+   "source_name": "Before It Was Pretty",
+   "credit": "Before It Was Pretty",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על ניוואה, המספר על הפלסטר של אונה וביירסדורף ועל הקשר שיצר אונה עם ליפשיץ",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_ydp_FseA9w",
+   "youtube_id": "_ydp_FseA9w",
+   "source_page": "https://www.youtube.com/watch?v=_ydp_FseA9w",
+   "source_name": "España de Antes",
+   "credit": "España de Antes",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בספרדית על תולדות ניוואה, המספר שאונה המליץ על הכימאי ליפשיץ בפני טרופלוביץ",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JGXdOPOQIa8",
+   "youtube_id": "JGXdOPOQIa8",
+   "source_page": "https://www.youtube.com/watch?v=JGXdOPOQIa8",
+   "source_name": "Woher kommt das?",
+   "credit": "Woher kommt das?",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על ניוואה, המספר שאונה עבד עם ביירסדורף על פלסטר ועם טרופלוביץ וליפשיץ על הקרם",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

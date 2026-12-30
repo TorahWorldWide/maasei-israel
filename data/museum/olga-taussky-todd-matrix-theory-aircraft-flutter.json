@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -626,6 +626,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m5"
    ]
   },
@@ -1503,6 +1504,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=457ILVhEsso",
+   "youtube_id": "457ILVhEsso",
+   "source_page": "https://www.youtube.com/watch?v=457ILVhEsso",
+   "source_name": "caltech",
+   "credit": "caltech",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של ארכיון קלטק על חייה של אולגה טאוסקי טוד, דרכה בקלטק ותרומתה לביסוס תורת המטריצות",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

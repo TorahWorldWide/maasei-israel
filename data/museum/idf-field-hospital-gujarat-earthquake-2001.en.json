@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -473,7 +473,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -1761,6 +1764,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yLtKroddJuk",
+   "youtube_id": "yLtKroddJuk",
+   "source_page": "https://www.youtube.com/watch?v=yLtKroddJuk",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "AP archive clip from 2001: a premature boy born with an Israeli medical team's help in Bhuj is named Sharon, after Ariel Sharon.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5s2KxAixKjg",
+   "youtube_id": "5s2KxAixKjg",
+   "source_page": "https://www.youtube.com/watch?v=5s2KxAixKjg",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short AP archive clip explaining why a baby born in Bhuj was named Sharon, the day after Israel's election.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

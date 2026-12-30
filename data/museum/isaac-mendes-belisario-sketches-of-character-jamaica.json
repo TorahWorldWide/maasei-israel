@@ -59,7 +59,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -439,7 +439,11 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10",
+    "m11"
+   ]
   },
   {
    "id": "s6",
@@ -644,6 +648,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m2"
    ]
   },
@@ -1639,6 +1644,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hoSUbLtq58Q",
+   "youtube_id": "hoSUbLtq58Q",
+   "source_page": "https://www.youtube.com/watch?v=hoSUbLtq58Q",
+   "source_name": "Jamaica Pulse",
+   "credit": "Jamaica Pulse",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על פיצ׳י פאצ׳י ומסורת ג'ונקונו, ומתאר את רקדן הבית ואת נער השחקן שבליסריו צייר בשנת 1837",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ZhempB8qBto",
+   "youtube_id": "ZhempB8qBto",
+   "source_page": "https://www.youtube.com/watch?v=ZhempB8qBto",
+   "source_name": "JAMAICA WITH IRIE",
+   "credit": "JAMAICA WITH IRIE",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על ג'ונקונו בג'מייקה עם להקה מסנט מרי, ומזכיר את הדפסי בליסריו המראים את דמות הבית ואת נער השחקן",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=isyQ9sbj3_o",
+   "youtube_id": "isyQ9sbj3_o",
+   "source_page": "https://www.youtube.com/watch?v=isyQ9sbj3_o",
+   "source_name": "Ashanti Everywhere",
+   "credit": "Ashanti Everywhere",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על ג'ונקונו בצפון קרוליינה שמציג את הליתוגרפיות של בליסריו מקינגסטון כתיעוד החזותי של המסורת בג'מייקה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ITb358Q6cOU",
+   "youtube_id": "ITb358Q6cOU",
+   "source_page": "https://www.youtube.com/watch?v=ITb358Q6cOU",
+   "source_name": "YAADI CHRONICLES",
+   "credit": "YAADI CHRONICLES",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על יהודי ג'מייקה המספר על סחר העבדים של לינדו, על סדרת הליתוגרפיות של בליסריו ועל עושר משפחתו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -261,6 +261,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m1",
     "m2",
     "m3"
@@ -399,6 +400,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m4"
    ]
   },
@@ -1542,6 +1544,58 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=YWXpzT3stHY",
+   "youtube_id": "YWXpzT3stHY",
+   "source_page": "https://www.youtube.com/watch?v=YWXpzT3stHY",
+   "source_name": "Foolish Fish",
+   "credit": "Foolish Fish",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סקירה של מהדורה מאוירת לילדים של אגדות אנגליות מאת ג׳וזף ג׳ייקובס",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=p1rNXdEdbgE",
+   "youtube_id": "p1rNXdEdbgE",
+   "source_page": "https://www.youtube.com/watch?v=p1rNXdEdbgE",
+   "source_name": "CCProseKids",
+   "credit": "CCProseKids",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הקראה של פרקים 1 עד 17 מתוך אגדות אנגליות, האוסף של ג׳ייקובס, עם הטקסט על המסך",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LrdFXZYxjAg",
+   "youtube_id": "LrdFXZYxjAg",
+   "source_page": "https://www.youtube.com/watch?v=LrdFXZYxjAg",
+   "source_name": "LibriVox Audiobooks",
+   "credit": "LibriVox Audiobooks",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הקראה מלאה של הכרך השני, עוד אגדות אנגליות",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

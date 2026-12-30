@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -330,6 +330,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m1",
     "m2",
     "m6",
@@ -391,6 +392,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m1",
     "m4"
    ]
@@ -1613,6 +1615,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MvzMaqOsdXE",
+   "youtube_id": "MvzMaqOsdXE",
+   "source_page": "https://www.youtube.com/watch?v=MvzMaqOsdXE",
+   "source_name": "HistoryPod",
+   "credit": "HistoryPod",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק קצר של היסטוריפוד על קריאת טיימס סקוור בשמה, ובו פתיחת האולימפיה של המרשטיין בשנת 1895 בכיכר לונגאייקר",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=W8nkyNMiNDk",
+   "youtube_id": "W8nkyNMiNDk",
+   "source_page": "https://www.youtube.com/watch?v=W8nkyNMiNDk",
+   "source_name": "Man Parrish Stories",
+   "credit": "Man Parrish Stories",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "מן פריש מספר על הכתובת שהפכה לדיסקו בונדס, ומתחיל באולימפיה של המרשטיין, שלושת אולמותיה וקריסתה הכלכלית",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -479,6 +479,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m1",
     "m6"
    ]
@@ -1649,6 +1650,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vZ0-la9plj8",
+   "youtube_id": "vZ0-la9plj8",
+   "source_page": "https://www.youtube.com/watch?v=vZ0-la9plj8",
+   "source_name": "Der Stern-Kompass",
+   "credit": "Der Stern-Kompass",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון תיעודי בגרמנית על חייה של לינה מורגנשטרן ועל המטבחים העממיים שפתחה בברלין בשנת 1866",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -61,7 +61,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -352,6 +352,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m4",
     "m5",
     "m7"
@@ -434,6 +435,9 @@
     ]
    ],
    "media": [
+    "m16",
+    "m17",
+    "m20",
     "m4"
    ]
   },
@@ -486,6 +490,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m6"
    ]
   },
@@ -1138,6 +1143,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=d5blHi9cBvE",
+   "youtube_id": "d5blHi9cBvE",
+   "source_page": "https://www.youtube.com/watch?v=d5blHi9cBvE",
+   "source_name": "Mayo Employees",
+   "credit": "Mayo Employees",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט של מרפאת מאיו על הדרך לקורטיזון, ובו נזכר רייכשטיין כמי שבודד במקביל את הורמוני האדרנל וחלק את הפרס.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=YyqiCHeUpSk",
+   "youtube_id": "YyqiCHeUpSk",
+   "source_page": "https://www.youtube.com/watch?v=YyqiCHeUpSk",
+   "source_name": "Professor Dave Explains",
+   "credit": "Professor Dave Explains",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק בהרצאה על תולדות התרופות מספר כיצד בודד הקורטיזון וכיצד חלקו רייכשטיין, קנדל והנץ' את פרס נובל.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lnjwkJZDops",
+   "youtube_id": "lnjwkJZDops",
+   "source_page": "https://www.youtube.com/watch?v=lnjwkJZDops",
+   "source_name": "과학훈련소 노벨 브리핑",
+   "credit": "과학훈련소 노벨 브리핑",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בקוריאנית על חקר האדרנל ועל הקורטיזון, ובו רייכשטיין מזוהה כמי שגילה שהחומרים הם סטרואידים.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "ko"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QpnxKzKpD0g",
+   "youtube_id": "QpnxKzKpD0g",
+   "source_page": "https://www.youtube.com/watch?v=QpnxKzKpD0g",
+   "source_name": "THANK YOU",
+   "credit": "THANK YOU",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מחווה קצר בטקסט: רייכשטיין היה הראשון שבודד ארבעה הורמונים פעילים מקליפת האדרנל וזכה בנובל בשנת 1950.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=e8d03HE-eig",
+   "youtube_id": "e8d03HE-eig",
+   "source_page": "https://www.youtube.com/watch?v=e8d03HE-eig",
+   "source_name": "kodoc-beauty",
+   "credit": "kodoc-beauty",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על המטופלת הראשונה שקיבלה קורטיזון במאיו בשנת 1948, על הנובל לשלושה ועל תופעות הלוואי.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

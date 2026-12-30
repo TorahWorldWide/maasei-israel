@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -461,7 +461,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -1666,6 +1668,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wRCRGZ0EpYo",
+   "youtube_id": "wRCRGZ0EpYo",
+   "source_page": "https://www.youtube.com/watch?v=wRCRGZ0EpYo",
+   "source_name": "Animalium",
+   "credit": "Animalium",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short explainer from Animalium on the Syrian hamster's history, telling how Israel Aharoni dug up a nest in a wheat field in 1930.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

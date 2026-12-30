@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -743,7 +743,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   }
  ],
  "disagreements": [
@@ -1731,6 +1733,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jkBcbkCI4qo",
+   "youtube_id": "jkBcbkCI4qo",
+   "source_page": "https://www.youtube.com/watch?v=jkBcbkCI4qo",
+   "source_name": "jmberlinTube",
+   "credit": "jmberlinTube",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית של המוזיאון היהודי בברלין: פטר ברטש מדבר על דגי האוסף של חוקר הדגים בלוך",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

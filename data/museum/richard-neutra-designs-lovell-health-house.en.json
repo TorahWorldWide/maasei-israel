@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -353,7 +353,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s5",
@@ -610,7 +612,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -1593,6 +1597,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9AFegz3LDVE",
+   "youtube_id": "9AFegz3LDVE",
+   "source_page": "https://www.youtube.com/watch?v=9AFegz3LDVE",
+   "source_name": "Pratik Mhatre",
+   "credit": "Pratik Mhatre",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on Neutra's life; son Dion recalls the client asking for a healthy house, and resident Betty Topper describes living there.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ky05ypJ74XI",
+   "youtube_id": "ky05ypJ74XI",
+   "source_page": "https://www.youtube.com/watch?v=ky05ypJ74XI",
+   "source_name": "PBS SoCal",
+   "credit": "PBS SoCal",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "PBS SoCal documentary on the Case Study Houses; experts describe Neutra's Lovell Health House, its sleeping porches and public tours.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

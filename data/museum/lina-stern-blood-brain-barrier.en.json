@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -152,6 +152,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m9"
    ]
   },
@@ -266,6 +267,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m3"
    ]
   },
@@ -337,6 +339,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m4",
     "m5"
    ]
@@ -659,6 +662,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m13",
     "m7"
    ]
   },
@@ -1884,6 +1889,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Jz1i5AFqlTY",
+   "youtube_id": "Jz1i5AFqlTY",
+   "source_page": "https://www.youtube.com/watch?v=Jz1i5AFqlTY",
+   "source_name": "Red Shadow",
+   "credit": "Red Shadow",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Long documentary on Lina Stern: childhood in Libau, the barrier work with Gautier in Geneva, the committee trial, exile and her return.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SLEWOxBCE1k",
+   "youtube_id": "SLEWOxBCE1k",
+   "source_page": "https://www.youtube.com/watch?v=SLEWOxBCE1k",
+   "source_name": "Dictators Files: The Dark Side of Power",
+   "credit": "Dictators Files: The Dark Side of Power",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Narrated documentary on Lina Stern, from naming the blood-brain barrier in Geneva to her arrest, secret trial and exile in Kazakhstan.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6Emno4uNXQI",
+   "youtube_id": "6Emno4uNXQI",
+   "source_page": "https://www.youtube.com/watch?v=6Emno4uNXQI",
+   "source_name": "Rotes Archiv",
+   "credit": "Rotes Archiv",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German-language documentary on Lina Stern, from Geneva to the 1952 trial, carefully separating documented facts from legend.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=32o235p7Xq8",
+   "youtube_id": "32o235p7Xq8",
+   "source_page": "https://www.youtube.com/watch?v=32o235p7Xq8",
+   "source_name": "Dr. Samuel Dalle Laste",
+   "credit": "Dr. Samuel Dalle Laste",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese video: physician Samuel Dalle Laste explains the blood-brain barrier and briefly traces its history from Ehrlich to Lina Stern.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "pt"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KmyG6Gvq3j4",
+   "youtube_id": "KmyG6Gvq3j4",
+   "source_page": "https://www.youtube.com/watch?v=KmyG6Gvq3j4",
+   "source_name": "Ahsin-Akhlaq",
+   "credit": "Ahsin-Akhlaq",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Science video on the blood-brain barrier; it tells how Lina Stern showed the barrier is selective and gave it its name.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "hi"
+  },
   {
    "id": "m1",
    "kind": "image",

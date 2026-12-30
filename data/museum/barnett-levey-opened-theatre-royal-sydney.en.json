@@ -154,7 +154,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -1665,6 +1667,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m3",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mgvby3cxMRE",
+   "youtube_id": "mgvby3cxMRE",
+   "source_page": "https://www.youtube.com/watch?v=mgvby3cxMRE",
+   "source_name": "Australian Archives Media",
+   "credit": "Australian Archives Media",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on seven Jewish colonial families; a short segment on the Levey brothers notes Barnett's 1,000-seat Theatre Royal of 1833.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

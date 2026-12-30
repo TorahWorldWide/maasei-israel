@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -637,6 +637,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m3",
     "m18",
     "m19"
@@ -1765,6 +1766,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=jadZ2_-JHVI",
+   "youtube_id": "jadZ2_-JHVI",
+   "source_page": "https://www.youtube.com/watch?v=jadZ2_-JHVI",
+   "source_name": "Institut français d'archéologie orientale",
+   "credit": "Institut français d'archéologie orientale",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של איסטוון אורמוש על ספרו, ובה הוא מסביר כיצד הרץ תכנן את רחוב קהיר בתערוכת שיקגו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

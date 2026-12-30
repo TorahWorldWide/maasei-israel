@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m24"
  ],
  "glance": [
   {
@@ -531,6 +531,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m1",
     "m3",
     "m6",
@@ -741,6 +742,8 @@
     ]
    ],
    "media": [
+    "m25",
+    "m26",
     "m10",
     "m11",
     "m12",
@@ -1697,6 +1700,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fYXkRd4j1h0",
+   "youtube_id": "fYXkRd4j1h0",
+   "source_page": "https://www.youtube.com/watch?v=fYXkRd4j1h0",
+   "source_name": "Violin Pilgrimages",
+   "credit": "Violin Pilgrimages",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English overview of Joseph Joachim's life, describing his 1844 London debut in Beethoven's concerto despite the Philharmonic's age rule.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fTHdIna14fs",
+   "youtube_id": "fTHdIna14fs",
+   "source_page": "https://www.youtube.com/watch?v=fTHdIna14fs",
+   "source_name": "Deutsche Grammophon - DG",
+   "credit": "Deutsche Grammophon - DG",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Trailer for violinist Daniel Hope's album honoring Joseph Joachim, presented as the great, now nearly forgotten violinist of the Romantic era.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DbqmZBcf_98",
+   "youtube_id": "DbqmZBcf_98",
+   "source_page": "https://www.youtube.com/watch?v=DbqmZBcf_98",
+   "source_name": "Sotheby's",
+   "credit": "Sotheby's",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Mostly in Italian and English: a Sotheby's film on a 1714 Stradivarius once owned by Joachim, possibly used at the Brahms concerto premiere.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "it"
+  },
   {
    "id": "m1",
    "kind": "image",

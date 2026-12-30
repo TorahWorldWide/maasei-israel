@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -278,6 +278,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m5"
    ]
   },
@@ -348,6 +349,10 @@
     ]
    ],
    "media": [
+    "m15",
+    "m16",
+    "m17",
+    "m19",
     "m2",
     "m4"
    ]
@@ -1756,6 +1761,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kf0rPiZjLWg",
+   "youtube_id": "kf0rPiZjLWg",
+   "source_page": "https://www.youtube.com/watch?v=kf0rPiZjLWg",
+   "source_name": "Hellmuth Chlebowsky",
+   "credit": "Hellmuth Chlebowsky",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German documentary on Red Vienna explaining how Hugo Breitner's housing tax and luxury levies funded tens of thousands of city flats.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sZ7GJeliiXQ",
+   "youtube_id": "sZ7GJeliiXQ",
+   "source_page": "https://www.youtube.com/watch?v=sZ7GJeliiXQ",
+   "source_name": "The Tenant",
+   "credit": "The Tenant",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A detailed money trail through Red Vienna: who really paid for the flats, and how much of the cost Hugo Breitner's housing tax covered.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=v4DPehDfYSk",
+   "youtube_id": "v4DPehDfYSk",
+   "source_page": "https://www.youtube.com/watch?v=v4DPehDfYSk",
+   "source_name": "Viagens Maravilha",
+   "credit": "Viagens Maravilha",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese documentary on life in Austria, with a section on how Hugo Breitner's housing tax paid for workers' homes in Vienna.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5pv_kKlcm2I",
+   "youtube_id": "5pv_kKlcm2I",
+   "source_page": "https://www.youtube.com/watch?v=5pv_kKlcm2I",
+   "source_name": "Cities Of Prosperity",
+   "credit": "Cities Of Prosperity",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "On Vienna as landlord: how Hugo Breitner taxed champagne, racehorses and large flats to fund city homes, and the threats against him.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ePHubq7efvI",
+   "youtube_id": "ePHubq7efvI",
+   "source_page": "https://www.youtube.com/watch?v=ePHubq7efvI",
+   "source_name": "Built Stories",
+   "credit": "Built Stories",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An explainer on Vienna's public housing that shows how Hugo Breitner's luxury levies and housing tax paid for building without debt.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

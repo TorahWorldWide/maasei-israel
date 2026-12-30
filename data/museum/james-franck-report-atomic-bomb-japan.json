@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -340,6 +340,8 @@
     ]
    ],
    "media": [
+    "m21",
+    "m22",
     "m6",
     "m7",
     "m8",
@@ -540,6 +542,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m2"
    ]
   },
@@ -1727,6 +1730,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_gvH-I4xC1I",
+   "youtube_id": "_gvH-I4xC1I",
+   "source_page": "https://www.youtube.com/watch?v=_gvH-I4xC1I",
+   "source_name": "Hitorium",
+   "credit": "Hitorium",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על החלטת הפצצה, המתאר את הצעת קבוצתו של ג׳יימס פרנק להדגים את הנשק במדבר או באי ריק",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MCJl3-pHGuU",
+   "youtube_id": "MCJl3-pHGuU",
+   "source_page": "https://www.youtube.com/watch?v=MCJl3-pHGuU",
+   "source_name": "Dr. Jorge S. Diaz",
+   "credit": "Dr. Jorge S. Diaz",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הסבר מפורט על ניסוי פרנק והרץ שזיכה בפרס נובל, ובסופו קטע ארכיון שבו ג׳יימס פרנק עצמו מדבר על הניסוי.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0yqusyCnQg8",
+   "youtube_id": "0yqusyCnQg8",
+   "source_page": "https://www.youtube.com/watch?v=0yqusyCnQg8",
+   "source_name": "Faktenshop",
+   "credit": "Faktenshop",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על טיהור אוניברסיטת גטינגן בשנת 1933, המתאר את התפטרותו של ג׳יימס פרנק וסירובו לחסות בפטור",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

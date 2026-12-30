@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m21"
  ],
  "glance": [
   {
@@ -164,6 +164,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m6",
     "m7",
     "m16",
@@ -376,7 +377,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m22"
+   ]
   },
   {
    "id": "s5",
@@ -1673,6 +1676,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vpR1hUJWGPU",
+   "youtube_id": "vpR1hUJWGPU",
+   "source_page": "https://www.youtube.com/watch?v=vpR1hUJWGPU",
+   "source_name": "Agma",
+   "credit": "Agma",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Webinar on river administrations; Ran Parchi of the Sharon Drainage Authority describes the Alexander River administration and its fight on pollution.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yZnNR36MSCI",
+   "youtube_id": "yZnNR36MSCI",
+   "source_page": "https://www.youtube.com/watch?v=yZnNR36MSCI",
+   "source_name": "Wetlands International",
+   "credit": "Wetlands International",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Planner Amos Brandeis recalls the Alexander River project with Palestinians, secret meetings in a hospital and the 2003 prize.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m23"
  ],
  "glance": [
   {
@@ -635,6 +635,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m19",
     "m20",
     "m21"
@@ -1636,6 +1637,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SBt3mfmgsds",
+   "youtube_id": "SBt3mfmgsds",
+   "source_page": "https://www.youtube.com/watch?v=SBt3mfmgsds",
+   "source_name": "Joms, Ano Ba?",
+   "credit": "Joms, Ano Ba?",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on the Filipino word kapwa, with a short part on the Manila book of 1593 that Rosenwald bought and gave to the Library of Congress.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

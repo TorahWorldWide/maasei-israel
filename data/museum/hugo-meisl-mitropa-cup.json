@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -419,7 +419,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s6",
@@ -558,6 +560,7 @@
     ]
    ],
    "media": [
+    "m9",
     "m7"
    ]
   },
@@ -1692,6 +1695,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7Dr0ux1dnDo",
+   "youtube_id": "7Dr0ux1dnDo",
+   "source_page": "https://www.youtube.com/watch?v=7Dr0ux1dnDo",
+   "source_name": "BRENNPUNKT ORANGE",
+   "credit": "BRENNPUNKT ORANGE",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט בגרמנית: נכדיו של מייזל, אנדראס ווולפגנג האפר, מספרים על ייסוד גביע מיטרופה בוונציה בשנת 1927",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=xih6c5MWyyg",
+   "youtube_id": "xih6c5MWyyg",
+   "source_page": "https://www.youtube.com/watch?v=xih6c5MWyyg",
+   "source_name": "17 Laws Guy",
+   "credit": "17 Laws Guy",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט באנגלית על הגמר הראשון של גביע מיטרופה בשנת 1927 ועל המטרות שהציב מייזל בהקמת המפעל",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

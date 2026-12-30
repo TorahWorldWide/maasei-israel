@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -177,6 +177,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m6",
     "m7"
    ]
@@ -341,6 +342,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m3",
     "m4"
    ]
@@ -411,6 +413,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m11"
    ]
   },
@@ -586,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -1665,6 +1670,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0ezXndspdSk",
+   "youtube_id": "0ezXndspdSk",
+   "source_page": "https://www.youtube.com/watch?v=0ezXndspdSk",
+   "source_name": "Dia Reinhardt",
+   "credit": "Dia Reinhardt",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Carnegie Hall tribute for Berlin's 100th birthday in 1988, with a segment on the song's royalties going to the Boy and Girl Scouts.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b1rKQReqJZg",
+   "youtube_id": "b1rKQReqJZg",
+   "source_page": "https://www.youtube.com/watch?v=b1rKQReqJZg",
+   "source_name": "Andy Brattain",
+   "credit": "Andy Brattain",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The original first radio broadcast of 1938: Kate Smith introduces Berlin's God Bless America and sings it for the first time.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DV9uq8z2k5E",
+   "youtube_id": "DV9uq8z2k5E",
+   "source_page": "https://www.youtube.com/watch?v=DV9uq8z2k5E",
+   "source_name": "CBS Sunday Morning",
+   "credit": "CBS Sunday Morning",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "CBS Sunday Morning profile of Berlin; granddaughter Katherine Swett recalls the trunk song and the antisemitic attacks on it.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sxO7D0fcxFo",
+   "youtube_id": "sxO7D0fcxFo",
+   "source_page": "https://www.youtube.com/watch?v=sxO7D0fcxFo",
+   "source_name": "art/research",
+   "credit": "art/research",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "BBC clip on the Jewish legacy in musicals: a curator describes Berlin's pogrom memory, his arrival at Ellis Island and his cantor father.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

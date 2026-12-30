@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -155,7 +155,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8"
+   ]
   },
   {
    "id": "s2",
@@ -1579,6 +1581,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N7V-RlTmSCc",
+   "youtube_id": "N7V-RlTmSCc",
+   "source_page": "https://www.youtube.com/watch?v=N7V-RlTmSCc",
+   "source_name": "UMBCtube",
+   "credit": "UMBCtube",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של פרופ׳ קרול מקאן על תולדות תכנון המשפחה במרילנד, כולל המרפאה של בסי מוזס והסניף לנשים שחורות",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

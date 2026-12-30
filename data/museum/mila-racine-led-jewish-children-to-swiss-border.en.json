@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -691,6 +691,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m2",
     "m6",
     "m7"
@@ -1700,6 +1701,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MWapKyef_KM",
+   "youtube_id": "MWapKyef_KM",
+   "source_page": "https://www.youtube.com/watch?v=MWapKyef_KM",
+   "source_name": "Inside WW2",
+   "credit": "Inside WW2",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English video on Marianne Cohn, who took over Mila Racine's border route after Mila's arrest with 32 children near Saint-Julien.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

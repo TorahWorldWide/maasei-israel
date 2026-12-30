@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m24"
  ],
  "glance": [
   {
@@ -289,6 +289,7 @@
     ]
    ],
    "media": [
+    "m27",
     "m2",
     "m5",
     "m9"
@@ -545,6 +546,8 @@
     ]
    ],
    "media": [
+    "m24",
+    "m25",
     "m1",
     "m3",
     "m11",
@@ -733,6 +736,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m22"
    ]
   }
@@ -1605,6 +1609,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RKcoOZcx7hE",
+   "youtube_id": "RKcoOZcx7hE",
+   "source_page": "https://www.youtube.com/watch?v=RKcoOZcx7hE",
+   "source_name": "Classical Art",
+   "credit": "Classical Art",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באנגלית על חייו של לסר אורי, ציורי הלילה והגשם שלו בברלין והיריבות עם מקס ליברמן",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eEWUEeuL_D0",
+   "youtube_id": "eEWUEeuL_D0",
+   "source_page": "https://www.youtube.com/watch?v=eEWUEeuL_D0",
+   "source_name": "Bayerischer Rundfunk",
+   "credit": "Bayerischer Rundfunk",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה בגרמנית: מומחים מאשרים פסטל מקורי של לסר אורי ובו רחוב בברלין, שנמכר אחר כך בכריסטיס במחיר שיא",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RHvNfZpURQk",
+   "youtube_id": "RHvNfZpURQk",
+   "source_page": "https://www.youtube.com/watch?v=RHvNfZpURQk",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "דיווח חדשות באנגלית משנת 1999: ציור של לסר אורי שאבד במכירה כפויה בימי הנאצים הוחזר בניו יורק, ונכד האספן מדבר",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m27",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=feDpNGibB-o",
+   "youtube_id": "feDpNGibB-o",
+   "source_page": "https://www.youtube.com/watch?v=feDpNGibB-o",
+   "source_name": "AUCTIONATA Paddle8 AG",
+   "credit": "AUCTIONATA Paddle8 AG",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע קצר בגרמנית מבית מכירות: מומחה מציג ציור בית קפה של לסר אורי ואת משחק הצבע וההשתקפויות בו",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

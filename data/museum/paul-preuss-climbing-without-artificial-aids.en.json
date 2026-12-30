@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m22"
  ],
  "glance": [
   {
@@ -275,6 +275,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m3",
     "m4",
     "m8",
@@ -359,6 +360,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m2",
     "m7",
     "m13"
@@ -454,6 +456,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m9"
    ]
   },
@@ -583,6 +586,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m11",
     "m12",
     "m14"
@@ -757,6 +761,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m5"
    ]
   }
@@ -1572,6 +1577,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=x9U_z0EwpAA",
+   "youtube_id": "x9U_z0EwpAA",
+   "source_page": "https://www.youtube.com/watch?v=x9U_z0EwpAA",
+   "source_name": "Bergwelten",
+   "credit": "Bergwelten",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: guide Hanspeter Eisendle climbs Preuss's 1911 solo route on the tower's east face and retells how Mina and Relly got engaged below.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7gK3foWcPeA",
+   "youtube_id": "7gK3foWcPeA",
+   "source_page": "https://www.youtube.com/watch?v=7gK3foWcPeA",
+   "source_name": "wwwWILDFOTOat",
+   "credit": "wwwWILDFOTOat",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In German: documentary on Paul Preuss's free climbing without pitons, his love of nature and wildlife, and his routes above Altaussee.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9y68_xlOjbQ",
+   "youtube_id": "9y68_xlOjbQ",
+   "source_page": "https://www.youtube.com/watch?v=9y68_xlOjbQ",
+   "source_name": "Fatally Curious",
+   "credit": "Fatally Curious",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Narrated history of free soloing that opens with Paul Preuss, his rejection of artificial aids and his fatal solo climb in 1913.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=04p6b2zzy1g",
+   "youtube_id": "04p6b2zzy1g",
+   "source_page": "https://www.youtube.com/watch?v=04p6b2zzy1g",
+   "source_name": "ARF - Ausseer Regionalfernsehen",
+   "credit": "ARF - Ausseer Regionalfernsehen",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German-language report on the 2023 Paul Preuss Prize in Bolzano, where Reinhold Messner spoke and Marko Prezelj was honoured.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iJmjekVVsws",
+   "youtube_id": "iJmjekVVsws",
+   "source_page": "https://www.youtube.com/watch?v=iJmjekVVsws",
+   "source_name": "Dose of Disturbia",
+   "credit": "Dose of Disturbia",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Narrated video on free solo dangers that tells of Preuss's 1911 rope-free solo on the Campanile Basso, his rules and his 1913 fall.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m16"
  ],
  "glance": [
   {
@@ -289,6 +289,10 @@
     ]
    ],
    "media": [
+    "m16",
+    "m17",
+    "m19",
+    "m20",
     "m3"
    ]
   },
@@ -757,6 +761,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m12",
     "m13",
     "m14",
@@ -1704,6 +1709,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Gng5b2_a_Ko",
+   "youtube_id": "Gng5b2_a_Ko",
+   "source_page": "https://www.youtube.com/watch?v=Gng5b2_a_Ko",
+   "source_name": "John Hall",
+   "credit": "John Hall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Marie Rambert recalls the hard counts of The Rite of Spring and the uproar at its premiere, with Nijinsky counting in the wings.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uUWB68tlMo4",
+   "youtube_id": "uUWB68tlMo4",
+   "source_page": "https://www.youtube.com/watch?v=uUWB68tlMo4",
+   "source_name": "John Hall",
+   "credit": "John Hall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Marie Rambert recalls Nijinsky's famous leap in Le Spectre de la Rose and the unmatched impression he made on her.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=BIn5k_J2Dmo",
+   "youtube_id": "BIn5k_J2Dmo",
+   "source_page": "https://www.youtube.com/watch?v=BIn5k_J2Dmo",
+   "source_name": "CGTN Europe",
+   "credit": "CGTN Europe",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "CGTN Europe report on Rambert's centenary tour of China, with archive footage of its 1957 visit as the first Western dance company there.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=EHh9IUvDqVk",
+   "youtube_id": "EHh9IUvDqVk",
+   "source_page": "https://www.youtube.com/watch?v=EHh9IUvDqVk",
+   "source_name": "John Hall",
+   "credit": "John Hall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Marie Rambert describes Diaghilev's tireless work, his taste and his idea of having great painters design ballets.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=40TNge59OKs",
+   "youtube_id": "40TNge59OKs",
+   "source_page": "https://www.youtube.com/watch?v=40TNge59OKs",
+   "source_name": "John Hall",
+   "credit": "John Hall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Marie Rambert describes Nijinsky's jump and how he became each role, from Petrushka to The Afternoon of a Faun.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -42,7 +42,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -438,6 +438,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m11",
     "m1"
    ]
   },
@@ -1558,6 +1560,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9j8jAMR80jE",
+   "youtube_id": "9j8jAMR80jE",
+   "source_page": "https://www.youtube.com/watch?v=9j8jAMR80jE",
+   "source_name": "תשתיות פורטל תשתיות סביבה ואנרגיה",
+   "credit": "תשתיות פורטל תשתיות סביבה ואנרגיה",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון עם צבי תבור, שמספר איך שיפר בטריק פיזיקלי את יעילות דודי השמש הגרועים שמצא בארץ",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RoOuceMskfk",
+   "youtube_id": "RoOuceMskfk",
+   "source_page": "https://www.youtube.com/watch?v=RoOuceMskfk",
+   "source_name": "אלטרנטיבה- הפודקאסט",
+   "credit": "אלטרנטיבה- הפודקאסט",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פרק פודקאסט שבו איתן פרנס מספר על פגישתו עם צבי תבור ועל המשטח השחור שהפך את דוד השמש ליעיל",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

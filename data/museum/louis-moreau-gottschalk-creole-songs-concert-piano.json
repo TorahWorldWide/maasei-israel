@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -448,6 +448,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m9"
    ]
   },
@@ -1716,6 +1717,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=AHr8VtO-oW4",
+   "youtube_id": "AHr8VtO-oW4",
+   "source_page": "https://www.youtube.com/watch?v=AHr8VtO-oW4",
+   "source_name": "The Lyric Duo",
+   "credit": "The Lyric Duo",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "אנתוני אולסון סוקר את חיי גוטשלק ומספר שבמבולה נשענת על שיר ששמע מסבתו ומהשפחה שלה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

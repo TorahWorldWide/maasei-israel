@@ -64,7 +64,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -458,7 +458,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -548,7 +550,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -585,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -634,7 +640,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -1621,6 +1630,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Z_uKSmXPzIc",
+   "youtube_id": "Z_uKSmXPzIc",
+   "source_page": "https://www.youtube.com/watch?v=Z_uKSmXPzIc",
+   "source_name": "Sephardic Genealogy",
+   "credit": "Sephardic Genealogy",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A lecture on Moses and Judith Montefiore, including his 1840 mission to Alexandria and to the Sultan over the Damascus libel.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ddKO6HU8Cks",
+   "youtube_id": "ddKO6HU8Cks",
+   "source_page": "https://www.youtube.com/watch?v=ddKO6HU8Cks",
+   "source_name": "Sam Aronow",
+   "credit": "Sam Aronow",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Sam Aronow's detailed history of the Damascus Affair, from the false accusation through the Montefiore and Crémieux mission to the release.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HWE88xB71PU",
+   "youtube_id": "HWE88xB71PU",
+   "source_page": "https://www.youtube.com/watch?v=HWE88xB71PU",
+   "source_name": "davidlittmanUN",
+   "credit": "davidlittmanUN",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "David Littman's UN Human Rights Council speech on the 1840 Damascus blood libel, its modern revival and Father Thomas's epitaph.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w7YHvQUFors",
+   "youtube_id": "w7YHvQUFors",
+   "source_page": "https://www.youtube.com/watch?v=w7YHvQUFors",
+   "source_name": "The Western Sephardim",
+   "credit": "The Western Sephardim",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A lecture from Bevis Marks synagogue on Moses Montefiore, telling how he won the Damascus prisoners' release and a declaration against the libel.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mE0OdUWRBQ4",
+   "youtube_id": "mE0OdUWRBQ4",
+   "source_page": "https://www.youtube.com/watch?v=mE0OdUWRBQ4",
+   "source_name": "Explaining History",
+   "credit": "Explaining History",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A podcast reading historian Jonathan Frankel on the Damascus Affair and the public campaign Montefiore and Crémieux waged for the accused.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

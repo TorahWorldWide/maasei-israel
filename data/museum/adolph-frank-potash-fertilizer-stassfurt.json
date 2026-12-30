@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -152,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -213,6 +215,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m6"
    ]
   },
@@ -363,6 +366,7 @@
     ]
    ],
    "media": [
+    "m9",
     "m1"
    ]
   },
@@ -1553,6 +1557,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MPkuZrPRdoY",
+   "youtube_id": "MPkuZrPRdoY",
+   "source_page": "https://www.youtube.com/watch?v=MPkuZrPRdoY",
+   "source_name": "orecast ",
+   "credit": "orecast ",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על כרייה בשטספורט, ובו קטע קצר על מלח הפסולת ועל מפעל האשלג של אדולף פרנק משנת 1861",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=a-m7yq4viWQ",
+   "youtube_id": "a-m7yq4viWQ",
+   "source_page": "https://www.youtube.com/watch?v=a-m7yq4viWQ",
+   "source_name": "Elements & Empires",
+   "credit": "Elements & Empires",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בתולדות האשלג, ובו קטע על כימאי מבית חרושת לסוכר בשטספורט שהפך את מלחי הפסולת לדשן והקים מפעל",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fyB4JZBi3Xs",
+   "youtube_id": "fyB4JZBi3Xs",
+   "source_page": "https://www.youtube.com/watch?v=fyB4JZBi3Xs",
+   "source_name": "Kalenderblatt",
+   "credit": "Kalenderblatt",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פינת לוח שנה ברדיו בגרמנית לציון הולדת אדולף פרנק, על מלחי הפסולת שהפך לדשן אשלג ועל המפעל שהקים",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

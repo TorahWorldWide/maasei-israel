@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -177,6 +177,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m6",
     "m7"
    ]
@@ -341,6 +342,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m3",
     "m4"
    ]
@@ -411,6 +413,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m11"
    ]
   },
@@ -586,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -1665,6 +1670,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0ezXndspdSk",
+   "youtube_id": "0ezXndspdSk",
+   "source_page": "https://www.youtube.com/watch?v=0ezXndspdSk",
+   "source_name": "Dia Reinhardt",
+   "credit": "Dia Reinhardt",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "חגיגת יום הולדתו המאה של ברלין בקרנגי הול בשנת 1988, ובה קטע על התמלוגים שהלכו לצופים ולצופות",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b1rKQReqJZg",
+   "youtube_id": "b1rKQReqJZg",
+   "source_page": "https://www.youtube.com/watch?v=b1rKQReqJZg",
+   "source_name": "Andy Brattain",
+   "credit": "Andy Brattain",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הקלטת השידור הראשון בשנת 1938, שבו קייט סמית מציגה את השיר של ברלין ושרה אותו לראשונה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DV9uq8z2k5E",
+   "youtube_id": "DV9uq8z2k5E",
+   "source_page": "https://www.youtube.com/watch?v=DV9uq8z2k5E",
+   "source_name": "CBS Sunday Morning",
+   "credit": "CBS Sunday Morning",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה של סי בי אס על חיי ברלין, ונכדתו קתרין סוויט מספרת על השיר מן התיבה ועל ההתנגדות האנטישמית לו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=sxO7D0fcxFo",
+   "youtube_id": "sxO7D0fcxFo",
+   "source_page": "https://www.youtube.com/watch?v=sxO7D0fcxFo",
+   "source_name": "art/research",
+   "credit": "art/research",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע מסדרת הבי בי סי: אוצר מתאר את זיכרון הפוגרום של ברלין, את הגעתו לאליס איילנד ואת אביו החזן",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -152,6 +152,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m9"
    ]
   },
@@ -266,6 +267,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m3"
    ]
   },
@@ -337,6 +339,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m4",
     "m5"
    ]
@@ -659,6 +662,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m13",
     "m7"
    ]
   },
@@ -1884,6 +1889,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Jz1i5AFqlTY",
+   "youtube_id": "Jz1i5AFqlTY",
+   "source_page": "https://www.youtube.com/watch?v=Jz1i5AFqlTY",
+   "source_name": "Red Shadow",
+   "credit": "Red Shadow",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון תיעודי ארוך על לינה שטרן, מילדותה בליבאו ועד גילוי המחסום בז'נבה, המשפט, הגלות והחזרה למעבדה.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SLEWOxBCE1k",
+   "youtube_id": "SLEWOxBCE1k",
+   "source_page": "https://www.youtube.com/watch?v=SLEWOxBCE1k",
+   "source_name": "Dictators Files: The Dark Side of Power",
+   "credit": "Dictators Files: The Dark Side of Power",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מסופר על לינה שטרן, מהמחסום שהגדירה בז'נבה ועד מעצרה, המשפט הסודי והגלות בקזחסטן.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6Emno4uNXQI",
+   "youtube_id": "6Emno4uNXQI",
+   "source_page": "https://www.youtube.com/watch?v=6Emno4uNXQI",
+   "source_name": "Rotes Archiv",
+   "credit": "Rotes Archiv",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית על לינה שטרן, מז'נבה ועד המשפט, המפריד בזהירות בין עובדות מתועדות לבין אגדות.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=32o235p7Xq8",
+   "youtube_id": "32o235p7Xq8",
+   "source_page": "https://www.youtube.com/watch?v=32o235p7Xq8",
+   "source_name": "Dr. Samuel Dalle Laste",
+   "credit": "Dr. Samuel Dalle Laste",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בפורטוגזית: הרופא סמואל דאלה לסטה מסביר על מחסום הדם מוח ומזכיר בקצרה את ארליך, גולדמן ושטרן.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "related",
+   "spoken": "pt"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=KmyG6Gvq3j4",
+   "youtube_id": "KmyG6Gvq3j4",
+   "source_page": "https://www.youtube.com/watch?v=KmyG6Gvq3j4",
+   "source_name": "Ahsin-Akhlaq",
+   "credit": "Ahsin-Akhlaq",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט מדע על מחסום הדם והמוח שמספר כיצד לינה שטרן הראתה שהוא בררני וקראה לו בשמו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "hi"
+  },
   {
    "id": "m1",
    "kind": "image",

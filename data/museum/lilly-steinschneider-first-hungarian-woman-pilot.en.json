@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -484,6 +484,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m4",
     "m5"
    ]
@@ -1663,6 +1664,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ZmxUi2HjcPI",
+   "youtube_id": "ZmxUi2HjcPI",
+   "source_page": "https://www.youtube.com/watch?v=ZmxUi2HjcPI",
+   "source_name": "B. irodalom",
+   "credit": "B. irodalom",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Hungarian video on Lilly Steinschneider, the first Hungarian woman pilot.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "hu"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D-DAskK0WLw",
+   "youtube_id": "D-DAskK0WLw",
+   "source_page": "https://www.youtube.com/watch?v=D-DAskK0WLw",
+   "source_name": "Hungarikumok Gyűjteménye",
+   "credit": "Hungarikumok Gyűjteménye",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Hungarian radio segment on Lilly Steinschneider, from a Kossuth Radio series.",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "hu"
+  },
   {
    "id": "m1",
    "kind": "image",

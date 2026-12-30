@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -266,6 +266,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m3"
    ]
   },
@@ -430,7 +431,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -513,6 +516,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m13",
     "m1"
    ]
   },
@@ -555,7 +560,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1581,6 +1588,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TRYmM5JYtc8",
+   "youtube_id": "TRYmM5JYtc8",
+   "source_page": "https://www.youtube.com/watch?v=TRYmM5JYtc8",
+   "source_name": "Forgotten American Toys",
+   "credit": "Forgotten American Toys",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Long documentary that opens with George Lerner's own kit and traces why Mr. Potato Head was sold for years with no potato.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wVgTmNzG8Ac",
+   "youtube_id": "wVgTmNzG8Ac",
+   "source_page": "https://www.youtube.com/watch?v=wVgTmNzG8Ac",
+   "source_name": "Seize the Play",
+   "credit": "Seize the Play",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Explainer on how George Lerner thought up Mr. Potato Head, why firms balked at playing with food, and how Hasbro took it on.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bV_V0cPwoP0",
+   "youtube_id": "bV_V0cPwoP0",
+   "source_page": "https://www.youtube.com/watch?v=bV_V0cPwoP0",
+   "source_name": "HistoryPod",
+   "credit": "HistoryPod",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short history clip: Lerner's idea, its sale to a cereal maker, Hasbro's buyback and the toy's launch on May 1, 1952.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=t0cW3NR5_0s",
+   "youtube_id": "t0cW3NR5_0s",
+   "source_page": "https://www.youtube.com/watch?v=t0cW3NR5_0s",
+   "source_name": "Amerastalgia",
+   "credit": "Amerastalgia",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Nostalgic video on how George Lerner's face parts went from cereal prize to the first toy advertised on TV, with no potato included.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qahqEPintjA",
+   "youtube_id": "qahqEPintjA",
+   "source_page": "https://www.youtube.com/watch?v=qahqEPintjA",
+   "source_name": "Legacy Of Innovation",
+   "credit": "Legacy Of Innovation",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Segment on toys that changed Christmas: Lerner's rejected idea, the cereal prize, and Hasbro's 1952 TV ad aimed at kids.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

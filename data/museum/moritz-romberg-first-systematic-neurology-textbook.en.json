@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -464,7 +464,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -616,7 +619,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s9",
@@ -1613,6 +1618,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ayGpWqDcNpU",
+   "youtube_id": "ayGpWqDcNpU",
+   "source_page": "https://www.youtube.com/watch?v=ayGpWqDcNpU",
+   "source_name": "Richard “Rick” Barohn",
+   "credit": "Richard “Rick” Barohn",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Neurologist Rick Barohn opens a history of German neurology with Romberg, his pioneering textbook and the sign named after him.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LdotzLj_69I",
+   "youtube_id": "LdotzLj_69I",
+   "source_page": "https://www.youtube.com/watch?v=LdotzLj_69I",
+   "source_name": "Nursing School Explained",
+   "credit": "Nursing School Explained",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A short nursing demonstration showing step by step how to perform the Romberg test, checking for sway with eyes open and then closed.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-JqvEhUgIqo",
+   "youtube_id": "-JqvEhUgIqo",
+   "source_page": "https://www.youtube.com/watch?v=-JqvEhUgIqo",
+   "source_name": "The Neurology Lounge",
+   "credit": "The Neurology Lounge",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In a neurology podcast, Ibrahim Imam names Romberg the first of five pioneers of neurology, citing his sign and his textbook.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

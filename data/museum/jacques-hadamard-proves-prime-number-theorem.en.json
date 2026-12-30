@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -405,7 +405,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -1579,6 +1582,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dnaweG_IIPU",
+   "youtube_id": "dnaweG_IIPU",
+   "source_page": "https://www.youtube.com/watch?v=dnaweG_IIPU",
+   "source_name": "Matemáticas para dormir",
+   "credit": "Matemáticas para dormir",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish-language video on Jacques Hadamard's life and his 1896 proof of the prime number theorem using the zeta function.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lkJ4v95PSTU",
+   "youtube_id": "lkJ4v95PSTU",
+   "source_page": "https://www.youtube.com/watch?v=lkJ4v95PSTU",
+   "source_name": "MathTel",
+   "credit": "MathTel",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Hindi-language birthday tribute to Hadamard: his early weakness in arithmetic and his 1896 proof of the prime number theorem.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "hi"
+  },
   {
    "id": "m1",
    "kind": "image",

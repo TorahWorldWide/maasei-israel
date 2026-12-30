@@ -712,6 +712,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m7",
     "m8",
     "m9",
@@ -1654,6 +1655,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-MCVbOCh1yU",
+   "youtube_id": "-MCVbOCh1yU",
+   "source_page": "https://www.youtube.com/watch?v=-MCVbOCh1yU",
+   "source_name": "Berlin Institute of Health",
+   "credit": "Berlin Institute of Health",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German video of the opening of the research centre named after Rahel Hirsch at the Charité in Berlin, 19 January 2023.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

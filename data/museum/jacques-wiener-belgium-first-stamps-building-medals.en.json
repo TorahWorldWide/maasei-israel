@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -431,6 +431,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m1",
     "m2"
    ]
@@ -1620,6 +1621,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qTHh0TN_M1U",
+   "youtube_id": "qTHh0TN_M1U",
+   "source_page": "https://www.youtube.com/watch?v=qTHh0TN_M1U",
+   "source_name": "Stamp Vault",
+   "credit": "Stamp Vault",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Stamp Vault documentary on how Jacques Wiener led the making of Belgium's 1849 Epaulettes stamps and the debate over who engraved them.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

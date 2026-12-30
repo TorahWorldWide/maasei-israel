@@ -171,6 +171,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m1",
     "m2",
     "m3",
@@ -1655,6 +1656,23 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Dgq-h2Upeb0",
+   "youtube_id": "Dgq-h2Upeb0",
+   "source_page": "https://www.youtube.com/watch?v=Dgq-h2Upeb0",
+   "source_name": "My Footage",
+   "credit": "My Footage",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short archive footage of a village destroyed in the Buin Zahra earthquake, Iran, 1962.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related"
+  },
   {
    "id": "m1",
    "kind": "image",

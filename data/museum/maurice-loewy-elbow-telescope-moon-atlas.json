@@ -211,6 +211,8 @@
     ]
    ],
    "media": [
+    "m23",
+    "m24",
     "m3"
    ]
   },
@@ -1741,6 +1743,41 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kjmpys-iL8g",
+   "youtube_id": "kjmpys-iL8g",
+   "source_page": "https://www.youtube.com/watch?v=kjmpys-iL8g",
+   "source_name": "HuntleyFilmArchives",
+   "credit": "HuntleyFilmArchives",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט ארכיון משנות השישים ממצפה הכוכבים של פריז, המקום שבו עבד לוי",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=I4lf4A0w6To",
+   "youtube_id": "I4lf4A0w6To",
+   "source_page": "https://www.youtube.com/watch?v=I4lf4A0w6To",
+   "source_name": "SLICE Docus",
+   "credit": "SLICE Docus",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בצרפתית על תולדות מצפה הכוכבים של פריז, שנוסד בשנת 1667",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

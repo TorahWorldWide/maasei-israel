@@ -47,7 +47,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -242,6 +242,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m1",
     "m2",
     "m3"
@@ -501,7 +502,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -1609,6 +1613,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DxHAAW5arzY",
+   "youtube_id": "DxHAAW5arzY",
+   "source_page": "https://www.youtube.com/watch?v=DxHAAW5arzY",
+   "source_name": "Caroline Stavis",
+   "credit": "Caroline Stavis",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Detailed film on the night Norbert Masur faced Himmler and won the release of 1,000 Jewish women from Ravensbrück.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qNfcF_Lj93o",
+   "youtube_id": "qNfcF_Lj93o",
+   "source_page": "https://www.youtube.com/watch?v=qNfcF_Lj93o",
+   "source_name": "Iron Ranks History",
+   "credit": "Iron Ranks History",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on Himmler's masseur Felix Kersten, following Masur's flight and the night meeting that won the release of Ravensbrück women.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6tEIHEtY_7U",
+   "youtube_id": "6tEIHEtY_7U",
+   "source_page": "https://www.youtube.com/watch?v=6tEIHEtY_7U",
+   "source_name": "WW2 Recap ",
+   "credit": "WW2 Recap ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Film on Himmler's Posen speech that ends with Norbert Masur's meeting with him and the release of 1,000 women from Ravensbrück.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

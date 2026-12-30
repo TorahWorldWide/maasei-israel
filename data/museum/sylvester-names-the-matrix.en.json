@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -414,6 +414,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m12",
     "m1"
    ]
   },
@@ -470,6 +472,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m5",
     "m6"
    ]
@@ -652,7 +655,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s10",
@@ -1683,6 +1688,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8vJLMXj1fc4",
+   "youtube_id": "8vJLMXj1fc4",
+   "source_page": "https://www.youtube.com/watch?v=8vJLMXj1fc4",
+   "source_name": "Pi in Pixels",
+   "credit": "Pi in Pixels",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An explainer on vectors and matrices that briefly tells how Sylvester named the matrix in 1850 and Cayley made it one object.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=57Guhkvglm0",
+   "youtube_id": "57Guhkvglm0",
+   "source_page": "https://www.youtube.com/watch?v=57Guhkvglm0",
+   "source_name": "Imperial College London",
+   "credit": "Imperial College London",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "1986 LMS lecture by Walter Ledermann on Cayley's 1858 matrix memoir, noting Sylvester had used the word matrix a few years earlier.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=j0LULICD_XI",
+   "youtube_id": "j0LULICD_XI",
+   "source_page": "https://www.youtube.com/watch?v=j0LULICD_XI",
+   "source_name": "HỌC ĐƯỜNG SỐ",
+   "credit": "HỌC ĐƯỜNG SỐ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In Vietnamese: a lesson on matrices telling how Sylvester, a Jew denied his degree, chose the name matrix in 1850, and Cayley built on it.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "vi"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fzE_72-AV-o",
+   "youtube_id": "fzE_72-AV-o",
+   "source_page": "https://www.youtube.com/watch?v=fzE_72-AV-o",
+   "source_name": "Almost Impossible Maths",
+   "credit": "Almost Impossible Maths",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Ancient China's grids lead to Sylvester naming the matrix in 1850 and his 1882 Baltimore talk with Cayley about matrix theory.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

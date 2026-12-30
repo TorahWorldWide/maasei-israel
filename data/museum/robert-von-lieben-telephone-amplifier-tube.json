@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -522,6 +522,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m1",
     "m3"
    ]
@@ -641,6 +642,8 @@
     ]
    ],
    "media": [
+    "m12",
+    "m13",
     "m4",
     "m6",
     "m10"
@@ -1608,6 +1611,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lWRRFi0E3aU",
+   "youtube_id": "lWRRFi0E3aU",
+   "source_page": "https://www.youtube.com/watch?v=lWRRFi0E3aU",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: האספן סלומו סוקול מפעיל שפופרת ליבן מקורית משנת 1913 ומודד את ההגברה שלה, הרגישה מאוד לחום",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OYiqLAnXwA4",
+   "youtube_id": "OYiqLAnXwA4",
+   "source_page": "https://www.youtube.com/watch?v=OYiqLAnXwA4",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: האספן סלומו סוקול בונה מגבר מאולתר עם שפופרת ליבן משנת 1913 ומספר מאיפה הגיעה אליו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dYhhvbIyTMI",
+   "youtube_id": "dYhhvbIyTMI",
+   "source_page": "https://www.youtube.com/watch?v=dYhhvbIyTMI",
+   "source_name": "Salomo Sokoll",
+   "credit": "Salomo Sokoll",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: האספן סלומו סוקול מראה מקרוב שפופרת ליבן מקורית ואת אריזתה ומסביר את חלקיה",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

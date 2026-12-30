@@ -56,7 +56,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -152,7 +152,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s2",
@@ -213,6 +215,7 @@
     ]
    ],
    "media": [
+    "m8",
     "m6"
    ]
   },
@@ -363,6 +366,7 @@
     ]
    ],
    "media": [
+    "m9",
     "m1"
    ]
   },
@@ -1553,6 +1557,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MPkuZrPRdoY",
+   "youtube_id": "MPkuZrPRdoY",
+   "source_page": "https://www.youtube.com/watch?v=MPkuZrPRdoY",
+   "source_name": "orecast ",
+   "credit": "orecast ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German video on Stassfurt's mining and sinking ground, with a short section on the waste salt heap and Adolph Frank's 1861 potash factory.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=a-m7yq4viWQ",
+   "youtube_id": "a-m7yq4viWQ",
+   "source_page": "https://www.youtube.com/watch?v=a-m7yq4viWQ",
+   "source_name": "Elements & Empires",
+   "credit": "Elements & Empires",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A history of potash, with a section on a Stassfurt sugar chemist who patented a way to turn the mine's waste salts into fertilizer.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fyB4JZBi3Xs",
+   "youtube_id": "fyB4JZBi3Xs",
+   "source_page": "https://www.youtube.com/watch?v=fyB4JZBi3Xs",
+   "source_name": "Kalenderblatt",
+   "credit": "Kalenderblatt",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German radio calendar piece by Thomas Hartmann marking Adolph Frank's birth, on how he turned waste salts into potash fertilizer.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

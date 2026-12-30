@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -318,6 +318,8 @@
     ]
    ],
    "media": [
+    "m14",
+    "m15",
     "m2",
     "m3",
     "m10"
@@ -395,7 +397,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s5",
@@ -457,7 +461,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s6",
@@ -1643,6 +1649,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U9SjsGNmmNk",
+   "youtube_id": "U9SjsGNmmNk",
+   "source_page": "https://www.youtube.com/watch?v=U9SjsGNmmNk",
+   "source_name": "Vergangenheitsblick",
+   "credit": "Vergangenheitsblick",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German documentary on the 1842 Hamburg fire: Heine's house is blown up, and he takes 8 million of the loan and waives his insurance.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=85fG9m5bGqA",
+   "youtube_id": "85fG9m5bGqA",
+   "source_page": "https://www.youtube.com/watch?v=85fG9m5bGqA",
+   "source_name": "Grandmother's VHS Collection",
+   "credit": "Grandmother's VHS Collection",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German ARTE film on Heinrich Heine; a scholar briefly notes uncle Salomon kept lending at low interest after Hamburg's 1842 fire.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=u7UqI4f0fR8",
+   "youtube_id": "u7UqI4f0fR8",
+   "source_page": "https://www.youtube.com/watch?v=u7UqI4f0fR8",
+   "source_name": "Letzte Stunden",
+   "credit": "Letzte Stunden",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German documentary on the three days of the 1842 Hamburg fire, including the blasting of Salomon Heine's house that halted it westward.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=diOMUsGQ6fk",
+   "youtube_id": "diOMUsGQ6fk",
+   "source_page": "https://www.youtube.com/watch?v=diOMUsGQ6fk",
+   "source_name": "Hamburger Morgenpost",
+   "credit": "Hamburger Morgenpost",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Morgenpost podcast read by Olaf Funda on Salomon Heine's life, the blasting of his bank in the 1842 fire and his rebuilding aid.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

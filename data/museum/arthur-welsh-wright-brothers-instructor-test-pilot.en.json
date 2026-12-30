@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -531,6 +531,7 @@
     ]
    ],
    "media": [
+    "m9",
     "m3"
    ]
   },
@@ -1738,6 +1739,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qGAbp_ycJmo",
+   "youtube_id": "qGAbp_ycJmo",
+   "source_page": "https://www.youtube.com/watch?v=qGAbp_ycJmo",
+   "source_name": "JewishNewsOne",
+   "credit": "JewishNewsOne",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A 2012 JN1 report at the College Park Aviation Museum, 100 years after Arthur Welsh's death, on his Wright work and fatal test crash.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

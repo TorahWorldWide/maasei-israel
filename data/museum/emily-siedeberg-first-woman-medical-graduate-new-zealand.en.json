@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -299,7 +299,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9"
+   ]
   },
   {
    "id": "s4",
@@ -1580,6 +1582,56 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=54KFv-wd5F4",
+   "youtube_id": "54KFv-wd5F4",
+   "source_page": "https://www.youtube.com/watch?v=54KFv-wd5F4",
+   "source_name": "My Favourite Dead Person",
+   "credit": "My Favourite Dead Person",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Video on the first woman doctor in New Zealand and the difficulties she met from teachers, classmates and even patients.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mcXkFdc-UD4",
+   "youtube_id": "mcXkFdc-UD4",
+   "source_page": "https://www.youtube.com/watch?v=mcXkFdc-UD4",
+   "source_name": "TreehutTV",
+   "credit": "TreehutTV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Episode on three New Zealand pioneers: doctor Emily Siedeberg, suffragist Kate Sheppard and mountaineer Constance Barnicoat.",
+   "illustrates": [],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8tPh0Ib5cZE",
+   "youtube_id": "8tPh0Ib5cZE",
+   "source_page": "https://www.youtube.com/watch?v=8tPh0Ib5cZE",
+   "source_name": "Our Health Journeys",
+   "credit": "Our Health Journeys",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Professor Cindy Farquhar on why she wrote a book about the first women doctors of Otago Medical School.",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

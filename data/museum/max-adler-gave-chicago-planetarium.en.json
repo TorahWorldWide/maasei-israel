@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -517,6 +517,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m1",
     "m2",
     "m7",
@@ -1624,6 +1625,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3tAiaYvaepo",
+   "youtube_id": "3tAiaYvaepo",
+   "source_page": "https://www.youtube.com/watch?v=3tAiaYvaepo",
+   "source_name": "Luis Gusto",
+   "credit": "Luis Gusto",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Luis Gusto tours the Adler Planetarium and tells how Max Adler and architect Ernest Grunsfeld Jr. visited Munich before building it.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

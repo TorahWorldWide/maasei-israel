@@ -64,7 +64,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -182,6 +182,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m3",
     "m4",
     "m7",
@@ -359,6 +360,8 @@
     ]
    ],
    "media": [
+    "m19",
+    "m21",
     "m1",
     "m2"
    ]
@@ -584,7 +587,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m20"
+   ]
   },
   {
    "id": "s8",
@@ -737,6 +742,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m5",
     "m14",
     "m15",
@@ -1570,6 +1576,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fc3qf2phFMg",
+   "youtube_id": "fc3qf2phFMg",
+   "source_page": "https://www.youtube.com/watch?v=fc3qf2phFMg",
+   "source_name": "Did You See?",
+   "credit": "Did You See?",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Colorized archive film of Houdini, on his disguised séance visits and Bess's own recorded words ending the ten-year wait for his message.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4iK1OgcsJT4",
+   "youtube_id": "4iK1OgcsJT4",
+   "source_page": "https://www.youtube.com/watch?v=4iK1OgcsJT4",
+   "source_name": "Terra X History",
+   "credit": "Terra X History",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A German documentary on Houdini's life, with his regret over the early medium act, his exposure of Margery, and disguised séance visits.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=N9a_X_Wt2zg",
+   "youtube_id": "N9a_X_Wt2zg",
+   "source_page": "https://www.youtube.com/watch?v=N9a_X_Wt2zg",
+   "source_name": "WILD ABOUT HARRY",
+   "credit": "WILD ABOUT HARRY",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "1970 documentary where friends and experts describe Houdini's disguises, his exposure of mediums and his $10,000 offer in Congress.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=4P3qBiB5LKU",
+   "youtube_id": "4P3qBiB5LKU",
+   "source_page": "https://www.youtube.com/watch?v=4P3qBiB5LKU",
+   "source_name": "Today I Found Out",
+   "credit": "Today I Found Out",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An explainer on Houdini's war on Spiritualism, from the Doyle séance and the Margery contest to the 1926 congressional hearings.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WPLnev8E5xg",
+   "youtube_id": "WPLnev8E5xg",
+   "source_page": "https://www.youtube.com/watch?v=WPLnev8E5xg",
+   "source_name": "Biographics",
+   "credit": "Biographics",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A biography of Houdini that covers his disguised séance visits, his detectives, the Margery case and his 1926 testimony in Congress.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

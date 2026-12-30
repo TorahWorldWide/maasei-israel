@@ -543,6 +543,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m6"
    ]
   },
@@ -774,6 +775,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m5",
     "m7",
     "m8",
@@ -1674,6 +1676,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QJUA75cbrBI",
+   "youtube_id": "QJUA75cbrBI",
+   "source_page": "https://www.youtube.com/watch?v=QJUA75cbrBI",
+   "source_name": "Eliana Gurfinkiel",
+   "credit": "Eliana Gurfinkiel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר בצרפתית על קארל לוץ, הדיפלומט השוויצרי שהנפיק ליהודי בודפשט מכתבי חסות והעמיד בניינים בחסות שווייץ",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=V-mK4kI2ptg",
+   "youtube_id": "V-mK4kI2ptg",
+   "source_page": "https://www.youtube.com/watch?v=V-mK4kI2ptg",
+   "source_name": "kadurim",
+   "credit": "kadurim",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "שיר באנגלית על בית הזכוכית ברחוב ואדאס 29 ועל קארל לוץ",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

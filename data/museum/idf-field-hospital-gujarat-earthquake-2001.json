@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m9"
  ],
  "glance": [
   {
@@ -473,7 +473,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m9",
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -1761,6 +1764,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yLtKroddJuk",
+   "youtube_id": "yLtKroddJuk",
+   "source_page": "https://www.youtube.com/watch?v=yLtKroddJuk",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע ארכיון משנת 2001 על תינוק פג שנולד בבית החולים הישראלי בבהוג' ונקרא שרון על שם אריאל שרון",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5s2KxAixKjg",
+   "youtube_id": "5s2KxAixKjg",
+   "source_page": "https://www.youtube.com/watch?v=5s2KxAixKjg",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע ארכיון קצר שבו מוסבר מדוע תינוק שנולד בבהוג' נקרא שרון, יום אחרי הבחירות בישראל",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -268,7 +268,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s3",
@@ -342,7 +344,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -429,6 +433,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m1",
     "m3"
    ]
@@ -616,6 +621,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m5",
     "m6"
    ]
@@ -646,7 +652,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -1604,6 +1612,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GZrLt5q0SxI",
+   "youtube_id": "GZrLt5q0SxI",
+   "source_page": "https://www.youtube.com/watch?v=GZrLt5q0SxI",
+   "source_name": "The 700 Club",
+   "credit": "The 700 Club",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה שבה טלי שלתיאל, מג'ידה קרדוש ומנאל שחאדה מספרות על קבלת הפליטים בלסבוס ועל העוגייה מטורקיה",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PbUp_Eq4fOI",
+   "youtube_id": "PbUp_Eq4fOI",
+   "source_page": "https://www.youtube.com/watch?v=PbUp_Eq4fOI",
+   "source_name": "AP Archive",
+   "credit": "AP Archive",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה של סוכנות הידיעות איי פי שבה אנשי ישראייד מתארים טיפול רגשי בילדי פליטים במחנות בלסבוס",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=FvjsH4ztpsk",
+   "youtube_id": "FvjsH4ztpsk",
+   "source_page": "https://www.youtube.com/watch?v=FvjsH4ztpsk",
+   "source_name": "Eitan Chitayat",
+   "credit": "Eitan Chitayat",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט שבו יותם פוליצר, שהוביל את משלחת ישראייד ללסבוס, נזכר בסירה שהתהפכה ליד החוף",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wY6IgklQMKE",
+   "youtube_id": "wY6IgklQMKE",
+   "source_page": "https://www.youtube.com/watch?v=wY6IgklQMKE",
+   "source_name": "Jewish National Fund-USA",
+   "credit": "Jewish National Fund-USA",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט שבו יותם פוליצר מישראייד מספר על פליטים מסוריה שהופתעו לפגוש ישראלים בלסבוס",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=vSDlQb2e-x0",
+   "youtube_id": "vSDlQb2e-x0",
+   "source_page": "https://www.youtube.com/watch?v=vSDlQb2e-x0",
+   "source_name": "Simon Cobbs",
+   "credit": "Simon Cobbs",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "מצגת בכנס אייפאק שבה קריין בגוף ראשון מתאר את התצפית מהחוף ואת קבלת הסירות בלסבוס",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

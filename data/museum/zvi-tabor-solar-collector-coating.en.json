@@ -42,7 +42,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -438,6 +438,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m11",
     "m1"
    ]
   },
@@ -1558,6 +1560,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9j8jAMR80jE",
+   "youtube_id": "9j8jAMR80jE",
+   "source_page": "https://www.youtube.com/watch?v=9j8jAMR80jE",
+   "source_name": "תשתיות פורטל תשתיות סביבה ואנרגיה",
+   "credit": "תשתיות פורטל תשתיות סביבה ואנרגיה",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Interview with Zvi Tabor, who explains how a simple physics trick raised the low efficiency of the poor solar heaters he found in Israel.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RoOuceMskfk",
+   "youtube_id": "RoOuceMskfk",
+   "source_page": "https://www.youtube.com/watch?v=RoOuceMskfk",
+   "source_name": "אלטרנטיבה- הפודקאסט",
+   "credit": "אלטרנטיבה- הפודקאסט",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Podcast episode in which Eitan Parnass recalls meeting Zvi Tabor and says his black selective surface is what makes solar heaters work.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

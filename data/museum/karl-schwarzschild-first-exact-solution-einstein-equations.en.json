@@ -53,7 +53,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -316,6 +316,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m1"
    ]
   },
@@ -438,6 +439,8 @@
     ]
    ],
    "media": [
+    "m18",
+    "m19",
     "m6"
    ]
   },
@@ -503,7 +506,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s7",
@@ -600,7 +605,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -1685,6 +1692,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=1XVBufepvog",
+   "youtube_id": "1XVBufepvog",
+   "source_page": "https://www.youtube.com/watch?v=1XVBufepvog",
+   "source_name": "Jason Kendall",
+   "credit": "Jason Kendall",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "In a black hole lecture, Jason Kendall tells how Schwarzschild solved Einstein's equations while serving in the German army.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0ArwreR6r2M",
+   "youtube_id": "0ArwreR6r2M",
+   "source_page": "https://www.youtube.com/watch?v=0ArwreR6r2M",
+   "source_name": "Witten ",
+   "credit": "Witten ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Physicist Neil Turok tells how Schwarzschild, a Jew eager to prove himself, solved Einstein's equations at the front in Russia.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=tnwqix6dzmg",
+   "youtube_id": "tnwqix6dzmg",
+   "source_page": "https://www.youtube.com/watch?v=tnwqix6dzmg",
+   "source_name": "Simon Clark",
+   "credit": "Simon Clark",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Simon Clark explains general relativity and how Schwarzschild, an artillery officer on the Eastern Front, solved Einstein's equations.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XPxAduy9vx8",
+   "youtube_id": "XPxAduy9vx8",
+   "source_page": "https://www.youtube.com/watch?v=XPxAduy9vx8",
+   "source_name": "Arindam Kumar Chatterjee",
+   "credit": "Arindam Kumar Chatterjee",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "University relativity lecture; in its later part the lecturer pictures Schwarzschild in the army and derives his solution.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=D-RTa_LCEvI",
+   "youtube_id": "D-RTa_LCEvI",
+   "source_page": "https://www.youtube.com/watch?v=D-RTa_LCEvI",
+   "source_name": "DIBEOS",
+   "credit": "DIBEOS",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A math explainer that breaks down the assumptions Schwarzschild used to find the first exact solution of Einstein's equations.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

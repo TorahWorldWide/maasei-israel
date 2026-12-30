@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m20"
  ],
  "glance": [
   {
@@ -340,6 +340,8 @@
     ]
    ],
    "media": [
+    "m21",
+    "m22",
     "m6",
     "m7",
     "m8",
@@ -540,6 +542,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m2"
    ]
   },
@@ -1727,6 +1730,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_gvH-I4xC1I",
+   "youtube_id": "_gvH-I4xC1I",
+   "source_page": "https://www.youtube.com/watch?v=_gvH-I4xC1I",
+   "source_name": "Hitorium",
+   "credit": "Hitorium",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on the bomb decision describing the Franck group's proposal to demonstrate the weapon before allies, and the panel's refusal.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=MCJl3-pHGuU",
+   "youtube_id": "MCJl3-pHGuU",
+   "source_page": "https://www.youtube.com/watch?v=MCJl3-pHGuU",
+   "source_name": "Dr. Jorge S. Diaz",
+   "credit": "Dr. Jorge S. Diaz",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A detailed explainer of the Franck and Hertz experiment that won the Nobel Prize, ending with archive footage of James Franck himself.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0yqusyCnQg8",
+   "youtube_id": "0yqusyCnQg8",
+   "source_page": "https://www.youtube.com/watch?v=0yqusyCnQg8",
+   "source_name": "Faktenshop",
+   "credit": "Faktenshop",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German video on the 1933 Göttingen purge, telling how James Franck resigned, refused the veterans' exemption, and was attacked by 42 colleagues.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

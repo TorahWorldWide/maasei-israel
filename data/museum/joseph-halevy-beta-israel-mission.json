@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -414,6 +414,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m6",
     "m7",
     "m8"
@@ -558,6 +559,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m10"
    ]
   },
@@ -1508,6 +1510,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=3wNRLf5gZgU",
+   "youtube_id": "3wNRLf5gZgU",
+   "source_page": "https://www.youtube.com/watch?v=3wNRLf5gZgU",
+   "source_name": "Unpacked",
+   "credit": "Unpacked",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הסבר של אנפאקד על תולדות יהודי אתיופיה, ובו ביקור הלוי, מילת ירושלים וסירוב הארגון לבקשתו",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aPkAuu_fPcM",
+   "youtube_id": "aPkAuu_fPcM",
+   "source_page": "https://www.youtube.com/watch?v=aPkAuu_fPcM",
+   "source_name": "StrangeStack",
+   "credit": "StrangeStack",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הסבר על ביתא ישראל, ובו הלוי זוכה לאמונם כשהוא מדבר על ירושלים ועל בית המקדש",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

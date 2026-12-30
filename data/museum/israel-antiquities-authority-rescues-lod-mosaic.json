@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m22"
  ],
  "glance": [
   {
@@ -164,6 +164,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m1"
    ]
   },
@@ -487,6 +488,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m11",
     "m12",
     "m13"
@@ -585,6 +587,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m5",
     "m6",
     "m14",
@@ -646,6 +649,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m18",
     "m20"
    ]
@@ -1783,6 +1787,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ZSq5Xc29XPA",
+   "youtube_id": "ZSq5Xc29XPA",
+   "source_page": "https://www.youtube.com/watch?v=ZSq5Xc29XPA",
+   "source_name": "The Met",
+   "credit": "The Met",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מוזיאון המטרופוליטן: החופרת מספרת איך מצאה את הפסיפס בשנת 1996, ומשמר מתאר את עקירתו ואת טביעות הרגליים",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=IXD5LoI_FI8",
+   "youtube_id": "IXD5LoI_FI8",
+   "source_page": "https://www.youtube.com/watch?v=IXD5LoI_FI8",
+   "source_name": "WHYY",
+   "credit": "WHYY",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה על הפסיפס במוזיאון פן: האוצר בריאן רוז וג'ייקוב פיש מספרים על גילויו, כיסויו מחדש ועקירתו בשנת 2009",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=J8IW4y6xGUQ",
+   "youtube_id": "J8IW4y6xGUQ",
+   "source_page": "https://www.youtube.com/watch?v=J8IW4y6xGUQ",
+   "source_name": "israelarchaeology",
+   "credit": "israelarchaeology",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה במטרופוליטן: ז'אק נגר מתאר את כיסוי הפסיפס, עקירתו בשלושים חלקים, שימורו ואת טביעות רגלי הבונים",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ceskg6Cj8H0",
+   "youtube_id": "ceskg6Cj8H0",
+   "source_page": "https://www.youtube.com/watch?v=ceskg6Cj8H0",
+   "source_name": "כאן 11 - תאגיד השידור הישראלי",
+   "credit": "כאן 11 - תאגיד השידור הישראלי",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבת מבט משנת 2015 על חשיפת פסיפס החצר הדרומית בלוד, וארכיאולוג מרשות העתיקות מסביר מה רואים בו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

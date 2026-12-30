@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -349,7 +349,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -401,6 +404,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m10"
    ]
   },
@@ -619,6 +623,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m9",
     "m15"
    ]
@@ -1746,6 +1751,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aM1gAv9XGBM",
+   "youtube_id": "aM1gAv9XGBM",
+   "source_page": "https://www.youtube.com/watch?v=aM1gAv9XGBM",
+   "source_name": "PharmaExplora",
+   "credit": "PharmaExplora",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short explainer: Willstätter found that all plants share the same chlorophyll, a mix of two types, with magnesium as a key part.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8EtM_fRsGRk",
+   "youtube_id": "8EtM_fRsGRk",
+   "source_page": "https://www.youtube.com/watch?v=8EtM_fRsGRk",
+   "source_name": "LAUREATE LEGENDS",
+   "credit": "LAUREATE LEGENDS",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Narrated story of Willstätter: separating chlorophyll a and b, wartime gas mask filters, and his 1924 resignation in Munich over antisemitism.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HIdb1Q9UWbc",
+   "youtube_id": "HIdb1Q9UWbc",
+   "source_page": "https://www.youtube.com/watch?v=HIdb1Q9UWbc",
+   "source_name": "Science Nobel Prizes TV",
+   "credit": "Science Nobel Prizes TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English summary of Hammarsten's Nobel speech: Willstätter proved magnesium is part of chlorophyll and that there are two kinds.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U831-hzVILA",
+   "youtube_id": "U831-hzVILA",
+   "source_page": "https://www.youtube.com/watch?v=U831-hzVILA",
+   "source_name": "Science Nobel Prizes TV",
+   "credit": "Science Nobel Prizes TV",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English summary of Willstätter's 1920 Nobel lecture on the two chlorophylls, their 3 to 1 ratio, magnesium and flower pigments.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

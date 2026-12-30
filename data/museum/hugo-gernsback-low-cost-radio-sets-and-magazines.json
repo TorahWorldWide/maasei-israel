@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -359,7 +359,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m21"
+   ]
   },
   {
    "id": "s5",
@@ -537,6 +540,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m4",
     "m5",
     "m6"
@@ -659,6 +663,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m3",
     "m7",
     "m9",
@@ -1667,6 +1672,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SiTJ4s2hAP4",
+   "youtube_id": "SiTJ4s2hAP4",
+   "source_page": "https://www.youtube.com/watch?v=SiTJ4s2hAP4",
+   "source_name": "Discontinued Sound",
+   "credit": "Discontinued Sound",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון תיעודי על גרנסבק, מערכת האלחוט הזולה שמכר, האגודה שייסד לחובבים והמאבק על חוק הרדיו",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=S3b6T6g1v2o",
+   "youtube_id": "S3b6T6g1v2o",
+   "source_page": "https://www.youtube.com/watch?v=S3b6T6g1v2o",
+   "source_name": "Miami Jewish Film Festival",
+   "credit": "Miami Jewish Film Festival",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קדימון לסרט תיעודי על גרנסבק, שבו נכדו ומומחים מספרים על חזונו ועל השפעתו.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=67hrVphGoLE",
+   "youtube_id": "67hrVphGoLE",
+   "source_page": "https://www.youtube.com/watch?v=67hrVphGoLE",
+   "source_name": "RoaringTwentiesRadio",
+   "credit": "RoaringTwentiesRadio",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי קצר על גרנסבק, מחברת הרדיו בדואר ומכשיר הרדיו הזול ועד התחנה, עם קטע בקולו.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bOLUaQ8WHxc",
+   "youtube_id": "bOLUaQ8WHxc",
+   "source_page": "https://www.youtube.com/watch?v=bOLUaQ8WHxc",
+   "source_name": "California Historical Radio Society, CHRS",
+   "credit": "California Historical Radio Society, CHRS",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של מייק אדמס מאגודת הרדיו ההיסטורית של קליפורניה על מגזיני הרדיו של גרנסבק ותחזיותיו לשידורים",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

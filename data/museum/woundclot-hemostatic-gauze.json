@@ -59,7 +59,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m3"
   ],
   "glance": [
     {
@@ -163,7 +163,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s2",
@@ -347,7 +349,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m5",
+        "m6",
+        "m7"
+      ]
     },
     {
       "id": "s4",
@@ -480,6 +486,7 @@
         ]
       ],
       "media": [
+        "m3",
         "m1",
         "m2"
       ]
@@ -1537,6 +1544,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m3",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ghQNdlnkteo",
+      "youtube_id": "ghQNdlnkteo",
+      "source_page": "https://www.youtube.com/watch?v=ghQNdlnkteo",
+      "source_name": "WoundClot Hemostatic Gauze",
+      "credit": "WoundClot Hemostatic Gauze",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון הדגמה מערוץ החברה: מדריך מראה על בובה איך מניחים וונדקלוט סביב פצע דקירה עם סכין תקועה",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=sx8oxgUOLe0",
+      "youtube_id": "sx8oxgUOLe0",
+      "source_page": "https://www.youtube.com/watch?v=sx8oxgUOLe0",
+      "source_name": "Lets watch to learn",
+      "credit": "Lets watch to learn",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "כתבת חדשות משנת 2016 על התחבושת הישראלית, עם דברי יובל יסקיל במשרדו בכפר סבא.",
+      "illustrates": [
+        "s1"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m5",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=CfT-sWNz6t8",
+      "youtube_id": "CfT-sWNz6t8",
+      "source_page": "https://www.youtube.com/watch?v=CfT-sWNz6t8",
+      "source_name": "ProTrainings Europe Ltd",
+      "credit": "ProTrainings Europe Ltd",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "וובינר הדרכה שבו אוקטביו קזרוס מהחברה מסביר ממה עשויה וונדקלוט ואיך היא הופכת לג׳ל על הדימום",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m6",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=NTwec26sYtE",
+      "youtube_id": "NTwec26sYtE",
+      "source_page": "https://www.youtube.com/watch?v=NTwec26sYtE",
+      "source_name": "Sébastien Billard",
+      "credit": "Sébastien Billard",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סקירה בצרפתית של שני דגמי וונדקלוט, צבאי ולשירותי חירום, עם הדגמה של מילוי פצע בגזה.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "fr"
+    },
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=hKqaSDqP55s",
+      "youtube_id": "hKqaSDqP55s",
+      "source_page": "https://www.youtube.com/watch?v=hKqaSDqP55s",
+      "source_name": "ProTrainings Europe Ltd",
+      "credit": "ProTrainings Europe Ltd",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון הדרכה שמסביר איך גזת התאית של וונדקלוט סופגת דם, מתנפחת ומאיצה את הקרישה.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

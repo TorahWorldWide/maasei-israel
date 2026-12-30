@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -212,6 +212,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m4",
     "m5"
    ]
@@ -268,7 +269,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -444,7 +448,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -580,7 +586,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -1837,6 +1845,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=66BKA9bWjHI",
+   "youtube_id": "66BKA9bWjHI",
+   "source_page": "https://www.youtube.com/watch?v=66BKA9bWjHI",
+   "source_name": "jesusboat2010",
+   "credit": "jesusboat2010",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "חלק ראשון של סרט תיעודי באנגלית, שבו האחים לופן וקורט ראבה מספרים על הגילוי, על החיבורים העתיקים ועל הקשת בענן",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NWbMnXYSkTM",
+   "youtube_id": "NWbMnXYSkTM",
+   "source_page": "https://www.youtube.com/watch?v=NWbMnXYSkTM",
+   "source_name": "jesusboat2010",
+   "credit": "jesusboat2010",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "יובל לופן מספר בעברית על חלומו למצוא סירה בכנרת ועל השמחה הגדולה בערב שבו מצא אותה",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "he"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PhPOHdfDXkg",
+   "youtube_id": "PhPOHdfDXkg",
+   "source_page": "https://www.youtube.com/watch?v=PhPOHdfDXkg",
+   "source_name": "Jesus Boat",
+   "credit": "Jesus Boat",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "משה לופן מספר בעברית איך הכניס דגים לבריכת השימור והם ניקו את רימות היתושים תוך ימים",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iILXpar1ZPY",
+   "youtube_id": "iILXpar1ZPY",
+   "source_page": "https://www.youtube.com/watch?v=iILXpar1ZPY",
+   "source_name": "CITIES UNCOVERED",
+   "credit": "CITIES UNCOVERED",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית על האחים לופן שמצאו את הסירה, ועל ארכיאולוגים ומתנדבים שחילצו אותה מהבוץ לפני שעלו המים",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ldYtgLfiaIQ",
+   "youtube_id": "ldYtgLfiaIQ",
+   "source_page": "https://www.youtube.com/watch?v=ldYtgLfiaIQ",
+   "source_name": "World Empires",
+   "credit": "World Empires",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי ארוך באנגלית על גילוי הסירה בידי האחים לופן, על החפירה המהירה מול המים העולים ועל השימור",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

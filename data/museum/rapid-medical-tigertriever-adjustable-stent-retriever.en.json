@@ -55,7 +55,7 @@
     }
   ],
   "hero_media": [
-    "m2"
+    "m6"
   ],
   "glance": [
     {
@@ -303,6 +303,10 @@
         ]
       ],
       "media": [
+        "m6",
+        "m7",
+        "m8",
+        "m10",
         "m3",
         "m5"
       ]
@@ -672,7 +676,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m9"
+      ]
     },
     {
       "id": "s8",
@@ -1731,6 +1737,96 @@
     }
   ],
   "media": [
+    {
+      "id": "m6",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=9w-N0WH-qmE",
+      "youtube_id": "9w-N0WH-qmE",
+      "source_page": "https://www.youtube.com/watch?v=9w-N0WH-qmE",
+      "source_name": "Guy Hirsh",
+      "credit": "Guy Hirsh",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Rapid Medical promo animation explaining how the Tigertriever is sized to the artery and clot and pulls the clot out.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=TkPJfpkOJIw",
+      "youtube_id": "TkPJfpkOJIw",
+      "source_page": "https://www.youtube.com/watch?v=TkPJfpkOJIw",
+      "source_name": "Limor K",
+      "credit": "Limor K",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Cath lab footage: doctors guide the Tigertriever with the Corindus robotic system and retrieve a clot, including a piece from a side branch.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7a8z2g-yP84",
+      "youtube_id": "7a8z2g-yP84",
+      "source_page": "https://www.youtube.com/watch?v=7a8z2g-yP84",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Japanese video: a doctor treats an M1 artery blockage, widening and narrowing the Tigertriever by dial until the clot is out.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=0m-iMW93-8I",
+      "youtube_id": "0m-iMW93-8I",
+      "source_page": "https://www.youtube.com/watch?v=0m-iMW93-8I",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Japanese video: a physician shows on two cases and a tube model how to expand, massage and shrink the Tigertriever 17 in small branches.",
+      "illustrates": [
+        "s7"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7UGvIWv055A",
+      "youtube_id": "7UGvIWv055A",
+      "source_page": "https://www.youtube.com/watch?v=7UGvIWv055A",
+      "source_name": "　Keihara ~Neuro-vascular treatment~",
+      "credit": "　Keihara ~Neuro-vascular treatment~",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Japanese video: doctors deploy the Tigertriever halfway to get it to open, then shrink it whenever the patient feels pain while pulling.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "ja"
+    },
     {
       "id": "m1",
       "kind": "image",

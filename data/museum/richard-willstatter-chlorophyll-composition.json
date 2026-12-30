@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -349,7 +349,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17",
+    "m20"
+   ]
   },
   {
    "id": "s5",
@@ -401,6 +404,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m10"
    ]
   },
@@ -619,6 +623,7 @@
     ]
    ],
    "media": [
+    "m18",
     "m9",
     "m15"
    ]
@@ -1746,6 +1751,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=aM1gAv9XGBM",
+   "youtube_id": "aM1gAv9XGBM",
+   "source_page": "https://www.youtube.com/watch?v=aM1gAv9XGBM",
+   "source_name": "PharmaExplora",
+   "credit": "PharmaExplora",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר המסביר שווילשטטר מצא שבכל הצמחים אותה כלורופיל בשני סוגים ושהמגנזיום חלק ממנה",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=8EtM_fRsGRk",
+   "youtube_id": "8EtM_fRsGRk",
+   "source_page": "https://www.youtube.com/watch?v=8EtM_fRsGRk",
+   "source_name": "LAUREATE LEGENDS",
+   "credit": "LAUREATE LEGENDS",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על וילשטטר: הפרדת שני סוגי הכלורופיל, מסנני מסכות הגז ופרישתו במינכן במחאה על האנטישמיות",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HIdb1Q9UWbc",
+   "youtube_id": "HIdb1Q9UWbc",
+   "source_page": "https://www.youtube.com/watch?v=HIdb1Q9UWbc",
+   "source_name": "Science Nobel Prizes TV",
+   "credit": "Science Nobel Prizes TV",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סיכום באנגלית של נאום הצגת הפרס מאת המרסטן: וילשטטר הוכיח שהמגנזיום חלק מהכלורופיל ושיש לו שני סוגים",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=U831-hzVILA",
+   "youtube_id": "U831-hzVILA",
+   "source_page": "https://www.youtube.com/watch?v=U831-hzVILA",
+   "source_name": "Science Nobel Prizes TV",
+   "credit": "Science Nobel Prizes TV",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סיכום באנגלית של הרצאת הנובל של וילשטטר משנת 1920 על שני סוגי הכלורופיל, המגנזיום וצבעי הפרחים",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -43,7 +43,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -212,6 +212,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m4",
     "m5"
    ]
@@ -268,7 +269,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -444,7 +448,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s6",
@@ -580,7 +586,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s8",
@@ -1837,6 +1845,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=66BKA9bWjHI",
+   "youtube_id": "66BKA9bWjHI",
+   "source_page": "https://www.youtube.com/watch?v=66BKA9bWjHI",
+   "source_name": "jesusboat2010",
+   "credit": "jesusboat2010",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Part one of a documentary in which the Lufan brothers and Kurt Raveh recall the find, the ancient joints and the double rainbow.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=NWbMnXYSkTM",
+   "youtube_id": "NWbMnXYSkTM",
+   "source_page": "https://www.youtube.com/watch?v=NWbMnXYSkTM",
+   "source_name": "jesusboat2010",
+   "credit": "jesusboat2010",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Yuval Lufan speaks in Hebrew about his dream of finding a boat in the Kinneret and his joy on the evening he found it.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "he"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PhPOHdfDXkg",
+   "youtube_id": "PhPOHdfDXkg",
+   "source_page": "https://www.youtube.com/watch?v=PhPOHdfDXkg",
+   "source_name": "Jesus Boat",
+   "credit": "Jesus Boat",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Moshe Lufan tells in Hebrew how he put fish into the conservation pool and they cleared the mosquito larvae within days.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iILXpar1ZPY",
+   "youtube_id": "iILXpar1ZPY",
+   "source_page": "https://www.youtube.com/watch?v=iILXpar1ZPY",
+   "source_name": "CITIES UNCOVERED",
+   "credit": "CITIES UNCOVERED",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English documentary on how the Lufan brothers found the boat and how archaeologists and volunteers saved it from the rising lake.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ldYtgLfiaIQ",
+   "youtube_id": "ldYtgLfiaIQ",
+   "source_page": "https://www.youtube.com/watch?v=ldYtgLfiaIQ",
+   "source_name": "World Empires",
+   "credit": "World Empires",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Long English documentary on the Lufan brothers' find, the eleven day dig against the rising lake and the boat's conservation.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

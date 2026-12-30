@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -302,7 +302,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s4",
@@ -1588,6 +1590,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=GEZo9CGikJo",
+   "youtube_id": "GEZo9CGikJo",
+   "source_page": "https://www.youtube.com/watch?v=GEZo9CGikJo",
+   "source_name": "The National WWII Museum",
+   "credit": "The National WWII Museum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "WWII Museum podcast on the film Casablanca; historian Seth Paran briefly tells how Benatar set up a committee housing refugees.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -680,6 +680,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m7"
    ]
   },
@@ -1599,6 +1600,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Ud8RySUVRnA",
+   "youtube_id": "Ud8RySUVRnA",
+   "source_page": "https://www.youtube.com/watch?v=Ud8RySUVRnA",
+   "source_name": "Tenement Museum",
+   "credit": "Tenement Museum",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "שיחה במוזיאון הטנמנט: המורה והסופרת ג'סיקה לנדר מספרת איך ג'וליה ריצ'מן בנתה כיתות מיוחדות לילדי מהגרים",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -60,7 +60,7 @@
   }
  ],
  "hero_media": [
-  "m2"
+  "m13"
  ],
  "glance": [
   {
@@ -234,7 +234,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m16"
+   ]
   },
   {
    "id": "s3",
@@ -310,6 +312,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m9",
     "m10",
     "m11",
@@ -479,6 +482,8 @@
     ]
    ],
    "media": [
+    "m13",
+    "m15",
     "m2",
     "m3",
     "m4",
@@ -1687,6 +1692,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ojDOLLPi0iQ",
+   "youtube_id": "ojDOLLPi0iQ",
+   "source_page": "https://www.youtube.com/watch?v=ojDOLLPi0iQ",
+   "source_name": "Secrets of Everyday Things",
+   "credit": "Secrets of Everyday Things",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Factory explainer on circuit boards that opens with Paul Eisler, the Jewish refugee from Vienna who etched circuits from metal foil.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=pw2HJVPXtvo",
+   "youtube_id": "pw2HJVPXtvo",
+   "source_page": "https://www.youtube.com/watch?v=pw2HJVPXtvo",
+   "source_name": "Parts That Changed History",
+   "credit": "Parts That Changed History",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Detailed video on Paul Eisler, the refugee who built a wireless radio board, faced refusals and signed away his rights for one pound.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WMe3AwvBRAg",
+   "youtube_id": "WMe3AwvBRAg",
+   "source_page": "https://www.youtube.com/watch?v=WMe3AwvBRAg",
+   "source_name": "Engineering Nerd science",
+   "credit": "Engineering Nerd science",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Tamil-language video explaining how Paul Eisler came up with the printed circuit and how copper is etched away to leave the circuit.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SNgmswBS1pw",
+   "youtube_id": "SNgmswBS1pw",
+   "source_page": "https://www.youtube.com/watch?v=SNgmswBS1pw",
+   "source_name": "Les Routes de l'Electron",
+   "credit": "Les Routes de l'Electron",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French-language video tracing Paul Eisler from a Jew barred from work in Vienna to London, where he developed the printed circuit.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

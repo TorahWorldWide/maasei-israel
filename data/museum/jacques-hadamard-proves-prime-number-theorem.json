@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m8"
  ],
  "glance": [
   {
@@ -405,7 +405,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m8",
+    "m9"
+   ]
   },
   {
    "id": "s6",
@@ -1579,6 +1582,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=dnaweG_IIPU",
+   "youtube_id": "dnaweG_IIPU",
+   "source_page": "https://www.youtube.com/watch?v=dnaweG_IIPU",
+   "source_name": "Matemáticas para dormir",
+   "credit": "Matemáticas para dormir",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בספרדית על חייו של ז'אק הדמר ועל הוכחת משפט המספרים הראשוניים בעזרת פונקציית זטא",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=lkJ4v95PSTU",
+   "youtube_id": "lkJ4v95PSTU",
+   "source_page": "https://www.youtube.com/watch?v=lkJ4v95PSTU",
+   "source_name": "MathTel",
+   "credit": "MathTel",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בהינדי ליום הולדתו של הדמר: חולשתו בחשבון בילדותו והוכחת משפט המספרים הראשוניים בשנת 1896",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "hi"
+  },
   {
    "id": "m1",
    "kind": "image",

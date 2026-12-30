@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -277,7 +277,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14",
+    "m16"
+   ]
   },
   {
    "id": "s4",
@@ -449,6 +452,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m2",
     "m4",
     "m5",
@@ -623,6 +627,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m6"
    ]
   },
@@ -693,6 +698,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m3"
    ]
   },
@@ -1654,6 +1660,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SdsA1clzzKM",
+   "youtube_id": "SdsA1clzzKM",
+   "source_page": "https://www.youtube.com/watch?v=SdsA1clzzKM",
+   "source_name": "Cm",
+   "credit": "Cm",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Narrated explainer on electrotyping, the copying method Jacobi invented in Russia in 1838, and its long use in printing.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=YCk7_6-GIq0",
+   "youtube_id": "YCk7_6-GIq0",
+   "source_page": "https://www.youtube.com/watch?v=YCk7_6-GIq0",
+   "source_name": "Esq Discovery",
+   "credit": "Esq Discovery",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "History of the electric motor with a segment on Jacobi's 1834 motor and his Neva boat trips in 1838 and 1839.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Z18ezO4u_Sw",
+   "youtube_id": "Z18ezO4u_Sw",
+   "source_page": "https://www.youtube.com/watch?v=Z18ezO4u_Sw",
+   "source_name": "INSIDE GIANT ELECTRIC MOTORS-ELZA",
+   "credit": "INSIDE GIANT ELECTRIC MOTORS-ELZA",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Film on the first electric motors explaining how Jacobi's motor power was measured and describing his battery boat on the Neva.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DOLdg72Z7gc",
+   "youtube_id": "DOLdg72Z7gc",
+   "source_page": "https://www.youtube.com/watch?v=DOLdg72Z7gc",
+   "source_name": "zenmurali Sachithanandam",
+   "credit": "zenmurali Sachithanandam",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Electrical engineering lecture that opens with Jacobi's life and his battery boat carrying 14 passengers against the Neva current.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=b85_wUZEEpM",
+   "youtube_id": "b85_wUZEEpM",
+   "source_page": "https://www.youtube.com/watch?v=b85_wUZEEpM",
+   "source_name": "The Unknown Extension",
+   "credit": "The Unknown Extension",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A documentary on the history of the electric motor, with a short segment on Jacobi's 1834 motor and his 1838 battery boat on the Neva.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

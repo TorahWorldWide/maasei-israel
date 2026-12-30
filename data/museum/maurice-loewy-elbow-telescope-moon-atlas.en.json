@@ -211,6 +211,8 @@
     ]
    ],
    "media": [
+    "m23",
+    "m24",
     "m3"
    ]
   },
@@ -1741,6 +1743,41 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kjmpys-iL8g",
+   "youtube_id": "kjmpys-iL8g",
+   "source_page": "https://www.youtube.com/watch?v=kjmpys-iL8g",
+   "source_name": "HuntleyFilmArchives",
+   "credit": "HuntleyFilmArchives",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Archive film from the 1960s of the Paris Observatory, where Loewy worked.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=I4lf4A0w6To",
+   "youtube_id": "I4lf4A0w6To",
+   "source_page": "https://www.youtube.com/watch?v=I4lf4A0w6To",
+   "source_name": "SLICE Docus",
+   "credit": "SLICE Docus",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French documentary on the history of the Paris Observatory, founded in 1667.",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -298,6 +298,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m7",
     "m9"
    ]
@@ -410,7 +411,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -471,7 +474,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s7",
@@ -1620,6 +1625,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DzdaDM2MtXM",
+   "youtube_id": "DzdaDM2MtXM",
+   "source_page": "https://www.youtube.com/watch?v=DzdaDM2MtXM",
+   "source_name": "M5",
+   "credit": "M5",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Hungarian public TV history program; historians trace Ottó Komoly's Zionist work, his role in the Kasztner train and Red Cross child rescue.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "hu"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=DwmfksQf1zE",
+   "youtube_id": "DwmfksQf1zE",
+   "source_page": "https://www.youtube.com/watch?v=DwmfksQf1zE",
+   "source_name": "Rafi Rosenblum",
+   "credit": "Rafi Rosenblum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Testimony film: Moshe Alpan of Hashomer Hatzair recalls the Budapest underground and the children's homes run under Ottó Komoly.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=VCFONJNIBdM",
+   "youtube_id": "VCFONJNIBdM",
+   "source_page": "https://www.youtube.com/watch?v=VCFONJNIBdM",
+   "source_name": "Rafi Rosenblum",
+   "credit": "Rafi Rosenblum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Testimony film: Efra Agmon of Hashomer Hatzair recalls how Komoly's Red Cross department set up homes for children left without parents.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "he"
+  },
   {
    "id": "m1",
    "kind": "image",

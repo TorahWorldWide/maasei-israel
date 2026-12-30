@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -266,6 +266,7 @@
     ]
    ],
    "media": [
+    "m11",
     "m3"
    ]
   },
@@ -430,7 +431,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s7",
@@ -513,6 +516,8 @@
     ]
    ],
    "media": [
+    "m10",
+    "m13",
     "m1"
    ]
   },
@@ -555,7 +560,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s9",
@@ -1581,6 +1588,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=TRYmM5JYtc8",
+   "youtube_id": "TRYmM5JYtc8",
+   "source_page": "https://www.youtube.com/watch?v=TRYmM5JYtc8",
+   "source_name": "Forgotten American Toys",
+   "credit": "Forgotten American Toys",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון תיעודי ארוך שפותח בערכה של ג'ורג' לרנר עצמו ומספר למה מר תפוח אדמה נמכר שנים בלי תפוח אדמה",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wVgTmNzG8Ac",
+   "youtube_id": "wVgTmNzG8Ac",
+   "source_page": "https://www.youtube.com/watch?v=wVgTmNzG8Ac",
+   "source_name": "Seize the Play",
+   "credit": "Seize the Play",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון הסבר שמספר איך ג'ורג' לרנר המציא את מר תפוח אדמה, מדוע נדחה בתחילה ואיך הגיע אל הסנפלד",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bV_V0cPwoP0",
+   "youtube_id": "bV_V0cPwoP0",
+   "source_page": "https://www.youtube.com/watch?v=bV_V0cPwoP0",
+   "source_name": "HistoryPod",
+   "credit": "HistoryPod",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר על הרעיון של ג'ורג' לרנר, מכירתו ליצרן דגני בוקר וצאת הצעצוע לחנויות בשנת 1952",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=t0cW3NR5_0s",
+   "youtube_id": "t0cW3NR5_0s",
+   "source_page": "https://www.youtube.com/watch?v=t0cW3NR5_0s",
+   "source_name": "Amerastalgia",
+   "credit": "Amerastalgia",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון נוסטלגיה שמספר איך הרעיון של ג'ורג' לרנר עבר מפרס בקופסת דגנים לצעצוע הראשון שפורסם בטלוויזיה",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qahqEPintjA",
+   "youtube_id": "qahqEPintjA",
+   "source_page": "https://www.youtube.com/watch?v=qahqEPintjA",
+   "source_name": "Legacy Of Innovation",
+   "credit": "Legacy Of Innovation",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "חלק מסרטון על צעצועים ששינו את חג המולד, שמספר על המצאתו של ג'ורג' לרנר ועל הפרסומת הראשונה לילדים",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

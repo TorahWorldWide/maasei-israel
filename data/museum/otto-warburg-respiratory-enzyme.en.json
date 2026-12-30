@@ -49,7 +49,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m13"
  ],
  "glance": [
   {
@@ -271,7 +271,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s4",
@@ -504,6 +506,8 @@
     ]
    ],
    "media": [
+    "m16",
+    "m17",
     "m3"
    ]
   },
@@ -567,7 +571,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m15"
+   ]
   },
   {
    "id": "s9",
@@ -701,6 +707,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m5",
     "m6",
     "m7",
@@ -1646,6 +1653,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=n6MjnI4vM7M",
+   "youtube_id": "n6MjnI4vM7M",
+   "source_page": "https://www.youtube.com/watch?v=n6MjnI4vM7M",
+   "source_name": "Peter Attia MD",
+   "credit": "Peter Attia MD",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Peter Attia talks with biographer Sam Apple about Warburg, including how Einstein's letter brought him home from the war in 1918.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=0LZRIRUWB4w",
+   "youtube_id": "0LZRIRUWB4w",
+   "source_page": "https://www.youtube.com/watch?v=0LZRIRUWB4w",
+   "source_name": "Nomen Nominandum",
+   "credit": "Nomen Nominandum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German interview in which Otto Warburg himself explains his theory of cancer's cause and recalls finding the oxygen-carrying ferment.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=OgCRd39r8Ls",
+   "youtube_id": "OgCRd39r8Ls",
+   "source_page": "https://www.youtube.com/watch?v=OgCRd39r8Ls",
+   "source_name": "Citología Ciencia y Arte",
+   "credit": "Citología Ciencia y Arte",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish video: Elizabeth García reads an article on Sam Apple's book, telling how Warburg kept working in Nazi Germany.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=RfPu9RGjq9k",
+   "youtube_id": "RfPu9RGjq9k",
+   "source_page": "https://www.youtube.com/watch?v=RfPu9RGjq9k",
+   "source_name": "CANCEREVOLUTION",
+   "credit": "CANCEREVOLUTION",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short clip in which author Sam Apple explains how Warburg found that cancer cells ferment sugar even when oxygen is present.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uRtd95_JO3M",
+   "youtube_id": "uRtd95_JO3M",
+   "source_page": "https://www.youtube.com/watch?v=uRtd95_JO3M",
+   "source_name": "Li Ying",
+   "credit": "Li Ying",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short student explainer: in the 1920s Warburg and coworkers found that tumor cells run high glycolysis even when oxygen is present.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -45,7 +45,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m23"
  ],
  "glance": [
   {
@@ -236,6 +236,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m20"
    ]
   },
@@ -586,6 +587,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m21"
    ]
   },
@@ -677,6 +679,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m5",
     "m9",
     "m10",
@@ -1697,6 +1700,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=eulkTOfGNwM",
+   "youtube_id": "eulkTOfGNwM",
+   "source_page": "https://www.youtube.com/watch?v=eulkTOfGNwM",
+   "source_name": "Konrad Bajer",
+   "credit": "Konrad Bajer",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של נורברט פטרס מאאכן על חייו של פון קרמן, ואיך גליל שרעד במעבדה הוביל לניתוח רחוב המערבולות",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uCtGewXTOKI",
+   "youtube_id": "uCtGewXTOKI",
+   "source_page": "https://www.youtube.com/watch?v=uCtGewXTOKI",
+   "source_name": "Space SPAN (Science Policy and News)",
+   "credit": "Space SPAN (Science Policy and News)",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי של מעבדת הסילון על פרנק מלינה, תלמידו של פון קרמן, ועל ניסויי הרקטות שהולידו את המעבדה",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wFt2SitT4v0",
+   "youtube_id": "wFt2SitT4v0",
+   "source_page": "https://www.youtube.com/watch?v=wFt2SitT4v0",
+   "source_name": "The Dark Origin",
+   "credit": "The Dark Origin",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי על קריסת גשר טקומה נארוס בשנת 1940, שמספר שפון קרמן ישב בוועדת החקירה ועל המערבולות שנוצרו סביבו",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

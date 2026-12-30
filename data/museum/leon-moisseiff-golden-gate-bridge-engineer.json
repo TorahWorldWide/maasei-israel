@@ -44,7 +44,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m15"
  ],
  "glance": [
   {
@@ -336,7 +336,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19"
+   ]
   },
   {
    "id": "s5",
@@ -407,6 +409,7 @@
     ]
    ],
    "media": [
+    "m15",
     "m2"
    ]
   },
@@ -495,6 +498,7 @@
     ]
    ],
    "media": [
+    "m16",
     "m1",
     "m3"
    ]
@@ -623,7 +627,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m17"
+   ]
   },
   {
    "id": "s9",
@@ -693,7 +699,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s10",
@@ -1693,6 +1701,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m15",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=_tEHgkLsNQk",
+   "youtube_id": "_tEHgkLsNQk",
+   "source_page": "https://www.youtube.com/watch?v=_tEHgkLsNQk",
+   "source_name": "VEIN Material",
+   "credit": "VEIN Material",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט על פלדת דמשק שמספר גם על מברקי אליס ומויסייף, על תורת השקיעה ועל קריסת הגשר בטקומה.",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m16",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=-ajkOtVaQdI",
+   "youtube_id": "-ajkOtVaQdI",
+   "source_page": "https://www.youtube.com/watch?v=-ajkOtVaQdI",
+   "source_name": "Animated Engineering",
+   "credit": "Animated Engineering",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הסבר מונפש על כבלי שער הזהב, עם חישובי אליס ופיטוריו, ותורת השקיעה של מויסייף עד טקומה.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=gYlqiTezjiI",
+   "youtube_id": "gYlqiTezjiI",
+   "source_page": "https://www.youtube.com/watch?v=gYlqiTezjiI",
+   "source_name": "Turning Points & Tales",
+   "credit": "Turning Points & Tales",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סיפור קריסת גשר טקומה, כולל ניסיונות להציל את הכלב טאבי וגורלו של מויסייף אחרי האסון.",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=JS_UU88CWj0",
+   "youtube_id": "JS_UU88CWj0",
+   "source_page": "https://www.youtube.com/watch?v=JS_UU88CWj0",
+   "source_name": "Fatal Blueprint",
+   "credit": "Fatal Blueprint",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט מפורט על גשר טקומה, המסביר כיצד הקורות הדקות של מויסייף שינו את עמידות הגשר לפיתול ברוח",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=6lPfh__9hWI",
+   "youtube_id": "6lPfh__9hWI",
+   "source_page": "https://www.youtube.com/watch?v=6lPfh__9hWI",
+   "source_name": "Blueprint & Rubble",
+   "credit": "Blueprint & Rubble",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט על בניית גשר שער הזהב, המספר כיצד לאון מויסייף המליץ על גשר תלוי במקום התכנון המשולב של שטראוס",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

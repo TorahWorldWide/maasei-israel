@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -359,7 +359,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m19",
+    "m21"
+   ]
   },
   {
    "id": "s5",
@@ -537,6 +540,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m4",
     "m5",
     "m6"
@@ -659,6 +663,7 @@
     ]
    ],
    "media": [
+    "m20",
     "m3",
     "m7",
     "m9",
@@ -1667,6 +1672,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=SiTJ4s2hAP4",
+   "youtube_id": "SiTJ4s2hAP4",
+   "source_page": "https://www.youtube.com/watch?v=SiTJ4s2hAP4",
+   "source_name": "Discontinued Sound",
+   "credit": "Discontinued Sound",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A documentary on Gernsback's cheap Telimco wireless set, how it worked, his amateur association and his fight over the 1912 Radio Act.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=S3b6T6g1v2o",
+   "youtube_id": "S3b6T6g1v2o",
+   "source_page": "https://www.youtube.com/watch?v=S3b6T6g1v2o",
+   "source_name": "Miami Jewish Film Festival",
+   "credit": "Miami Jewish Film Festival",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Trailer for the documentary Tune Into the Future, where his grandson and others describe Gernsback as a seer.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=67hrVphGoLE",
+   "youtube_id": "67hrVphGoLE",
+   "source_page": "https://www.youtube.com/watch?v=67hrVphGoLE",
+   "source_name": "RoaringTwentiesRadio",
+   "credit": "RoaringTwentiesRadio",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A mini documentary on Gernsback's mail-order radio firm, the Telimco set and WRNY, ending with clips of Gernsback himself.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=bOLUaQ8WHxc",
+   "youtube_id": "bOLUaQ8WHxc",
+   "source_page": "https://www.youtube.com/watch?v=bOLUaQ8WHxc",
+   "source_name": "California Historical Radio Society, CHRS",
+   "credit": "California Historical Radio Society, CHRS",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Mike Adams of the California Historical Radio Society talks about Gernsback's radio magazines and his early predictions for broadcasting.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

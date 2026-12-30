@@ -52,7 +52,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m18"
  ],
  "glance": [
   {
@@ -187,6 +187,8 @@
     ]
    ],
    "media": [
+    "m19",
+    "m20",
     "m3"
    ]
   },
@@ -323,7 +325,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m18"
+   ]
   },
   {
    "id": "s4",
@@ -557,6 +561,7 @@
     ]
    ],
    "media": [
+    "m21",
     "m4",
     "m5",
     "m6",
@@ -1682,6 +1687,78 @@
   }
  ],
  "media": [
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=n_vpyUrTDhA",
+   "youtube_id": "n_vpyUrTDhA",
+   "source_page": "https://www.youtube.com/watch?v=n_vpyUrTDhA",
+   "source_name": "Famous Last Names",
+   "credit": "Famous Last Names",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English history of Malmaison from Joséphine to its decline, ending with Osiris buying, repairing and giving the house to the French state.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qtxUkcA8MbQ",
+   "youtube_id": "qtxUkcA8MbQ",
+   "source_page": "https://www.youtube.com/watch?v=qtxUkcA8MbQ",
+   "source_name": "Joanna Nahon",
+   "credit": "Joanna Nahon",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French episode on Daniel Iffla's Bordeaux roots, his rise at the Paris Bourse and the death of his young wife, with one of her relatives speaking.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=huwuTfr28vA",
+   "youtube_id": "huwuTfr28vA",
+   "source_page": "https://www.youtube.com/watch?v=huwuTfr28vA",
+   "source_name": "Joanna Nahon",
+   "credit": "Joanna Nahon",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French episode two: Vincent Hadot explains where the name Osiris came from, and how Iffla moved from finance toward patronage.",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
+  {
+   "id": "m21",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QGSBzmxwKIk",
+   "youtube_id": "QGSBzmxwKIk",
+   "source_page": "https://www.youtube.com/watch?v=QGSBzmxwKIk",
+   "source_name": "Radio J",
+   "credit": "Radio J",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French radio chronicle by Christophe Dard on the Rue Buffault synagogue Osiris funded, also noting how he saved and gave Malmaison.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -48,7 +48,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m17"
  ],
  "glance": [
   {
@@ -186,6 +186,7 @@
     ]
    ],
    "media": [
+    "m17",
     "m6",
     "m7"
    ]
@@ -1667,6 +1668,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=5OrwiMfQiXg",
+   "youtube_id": "5OrwiMfQiXg",
+   "source_page": "https://www.youtube.com/watch?v=5OrwiMfQiXg",
+   "source_name": "Robert Koch-Institut",
+   "credit": "Robert Koch-Institut",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בגרמנית של מכון רוברט קוך על לידיה רבינוביץ, החוקרת הראשונה במכון, ועל המשרה שקיבלה בארצות הברית",
+   "illustrates": [
+    "s2"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
   {
    "id": "m1",
    "kind": "image",

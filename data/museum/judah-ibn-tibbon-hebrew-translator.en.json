@@ -57,7 +57,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m11"
  ],
  "glance": [
   {
@@ -709,6 +709,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m4"
    ]
   },
@@ -754,7 +755,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11",
+    "m13"
+   ]
   }
  ],
  "disagreements": [
@@ -1681,6 +1685,60 @@
   }
  ],
  "media": [
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=CH7QgQi_ZWk",
+   "youtube_id": "CH7QgQi_ZWk",
+   "source_page": "https://www.youtube.com/watch?v=CH7QgQi_ZWk",
+   "source_name": "THE ROTHSCHILD GEDOLEI ISRAEL COLLECTION",
+   "credit": "THE ROTHSCHILD GEDOLEI ISRAEL COLLECTION",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Short Spanish profile: Judah ibn Tibbon fled Granada for Lunel, was asked to translate Duties of the Heart, and became father of translators.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=WeIL5eORemg",
+   "youtube_id": "WeIL5eORemg",
+   "source_page": "https://www.youtube.com/watch?v=WeIL5eORemg",
+   "source_name": "Philosophy Student",
+   "credit": "Philosophy Student",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "English profile of Samuel ibn Tibbon, noting that his father Judah gave him a rabbinic education and found him teachers of medicine in Lunel.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=PPo1o-yHz14",
+   "youtube_id": "PPo1o-yHz14",
+   "source_page": "https://www.youtube.com/watch?v=PPo1o-yHz14",
+   "source_name": "AKADEM",
+   "credit": "AKADEM",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French interview with Arlette and Christophe Attali on Moses ibn Tibbon, recalling grandfather Judah's move to Lunel and his translations.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "fr"
+  },
   {
    "id": "m1",
    "kind": "image",

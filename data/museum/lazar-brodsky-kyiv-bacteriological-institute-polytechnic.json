@@ -50,7 +50,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m12"
  ],
  "glance": [
   {
@@ -174,6 +174,7 @@
     ]
    ],
    "media": [
+    "m12",
     "m1",
     "m2",
     "m3",
@@ -542,7 +543,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m13"
+   ]
   },
   {
    "id": "s8",
@@ -1629,6 +1632,42 @@
   }
  ],
  "media": [
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=qX0K3LzAyP0",
+   "youtube_id": "qX0K3LzAyP0",
+   "source_page": "https://www.youtube.com/watch?v=qX0K3LzAyP0",
+   "source_name": "Данило Яневський",
+   "credit": "Данило Яневський",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר ברוסית על היזם והנדבן לזר ברודסקי, מתוך סדרה על אישים מאוקראינה",
+   "illustrates": [
+    "s1"
+   ],
+   "role": "deed",
+   "spoken": "ru"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Glv2n_3BIls",
+   "youtube_id": "Glv2n_3BIls",
+   "source_page": "https://www.youtube.com/watch?v=Glv2n_3BIls",
+   "source_name": "Парк Мініатюр",
+   "credit": "Парк Мініатюр",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון באוקראינית של פארק המיניאטורות על בית הכנסת שברודסקי הקים בקייב, שנחנך בשנת 1898",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "uk"
+  },
   {
    "id": "m1",
    "kind": "image",

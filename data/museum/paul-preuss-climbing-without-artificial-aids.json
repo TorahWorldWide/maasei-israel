@@ -54,7 +54,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m22"
  ],
  "glance": [
   {
@@ -275,6 +275,7 @@
     ]
    ],
    "media": [
+    "m23",
     "m3",
     "m4",
     "m8",
@@ -359,6 +360,7 @@
     ]
    ],
    "media": [
+    "m22",
     "m2",
     "m7",
     "m13"
@@ -454,6 +456,7 @@
     ]
    ],
    "media": [
+    "m24",
     "m9"
    ]
   },
@@ -583,6 +586,7 @@
     ]
    ],
    "media": [
+    "m26",
     "m11",
     "m12",
     "m14"
@@ -757,6 +761,7 @@
     ]
    ],
    "media": [
+    "m25",
     "m5"
    ]
   }
@@ -1572,6 +1577,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m22",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=x9U_z0EwpAA",
+   "youtube_id": "x9U_z0EwpAA",
+   "source_page": "https://www.youtube.com/watch?v=x9U_z0EwpAA",
+   "source_name": "Bergwelten",
+   "credit": "Bergwelten",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: מדריך ההרים הנספטר אייזנדלה מטפס במסלול היחידי של פרויס משנת 1911 ומספר על אירוסי מינה ורלי",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m23",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=7gK3foWcPeA",
+   "youtube_id": "7gK3foWcPeA",
+   "source_page": "https://www.youtube.com/watch?v=7gK3foWcPeA",
+   "source_name": "wwwWILDFOTOat",
+   "credit": "wwwWILDFOTOat",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "בגרמנית: סרט תיעודי על פאול פרויס, הטיפוס שלו בלי יתדות, אהבתו לטבע ולחיות הבר ומסלוליו מעל אלטאוסזה",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m24",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=9y68_xlOjbQ",
+   "youtube_id": "9y68_xlOjbQ",
+   "source_page": "https://www.youtube.com/watch?v=9y68_xlOjbQ",
+   "source_name": "Fatally Curious",
+   "credit": "Fatally Curious",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סקירה מסופרת של תולדות הטיפוס בלי חבל, הפותחת בפאול פרויס, בכללים שלו ובמותו בטיפוס יחידי בשנת 1913",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m25",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=04p6b2zzy1g",
+   "youtube_id": "04p6b2zzy1g",
+   "source_page": "https://www.youtube.com/watch?v=04p6b2zzy1g",
+   "source_name": "ARF - Ausseer Regionalfernsehen",
+   "credit": "ARF - Ausseer Regionalfernsehen",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "דיווח בגרמנית על טקס פרס פאול פרויס בבולצאנו, שבו נאם ריינהולד מסנר והפרס הוענק למרקו פרזלי",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "related",
+   "spoken": "de"
+  },
+  {
+   "id": "m26",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=iJmjekVVsws",
+   "youtube_id": "iJmjekVVsws",
+   "source_page": "https://www.youtube.com/watch?v=iJmjekVVsws",
+   "source_name": "Dose of Disturbia",
+   "credit": "Dose of Disturbia",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון מסופר על סכנות הטיפוס בלי חבל, ובו סיפור הטיפוס היחידי של פרויס בקמפנילה באסו, כלליו ונפילתו",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

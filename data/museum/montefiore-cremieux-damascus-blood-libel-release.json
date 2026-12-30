@@ -64,7 +64,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -458,7 +458,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m14"
+   ]
   },
   {
    "id": "s6",
@@ -548,7 +550,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s7",
@@ -585,7 +589,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s8",
@@ -634,7 +640,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10",
+    "m13"
+   ]
   },
   {
    "id": "s9",
@@ -1621,6 +1630,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Z_uKSmXPzIc",
+   "youtube_id": "Z_uKSmXPzIc",
+   "source_page": "https://www.youtube.com/watch?v=Z_uKSmXPzIc",
+   "source_name": "Sephardic Genealogy",
+   "credit": "Sephardic Genealogy",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה על משה ויהודית מונטיפיורי, ובה גם השליחות לאלכסנדריה ולסולטן בעקבות עלילת דמשק",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ddKO6HU8Cks",
+   "youtube_id": "ddKO6HU8Cks",
+   "source_page": "https://www.youtube.com/watch?v=ddKO6HU8Cks",
+   "source_name": "Sam Aronow",
+   "credit": "Sam Aronow",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון היסטוריה מפורט של סם ארונוב על עלילת דמשק, שליחות מונטיפיורי וכרמיה ושחרור האסירים",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=HWE88xB71PU",
+   "youtube_id": "HWE88xB71PU",
+   "source_page": "https://www.youtube.com/watch?v=HWE88xB71PU",
+   "source_name": "davidlittmanUN",
+   "credit": "davidlittmanUN",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "נאום של דוד ליטמן במועצת זכויות האדם של האו״ם על עלילת הדם של 1840 ועל המצבה של האב תומאס",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "related",
+   "spoken": "en"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=w7YHvQUFors",
+   "youtube_id": "w7YHvQUFors",
+   "source_page": "https://www.youtube.com/watch?v=w7YHvQUFors",
+   "source_name": "The Western Sephardim",
+   "credit": "The Western Sephardim",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה מבית הכנסת בוויס מרקס בלונדון על מונטיפיורי, ובה שחרור הנאשמים בדמשק וההכרזה נגד עלילת הדם",
+   "illustrates": [
+    "s8"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=mE0OdUWRBQ4",
+   "youtube_id": "mE0OdUWRBQ4",
+   "source_page": "https://www.youtube.com/watch?v=mE0OdUWRBQ4",
+   "source_name": "Explaining History",
+   "credit": "Explaining History",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט שקורא את ההיסטוריון יונתן פרנקל על עלילת דמשק ועל מאבקם הציבורי של מונטיפיורי וכרמיה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

@@ -55,7 +55,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -461,7 +461,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s6",
@@ -1666,6 +1668,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=wRCRGZ0EpYo",
+   "youtube_id": "wRCRGZ0EpYo",
+   "source_page": "https://www.youtube.com/watch?v=wRCRGZ0EpYo",
+   "source_name": "Animalium",
+   "credit": "Animalium",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון קצר באנגלית מערוץ אנימליום על גילוי האוגר הסורי ומשלחתו של ישראל אהרוני לשדה חיטה בסוריה",
+   "illustrates": [
+    "s5"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

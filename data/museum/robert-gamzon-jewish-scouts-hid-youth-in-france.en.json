@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Founder",
@@ -456,7 +458,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -510,7 +514,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -1629,7 +1635,44 @@
    "kind": "academic"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=QpgPKY34gAA",
+   "youtube_id": "QpgPKY34gAA",
+   "source_page": "https://www.youtube.com/watch?v=QpgPKY34gAA",
+   "source_name": "David Benaym",
+   "credit": "David Benaym",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French 1945/46 archival film narrated by Robert Gamzon: evacuating children, forging papers, border crossings and the Tarn maquis.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=paR6WrL7MVA",
+   "youtube_id": "paR6WrL7MVA",
+   "source_page": "https://www.youtube.com/watch?v=paR6WrL7MVA",
+   "source_name": "David Benaym",
+   "credit": "David Benaym",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "French prize ceremony for the Jewish scouts: Lia Gamzon speaks of her father and a former member recalls the Sixth.",
+   "illustrates": [
+    "s6"
+   ],
+   "role": "deed",
+   "spoken": "fr"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

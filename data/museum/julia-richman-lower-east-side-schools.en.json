@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m14"
  ],
  "glance": [
   {
@@ -680,6 +680,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m7"
    ]
   },
@@ -1599,6 +1600,24 @@
   }
  ],
  "media": [
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Ud8RySUVRnA",
+   "youtube_id": "Ud8RySUVRnA",
+   "source_page": "https://www.youtube.com/watch?v=Ud8RySUVRnA",
+   "source_name": "Tenement Museum",
+   "credit": "Tenement Museum",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Tenement Museum talk: teacher and author Jessica Lander describes Julia Richman's classes for newcomers on the Lower East Side.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
   {
    "id": "m1",
    "kind": "image",

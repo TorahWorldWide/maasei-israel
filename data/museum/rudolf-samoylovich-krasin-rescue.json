@@ -51,7 +51,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m19"
  ],
  "glance": [
   {
@@ -534,6 +534,7 @@
     ]
    ],
    "media": [
+    "m19",
     "m4",
     "m5",
     "m6"
@@ -1789,6 +1790,40 @@
   }
  ],
  "media": [
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=kASYWFpGDy0",
+   "youtube_id": "kASYWFpGDy0",
+   "source_page": "https://www.youtube.com/watch?v=kASYWFpGDy0",
+   "source_name": "GoArctic | ПОРА в Арктику!",
+   "credit": "GoArctic | ПОРА в Арктику!",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון ברוסית על שוברת הקרח קרסין שהצילה את אנשי משלחתו של נובילה בשנת 1928",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "ru"
+  },
+  {
+   "id": "m20",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=uLJ9l2RYHLo",
+   "youtube_id": "uLJ9l2RYHLo",
+   "source_page": "https://www.youtube.com/watch?v=uLJ9l2RYHLo",
+   "source_name": "Капитан Видео",
+   "credit": "Капитан Видео",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון ברוסית על תולדות קרסין, שהיום היא מוזיאון בסנקט פטרבורג",
+   "illustrates": [],
+   "role": "related",
+   "spoken": "ru"
+  },
   {
    "id": "m1",
    "kind": "image",

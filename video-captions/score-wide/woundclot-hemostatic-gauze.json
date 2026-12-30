@@ -1,0 +1,615 @@
+{
+ "slug": "woundclot-hemostatic-gauze",
+ "list": "wide-P",
+ "places": 16,
+ "calls": [
+  {
+   "seconds": 57.6,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 22091,
+   "tokens_out": 5411
+  },
+  {
+   "seconds": 35.9,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 10951,
+   "tokens_out": 3589
+  },
+  {
+   "seconds": 9.3,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 2146,
+   "tokens_out": 449
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "NTwec26sYtE",
+   "same_as": null,
+   "tokens_full": 2019,
+   "title": "Revue gaze hémostatique Woundclot",
+   "channel": "Sébastien Billard",
+   "official_channel": null,
+   "view_count": 9168,
+   "like_count": 91,
+   "seconds": 485,
+   "date": "20181014",
+   "caption_language": "fr-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "Compares the military and EMS versions side by side and demonstrates how to pack a deep wound with the gauze.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:28",
+     "fact": "Two versions, green for the military and white for EMS, both 8 by 20 cm"
+    },
+    {
+     "t": "00:06:26",
+     "fact": "A single gauze weighs about 4 grams"
+    }
+   ],
+   "family": true,
+   "he": "סקירה בצרפתית של שני דגמי וונדקלוט, צבאי ולשירותי חירום, עם הדגמה של מילוי פצע בגזה.",
+   "en": "French-language review of two WoundClot versions, military and EMS, explaining the gel action and demonstrating wound packing.",
+   "part": "s3",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 2,
+   "id": "hKqaSDqP55s",
+   "same_as": null,
+   "tokens_full": 838,
+   "title": "How Woundclot Works to Halt Severe Bleeding",
+   "channel": "ProTrainings Europe Ltd",
+   "official_channel": null,
+   "view_count": 1712,
+   "like_count": 6,
+   "seconds": 224,
+   "date": "20230813",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:35",
+     "fact": "Contains no active pharmaceutical ingredients and is described as hypoallergenic"
+    }
+   ],
+   "family": true,
+   "he": "סרטון הדרכה שמסביר איך גזת התאית של וונדקלוט סופגת דם, מתנפחת ומאיצה את הקרישה.",
+   "en": "Training explainer on how WoundClot's plant cellulose pad absorbs blood, swells and speeds up clotting in severe bleeding.",
+   "part": "s3",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 3,
+   "id": "_pENysL8M_g",
+   "same_as": null,
+   "tokens_full": 227,
+   "title": "WoundClot Stop Bleeding Gauze First Aid Advanced Clotting Control Bandage",
+   "channel": "Woundclot Advanced Bleeding Control",
+   "official_channel": null,
+   "view_count": 1199,
+   "like_count": 9,
+   "seconds": 66,
+   "date": "20180222",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:01:00",
+     "fact": "Sold to the public on Amazon for home, car or bag use"
+    }
+   ],
+   "family": true,
+   "he": "פרסומת קצרה לוונדקלוט: קרום שנצמד לפצע, בלי צורך בלחץ ישיר, והסרה בחתיכה אחת.",
+   "en": "Short ad for WoundClot: a membrane that sticks to the wound, needs no direct pressure and comes off in one piece.",
+   "part": "s3",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 4,
+   "id": "iGVsiEngeCc",
+   "same_as": null,
+   "tokens_full": 280,
+   "title": "How Does WoundClot™ Work?",
+   "channel": "WoundClot Hemostatic Gauze",
+   "official_channel": null,
+   "view_count": 1078,
+   "like_count": 4,
+   "seconds": 73,
+   "date": "20230913",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:50",
+     "fact": "Engineered with molecular groups that activate clotting factors XI and XII"
+    },
+    {
+     "t": "00:00:20",
+     "fact": "Stays actively absorbent for up to 24 hours"
+    }
+   ],
+   "family": true,
+   "he": "סרטון של החברה על דרכי הפעולה של הגזה: ג'ל מתרחב, ספיגה גבוהה והפעלת גורמי קרישה.",
+   "en": "Company clip on how the gauze works: an expanding gel, high absorbency, activation of clotting factors and easy irrigation.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 5,
+   "id": "sx8oxgUOLe0",
+   "same_as": null,
+   "tokens_full": 298,
+   "title": "Unique bandage: The more you bleed, the quicker it works | Breaking News",
+   "channel": "Lets watch to learn",
+   "official_channel": null,
+   "view_count": 1022,
+   "like_count": 1,
+   "seconds": 92,
+   "date": "20160211",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Contemporary 2016 news report filmed at the company's Kfar Saba office, relaying the CEO's own explanation.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:52",
+     "fact": "Yaskil names head trauma, besides neck stab wounds, as a case where pressure does not work"
+    },
+    {
+     "t": "00:01:09",
+     "fact": "Built to stay stable for hours because reaching a hospital can take long"
+    }
+   ],
+   "family": true,
+   "he": "כתבת חדשות משנת 2016 על התחבושת הישראלית, עם דברי יובל יסקיל במשרדו בכפר סבא.",
+   "en": "2016 news report on the Israeli bandage, relaying CEO Yuval Yaskil in Kfar Saba on bleeding where pressure fails.",
+   "part": "s1",
+   "fixed": 3,
+   "free": 3,
+   "free_why": "2016 report filmed at the Kfar Saba office, with the CEO explaining it"
+  },
+  {
+   "n": 6,
+   "id": "eyBxMKOJeUY",
+   "same_as": null,
+   "tokens_full": 461,
+   "title": "Introducing WoundClot: A New Generation Haemostatic Dressing for All Types of Bleeding",
+   "channel": "The First Aid Show",
+   "official_channel": null,
+   "view_count": 958,
+   "like_count": 9,
+   "seconds": 124,
+   "date": "20230731",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": true,
+   "he": "סקירה מוקלטת של וונדקלוט כחבישה מתאית שנצמדת לפצע, קלה לשימוש ונשטפת במי מלח.",
+   "en": "Narrated overview of WoundClot as a cellulose dressing that grips the wound, is simple to apply and washes off with saline.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 7,
+   "id": "6eILbFbm-M0",
+   "same_as": null,
+   "tokens_full": 4209,
+   "title": "Hemostatic Gauze vs Plain Gauze: Every Study Ranked",
+   "channel": "Tactical Medicine Gear and Information",
+   "official_channel": null,
+   "view_count": 513,
+   "like_count": 15,
+   "seconds": 917,
+   "date": "20261019",
+   "caption_language": "en-orig",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  },
+  {
+   "n": 8,
+   "id": "OuWZW9TzB2U",
+   "same_as": null,
+   "tokens_full": 516,
+   "title": "What's In The Box: Episode 4",
+   "channel": "Life-Assist",
+   "official_channel": null,
+   "view_count": 392,
+   "like_count": null,
+   "seconds": 164,
+   "date": "20260115",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:55",
+     "fact": "Four mechanisms of action: absorption, aggregation, activation and adhesion"
+    }
+   ],
+   "family": true,
+   "he": "פרק בסדרת מוצרים שפותח בהצגה קצרה של וונדקלוט ושל ארבע דרכי הפעולה שלו.",
+   "en": "Product showcase episode that opens with a short look at WoundClot, its 3D gel and its four mechanisms of action.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 9,
+   "id": "Yb1CwPqjeqw",
+   "same_as": null,
+   "tokens_full": 392,
+   "title": "WoundClot™ Hemostatic Gauze",
+   "channel": "Life-Assist",
+   "official_channel": null,
+   "view_count": 367,
+   "like_count": 2,
+   "seconds": 118,
+   "date": "20260416",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:01:00",
+     "fact": "Four mechanisms of action: absorption, aggregation, activation and adhesion"
+    },
+    {
+     "t": "00:00:45",
+     "fact": "Light hand pressure is advised to keep contact with the bleeding source"
+    }
+   ],
+   "family": true,
+   "he": "פורסט, פרמדיק ומומחה מוצר, מציג את וונדקלוט ואת ארבע דרכי הפעולה שלו מול דימום.",
+   "en": "Paramedic and product specialist Forrest presents WoundClot, its 2,500% absorption and four ways it controls bleeding.",
+   "part": "s3",
+   "fixed": 5,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 10,
+   "id": "lACtUZRvOdc",
+   "same_as": null,
+   "tokens_full": 2190,
+   "title": "WoundClot. Hemostatic agent. My testimonial that is works. Patient 1.",
+   "channel": "Sangria Loving Airway Doc “A School of Airway” Torres",
+   "official_channel": null,
+   "view_count": 277,
+   "like_count": 5,
+   "seconds": 599,
+   "date": "20180622",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "Firsthand clinical account by a physician who used the gauze on a real patient, outside the battlefield and trauma setting.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:04:37",
+     "fact": "Used on a bleeding dialysis fistula puncture in a patient on antiplatelet drugs"
+    },
+    {
+     "t": "00:07:03",
+     "fact": "Gauze was wetted with water so it could be lifted without tearing the clot"
+    }
+   ],
+   "family": true,
+   "he": "רופא מספר איך עצר בגזה דימום עורקי מאתר דיאליזה אצל מטופל שנוטל מדללי דם.",
+   "en": "A physician recounts stopping an arterial bleed at a dialysis site in a patient on blood thinners using the gauze.",
+   "part": "s5",
+   "fixed": 4,
+   "free": 1,
+   "free_why": "A physician's firsthand account of real patient use outside trauma settings"
+  },
+  {
+   "n": 11,
+   "id": "ghQNdlnkteo",
+   "same_as": null,
+   "tokens_full": 1302,
+   "title": "Controlling a Knife Wound with WoundClot™",
+   "channel": "WoundClot Hemostatic Gauze",
+   "official_channel": null,
+   "view_count": 186,
+   "like_count": 1,
+   "seconds": 268,
+   "date": "20230913",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "Shows the gauze on a stab wound with the knife left in, and stresses that no pressure is needed. This fits the page's point about stab wounds.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:00",
+     "fact": "WoundClot is placed in public access and personal bleed kits."
+    },
+    {
+     "t": "00:02:34",
+     "fact": "Sold in sizes such as 10x10 cm, 8x20 cm and an 8x100 cm Z-fold, and can be torn by hand to fit the wound."
+    }
+   ],
+   "family": true,
+   "he": "סרטון הדגמה מערוץ החברה: מדריך מראה על בובה איך מניחים וונדקלוט סביב פצע דקירה עם סכין תקועה",
+   "en": "Company demo: a trainer shows on a mannequin how to apply WoundClot around a knife wound without needing hard pressure.",
+   "part": "s5",
+   "fixed": 5,
+   "free": 2,
+   "free_why": "Stab wound with knife left in, matching the attack-scene story"
+  },
+  {
+   "n": 12,
+   "id": "JoNlrjynbWk",
+   "same_as": null,
+   "tokens_full": 198,
+   "title": "How Is WoundClot™ Different from Chitosan-Based Haemostatics?",
+   "channel": "WoundClot Hemostatic Gauze",
+   "official_channel": null,
+   "view_count": 97,
+   "like_count": 1,
+   "seconds": 51,
+   "date": "20230913",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:00",
+     "fact": "Company says the gauze aggregates platelets, red blood cells and clotting factors and activates two key clotting factors."
+    }
+   ],
+   "family": true,
+   "he": "סרטון קצר של החברה המשווה את וונדקלוט לתחבושות על בסיס כיטוזן ומסביר את דרכי הפעולה שלה",
+   "en": "Short company clip contrasting WoundClot's several clotting mechanisms with single-action chitosan dressings.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 13,
+   "id": "CfT-sWNz6t8",
+   "same_as": null,
+   "tokens_full": 21408,
+   "title": "Woundclot and HeartHero webinar - May 2026",
+   "channel": "ProTrainings Europe Ltd",
+   "official_channel": null,
+   "view_count": 83,
+   "like_count": 1,
+   "seconds": 5289,
+   "date": "20260518",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": true,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "The company's own clinical educator places the gauze in the history of cellulose hemostatics and explains why it is different.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:04:04",
+     "fact": "Made from rolls of 100% cotton gauze, a meter wide and 100 meters long, put through a process that changes its molecular structure."
+    },
+    {
+     "t": "00:07:22",
+     "fact": "Removing the gel at the next level of care reportedly does not cause rebleeding."
+    }
+   ],
+   "family": true,
+   "he": "וובינר הדרכה שבו אוקטביו קזרוס מהחברה מסביר ממה עשויה וונדקלוט ואיך היא הופכת לג׳ל על הדימום",
+   "en": "Training webinar where Core Scientific clinical educator Octavio Kazarus explains how WoundClot turns to gel and controls bleeding.",
+   "part": "s3",
+   "fixed": 5,
+   "free": 1,
+   "free_why": "Places the gauze within cellulose hemostatic history and explains why it differs"
+  },
+  {
+   "n": 14,
+   "id": "I_jHWtQrg78",
+   "same_as": null,
+   "tokens_full": 199,
+   "title": "What Is WoundClot™ Made From?",
+   "channel": "WoundClot Hemostatic Gauze",
+   "official_channel": null,
+   "view_count": 64,
+   "like_count": 1,
+   "seconds": 53,
+   "date": "20230913",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 1,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:32",
+     "fact": "A patented manufacturing process makes the material hemostatic without any added active ingredient."
+    }
+   ],
+   "family": true,
+   "he": "סרטון קצר של החברה המסביר שוונדקלוט עשויה תאית ואינה זקוקה לחומר פעיל נוסף",
+   "en": "Short company clip saying WoundClot is made of cellulose and works without an added active ingredient.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 15,
+   "id": "m1UVFJrxrNM",
+   "same_as": null,
+   "tokens_full": 204,
+   "title": "WoundClot™ vs Mineral-Based Haemostatics",
+   "channel": "WoundClot Hemostatic Gauze",
+   "official_channel": null,
+   "view_count": 46,
+   "like_count": null,
+   "seconds": 58,
+   "date": "20230913",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:35",
+     "fact": "Company says WoundClot activates clotting factors XI and XII."
+    }
+   ],
+   "family": true,
+   "he": "סרטון קצר של החברה המשווה את וונדקלוט לתחבושות עם מינרלים כמו קאולין שדורשות לחץ חזק",
+   "en": "Short company clip comparing WoundClot with kaolin-based dressings that need minutes of firm pressure.",
+   "part": "s3",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 16,
+   "id": "L9WVw4MqIag",
+   "same_as": null,
+   "tokens_full": 401,
+   "title": "WoundClot, la gasa salva vidas - 27 de octubre de 2022",
+   "channel": "Audiohistorias de Israel",
+   "official_channel": null,
+   "view_count": 6,
+   "like_count": null,
+   "seconds": 110,
+   "date": "20221027",
+   "caption_language": "es-orig",
+   "about": true,
+   "tells": true,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 2,
+   "note": "A Spanish-language audio story from a channel about Israel, bringing the deed to Spanish-speaking audiences.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:00:30",
+     "fact": "The gauze was first designed for soldiers wounded in battle."
+    }
+   ],
+   "family": true,
+   "he": "סיפור קולי בספרדית על התחבושת הישראלית וונדקלוט שהופכת לג׳ל ועוצרת דימום בלי לחץ",
+   "en": "Spanish audio story about the Israeli WoundClot gauze, which gels on the wound and stops bleeding without pressure.",
+   "part": "s1",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  }
+ ],
+ "five": [
+  "ghQNdlnkteo",
+  "sx8oxgUOLe0",
+  "CfT-sWNz6t8",
+  "NTwec26sYtE",
+  "hKqaSDqP55s"
+ ]
+}

@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect, useLayoutEffect, useMemo, useCallback } from "react";
 import type { CSSProperties } from "react";
-import type { Entry } from "@/lib/data";
+import { yearLabel, type CardEntry } from "@/lib/card";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
 import { t, pick, categoryLabel } from "@/lib/i18n";
@@ -13,7 +13,7 @@ import "./theater-stage.css"; // 9.12: the room ends on a stage (Tomer picked lo
 import "./reel-phone.css"; // 13.12: phones get a full-screen reel (Tomer picked design 2)
 
 interface TheaterProps {
-  entries: Entry[];
+  entries: CardEntry[];
   // 13.12: phones show the site's one-line intro above the reel, so it needs the counts
   stats?: { deeds: number; sources: number };
 }
@@ -53,9 +53,9 @@ function shuffled<T>(a: T[]): T[] {
   }
   return b;
 }
-function spreadByCategory(list: Entry[]): Entry[] {
+function spreadByCategory(list: CardEntry[]): CardEntry[] {
   const left = list.slice();
-  const out: Entry[] = [];
+  const out: CardEntry[] = [];
   while (left.length) {
     const prev = out.length ? entryCategories(out[out.length - 1])[0] : null;
     let k = left.findIndex((e) => entryCategories(e)[0] !== prev);
@@ -72,7 +72,7 @@ function readSeen(): string[] {
     return [];
   }
 }
-function personalOrder(pool: Entry[]): Entry[] {
+function personalOrder(pool: CardEntry[]): CardEntry[] {
   const ids = new Set(pool.map((e) => e.id));
   let seen = readSeen().filter((id) => ids.has(id));
   if (seen.length >= pool.length) {
@@ -102,7 +102,7 @@ function nextThumb(im: HTMLImageElement, id: string) {
 }
 
 // The picture that stands in for a video: whole, never cropped, with what it shows and whose it is.
-function PhotoSlide({ entry, src, lang, backdrop }: { entry: Entry; src: string; lang: Lang; backdrop?: boolean }) {
+function PhotoSlide({ entry, src, lang, backdrop }: { entry: CardEntry; src: string; lang: Lang; backdrop?: boolean }) {
   const caption = entry.photo_caption ? pick(lang, entry.photo_caption, entry.photo_caption_en) : "";
   return (
     <figure className="photo-slide">
@@ -139,7 +139,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
   }, [entries]);
 
   // Server render keeps the file order; the visitor's own order is set before the first paint.
-  const [featured, setFeatured] = useState<Entry[]>(pool);
+  const [featured, setFeatured] = useState<CardEntry[]>(pool);
   const [ordered, setOrdered] = useState(false);
   useLayoutEffect(() => {
     const list = personalOrder(pool);
@@ -213,7 +213,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
     try {
       const seen = readSeen().filter((id) => id !== current.id);
       seen.push(current.id);
-      localStorage.setItem(SEEN_KEY, JSON.stringify(seen.slice(-500)));
+      localStorage.setItem(SEEN_KEY, JSON.stringify(seen));
     } catch {}
   }, [ordered, current?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -538,6 +538,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
   // Poetic two-part split shown in the rails flanking the screen (desktop only).
   // The side panels are a teaser; the deed page carries the full text, which
   // since the standard pass can run to several paragraphs.
+  const year = yearLabel(current, lang);
   const spark = pick(lang, current.act, current.act_en);
   const light = pick(lang, current.ripple, current.ripple_en);
 
@@ -688,8 +689,8 @@ export default function Theater({ entries, stats }: TheaterProps) {
                 <button type="button" className="reel-title-btn" onClick={() => setSheetOpen(true)} aria-expanded={sheetOpen}>
                   <span className="reel-title">{title}</span>
                   <span className="reel-meta">
-                    {current.year && <span>{current.year}</span>}
-                    {current.year && <span aria-hidden="true">·</span>}
+                    {year && <span>{year}</span>}
+                    {year && <span aria-hidden="true">·</span>}
                     <span className="reel-more">{en ? "The full story" : "לסיפור המלא"}</span>
                   </span>
                 </button>
@@ -766,7 +767,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
                   </svg>
                 </button>
                 <h2 className="reel-sheet-title">{title}</h2>
-                {current.year && <p className="reel-sheet-year">{current.year}</p>}
+                {year && <p className="reel-sheet-year">{year}</p>}
                 <div className="reel-sheet-body">{story && <p>{story}</p>}</div>
                 {current.href ? (
                   <a href={current.href} className="reel-cta">{en ? "Read the whole deed" : "לקריאת המעשה המלא"}</a>
@@ -1024,7 +1025,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
               >
                 {pick(lang, current.title, current.title_en)}
               </h2>
-              {current.year && <span className="text-xs flex-shrink-0" style={{ color: "rgba(239,229,210,0.5)" }}>{current.year}</span>}
+              {year && <span className="text-xs flex-shrink-0" style={{ color: "rgba(239,229,210,0.5)" }}>{year}</span>}
             </div>
           </div>
 

@@ -30,6 +30,8 @@ export function erasPresent(entries: Pick<Entry, "year">[]): Era[] {
   return [...byKey.values()].sort((a, b) => a.from - b.from);
 }
 
-export function eraDisplay(era: Era): string {
-  return `${era.from}–${era.to}`;
+export function eraDisplay(era: Era, lang: "he" | "en"): string {
+  if (era.from >= 0) return `${era.from}–${era.to}`;
+  // the marks keep the two numbers in order inside a Hebrew line
+  return `\u2066${-era.from}–${-era.to || 1}\u2069 ${lang === "en" ? "BCE" : "לפנה״ס"}`;
 }

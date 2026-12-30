@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "deeds": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/deeds-index.mjs",
+    "dev": "npm run deeds && next dev",
+    "build": "npm run deeds && next build",
     "start": "next start",
     "lint": "eslint"
   },

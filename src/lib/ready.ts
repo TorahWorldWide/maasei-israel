@@ -1,5 +1,7 @@
 import bar from "@/data/ready-bar.json";
 import type { Entry } from "@/lib/data";
+import { readLeads, whyNotReady, type Bar } from "@/lib/deedRules";
+import type { MuseumPageData } from "@/lib/museum";
 import leadsFile from "../../data/leads/leads.json";
 import grandfathered from "../../data/leads/grandfathered.json";
 
@@ -30,40 +32,12 @@ export function isReadyEntry(e: Entry): boolean {
   return entrySentences(e) >= bar.catalog_min_sentences;
 }
 
-type MuseumCheck = { slug?: unknown; check?: { passed?: unknown; counts?: { confirmed?: unknown } }; meta?: { lead_id?: unknown } };
-
 /**
- * 14.12: a topic reaches the site only through the leads list (Tomer). A page
- * written after the leads machine started must carry meta.lead_id of a lead that
- * company-scripts/leads_dispatch.py handed out and bound to this same page.
- * Older pages are listed in data/leads/grandfathered.json.
+ * A museum page is on the site when scripts/deeds-index.mjs has nothing against it; the page
+ * itself asks the very same question (src/lib/deedRules.ts), so the two cannot disagree.
  */
-const OLD_PAGES = new Set<string>((grandfathered as { slugs: string[] }).slugs);
-const LEAD_OF = new Map<string, string>(
-  (leadsFile as { leads: { id: string; status: string; slug?: string }[] }).leads
-    .filter((l) => (l.status === "in-research" || l.status === "researched") && l.slug)
-    .map((l) => [l.id, l.slug as string]),
-);
+const LEADS = readLeads(leadsFile as Parameters<typeof readLeads>[0], grandfathered as Parameters<typeof readLeads>[1]);
 
-export function cameThroughLeads(he: MuseumCheck): boolean {
-  const slug = String(he.slug ?? "");
-  if (OLD_PAGES.has(slug)) return true;
-  const lead = String(he.meta?.lead_id ?? "");
-  return lead !== "" && LEAD_OF.get(lead) === slug;
-}
-
-// pages Tomer approved by name although they are below the bar (10.12: Karchi, 35 sentences)
-const APPROVED: Record<string, string> = (bar as { museum_approved_below_bar?: Record<string, string> }).museum_approved_below_bar ?? {};
-
-// 15.12: pages Tomer held back from the public site until a source settles they belong
-// (e.g. no source yet for a Jewish parent). Each note says what would bring it back.
-const HELD: Record<string, string> = (bar as { museum_held?: Record<string, string> }).museum_held ?? {};
-
-export function isReadyMuseum(he: MuseumCheck, hasEnglish: boolean): boolean {
-  if (String(he.slug ?? "") in HELD) return false;
-  if (!cameThroughLeads(he)) return false;
-  const confirmed = Number(he.check?.counts?.confirmed ?? 0);
-  return String(he.check?.passed) === "true" || he.check?.passed === true
-    ? (confirmed >= bar.museum_min_confirmed || String(he.slug ?? "") in APPROVED) && (hasEnglish || !bar.museum_needs_english)
-    : false;
+export function isReadyMuseum(page: MuseumPageData, hasEnglish: boolean): boolean {
+  return whyNotReady(page, hasEnglish, bar as Bar, LEADS).length === 0;
 }

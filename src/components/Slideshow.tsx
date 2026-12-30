@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
-import type { Entry } from "@/lib/data";
+import { yearLabel, type CardEntry } from "@/lib/card";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
 import { t, pick, categoryLabel } from "@/lib/i18n";
@@ -16,7 +16,7 @@ function normalizeVideoUrl(url: string): string {
 }
 
 interface SlideshowProps {
-  entries: Entry[];
+  entries: CardEntry[];
   initialIndex?: number;
   onClose: () => void;
 }
@@ -146,8 +146,8 @@ export default function Slideshow({
                 {categoryLabel(lang, cat)}
               </span>
             ))}
-            {entry.year && (
-              <span className="text-white/40 text-sm">{entry.year}</span>
+            {yearLabel(entry, lang) && (
+              <span className="text-white/40 text-sm">{yearLabel(entry, lang)}</span>
             )}
           </div>
           <h2 className="text-2xl md:text-3xl font-bold mb-3 leading-snug">

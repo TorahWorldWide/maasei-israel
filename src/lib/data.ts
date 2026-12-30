@@ -111,10 +111,6 @@ export interface Entry {
   museum?: import("@/lib/museum").MuseumPageData | null;
   // 26.11: a reel item from a written museum deed links to its museum page
   href?: string;
-  // 28.12: the picture a deed shows in the cinema when no video of it exists
-  photo_caption?: string;
-  photo_caption_en?: string;
-  photo_credit?: string;
   // Optional multiple tags. When present, the UI filters/badges by these;
   // when absent it falls back to the single `category`. The first element
   // mirrors `category` (the primary tag).
@@ -493,33 +489,4 @@ export async function reorderEntryMedia(
     .single();
   if (writeErr) throw writeErr;
   return (written.media_urls ?? []) as string[];
-}
-
-// ─── Overview (the historian's "state of the nation" summary) ───────────────
-export interface Overview {
-  headline: string;
-  narrative: string;
-  headline_en?: string;
-  narrative_en?: string;
-  stats: Record<string, string | number>;
-  date_range: string;
-  revision: number;
-}
-
-export async function getOverview(): Promise<Overview | null> {
-  if (!hasSupabase()) return null;
-  try {
-    const client = await getAnonClient();
-    const { data, error } = await client
-      .from("overview")
-      .select("headline, narrative, headline_en, narrative_en, stats, date_range, revision")
-      .eq("id", 1)
-      .single();
-    if (error) throw error;
-    // Only show it once the historian has actually written something.
-    if (!data || !data.headline) return null;
-    return data as Overview;
-  } catch {
-    return null;
-  }
 }

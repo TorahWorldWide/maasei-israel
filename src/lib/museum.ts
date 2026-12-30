@@ -70,6 +70,13 @@ export type MuseumPageData = {
   deed: string;
   canonical_type?: string;
   year?: string | null;
+  /** No year is known (the years filter then leaves the deed out). */
+  year_unknown?: boolean;
+  /** Why the deed has no video: what was searched, and when. Without it a new deed needs a video. */
+  no_video?: string;
+  /** Rows of the older catalog that tell the same deed: the site shows it once, by this page. */
+  catalog_ids?: string[];
+  meta?: { lead_id?: string; [k: string]: unknown };
   title: string;
   trailer: MuseumParagraph;
   hero_media?: string[];

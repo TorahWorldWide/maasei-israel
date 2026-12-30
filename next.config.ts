@@ -6,10 +6,11 @@ const nextConfig: NextConfig = {
   // and the files would be left out of the deployment.
   outputFileTracingIncludes: {
     "/preview/[slug]": ["./data/preview/**"],
-    // 26.11: the museum pages and the main page's cinema reel read data/museum/*.json the same way
+    // 26.11: the museum pages read data/museum/*.json the same way
     "/museum/[slug]": ["./data/museum/*.json"],
-    "/": ["./data/museum/*.json"],
-    "/api/search": ["./data/museum/*.json"],
+    // 30.12: the home page and the search read the list that scripts/deeds-index.mjs made for this build
+    "/": ["./data/generated/deeds.json"],
+    "/api/search": ["./data/generated/*.json"],
   },
   // 10.12: two pages told the same IsraAID Haiti story; they were merged into one (Tomer)
   async redirects() {

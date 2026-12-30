@@ -614,21 +614,3 @@ export function categoryLabel(lang: Lang, cat: string): string {
 
 // Eras are numeric century ranges (see @/lib/era) — identical in he/en, so they
 // need no label table.
-
-// Overview panel stat labels.
-export const OVERVIEW_STAT_LABELS: Record<Lang, Record<string, string>> = {
-  he: {
-    entries: "מעשים מתועדים",
-    documented_lives_helped: "נפשות שנעזרו (מתועד)",
-    countries_reached: "מדינות",
-    year_min: "מהשנה",
-    year_max: "עד השנה",
-  },
-  en: {
-    entries: "documented deeds",
-    documented_lives_helped: "lives helped (documented)",
-    countries_reached: "countries",
-    year_min: "from year",
-    year_max: "to year",
-  },
-};

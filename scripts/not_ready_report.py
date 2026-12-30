@@ -81,9 +81,10 @@ def main():
     mdir = Path(a.museum_dir)
 
     museum, museum_bad = {}, []
-    reel = {x["slug"] for x in json.loads((mdir / "reel.json").read_text(encoding="utf8"))["reel"]}
+    # written by scripts/deeds-index.mjs (npm run deeds): the deeds that are on the site
+    shown_now = {x["slug"] for x in json.loads((ROOT / "data" / "generated" / "deeds.json").read_text(encoding="utf8"))}
     for f in sorted(mdir.glob("*.json")):
-        if f.name.count(".") > 1 or f.name == "reel.json":
+        if f.name.count(".") > 1:
             continue
         doc = json.loads(f.read_text(encoding="utf8"))
         if doc.get("schema") != "maasei-museum/1":
@@ -100,7 +101,7 @@ def main():
                 why.append(f"{confirmed} confirmed sentences (needs {BAR['museum_min_confirmed']})")
             if BAR["museum_needs_english"] and not has_en:
                 why.append(f"no English version ({slug}.en.json)")
-            museum_bad.append((slug, museum[slug], confirmed, "; ".join(why), slug in reel))
+            museum_bad.append((slug, museum[slug], confirmed, "; ".join(why), slug in shown_now))
 
     titles = {slug: norm(t) for slug, t in museum.items()}
 
@@ -147,24 +148,24 @@ def main():
         "add `?draft=1` to its address to look at it. **A deed comes back by itself** once it passes the bar",
         "(after the deploy that carries the new text).",
         "",
-        f"Now: catalog shows {len(shown)} of {len(entries)} old deeds; reel shows {len(reel) - sum(1 for m in museum_bad if m[4])} of {len(reel)} museum pages.",
+        f"Now: catalog shows {len(shown)} of {len(entries)} old deeds; the site shows {len(shown_now)} museum pages.",
         "",
         "## Order of work",
         "1. Section A first: the page is written and checked, only the English translation is missing",
         "   (`museum_line.py` english stage). Smallest step to publish.",
         "2. Section C: old deeds with no museum page (matched by name, so first check `data/museum/` for a page",
         "   under another name). Write a museum page with `scripts/museum/museum_line.py`",
-        "   (no Wikipedia as a source). When it passes, add it to `data/museum/reel.json`.",
+        "   (no Wikipedia as a source). When it passes, the build puts it on the site by itself.",
         "3. Section B needs no writing: the story is already public as a museum page in the reel.",
         "   The thin old card simply stays hidden.",
         "",
         f"## A. Museum pages below the bar ({len(museum_bad)})",
         "",
-        "| slug | deed | confirmed | missing | in reel.json |",
-        "|---|---|---|---|---|",
+        "| slug | deed | confirmed | missing|",
+        "|---|---|---|---|",
     ]
-    for slug, deed, conf, why, in_reel in museum_bad:
-        L.append(f"| [`{slug}`]({SITE}/museum/{slug}?draft=1) | {deed} | {conf} | {why} | {'yes' if in_reel else 'no'} |")
+    for slug, deed, conf, why, _ in museum_bad:
+        L.append(f"| [`{slug}`]({SITE}/museum/{slug}?draft=1) | {deed} | {conf} | {why} |")
     L += [
         "",
         f"## C. Old-catalog deeds with no museum page ({len(without_twin)})",

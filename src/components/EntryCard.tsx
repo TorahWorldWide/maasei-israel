@@ -1,20 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import type { CardEntry } from "@/lib/card";
+import { yearLabel, type CardEntry } from "@/lib/card";
+import { sized } from "@/lib/museum";
+import { ytId } from "@/lib/youtube";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
 import { t, pick, categoryLabel } from "@/lib/i18n";
 import { eraOf, eraDisplay } from "@/lib/era";
 import ShareProof from "@/components/ShareProof";
-
-function normalizeVideoUrl(url: string): string {
-  const ytMatch = url.match(
-    /(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]+)/
-  );
-  if (ytMatch) return `https://www.youtube.com/embed/${ytMatch[1]}`;
-  return url;
-}
 
 const CATEGORY_COLORS: Record<string, string> = {
   חסד: "bg-sky-400/15 text-sky-200 border border-sky-400/25",
@@ -52,10 +46,12 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
   const cats = entryCategories(entry);
   const era = eraOf(entry.year);
   const sourceCount = entry.citations?.length || entry.source_count || 0;
-  const embedUrl =
-    entry.media_type === "video_embed" && entry.media_url
-      ? normalizeVideoUrl(entry.media_url)
-      : null;
+  // the picture of a video, not its player: the card opens the deed's page, and the video plays there
+  const video = entry.media_type === "video_embed" ? ytId(entry.media_url) : null;
+  const picture = video
+    ? `https://i.ytimg.com/vi/${video}/hqdefault.jpg`
+    : entry.media_type === "image" && entry.media_url ? sized(entry.media_url, 640) : null;
+  const year = yearLabel(entry, lang);
 
   return (
     <div
@@ -65,16 +61,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
     >
       {/* Media */}
       <div className="relative w-full aspect-video bg-[#0a1834] flex-shrink-0">
-        {embedUrl ? (
-          <iframe
-            src={embedUrl}
-            title={pick(lang, entry.title, entry.title_en)}
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-            className="absolute inset-0 w-full h-full border-0"
-            loading="lazy"
-          />
-        ) : entry.media_url && entry.media_type === "video_upload" ? (
+        {entry.media_url && entry.media_type === "video_upload" ? (
           <video
             src={entry.media_url}
             controls
@@ -82,10 +69,10 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
             className="absolute inset-0 w-full h-full object-cover bg-black"
             onClick={(e) => e.stopPropagation()}
           />
-        ) : entry.media_url && entry.media_type === "image" ? (
+        ) : picture ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={entry.media_url}
+            src={picture}
             alt={pick(lang, entry.title, entry.title_en)}
             className="absolute inset-0 w-full h-full object-cover"
             loading="lazy"
@@ -108,8 +95,8 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
               {categoryLabel(lang, cat)}
             </span>
           ))}
-          {entry.year && (
-            <span className="text-xs text-blue-200/45">{entry.year}</span>
+          {year && (
+            <span className="text-xs text-blue-200/45">{year}</span>
           )}
           {era &&
             (onEraClick ? (
@@ -121,11 +108,11 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
                 }}
                 className="text-[11px] text-blue-200/30 hover:text-sky-200 transition-colors"
               >
-                {eraDisplay(era)}
+                {eraDisplay(era, lang)}
               </button>
             ) : (
               <span dir="ltr" className="text-[11px] text-blue-200/30">
-                {eraDisplay(era)}
+                {eraDisplay(era, lang)}
               </span>
             ))}
         </div>

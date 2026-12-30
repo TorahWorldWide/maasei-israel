@@ -6,7 +6,9 @@ import { LANG_COOKIE } from "@/lib/i18n";
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import { SITE_TITLE_BILINGUAL } from "@/lib/i18n";
-import type { MuseumPageData } from "@/lib/museum";
+import { sized, type MuseumPageData } from "@/lib/museum";
+import { museumCard } from "@/lib/deedRules";
+import { ytId } from "@/lib/youtube";
 import { isReadyMuseum } from "@/lib/ready";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -58,10 +60,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const page = await readMuseum(slug);
   if (!page) return { title: SITE_TITLE_BILINGUAL, robots: { index: false, follow: false } };
   const description = page.trailer.map((s) => s.text).join(" ").slice(0, 160);
+  const title = `${page.title} | ${SITE_TITLE_BILINGUAL}`;
+  // the picture a shared link shows: the same one that stands for the deed on the home page
+  const card = museumCard(page, undefined);
+  const video = card.media_type === "video_embed" ? ytId(card.media_url) : null;
+  const picture = video ? `https://i.ytimg.com/vi/${video}/hqdefault.jpg` : card.media_url && sized(card.media_url, 1200);
+  const images = picture ? [picture] : undefined;
   return {
-    title: `${page.title} | ${SITE_TITLE_BILINGUAL}`,
+    title,
     description,
     robots: { index: false, follow: false },
+    openGraph: { title, description, images },
+    twitter: { card: "summary_large_image", title, description, images },
   };
 }
 
@@ -111,7 +121,7 @@ export default async function MuseumRoute({
   if (!page) notFound();
   const pageEn = await readMuseum(slug, "en");
   // 27.11: an unfinished page is not public; ?draft=1 (or a ?look= preview) still opens it
-  if (!isReadyMuseum(page as Parameters<typeof isReadyMuseum>[0], !!pageEn) && sp.draft !== "1" && !preview) notFound();
+  if (!isReadyMuseum(page, !!pageEn) && sp.draft !== "1" && !preview) notFound();
   return (
     <div className={`mx-page min-h-screen flex flex-col ${LOOK_FONTS}`} data-look={look ?? "0"} data-bg={bd ? "" : undefined} style={bdStyle}>
       <SiteHeader />

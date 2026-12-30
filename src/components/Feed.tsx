@@ -27,6 +27,11 @@ const CAT_BY_KEY: Record<string, string> = Object.fromEntries(
 // at once and the page keeps its scroll position
 const fetched = new Map<string, CardEntry[]>();
 
+// 30.12: the list opens with the first deeds and grows by a button. How far this visitor opened
+// it is kept for the visit, so Back from a deed page returns to the same place.
+const STEP = 24;
+let opened = { list: "", n: STEP };
+
 // The search as the server runs it, on the catalog cards alone: only for when the
 // server cannot be reached.
 function searchCards(cards: CardEntry[], query: string): CardEntry[] {
@@ -164,6 +169,14 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
     return beforeEra.filter((e) => eras.includes(eraOf(e.year)?.key ?? ""));
   }, [beforeEra, eras]);
 
+  const list = `${category}|${eras.join(",")}|${query}`;
+  const [shown, setShown] = useState(() => opened);
+  const n = shown.list === list ? shown.n : STEP;
+  const more = () => {
+    opened = { list, n: n + STEP };
+    setShown(opened);
+  };
+
   return (
     <>
       {/* Controls */}
@@ -227,7 +240,7 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
                 }`}
                 aria-pressed={on}
               >
-                <span dir="ltr">{eraDisplay(era)}</span>
+                <span dir="ltr">{eraDisplay(era, lang)}</span>
                 <span className={`ms-1.5 ${on ? "text-white/70" : "text-blue-200/40"}`}>
                   · {eraCounts.get(era.key) ?? 0}
                 </span>
@@ -275,7 +288,7 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filtered.map((entry) => (
+          {filtered.slice(0, n).map((entry) => (
             <EntryCard
               key={entry.id}
               entry={entry}
@@ -285,7 +298,16 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
           ))}
         </div>
       )}
-
+      {filtered.length > n && (
+        <div className="mt-10 text-center">
+          <button
+            onClick={more}
+            className="px-6 py-2.5 rounded-full text-sm font-semibold bg-[#6b4426] text-[#f6f0e2] hover:bg-[#8a5a34] transition-colors"
+          >
+            {lang === "en" ? `More deeds (${filtered.length - n})` : `עוד מעשים (${filtered.length - n})`}
+          </button>
+        </div>
+      )}
     </>
   );
 }

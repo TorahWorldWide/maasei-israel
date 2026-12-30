@@ -229,7 +229,7 @@ export default function DeedPageBody({ entry }: { entry: Entry }) {
               dir="ltr"
               className="text-[11px] text-[#7a6a58] hover:text-[#6b4426] transition-colors"
             >
-              {eraDisplay(era)}
+              {eraDisplay(era, lang)}
             </Link>
           )}
         </div>

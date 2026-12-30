@@ -15,6 +15,8 @@ Standard library only. Calls yt-dlp (one program file). Downloads no video and n
 What is in the store is answered at once. The rest is asked for one video at a time, never faster than one every 15 seconds,
 whichever program asks: all calls share one lock. A call works for --wait seconds and leaves the rest to the background.
 When YouTube refuses, nothing is asked again for 12 hours (then 24, 48, 72). There is no command that skips this.
+Three videos in a row without any player details count as a refusal too, because YouTube sometimes holds captions back
+without saying so. Such videos are never noted as "no captions". For a week after a refusal the pace is half.
 """
 import argparse, bisect, contextlib, glob, html, json, os, re, sqlite3, subprocess, sys, tempfile, time, unicodedata, zlib
 
@@ -30,7 +32,7 @@ GONE = re.compile(r"video (is )?(unavailable|not available|private|removed)|priv
                   r"members[- ]only|not made this video available|account .*terminated|live event will begin|Premieres in", re.I)
 ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 EXTRA = ("like_count", "comment_count", "channel_follower_count", "channel_is_verified", "playable_in_embed")
-RETRY_DAYS, SEARCH_DAYS, TRIES, FAILS = 30, 7, 3, 5
+RETRY_DAYS, SEARCH_DAYS, TRIES, FAILS, BLANKS = 30, 7, 3, 5, 3
 LONG = 25000                                         # characters of one transcript that are printed
 HOLD = 0x08000000 if WIN else 0                      # CREATE_NO_WINDOW
 
@@ -96,9 +98,10 @@ def settled(r):
     """True when there is no reason to ask YouTube about this video again now."""
     if r is None or r["status"] == "seen":
         return False
-    if r["status"] == "error":
-        return (r["tries"] or 0) >= TRIES
-    return r["status"] == "ok" or time.time() - (r["at"] or 0) < RETRY_DAYS * 86400
+    age = time.time() - (r["at"] or 0)
+    if r["status"] == "error" and (r["tries"] or 0) < TRIES:
+        return age < 3600                                         # not three times in one minute
+    return r["status"] == "ok" or age < RETRY_DAYS * 86400
 
 
 def lines_of(r):
@@ -151,6 +154,8 @@ def refuse(c, words):
     words = words[max(0, m.start() - 80):m.end() + 40] if m else words
     hours = min(72, 12 * 2 ** (n - 1))
     meta(c, "stop", {"until": time.time() + hours * 3600, "why": "YouTube refused (" + " ".join(words.split()) + ")", "refusals": n})
+    meta(c, "refused", time.time())
+    meta(c, "blank", [])
 
 
 def when(t):
@@ -184,18 +189,19 @@ def ask(c, fn, *args, wait=0.0):
         if not mine:
             return None
         check(c)
-        time.sleep(max(0, min(SPACING + PAUSE, (meta(c, "next") or 0) - time.time())))
-        t0 = time.time()
+        time.sleep(max(0, min(2 * SPACING + PAUSE, (meta(c, "next") or 0) - time.time())))
+        t0, slow = time.time(), 2 if time.time() - (meta(c, "refused") or 0) < 7 * 86400 else 1
         try:
             out = fn(c, *args)
         except PermissionError as e:
             refuse(c, str(e))
             check(c)
         finally:
-            meta(c, "next", max(t0 + SPACING, time.time() + PAUSE))
-        s = meta(c, "stop")
-        if s and s.get("refusals"):
-            meta(c, "stop", {})
+            meta(c, "next", max(t0 + SPACING * slow, time.time() + PAUSE))
+        if out == "open":                                         # a search still works when videos are refused, so only a video counts
+            meta(c, "blank", [])
+            if (meta(c, "stop") or {}).get("refusals"):
+                meta(c, "stop", {})
         return out or True
 
 
@@ -244,8 +250,9 @@ def vtt_lines(text):
 
 
 def fetch(c, vid):
-    """One video: its details, then its captions."""
-    tries = ((video(c, vid) or {"tries": 0})["tries"] or 0) + 1
+    """One video: its details, then its captions. Says "open" when YouTube gave the player's details, as it does for any visitor."""
+    before = (video(c, vid) or {"tries": 0})["tries"] or 0
+    tries = before + 1
     out, err = call(["--no-playlist", "--skip-download", "--ignore-no-formats-error", "-J", "https://www.youtube.com/watch?v=" + vid])
     info = as_json(out)
     if info is None:
@@ -257,7 +264,20 @@ def fetch(c, vid):
     lang, kind = pick_lang(info)
     if not lang:
         why = GONE.search(err)
-        save(c, vid, "gone" if why else "none", note=last(err) if why else "no captions", **known)
+        if why:
+            save(c, vid, "gone", note=last(err), **known)
+            return
+        if info.get("playable_in_embed") is not None:             # part of every full answer
+            save(c, vid, "none", note="no captions", **known)
+            return "open"
+        if info.get("duration") is not None:
+            save(c, vid, "error", note="YouTube gave only part of the details", **known)
+            return
+        save(c, vid, "error", note="YouTube gave no player details", **{**known, "tries": before})
+        blank = list(dict.fromkeys((meta(c, "blank") or []) + [vid]))
+        meta(c, "blank", blank)
+        if len(blank) >= BLANKS or (meta(c, "stop") or {}).get("refusals"):
+            raise PermissionError(f"no player details for {len(blank)} videos in a row. " + last(err))
         return
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         base = os.path.join(tmp, "v")
@@ -274,6 +294,7 @@ def fetch(c, vid):
         lines = vtt_lines(open(got[0], encoding="utf-8", errors="replace").read()) if got else []
     if lines:
         save(c, vid, "ok", lines, kind=kind, language=lang.removesuffix("-orig"), note="", **known)
+        return "open"
     else:
         save(c, vid, "error", note="captions listed, not received: " + last(err), **known)
 
@@ -379,7 +400,7 @@ def once(c, n, vid):
     if need:
         search(c, n)
     elif vid and not settled(video(c, vid)):
-        fetch(c, vid)
+        return fetch(c, vid)
 
 
 def background():
@@ -477,7 +498,7 @@ def deliver(c, a, job, single=False):
         table(rows)
         print(f"{len(have)} of {j['want']} transcripts are here." + (f" Files in {os.path.abspath(a.out)}" if a.out else ""))
         if not nxt and not need and len(have) < j["want"]:
-            print("The others have no captions, can't be opened, or the search held no more videos.")
+            print("The others have no captions, can't be opened, failed (asked again after an hour), or the search held no more videos.")
     if (nxt or need) and j["state"] == "open":
         if why:
             print("Waiting: " + why + " The request is saved.")
@@ -637,7 +658,8 @@ def cmd_import(c, a):
                 if "captions" in v:
                     known["extra"] = json.dumps({**{k: v.get(k) for k in EXTRA[:3]}, "channel_is_verified": v.get("verified"),
                                                  "playable_in_embed": v.get("embeddable")})
-                if v.get("captions") == "none":
+                # the old job hid yt-dlp's warnings: without player details its "none" says nothing about the video
+                if v.get("captions") == "none" and v.get("embeddable") is not None:
                     save(c, v["id"], "none", note="no captions", at=t, **known)
                 else:
                     save(c, v["id"], "seen", **known)
@@ -661,7 +683,7 @@ def cmd_resume(c, a):
     if s and s.get("refusals"):
         print(f"YouTube refused, so this waits until {when(s['until'])}.")
         return 3
-    meta(c, "stop", {})
+    meta(c, "stop", {"refusals": (meta(c, "stop") or {}).get("refusals", 0)})
     print("Open.")
     return 0
 

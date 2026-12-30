@@ -55,11 +55,45 @@ class T(unittest.TestCase):
         self.cmd("get", "none0000001", "--again")
         self.assertEqual(len(self.calls()), n + 1)
 
-    def test_failed_video_is_tried_three_times(self):
-        self.cmd("get", "fail0000001")
-        self.assertEqual(len(self.calls()), 3)
+    def sql(self, q, *v):
+        import sqlite3
+        c = sqlite3.connect(os.path.join(self.env["YTT_HOME"], "transcripts.db"))
+        out = c.execute(q, v).fetchall(); c.commit(); c.close()
+        return out
+
+    def test_failed_video_is_tried_three_times_an_hour_apart(self):
+        for n in (1, 2, 3, 3):
+            self.cmd("get", "fail0000001"); self.cmd("get", "fail0000001")
+            self.assertEqual(len(self.calls()), n)
+            self.sql("UPDATE videos SET at=at-3700")
         self.cmd("get", "nofile00001")
         self.assertIn("not received", self.out)
+
+    def test_captions_held_back_without_a_word(self):
+        self.assertEqual(self.cmd("get", "none0000001", "blank000001", "blank000002", "abcdefghijk", "blank000003", "blank000004"), 0)
+        self.assertEqual(self.sql("SELECT count(*) FROM videos WHERE status='none'"), [(1,)])     # good answers between: no rest
+        self.assertEqual(self.cmd("get", "blank000005", "abcdefghij2"), 4)                       # the third in a row
+        self.assertIn("YouTube refused (no player details for 3 videos", self.out)
+        self.assertEqual(self.sql("SELECT DISTINCT status,tries FROM videos WHERE id LIKE 'blank%'"), [("error", 0)])
+        n = len(self.calls()); self.cmd("topic", "x"); self.assertEqual(len(self.calls()), n)
+        self.rest_over()
+        self.mode("blank"); self.assertEqual(self.cmd("topic", "x", "-n", "2"), 4)               # the search works, the first video is still held back
+        self.assertEqual(len(self.calls()), n + 2)
+        self.assertEqual(json.loads(self.sql("SELECT v FROM meta WHERE k='stop'")[0][0])["refusals"], 2)
+        self.rest_over(); self.mode("")
+        self.cmd("resume"); self.assertEqual(self.cmd("get", "abcdefghij2"), 0)
+        self.assertEqual(self.sql("SELECT v FROM meta WHERE k='stop'"), [("{}",)])
+        self.assertEqual(self.cmd("get", "part0000001"), 1); self.assertIn("only part", self.out)
+
+    def rest_over(self):
+        s = json.loads(self.sql("SELECT v FROM meta WHERE k='stop'")[0][0])
+        self.sql("UPDATE meta SET v=? WHERE k='stop'", json.dumps({**s, "until": 0}))
+
+    def test_half_pace_after_a_refusal(self):
+        self.mode("refuse"); self.cmd("get", "abcdefghijk"); self.rest_over(); self.mode("")
+        self.cmd("get", "abcdefghijk", "abcdefghij2", YTT_SPACING="1")
+        t = [x for x, a in self.calls() if "-J" in a][-2:]
+        self.assertGreater(t[1] - t[0], 1.9)
 
     def test_five_failures_stop(self):
         self.cmd("get", *(f"fail{i:07d}" for i in range(9)))
@@ -161,13 +195,14 @@ class T(unittest.TestCase):
         put(k + "/half0000001.json", '{"id": "half00')
         put(r + "/p.json", {"slug": "p", "list": [{"id": "seen0000001", "title": "S", "views": 9}], "videos": [
             {"id": "kept0000001", "title": "K", "view_count": 77, "date": "20200101", "captions": "automatic", "caption_lines": 1},
-            {"id": "none0000009", "captions": "none", "view_count": 1}, {"id": "err00000001", "error": "timeout"}]})
+            {"id": "none0000009", "captions": "none", "embeddable": True, "view_count": 1}, {"id": "held0000009", "captions": "none", "embeddable": None, "view_count": 2}, {"id": "err00000001", "error": "timeout"}]})
         self.assertEqual(self.cmd("import", k, os.path.join(self.d, "res")), 0)
         self.assertIn("1 transcripts taken in", self.out); self.assertIn("1 files could not be read", self.out)
         self.cmd("import", os.path.join(self.d, "res"), k); self.assertIn("0 transcripts taken in, 1 were already here", self.out)
         self.assertEqual(self.cmd("get", "kept0000001"), 0)
         self.assertIn("77 views", self.out); self.assertIn("salt & sea", self.out); self.assertIn("2020-01-01", self.out)
         self.cmd("get", "none0000009"); self.assertEqual([a for _, a in self.calls() if "--version" not in a], [])
+        self.assertEqual(self.sql("SELECT status FROM videos WHERE id='held0000009'"), [("seen",)])
         out = os.path.join(self.d, "o"); self.cmd("get", "kept0000001", "--json", "--out", out)
         d = json.load(open(out + "/kept0000001.json", encoding="utf-8"))
         self.assertEqual((d["captions"], d["lines"]), ("automatic", [["00:00:01", "salt & sea"]]))

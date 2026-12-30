@@ -50,13 +50,17 @@ v = a[-1].split("v=")[1]
 if v.startswith("priv"): die(v + ": Private video. Sign in if you've been granted access to this video")
 if v.startswith("fail"): die(v + ": Unable to download webpage: The read operation timed out")
 info = {"id": v, "title": "Title " + v, "channel": "Chan", "duration": 100, "view_count": 5, "upload_date": "20240102", "description": "d", "language": "en",
-        "like_count": 3, "subtitles": {}, "automatic_captions": {"en-orig": [{}], "en": [{}], "fr": [{}]}}
+        "like_count": 3, "playable_in_embed": True, "subtitles": {}, "automatic_captions": {"en-orig": [{}], "en": [{}], "fr": [{}]}}
 if v.startswith("limit"):
     info["automatic_captions"] = {}
     print("WARNING: [youtube] This content isn't available, try again later. The current session has been rate-limited by YouTube for up to an hour.", file=sys.stderr)
 if v.startswith("age"):
     info["automatic_captions"] = {}
     print("WARNING: [youtube] Sign in to confirm your age. This video may be inappropriate for some users.", file=sys.stderr)
+if v.startswith("blank") or mode == "blank":
+    info.update(automatic_captions={}, duration=None, playable_in_embed=None)
+    print("WARNING: No video formats found!", file=sys.stderr)
+if v.startswith("part"): info.update(automatic_captions={}, playable_in_embed=None)
 if v.startswith("none") or v == "vid00000003": info["automatic_captions"] = {}
 if v.startswith("heb"): info.update(language="iw", automatic_captions={"iw-orig": [{}], "en": [{}]})
 print(json.dumps(info))

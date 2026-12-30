@@ -1,0 +1,82 @@
+{
+ "slug": "barnett-levey-opened-theatre-royal-sydney",
+ "list": "wide-P",
+ "places": 2,
+ "calls": [
+  {
+   "seconds": 18.1,
+   "model": [
+    "claude-opus-5-5"
+   ],
+   "tokens_in": 8683,
+   "tokens_out": 1354
+  }
+ ],
+ "videos": [
+  {
+   "n": 1,
+   "id": "mgvby3cxMRE",
+   "same_as": null,
+   "tokens_full": 5279,
+   "title": "The 7 Most Influential Jewish Families Who Forged Fortunes in Colonial Australia in 1850",
+   "channel": "Australian Archives Media",
+   "official_channel": null,
+   "view_count": 2213,
+   "like_count": 35,
+   "seconds": 1337,
+   "date": "20260811",
+   "caption_language": "en-orig",
+   "about": true,
+   "tells": false,
+   "person": false,
+   "clear": true,
+   "false_story": false,
+   "mistakes": 2,
+   "note": "Sets Barnett beside his brother Solomon: the Cooper and Levey firm, Solomon's convict past, and his death in London days after the theatre opened.",
+   "false_why": "",
+   "new": [
+    {
+     "t": "00:05:59",
+     "fact": "Barnett issued rupee banknotes on behalf of his brother Solomon."
+    }
+   ],
+   "family": true,
+   "he": "סרט תיעודי על שבע משפחות יהודיות באוסטרליה, ובו קטע קצר על האחים לוי ועל התיאטרון של בארנט עם כאלף מושבים",
+   "en": "Documentary on seven Jewish colonial families; a short segment on the Levey brothers notes Barnett's 1,000-seat Theatre Royal of 1833.",
+   "part": "s1",
+   "fixed": 3,
+   "free": 0,
+   "free_why": ""
+  },
+  {
+   "n": 2,
+   "id": "MOecxGl5uEQ",
+   "same_as": null,
+   "tokens_full": 29,
+   "title": "WHS - Foreign Language Awards, French Melodrama",
+   "channel": "THEgosukorean",
+   "official_channel": null,
+   "view_count": 254,
+   "like_count": 1,
+   "seconds": 89,
+   "date": "20080506",
+   "caption_language": "es-orig",
+   "about": false,
+   "tells": false,
+   "person": false,
+   "clear": false,
+   "false_story": false,
+   "mistakes": 0,
+   "note": "",
+   "false_why": "",
+   "new": [],
+   "family": false,
+   "he": "",
+   "en": "",
+   "part": ""
+  }
+ ],
+ "five": [
+  "mgvby3cxMRE"
+ ]
+}

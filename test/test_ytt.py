@@ -116,6 +116,14 @@ class T(unittest.TestCase):
         self.mode(""); self.assertEqual(self.cmd("run"), 0)
         n = len(self.calls()); self.assertEqual(self.cmd("get", "abcdefghijk"), 0); self.assertEqual(len(self.calls()), n)
 
+    def test_old_request_goes_on_after_the_next_one(self):
+        self.cmd("pause", "--until", "2099-01-01 10:00"); self.cmd("get", "abcdefghijk"); self.cmd("resume")
+        self.assertEqual(self.cmd("get", "abcdefghij2"), 0)
+        for _ in range(60):
+            time.sleep(.2); self.cmd("status")
+            if "not running" in self.out and "Waiting" not in self.out: break
+        self.assertIn("in the store: 2 ", self.out)
+
     def test_pause_then_run_waits(self):
         t = time.time() + 61
         self.cmd("pause", "--until", time.strftime("%Y-%m-%d %H:%M", time.localtime(t)))

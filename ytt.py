@@ -488,6 +488,8 @@ def deliver(c, a, job, single=False):
     if why:
         print(why)
         return 3
+    if c.execute("SELECT 1 FROM jobs WHERE state='open'").fetchone():    # left from an earlier pause or a lost connection
+        background()
     return 0 if have else 1
 
 
@@ -718,6 +720,9 @@ def main():
     except Stop as e:
         print(e)
         return 3
+    except BrokenPipeError:                                       # the reader, such as "head", had enough
+        os.dup2(os.open(os.devnull, os.O_WRONLY), 1)
+        return 0
     finally:
         c.close()
 

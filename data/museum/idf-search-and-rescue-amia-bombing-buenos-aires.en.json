@@ -58,7 +58,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m11"
   ],
   "glance": [
     {
@@ -333,7 +333,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m12"
+      ]
     },
     {
       "id": "s4",
@@ -450,6 +452,8 @@
         ]
       ],
       "media": [
+        "m11",
+        "m13",
         "m1"
       ]
     },
@@ -1448,6 +1452,60 @@
     }
   ],
   "media": [
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Mb5kPd9mFJ0",
+      "youtube_id": "Mb5kPd9mFJ0",
+      "source_page": "https://www.youtube.com/watch?v=Mb5kPd9mFJ0",
+      "source_name": "Archivo Prisma",
+      "credit": "Archivo Prisma",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Spanish archive footage from the site: a reporter interviews an Israeli rescuer who explains how two dogs search the rubble for victims.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
+    {
+      "id": "m12",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=qh-bbwIbry0",
+      "youtube_id": "qh-bbwIbry0",
+      "source_page": "https://www.youtube.com/watch?v=qh-bbwIbry0",
+      "source_name": "InfojusNoticias",
+      "credit": "InfojusNoticias",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "In Spanish: the handler of rescue dog Lupo recalls how the dog found victims in the AMIA ruins and in a shop across the street.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
+    {
+      "id": "m13",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=STjJHHCCbJA",
+      "youtube_id": "STjJHHCCbJA",
+      "source_page": "https://www.youtube.com/watch?v=STjJHHCCbJA",
+      "source_name": "Archivo Prisma",
+      "credit": "Archivo Prisma",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "In Spanish: live Argentine TV coverage from 1994 reports that rescuers have just found a person alive in the AMIA rubble.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
     {
       "id": "m1",
       "kind": "image",

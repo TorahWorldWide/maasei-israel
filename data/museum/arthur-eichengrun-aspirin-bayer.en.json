@@ -60,7 +60,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -246,6 +246,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m3",
     "m4",
     "m5"
@@ -305,7 +306,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s5",
@@ -488,7 +491,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -590,7 +595,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -696,6 +703,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m6"
    ]
   }
@@ -1621,6 +1629,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Sz6WWyZwf8k",
+   "youtube_id": "Sz6WWyZwf8k",
+   "source_page": "https://www.youtube.com/watch?v=Sz6WWyZwf8k",
+   "source_name": "vhs im Norden des Landkreises München e.V.",
+   "credit": "vhs im Norden des Landkreises München e.V.",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German lecture by journalist Ulrich Chaussy on Eichengrün's life, his Obersalzberg house next to Hitler, and his Cellon invention.",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LrHdUbJsv-M",
+   "youtube_id": "LrHdUbJsv-M",
+   "source_page": "https://www.youtube.com/watch?v=LrHdUbJsv-M",
+   "source_name": "Geschichten aus der Geschichte",
+   "credit": "Geschichten aus der Geschichte",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "German podcast: two historians on heroin and aspirin at Bayer, and Eichengrün's claim that Hoffmann followed his orders.",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ONOgH_Nmi8g",
+   "youtube_id": "ONOgH_Nmi8g",
+   "source_page": "https://www.youtube.com/watch?v=ONOgH_Nmi8g",
+   "source_name": "Arquivo Farmacêutico",
+   "credit": "Arquivo Farmacêutico",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Portuguese documentary on aspirin's history, including Eichengrün's account of secretly passing the drug to doctors after Dreser's veto.",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=R-plrYyoyAU",
+   "youtube_id": "R-plrYyoyAU",
+   "source_page": "https://www.youtube.com/watch?v=R-plrYyoyAU",
+   "source_name": "INVENTA",
+   "credit": "INVENTA",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Documentary on aspirin's history that sets Hoffmann's 1897 notebook beside Eichengrün's 1949 claim to have directed the work.",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zgOq1lxHXIk",
+   "youtube_id": "zgOq1lxHXIk",
+   "source_page": "https://www.youtube.com/watch?v=zgOq1lxHXIk",
+   "source_name": "Verso Escalofriante ",
+   "credit": "Verso Escalofriante ",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Spanish video on aspirin's origins: Hoffmann's 1897 synthesis and Eichengrün's claim that the drug would not have launched without him.",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
   {
    "id": "m1",
    "kind": "image",

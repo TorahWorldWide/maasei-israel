@@ -56,7 +56,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m9"
   ],
   "glance": [
     {
@@ -514,6 +514,7 @@
         ]
       ],
       "media": [
+        "m9",
         "m5"
       ]
     },
@@ -654,7 +655,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m10"
+      ]
     },
     {
       "id": "s9",
@@ -1586,6 +1589,42 @@
     }
   ],
   "media": [
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=km35vQKvO70",
+      "youtube_id": "km35vQKvO70",
+      "source_page": "https://www.youtube.com/watch?v=km35vQKvO70",
+      "source_name": "science curiosity ",
+      "credit": "science curiosity ",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Explainer on the 1978 Nobel Prize tracing how Nathans cut SV40 DNA into 11 fragments and built the first chemical map of the virus.",
+      "illustrates": [
+        "s6"
+      ],
+      "role": "deed",
+      "spoken": "en"
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=SihtEpR13Cw",
+      "youtube_id": "SihtEpR13Cw",
+      "source_page": "https://www.youtube.com/watch?v=SihtEpR13Cw",
+      "source_name": "과학훈련소 노벨 브리핑",
+      "credit": "과학훈련소 노벨 브리핑",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Korean-language explainer of the 1978 Nobel Prize, saying Nathans used the enzyme as scissors to map a small monkey virus.",
+      "illustrates": [
+        "s8"
+      ],
+      "role": "deed",
+      "spoken": "ko"
+    },
     {
       "id": "m1",
       "kind": "image",

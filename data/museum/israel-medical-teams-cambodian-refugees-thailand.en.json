@@ -574,6 +574,7 @@
         ]
       ],
       "media": [
+        "m10",
         "m8",
         "m9"
       ]
@@ -1351,6 +1352,24 @@
     }
   ],
   "media": [
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=gWKBjU8MFys",
+      "youtube_id": "gWKBjU8MFys",
+      "source_page": "https://www.youtube.com/watch?v=gWKBjU8MFys",
+      "source_name": "AP Archive",
+      "credit": "AP Archive",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "1975 AP news clip: Abie Nathan explains his plan to sail his peace ship through the Suez Canal carrying flowers on Yom Kippur.",
+      "illustrates": [
+        "s9"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

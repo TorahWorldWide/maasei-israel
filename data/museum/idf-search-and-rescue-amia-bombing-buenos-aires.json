@@ -58,7 +58,7 @@
     }
   ],
   "hero_media": [
-    "m1"
+    "m11"
   ],
   "glance": [
     {
@@ -333,7 +333,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m12"
+      ]
     },
     {
       "id": "s4",
@@ -450,6 +452,8 @@
         ]
       ],
       "media": [
+        "m11",
+        "m13",
         "m1"
       ]
     },
@@ -1448,6 +1452,60 @@
     }
   ],
   "media": [
+    {
+      "id": "m11",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Mb5kPd9mFJ0",
+      "youtube_id": "Mb5kPd9mFJ0",
+      "source_page": "https://www.youtube.com/watch?v=Mb5kPd9mFJ0",
+      "source_name": "Archivo Prisma",
+      "credit": "Archivo Prisma",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "צילומי ארכיון בספרדית מהאתר: כתב מראיין מחלץ ישראלי שמסביר כיצד שני כלבים מחפשים נפגעים בהריסות",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
+    {
+      "id": "m12",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=qh-bbwIbry0",
+      "youtube_id": "qh-bbwIbry0",
+      "source_page": "https://www.youtube.com/watch?v=qh-bbwIbry0",
+      "source_name": "InfojusNoticias",
+      "credit": "InfojusNoticias",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "בספרדית: מאלף הכלב לופו מספר איך הכלב איתר נפגעים בהריסות בניין אמיה ובחנות שממול.",
+      "illustrates": [
+        "s3"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
+    {
+      "id": "m13",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=STjJHHCCbJA",
+      "youtube_id": "STjJHHCCbJA",
+      "source_page": "https://www.youtube.com/watch?v=STjJHHCCbJA",
+      "source_name": "Archivo Prisma",
+      "credit": "Archivo Prisma",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "בספרדית: שידור חי משנת 1994 מדווח שברגע זה נמצא אדם חי בין הריסות בניין אמיה.",
+      "illustrates": [
+        "s5"
+      ],
+      "role": "deed",
+      "spoken": "es"
+    },
     {
       "id": "m1",
       "kind": "image",

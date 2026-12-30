@@ -60,7 +60,7 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m10"
  ],
  "glance": [
   {
@@ -246,6 +246,7 @@
     ]
    ],
    "media": [
+    "m14",
     "m3",
     "m4",
     "m5"
@@ -305,7 +306,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m12"
+   ]
   },
   {
    "id": "s5",
@@ -488,7 +491,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m10"
+   ]
   },
   {
    "id": "s8",
@@ -590,7 +595,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m11"
+   ]
   },
   {
    "id": "s10",
@@ -696,6 +703,7 @@
     ]
    ],
    "media": [
+    "m13",
     "m6"
    ]
   }
@@ -1621,6 +1629,96 @@
   }
  ],
  "media": [
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Sz6WWyZwf8k",
+   "youtube_id": "Sz6WWyZwf8k",
+   "source_page": "https://www.youtube.com/watch?v=Sz6WWyZwf8k",
+   "source_name": "vhs im Norden des Landkreises München e.V.",
+   "credit": "vhs im Norden des Landkreises München e.V.",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה בגרמנית של העיתונאי אולריך שוסי על אייכנגרין, על ביתו הסמוך להיטלר באוברזלצברג ועל המצאת הצלון",
+   "illustrates": [
+    "s7"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m11",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=LrHdUbJsv-M",
+   "youtube_id": "LrHdUbJsv-M",
+   "source_page": "https://www.youtube.com/watch?v=LrHdUbJsv-M",
+   "source_name": "Geschichten aus der Geschichte",
+   "credit": "Geschichten aus der Geschichte",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "פודקאסט בגרמנית של שני היסטוריונים על ההרואין והאספירין בבאייר ועל טענתו של אייכנגרין שהופמן ביצע את הוראותיו",
+   "illustrates": [
+    "s9"
+   ],
+   "role": "deed",
+   "spoken": "de"
+  },
+  {
+   "id": "m12",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=ONOgH_Nmi8g",
+   "youtube_id": "ONOgH_Nmi8g",
+   "source_page": "https://www.youtube.com/watch?v=ONOgH_Nmi8g",
+   "source_name": "Arquivo Farmacêutico",
+   "credit": "Arquivo Farmacêutico",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי בפורטוגזית על תולדות האספירין, ובו סיפורו של אייכנגרין שהעביר בסתר את התרופה לרופאים אחרי סירובו של דרזר",
+   "illustrates": [
+    "s4"
+   ],
+   "role": "deed",
+   "spoken": "pt"
+  },
+  {
+   "id": "m13",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=R-plrYyoyAU",
+   "youtube_id": "R-plrYyoyAU",
+   "source_page": "https://www.youtube.com/watch?v=R-plrYyoyAU",
+   "source_name": "INVENTA",
+   "credit": "INVENTA",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרט תיעודי באנגלית על תולדות האספירין, ובו שתי הגרסאות על חלקם של הופמן ואייכנגרין בגילוי",
+   "illustrates": [
+    "s10"
+   ],
+   "role": "deed",
+   "spoken": "en"
+  },
+  {
+   "id": "m14",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zgOq1lxHXIk",
+   "youtube_id": "zgOq1lxHXIk",
+   "source_page": "https://www.youtube.com/watch?v=zgOq1lxHXIk",
+   "source_name": "Verso Escalofriante ",
+   "credit": "Verso Escalofriante ",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בספרדית על ראשית האספירין, הסינתזה של הופמן בשנת 1897 וטענתו של אייכנגרין שבלעדיו התרופה לא הייתה יוצאת לשוק",
+   "illustrates": [
+    "s3"
+   ],
+   "role": "deed",
+   "spoken": "es"
+  },
   {
    "id": "m1",
    "kind": "image",

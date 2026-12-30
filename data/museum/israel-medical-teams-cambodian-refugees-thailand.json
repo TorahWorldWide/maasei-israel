@@ -574,6 +574,7 @@
         ]
       ],
       "media": [
+        "m10",
         "m8",
         "m9"
       ]
@@ -1351,6 +1352,24 @@
     }
   ],
   "media": [
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=gWKBjU8MFys",
+      "youtube_id": "gWKBjU8MFys",
+      "source_page": "https://www.youtube.com/watch?v=gWKBjU8MFys",
+      "source_name": "AP Archive",
+      "credit": "AP Archive",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "קטע חדשות משנת 1975 שבו אייבי נתן מספר על תוכניתו לשוט בתעלת סואץ בספינת שלום עמוסת פרחים",
+      "illustrates": [
+        "s9"
+      ],
+      "role": "related",
+      "spoken": "en"
+    },
     {
       "id": "m1",
       "kind": "image",

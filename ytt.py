@@ -348,6 +348,10 @@ def add_job(c, name, source="", want=0, ids=None, by_views=False, min_seconds=0,
         if r:
             c.execute("UPDATE jobs SET state='open' WHERE n=?", (r["n"],))
             return r["n"]
+    if ids:                                                       # the same links asked for again while they still wait
+        r = c.execute("SELECT n FROM jobs WHERE ids=? AND source='' AND state='open'", (json.dumps(ids),)).fetchone()
+        if r:
+            return r["n"]
     return c.execute("INSERT INTO jobs(name,source,want,by_views,min_seconds,ids,state,at) VALUES(?,?,?,?,?,?,'open',?)",
                      (name, source, want or len(ids), by_views, min_seconds, json.dumps(ids) if ids else None, time.time())).lastrowid
 

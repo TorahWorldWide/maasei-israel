@@ -151,6 +151,7 @@ class T(unittest.TestCase):
 
     def test_offline_keeps_the_request(self):
         self.mode("offline"); self.assertEqual(self.cmd("get", "abcdefghijk"), 4)
+        self.cmd("get", "abcdefghijk"); self.cmd("status"); self.assertEqual(self.out.count("Waiting:"), 1)
         self.mode(""); self.assertEqual(self.cmd("run"), 0)
         n = len(self.calls()); self.assertEqual(self.cmd("get", "abcdefghijk"), 0); self.assertEqual(len(self.calls()), n)
 

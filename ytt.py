@@ -12,17 +12,18 @@ Standard library only. Calls yt-dlp (one program file). Downloads no video and n
   python ytt.py pause --until "2026-12-30 22:15"  /  resume
   python ytt.py update                   updates yt-dlp from its own official releases
 
-What is in the store is answered at once. The rest is asked for one video at a time, never faster than one every 15 seconds,
-whichever program asks: all calls share one lock. A call works for --wait seconds and leaves the rest to the background.
-When YouTube refuses, nothing is asked again for 12 hours (then 24, 48, 72). There is no command that skips this.
+What is in the store is answered at once. The rest is asked for one video at a time, never faster than one a minute and at most 500
+in 24 hours, whichever program asks: all calls share one lock. A call works for --wait seconds and leaves the rest to the background.
+When YouTube refuses, nothing is asked again for 24 hours, and for 72 if it refuses again. There is no command that skips this.
 Three videos in a row without any player details count as a refusal too, because YouTube sometimes holds captions back
-without saying so. Such videos are never noted as "no captions". For a week after a refusal the pace is half.
+without saying so. Such videos are never noted as "no captions".
 """
 import argparse, bisect, contextlib, glob, html, json, os, re, sqlite3, subprocess, sys, tempfile, time, unicodedata, zlib
 
 WIN = os.name == "nt"
 HOME = os.environ.get("YTT_HOME") or os.path.join(os.path.expanduser("~"), "youtube-transcripts-store")
-SPACING = float(os.environ.get("YTT_SPACING", 15))   # seconds from the start of one video to the start of the next
+DAILY = int(os.environ.get("YTT_DAILY", 500))         # videos asked for in any 24 hours
+SPACING = float(os.environ.get("YTT_SPACING", 60))   # seconds from the start of one video to the start of the next
 PAUSE = float(os.environ.get("YTT_PAUSE", 4))        # and at least this long after the last answer
 BASE = ["--ignore-config", "--no-progress", "--no-cache-dir", "--sleep-requests", os.environ.get("YTT_SLEEP", "2"),
         "--retries", "2", "--socket-timeout", "30"]
@@ -42,7 +43,7 @@ class Stop(Exception):
 
 
 class Offline(Stop):
-    pass
+    """Passes by itself: the request stays open."""
 
 
 # ---------- the store
@@ -151,10 +152,9 @@ def check(c):
 def refuse(c, words):
     n = ((meta(c, "stop") or {}).get("refusals") or 0) + 1
     m = REFUSED.search(words)
-    words = words[max(0, m.start() - 80):m.end() + 40] if m else words
-    hours = min(72, 12 * 2 ** (n - 1))
+    words = words[words.rfind("\n", 0, m.start()) + 1:m.end()] if m else words
+    hours = 24 if n == 1 else 72
     meta(c, "stop", {"until": time.time() + hours * 3600, "why": "YouTube refused (" + " ".join(words.split()) + ")", "refusals": n})
-    meta(c, "refused", time.time())
     meta(c, "blank", [])
 
 
@@ -183,26 +183,37 @@ def call(args, timeout=180):
     return p.stdout.decode("utf-8", "replace"), err
 
 
-def ask(c, fn, *args, wait=0.0):
-    """Runs fn with the gate held, after the needed rest. Returns None when another program kept the gate all the time."""
-    with locked("gate.lock", wait) as mine:
-        if not mine:
-            return None
-        check(c)
-        time.sleep(max(0, min(2 * SPACING + PAUSE, (meta(c, "next") or 0) - time.time())))
-        t0, slow = time.time(), 2 if time.time() - (meta(c, "refused") or 0) < 7 * 86400 else 1
-        try:
-            out = fn(c, *args)
-        except PermissionError as e:
-            refuse(c, str(e))
+def ask(c, fn, *args, wait=0.0, polite=0.0):
+    """Runs fn with the gate held, after the needed rest. Returns None when its turn doesn't come within wait seconds.
+    The rest is waited out with the gate open, and background work (polite) waits longer, so that somebody's direct question goes first."""
+    end = time.time() + wait
+    while True:
+        with locked("gate.lock", max(0, end - time.time())) as mine:
+            if not mine:
+                return None
             check(c)
-        finally:
-            meta(c, "next", max(t0 + SPACING * slow, time.time() + PAUSE))
-        if out == "open":                                         # a search still works when videos are refused, so only a video counts
-            meta(c, "blank", [])
-            if (meta(c, "stop") or {}).get("refusals"):
-                meta(c, "stop", {})
-        return out or True
+            rest = min(SPACING + PAUSE, (meta(c, "next") or 0) - time.time())
+            if rest <= 0:
+                return held(c, fn, *args)
+        if time.time() + rest + polite > end:
+            return None
+        time.sleep(rest + polite)
+
+
+def held(c, fn, *args):
+    t0 = time.time()
+    try:
+        out = fn(c, *args)
+    except PermissionError as e:
+        refuse(c, str(e))
+        check(c)
+    finally:
+        meta(c, "next", max(t0 + SPACING, time.time() + PAUSE))
+    if out == "open":                                         # a search still works when videos are refused, so only a video counts
+        meta(c, "blank", [])
+        if (meta(c, "stop") or {}).get("refusals"):
+            meta(c, "stop", {})
+    return out or True
 
 
 # ---------- reading YouTube
@@ -251,6 +262,9 @@ def vtt_lines(text):
 
 def fetch(c, vid):
     """One video: its details, then its captions. Says "open" when YouTube gave the player's details, as it does for any visitor."""
+    day = c.execute("SELECT count(*) FROM videos WHERE status<>'seen' AND at>?", (time.time() - 86400,)).fetchone()[0]
+    if day >= DAILY:
+        raise Offline(f"{day} videos were asked for in the last 24 hours, and {DAILY} is the most.")
     before = (video(c, vid) or {"tries": 0})["tries"] or 0
     tries = before + 1
     out, err = call(["--no-playlist", "--skip-download", "--ignore-no-formats-error", "-J", "https://www.youtube.com/watch?v=" + vid])
@@ -356,7 +370,7 @@ def progress(c, n):
     return have, nxt, False
 
 
-def work(c, end, only=None, say=print, patient=False):
+def work(c, end, only=None, say=print, patient=False, polite=0.0):
     """Works through open jobs until the time given. Returns how many are still open. patient: waits out a rest or a lost connection."""
     fails = 0
     while True:
@@ -374,7 +388,7 @@ def work(c, end, only=None, say=print, patient=False):
         if left <= 0:
             return len(todo)
         try:
-            if not (ask(c, once, n, vid, wait=max(1, left))):
+            if not (ask(c, once, n, vid, wait=max(1, left), polite=polite)):
                 return len(todo)
         except Stop as e:
             s = closed(c)
@@ -618,7 +632,7 @@ def cmd_run(c, a):
             print("Already running.")
             return 0
         try:
-            left = work(c, end, patient=not a.quiet or bool(a.until), say=lambda x: print(x, flush=True))
+            left = work(c, end, polite=min(3, SPACING / 5), patient=not a.quiet or bool(a.until), say=lambda x: print(x, flush=True))
         except Stop as e:
             print(when(time.time()), e, flush=True)
             return 3

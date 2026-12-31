@@ -22,7 +22,7 @@ Useful with get and topic: `--out FOLDER` (a file for each video), `--json`, `--
 
 ## How it behaves
 - Look with `find` or `list` first: thousands of transcripts are already here, and that costs nothing.
-- One video is asked for every 15 seconds at most, over all programs together. Each call works for 60 seconds (`--wait`), then the rest goes on in the background and the call ends with code 4. Run the same command again for the full answer.
+- One video a minute at most, and 500 in 24 hours, over all programs together. Each call works for 60 seconds (`--wait`), then the rest goes on in the background and the call ends with code 4. Run the same command again for the full answer.
 - A long transcript is written to a file and the answer names it. Read only the part you need.
 - "Automatic" captions hold mistakes, above all in names, dates and numbers. Check those elsewhere, and don't quote them word for word.
 

@@ -89,11 +89,15 @@ class T(unittest.TestCase):
         s = json.loads(self.sql("SELECT v FROM meta WHERE k='stop'")[0][0])
         self.sql("UPDATE meta SET v=? WHERE k='stop'", json.dumps({**s, "until": 0}))
 
-    def test_half_pace_after_a_refusal(self):
-        self.mode("refuse"); self.cmd("get", "abcdefghijk"); self.rest_over(); self.mode("")
-        self.cmd("get", "abcdefghijk", "abcdefghij2", YTT_SPACING="1")
-        t = [x for x, a in self.calls() if "-J" in a][-2:]
-        self.assertGreater(t[1] - t[0], 1.9)
+    def test_daily_limit_and_early_return(self):
+        self.assertEqual(self.cmd("get", "abcdefghij1", "abcdefghij2", "abcdefghij3", YTT_DAILY="2"), 4)
+        self.assertIn("2 is the most", self.out); self.assertIn("2 of 3", self.out)
+        self.sql("UPDATE videos SET at=at-90000")
+        self.assertEqual(self.cmd("run", YTT_DAILY="2"), 0); self.assertEqual(self.sql("SELECT count(*) FROM videos WHERE status='ok'"), [(3,)])
+        t = time.time()                                          # the next turn is a minute away: no waiting in front of the user
+        self.assertEqual(self.cmd("get", "abcdefghij4", "abcdefghij5", YTT_SPACING="60", **{"YTT_DAILY": "9"}), 4)
+        self.assertLess(time.time() - t, 5); self.assertIn("1 of 2", self.out)
+        self.cmd("pause", "--until", "2099-01-01 10:00")          # ends the background run at its next look
 
     def test_five_failures_stop(self):
         self.cmd("get", *(f"fail{i:07d}" for i in range(9)))
@@ -139,9 +143,9 @@ class T(unittest.TestCase):
             if until is not None:
                 c.execute("UPDATE meta SET v=? WHERE k='stop'", (json.dumps({**s, "until": until}),)); c.commit()
             c.close(); return s
-        self.assertAlmostEqual(stop(0)["until"] - time.time(), 12 * 3600, delta=60)
-        self.cmd("get", "abcdefghijk")
         self.assertAlmostEqual(stop(0)["until"] - time.time(), 24 * 3600, delta=60)
+        self.cmd("get", "abcdefghijk")
+        self.assertAlmostEqual(stop(0)["until"] - time.time(), 72 * 3600, delta=60)
         self.mode(""); self.assertEqual(self.cmd("get", "abcdefghijk"), 0)
         self.assertEqual(stop(), {})
 

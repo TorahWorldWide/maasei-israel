@@ -160,6 +160,12 @@
        "c9",
        "c-fix-1"
       ]
+     },
+     {
+      "text": "In a video that the Metropolitan Museum posted on September 23, 2010, the excavator says that the first thing she found was a white corner.",
+      "claims": [
+       "c-vid-1"
+      ]
      }
     ]
    ],
@@ -412,6 +418,12 @@
       "claims": [
        "c38",
        "c39"
+      ]
+     },
+     {
+      "text": "In a Metropolitan Museum video posted on September 23, 2010, one of the conservators says that at the beginning they did not want to move the mosaic from its place.",
+      "claims": [
+       "c-vid-2"
       ]
      },
      {
@@ -1595,6 +1607,24 @@
    "quote": "The glass walls of the museum were shattered, and the foyer was partially burnt; fortunately, the mosaics were not damaged.",
    "locator": "p. 162",
    "status": "confirmed"
+  },
+  {
+   "id": "c-vid-1",
+   "text": "In a video that the Metropolitan Museum posted on September 23, 2010, the excavator says that the first thing she found was a white corner.",
+   "source": "src28",
+   "quote": "the first thing I found was a white corner",
+   "locator": "00:04",
+   "t": 4,
+   "status": "confirmed"
+  },
+  {
+   "id": "c-vid-2",
+   "text": "In a Metropolitan Museum video posted on September 23, 2010, one of the conservators says that at the beginning they did not want to move the mosaic from its place.",
+   "source": "src28",
+   "quote": "At the beginning, we didn't want to move the mosaic from the place",
+   "locator": "01:08",
+   "t": 68,
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1784,6 +1814,15 @@
    "url": "https://friendsofiaa.org/news/2022/6/27/magnificent-1700-year-old-mosaic-returns-home-to-lod-israel",
    "kind": "press-release",
    "date": "2022-06-27"
+  },
+  {
+   "id": "src28",
+   "label": "The Metropolitan Museum of Art, The Lod Mosaic: The Discovery of an Ancient Roman Mosaic, video",
+   "url": "https://www.youtube.com/watch?v=ZSq5Xc29XPA",
+   "kind": "video",
+   "date": "2010-09-23",
+   "channel": "The Met",
+   "published": "2010-09-23"
   }
  ],
  "media": [
@@ -2255,7 +2294,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 87,
+   "confirmed": 89,
    "w1_fixed": 14
   },
   "w1": {

@@ -116,6 +116,12 @@
        "c3",
        "c4"
       ]
+     },
+     {
+      "text": "Steinhart is buried in Home of Peace in Colma, a Jewish cemetery founded by the congregation of Temple Emanu-El.",
+      "claims": [
+       "c-jewish-1"
+      ]
      }
     ],
     [
@@ -1418,6 +1424,14 @@
    "quote": "The San Francisco banker had been promising cash throughout the early 1900s to establish a museum, in part to honor his dead brother Sigmund.",
    "locator": "section on the Academy",
    "status": "confirmed"
+  },
+  {
+   "id": "c-jewish-1",
+   "text": "סטיינהרט קבור בהום אוף פיס בקולמה, בית עלמין יהודי של בית הכנסת עמנו-אל.",
+   "source": "src15",
+   "quote": "Home of Peace in Colma is the largest Jewish cemetery in Northern California ... Ignatz Steinhart (a philanthropist for whom the aquarium in Golden Gate Park is named)",
+   "locator": "list of San Franciscans buried there",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1514,6 +1528,13 @@
    "url": "https://calacademy.org/a-century-of-steinhart-aquarium",
    "kind": "museum",
    "date": "2023"
+  },
+  {
+   "id": "src15",
+   "label": "Loren Rhoads, Cemetery Travel, Temple Emanu-El's Home of Peace",
+   "url": "https://cemeterytravel.com/2014/05/07/cemetery-of-the-week-135-temple-emanu-els-home-of-peace/",
+   "kind": "blog",
+   "date": "2014-05-07"
   }
  ],
  "media": [
@@ -1823,7 +1844,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 77,
+   "confirmed": 78,
    "w1_fixed": 2
   },
   "w1": {

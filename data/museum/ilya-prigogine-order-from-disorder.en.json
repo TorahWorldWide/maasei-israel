@@ -111,6 +111,12 @@
       ]
      },
      {
+      "text": "According to a blog of Oregon State University, he was born into a Jewish family.",
+      "claims": [
+       "c-jewish-1"
+      ]
+     },
+     {
       "text": "His father, Roman, was a chemical engineer from the Moscow Polytechnic.",
       "claims": [
        "c2"
@@ -1466,6 +1472,14 @@
    "quote": "This autobiography/biography was written at the time of the award and first published in the book series Les Prix Nobel.",
    "locator": "biographical, editorial note",
    "status": "confirmed"
+  },
+  {
+   "id": "c-jewish-1",
+   "text": "פריגוז'ין נולד למשפחה יהודית במוסקבה.",
+   "source": "src14",
+   "quote": "Ilya Romanovich Prigogine was born into a Jewish family in Moscow on January 25, 1917",
+   "locator": "opening",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1556,6 +1570,13 @@
    "url": "https://order.ph.utexas.edu/Prigogine.htm",
    "kind": "official",
    "date": "2003-05-28"
+  },
+  {
+   "id": "src14",
+   "label": "Pauling Blog, Oregon State University, Ilya Prigogine: The Poet of Thermodynamics",
+   "url": "https://paulingblog.wordpress.com/2017/01/25/ilya-prigogine-the-poet-of-thermodynamics/",
+   "kind": "blog",
+   "date": "2017-01-25"
   }
  ],
  "media": [
@@ -1787,7 +1808,7 @@
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
   "checked_at": "2026-12-25",
   "counts": {
-   "confirmed": 88,
+   "confirmed": 89,
    "w1_fixed": 8
   },
   "w1": {

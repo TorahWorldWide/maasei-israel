@@ -122,7 +122,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
           onClick={(e) => e.stopPropagation()}
           className="hover:text-[#e6c66e] transition-colors"
         >
-          <h3 className="text-lg font-bold text-white leading-snug line-clamp-2" style={{ fontFamily: "var(--font-frank-ruhl), serif" }}>
+          <h3 className="text-lg font-bold text-white leading-snug line-clamp-4" style={{ fontFamily: "var(--font-frank-ruhl), serif" }}>
             {pick(lang, entry.title, entry.title_en)}
           </h3>
         </Link>
